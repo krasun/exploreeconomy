@@ -156,11 +156,8 @@ export function initCanvas(root: HTMLElement) {
   function visibleRect() {
     const r = viewport.getBoundingClientRect();
     let w = r.width, h = r.height;
-    if (!panel.hidden) {
-      const p = panel.getBoundingClientRect();
-      if (p.width < r.width * 0.9) w -= p.width; // side panel
-      else h -= p.height; // bottom sheet
-    }
+    if (sheet.isSheet()) h -= sheet.covered(); // bottom sheet: its settled height, even while it slides
+    else if (!panel.hidden) w -= panel.getBoundingClientRect().width; // side panel
     return { w, h };
   }
 
@@ -348,6 +345,7 @@ export function initCanvas(root: HTMLElement) {
       panel.classList.add('is-entering');
     }
     panel.scrollTop = 0;
+    sheet.refresh();
     if (updateHash) history.replaceState(null, '', `#${ref}`);
 
     if (focusView && (kind === 'node' || kind === 'edge')) focusSelection();

@@ -80,6 +80,7 @@ button { font: inherit; color: inherit; }
 :root {
   --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
   --ease-in-out: cubic-bezier(0.77, 0, 0.175, 1);
+  --ease-drawer: cubic-bezier(0.32, 0.72, 0, 1);
 }
 /* camera: short ease-out when following a click, longer ease-in-out for long trips */
 .is-animating {
@@ -657,7 +658,7 @@ button, a, [role='button'], summary {
 /* panel entrance: only when it opens (class set by the script), never when content swaps */
 .panel.is-entering { animation: panel-in 200ms var(--ease-out); }
 @keyframes panel-in { from { opacity: 0; transform: translateX(12px); } }
-@keyframes sheet-in { from { opacity: 0; transform: translateY(16px); } }
+@keyframes sheet-in { from { transform: translateY(100%); } } /* slides up from the bottom edge to its peek or full height */
 
 /* reduced motion: keep the fades, drop movement and size changes */
 @media (prefers-reduced-motion: reduce) {
@@ -707,7 +708,7 @@ button, a, [role='button'], summary {
   .controls, .cur-float { bottom: calc(12px + env(safe-area-inset-bottom, 0px)); }
 }
 @media (max-width: 900px) and (min-height: 501px) {
-  .panel.is-entering { animation-name: sheet-in; }
+  .panel.is-entering { animation: sheet-in 300ms var(--ease-drawer); }
 }
 
 /* text version of the map, for screen readers and search engines */
@@ -745,15 +746,18 @@ button, a, [role='button'], summary {
   }
   .sheet-hint { display: none; }
 
-  /* peek: only what the item is, the rest one tap away */
-  .panel.is-collapsed { overflow: hidden; padding-bottom: calc(16px + env(safe-area-inset-bottom, 0px)); }
+  /* one type size in both states, so sliding between them never changes the layout */
+  .panel h2 { font-size: 24px; }
+  .panel .flow-head { font-size: 19px !important; }
+  .panel .panel-value { font-size: 24px; }
+  /* the sheet keeps its full height; the peek is the same sheet slid down to show only its top */
+  .panel { transition: transform 300ms var(--ease-drawer); }
+  .panel.is-collapsed { overflow: hidden; transform: translateY(calc(100% - var(--peek, 120px))); }
   .panel.is-collapsed .sheet-toggle { height: 100%; } /* the whole peek expands it */
-  .panel.is-collapsed .panel-body > :not(.eyebrow, h2, .panel-value) { display: none; }
-  .panel.is-collapsed .panel-body { padding-right: 112px; }
-  .panel.is-collapsed .eyebrow { margin-bottom: 2px !important; }
-  .panel.is-collapsed h2 { margin: 0; font-size: 21px; line-height: 1.25; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-  .panel.is-collapsed .flow-head { flex-wrap: nowrap; font-size: 18px !important; }
-  .panel.is-collapsed .panel-value { margin: 2px 0 0 !important; font-size: 16px; letter-spacing: -0.01em; color: var(--ink-soft) !important; }
+  /* the rest stays laid out (so the height doesn't change) but unseen while peeking */
+  .panel.is-collapsed .panel-body > :not(.eyebrow, h2, .panel-value) { visibility: hidden; }
+  .panel.is-collapsed .panel-body :is(.eyebrow, h2, .panel-value) { padding-right: 112px; }
+  .panel.is-collapsed h2 { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
   .panel.is-collapsed .sheet-hint {
     display: inline-flex; align-items: center; gap: 4px;
     position: absolute; right: 60px; top: 34px; /* beside the close button, level with the title */
@@ -767,4 +771,9 @@ button, a, [role='button'], summary {
   .sheet-toggle:active::before { background: var(--ink-faint); }
   /* the sheet sits over the bottom corners: hide the zoom and currency controls instead of leaving them half covered (pinch still zooms) */
   .app:has(> .panel:not([hidden])) :is(.controls, .cur-float) { visibility: hidden; }
+  /* reduced motion: no sliding, the sheet just fades in */
+  @media (prefers-reduced-motion: reduce) {
+    .panel { transition: none; }
+    .panel.is-entering { animation: panel-fade 150ms linear; }
+  }
 }
