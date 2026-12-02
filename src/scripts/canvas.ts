@@ -1,4 +1,5 @@
 /** Infinite-canvas behaviour: pan, zoom (wheel / pinch / buttons / keys), selection and the details panel. */
+import { initSheet } from './sheet';
 
 const MIN_ZOOM = 0.15;
 const MAX_ZOOM = 3;
@@ -24,6 +25,8 @@ export function initCanvas(root: HTMLElement) {
   pointerLayer.className = 'pointers';
   pointerLayer.setAttribute('aria-label', 'Off-screen connections');
   root.append(pointerLayer);
+  // phones: the panel opens as a peek; expanding or folding it changes the free area, so re-place the pointers
+  const sheet = initSheet(panel, () => updatePointers());
 
 
   type Payload = Record<string, { edges: Record<string, { w: number; text: string }>; nodes: Record<string, string> }>;
@@ -285,7 +288,11 @@ export function initCanvas(root: HTMLElement) {
 
   /* ---------- selection & panel ---------- */
 
-  function select(ref: string | null, opts: { focusView?: boolean; updateHash?: boolean } = {}) {
+  /**
+   * sheet: on phones, how the bottom sheet opens. Default: a peek (about opens fully); 'keep' leaves it
+   * as it is, for links clicked inside the panel.
+   */
+  function select(ref: string | null, opts: { focusView?: boolean; updateHash?: boolean; sheet?: 'expand' | 'collapse' | 'keep' } = {}) {
     const { focusView = false, updateHash = true } = opts;
     selected = ref;
     saveState();
@@ -330,6 +337,9 @@ export function initCanvas(root: HTMLElement) {
     }
 
     panelBody.replaceChildren(tpl.content.cloneNode(true));
+    const mode = opts.sheet ?? (ref === 'about' ? 'expand' : 'collapse');
+    if (mode === 'expand' || (mode === 'keep' && panel.hidden)) sheet.expand();
+    else if (mode === 'collapse') sheet.collapse();
     if (panel.hidden) {
       panel.hidden = false;
       // replay the entrance only when the panel opens, not when its content changes
@@ -524,7 +534,7 @@ export function initCanvas(root: HTMLElement) {
     if (target.closest('[data-close]')) return select(null);
     if (jump) return jumpTo(jump.dataset.jump!);
     if (open) return select(selected === open.dataset.open ? null : open.dataset.open!);
-    if (link) return select(link.dataset.select!, { focusView: true });
+    if (link) return select(link.dataset.select!, { focusView: true, sheet: target.closest('.panel') ? 'keep' : undefined });
     if (node) {
       const ref = `node:${node.dataset.node}`;
       return select(selected === ref ? null : ref, { focusView: true });

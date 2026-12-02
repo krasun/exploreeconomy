@@ -725,3 +725,41 @@ button, a, [role='button'], summary {
   .crumb { font-size: 13.5px; }
   .hud-top .caption { display: none; }
 }
+
+/* ---------- bottom sheet: peek, then expand (see scripts/sheet.ts) ---------- */
+.sheet-toggle { display: none; }
+@media (max-width: 900px) and (min-height: 501px) {
+  .panel { padding-top: 26px; }
+  .panel-close { z-index: 3; }
+  /* handle: a short bar at the top; tap to fold the sheet back to its peek */
+  .sheet-toggle {
+    display: block;
+    position: absolute; z-index: 2; top: 0; left: 0; right: 0; height: 26px;
+    padding: 0; border: 0; background: none; cursor: pointer;
+    touch-action: manipulation; -webkit-user-select: none; user-select: none;
+  }
+  .sheet-toggle::before {
+    content: ''; position: absolute; top: 9px; left: 50%;
+    width: 36px; height: 4px; margin-left: -18px; border-radius: 2px;
+    background: var(--border-strong);
+  }
+  .sheet-hint { display: none; }
+
+  /* peek: only what the item is, the rest one tap away */
+  .panel.is-collapsed { overflow: hidden; padding-bottom: calc(16px + env(safe-area-inset-bottom, 0px)); }
+  .panel.is-collapsed .sheet-toggle { height: 100%; } /* the whole peek expands it */
+  .panel.is-collapsed .panel-body > :not(.eyebrow, h2, .panel-value) { display: none; }
+  .panel.is-collapsed .panel-body { padding-right: 112px; }
+  .panel.is-collapsed .eyebrow { margin-bottom: 2px !important; }
+  .panel.is-collapsed h2 { margin: 0; font-size: 21px; line-height: 1.25; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .panel.is-collapsed .flow-head { flex-wrap: nowrap; font-size: 18px !important; }
+  .panel.is-collapsed .panel-value { margin: 2px 0 0 !important; font-size: 16px; letter-spacing: -0.01em; color: var(--ink-soft) !important; }
+  .panel.is-collapsed .sheet-hint {
+    display: inline-flex; align-items: center; gap: 4px;
+    position: absolute; right: 60px; top: 34px; /* beside the close button, level with the title */
+    height: 32px; padding: 0 12px; border-radius: 8px;
+    background: var(--hover); color: var(--ink);
+    font: 500 13.5px var(--sans);
+  }
+  .panel.is-collapsed .sheet-toggle:active .sheet-hint { transform: scale(0.96); }
+}

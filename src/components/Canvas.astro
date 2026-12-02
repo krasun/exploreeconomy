@@ -141,6 +141,9 @@ const payload = Object.fromEntries(nodes.map((n) => [n.id, impactPayload(n)]));
   </div>
 
   <aside class="panel" data-panel hidden aria-live="polite">
+    <button type="button" class="sheet-toggle" data-sheet-toggle aria-expanded="true" aria-label="Show less">
+      <span class="sheet-hint">Details<svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 7.5 6 4l3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+    </button>
     <button type="button" class="panel-close" data-close aria-label="Close panel">×</button>
     <div class="panel-body" data-panel-body></div>
   </aside>
