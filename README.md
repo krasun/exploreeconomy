@@ -1,7 +1,25 @@
 # Explore Economy
 
-A static [Astro](https://astro.build) site that draws the Israeli economy as a pannable, zoomable
-canvas of sectors (nodes) and money flows (edges). Everything on the canvas comes from config files;
+**[exploreeconomy.com](https://exploreeconomy.com)** shows how money moves through a country's economy:
+between households, businesses, government, banks and the rest of the world, and down into the budget,
+industries, trade, household spending and mortgages. Every number is from official open data for one year,
+and every figure links to its source.
+
+The first country is **Israel, 2025**:
+
+- [exploreeconomy.com/israel](https://exploreeconomy.com/israel): the interactive map of sectors and money flows
+
+### Canvas view
+
+[![Canvas view: sectors of the Israeli economy and the money flowing between them](docs/screenshots/canvas.png)](https://exploreeconomy.com/israel)
+
+Click any box or flow for details, ripple effects and sources:
+
+[![Canvas view with the Households panel open](docs/screenshots/canvas-panel.png)](https://exploreeconomy.com/israel#node:households)
+
+## Run it locally
+
+A static [Astro](https://astro.build) site. Everything on the map comes from config files;
 every number comes from one open-data dataset for a single reference year.
 
 ```sh
@@ -25,6 +43,9 @@ src/scripts/canvas.ts           client-side pan / zoom / selection
 ```
 
 Each country is one canvas at `/<slug>` (e.g. `/israel`); the home page `/` shows the default country (`DEFAULT_CANVAS` in `src/pages/index.astro`); to add a country, add a dataset and a canvas file.
+Each page has a canonical URL on `https://exploreeconomy.com` (the `site` in `astro.config.mjs`), Open Graph and
+Twitter cards (`public/og/`), schema.org `Dataset` data (`src/lib/seo.ts`), a `sitemap.xml` and `robots.txt`, and a
+visually hidden text version of the whole map (`src/components/TextVersion.astro`) for search engines and screen readers.
 The build fails on schema errors, unknown node ids, unknown icons and unknown figure keys.
 
 ### Dataset
