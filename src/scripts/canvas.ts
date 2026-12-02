@@ -482,6 +482,11 @@ export function initCanvas(root: HTMLElement) {
       chip.setAttribute('aria-label', `Go to ${title}`);
       chips.push({ el: chip, side, x: ax + dx * t, y: ay + dy * t });
     });
+    // small screens: only the nearest few, so the chips don't bury the map
+    if (f.right - f.left < 600 && chips.length > 4) {
+      chips.sort((p, q) => Math.hypot(p.x - ax, p.y - ay) - Math.hypot(q.x - ax, q.y - ay));
+      chips.length = 4;
+    }
     pointerLayer.replaceChildren(...chips.map((c) => c.el));
 
     // lay chips out along their edge without overlapping (measure first, then place)
@@ -497,6 +502,7 @@ export function initCanvas(root: HTMLElement) {
           : (sizes.get(prev)!.w + sizes.get(cur)!.w) / 2 + 8;
         if (vertical) cur.y = Math.max(cur.y, prev.y + gap); else cur.x = Math.max(cur.x, prev.x + gap);
       }
+      let end = -Infinity; // far edge of the last chip placed on this side
       for (const c of row) {
         const { w, h } = sizes.get(c)!;
         // position by the chip's own box, kept inside the area
@@ -504,6 +510,10 @@ export function initCanvas(root: HTMLElement) {
         let top = side === 'top' ? area.top : side === 'bottom' ? area.bottom - h : c.y - h / 2;
         left = clamp(left, area.left, area.right - w);
         top = clamp(top, area.top, area.bottom - h);
+        // the edge is full (small screens): drop the chip rather than pile it on the previous one
+        const start = vertical ? top : left;
+        if (start < end) { c.el.remove(); continue; }
+        end = start + (vertical ? h : w) + (vertical ? 6 : 8);
         c.el.style.left = `${left}px`;
         c.el.style.top = `${top}px`;
       }
