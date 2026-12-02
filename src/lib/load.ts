@@ -1,4 +1,4 @@
-import { canvasSchema, datasetSchema, type Canvas, type CanvasGroup, type CanvasNode, type Dataset, type Figure } from './schema';
+import { canvasSchema, datasetSchema, type Canvas, type CanvasGroup, type CanvasNode, type Dataset, type Figure, type Lens } from './schema';
 import { anchor, bounds, curve, pointAt, type BoxItem, type Point } from './geometry';
 import { fill, formatFigure, pct, ratio, refs } from './format';
 
@@ -37,6 +37,10 @@ export interface RenderEdge {
   amount?: number;
   /** NIS bn, to → from (two-way edges). */
   amountBack?: number;
+  /** Shown only while this lens is on. */
+  lens?: string;
+  /** Lenses that keep this flow lit. */
+  inLens: string[];
 }
 
 /** One money flow seen from a node: which edge, the other side, how much and its share of the node's total. */
@@ -72,6 +76,36 @@ export interface RenderNode extends Omit<CanvasNode, 'w' | 'h'> {
   outgoing: RenderEdge[];
   groupTitle?: string;
   impact: Impact;
+  /** Lenses that keep this card lit. */
+  inLens: string[];
+}
+
+type Stat = { label: string; value: string; note?: string };
+
+/** Numbers the what-if slider needs on the client (NIS bn and plain ratios). */
+export interface ScenarioPayload {
+  max: number;
+  step: number;
+  sectors: { node: string; va: number; exposure: number; wageShare: number; overlap: boolean }[];
+  incomeTaxRate: number;
+  corporateTaxRate: number;
+  importsPerVa: number;
+  targets: { wages: string; tax: string; profits: string; imports: string };
+  usdIlsRate: number;
+}
+
+export interface RenderLens {
+  id: string;
+  button: string;
+  buttonShort?: string;
+  icon?: string;
+  title: string;
+  intro: string[];
+  overlays: Record<string, { barRatio?: number; barText?: string; stats: Stat[]; body: string[] }>;
+  steps: { id: string; title: string; focus: string[]; body: string[]; stats: Stat[] }[];
+  scenario?: { title: string; label: string; body: string[]; note?: string; payload: ScenarioPayload };
+  method: string[];
+  refs: string[];
 }
 
 export interface RenderGroup extends CanvasGroup { members: string[] }
@@ -87,6 +121,7 @@ export interface RenderCanvas {
   edges: RenderEdge[];
   bounds: { x: number; y: number; w: number; h: number };
   sources: SourceRow[];
+  lenses: RenderLens[];
 }
 
 function resolve(canvas: Canvas, file: string): RenderCanvas {
@@ -138,6 +173,8 @@ function resolve(canvas: Canvas, file: string): RenderCanvas {
       showFor: e.showFor,
       amount: amountOf(e.value, where),
       amountBack: amountOf(e.valueBack, where),
+      lens: e.lens,
+      inLens: [],
     };
   });
 
@@ -148,7 +185,8 @@ function resolve(canvas: Canvas, file: string): RenderCanvas {
     ...(e.amount !== undefined ? [{ edge: e, from: e.from, to: e.to, amount: e.amount }] : []),
     ...(e.amountBack !== undefined ? [{ edge: e, from: e.to, to: e.from, amount: e.amountBack }] : []),
   ]);
-  const base = directed.filter((d) => !d.edge.reveal);
+  // lens-only flows tell a separate story: they never change the shares of the base map
+  const base = directed.filter((d) => !d.edge.reveal && !d.edge.lens);
   const sum = (xs: Directed[]) => xs.reduce((a, d) => a + d.amount, 0);
   const totalIn = (id: string) => sum(base.filter((d) => d.to === id));
   const totalOut = (id: string) => sum(base.filter((d) => d.from === id));
@@ -156,8 +194,9 @@ function resolve(canvas: Canvas, file: string): RenderCanvas {
   /** `own` = the node's own total (e.g. a budget item's size), used as denominator so shares match the card. */
   function impactOf(id: string, own?: number): Impact {
     // A node whose own flows are all "reveal" edges (e.g. a budget item) is measured against those.
-    const mine = directed.filter((d) => d.from === id || d.to === id);
-    const useReveal = mine.length > 0 && mine.every((d) => d.edge.reveal);
+    const isLensNode = !!nodeById.get(id)?.lens;
+    const mine = directed.filter((d) => (d.from === id || d.to === id) && (isLensNode || !d.edge.lens));
+    const useReveal = mine.length > 0 && mine.every((d) => d.edge.reveal || d.edge.lens);
     const pool = useReveal ? mine : mine.filter((d) => !d.edge.reveal);
     const outs = pool.filter((d) => d.from === id), ins = pool.filter((d) => d.to === id);
     const tOut = Math.max(sum(outs), own ?? 0), tIn = sum(ins);
@@ -204,10 +243,16 @@ function resolve(canvas: Canvas, file: string): RenderCanvas {
       outgoing: edges.filter((e) => e.kind === 'flow' && !e.reveal && (e.from === n.id || (e.both && e.to === n.id))),
       groupTitle: n.group ? groupById.get(n.group)!.title : undefined,
       impact: impactOf(n.id, amountOf(n.flowsOf, where)),
+      inLens: [],
     };
   });
 
-  const used = new Set([...nodes.flatMap((n) => n.refs), ...edges.flatMap((e) => e.refs)]);
+  /* ---------- lenses ---------- */
+  const lenses = canvas.lenses.map((l) => resolveLens(l, file, ds, nodes, edges, groupById));
+  for (const n of [...canvas.nodes]) if (n.lens && !lenses.some((l) => l.id === n.lens)) throw new Error(`[canvas] ${file} node ${n.id}: unknown lens "${n.lens}"`);
+  for (const e of edges) if (e.lens && !lenses.some((l) => l.id === e.lens)) throw new Error(`[canvas] ${file} edge ${e.id}: unknown lens "${e.lens}"`);
+
+  const used = new Set([...nodes.flatMap((n) => n.refs), ...edges.flatMap((e) => e.refs), ...lenses.flatMap((l) => l.refs)]);
   const sources: SourceRow[] = Object.entries(ds.figures)
     .filter(([k]) => used.has(k))
     .map(([key, f]) => ({
@@ -232,6 +277,102 @@ function resolve(canvas: Canvas, file: string): RenderCanvas {
     edges,
     bounds: { x: b.x - pad, y: b.y - pad, w: b.w + pad * 2, h: b.h + pad * 2 },
     sources,
+    lenses,
+  };
+}
+
+/** Fill a lens's texts, mark the cards and flows it lights up, and precompute the slider's numbers. */
+function resolveLens(l: Lens, file: string, ds: Dataset, nodes: RenderNode[], edges: RenderEdge[],
+  groupById: Map<string, CanvasGroup>): RenderLens {
+  const where = `${file} lens ${l.id}`;
+  const nodeIds = new Set(nodes.map((n) => n.id));
+  const edgeIds = new Set(edges.map((e) => e.id));
+  const refsOut: string[] = [];
+  const f = (t: string) => { refsOut.push(...refs(t)); return fill(t, ds, where); };
+  const stats = (xs: { label: string; value: string; note?: string }[]) =>
+    xs.map((s) => ({ label: s.label, value: f(s.value), note: s.note ? f(s.note) : undefined }));
+  const figure = (k: string) => {
+    const fig = ds.figures[k];
+    if (!fig) throw new Error(`[canvas] Unknown figure "${k}" in ${where}`);
+    refsOut.push(k);
+    return fig;
+  };
+  const bn = (k: string) => {
+    const fig = figure(k);
+    if (fig.unit === 'ILS_bn') return fig.value;
+    if (fig.unit === 'USD_bn') return fig.value * ds.usdIlsRate;
+    throw new Error(`[canvas] ${where}: "${k}" must be money, got ${fig.unit}`);
+  };
+  const percent = (k: string) => {
+    const fig = figure(k);
+    if (fig.unit !== 'percent') throw new Error(`[canvas] ${where}: "${k}" must be a percent, got ${fig.unit}`);
+    return fig.value / 100;
+  };
+  const rate = ([a, b]: [string, string]) => bn(a) / bn(b);
+  const checkNode = (id: string, what: string) => {
+    if (!nodeIds.has(id) && !groupById.has(id)) throw new Error(`[canvas] ${where}: unknown node or group "${id}" in ${what}`);
+  };
+
+  // lit cards and flows: listed ids, all members of listed groups, and the lens's own cards and flows
+  for (const id of l.highlight.nodes) checkNode(id, 'highlight');
+  const lit = new Set(l.highlight.nodes.flatMap((id) => groupById.has(id) ? nodes.filter((n) => n.group === id).map((n) => n.id) : [id]));
+  for (const n of nodes) if (lit.has(n.id) || n.lens === l.id) n.inLens.push(l.id);
+  for (const id of l.highlight.edges) if (!edgeIds.has(id)) throw new Error(`[canvas] ${where}: unknown edge "${id}" in highlight`);
+  for (const e of edges) if (l.highlight.edges.includes(e.id) || e.lens === l.id) e.inLens.push(l.id);
+
+  const overlays = Object.fromEntries(Object.entries(l.overlays).map(([id, o]) => {
+    checkNode(id, 'overlays');
+    return [id, {
+      barRatio: o.bar ? percent(o.bar) : undefined,
+      barText: o.barText ? f(o.barText) : undefined,
+      stats: stats(o.stats),
+      body: o.body.map(f),
+    }];
+  }));
+
+  const steps = l.steps.map((s) => {
+    s.focus.forEach((id) => checkNode(id, `step ${s.id}`));
+    return { id: s.id, title: s.title, focus: s.focus, body: s.body.map(f), stats: stats(s.stats) };
+  });
+
+  let scenario: RenderLens['scenario'];
+  if (l.scenario) {
+    const sc = l.scenario;
+    for (const t of Object.values(sc.targets)) checkNode(t, 'scenario targets');
+    scenario = {
+      title: sc.title,
+      label: sc.label,
+      body: sc.body.map(f),
+      note: sc.note ? f(sc.note) : undefined,
+      payload: {
+        max: sc.max,
+        step: sc.step,
+        sectors: sc.sectors.map((s) => {
+          checkNode(s.node, 'scenario sectors');
+          const va = bn(s.va);
+          return { node: s.node, va, exposure: percent(s.exposure), wageShare: Math.min(1, bn(s.wagebill) / va), overlap: s.overlap };
+        }),
+        incomeTaxRate: rate(sc.incomeTaxRate),
+        corporateTaxRate: rate(sc.corporateTaxRate),
+        importsPerVa: percent(sc.importContent) / percent(sc.domesticValueAdded),
+        targets: sc.targets,
+        usdIlsRate: ds.usdIlsRate,
+      },
+    };
+  }
+
+  return {
+    id: l.id,
+    button: l.button,
+    buttonShort: l.buttonShort,
+    icon: l.icon,
+    title: l.title,
+    intro: l.intro.map(f),
+    overlays,
+    steps,
+    scenario,
+    method: l.method.map(f),
+    refs: refsOut,
   };
 }
 

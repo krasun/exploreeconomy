@@ -3,6 +3,10 @@ import type { SourceRow } from '../lib/load';
 import T from './T.astro';
 interface Props { rows: SourceRow[]; heading?: string; open?: boolean }
 const { rows, heading = 'Sources', open = false } = Astro.props;
+/** Official figures carry no badge; everything else says how far to trust it. */
+const TIER = { industry: 'Industry data', estimate: 'Estimate' } as const;
+const tierOf = (r: SourceRow): keyof typeof TIER | undefined =>
+  r.tier === 'industry' ? 'industry' : r.tier === 'estimate' ? 'estimate' : undefined;
 ---
 {rows.length > 0 && (
   <details class="sources" open={open}>
@@ -11,7 +15,7 @@ const { rows, heading = 'Sources', open = false } = Astro.props;
       {rows.map((r) => (
         <li>
           <div class="src-top">
-            <span class="src-name">{r.name}</span>
+            <span class="src-name">{r.name}{tierOf(r) && <span class={`tier tier-${tierOf(r)}`}>{TIER[tierOf(r)!]}</span>}</span>
             <span class="src-val"><T t={r.formatted} /></span>
           </div>
           {r.basis && <div class="src-basis">{r.basis}{r.derived && ' · derived'}</div>}

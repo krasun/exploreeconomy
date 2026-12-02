@@ -1574,6 +1574,79 @@
       "share": "housing_credit_construction_real_estate/business_bank_credit",
       "w": 300,
       "h": 196
+    },
+    {
+      "id": "ai-funding",
+      "lens": "ai",
+      "variant": "item",
+      "tone": "blue",
+      "icon": "rocket",
+      "title": "AI funding and exits",
+      "eyebrow": "AI impact · money in",
+      "x": 2082,
+      "y": -330,
+      "value": "{ai_capital_raised_2025}",
+      "share": "ai_core_capital_2025/ai_capital_raised_2025",
+      "summary": "Raised by Israeli tech in 2025; {ai_core_share_of_capital} went to core AI",
+      "body": [
+        "Core AI companies (models, AI infrastructure, chips and compute) raised about {ai_core_capital_2025}. Counting every company that builds on AI, it was {ai_capital_broad_2025}, {ai_capital_broad_share} of all the money raised.",
+        "Exits announced in 2025 were worth {ai_exits_2025}, including Google's {wiz_deal_value} purchase of Wiz. Without Wiz, CyberArk and Armis they were {ai_exits_excl_mega_2025}. The three large deals closed in 2026, so their money and tax land in 2026.",
+        "The tax on the Wiz sale was {wiz_tax_paid}, paid in March 2026, and the Tax Authority is seeking more. In 2025, tax withheld on securities gains roughly doubled, to {tax_withheld_securities_2025}."
+      ],
+      "stats": [
+        {
+          "label": "Capital raised, all tech",
+          "value": "{ai_capital_raised_2025}"
+        },
+        {
+          "label": "Of it, core AI",
+          "value": "{ai_core_capital_2025}"
+        },
+        {
+          "label": "Exits announced",
+          "value": "{ai_exits_2025}"
+        },
+        {
+          "label": "AI companies",
+          "value": "{ai_companies_count}+"
+        }
+      ]
+    },
+    {
+      "id": "ai-abroad",
+      "lens": "ai",
+      "variant": "item",
+      "tone": "violet",
+      "icon": "globe",
+      "title": "Chips, cloud and profits abroad",
+      "eyebrow": "AI impact · money out",
+      "x": 2406,
+      "y": -330,
+      "value": "{hightech_goods_imports_usd}",
+      "summary": "High-tech goods imported in 2025; foreign owners' income from Israel rose {nonresident_income_increase_usd}",
+      "body": [
+        "AI runs on imported chips, servers and cloud capacity. Israel imported {hightech_goods_imports_usd} of high-tech goods in 2025. There is no official split for AI hardware or cloud services.",
+        "Many of the largest R&D employers are foreign-owned: {multinationals_in_israel} multinationals have opened in Israel since 2000, and {foreign_funded_rnd_share} of business R&D is paid for from abroad. Nvidia alone employs about {nvidia_israel_employees} people here.",
+        "Their profits belong to foreign owners. In 2025 non-residents' income from Israel rose by {nonresident_income_increase_usd} and the net income account was {net_income_account_gdp} of GDP, the main reason the current-account surplus shrank."
+      ],
+      "stats": [
+        {
+          "label": "High-tech goods imports",
+          "value": "{hightech_goods_imports_usd}"
+        },
+        {
+          "label": "Rise in income paid abroad",
+          "value": "{nonresident_income_increase_usd}"
+        },
+        {
+          "label": "Business R&D funded from abroad",
+          "value": "{foreign_funded_rnd_share}"
+        },
+        {
+          "label": "Data centres' share of electricity",
+          "value": "{data_centers_electricity_share}"
+        }
+      ]
     }
   ],
   "edges": [
@@ -2657,6 +2730,48 @@
       ],
       "note": "Bank credit by industry is shown when you select an industry.",
       "labelAt": 0.82
+    },
+    {
+      "id": "ai-capital",
+      "lens": "ai",
+      "from": "ai-funding:bottom@0.8",
+      "to": "i-hightech:top@0.75",
+      "label": "core AI funding {ai_core_capital_2025}",
+      "value": "ai_core_capital_2025",
+      "tone": "blue",
+      "note": "Capital raised by core AI companies in 2025: {ai_capital_raised_2025} raised by all Israeli tech × {ai_core_share_of_capital} to core AI. An estimate from Israel Innovation Authority figures.",
+      "labelAt": 0.3,
+      "labelOffset": [
+        -120,
+        0
+      ]
+    },
+    {
+      "id": "ai-exit-tax",
+      "lens": "ai",
+      "from": "ai-funding:left@0.55",
+      "to": "government:right@0.12",
+      "label": [
+        "Wiz exit tax {wiz_tax_paid}",
+        "paid March 2026"
+      ],
+      "tone": "blue",
+      "labelAt": 0.45,
+      "note": "Tax on the founders' and employees' gains from Google's {wiz_deal_value} purchase of Wiz, paid in March 2026 (press reports of Tax Authority figures). The deal was announced in 2025 and closed in 2026, so this is 2026 revenue."
+    },
+    {
+      "id": "ai-leak",
+      "lens": "ai",
+      "from": "i-hightech:top@0.95",
+      "to": "ai-abroad:bottom@0.15",
+      "label": "chips, cloud, profits abroad",
+      "tone": "violet",
+      "note": "Imported hardware and cloud services, and profits of foreign-owned companies, leave the Israeli economy. High-tech goods imports were {hightech_goods_imports_usd} in 2025; foreign owners' income from Israel rose by {nonresident_income_increase_usd}.",
+      "labelAt": 0.7,
+      "labelOffset": [
+        120,
+        0
+      ]
     }
   ],
   "groups": [
@@ -2785,5 +2900,521 @@
       "2025 was a war year: defence spending, reserve-duty pay and the deficit were far above normal.",
       "National-accounts totals come from CBS's mid-2026 revision; the Bank of Israel's fiscal tables use slightly earlier data, so some ratios to GDP differ by up to 0.3 points."
     ]
-  }
+  },
+  "lenses": [
+    {
+      "id": "ai",
+      "button": "AI impact",
+      "buttonShort": "AI",
+      "icon": "trending-up-down",
+      "title": "AI in Israel's economy",
+      "intro": [
+        "Where AI money comes in, where it spreads, where it leaks abroad, and whose jobs it reaches.",
+        "The cards and flows that carry the story stay lit, and the two cards marked AI exist only here. Industry cards show the share of their jobs exposed to AI."
+      ],
+      "highlight": {
+        "nodes": [
+          "rest-of-world",
+          "businesses",
+          "households",
+          "government",
+          "banks",
+          "industries",
+          "x-hightech-services",
+          "x-electronics"
+        ],
+        "edges": [
+          "fdi",
+          "trade",
+          "wages",
+          "household-taxes",
+          "business-taxes",
+          "industries-detail",
+          "exports-detail",
+          "trade-link-i-hightech-x-hightech-services",
+          "trade-link-i-manufacturing-x-electronics",
+          "wb-i-hightech"
+        ]
+      },
+      "overlays": {
+        "i-manufacturing": {
+          "bar": "ai_exposure_manufacturing",
+          "barText": "{ai_exposed_persons_manufacturing} jobs exposed · {ai_exposure_manufacturing}",
+          "stats": [
+            {
+              "label": "Jobs highly exposed",
+              "value": "{ai_exposed_persons_manufacturing}"
+            },
+            {
+              "label": "Exposed, at risk of replacement",
+              "value": "{ai_replace_manufacturing}",
+              "note": "of all jobs here"
+            },
+            {
+              "label": "Wages in exposed jobs",
+              "value": "{ai_exposed_wagebill_manufacturing}"
+            },
+            {
+              "label": "Firms using AI, 2025",
+              "value": "{ai_firms_using_manufacturing}"
+            }
+          ]
+        },
+        "i-construction": {
+          "bar": "ai_exposure_construction",
+          "barText": "{ai_exposed_persons_construction} jobs exposed · {ai_exposure_construction}",
+          "stats": [
+            {
+              "label": "Jobs highly exposed",
+              "value": "{ai_exposed_persons_construction}"
+            },
+            {
+              "label": "Exposed, at risk of replacement",
+              "value": "{ai_replace_construction}",
+              "note": "of all jobs here"
+            },
+            {
+              "label": "Wages in exposed jobs",
+              "value": "{ai_exposed_wagebill_construction}"
+            },
+            {
+              "label": "Firms using AI, 2025",
+              "value": "{ai_firms_using_construction}"
+            }
+          ]
+        },
+        "i-trade": {
+          "bar": "ai_exposure_trade",
+          "barText": "{ai_exposed_persons_trade} jobs exposed · {ai_exposure_trade}",
+          "stats": [
+            {
+              "label": "Jobs highly exposed",
+              "value": "{ai_exposed_persons_trade}"
+            },
+            {
+              "label": "Exposed, at risk of replacement",
+              "value": "{ai_replace_trade}",
+              "note": "of all jobs here"
+            },
+            {
+              "label": "Wages in exposed jobs",
+              "value": "{ai_exposed_wagebill_trade}"
+            },
+            {
+              "label": "Firms using AI, 2025",
+              "value": "{ai_firms_using_wholesale_retail}"
+            }
+          ]
+        },
+        "i-infocomm": {
+          "bar": "ai_exposure_info_comm",
+          "barText": "{ai_exposed_persons_info_comm} jobs exposed · {ai_exposure_info_comm}",
+          "stats": [
+            {
+              "label": "Jobs highly exposed",
+              "value": "{ai_exposed_persons_info_comm}"
+            },
+            {
+              "label": "Exposed, at risk of replacement",
+              "value": "{ai_replace_info_comm}",
+              "note": "of all jobs here"
+            },
+            {
+              "label": "Wages in exposed jobs",
+              "value": "{ai_exposed_wagebill_info_comm}"
+            },
+            {
+              "label": "Firms using AI, 2025",
+              "value": "{ai_firms_using_information_communication}"
+            }
+          ]
+        },
+        "i-finance": {
+          "bar": "ai_exposure_finance",
+          "barText": "{ai_exposed_persons_finance} jobs exposed · {ai_exposure_finance}",
+          "stats": [
+            {
+              "label": "Jobs highly exposed",
+              "value": "{ai_exposed_persons_finance}"
+            },
+            {
+              "label": "Exposed, at risk of replacement",
+              "value": "{ai_replace_finance}",
+              "note": "of all jobs here"
+            },
+            {
+              "label": "Wages in exposed jobs",
+              "value": "{ai_exposed_wagebill_finance}"
+            },
+            {
+              "label": "Firms using AI, 2025",
+              "value": "{ai_firms_using_financial_services}"
+            }
+          ]
+        },
+        "i-realestate": {
+          "bar": "ai_exposure_real_estate",
+          "barText": "{ai_exposed_persons_real_estate} jobs exposed · {ai_exposure_real_estate}",
+          "stats": [
+            {
+              "label": "Jobs highly exposed",
+              "value": "{ai_exposed_persons_real_estate}"
+            },
+            {
+              "label": "Exposed, at risk of replacement",
+              "value": "{ai_replace_real_estate}",
+              "note": "of all jobs here"
+            },
+            {
+              "label": "Wages in exposed jobs",
+              "value": "{ai_exposed_wagebill_real_estate}"
+            }
+          ],
+          "body": [
+            "Left out of the what-if totals: most of this industry's value added is the rent homeowners would pay themselves, which AI does not change."
+          ]
+        },
+        "i-public": {
+          "bar": "ai_exposure_public_services",
+          "barText": "{ai_exposed_persons_public_services} jobs exposed · {ai_exposure_public_services}",
+          "stats": [
+            {
+              "label": "Jobs highly exposed",
+              "value": "{ai_exposed_persons_public_services}"
+            },
+            {
+              "label": "Exposed, at risk of replacement",
+              "value": "{ai_replace_public_services}",
+              "note": "of all jobs here"
+            },
+            {
+              "label": "Wages in exposed jobs",
+              "value": "{ai_exposed_wagebill_public_services}"
+            }
+          ],
+          "body": [
+            "Left out of the what-if totals: public services are measured by what they cost, so time AI saves here does not show up as GDP."
+          ]
+        },
+        "i-agriculture": {
+          "bar": "ai_exposure_agriculture",
+          "barText": "{ai_exposed_persons_agriculture} jobs exposed · {ai_exposure_agriculture}",
+          "stats": [
+            {
+              "label": "Jobs highly exposed",
+              "value": "{ai_exposed_persons_agriculture}"
+            },
+            {
+              "label": "Exposed, at risk of replacement",
+              "value": "{ai_replace_agriculture}",
+              "note": "of all jobs here"
+            },
+            {
+              "label": "Wages in exposed jobs",
+              "value": "{ai_exposed_wagebill_agriculture}"
+            }
+          ]
+        },
+        "i-other": {
+          "bar": "ai_exposure_other",
+          "barText": "{ai_exposed_persons_other} jobs exposed · {ai_exposure_other}",
+          "stats": [
+            {
+              "label": "Jobs highly exposed",
+              "value": "{ai_exposed_persons_other}"
+            },
+            {
+              "label": "Exposed, at risk of replacement",
+              "value": "{ai_replace_other}",
+              "note": "of all jobs here"
+            },
+            {
+              "label": "Wages in exposed jobs",
+              "value": "{ai_exposed_wagebill_other}"
+            }
+          ]
+        },
+        "i-hightech": {
+          "bar": "ai_exposure_hightech",
+          "barText": "{ai_exposed_persons_hightech} jobs exposed · {ai_exposure_hightech}",
+          "stats": [
+            {
+              "label": "Jobs highly exposed",
+              "value": "{ai_exposed_persons_hightech}"
+            },
+            {
+              "label": "Exposed, at risk of replacement",
+              "value": "{ai_replace_hightech}",
+              "note": "of all jobs here"
+            },
+            {
+              "label": "Wages in exposed jobs",
+              "value": "{ai_exposed_wagebill_hightech}"
+            },
+            {
+              "label": "Firms using AI, 2025",
+              "value": "{ai_firms_using_hightech_services}"
+            }
+          ],
+          "body": [
+            "High-tech overlaps the other industries, so the what-if shows it here but does not add it to the totals."
+          ]
+        },
+        "households": {
+          "bar": "ai_exposed_share_total",
+          "barText": "{ai_exposed_persons_total} workers in AI-exposed jobs · {ai_exposed_share_total}",
+          "body": [
+            "Most exposed workers are more likely to be helped by AI than replaced: {ai_helped_share_total} of all employees, against {ai_replace_share_total} who are exposed with a real risk of replacement. Women are more exposed than men: {ai_exposed_share_women} against {ai_exposed_share_men}."
+          ],
+          "stats": [
+            {
+              "label": "Workers in exposed jobs",
+              "value": "{ai_exposed_persons_total}"
+            },
+            {
+              "label": "At risk of replacement",
+              "value": "{ai_replace_persons_total}"
+            },
+            {
+              "label": "Wages in exposed jobs",
+              "value": "{ai_exposed_wagebill_total}"
+            },
+            {
+              "label": "Could be replaced (BoI)",
+              "value": "{boi_ai_replaceable_share}"
+            }
+          ]
+        },
+        "government": {
+          "barText": "{ai_income_tax_exposed} income tax from AI-exposed jobs",
+          "body": [
+            "The state spent {ai_national_program_budget} on its national AI programme in 2021–2026, and {ai_supercomputer_gov} on a national AI supercomputer. A committee proposed {ai_nagel_proposal} over five years; it has not been approved."
+          ],
+          "stats": [
+            {
+              "label": "Income tax from exposed jobs",
+              "value": "{ai_income_tax_exposed}",
+              "note": "at the average rate"
+            },
+            {
+              "label": "Tax on the Wiz sale",
+              "value": "{wiz_tax_paid}",
+              "note": "paid March 2026"
+            }
+          ]
+        }
+      },
+      "steps": [
+        {
+          "id": "in",
+          "title": "Money in: investors bet on AI",
+          "focus": [
+            "ai-funding",
+            "i-hightech"
+          ],
+          "body": [
+            "Israeli tech raised {ai_capital_raised_2025} in 2025, and {ai_core_share_of_capital} of it went to companies building AI itself. Exits announced that year were worth {ai_exits_2025}, led by Google's {wiz_deal_value} purchase of Wiz."
+          ],
+          "stats": [
+            {
+              "label": "Raised, all tech",
+              "value": "{ai_capital_raised_2025}"
+            },
+            {
+              "label": "Of it, core AI",
+              "value": "{ai_core_capital_2025}"
+            },
+            {
+              "label": "Exits announced",
+              "value": "{ai_exits_2025}"
+            },
+            {
+              "label": "FDI into Israel",
+              "value": "{fdi_into_israel_usd}",
+              "note": "all industries"
+            }
+          ]
+        },
+        {
+          "id": "spread",
+          "title": "Spreads: wages, exports, taxes",
+          "focus": [
+            "i-hightech",
+            "households",
+            "government",
+            "x-hightech-services"
+          ],
+          "body": [
+            "High-tech, where the AI money lands, pays {wagebill_hightech} a year in wages to {empjobs_hightech} employee jobs, at {wage_hightech} on average against {wage_total} across all jobs. It earns {exports_hightech_share_pct} of Israel's exports.",
+            "The wages come back as income tax and the exits as capital gains tax: the tax on the Wiz sale alone was {wiz_tax_paid}, paid in March 2026.",
+            "{ai_firms_using_2025} of Israeli firms used AI in 2025, {ai_firms_using_hightech_services} in high-tech services. By 2026 it was {ai_firms_using_2026}."
+          ],
+          "stats": [
+            {
+              "label": "High-tech wages",
+              "value": "{wagebill_hightech}"
+            },
+            {
+              "label": "High-tech exports",
+              "value": "{exports_hightech_usd}"
+            },
+            {
+              "label": "Firms using AI, 2025",
+              "value": "{ai_firms_using_2025}"
+            },
+            {
+              "label": "Tax on the Wiz sale",
+              "value": "{wiz_tax_paid}",
+              "note": "paid 2026"
+            }
+          ]
+        },
+        {
+          "id": "leak",
+          "title": "Leaks: chips, cloud and foreign owners",
+          "focus": [
+            "ai-abroad",
+            "i-hightech"
+          ],
+          "body": [
+            "Not all of it stays. The chips and servers are imported, and foreign-owned companies send profits home: in 2025 non-residents' income from Israel rose by {nonresident_income_increase_usd}. {foreign_funded_rnd_share} of business R&D is paid for from abroad."
+          ],
+          "stats": [
+            {
+              "label": "High-tech goods imports",
+              "value": "{hightech_goods_imports_usd}"
+            },
+            {
+              "label": "Rise in income paid abroad",
+              "value": "{nonresident_income_increase_usd}"
+            },
+            {
+              "label": "R&D funded from abroad",
+              "value": "{foreign_funded_rnd_share}",
+              "note": "2023"
+            },
+            {
+              "label": "Multinationals since 2000",
+              "value": "{multinationals_in_israel}"
+            }
+          ]
+        },
+        {
+          "id": "jobs",
+          "title": "Jobs: who is exposed",
+          "focus": [
+            "industries"
+          ],
+          "body": [
+            "{ai_exposed_share_total} of employees work in jobs highly exposed to AI, about {ai_exposed_persons_total} people earning {ai_exposed_wagebill_total} a year. For most of them AI is more likely to help than to replace; {ai_replace_share_total} of all employees, about {ai_replace_persons_total}, are exposed with a real risk of replacement.",
+            "Exposure is highest in finance ({ai_exposure_finance}) and information and communication ({ai_exposure_info_comm}), lowest in construction ({ai_exposure_construction}) and agriculture ({ai_exposure_agriculture}).",
+            "There is no sign yet of AI job cuts: {ai_hightech_no_job_cuts} of high-tech firms report none."
+          ],
+          "stats": [
+            {
+              "label": "Workers in exposed jobs",
+              "value": "{ai_exposed_persons_total}"
+            },
+            {
+              "label": "Their wages",
+              "value": "{ai_exposed_wagebill_total}"
+            },
+            {
+              "label": "At risk of replacement",
+              "value": "{ai_replace_persons_total}"
+            },
+            {
+              "label": "Income tax they pay",
+              "value": "{ai_income_tax_exposed}",
+              "note": "at the average rate"
+            }
+          ]
+        }
+      ],
+      "scenario": {
+        "title": "What if AI pays off",
+        "label": "Output gain in AI-exposed jobs",
+        "max": 5,
+        "step": 0.25,
+        "body": [
+          "Suppose AI lets people in exposed jobs produce more in the same hours. For comparison, the Bank of Israel cites estimates of {ai_productivity_low} to {ai_productivity_high} of extra productivity growth for advanced economies."
+        ],
+        "sectors": [
+          {
+            "node": "i-manufacturing",
+            "va": "va_manufacturing",
+            "exposure": "ai_exposure_manufacturing",
+            "wagebill": "wagebill_manufacturing"
+          },
+          {
+            "node": "i-construction",
+            "va": "va_construction",
+            "exposure": "ai_exposure_construction",
+            "wagebill": "wagebill_construction"
+          },
+          {
+            "node": "i-trade",
+            "va": "va_trade",
+            "exposure": "ai_exposure_trade",
+            "wagebill": "wagebill_trade"
+          },
+          {
+            "node": "i-infocomm",
+            "va": "va_info_comm",
+            "exposure": "ai_exposure_info_comm",
+            "wagebill": "wagebill_info_comm"
+          },
+          {
+            "node": "i-finance",
+            "va": "va_finance",
+            "exposure": "ai_exposure_finance",
+            "wagebill": "wagebill_finance"
+          },
+          {
+            "node": "i-agriculture",
+            "va": "va_agriculture",
+            "exposure": "ai_exposure_agriculture",
+            "wagebill": "wagebill_agriculture"
+          },
+          {
+            "node": "i-other",
+            "va": "va_other",
+            "exposure": "ai_exposure_other",
+            "wagebill": "wagebill_other"
+          },
+          {
+            "node": "i-hightech",
+            "va": "va_hightech",
+            "exposure": "ai_exposure_hightech",
+            "wagebill": "wagebill_hightech",
+            "overlap": true
+          }
+        ],
+        "incomeTaxRate": [
+          "income_tax_on_wages",
+          "compensation_of_employees_total"
+        ],
+        "corporateTaxRate": [
+          "corporate_tax",
+          "gross_operating_surplus_and_mixed_income"
+        ],
+        "importContent": "io_import_content_industry_ict",
+        "domesticValueAdded": "io_domestic_va_share_industry_ict",
+        "targets": {
+          "wages": "households",
+          "tax": "government",
+          "profits": "businesses",
+          "imports": "ai-abroad"
+        },
+        "note": "A scenario, not a forecast: one year, first round only. It leaves out job losses, prices and who captures the gain. Real estate and public services are left out of the totals (see their cards)."
+      },
+      "method": [
+        "Exposure: the IMF's 2026 study of Israel's labour market (Felten et al. exposure, CBS Labour Force Survey 2023). Its industry chart has no labels, so the shares are read from the chart; 'other industries' is the residual that makes the total match the IMF's {ai_exposed_share_total}. High-tech uses the Bank of Israel's figure for high-tech services.",
+        "Exposed workers and wages: 2025 employment and wage bills by industry × the exposure share. They assume exposed jobs earn the industry average.",
+        "Funding and exits: Israel Innovation Authority, The State of High-Tech 2026. The Wiz tax and high-tech goods imports come from press reports of official figures and are marked as industry data.",
+        "What-if: extra value added = gain × exposed share × the industry's 2025 value added. The wage part follows each industry's wage bill ÷ value added; the rest is profit. Taxes use 2025 average rates (income tax on wages ÷ compensation of employees; corporate tax ÷ operating surplus). Extra imports use the import content of the information and communication industry (CBS input-output table, 2014).",
+        "Figures marked Estimate are derived here; Industry data comes from non-official sources. Everything else is official."
+      ]
+    }
+  ]
 }

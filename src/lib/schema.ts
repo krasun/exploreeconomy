@@ -13,6 +13,8 @@ export const figureSchema = z.object({
   url: z.string(),
   note: z.string().optional(),
   derived: z.boolean().optional(),
+  /** How far to trust it: official statistics (default), industry data (IVC, company filings, press) or our own estimate. */
+  tier: z.enum(['official', 'industry', 'estimate']).optional(),
 });
 
 export const datasetSchema = z.object({
@@ -22,6 +24,71 @@ export const datasetSchema = z.object({
   usdIlsRateSource: z.string().optional(),
   figures: z.record(z.string(), figureSchema),
   caveats: z.array(z.string()).default([]),
+});
+
+/* ---------- Lenses: a second story told over the same map (e.g. AI), switched on from the header ---------- */
+
+const statSchema = z.object({ label: z.string(), value: z.string(), note: z.string().optional() });
+
+export const lensSchema = z.object({
+  id: z.string().regex(/^[a-z0-9-]+$/),
+  /** Header button text, e.g. "AI view". */
+  button: z.string(),
+  /** Shorter button text for narrow phones, e.g. "AI". */
+  buttonShort: z.string().optional(),
+  icon: z.string().optional(),
+  /** Panel heading. */
+  title: z.string(),
+  intro: z.array(z.string()).default([]),
+  /** Nodes and edges that carry the story; everything else fades while the lens is on. Group ids light up all their members. */
+  highlight: z.object({ nodes: z.array(z.string()).default([]), edges: z.array(z.string()).default([]) }),
+  /** Extra lines on cards and in their panels while the lens is on. */
+  overlays: z.record(z.string(), z.object({
+    /** A percent figure drawn as a bar on the card, e.g. the share of jobs exposed to AI. */
+    bar: z.string().optional(),
+    /** Text next to the bar, e.g. "{x} jobs exposed". */
+    barText: z.string().optional(),
+    stats: z.array(statSchema).default([]),
+    body: z.array(z.string()).default([]),
+  })).default({}),
+  /** The panel's sections, in story order. `focus` = node/group ids the "Show on map" button frames. */
+  steps: z.array(z.object({
+    id: z.string(),
+    title: z.string(),
+    focus: z.array(z.string()).default([]),
+    body: z.array(z.string()).default([]),
+    stats: z.array(statSchema).default([]),
+  })).default([]),
+  /**
+   * What-if slider: a productivity gain g% on the exposed share of each sector's value added.
+   * ΔVA = g × exposure × VA; the wage part follows the sector's wage share, taxes follow average 2025 rates.
+   */
+  scenario: z.object({
+    title: z.string(),
+    label: z.string(),
+    max: z.number().positive(),
+    step: z.number().positive(),
+    body: z.array(z.string()).default([]),
+    sectors: z.array(z.object({
+      node: z.string(),
+      va: z.string(),
+      exposure: z.string(),
+      wagebill: z.string(),
+      /** Shown on the card but left out of the totals (e.g. high-tech, which overlaps other industries). */
+      overlap: z.boolean().default(false),
+    })),
+    /** Average 2025 rates as [numerator, denominator] figure keys. */
+    incomeTaxRate: z.tuple([z.string(), z.string()]),
+    corporateTaxRate: z.tuple([z.string(), z.string()]),
+    /** Imports needed per shekel of extra value added = importContent / domesticValueAdded. */
+    importContent: z.string(),
+    domesticValueAdded: z.string(),
+    /** Which cards show the totals. */
+    targets: z.object({ wages: z.string(), tax: z.string(), profits: z.string(), imports: z.string() }),
+    note: z.string().optional(),
+  }).optional(),
+  /** "How this is worked out", shown at the end of the panel and in About. */
+  method: z.array(z.string()).default([]),
 });
 
 /* ---------- Canvases: layout + text, numbers referenced from a dataset ---------- */
@@ -77,6 +144,8 @@ export const nodeSchema = z.object({
   effects: z.array(z.object({ label: z.string(), value: z.string(), note: z.string().optional() })).default([]),
   /** Footnote under the effects list, e.g. which input-output table the ratios come from. */
   effectsNote: z.string().optional(),
+  /** Shown only while this lens (e.g. "ai") is on. */
+  lens: z.string().optional(),
 });
 
 export const edgeSchema = z.object({
@@ -105,6 +174,8 @@ export const edgeSchema = z.object({
   /** Where along the curve the label sits (0..1). */
   labelAt: z.number().min(0).max(1).default(0.5),
   labelOffset: z.tuple([z.number(), z.number()]).default([0, 0]),
+  /** Shown only while this lens (e.g. "ai") is on. */
+  lens: z.string().optional(),
 });
 
 /** A labelled frame drawn behind a cluster of nodes. Also a valid edge endpoint and a "jump to" target. */
@@ -136,6 +207,7 @@ export const canvasSchema = z.object({
     caveats: z.array(z.string()).default([]),
   }).optional(),
   edges: z.array(edgeSchema).default([]),
+  lenses: z.array(lensSchema).default([]),
 });
 
 export type Figure = z.infer<typeof figureSchema>;
@@ -146,3 +218,4 @@ export type CanvasNode = z.infer<typeof nodeSchema>;
 export type CanvasEdge = z.infer<typeof edgeSchema>;
 export type CanvasGroup = z.infer<typeof groupSchema>;
 export type Canvas = z.infer<typeof canvasSchema>;
+export type Lens = z.infer<typeof lensSchema>;

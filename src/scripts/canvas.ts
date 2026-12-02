@@ -1,6 +1,7 @@
 /** Infinite-canvas behaviour: pan, zoom (wheel / pinch / buttons / keys), selection and the details panel. */
 import { initSheet } from './sheet';
 import { cancelHide, hidePanel, panelOpen } from './panel';
+import { initLens } from './lens';
 
 const MIN_ZOOM = 0.15;
 const MAX_ZOOM = 3;
@@ -36,6 +37,8 @@ export function initCanvas(root: HTMLElement) {
 
   let view: View = { x: 0, y: 0, k: 1 };
   let selected: string | null = null;
+  // set up near the end of init; select() may run before that only while restoring, when it has nothing to sync yet
+  let lens: ReturnType<typeof initLens> | undefined;
 
   /* ---------- transform ---------- */
 
@@ -298,9 +301,10 @@ export function initCanvas(root: HTMLElement) {
     updateNav();
     root.querySelectorAll('.is-selected, .is-related, .is-next').forEach((el) => el.classList.remove('is-selected', 'is-related', 'is-next'));
     clearImpact();
-    world.classList.toggle('has-selection', !!ref && ref !== 'sources' && ref !== 'about');
+    world.classList.toggle('has-selection', !!ref && ref !== 'sources' && ref !== 'about' && !ref.startsWith('lens:'));
 
     if (!ref) {
+      lens?.onPanel(null);
       hidePanel(panel);
       if (updateHash) history.replaceState(null, '', location.pathname + location.search);
       return;
@@ -336,7 +340,8 @@ export function initCanvas(root: HTMLElement) {
     }
 
     panelBody.replaceChildren(tpl.content.cloneNode(true));
-    const mode = opts.sheet ?? (ref === 'about' ? 'expand' : 'collapse');
+    lens?.onPanel(ref);
+    const mode = opts.sheet ?? (ref === 'about' || kind === 'lens' ? 'expand' : 'collapse');
     if (mode === 'expand' || (mode === 'keep' && !panelOpen(panel))) sheet.expand();
     else if (mode === 'collapse') sheet.collapse();
     const reopening = cancelHide(panel);
@@ -462,11 +467,17 @@ export function initCanvas(root: HTMLElement) {
     // keep clear of the zoom / currency controls in the bottom corners
     const area = { left: f.left + 16, right: f.right - 16, top: f.top + 12, bottom: f.bottom - 64 };
     const a = elBox(anchor);
-    const ax = (a.x + a.w / 2) * view.k + view.x, ay = (a.y + a.h / 2) * view.k + view.y;
+    let ax = (a.x + a.w / 2) * view.k + view.x, ay = (a.y + a.h / 2) * view.k + view.y;
+    // the selection itself scrolled away: aim from the middle of the free area instead, or the chips point
+    // the way the selection would see them (e.g. "down" to a card that is above the screen)
+    const anchorGone = ax < area.left || ax > area.right || ay < area.top || ay > area.bottom;
+    if (anchorGone) { ax = f.cx; ay = f.cy; }
     type Chip = { el: HTMLButtonElement; side: 'left' | 'right' | 'top' | 'bottom'; x: number; y: number };
     const chips: Chip[] = [];
 
-    root.querySelectorAll<HTMLElement>('.node.is-related:not(.is-selected)').forEach((el) => {
+    const targets = [...root.querySelectorAll<HTMLElement>('.node.is-related:not(.is-selected)')];
+    if (anchorGone && anchor.classList.contains('node')) targets.unshift(anchor); // a way back to the selection
+    targets.forEach((el) => {
       const b = elBox(el);
       const x0 = b.x * view.k + view.x, y0 = b.y * view.k + view.y;
       const x1 = x0 + b.w * view.k, y1 = y0 + b.h * view.k;
@@ -549,6 +560,35 @@ export function initCanvas(root: HTMLElement) {
     }
   }
 
+  /**
+   * Frame a set of cards / groups (a lens step's "Show on map"). On phones the sheet folds to its
+   * peek first, so the map gets the screen; the panel stays open.
+   */
+  function frame(ids: string[], pulse = true) {
+    const boxes: Box[] = ids.flatMap((id) => {
+      const g = root.querySelector<HTMLElement>(`[data-group="${CSS.escape(id)}"][data-box]`);
+      if (g) return [JSON.parse(g.dataset.box!) as Box];
+      const n = root.querySelector<HTMLElement>(`.node[data-node="${CSS.escape(id)}"]`);
+      return n ? [elBox(n)] : [];
+    });
+    if (!boxes.length) return;
+    const x0 = Math.min(...boxes.map((b) => b.x)), y0 = Math.min(...boxes.map((b) => b.y));
+    const x1 = Math.max(...boxes.map((b) => b.x + b.w)), y1 = Math.max(...boxes.map((b) => b.y + b.h));
+    const pad = 60;
+    const go = () => {
+      animated(() => fitTo({ x: x0 - pad, y: y0 - pad, w: x1 - x0 + pad * 2, h: y1 - y0 + pad * 2 }, 0.9), 'far');
+      // a short pulse on the framed cards, so the eye finds them
+      if (!pulse) return;
+      const cards = ids.flatMap((id) => [...root.querySelectorAll<HTMLElement>(`.node[data-node="${CSS.escape(id)}"], .node[data-group="${CSS.escape(id)}"]`)]);
+      cards.forEach((c) => { c.classList.remove('is-pulse'); void c.offsetWidth; c.classList.add('is-pulse'); });
+      window.setTimeout(() => cards.forEach((c) => c.classList.remove('is-pulse')), 1400);
+    };
+    if (sheet.isSheet() && !sheet.isCollapsed()) {
+      sheet.collapse();
+      window.setTimeout(go, matchMedia('(prefers-reduced-motion: reduce)').matches ? 0 : 300);
+    } else go();
+  }
+
   /** Pan (without zooming) so that `box` is inside the visible area. */
   function ensureVisible(box: Box) {
     const { w, h } = visibleRect();
@@ -625,6 +665,10 @@ export function initCanvas(root: HTMLElement) {
     b.addEventListener('click', () => setCurrency(b.dataset.currency as 'ils' | 'usd')));
   // the inline script in <head> already chose the initial currency (URL param or saved choice)
   setCurrency(document.documentElement.dataset.currency === 'usd' ? 'usd' : 'ils');
+
+  /* ---------- lenses (e.g. the AI view) ---------- */
+
+  lens = initLens(root, { select, selected: () => selected, frame });
 
   /* ---------- init ---------- */
 

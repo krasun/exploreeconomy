@@ -811,3 +811,190 @@ button, a, [role='button'], summary {
 @view-transition { navigation: auto; }
 ::view-transition-old(root),
 ::view-transition-new(root) { animation-duration: 200ms; animation-timing-function: var(--ease-out); }
+
+/* ---------- lenses (AI view): a second story over the same map ---------- */
+
+/* header: lens toggle(s) next to About */
+.hud-actions { justify-self: end; display: flex; align-items: center; gap: 8px; }
+.lens-btn {
+  display: inline-flex; align-items: center; gap: 6px;
+  height: 32px; padding: 0 12px 0 10px;
+  border: 0; border-radius: 8px;
+  background: var(--hover); color: var(--ink-soft);
+  font-size: 13.5px; font-weight: 500; white-space: nowrap; cursor: pointer;
+  transition: color 0.15s, background 0.15s, box-shadow 0.15s, transform 120ms cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+.lens-btn .icon { color: var(--tone-blue); }
+.lens-btn[aria-pressed='true'] { background: var(--tone-blue); color: #fff; box-shadow: 0 0 0 3px color-mix(in srgb, var(--tone-blue) 18%, transparent); }
+.lens-btn[aria-pressed='true'] .icon { color: #fff; }
+.lens-btn:active { transform: scale(0.96); }
+@media (hover: hover) and (pointer: fine) {
+  .lens-btn[aria-pressed='false']:hover { color: var(--ink); background: color-mix(in srgb, var(--hover) 70%, var(--border)); }
+}
+@media (pointer: coarse) { .lens-btn { height: 40px; } }
+@media (max-width: 460px) { .lens-btn { padding: 0 10px; } .hud-actions { gap: 6px; } }
+
+/* lens-only cards, flows and panel rows exist only while their lens is on */
+.app:not([data-view]) [data-lens],
+.app:not([data-view]) [data-lens-part] { display: none !important; }
+
+/* lens on, nothing selected: the story stays lit, the rest fades (same look as a selection) */
+.app[data-view] .world:not(.has-selection) .node:not([data-in-lens]) {
+  background: color-mix(in srgb, var(--card) 60%, var(--bg));
+  box-shadow: none;
+}
+.app[data-view] .world:not(.has-selection) .node:not([data-in-lens]) > * { opacity: 0.22; }
+.app[data-view] .world:not(.has-selection) .edge:not([data-in-lens]),
+.app[data-view] .world:not(.has-selection) .flow-label:not([data-in-lens]) { opacity: 0.12; }
+.app[data-view] .world:not(.has-selection) .group { opacity: 0.55; }
+/* hidden detail flows that are part of the story show while the lens is on */
+.app[data-view] .world:not(.has-selection) .edge.is-reveal[data-in-lens] { display: inline; }
+.app[data-view] .world:not(.has-selection) .flow-label.is-reveal[data-in-lens] { display: flex; }
+.app[data-view] .world:not(.has-selection) .edge.is-reveal[data-in-lens] .edge-line { stroke-dasharray: 6 5; }
+
+/* lens-only cards: a dashed outline marks them as part of the lens, not the base map */
+.node[data-lens] { box-shadow: 0 0 0 1.5px color-mix(in srgb, var(--tone) 45%, transparent), var(--card-shadow); }
+.node[data-lens]::before {
+  content: 'AI';
+  position: absolute; top: -11px; left: 18px;
+  padding: 1px 8px; border-radius: 99px;
+  background: var(--tone-blue); color: #fff;
+  font: 500 11px/1.6 var(--mono); letter-spacing: 0.02em;
+}
+.edge[data-lens] .edge-line { stroke-dasharray: 7 5; }
+
+/* card overlay: exposure bar replaces the summary while the lens is on */
+.node-lens { display: flex; flex-direction: column; gap: 6px; margin-top: auto; }
+.node-lens .share-bar { height: 6px; background: color-mix(in srgb, var(--tone-blue) 12%, transparent); }
+.node-lens .share-bar > span { background: var(--tone-blue); }
+.node-lens-text { font: 500 12.5px/1.35 var(--mono); color: var(--ink-soft); letter-spacing: -0.02em; }
+.app[data-view] .node:has(> .node-lens) > .node-summary { display: none; }
+.app[data-view] .node:has(> .node-lens) > .share { display: none; }
+
+/* what-if delta chip, top right of a card */
+.lens-delta {
+  position: absolute; top: -12px; right: 14px;
+  padding: 2px 9px; border-radius: 99px;
+  background: var(--tone-green); color: #fff;
+  font: 600 12.5px/1.5 var(--mono); letter-spacing: -0.02em; white-space: nowrap;
+  box-shadow: var(--shadow);
+  animation: delta-in 180ms var(--ease-out);
+}
+.lens-delta[hidden], .app:not([data-view]) .lens-delta { display: none; }
+@keyframes delta-in { from { opacity: 0; transform: translateY(3px); } }
+.app[data-view] .world:not(.has-selection) .node:not([data-in-lens]) > .lens-delta { opacity: 1; }
+
+/* "Show on map": a short pulse on the framed cards */
+.node.is-pulse { animation: card-pulse 1.3s var(--ease-out); }
+@keyframes card-pulse {
+  0% { box-shadow: 0 0 0 0 color-mix(in srgb, var(--tone-blue) 55%, transparent), var(--card-shadow); }
+  100% { box-shadow: 0 0 0 14px color-mix(in srgb, var(--tone-blue) 0%, transparent), var(--card-shadow); }
+}
+
+/* lens panel */
+.lens-steps { list-style: none; margin: 28px 0 0; padding: 0; display: flex; flex-direction: column; gap: 28px; }
+.lens-step-head { display: flex; align-items: center; gap: 10px; margin-bottom: 10px; }
+.lens-step-head h3 { margin: 0 !important; flex: 1; color: var(--ink) !important; font: 600 17px/1.3 var(--sans) !important; letter-spacing: -0.02em !important; text-transform: none !important; }
+.lens-step-num {
+  flex: none; display: inline-grid; place-items: center;
+  width: 24px; height: 24px; border-radius: 99px;
+  background: color-mix(in srgb, var(--tone-blue) 10%, transparent); color: var(--tone-blue);
+  font: 600 12.5px var(--mono);
+}
+.lens-step .stats { margin-top: 12px; }
+.lens-focus {
+  flex: none; display: inline-flex; align-items: center; gap: 5px;
+  height: 28px; padding: 0 10px; border: 0; border-radius: 6px;
+  background: var(--hover); color: var(--ink-soft);
+  font-size: 12.5px; font-weight: 500; cursor: pointer; white-space: nowrap;
+  transition: color 0.15s, background 0.15s, transform 120ms cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+.lens-focus:active { transform: scale(0.96); }
+@media (hover: hover) and (pointer: fine) { .lens-focus:hover { color: var(--tone-blue); background: color-mix(in srgb, var(--tone-blue) 10%, transparent); } }
+@media (pointer: coarse) { .lens-focus { height: 36px; } }
+.stat-note { display: block; margin-top: 3px; font: 11.5px/1.4 var(--mono); color: var(--ink-faint); }
+
+/* AI section inside a card's panel */
+.lens-box { margin: 22px 0 8px; padding: 16px 18px 18px; border-radius: 10px; background: color-mix(in srgb, var(--tone-blue) 5%, transparent); }
+.lens-box h3 { display: flex; align-items: center; gap: 6px; margin: 0 0 10px !important; color: var(--tone-blue) !important; }
+.lens-box .share--panel { margin: 0 0 12px; }
+.lens-box .share--panel .share-bar { background: color-mix(in srgb, var(--tone-blue) 14%, transparent); }
+.lens-box .share--panel .share-bar > span { background: var(--tone-blue); }
+.lens-box .stats { margin-top: 12px; background: var(--card); }
+.lens-box p:last-child { margin-bottom: 0; }
+.lens-delta-panel { margin: 12px 0 0 !important; font: 500 13.5px var(--mono) !important; color: var(--tone-green) !important; }
+
+/* what-if slider */
+.scenario { margin-top: 32px; padding-top: 28px; border-top: 1px solid var(--border); }
+.scenario-label { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; margin: 16px 0 10px; font-size: 14px; color: var(--ink-soft); }
+.scenario-label output { font: 600 22px var(--sans); letter-spacing: -0.03em; color: var(--ink); font-variant-numeric: tabular-nums; }
+.scenario-range {
+  --fill: 0%;
+  -webkit-appearance: none; appearance: none;
+  width: 100%; height: 28px; margin: 0; background: transparent; cursor: pointer;
+  touch-action: pan-y;
+}
+.scenario-range::-webkit-slider-runnable-track {
+  height: 6px; border-radius: 99px;
+  background: linear-gradient(to right, var(--tone-green) var(--fill), var(--hover) var(--fill));
+}
+.scenario-range::-moz-range-track { height: 6px; border-radius: 99px; background: var(--hover); }
+.scenario-range::-moz-range-progress { height: 6px; border-radius: 99px; background: var(--tone-green); }
+.scenario-range::-webkit-slider-thumb {
+  -webkit-appearance: none; appearance: none;
+  width: 22px; height: 22px; margin-top: -8px; border-radius: 99px;
+  background: var(--card); border: 0; box-shadow: 0 0 0 1px var(--border-strong), var(--shadow);
+}
+.scenario-range::-moz-range-thumb { width: 22px; height: 22px; border-radius: 99px; background: var(--card); border: 0; box-shadow: 0 0 0 1px var(--border-strong), var(--shadow); }
+.scenario-range:focus-visible { outline: 2px solid var(--tone-blue); outline-offset: 4px; border-radius: 6px; }
+.scenario-scale { display: flex; justify-content: space-between; font: 11.5px var(--mono); color: var(--ink-faint); }
+.scenario-out { margin-top: 18px !important; }
+.scenario-out dd { color: var(--tone-green); }
+.scenario-hint { margin-top: 14px !important; font-size: 14px !important; color: var(--ink-faint) !important; }
+.scenario-reset {
+  margin-top: 14px; height: 32px; padding: 0 12px; border: 0; border-radius: 8px;
+  background: var(--hover); color: var(--ink-soft); font-size: 13.5px; font-weight: 500; cursor: pointer;
+}
+.scenario-reset[hidden] { display: none; }
+@media (hover: hover) and (pointer: fine) { .scenario-reset:hover { color: var(--ink); } }
+
+/* trust badges: Industry data / Estimate / Scenario (official figures carry none) */
+.tier {
+  display: inline-block; margin-left: 6px; padding: 0 6px; border-radius: 99px; vertical-align: 1px;
+  font: 500 10.5px/1.7 var(--mono); letter-spacing: 0.02em; text-transform: none; white-space: nowrap;
+}
+.tier-industry { background: color-mix(in srgb, var(--tone-violet) 10%, transparent); color: var(--tone-violet); }
+.tier-estimate { background: color-mix(in srgb, var(--tone-amber) 12%, transparent); color: var(--tone-amber); }
+.tier-scenario { background: color-mix(in srgb, var(--tone-green) 12%, transparent); color: var(--tone-green); }
+
+@media (prefers-reduced-motion: reduce) {
+  .node.is-pulse, .lens-delta { animation: none; }
+}
+
+/* ---------- phones: AI impact controls ---------- */
+/* narrow phones: the lens button says "AI" and the home crumb gives way (ellipsis) so the country name stays visible */
+.lens-btn-short { display: none; }
+@media (max-width: 400px) {
+  .lens-btn-full { display: none; }
+  .lens-btn-short { display: inline; }
+  .title-block, .crumbs { min-width: 0; max-width: 100%; }
+  .crumb { min-width: 0; overflow: hidden; text-overflow: ellipsis; }
+  .crumbs h1 { flex: none; }
+}
+/* the slider's label and readout are controls, not content: no selection on long-press */
+.scenario-label, .scenario-scale { -webkit-user-select: none; user-select: none; }
+/* fingers: a 44px tall hit area and a bigger thumb */
+@media (pointer: coarse) {
+  .scenario-range { height: 44px; }
+  .scenario-range::-webkit-slider-thumb { width: 28px; height: 28px; margin-top: -11px; }
+  .scenario-range::-moz-range-thumb { width: 28px; height: 28px; }
+  .scenario-reset { height: 40px; }
+}
+/* press feedback the moment a finger lands */
+.scenario-reset { transition: transform 120ms cubic-bezier(0.2, 0.7, 0.2, 1), background 120ms, color 120ms; }
+.scenario-reset:active { transform: scale(0.96); background: var(--border); }
+.scenario-range:active::-webkit-slider-thumb { transform: scale(1.1); }
+.scenario-range::-webkit-slider-thumb { transition: transform 120ms cubic-bezier(0.2, 0.7, 0.2, 1); }
+@media (prefers-reduced-motion: reduce) {
+  .scenario-reset:active, .scenario-range:active::-webkit-slider-thumb { transform: none; }
+}

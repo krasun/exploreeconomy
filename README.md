@@ -17,6 +17,25 @@ Click any box or flow for details, ripple effects and sources:
 
 [![Canvas view with the Households panel open](docs/screenshots/canvas-panel.png)](https://ExploreEconomy.com/israel#node:households)
 
+### AI impact
+
+The **AI impact** button tells a second story on the same map: how AI money moves through the economy.
+The cards and flows that carry it stay lit and the rest fades. A panel walks through it in steps, each with
+a *Show on map* button:
+
+1. **Money in:** capital raised by Israeli tech and the share that went to core AI, exits (Wiz and others).
+2. **Spreads:** high-tech wages, exports and taxes, including the tax on the Wiz sale.
+3. **Leaks:** imported chips and servers, and profits of foreign-owned companies paid abroad.
+4. **Jobs:** the share of jobs highly exposed to AI in each industry, with workers, wages and income tax.
+5. **What if AI pays off:** a slider (0–5% more output in AI-exposed jobs) puts green "+₪" chips on the cards
+   showing where the extra value added, wages, profits, tax and imports land.
+
+Two cards exist only in this view (marked *AI*). Every figure has a source; non-official ones are marked
+*Industry data* (IVC, press reports) or *Estimate* (derived here, with the formula), and the slider is marked
+*Scenario*, not a forecast. Links keep the view: [`/israel?view=ai&gain=2`](https://ExploreEconomy.com/israel?view=ai&gain=2).
+
+[![AI impact view: AI funding, exposure of jobs by industry and the what-if slider](docs/screenshots/ai-impact.png)](https://ExploreEconomy.com/israel?view=ai)
+
 ## Run it locally
 
 A static [Astro](https://astro.build) site. Everything on the map comes from config files;
@@ -31,6 +50,7 @@ npm run build    # static site in dist/
 Controls: drag to pan, trackpad scroll to pan, pinch / ctrl+scroll / mouse wheel to zoom, `+` `-` `0`
 and arrow keys when the canvas is focused. Click a box or a flow label for details and sources.
 Selections are kept in the URL hash (`#node:households`, `#edge:<id>`, `#group:budget`, `#sources`) so they can be linked.
+A lens and its slider are kept in the query: `?view=ai&gain=2` (`#lens:ai` opens its panel).
 
 ## How it is organised
 
@@ -40,6 +60,7 @@ src/data/canvases/<slug>.json   layout and text: nodes, edges, labels — served
 src/lib/                        schema (zod), formatting, geometry, loader (build-time)
 src/components/Canvas.astro     renders a canvas (nodes, SVG edges, panel contents)
 src/scripts/canvas.ts           client-side pan / zoom / selection
+src/scripts/lens.ts             lenses (AI impact): view switch, what-if slider and its maths
 ```
 
 Each country is one canvas at `/<slug>` (e.g. `/israel`); the home page `/` lists every country as a card with a preview image (`public/previews/<slug>.jpg`); to add a country, add a dataset, a canvas file and a preview image.
@@ -60,7 +81,8 @@ The build fails on schema errors, unknown node ids, unknown icons and unknown fi
       "value": 990, "unit": "ILS_bn",      // ILS_bn | USD_bn | percent | persons_thousands | ...
       "basis": "National accounts, current prices",
       "source": "CBS — National accounts", "url": "https://...",
-      "note": "...", "derived": false
+      "note": "...", "derived": false,
+      "tier": "official"                   // official (default) | industry | estimate: shown as a badge in sources
     }
   },
   "caveats": ["..."]
@@ -111,6 +133,36 @@ point a canvas at it with `"dataset"`.
   (input-output ratios, multipliers).
 - Edges: `"kind": "detail"` draws a dashed connector (sector to its breakdown) instead of a money flow; `label` is optional.
 - Tones: `blue` (default), `violet`, `green`, `amber`, `red`, `gray`.
+
+### Lenses
+
+A lens is a second story told over the same map, switched on from a header button (the Israel canvas has one: AI impact).
+
+```jsonc
+"lenses": [{
+  "id": "ai", "button": "AI impact", "buttonShort": "AI", "icon": "trending-up-down",
+  "title": "AI in Israel's economy", "intro": ["..."],
+  "highlight": { "nodes": ["households", "industries"], "edges": ["wages"] },   // stay lit; a group lights all its cards
+  "overlays": { "i-trade": { "bar": "ai_exposure_trade", "barText": "{ai_exposed_persons_trade} jobs exposed",
+                             "stats": [{ "label": "...", "value": "{...}" }], "body": ["..."] } },
+  "steps": [{ "id": "in", "title": "Money in", "focus": ["ai-funding", "i-hightech"], "body": ["..."], "stats": [] }],
+  "scenario": {
+    "title": "What if AI pays off", "label": "Output gain in AI-exposed jobs", "max": 5, "step": 0.25,
+    "sectors": [{ "node": "i-trade", "va": "va_trade", "exposure": "ai_exposure_trade", "wagebill": "wagebill_trade" }],
+    "incomeTaxRate": ["income_tax_on_wages", "compensation_of_employees_total"],
+    "corporateTaxRate": ["corporate_tax", "gross_operating_surplus_and_mixed_income"],
+    "importContent": "io_import_content_industry_ict", "domesticValueAdded": "io_domestic_va_share_industry_ict",
+    "targets": { "wages": "households", "tax": "government", "profits": "businesses", "imports": "ai-abroad" }
+  },
+  "method": ["How this is worked out, shown in the panel and in About"]
+}]
+```
+
+- `"lens": "ai"` on a node or an edge shows it only while that lens is on; lens flows never change the base map's shares.
+- Overlays replace a card's summary with a bar and a line of text while the lens is on, and add a section to its panel.
+- The slider: extra value added = gain × exposure × the sector's value added; wages follow the sector's wage bill ÷
+  value added, the rest is profit; taxes use the two average rates; imports = value added × import content ÷ domestic
+  value added. `"overlap": true` shows a sector's chip but leaves it out of the totals (high-tech overlaps other industries).
 
 `research/` holds the raw research notes the dataset was built from.
 

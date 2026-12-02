@@ -3653,6 +3653,775 @@
       "url": "https://edge.boi.gov.il/FusionEdgeServer/sdmx/v2/data/dataflow/BOI.STATISTICS/DEBT_AGG/1.0/CRA_OUT_0495?c%5BTIME_PERIOD%5D=ge:2025-Q4+le:2025-Q4&format=csv&locale=en",
       "derived": true,
       "note": "Bank loans outstanding, end-2025."
+    },
+    "ai_exposed_share_total": {
+      "label": "Jobs highly exposed to AI",
+      "value": 67.2,
+      "unit": "percent",
+      "source": "IMF Selected Issues Paper SIP/2026/061 'The Impact of Artificial Intelligence on Israel's Labor Market' (E.O. Emeksiz, July 2026; also IMF Country Report 26/162), Figure 3 'Employment Exposure and Complementarity to AI'",
+      "url": "https://www.imf.org/en/publications/selected-issues-papers/issues/2026/07/13/the-impact-of-artificial-intelligence-on-israels-labor-market-577711",
+      "note": "HEHC 44.1 + HELC 23.1. Felten et al. exposure + Pizzinelli et al. (2023) complementarity, ISCO 2-digit, applied to CBS Labour Force Survey 2023 (not 2025). Text: 'about two-thirds of Israeli workers face high AI exposure'."
+    },
+    "ai_helped_share_total": {
+      "label": "Exposed, likely helped by AI",
+      "value": 44.1,
+      "unit": "percent",
+      "source": "IMF Selected Issues Paper SIP/2026/061 'The Impact of Artificial Intelligence on Israel's Labor Market' (E.O. Emeksiz, July 2026; also IMF Country Report 26/162), Figure 3",
+      "url": "https://www.imf.org/en/publications/selected-issues-papers/issues/2026/07/13/the-impact-of-artificial-intelligence-on-israels-labor-market-577711",
+      "note": "LFS 2023 data. Likely to be augmented by AI (teachers, health, business associate professionals, science & engineering)."
+    },
+    "ai_replace_share_total": {
+      "label": "Exposed, at risk of replacement",
+      "value": 23.1,
+      "unit": "percent",
+      "source": "IMF Selected Issues Paper SIP/2026/061 'The Impact of Artificial Intelligence on Israel's Labor Market' (E.O. Emeksiz, July 2026; also IMF Country Report 26/162), Figure 3",
+      "url": "https://www.imf.org/en/publications/selected-issues-papers/issues/2026/07/13/the-impact-of-artificial-intelligence-on-israels-labor-market-577711",
+      "note": "LFS 2023. Displacement-risk group (business & admin professionals, sales workers, ICT professionals). Abstract rounds this to 'about one-fifth'."
+    },
+    "ai_low_share_total": {
+      "label": "Low exposure to AI",
+      "value": 32.8,
+      "unit": "percent",
+      "source": "IMF Selected Issues Paper SIP/2026/061 'The Impact of Artificial Intelligence on Israel's Labor Market' (E.O. Emeksiz, July 2026; also IMF Country Report 26/162), Figure 3",
+      "url": "https://www.imf.org/en/publications/selected-issues-papers/issues/2026/07/13/the-impact-of-artificial-intelligence-on-israels-labor-market-577711",
+      "note": "LFS 2023. Personal care, personal services, manual labour."
+    },
+    "ai_exposed_share_women": {
+      "label": "Women in highly exposed jobs",
+      "value": 74.6,
+      "unit": "percent",
+      "source": "IMF Selected Issues Paper SIP/2026/061 'The Impact of Artificial Intelligence on Israel's Labor Market' (E.O. Emeksiz, July 2026; also IMF Country Report 26/162), Figure 5 (labelled values)",
+      "url": "https://www.imf.org/en/publications/selected-issues-papers/issues/2026/07/13/the-impact-of-artificial-intelligence-on-israels-labor-market-577711",
+      "note": "LFS 2023. Men: HEHC 37.7, HELC 22.1, LE 40.2 (exposed 59.8)."
+    },
+    "ai_exposed_share_men": {
+      "label": "Men in highly exposed jobs",
+      "value": 59.8,
+      "unit": "percent",
+      "source": "IMF Selected Issues Paper SIP/2026/061 'The Impact of Artificial Intelligence on Israel's Labor Market' (E.O. Emeksiz, July 2026; also IMF Country Report 26/162), Figure 3 'Employment Exposure and Complementarity to AI'",
+      "url": "https://www.imf.org/en/publications/selected-issues-papers/issues/2026/07/13/the-impact-of-artificial-intelligence-on-israels-labor-market-577711",
+      "note": "LFS 2023. Men: 37.7% likely helped + 22.1% at risk of replacement."
+    },
+    "boi_ai_replaceable_share": {
+      "label": "Workers AI could replace (BoI)",
+      "value": 20,
+      "unit": "percent",
+      "source": "Bank of Israel Annual Report 2024, Chapter 5, Box 5.1 'The expected effect of generative AI on employees', Figure 1",
+      "url": "https://boi.org.il/media/zkjdcwbe/5-chep-2024.pdf",
+      "note": "LFS 2022-2023. 'One-fifth of all currently employed'. 71% of them women; ~half are in commerce, professional and financial services, insurance. ~0.7m persons."
+    },
+    "boi_ai_replaceable_persons": {
+      "label": "Workers AI could replace (BoI)",
+      "value": 700,
+      "unit": "persons_thousands",
+      "source": "Bank of Israel Annual Report 2024, Chapter 5, Box 5.1 'The expected effect of generative AI on employees', Table 1",
+      "url": "https://boi.org.il/media/zkjdcwbe/5-chep-2024.pdf",
+      "note": "0.7 million (LFS 2022-23). Complementary 1.4m, tech 0.3m, not affected 1.2m, total 3.6m."
+    },
+    "boi_ai_complementary_share": {
+      "label": "Workers AI is likely to help (BoI)",
+      "value": 39,
+      "unit": "percent",
+      "source": "Bank of Israel Annual Report 2024, Chapter 5, Box 5.1 'The expected effect of generative AI on employees', Figure 1, p.141",
+      "url": "https://boi.org.il/media/zkjdcwbe/5-chep-2024.pdf",
+      "note": "LFS 2022-2023 pooled; Felten-Raj-Seamans (2023) GenAI exposure index + Pizzinelli-style split. Plus 8% 'complementary-technology' (programmers etc. moved out of 'substitutable')."
+    },
+    "ai_hightech_no_job_cuts": {
+      "label": "High-tech firms with no AI job cuts",
+      "value": 91,
+      "unit": "percent",
+      "source": "Bank of Israel Annual Report 2025, Ch.5 footnote 6, citing CBS Business Tendency Survey (June 2025)",
+      "url": "https://www.boi.org.il/media/hjeigbtl/full-report-2025-english.pdf",
+      "note": "BoI: 'no clear evidence that AI is having an effect on the scale of employment in high-tech'. IIA/Zviran survey (2026): 5% of firms downsized/closed departments due to AI, 3% hired fewer."
+    },
+    "ai_firms_using_2025": {
+      "label": "Firms using AI, 2025",
+      "value": 28,
+      "unit": "percent",
+      "source": "CBS Business Tendency Survey AI module (June 2025), cited in IMF SIP/2026/061 para 4 and in MoF Chief Economist review (Sept 2026)",
+      "url": "https://www.imf.org/en/publications/selected-issues-papers/issues/2026/07/13/the-impact-of-artificial-intelligence-on-israels-labor-market-577711",
+      "note": "Share of firms. MoF review: rose to 39% in 2026; 65% in high-tech (2026)."
+    },
+    "ai_firms_using_2026": {
+      "label": "Firms using AI, 2026",
+      "value": 39,
+      "unit": "percent",
+      "source": "Ministry of Finance, Chief Economist Division, 'The tax system in the age of AI - summary of findings and preliminary recommendations' (Sept 2026), p.1, citing CBS",
+      "url": "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/review-29092026/he/reviews-and-publishes_review-29092026.pdf",
+      "note": "2026 survey; high-tech 65%. EU average 20% (2025)."
+    },
+    "ai_firms_using_manufacturing": {
+      "label": "Firms using AI, 2025 (manufacturing)",
+      "value": 28,
+      "unit": "percent",
+      "source": "CBS Business Tendency Survey, AI module (June 2025), as charted in IMF Selected Issues Paper SIP/2026/061 'The Impact of Artificial Intelligence on Israel's Labor Market' (E.O. Emeksiz, July 2026; also IMF Country Report 26/162), Figure 1 'AI Adoption of Firms by Industry-Israel'",
+      "url": "https://www.imf.org/-/media/files/publications/selected-issues-papers/2026/english/sipea2026061.pdf",
+      "note": "Share of firms, 2025. Labelled chart values."
+    },
+    "ai_firms_using_construction": {
+      "label": "Firms using AI, 2025 (construction)",
+      "value": 14,
+      "unit": "percent",
+      "source": "CBS Business Tendency Survey, AI module (June 2025), as charted in IMF Selected Issues Paper SIP/2026/061 'The Impact of Artificial Intelligence on Israel's Labor Market' (E.O. Emeksiz, July 2026; also IMF Country Report 26/162), Figure 1 'AI Adoption of Firms by Industry-Israel'",
+      "url": "https://www.imf.org/-/media/files/publications/selected-issues-papers/2026/english/sipea2026061.pdf",
+      "note": "Share of firms, 2025. Labelled chart values."
+    },
+    "ai_firms_using_wholesale_retail": {
+      "label": "Firms using AI, 2025 (wholesale retail)",
+      "value": 20,
+      "unit": "percent",
+      "source": "CBS Business Tendency Survey, AI module (June 2025), as charted in IMF Selected Issues Paper SIP/2026/061 'The Impact of Artificial Intelligence on Israel's Labor Market' (E.O. Emeksiz, July 2026; also IMF Country Report 26/162), Figure 1 'AI Adoption of Firms by Industry-Israel'",
+      "url": "https://www.imf.org/-/media/files/publications/selected-issues-papers/2026/english/sipea2026061.pdf",
+      "note": "Share of firms, 2025. Labelled chart values."
+    },
+    "ai_firms_using_information_communication": {
+      "label": "Firms using AI, 2025 (information communication)",
+      "value": 83,
+      "unit": "percent",
+      "source": "CBS Business Tendency Survey, AI module (June 2025), as charted in IMF Selected Issues Paper SIP/2026/061 'The Impact of Artificial Intelligence on Israel's Labor Market' (E.O. Emeksiz, July 2026; also IMF Country Report 26/162), Figure 1 'AI Adoption of Firms by Industry-Israel'",
+      "url": "https://www.imf.org/-/media/files/publications/selected-issues-papers/2026/english/sipea2026061.pdf",
+      "note": "Share of firms, 2025. Labelled chart values."
+    },
+    "ai_firms_using_financial_services": {
+      "label": "Firms using AI, 2025 (financial services)",
+      "value": 55,
+      "unit": "percent",
+      "source": "CBS Business Tendency Survey, AI module (June 2025), as charted in IMF Selected Issues Paper SIP/2026/061 'The Impact of Artificial Intelligence on Israel's Labor Market' (E.O. Emeksiz, July 2026; also IMF Country Report 26/162), Figure 1 'AI Adoption of Firms by Industry-Israel'",
+      "url": "https://www.imf.org/-/media/files/publications/selected-issues-papers/2026/english/sipea2026061.pdf",
+      "note": "Share of firms, 2025. Labelled chart values."
+    },
+    "ai_firms_using_hightech_services": {
+      "label": "Firms using AI, 2025 (hightech services)",
+      "value": 63,
+      "unit": "percent",
+      "source": "CBS Business Tendency Survey, AI module (June 2025), as charted in IMF Selected Issues Paper SIP/2026/061 'The Impact of Artificial Intelligence on Israel's Labor Market' (E.O. Emeksiz, July 2026; also IMF Country Report 26/162), Figure 1 'AI Adoption of Firms by Industry-Israel'",
+      "url": "https://www.imf.org/-/media/files/publications/selected-issues-papers/2026/english/sipea2026061.pdf",
+      "note": "Share of firms, 2025. Labelled chart values."
+    },
+    "ai_exposure_manufacturing": {
+      "label": "Jobs highly exposed to AI: manufacturing",
+      "value": 53.9,
+      "unit": "percent",
+      "source": "IMF Selected Issues Paper SIP/2026/061, 'The Impact of Artificial Intelligence on Israel's Labor Market' (Jul 2026), sector chart",
+      "url": "https://www.imf.org/-/media/files/publications/selected-issues-papers/2026/english/sipea2026061.pdf",
+      "note": "Share of employees in occupations highly exposed to AI (Felten et al. exposure, CBS Labour Force Survey 2023). The chart has no data labels; values read from its bar geometry (about ±0.5 points).",
+      "tier": "estimate"
+    },
+    "ai_replace_manufacturing": {
+      "label": "Exposed and at risk of replacement: manufacturing",
+      "value": 14.8,
+      "unit": "percent",
+      "source": "IMF Selected Issues Paper SIP/2026/061, 'The Impact of Artificial Intelligence on Israel's Labor Market' (Jul 2026), sector chart",
+      "url": "https://www.imf.org/-/media/files/publications/selected-issues-papers/2026/english/sipea2026061.pdf",
+      "note": "High exposure, low complementarity (Pizzinelli et al.). Share of employees in occupations highly exposed to AI (Felten et al. exposure, CBS Labour Force Survey 2023). The chart has no data labels; values read from its bar geometry (about ±0.5 points).",
+      "tier": "estimate"
+    },
+    "ai_exposure_construction": {
+      "label": "Jobs highly exposed to AI: construction",
+      "value": 25.4,
+      "unit": "percent",
+      "source": "IMF Selected Issues Paper SIP/2026/061, 'The Impact of Artificial Intelligence on Israel's Labor Market' (Jul 2026), sector chart",
+      "url": "https://www.imf.org/-/media/files/publications/selected-issues-papers/2026/english/sipea2026061.pdf",
+      "note": "Share of employees in occupations highly exposed to AI (Felten et al. exposure, CBS Labour Force Survey 2023). The chart has no data labels; values read from its bar geometry (about ±0.5 points).",
+      "tier": "estimate"
+    },
+    "ai_replace_construction": {
+      "label": "Exposed and at risk of replacement: construction",
+      "value": 5.2,
+      "unit": "percent",
+      "source": "IMF Selected Issues Paper SIP/2026/061, 'The Impact of Artificial Intelligence on Israel's Labor Market' (Jul 2026), sector chart",
+      "url": "https://www.imf.org/-/media/files/publications/selected-issues-papers/2026/english/sipea2026061.pdf",
+      "note": "High exposure, low complementarity (Pizzinelli et al.). Share of employees in occupations highly exposed to AI (Felten et al. exposure, CBS Labour Force Survey 2023). The chart has no data labels; values read from its bar geometry (about ±0.5 points).",
+      "tier": "estimate"
+    },
+    "ai_exposure_trade": {
+      "label": "Jobs highly exposed to AI: trade",
+      "value": 77.2,
+      "unit": "percent",
+      "source": "IMF Selected Issues Paper SIP/2026/061, 'The Impact of Artificial Intelligence on Israel's Labor Market' (Jul 2026), sector chart",
+      "url": "https://www.imf.org/-/media/files/publications/selected-issues-papers/2026/english/sipea2026061.pdf",
+      "note": "Share of employees in occupations highly exposed to AI (Felten et al. exposure, CBS Labour Force Survey 2023). The chart has no data labels; values read from its bar geometry (about ±0.5 points). IMF sector: wholesale and retail trade; used here for the whole trade, hotels and food group (accommodation and food alone: 37.1%).",
+      "tier": "estimate"
+    },
+    "ai_replace_trade": {
+      "label": "Exposed and at risk of replacement: trade",
+      "value": 49.5,
+      "unit": "percent",
+      "source": "IMF Selected Issues Paper SIP/2026/061, 'The Impact of Artificial Intelligence on Israel's Labor Market' (Jul 2026), sector chart",
+      "url": "https://www.imf.org/-/media/files/publications/selected-issues-papers/2026/english/sipea2026061.pdf",
+      "note": "High exposure, low complementarity (Pizzinelli et al.). Share of employees in occupations highly exposed to AI (Felten et al. exposure, CBS Labour Force Survey 2023). The chart has no data labels; values read from its bar geometry (about ±0.5 points).",
+      "tier": "estimate"
+    },
+    "ai_exposure_info_comm": {
+      "label": "Jobs highly exposed to AI: info comm",
+      "value": 96.4,
+      "unit": "percent",
+      "source": "IMF Selected Issues Paper SIP/2026/061, 'The Impact of Artificial Intelligence on Israel's Labor Market' (Jul 2026), sector chart",
+      "url": "https://www.imf.org/-/media/files/publications/selected-issues-papers/2026/english/sipea2026061.pdf",
+      "note": "Share of employees in occupations highly exposed to AI (Felten et al. exposure, CBS Labour Force Survey 2023). The chart has no data labels; values read from its bar geometry (about ±0.5 points).",
+      "tier": "estimate"
+    },
+    "ai_replace_info_comm": {
+      "label": "Exposed and at risk of replacement: info comm",
+      "value": 73.9,
+      "unit": "percent",
+      "source": "IMF Selected Issues Paper SIP/2026/061, 'The Impact of Artificial Intelligence on Israel's Labor Market' (Jul 2026), sector chart",
+      "url": "https://www.imf.org/-/media/files/publications/selected-issues-papers/2026/english/sipea2026061.pdf",
+      "note": "High exposure, low complementarity (Pizzinelli et al.). Share of employees in occupations highly exposed to AI (Felten et al. exposure, CBS Labour Force Survey 2023). The chart has no data labels; values read from its bar geometry (about ±0.5 points).",
+      "tier": "estimate"
+    },
+    "ai_exposure_finance": {
+      "label": "Jobs highly exposed to AI: finance",
+      "value": 99.1,
+      "unit": "percent",
+      "source": "IMF Selected Issues Paper SIP/2026/061, 'The Impact of Artificial Intelligence on Israel's Labor Market' (Jul 2026), sector chart",
+      "url": "https://www.imf.org/-/media/files/publications/selected-issues-papers/2026/english/sipea2026061.pdf",
+      "note": "Share of employees in occupations highly exposed to AI (Felten et al. exposure, CBS Labour Force Survey 2023). The chart has no data labels; values read from its bar geometry (about ±0.5 points).",
+      "tier": "estimate"
+    },
+    "ai_replace_finance": {
+      "label": "Exposed and at risk of replacement: finance",
+      "value": 58.4,
+      "unit": "percent",
+      "source": "IMF Selected Issues Paper SIP/2026/061, 'The Impact of Artificial Intelligence on Israel's Labor Market' (Jul 2026), sector chart",
+      "url": "https://www.imf.org/-/media/files/publications/selected-issues-papers/2026/english/sipea2026061.pdf",
+      "note": "High exposure, low complementarity (Pizzinelli et al.). Share of employees in occupations highly exposed to AI (Felten et al. exposure, CBS Labour Force Survey 2023). The chart has no data labels; values read from its bar geometry (about ±0.5 points).",
+      "tier": "estimate"
+    },
+    "ai_exposure_real_estate": {
+      "label": "Jobs highly exposed to AI: real estate",
+      "value": 95.0,
+      "unit": "percent",
+      "source": "IMF Selected Issues Paper SIP/2026/061, 'The Impact of Artificial Intelligence on Israel's Labor Market' (Jul 2026), sector chart",
+      "url": "https://www.imf.org/-/media/files/publications/selected-issues-papers/2026/english/sipea2026061.pdf",
+      "note": "Share of employees in occupations highly exposed to AI (Felten et al. exposure, CBS Labour Force Survey 2023). The chart has no data labels; values read from its bar geometry (about ±0.5 points).",
+      "tier": "estimate"
+    },
+    "ai_replace_real_estate": {
+      "label": "Exposed and at risk of replacement: real estate",
+      "value": 11.1,
+      "unit": "percent",
+      "source": "IMF Selected Issues Paper SIP/2026/061, 'The Impact of Artificial Intelligence on Israel's Labor Market' (Jul 2026), sector chart",
+      "url": "https://www.imf.org/-/media/files/publications/selected-issues-papers/2026/english/sipea2026061.pdf",
+      "note": "High exposure, low complementarity (Pizzinelli et al.). Share of employees in occupations highly exposed to AI (Felten et al. exposure, CBS Labour Force Survey 2023). The chart has no data labels; values read from its bar geometry (about ±0.5 points).",
+      "tier": "estimate"
+    },
+    "ai_exposure_agriculture": {
+      "label": "Jobs highly exposed to AI: agriculture",
+      "value": 20.7,
+      "unit": "percent",
+      "source": "IMF Selected Issues Paper SIP/2026/061, 'The Impact of Artificial Intelligence on Israel's Labor Market' (Jul 2026), sector chart",
+      "url": "https://www.imf.org/-/media/files/publications/selected-issues-papers/2026/english/sipea2026061.pdf",
+      "note": "Share of employees in occupations highly exposed to AI (Felten et al. exposure, CBS Labour Force Survey 2023). The chart has no data labels; values read from its bar geometry (about ±0.5 points).",
+      "tier": "estimate"
+    },
+    "ai_replace_agriculture": {
+      "label": "Exposed and at risk of replacement: agriculture",
+      "value": 4.8,
+      "unit": "percent",
+      "source": "IMF Selected Issues Paper SIP/2026/061, 'The Impact of Artificial Intelligence on Israel's Labor Market' (Jul 2026), sector chart",
+      "url": "https://www.imf.org/-/media/files/publications/selected-issues-papers/2026/english/sipea2026061.pdf",
+      "note": "High exposure, low complementarity (Pizzinelli et al.). Share of employees in occupations highly exposed to AI (Felten et al. exposure, CBS Labour Force Survey 2023). The chart has no data labels; values read from its bar geometry (about ±0.5 points).",
+      "tier": "estimate"
+    },
+    "ai_exposure_public_services": {
+      "label": "Jobs highly exposed to AI: public sector",
+      "value": 74.3,
+      "unit": "percent",
+      "source": "IMF SIP/2026/061 (Jul 2026), public-sector breakdown",
+      "url": "https://www.imf.org/en/publications/selected-issues-papers/issues/2026/07/13/the-impact-of-artificial-intelligence-on-israels-labor-market-577711",
+      "note": "Public sector, LFS 2023: 66.7% likely helped by AI + 7.6% at risk of replacement. Used for the whole public-services group (education, health, administration).",
+      "derived": true
+    },
+    "ai_replace_public_services": {
+      "label": "Exposed and at risk of replacement: public sector",
+      "value": 7.6,
+      "unit": "percent",
+      "source": "IMF SIP/2026/061 (Jul 2026), public-sector breakdown",
+      "url": "https://www.imf.org/en/publications/selected-issues-papers/issues/2026/07/13/the-impact-of-artificial-intelligence-on-israels-labor-market-577711"
+    },
+    "ai_exposure_other": {
+      "label": "Jobs highly exposed to AI: other industries",
+      "value": 55.1,
+      "unit": "percent",
+      "source": "Derived from IMF SIP/2026/061 and Bank of Israel employment by industry",
+      "url": "https://www.imf.org/-/media/files/publications/selected-issues-papers/2026/english/sipea2026061.pdf",
+      "note": "Residual: the IMF economy-wide share (67.2%) applied to all 4,341k employed, minus the other industries here, divided by the remaining 1,038k (transport, accommodation, professional and admin services, utilities, arts and the rest).",
+      "tier": "estimate",
+      "derived": true
+    },
+    "ai_replace_other": {
+      "label": "Exposed and at risk of replacement: other industries",
+      "value": 21.7,
+      "unit": "percent",
+      "source": "Derived from IMF SIP/2026/061 and Bank of Israel employment by industry",
+      "url": "https://www.imf.org/-/media/files/publications/selected-issues-papers/2026/english/sipea2026061.pdf",
+      "note": "Residual: the IMF economy-wide share (23.1%) applied to all 4,341k employed, minus the other industries here, divided by the remaining 1,038k (transport, accommodation, professional and admin services, utilities, arts and the rest).",
+      "tier": "estimate",
+      "derived": true
+    },
+    "ai_exposure_hightech": {
+      "label": "Jobs highly exposed to AI: high-tech services",
+      "value": 97,
+      "unit": "percent",
+      "source": "Bank of Israel Annual Report 2024, Chapter 5, Box 5.1, Figure 3",
+      "url": "https://boi.org.il/media/zkjdcwbe/5-chep-2024.pdf",
+      "note": "High-tech services, LFS 2022-23: 61% tech occupations + 24% complementary + 12% replaceable. High-tech manufacturing: 73%."
+    },
+    "ai_replace_hightech": {
+      "label": "Exposed and at risk of replacement: high-tech services",
+      "value": 12,
+      "unit": "percent",
+      "source": "Bank of Israel Annual Report 2024, Chapter 5, Box 5.1, Figure 3",
+      "url": "https://boi.org.il/media/zkjdcwbe/5-chep-2024.pdf",
+      "note": "BoI counts programmers as helped by AI, not replaceable."
+    },
+    "ai_exposed_persons_manufacturing": {
+      "label": "Workers in AI-exposed jobs: manufacturing",
+      "value": 220.1,
+      "unit": "persons_thousands",
+      "source": "Derived: employment × AI exposure share",
+      "url": "https://www.imf.org/-/media/files/publications/selected-issues-papers/2026/english/sipea2026061.pdf",
+      "note": "emp_manufacturing × ai_exposure_manufacturing. Exposure shares are for 2023; employment for 2025.",
+      "tier": "estimate",
+      "derived": true
+    },
+    "ai_exposed_wagebill_manufacturing": {
+      "label": "Wages in AI-exposed jobs: manufacturing",
+      "value": 47.3,
+      "unit": "ILS_bn",
+      "source": "Derived: wage bill × AI exposure share",
+      "url": "https://www.imf.org/-/media/files/publications/selected-issues-papers/2026/english/sipea2026061.pdf",
+      "note": "wagebill_manufacturing × ai_exposure_manufacturing; assumes exposed jobs earn the industry average.",
+      "tier": "estimate",
+      "derived": true
+    },
+    "ai_exposed_persons_construction": {
+      "label": "Workers in AI-exposed jobs: construction",
+      "value": 66.4,
+      "unit": "persons_thousands",
+      "source": "Derived: employment × AI exposure share",
+      "url": "https://www.imf.org/-/media/files/publications/selected-issues-papers/2026/english/sipea2026061.pdf",
+      "note": "emp_construction × ai_exposure_construction. Exposure shares are for 2023; employment for 2025.",
+      "tier": "estimate",
+      "derived": true
+    },
+    "ai_exposed_wagebill_construction": {
+      "label": "Wages in AI-exposed jobs: construction",
+      "value": 8.96,
+      "unit": "ILS_bn",
+      "source": "Derived: wage bill × AI exposure share",
+      "url": "https://www.imf.org/-/media/files/publications/selected-issues-papers/2026/english/sipea2026061.pdf",
+      "note": "wagebill_construction × ai_exposure_construction; assumes exposed jobs earn the industry average.",
+      "tier": "estimate",
+      "derived": true
+    },
+    "ai_exposed_persons_trade": {
+      "label": "Workers in AI-exposed jobs: trade",
+      "value": 458.8,
+      "unit": "persons_thousands",
+      "source": "Derived: employment × AI exposure share",
+      "url": "https://www.imf.org/-/media/files/publications/selected-issues-papers/2026/english/sipea2026061.pdf",
+      "note": "emp_trade × ai_exposure_trade. Exposure shares are for 2023; employment for 2025.",
+      "tier": "estimate",
+      "derived": true
+    },
+    "ai_exposed_wagebill_trade": {
+      "label": "Wages in AI-exposed jobs: trade",
+      "value": 68.64,
+      "unit": "ILS_bn",
+      "source": "Derived: wage bill × AI exposure share",
+      "url": "https://www.imf.org/-/media/files/publications/selected-issues-papers/2026/english/sipea2026061.pdf",
+      "note": "wagebill_trade × ai_exposure_trade; assumes exposed jobs earn the industry average.",
+      "tier": "estimate",
+      "derived": true
+    },
+    "ai_exposed_persons_info_comm": {
+      "label": "Workers in AI-exposed jobs: info comm",
+      "value": 267.2,
+      "unit": "persons_thousands",
+      "source": "Derived: employment × AI exposure share",
+      "url": "https://www.imf.org/-/media/files/publications/selected-issues-papers/2026/english/sipea2026061.pdf",
+      "note": "emp_info_comm × ai_exposure_info_comm. Exposure shares are for 2023; employment for 2025.",
+      "tier": "estimate",
+      "derived": true
+    },
+    "ai_exposed_wagebill_info_comm": {
+      "label": "Wages in AI-exposed jobs: info comm",
+      "value": 95.74,
+      "unit": "ILS_bn",
+      "source": "Derived: wage bill × AI exposure share",
+      "url": "https://www.imf.org/-/media/files/publications/selected-issues-papers/2026/english/sipea2026061.pdf",
+      "note": "wagebill_info_comm × ai_exposure_info_comm; assumes exposed jobs earn the industry average.",
+      "tier": "estimate",
+      "derived": true
+    },
+    "ai_exposed_persons_finance": {
+      "label": "Workers in AI-exposed jobs: finance",
+      "value": 137.5,
+      "unit": "persons_thousands",
+      "source": "Derived: employment × AI exposure share",
+      "url": "https://www.imf.org/-/media/files/publications/selected-issues-papers/2026/english/sipea2026061.pdf",
+      "note": "emp_finance × ai_exposure_finance. Exposure shares are for 2023; employment for 2025.",
+      "tier": "estimate",
+      "derived": true
+    },
+    "ai_exposed_wagebill_finance": {
+      "label": "Wages in AI-exposed jobs: finance",
+      "value": 32.41,
+      "unit": "ILS_bn",
+      "source": "Derived: wage bill × AI exposure share",
+      "url": "https://www.imf.org/-/media/files/publications/selected-issues-papers/2026/english/sipea2026061.pdf",
+      "note": "wagebill_finance × ai_exposure_finance; assumes exposed jobs earn the industry average.",
+      "tier": "estimate",
+      "derived": true
+    },
+    "ai_exposed_persons_real_estate": {
+      "label": "Workers in AI-exposed jobs: real estate",
+      "value": 35.0,
+      "unit": "persons_thousands",
+      "source": "Derived: employment × AI exposure share",
+      "url": "https://www.imf.org/-/media/files/publications/selected-issues-papers/2026/english/sipea2026061.pdf",
+      "note": "emp_real_estate × ai_exposure_real_estate. Exposure shares are for 2023; employment for 2025.",
+      "tier": "estimate",
+      "derived": true
+    },
+    "ai_exposed_wagebill_real_estate": {
+      "label": "Wages in AI-exposed jobs: real estate",
+      "value": 6.38,
+      "unit": "ILS_bn",
+      "source": "Derived: wage bill × AI exposure share",
+      "url": "https://www.imf.org/-/media/files/publications/selected-issues-papers/2026/english/sipea2026061.pdf",
+      "note": "wagebill_real_estate × ai_exposure_real_estate; assumes exposed jobs earn the industry average.",
+      "tier": "estimate",
+      "derived": true
+    },
+    "ai_exposed_persons_public_services": {
+      "label": "Workers in AI-exposed jobs: public services",
+      "value": 1153.7,
+      "unit": "persons_thousands",
+      "source": "Derived: employment × AI exposure share",
+      "url": "https://www.imf.org/en/publications/selected-issues-papers/issues/2026/07/13/the-impact-of-artificial-intelligence-on-israels-labor-market-577711",
+      "note": "emp_public_services × ai_exposure_public_services. Exposure shares are for 2023; employment for 2025.",
+      "tier": "estimate",
+      "derived": true
+    },
+    "ai_exposed_wagebill_public_services": {
+      "label": "Wages in AI-exposed jobs: public services",
+      "value": 137.91,
+      "unit": "ILS_bn",
+      "source": "Derived: wage bill × AI exposure share",
+      "url": "https://www.imf.org/en/publications/selected-issues-papers/issues/2026/07/13/the-impact-of-artificial-intelligence-on-israels-labor-market-577711",
+      "note": "wagebill_public_services × ai_exposure_public_services; assumes exposed jobs earn the industry average.",
+      "tier": "estimate",
+      "derived": true
+    },
+    "ai_exposed_persons_agriculture": {
+      "label": "Workers in AI-exposed jobs: agriculture",
+      "value": 7.0,
+      "unit": "persons_thousands",
+      "source": "Derived: employment × AI exposure share",
+      "url": "https://www.imf.org/-/media/files/publications/selected-issues-papers/2026/english/sipea2026061.pdf",
+      "note": "emp_agriculture × ai_exposure_agriculture. Exposure shares are for 2023; employment for 2025.",
+      "tier": "estimate",
+      "derived": true
+    },
+    "ai_exposed_wagebill_agriculture": {
+      "label": "Wages in AI-exposed jobs: agriculture",
+      "value": 1.12,
+      "unit": "ILS_bn",
+      "source": "Derived: wage bill × AI exposure share",
+      "url": "https://www.imf.org/-/media/files/publications/selected-issues-papers/2026/english/sipea2026061.pdf",
+      "note": "wagebill_agriculture × ai_exposure_agriculture; assumes exposed jobs earn the industry average.",
+      "tier": "estimate",
+      "derived": true
+    },
+    "ai_exposed_persons_other": {
+      "label": "Workers in AI-exposed jobs: other",
+      "value": 503.9,
+      "unit": "persons_thousands",
+      "source": "Derived: employment × AI exposure share",
+      "url": "https://www.imf.org/-/media/files/publications/selected-issues-papers/2026/english/sipea2026061.pdf",
+      "note": "emp_other × ai_exposure_other. Exposure shares are for 2023; employment for 2025.",
+      "tier": "estimate",
+      "derived": true
+    },
+    "ai_exposed_wagebill_other": {
+      "label": "Wages in AI-exposed jobs: other",
+      "value": 80.9,
+      "unit": "ILS_bn",
+      "source": "Derived: wage bill × AI exposure share",
+      "url": "https://www.imf.org/-/media/files/publications/selected-issues-papers/2026/english/sipea2026061.pdf",
+      "note": "wagebill_other × ai_exposure_other; assumes exposed jobs earn the industry average.",
+      "tier": "estimate",
+      "derived": true
+    },
+    "ai_exposed_persons_hightech": {
+      "label": "Workers in AI-exposed jobs: hightech",
+      "value": 384.4,
+      "unit": "count_thousands",
+      "source": "Derived: employment × AI exposure share",
+      "url": "https://boi.org.il/media/zkjdcwbe/5-chep-2024.pdf",
+      "note": "empjobs_hightech × ai_exposure_hightech. Exposure shares are for 2023; employment for 2025.",
+      "tier": "estimate",
+      "derived": true
+    },
+    "ai_exposed_wagebill_hightech": {
+      "label": "Wages in AI-exposed jobs: hightech",
+      "value": 152.64,
+      "unit": "ILS_bn",
+      "source": "Derived: wage bill × AI exposure share",
+      "url": "https://boi.org.il/media/zkjdcwbe/5-chep-2024.pdf",
+      "note": "wagebill_hightech × ai_exposure_hightech; assumes exposed jobs earn the industry average.",
+      "tier": "estimate",
+      "derived": true
+    },
+    "ai_exposed_persons_total": {
+      "label": "Workers in AI-exposed jobs",
+      "value": 2917.4,
+      "unit": "persons_thousands",
+      "source": "Derived: employed persons 2025 × IMF economy-wide exposure share (67.2%)",
+      "url": "https://www.imf.org/en/publications/selected-issues-papers/issues/2026/07/13/the-impact-of-artificial-intelligence-on-israels-labor-market-577711",
+      "tier": "estimate",
+      "derived": true
+    },
+    "ai_replace_persons_total": {
+      "label": "Workers exposed and at risk of replacement",
+      "value": 1002.9,
+      "unit": "persons_thousands",
+      "source": "Derived: employed persons 2025 × IMF share at risk of replacement (23.1%)",
+      "url": "https://www.imf.org/en/publications/selected-issues-papers/issues/2026/07/13/the-impact-of-artificial-intelligence-on-israels-labor-market-577711",
+      "tier": "estimate",
+      "derived": true
+    },
+    "ai_exposed_wagebill_total": {
+      "label": "Wages in AI-exposed jobs",
+      "value": 479.4,
+      "unit": "ILS_bn",
+      "source": "Derived: sum of the nine industries (wage bill × exposure share)",
+      "url": "https://www.imf.org/-/media/files/publications/selected-issues-papers/2026/english/sipea2026061.pdf",
+      "note": "Employee jobs covered by the Bank of Israel wage series; excludes the self-employed.",
+      "tier": "estimate",
+      "derived": true
+    },
+    "ai_income_tax_exposed": {
+      "label": "Income tax on wages in AI-exposed jobs",
+      "value": 59.4,
+      "unit": "ILS_bn",
+      "source": "Derived: wages in AI-exposed jobs × average income tax on wages (income tax on wages ÷ compensation of employees, 2025)",
+      "url": "https://www.boi.org.il/boi_files/Statistics/chapter6_english_2025.zip",
+      "note": "Average rate; exposed jobs pay above-average wages, so the real figure is likely higher.",
+      "tier": "estimate",
+      "derived": true
+    },
+    "ai_capital_raised_2025": {
+      "label": "Capital raised by Israeli tech, 2025",
+      "value": 14.6,
+      "unit": "USD_bn",
+      "source": "Israel Innovation Authority, 'The State of High-Tech 2026' annual report (covers 2025), Companies chapter p.33 (Innovation Authority adaptation of IVC data)",
+      "url": "https://innovationisrael.org.il/en/wp-content/uploads/sites/3/2026/05/The-State-of-High-Tech-2026Eng.pdf",
+      "note": "+30% vs 2024; includes SSI's $2bn round (Apr 2025). Other counts: IVC-LeumiTech ~$11bn/428 deals (narrower); SNC preliminary $15.6bn/717 deals."
+    },
+    "ai_core_share_of_capital": {
+      "label": "Share that went to core AI companies",
+      "value": 35.2,
+      "unit": "percent",
+      "source": "Israel Innovation Authority, 'The State of High-Tech 2026' annual report (covers 2025), p.40 chart 'Investments in Core AI Companies as a Share of Total Annual Investments'",
+      "url": "https://innovationisrael.org.il/en/wp-content/uploads/sites/3/2026/05/The-State-of-High-Tech-2026Eng.pdf",
+      "note": "Core AI = foundation models, AI infra, enabling tech (compute, chips); excludes firms merely using AI. 2022 12.7%, 2023 23.0%, 2024 27.0%. CAVEAT: the report's preface says 32.5% - internal inconsistency (likely a typo)."
+    },
+    "ai_core_capital_2025": {
+      "label": "Capital raised by core AI companies",
+      "value": 5.14,
+      "unit": "USD_bn",
+      "source": "Derived from IIA State of High-Tech 2026 (pp.33,40)",
+      "url": "https://innovationisrael.org.il/en/wp-content/uploads/sites/3/2026/05/The-State-of-High-Tech-2026Eng.pdf",
+      "note": "14.6 × 35.2%. Core AI = models, AI infrastructure, chips and compute; not companies that merely use AI. (The report preface says 32.5%, which would give $4.7bn.)",
+      "tier": "estimate",
+      "derived": true
+    },
+    "ai_capital_broad_2025": {
+      "label": "Capital raised by AI companies (broad)",
+      "value": 11.8,
+      "unit": "USD_bn",
+      "source": "DatA-IL / IVC second annual AI report, as reported by CTech (Calcalist)",
+      "url": "https://www.calcalistech.com/ctechnews/article/uziure8w9",
+      "note": "~500 (499) rounds; reported as ~89% of all Israeli high-tech investment (58% in 2024). Broad definition includes AI-applied companies, so not comparable with IIA's Core-AI 35%.",
+      "tier": "industry"
+    },
+    "ai_capital_broad_share": {
+      "label": "Share of capital to AI companies (broad)",
+      "value": 89,
+      "unit": "percent",
+      "source": "DatA-IL / IVC AI report via CTech",
+      "url": "https://www.calcalistech.com/ctechnews/article/uziure8w9",
+      "note": "Broad 'AI company' definition; 2024: 58%.",
+      "tier": "industry"
+    },
+    "ai_exits_2025": {
+      "label": "Exits announced in 2025",
+      "value": 84,
+      "unit": "USD_bn",
+      "source": "Israel Innovation Authority, 'The State of High-Tech 2026' annual report (covers 2025), p.41",
+      "url": "https://innovationisrael.org.il/en/wp-content/uploads/sites/3/2026/05/The-State-of-High-Tech-2026Eng.pdf",
+      "note": "198 exits. Wiz, CyberArk, Armis were announced in 2025 but approved/closed in 2026."
+    },
+    "ai_exits_excl_mega_2025": {
+      "label": "Exits excluding Wiz, CyberArk, Armis",
+      "value": 18.5,
+      "unit": "USD_bn",
+      "source": "Israel Innovation Authority, 'The State of High-Tech 2026' annual report (covers 2025), p.41",
+      "url": "https://innovationisrael.org.il/en/wp-content/uploads/sites/3/2026/05/The-State-of-High-Tech-2026Eng.pdf",
+      "note": "+12% vs 2024. Plus 8 IPOs worth $1.6bn (vs $0.39bn in 2024)."
+    },
+    "wiz_deal_value": {
+      "label": "Wiz sale to Google",
+      "value": 32,
+      "unit": "USD_bn",
+      "source": "Globes, 'Biggest-ever exit: Google completes Wiz acquisition' (11 Mar 2026)",
+      "url": "https://en.globes.co.il/en/article-1001537249",
+      "note": "Announced 18 March 2025; all-cash. Completed ~10-11 March 2026 (Globes 11 Mar 2026; BoI press release on dollar tax payments dated 11 Mar 2026).",
+      "tier": "industry"
+    },
+    "wiz_tax_paid": {
+      "label": "Tax paid on the Wiz sale (March 2026)",
+      "value": 8.7,
+      "unit": "ILS_bn",
+      "source": "Ynetnews (Gad Lior), 'After $32 billion Google deal, Wiz founders face multibillion-dollar tax demand in Israel'",
+      "url": "https://www.ynetnews.com/business/article/rkuti004kme",
+      "note": "Paid March 2026, mostly in USD under ITA/Accountant General/BoI arrangement (BoI press release 11 Mar 2026: https://boi.org.il/en/communication-and-publications/press-releases/11-03-26-en/ - no amount given). Globes says ~NIS 8bn paid. Tax Authority demanding a further ~NIS 8-20bn (reports differ: JPost NIS 8bn, Ynet >=10bn, Globes NIS 12bn/20bn); dispute open as of late Nov 2026. Falls in FY2026 revenue, not 2025.",
+      "tier": "industry"
+    },
+    "ai_companies_count": {
+      "label": "AI companies in Israel",
+      "value": 2000,
+      "unit": "count",
+      "source": "Israel Innovation Authority, 'The State of High-Tech 2025', p.34",
+      "url": "https://innovationisrael.org.il/wp-content/uploads/2025/12/Annual-Report-The-State-of-High-Tech-2025.pdf",
+      "note": "'Over 2,000'; 538 deep-tech AI (146 AI infrastructure, 392 applied). Lower bound."
+    },
+    "ai_expert_shortage": {
+      "label": "Shortage of AI experts",
+      "value": 2400,
+      "unit": "count",
+      "source": "Israel Innovation Authority, 'Strengthening the Global Leadership of Israeli High-Tech in the Age of AI' (draft for industry comments, April 2026) (IIA + Samuel Neaman Institute survey)",
+      "url": "https://innovationisrael.org.il/en/wp-content/uploads/sites/3/2026/05/AI-Strategy-2026-ENG.pdf",
+      "note": "Experts needed to support creation/growth of AI application companies."
+    },
+    "ai_national_program_budget": {
+      "label": "National AI programme budget, 2021-2026",
+      "value": 1.0,
+      "unit": "ILS_bn",
+      "source": "Bank of Israel Annual Report 2025, Box 1.2, p.25",
+      "url": "https://www.boi.org.il/media/hjeigbtl/full-report-2025-english.pdf",
+      "note": "TELEM-led National R&D Infrastructure Program for AI; launched Nov 2021."
+    },
+    "ai_nagel_proposal": {
+      "label": "Proposed national AI plan (not approved)",
+      "value": 25,
+      "unit": "ILS_bn",
+      "source": "Bank of Israel Annual Report 2025, Box 1.2, p.26",
+      "url": "https://www.boi.org.il/media/hjeigbtl/full-report-2025-english.pdf",
+      "note": "Proposal (Aug 2025), not approved budget: NIS 18bn compute/energy/ops, NIS 3bn academia/training, rest moonshots + National AI Institute."
+    },
+    "ai_supercomputer_gov": {
+      "label": "Government money for the national AI supercomputer",
+      "value": 0.16,
+      "unit": "ILS_bn",
+      "source": "Bank of Israel Annual Report 2025, Box 1.2, p.25",
+      "url": "https://www.boi.org.il/media/hjeigbtl/full-report-2025-english.pdf",
+      "note": "1,000 subsidised GPUs + 3,000 market GPUs (private investment ~3x). IIA: ~4,000 B200, total > NIS 0.5bn. Operating early 2026."
+    },
+    "tax_withheld_securities_2025": {
+      "label": "Tax withheld on securities gains, 2025",
+      "value": 7.472,
+      "unit": "ILS_bn",
+      "source": "MoF 'State tax revenues - December 2025', table p.6 row 'ניכויים מניירות ערך'",
+      "url": "https://www.gov.il/BlobFolder/news/press_13012026/he/PressReleases_files_press_13012026-file2.pdf",
+      "note": "2024: NIS 3.59bn; +102% real. Text: capital-market revenue +40% real in 2025. This is NOT total capital gains tax: gains of founders/option holders on exits are mostly paid via self-assessment/advance payments in other lines. No published total CGT figure found for 2025."
+    },
+    "hightech_goods_imports_usd": {
+      "label": "High-tech goods imports",
+      "value": 19.8,
+      "unit": "USD_bn",
+      "source": "CTech/Calcalist (30 Jul 2026) based on CBS annual foreign-trade data",
+      "url": "https://www.calcalistech.com/ctechnews/article/dt9mjo1vt",
+      "note": "+10.5% y/y; broad CBS 'high-tech' industry classification, not HS 8471/8542 specifically.",
+      "tier": "industry"
+    },
+    "nonresident_income_increase_usd": {
+      "label": "Rise in foreign owners' income from Israel, 2025",
+      "value": 11.8,
+      "unit": "USD_bn",
+      "source": "Bank of Israel Annual Report 2025, Ch.2 footnote 15",
+      "url": "https://www.boi.org.il/media/hjeigbtl/full-report-2025-english.pdf",
+      "note": "Year-on-year increase, not level. Includes reinvested earnings of foreign-owned (tech) firms."
+    },
+    "net_income_account_gdp": {
+      "label": "Net income paid abroad",
+      "value": -1.4,
+      "unit": "percent",
+      "source": "Bank of Israel Annual Report 2025, Table 2.6",
+      "url": "https://www.boi.org.il/media/hjeigbtl/full-report-2025-english.pdf",
+      "note": "2024: -0.5%."
+    },
+    "foreign_funded_rnd_share": {
+      "label": "Business R&D funded from abroad (2023)",
+      "value": 47,
+      "unit": "percent",
+      "source": "Israel Innovation Authority, 'The State of High-Tech 2026' annual report (covers 2025), p.46 (OECD data)",
+      "url": "https://innovationisrael.org.il/en/wp-content/uploads/sites/3/2026/05/The-State-of-High-Tech-2026Eng.pdf",
+      "note": "2023; OECD average 9%. Best official proxy for MNC weight; no official 2025 share of high-tech employees at MNC R&D centres found."
+    },
+    "multinationals_in_israel": {
+      "label": "Multinationals that opened in Israel since 2000",
+      "value": 511,
+      "unit": "count",
+      "source": "Israel Innovation Authority, 'The State of High-Tech 2026' annual report (covers 2025), p.44",
+      "url": "https://innovationisrael.org.il/en/wp-content/uploads/sites/3/2026/05/The-State-of-High-Tech-2026Eng.pdf",
+      "note": "35 new in 2025. IIA AI strategy (Apr 2026): 'more than 400 multinational R&D centers operate in Israel'."
+    },
+    "nvidia_israel_employees": {
+      "label": "Nvidia employees in Israel (approx.)",
+      "value": 5000,
+      "unit": "count",
+      "source": "Derived from IIA AI strategy (double to ~10,000) and press (Globes/Calcalist)",
+      "url": "https://innovationisrael.org.il/en/wp-content/uploads/sites/3/2026/05/AI-Strategy-2026-ENG.pdf",
+      "note": "Formula: 10,000 / 2. Not an official headcount.",
+      "tier": "estimate"
+    },
+    "nimbus_value": {
+      "label": "Project Nimbus government cloud tender (2021)",
+      "value": 1.2,
+      "unit": "USD_bn",
+      "source": "Times of Israel, 'Google, AWS win $1.2 billion Israel tender for cloud services' (2021)",
+      "url": "https://www.timesofisrael.com/google-aws-win-1-2-billion-israel-tender-for-cloud-services/",
+      "note": "Initial ~NIS 4bn; awarded 2021, multi-year (7 yrs + options up to 23). Not a 2025 flow.",
+      "tier": "industry"
+    },
+    "data_centers_electricity_share": {
+      "label": "Data centres' share of electricity (2024)",
+      "value": 0.5,
+      "unit": "percent",
+      "source": "Bank of Israel Annual Report 2025, Box 1.2 fn.10 (Electricity Authority, Knesset 25 Nov 2025)",
+      "url": "https://www.boi.org.il/media/hjeigbtl/full-report-2025-english.pdf",
+      "note": "Projected 5-7% by 2030."
+    },
+    "ai_productivity_low": {
+      "label": "AI productivity boost, low estimate",
+      "value": 0.1,
+      "unit": "pp_per_year",
+      "source": "Bank of Israel Annual Report 2025, Box 1.2 'National AI Infrastructure', p.24",
+      "url": "https://www.boi.org.il/media/hjeigbtl/full-report-2025-english.pdf",
+      "note": "Percentage points per year over the coming decade, advanced economies (Acemoglu 2025), cited from OECD. Not Israel-specific."
+    },
+    "ai_productivity_high": {
+      "label": "AI productivity boost, high estimate",
+      "value": 1.5,
+      "unit": "pp_per_year",
+      "source": "Bank of Israel Annual Report 2025, Box 1.2, p.24",
+      "url": "https://www.boi.org.il/media/hjeigbtl/full-report-2025-english.pdf",
+      "note": "pp/year (Goldman Sachs 2023). BoI says Israel is among countries highly exposed to AI's positive growth effects (Filippucci et al. 2026)."
     }
   },
   "caveats": [

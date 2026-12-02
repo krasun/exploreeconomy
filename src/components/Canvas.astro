@@ -7,7 +7,17 @@ import PanelTemplates from './PanelTemplates.astro';
 
 interface Props { data: RenderCanvas }
 const { data } = Astro.props;
-const { canvas, groups, nodes, edges, bounds, caption } = data;
+const { canvas, groups, nodes, edges, bounds, caption, lenses } = data;
+/** Lens attributes on a card or flow: which lenses keep it lit, and the lens it belongs to (hidden otherwise). */
+const lensAttrs = (x: { inLens: string[]; lens?: string }) => ({
+  'data-in-lens': x.inLens.length ? x.inLens.join(' ') : undefined,
+  'data-lens': x.lens,
+});
+/** Cards that get a what-if delta chip. */
+const deltaNodes = new Set(lenses.flatMap((l) => l.scenario ? [
+  ...l.scenario.payload.sectors.map((s) => s.node), ...Object.values(l.scenario.payload.targets),
+] : []));
+const lensPayload = Object.fromEntries(lenses.filter((l) => l.scenario).map((l) => [l.id, l.scenario!.payload]));
 
 const tones = ['blue', 'violet', 'green', 'amber', 'red', 'gray'];
 const nodeTitle: Record<string, string> = Object.fromEntries([...nodes, ...groups].map((n) => [n.id, n.title]));
@@ -66,7 +76,16 @@ const payload = Object.fromEntries(nodes.map((n) => [n.id, impactPayload(n)]));
         {groups.map((g) => <button type="button" data-jump={g.id}>{g.title}</button>)}
       </nav>
     )}
-    <button class="sources-btn" type="button" data-open="about">About</button>
+    <div class="hud-actions">
+      {lenses.map((l) => (
+        <button class="lens-btn" type="button" data-lens-toggle={l.id} aria-pressed="false" aria-label={l.button}
+          data-lens-frame={[...new Set(l.steps.flatMap((st) => st.focus))].join(' ')}>
+          <Icon name={l.icon} size={15} />
+          {l.buttonShort ? <><span class="lens-btn-full">{l.button}</span><span class="lens-btn-short" aria-hidden="true">{l.buttonShort}</span></> : l.button}
+        </button>
+      ))}
+      <button class="sources-btn" type="button" data-open="about">About</button>
+    </div>
   </header>
 
   <div class="cur-switch cur-float" role="group" aria-label="Currency">
@@ -97,7 +116,7 @@ const payload = Object.fromEntries(nodes.map((n) => [n.id, impactPayload(n)]));
         </defs>
         {edges.map((e) => (
           <g class={`edge edge--${e.kind} tone-${e.tone}${e.reveal ? ' is-reveal' : ''}`} data-edge={e.id} data-from={e.from} data-to={e.to}
-            data-quiet-for={quietFor(e)}>
+            data-quiet-for={quietFor(e)} {...lensAttrs(e)}>
             <path class="edge-line" d={e.d} marker-end={e.kind === 'flow' ? `url(#arrow-${e.tone})` : undefined}
               marker-start={e.both && e.kind === 'flow' ? `url(#arrow-${e.tone})` : undefined} />
           </g>
@@ -106,7 +125,7 @@ const payload = Object.fromEntries(nodes.map((n) => [n.id, impactPayload(n)]));
 
       {nodes.map((n) => (
         <button type="button" class={`node node--${n.variant} tone-${n.tone}`} data-node={n.id} data-group={n.group}
-          style={`left:${n.x}px;top:${n.y}px;width:${n.w}px;height:${n.h}px`}>
+          {...lensAttrs(n)} style={`left:${n.x}px;top:${n.y}px;width:${n.w}px;height:${n.h}px`}>
           <span class="node-head">
             <Icon name={n.icon} size={n.variant === 'item' ? 16 : 20} />
             <span class="node-title">{n.title}</span>
@@ -120,12 +139,24 @@ const payload = Object.fromEntries(nodes.map((n) => [n.id, impactPayload(n)]));
             </span>
           )}
           <span class="node-summary"><T t={n.summaryText} /></span>
+          {lenses.map((l) => {
+            const o = l.overlays[n.id];
+            return o && (o.barRatio !== undefined || o.barText) && (
+              <span class="node-lens" data-lens-part={l.id}>
+                {o.barRatio !== undefined && (
+                  <span class="share"><span class="share-bar"><span style={`width:${Math.min(100, o.barRatio * 100).toFixed(1)}%`} /></span></span>
+                )}
+                {o.barText && <span class="node-lens-text"><T t={o.barText} /></span>}
+              </span>
+            );
+          })}
+          {deltaNodes.has(n.id) && <span class="lens-delta" data-delta={n.id} hidden />}
         </button>
       ))}
 
       {edges.filter((e) => e.label).map((e) => (
         <button type="button" class={`flow-label tone-${e.tone}${e.reveal ? ' is-reveal' : ''}`} data-edge-label={e.id}
-          data-quiet-for={quietFor(e)}
+          data-quiet-for={quietFor(e)} {...lensAttrs(e)}
           data-from={e.from} data-to={e.to} style={`left:${e.label!.x}px;top:${e.label!.y}px`}
           aria-label={`${nodeTitle[e.from]} to ${nodeTitle[e.to]}: ${toText(flowText(e))}`}>
           {e.lines.map((l) => <span><T t={l} /></span>)}
@@ -150,6 +181,7 @@ const payload = Object.fromEntries(nodes.map((n) => [n.id, impactPayload(n)]));
 
   <PanelTemplates data={data} />
 
+  <script is:inline type="application/json" data-lens-payload set:html={JSON.stringify(lensPayload).replace(/</g, '\\u003c')}></script>
   <script is:inline type="application/json" data-impact set:html={JSON.stringify(payload).replace(/</g, '\\u003c')}></script>
 </div>
 

@@ -72,6 +72,10 @@ export function formatFigure(fig: Figure, ds: Dataset, mode: FormatMode = 'defau
       return both(`₪${group(value)}/mo`, `$${group(value / ds.usdIlsRate)}/mo`);
     case 'count_thousands':
       return value >= 1000 ? `${group(value / 1000, 2)} million` : `${group(value)}k`;
+    case 'count':
+      return group(value);
+    case 'pp_per_year':
+      return `${group(value, 1)} pp a year`;
     case 'years':
       return `${group(value, 1)} years`;
     case 'ILS_per_USD':

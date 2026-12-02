@@ -8,7 +8,7 @@ import { pct, dualMoney } from '../lib/format';
 
 interface Props { data: RenderCanvas }
 const { data } = Astro.props;
-const { canvas, dataset, groups, nodes, edges, sources } = data;
+const { canvas, dataset, groups, nodes, edges, sources, lenses } = data;
 const nodeTitle: Record<string, string> = Object.fromEntries([...nodes, ...groups].map((n) => [n.id, n.title]));
 const groupIds = new Set(groups.map((g) => g.id));
 const target = (id: string) => (groupIds.has(id) ? { 'data-jump': id } : { 'data-select': `node:${id}` });
@@ -31,6 +31,25 @@ const shareMap = (n: RenderNode) => new Map([...n.impact.out, ...n.impact.in].ma
         </div>
       )}
       <p class="lead"><T t={n.summaryText} /></p>
+      {lenses.map((l) => {
+        const o = l.overlays[n.id];
+        return o && (
+          <section class="lens-box" data-lens-part={l.id}>
+            <h3><Icon name={l.icon} size={13} />{l.button}</h3>
+            {o.barRatio !== undefined && (
+              <div class="share share--panel tone-blue">
+                <span class="share-bar"><span style={`width:${Math.min(100, o.barRatio * 100).toFixed(1)}%`} /></span>
+                {o.barText && <span class="share-text"><T t={o.barText} /></span>}
+              </div>
+            )}
+            {o.body.map((t) => <p><T t={t} /></p>)}
+            {o.stats.length > 0 && (
+              <dl class="stats">{o.stats.map((st) => <div><dt>{st.label}</dt><dd><T t={st.value} /></dd>{st.note && <span class="stat-note"><T t={st.note} /></span>}</div>)}</dl>
+            )}
+            <p class="lens-delta-panel" data-delta-panel={n.id} hidden></p>
+          </section>
+        );
+      })}
       {n.bodyText.map((t) => <p><T t={t} /></p>)}
       {n.statsText.length > 0 && (
         <dl class="stats">
@@ -68,7 +87,7 @@ const shareMap = (n: RenderNode) => new Map([...n.impact.out, ...n.impact.in].ma
                 // for money out: how much the receiver relies on it (replaces a separate "who depends" list)
                 const dep = dir === 'to' ? n.impact.dependsOn.find((d) => d.node === other) : undefined;
                 return (
-                  <li><button type="button" class="link" data-select={`edge:${e.id}`}>
+                  <li data-lens-part={e.lens}><button type="button" class="link" data-select={`edge:${e.id}`}>
                     <span class="flow-peer">{dir} {nodeTitle[other]}{dep && ` · ${pct(dep.share)} of their inflows`}</span>
                     <span class="flow-val"><T t={flowText(e) || nodeTitle[other]} /></span>
                     {f && f.share < 0.995 && (
@@ -105,6 +124,66 @@ const shareMap = (n: RenderNode) => new Map([...n.impact.out, ...n.impact.in].ma
     </template>
   ))}
 
+  {lenses.map((l) => (
+    <template data-tpl={`lens:${l.id}`}>
+      <p class="eyebrow">{l.button}</p>
+      <h2>{l.title}</h2>
+      {l.intro.map((t, i) => <p class={i === 0 ? 'lead' : undefined}><T t={t} /></p>)}
+      <ol class="lens-steps">
+        {l.steps.map((st, i) => (
+          <li class="lens-step">
+            <div class="lens-step-head">
+              <span class="lens-step-num">{i + 1}</span>
+              <h3>{st.title}</h3>
+              {st.focus.length > 0 && (
+                <button type="button" class="lens-focus" data-focus={st.focus.join(' ')}>
+                  <Icon name="locate-fixed" size={13} />Show on map
+                </button>
+              )}
+            </div>
+            {st.body.map((t) => <p><T t={t} /></p>)}
+            {st.stats.length > 0 && (
+              <dl class="stats">{st.stats.map((x) => <div><dt>{x.label}</dt><dd><T t={x.value} /></dd>{x.note && <span class="stat-note"><T t={x.note} /></span>}</div>)}</dl>
+            )}
+          </li>
+        ))}
+      </ol>
+      {l.scenario && (
+        <section class="scenario" data-scenario={l.id}>
+          <div class="lens-step-head">
+            <span class="lens-step-num">{l.steps.length + 1}</span>
+            <h3>{l.scenario.title}</h3>
+            <span class="tier tier-scenario">Scenario</span>
+          </div>
+          {l.scenario.body.map((t) => <p><T t={t} /></p>)}
+          <label class="scenario-label" for={`gain-${l.id}`}>
+            <span>{l.scenario.label}</span>
+            <output data-scenario-value>0%</output>
+          </label>
+          <input id={`gain-${l.id}`} class="scenario-range" type="range" min="0" max={l.scenario.payload.max}
+            step={l.scenario.payload.step} value="0" data-scenario-input />
+          <div class="scenario-scale" aria-hidden="true"><span>0%</span><span>{l.scenario.payload.max}%</span></div>
+          <dl class="stats scenario-out" data-scenario-out>
+            <div><dt>Extra value added (≈ GDP)</dt><dd data-out="gdp">—</dd></div>
+            <div><dt>Extra wages</dt><dd data-out="wages">—</dd></div>
+            <div><dt>Extra tax revenue</dt><dd data-out="tax">—</dd></div>
+            <div><dt>Extra imports</dt><dd data-out="imports">—</dd></div>
+          </dl>
+          <p class="scenario-hint" data-scenario-hint>Move the slider: the cards on the map show where the extra money lands.</p>
+          <button type="button" class="scenario-reset" data-scenario-reset hidden>Reset to 2025</button>
+          {l.scenario.note && <p class="fine"><T t={l.scenario.note} /></p>}
+        </section>
+      )}
+      {l.method.length > 0 && (
+        <section>
+          <h3>How this is worked out</h3>
+          <ul class="caveats">{l.method.map((t) => <li><T t={t} /></li>)}</ul>
+        </section>
+      )}
+      <Sources rows={rowsFor(l.refs)} />
+    </template>
+  ))}
+
   <template data-tpl="about">
     <p class="eyebrow">About</p>
     <h2>{canvas.title}, {dataset.year}</h2>
@@ -127,6 +206,13 @@ const shareMap = (n: RenderNode) => new Map([...n.impact.out, ...n.impact.in].ma
         </ul>
       </section>
     )}
+    {lenses.map((l) => l.method.length > 0 && (
+      <section>
+        <h3>{l.button}: how it is worked out</h3>
+        <p><button type="button" class="link" data-lens-open={l.id}>Open {l.button}</button></p>
+        <ul class="caveats">{l.method.map((t) => <li><T t={t} /></li>)}</ul>
+      </section>
+    ))}
     {(canvas.about?.caveats.length ?? 0) > 0 && (
       <section>
         <h3>Good to know</h3>
