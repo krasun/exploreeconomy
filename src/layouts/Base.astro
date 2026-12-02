@@ -61,6 +61,8 @@ const ld = [
         document.documentElement.dataset.currency = c === 'usd' ? 'usd' : 'ils';
       })();
     </script>
+    <!-- Pirsch Analytics (cookie-free), proxied first-party by the site's Worker: worker/index.ts -->
+    {!import.meta.env.DEV && <script is:inline defer src="/p/s.js" id="pianjs" data-hit-endpoint="/p/v" data-event-endpoint="/p/e" data-session-endpoint="/p/k"></script>}
   </head>
   <body class={bodyClass}>
     <slot />

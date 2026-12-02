@@ -1,0 +1,17 @@
+// Cloudflare Workers static site: the built pages in dist/ are served straight from assets.
+// worker/index.ts runs only for /p/* (first-party Pirsch Analytics proxy; secret PIRSCH_ACCESS_KEY).
+// Deploy: `npm run build && npx wrangler deploy`.
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "exploreeconomy",
+  "compatibility_date": "2026-11-23",
+  "compatibility_flags": ["global_fetch_strictly_public"],
+  "main": "./worker/index.ts",
+  "routes": [{ "pattern": "exploreeconomy.com", "custom_domain": true }],
+  "assets": {
+    "directory": "./dist",
+    "binding": "ASSETS",
+    // everything else is served straight from assets, without invoking the Worker
+    "run_worker_first": ["/p/*"]
+  }
+}
