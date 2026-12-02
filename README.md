@@ -42,7 +42,7 @@ src/components/Canvas.astro     renders a canvas (nodes, SVG edges, panel conten
 src/scripts/canvas.ts           client-side pan / zoom / selection
 ```
 
-Each country is one canvas at `/<slug>` (e.g. `/israel`); the home page `/` shows the default country (`DEFAULT_CANVAS` in `src/pages/index.astro`); to add a country, add a dataset and a canvas file.
+Each country is one canvas at `/<slug>` (e.g. `/israel`); the home page `/` lists every country as a card with a preview image (`public/previews/<slug>.jpg`); to add a country, add a dataset, a canvas file and a preview image.
 Each page has a canonical URL on `https://ExploreEconomy.com` (the `site` in `astro.config.mjs`), Open Graph and
 Twitter cards (`public/og/`), schema.org `Dataset` data (`src/lib/seo.ts`), a `sitemap.xml` and `robots.txt`, and a
 visually hidden text version of the whole map (`src/components/TextVersion.astro`) for search engines and screen readers.

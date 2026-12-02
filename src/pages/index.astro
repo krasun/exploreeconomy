@@ -1,16 +1,48 @@
 ---
+/** Home: one card per country, each a preview linking to its map. */
 import Base from '../layouts/Base.astro';
-import Canvas from '../components/Canvas.astro';
-import TextVersion from '../components/TextVersion.astro';
-import { canvases, getCanvas } from '../lib/load';
-import { canvasMeta } from '../lib/seo';
+import { canvases } from '../lib/load';
+import { toText } from '../lib/format';
+import { SITE_NAME } from '../lib/seo';
+import '../styles/home.css';
 
-/** Each country also has its own page at /<slug>; the home page shows the default one. */
-const DEFAULT_CANVAS = 'israel';
-const data = getCanvas(DEFAULT_CANVAS) ?? canvases[0];
-const meta = canvasMeta(data, Astro.site);
+const cards = canvases.map(({ canvas, caption, dataset }) => ({
+  href: `/${canvas.slug}`,
+  title: canvas.title,
+  meta: caption ? toText(caption) : String(dataset.year),
+  description: canvas.description,
+  image: `/previews/${canvas.slug}.jpg`,
+}));
+const description = 'Interactive maps of how money moves through an economy, from official open data.';
 ---
-<Base title={meta.title} description={meta.description} canonical={meta.path} jsonLd={meta.jsonLd}>
-  <Canvas data={data} />
-  <TextVersion data={data} view="interactive map" />
+<Base title={`${SITE_NAME}: interactive maps of how money moves through an economy`} description={description} canonical="/" bodyClass="page">
+  <main class="home">
+    <header class="home-head">
+      <h1>Explore Economy</h1>
+      <p>{description}</p>
+    </header>
+
+    <ul class="cards" role="list">
+      {cards.map((c) => (
+        <li>
+          <a class="card" href={c.href}>
+            <div class="card-img">
+              <img src={c.image} alt={`Map of ${c.title}'s economy: sectors and the money flowing between them`} width="1200" height="750" loading="eager" />
+            </div>
+            <div class="card-body">
+              <div class="card-title">
+                <h2>{c.title}</h2>
+                <span class="card-meta">{c.meta}</span>
+              </div>
+              <span class="card-desc">{c.description}</span>
+            </div>
+          </a>
+        </li>
+      ))}
+    </ul>
+
+    <footer class="home-foot">
+      Made by <a href="https://dmytrokrasun.com">Dmytro Krasun</a>
+    </footer>
+  </main>
 </Base>

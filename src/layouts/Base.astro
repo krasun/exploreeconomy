@@ -14,8 +14,10 @@ interface Props {
   image?: string;
   /** Extra JSON-LD object(s) describing the page. */
   jsonLd?: object | object[];
+  /** Class on <body>, e.g. "page" for a normal scrolling page. */
+  bodyClass?: string;
 }
-const { title, description = '', canonical, image = '/og/israel.png', jsonLd } = Astro.props;
+const { title, description = '', canonical, image = '/og/israel.png', jsonLd, bodyClass } = Astro.props;
 const url = new URL(canonical ?? Astro.url.pathname, Astro.site).href;
 const imageUrl = new URL(image, Astro.site).href;
 const ld = [
@@ -61,7 +63,7 @@ const ld = [
       })();
     </script>
   </head>
-  <body>
+  <body class={bodyClass}>
     <slot />
   </body>
 </html>
