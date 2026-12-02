@@ -62,7 +62,10 @@ const payload = Object.fromEntries(nodes.map((n) => [n.id, impactPayload(n)]));
         {groups.map((g) => <button type="button" data-jump={g.id}>{g.title}</button>)}
       </nav>
     )}
-    <button class="sources-btn" type="button" data-open="about">About</button>
+    <div class="head-actions">
+      <a class="sources-btn" href="/" title="All economies"><Icon name="layout-grid" size={15} /><span>All economies</span></a>
+      <button class="sources-btn" type="button" data-open="about">About</button>
+    </div>
   </header>
 
   <div class="cur-switch cur-float" role="group" aria-label="Currency">
