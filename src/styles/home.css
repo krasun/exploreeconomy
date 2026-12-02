@@ -51,7 +51,11 @@ html:has(> body.page), body.page { overscroll-behavior: auto; }
 .card-meta { font: 12px var(--mono); color: var(--ink-faint); white-space: nowrap; }
 .card-desc { display: block; margin-top: 6px; font-size: 14px; color: var(--ink-soft); }
 
-.home-foot { margin-top: auto; padding-top: 72px; font-size: 13px; color: var(--ink-faint); }
+.home-foot {
+  margin-top: auto; padding-top: 72px; font-size: 13px; color: var(--ink-faint);
+  /* credit on the left, the related project on the right; stacked when there is no room */
+  display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 24px;
+}
 .home-foot a { color: var(--ink-soft); text-decoration: underline; text-decoration-color: var(--border-strong); text-underline-offset: 3px; }
 .home-foot a:active { color: var(--ink); }
 
