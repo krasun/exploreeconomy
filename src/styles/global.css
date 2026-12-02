@@ -772,7 +772,10 @@ button, a, [role='button'], summary {
 }
 .panel .credit { margin: 6px 0 20px; font-size: 14px; color: var(--ink-soft); }
 .panel .credit a { color: var(--ink); font-weight: 500; text-decoration: underline; text-decoration-color: var(--border-strong); text-underline-offset: 3px; }
-.panel .credit a:hover { color: var(--tone-blue); text-decoration-color: currentColor; }
+@media (hover: hover) and (pointer: fine) {
+  .panel .credit a:hover { color: var(--tone-blue); text-decoration-color: currentColor; }
+}
+.panel .credit a:active { color: var(--tone-blue); }
 @media (max-width: 460px) {
   .crumb { font-size: 13.5px; }
   .hud-top .caption { display: none; }
