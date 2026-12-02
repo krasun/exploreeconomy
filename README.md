@@ -63,7 +63,7 @@ src/scripts/canvas.ts           client-side pan / zoom / selection
 src/scripts/lens.ts             lenses (AI impact): view switch, what-if slider and its maths
 ```
 
-Each country is one canvas at `/<slug>` (e.g. `/israel`); the home page `/` lists every country as a card with a preview image (`public/previews/<slug>.jpg`); to add a country, add a dataset, a canvas file and a preview image.
+Each country is one canvas at `/<slug>` (e.g. `/israel`); the home page `/` lists every country as a card with a preview image (`public/previews/<slug>.jpg`). To add a country, follow [docs/adding-a-country.md](docs/adding-a-country.md): what to research, the data rules and the files to add.
 Each page has a canonical URL on `https://ExploreEconomy.com` (the `site` in `astro.config.mjs`), Open Graph and
 Twitter cards (`public/og/`), schema.org `Dataset` data (`src/lib/seo.ts`), a `sitemap.xml` and `robots.txt`, and a
 visually hidden text version of the whole map (`src/components/TextVersion.astro`) for search engines and screen readers.
@@ -73,12 +73,14 @@ The build fails on schema errors, unknown node ids, unknown icons and unknown fi
 
 ```jsonc
 {
-  "year": 2024,
-  "usdIlsRate": 3.7,                       // used for {key:usd}
+  "year": 2025,
+  "currency": { "code": "ILS", "symbol": "₪", "name": "NIS" },
+  "usdRate": 3.45,                         // local units per USD, the year's average; drives the USD switch
+  "usdRateBasis": "the average of the Bank of Israel's daily rates in 2025",
   "figures": {
     "private_consumption": {
       "label": "Private consumption",
-      "value": 990, "unit": "ILS_bn",      // ILS_bn | USD_bn | percent | persons_thousands | ...
+      "value": 990, "unit": "LCU_bn",      // LCU_bn (local currency) | USD_bn | percent | persons_thousands | ...
       "basis": "National accounts, current prices",
       "source": "CBS — National accounts", "url": "https://...",
       "note": "...", "derived": false,
@@ -115,13 +117,14 @@ point a canvas at it with `"dataset"`.
 }
 ```
 
-- Placeholders: `{key}` formats a figure. Money (`ILS_bn`, `USD_bn`, `ILS_thousands`) is rendered in both currencies and the header switch (default NIS, `?currency=usd` in the URL, remembered per browser) shows one; never hard-code `₪`/`$` amounts in text. `{key:raw}` prints the number.
+- Placeholders: `{key}` formats a figure. Money (`LCU_bn`, `USD_bn`, `LCU_thousands`, ...) is rendered in the dataset's currency and in USD, and the switch (default local, `?currency=usd` in the URL, remembered per browser) shows one; never hard-code currency amounts in text. `{key:raw}` prints the number.
 - Endpoints: `"id"` (side picked automatically), `"id:side"`, or `"id:side@0.3"` (position along that side, 0–1).
 - Icons: any [Lucide](https://lucide.dev/icons) name in kebab-case (`landmark`, `graduation-cap`, ...).
 - Item cards: `"variant": "item"`, `"group": "<group id>"`, `"value": "{budget_defense}"` (big number) and
   `"share": "budget_defense/budget_total"` (share bar). `{a%b}` in any text prints a share as a percentage.
-- Groups: `"groups": [{ "id", "title", "subtitle", "tone", "x", "y", "w", "h" }]` draw a frame behind item cards,
+- Groups: `"groups": [{ "id", "title", "subtitle", "tone", "x", "y", "w", "h", "layout" }]` draw a frame behind item cards,
   appear as "jump to" buttons in the header, and can be edge endpoints (`#group:<id>` links zoom to them).
+  `"layout": { "side": "left", "cols": 3, "order": [...] }` lets `scripts/layout_groups.py` place the group and its cards.
 - Flow amounts: `"value": "key"` or `["key1","key2"]` (summed, money units), plus `"valueBack"` for two-way edges.
   Selecting a box then scales its arrows by amount, badges each flow with its share, and badges neighbours with
   how much of their inflows/outflows involve the selected box. `"reveal": true` edges (e.g. a budget item split

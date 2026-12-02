@@ -8,6 +8,10 @@ astro dev --background
 
 Manage the background server with `astro dev stop`, `astro dev status`, and `astro dev logs`.
 
+## Adding a country
+
+Follow [docs/adding-a-country.md](docs/adding-a-country.md): data rules (one reference year, official sources, every figure with a direct URL, derived figures marked), the research checklist and the files to add. No code changes are needed: currency, images and group layout come from the country's own files.
+
 ## Documentation
 
 Full documentation: https://docs.astro.build

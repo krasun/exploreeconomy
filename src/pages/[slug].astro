@@ -11,7 +11,7 @@ export function getStaticPaths() {
 const { data } = Astro.props as { data: RenderCanvas };
 const meta = canvasMeta(data, Astro.site);
 ---
-<Base title={meta.title} description={meta.description} canonical={meta.path} jsonLd={meta.jsonLd}>
+<Base title={meta.title} description={meta.description} canonical={meta.path} image={meta.image} jsonLd={meta.jsonLd}>
   <Canvas data={data} />
   <TextVersion data={data} view="interactive map" />
 </Base>

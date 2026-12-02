@@ -3,38 +3,45 @@ import type { Dataset, Figure } from './schema';
 const group = (n: number, digits = 0) =>
   n.toLocaleString('en-US', { minimumFractionDigits: digits, maximumFractionDigits: digits });
 
+/** A currency symbol before an amount: "₪612bn", "€1.2T", but "CHF 612bn" for letter codes. */
+export const sym = (symbol: string) => (/^[A-Za-z]+$/.test(symbol) ? `${symbol} ` : symbol);
+
 /** Money in billions → "₪612bn" / "₪1.62T" (trillions keep 2 decimals). */
-function money(bn: number, symbol: string) {
+export function money(bn: number, symbol: string) {
   const abs = Math.abs(bn);
   const sign = bn < 0 ? '−' : '';
-  if (abs >= 1000) return `${sign}${symbol}${group(abs / 1000, 2)}T`;
-  if (abs >= 100) return `${sign}${symbol}${group(abs)}bn`;
-  return `${sign}${symbol}${group(abs, 1)}bn`;
+  const s = sym(symbol);
+  if (abs >= 1000) return `${sign}${s}${group(abs / 1000, 2)}T`;
+  if (abs >= 100) return `${sign}${s}${group(abs)}bn`;
+  return `${sign}${s}${group(abs, 1)}bn`;
 }
+
+/** What the formatter needs from a dataset to print money. */
+export type CurrencyInfo = Pick<Dataset, 'currency' | 'usdRate'>;
 
 export type FormatMode = 'default' | 'usd' | 'raw';
 
 /*
  * Currency: every money amount is emitted in BOTH currencies as a marker
- * "\uE000<NIS>\uE001<USD>\uE002". toHtml() turns it into two spans and the page shows one of them,
- * depending on the NIS / USD switch. toText() picks one for plain-text places (aria-labels).
+ * "\uE000<local>\uE001<USD>\uE002". toHtml() turns it into two spans and the page shows one of them,
+ * depending on the local / USD switch. toText() picks one for plain-text places (aria-labels).
  */
 const M0 = '\uE000', M1 = '\uE001', M2 = '\uE002';
 const MARK = /\uE000([^\uE001]*)\uE001([^\uE002]*)\uE002/g;
-const both = (ils: string, usd: string) => `${M0}${ils}${M1}${usd}${M2}`;
+export const both = (local: string, usd: string) => `${M0}${local}${M1}${usd}${M2}`;
 
-/** An NIS-billion amount in both currencies. */
-export const dualMoney = (bn: number, ds: Dataset) => both(money(bn, '₪'), money(bn / ds.usdIlsRate, '$'));
+/** A local-currency amount in billions, in both currencies. */
+export const dualMoney = (bn: number, ds: CurrencyInfo) => both(money(bn, ds.currency.symbol), money(bn / ds.usdRate, '$'));
 
 const escapeHtml = (s: string) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 
 export function toHtml(s: string): string {
-  return escapeHtml(s).replace(MARK, (_, ils: string, usd: string) =>
-    `<span class="cur"><span class="cur-ils">${ils}</span><span class="cur-usd">${usd}</span></span>`);
+  return escapeHtml(s).replace(MARK, (_, local: string, usd: string) =>
+    `<span class="cur"><span class="cur-local">${local}</span><span class="cur-usd">${usd}</span></span>`);
 }
 
-export function toText(s: string, currency: 'ils' | 'usd' = 'ils'): string {
-  return s.replace(MARK, (_, ils: string, usd: string) => (currency === 'ils' ? ils : usd));
+export function toText(s: string, currency: 'local' | 'usd' = 'local'): string {
+  return s.replace(MARK, (_, local: string, usd: string) => (currency === 'local' ? local : usd));
 }
 
 export { pct };
@@ -42,12 +49,13 @@ export { pct };
 export function formatFigure(fig: Figure, ds: Dataset, mode: FormatMode = 'default'): string {
   const { value, unit } = fig;
   if (mode === 'raw') return String(value);
+  const L = sym(ds.currency.symbol);
   switch (unit) {
     // money is always shown in both currencies; the page switch picks one (":usd" is kept for old configs)
-    case 'ILS_bn':
+    case 'LCU_bn':
       return dualMoney(value, ds);
     case 'USD_bn':
-      return dualMoney(value * ds.usdIlsRate, ds);
+      return dualMoney(value * ds.usdRate, ds);
     case 'percent':
     case 'percent_gdp':
       // keep a second decimal only when the source has one (e.g. a 4.25% policy rate)
@@ -59,17 +67,17 @@ export function formatFigure(fig: Figure, ds: Dataset, mode: FormatMode = 'defau
       return value >= 1000 ? `${group(value / 1000, 2)} million` : `${group(value)}k`;
     case 'persons_millions':
       return `${group(value, 2)} million`;
-    case 'ILS_thousands':
+    case 'LCU_thousands':
       {
-        const k = (v: number, sym: string) => (v >= 1000 ? `${sym}${group(v / 1000, 2)}m` : `${sym}${group(v)}k`);
-        return both(k(value, '₪'), k(value / ds.usdIlsRate, '$'));
+        const k = (v: number, s: string) => (v >= 1000 ? `${s}${group(v / 1000, 2)}m` : `${s}${group(v)}k`);
+        return both(k(value, L), k(value / ds.usdRate, '$'));
       }
-    case 'jobs_per_ILS_million':
-      return both(`${group(value, 1)} jobs per ₪1m`, `${group(value * ds.usdIlsRate, 1)} jobs per $1m`);
+    case 'jobs_per_LCU_million':
+      return both(`${group(value, 1)} jobs per ${L}1m`, `${group(value * ds.usdRate, 1)} jobs per $1m`);
     case 'ratio':
       return `${value < 0 ? '−' : ''}${group(Math.abs(value), 1)}×`;
-    case 'ILS_per_month':
-      return both(`₪${group(value)}/mo`, `$${group(value / ds.usdIlsRate)}/mo`);
+    case 'LCU_per_month':
+      return both(`${L}${group(value)}/mo`, `$${group(value / ds.usdRate)}/mo`);
     case 'count_thousands':
       return value >= 1000 ? `${group(value / 1000, 2)} million` : `${group(value)}k`;
     case 'count':
@@ -78,8 +86,8 @@ export function formatFigure(fig: Figure, ds: Dataset, mode: FormatMode = 'defau
       return `${group(value, 1)} pp a year`;
     case 'years':
       return `${group(value, 1)} years`;
-    case 'ILS_per_USD':
-      return `₪${group(value, 2)}`;
+    case 'LCU_per_USD':
+      return `${L}${group(value, 2)}`;
     default:
       return `${group(value, value % 1 ? 1 : 0)} ${unit}`;
   }

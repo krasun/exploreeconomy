@@ -1,7 +1,23 @@
 /** Page titles, descriptions and structured data for a canvas page. */
+import { existsSync } from 'node:fs';
+import { join } from 'node:path';
 import type { RenderCanvas } from './load';
 
 export const SITE_NAME = 'Explore Economy';
+
+/**
+ * A country's images, by convention: public/og/<slug>.png (1200×630, social preview) and
+ * public/previews/<slug>.jpg (1200×750, home page card). A missing one is left out with a warning,
+ * so a new country builds before its screenshots exist.
+ */
+export function canvasImages(slug: string) {
+  const find = (path: string, what: string) => {
+    if (existsSync(join(process.cwd(), 'public', path))) return `/${path}`;
+    console.warn(`[canvas] ${slug}: no ${what} at public/${path}`);
+    return undefined;
+  };
+  return { og: find(`og/${slug}.png`, 'social preview image'), preview: find(`previews/${slug}.jpg`, 'home page preview') };
+}
 
 export function canvasMeta(data: RenderCanvas, site: URL | undefined) {
   const { canvas, dataset: ds, sources } = data;
@@ -21,5 +37,5 @@ export function canvasMeta(data: RenderCanvas, site: URL | undefined) {
     variableMeasured: [...new Set(sources.map((s) => s.label ?? s.key))].slice(0, 60),
     citation: (canvas.about?.sources ?? []).map((s) => s.url),
   };
-  return { path, title, description, jsonLd };
+  return { path, title, description, jsonLd, image: canvasImages(canvas.slug).og };
 }

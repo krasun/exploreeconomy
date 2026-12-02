@@ -4,12 +4,13 @@
  * Read by screen readers and search engines; visually hidden because the map shows the same thing.
  */
 import type { RenderCanvas } from '../lib/load';
+import { sym } from '../lib/format';
 
 interface Props { data: RenderCanvas; view?: string }
 const { data, view = 'map' } = Astro.props;
 const { canvas, dataset: ds, nodes, groups, edges, sources } = data;
 const MARK = /([^]*)([^]*)/g;
-/** Both currencies, as plain text: "₪1.2 trillion ($330 billion)". */
+/** Both currencies, as plain text: "₪1.2T ($330bn)". */
 const txt = (s?: string) => (s ?? '').replace(MARK, '$1 ($2)');
 const title: Record<string, string> = Object.fromEntries([...nodes, ...groups].map((n) => [n.id, n.title]));
 const sectors = nodes.filter((n) => !n.group);
@@ -49,6 +50,6 @@ const flowLine = (e: (typeof edges)[number]) =>
   <ul>
     {(canvas.about?.sources ?? []).map((s) => <li><a href={s.url}>{s.name}</a>{s.what && `: ${s.what}`}</li>)}
   </ul>
-  <p>{sources.length} figures, each from official open data for {ds.year}. Dollar amounts use ₪{ds.usdIlsRate.toFixed(3)} per $1.</p>
+  <p>{sources.length} figures, each from official open data for {ds.year}. Dollar amounts use {sym(ds.currency.symbol)}{ds.usdRate.toFixed(3)} per $1.</p>
   <p>Made by <a href="https://dmytrokrasun.com">Dmytro Krasun</a>.</p>
 </article>

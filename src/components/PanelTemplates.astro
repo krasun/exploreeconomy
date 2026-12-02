@@ -4,7 +4,7 @@ import Icon from './Icon.astro';
 import Sources from './Sources.astro';
 import T from './T.astro';
 import type { RenderCanvas, RenderEdge, RenderNode, SourceRow } from '../lib/load';
-import { pct, dualMoney } from '../lib/format';
+import { pct, dualMoney, sym } from '../lib/format';
 
 interface Props { data: RenderCanvas }
 const { data } = Astro.props;
@@ -190,8 +190,8 @@ const shareMap = (n: RenderNode) => new Map([...n.impact.out, ...n.impact.in].ma
     <p class="credit">Made by <a href="https://dmytrokrasun.com" target="_blank" rel="noopener">Dmytro Krasun</a> · <a href="https://github.com/krasun/exploreeconomy" target="_blank" rel="noopener">Source on GitHub</a></p>
     {(canvas.about?.intro ?? []).map((t) => <p><T t={t} /></p>)}
     <p>
-      Amounts are in current prices. Switch between NIS and USD at the bottom right; dollars use
-      ₪{dataset.usdIlsRate.toFixed(3)} per $1, the average of the Bank of Israel's daily rates in {dataset.year}.
+      Amounts are in current prices. Switch between {dataset.currency.name} and USD at the bottom right; dollars use
+      {sym(dataset.currency.symbol)}{dataset.usdRate.toFixed(3)} per $1{dataset.usdRateBasis ? `, ${dataset.usdRateBasis}` : `, the ${dataset.year} average`}.
     </p>
     {(canvas.about?.sources.length ?? 0) > 0 && (
       <section>

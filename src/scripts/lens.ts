@@ -5,9 +5,8 @@
  *
  * State lives in the URL (?view=ai&gain=2), so a link reproduces the view.
  */
-import type { Dataset } from '../lib/schema';
 import type { ScenarioPayload } from '../lib/load';
-import { dualMoney, toHtml } from '../lib/format';
+import { both, money as fmtMoney, sym, toHtml } from '../lib/format';
 import { SHEET_QUERY } from './sheet';
 
 export interface ScenarioResult {
@@ -19,11 +18,11 @@ export interface ScenarioResult {
   corporateTax: number;
   tax: number;
   imports: number;
-  /** node id → extra value added (NIS bn) */
+  /** node id → extra value added (local currency, bn) */
   bySector: Record<string, number>;
 }
 
-/** g% more output from the AI-exposed share of each sector. All amounts NIS bn, one year, first round only. */
+/** g% more output from the AI-exposed share of each sector. All amounts local currency bn, one year, first round only. */
 export function computeScenario(p: ScenarioPayload, gainPct: number): ScenarioResult {
   const g = gainPct / 100;
   const bySector: Record<string, number> = {};
@@ -62,13 +61,12 @@ export function initLens(root: HTMLElement, hooks: Hooks) {
   let gain = 0;
 
   const money = (bn: number, p: ScenarioPayload) => {
-    const ds = { usdIlsRate: p.usdIlsRate } as Dataset;
-    // amounts under ₪1bn read better in millions
+    // amounts under 1bn read better in millions
     if (Math.abs(bn) < 1) {
-      const m = (v: number, sym: string) => `${sym}${Math.round(v * 1000).toLocaleString('en-US')}m`;
-      return toHtml(`+${m(bn, '₪')}+${m(bn / p.usdIlsRate, '$')}`);
+      const m = (v: number, s: string) => `+${sym(s)}${Math.round(v * 1000).toLocaleString('en-US')}m`;
+      return toHtml(both(m(bn, p.currency.symbol), m(bn / p.usdRate, '$')));
     }
-    return toHtml(dualMoney(bn, ds).replace(//, '+').replace(//, '+'));
+    return toHtml(both(`+${fmtMoney(bn, p.currency.symbol)}`, `+${fmtMoney(bn / p.usdRate, '$')}`));
   };
 
   function syncUrl() {

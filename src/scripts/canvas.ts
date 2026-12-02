@@ -652,19 +652,19 @@ export function initCanvas(root: HTMLElement) {
     else if (e.key === '0') fitTo(bounds);
   });
 
-  /* ---------- currency switch (NIS / USD), remembered per browser ---------- */
+  /* ---------- currency switch (local / USD), remembered per browser ---------- */
 
   const CUR_KEY = 'canvas-currency';
-  function setCurrency(cur: 'ils' | 'usd') {
+  function setCurrency(cur: 'local' | 'usd') {
     document.documentElement.dataset.currency = cur;
     root.querySelectorAll<HTMLButtonElement>('[data-currency]').forEach((b) =>
       b.setAttribute('aria-pressed', String(b.dataset.currency === cur)));
     try { localStorage.setItem(CUR_KEY, cur); } catch { /* storage unavailable */ }
   }
   root.querySelectorAll<HTMLButtonElement>('[data-currency]').forEach((b) =>
-    b.addEventListener('click', () => setCurrency(b.dataset.currency as 'ils' | 'usd')));
+    b.addEventListener('click', () => setCurrency(b.dataset.currency as 'local' | 'usd')));
   // the inline script in <head> already chose the initial currency (URL param or saved choice)
-  setCurrency(document.documentElement.dataset.currency === 'usd' ? 'usd' : 'ils');
+  setCurrency(document.documentElement.dataset.currency === 'usd' ? 'usd' : 'local');
 
   /* ---------- lenses (e.g. the AI view) ---------- */
 

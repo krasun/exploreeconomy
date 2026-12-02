@@ -33,9 +33,9 @@ export interface RenderEdge {
   refs: string[];
   reveal: boolean;
   showFor?: 'both' | 'from' | 'to';
-  /** NIS bn, from → to. */
+  /** Local currency, bn, from → to. */
   amount?: number;
-  /** NIS bn, to → from (two-way edges). */
+  /** Local currency, bn, to → from (two-way edges). */
   amountBack?: number;
   /** Shown only while this lens is on. */
   lens?: string;
@@ -82,7 +82,7 @@ export interface RenderNode extends Omit<CanvasNode, 'w' | 'h'> {
 
 type Stat = { label: string; value: string; note?: string };
 
-/** Numbers the what-if slider needs on the client (NIS bn and plain ratios). */
+/** Numbers the what-if slider needs on the client (local currency bn and plain ratios). */
 export interface ScenarioPayload {
   max: number;
   step: number;
@@ -91,7 +91,8 @@ export interface ScenarioPayload {
   corporateTaxRate: number;
   importsPerVa: number;
   targets: { wages: string; tax: string; profits: string; imports: string };
-  usdIlsRate: number;
+  currency: { code: string; symbol: string; name: string };
+  usdRate: number;
 }
 
 export interface RenderLens {
@@ -143,9 +144,9 @@ function resolve(canvas: Canvas, file: string): RenderCanvas {
     return (Array.isArray(keys) ? keys : [keys]).reduce((sum, k) => {
       const f = ds.figures[k];
       if (!f) throw new Error(`[canvas] Unknown figure "${k}" in value of ${where}`);
-      if (f.unit === 'ILS_bn') return sum + f.value;
-      if (f.unit === 'USD_bn') return sum + f.value * ds.usdIlsRate;
-      throw new Error(`[canvas] value "${k}" in ${where} must be money (ILS_bn/USD_bn), got ${f.unit}`);
+      if (f.unit === 'LCU_bn') return sum + f.value;
+      if (f.unit === 'USD_bn') return sum + f.value * ds.usdRate;
+      throw new Error(`[canvas] value "${k}" in ${where} must be money (LCU_bn/USD_bn), got ${f.unit}`);
     }, 0);
   };
 
@@ -299,8 +300,8 @@ function resolveLens(l: Lens, file: string, ds: Dataset, nodes: RenderNode[], ed
   };
   const bn = (k: string) => {
     const fig = figure(k);
-    if (fig.unit === 'ILS_bn') return fig.value;
-    if (fig.unit === 'USD_bn') return fig.value * ds.usdIlsRate;
+    if (fig.unit === 'LCU_bn') return fig.value;
+    if (fig.unit === 'USD_bn') return fig.value * ds.usdRate;
     throw new Error(`[canvas] ${where}: "${k}" must be money, got ${fig.unit}`);
   };
   const percent = (k: string) => {
@@ -356,7 +357,8 @@ function resolveLens(l: Lens, file: string, ds: Dataset, nodes: RenderNode[], ed
         corporateTaxRate: rate(sc.corporateTaxRate),
         importsPerVa: percent(sc.importContent) / percent(sc.domesticValueAdded),
         targets: sc.targets,
-        usdIlsRate: ds.usdIlsRate,
+        currency: ds.currency,
+        usdRate: ds.usdRate,
       },
     };
   }

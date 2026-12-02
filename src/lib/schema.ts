@@ -6,7 +6,7 @@ export const figureSchema = z.object({
   /** Human-readable name; falls back to the key. */
   label: z.string().optional(),
   value: z.number(),
-  /** ILS_bn | USD_bn | percent | persons_thousands | ... */
+  /** LCU_bn (local currency, billions) | USD_bn | percent | persons_thousands | ... */
   unit: z.string(),
   basis: z.string().optional(),
   source: z.string(),
@@ -19,9 +19,13 @@ export const figureSchema = z.object({
 
 export const datasetSchema = z.object({
   year: z.number().int(),
-  currency: z.string().default('ILS'),
-  usdIlsRate: z.number().positive(),
-  usdIlsRateSource: z.string().optional(),
+  /** The country's currency: ISO code, symbol printed before amounts (e.g. "₪", "€", "CHF") and short name for the switch. */
+  currency: z.object({ code: z.string(), symbol: z.string(), name: z.string() }),
+  /** Local currency units per US dollar, the year's average; converts every LCU_* amount for the USD switch. */
+  usdRate: z.number().positive(),
+  usdRateSource: z.string().optional(),
+  /** How the rate was taken, for the About panel, e.g. "the average of the Bank of Israel's daily rates in 2025". */
+  usdRateBasis: z.string().optional(),
   figures: z.record(z.string(), figureSchema),
   caveats: z.array(z.string()).default([]),
 });
@@ -188,6 +192,12 @@ export const groupSchema = z.object({
   y: z.number(),
   w: z.number().positive(),
   h: z.number().positive(),
+  /** For scripts/layout_groups.py: the side of the core diagram the group sits on, cards per row, card order. */
+  layout: z.object({
+    side: sideSchema,
+    cols: z.number().int().positive().default(3),
+    order: z.array(z.string()).optional(),
+  }).optional(),
 });
 
 export const canvasSchema = z.object({

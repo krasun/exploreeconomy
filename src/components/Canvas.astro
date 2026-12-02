@@ -89,7 +89,7 @@ const payload = Object.fromEntries(nodes.map((n) => [n.id, impactPayload(n)]));
   </header>
 
   <div class="cur-switch cur-float" role="group" aria-label="Currency">
-    <button type="button" data-currency="ils" aria-pressed="true">₪ NIS</button>
+    <button type="button" data-currency="local" aria-pressed="true">{data.dataset.currency.symbol} {data.dataset.currency.name}</button>
     <button type="button" data-currency="usd" aria-pressed="false">$ USD</button>
   </div>
 
