@@ -113,3 +113,7 @@ point a canvas at it with `"dataset"`.
 - Tones: `blue` (default), `violet`, `green`, `amber`, `red`, `gray`.
 
 `research/` holds the raw research notes the dataset was built from.
+
+## License
+
+[MIT](LICENSE). The license covers the code and the configs in this repository. The figures come from the official sources linked next to each one, and those sources' own terms apply to the data.
