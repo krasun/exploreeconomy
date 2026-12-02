@@ -1,0 +1,24 @@
+---
+import type { SourceRow } from '../lib/load';
+import T from './T.astro';
+interface Props { rows: SourceRow[]; heading?: string; open?: boolean }
+const { rows, heading = 'Sources', open = false } = Astro.props;
+---
+{rows.length > 0 && (
+  <details class="sources" open={open}>
+    <summary>{heading} <span class="count">{rows.length}</span></summary>
+    <ul>
+      {rows.map((r) => (
+        <li>
+          <div class="src-top">
+            <span class="src-name">{r.name}</span>
+            <span class="src-val"><T t={r.formatted} /></span>
+          </div>
+          {r.basis && <div class="src-basis">{r.basis}{r.derived && ' · derived'}</div>}
+          {r.note && <div class="src-note">{r.note}</div>}
+          <a href={r.url} target="_blank" rel="noopener noreferrer">{r.source} ↗</a>
+        </li>
+      ))}
+    </ul>
+  </details>
+)}

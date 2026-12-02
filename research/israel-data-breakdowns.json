@@ -1,0 +1,538 @@
+{
+  "year": 2025,
+  "currency": "ILS",
+  "usdIlsRate": 3.4529,
+  "figures": {
+    "budget_total": {
+      "label": "General government expenditure, sum of functions",
+      "value": 953.868,
+      "unit": "ILS_bn",
+      "basis": "General government (central + local + NII + NPIs), national-accounts basis, expenditure by function ('type of intervention'), current + capital expenditure, 2025, NIS current prices",
+      "source": "Bank of Israel Annual Report 2025, Statistical Appendix, Table 6.A.8 'General Government Expenditure, by Type of Intervention' (based on CBS data, Mar-2026 vintage), NIS million row",
+      "url": "https://www.boi.org.il/boi_files/Statistics/chapter6_english_2025.zip",
+      "note": "Sum of Table 6.A.8 columns: public goods 251.67 (defence + administrative) + government services 540.08 (education, health, housing & community, culture & religion, social security & welfare) + economic services 75.12 + financing expenses 76.23 + miscellaneous 10.77 = 953.87. That is 45.24% of GDP (BoI's GDP). The dataset's general_government_total_expenditure (949.6, Table 6.A.2(2)) is 4.27bn lower. Table 6.A.8 footnote c says the housing and economic-services figures exclude the reduction of revenue from state land sales, so they are larger than in 6.A.2.",
+      "derived": true
+    },
+    "budget_defense": {
+      "label": "Defence",
+      "value": 179.449,
+      "unit": "ILS_bn",
+      "basis": "General government (central + local + NII + NPIs), national-accounts basis, expenditure by function ('type of intervention'), current + capital expenditure, 2025, NIS current prices",
+      "source": "Bank of Israel Annual Report 2025, Statistical Appendix, Table 6.A.8 'General Government Expenditure, by Type of Intervention' (based on CBS data, Mar-2026 vintage), NIS million row, col. 2",
+      "url": "https://www.boi.org.il/boi_files/Statistics/chapter6_english_2025.zip",
+      "note": "General-government defence expenditure, current + capital, incl. defence imports, excl. taxes on defence imports. That is 8.51% of GDP. It is broader than the dataset's defense_expenditure (158.0, national-accounts defence consumption only).",
+      "derived": false
+    },
+    "budget_education": {
+      "label": "Education",
+      "value": 137.456,
+      "unit": "ILS_bn",
+      "basis": "General government (central + local + NII + NPIs), national-accounts basis, expenditure by function ('type of intervention'), current + capital expenditure, 2025, NIS current prices",
+      "source": "Bank of Israel Annual Report 2025, Statistical Appendix, Table 6.A.8 'General Government Expenditure, by Type of Intervention' (based on CBS data, Mar-2026 vintage), NIS million row, col. 6",
+      "url": "https://www.boi.org.il/boi_files/Statistics/chapter6_english_2025.zip",
+      "note": "6.52% of GDP.",
+      "derived": false
+    },
+    "budget_health": {
+      "label": "Health",
+      "value": 109.722,
+      "unit": "ILS_bn",
+      "basis": "General government (central + local + NII + NPIs), national-accounts basis, expenditure by function ('type of intervention'), current + capital expenditure, 2025, NIS current prices",
+      "source": "Bank of Israel Annual Report 2025, Statistical Appendix, Table 6.A.8 'General Government Expenditure, by Type of Intervention' (based on CBS data, Mar-2026 vintage), NIS million row, col. 7",
+      "url": "https://www.boi.org.il/boi_files/Statistics/chapter6_english_2025.zip",
+      "note": "5.20% of GDP.",
+      "derived": false
+    },
+    "budget_welfare": {
+      "label": "Social security and welfare (incl. NII benefits)",
+      "value": 248.799,
+      "unit": "ILS_bn",
+      "basis": "General government (central + local + NII + NPIs), national-accounts basis, expenditure by function ('type of intervention'), current + capital expenditure, 2025, NIS current prices",
+      "source": "Bank of Israel Annual Report 2025, Statistical Appendix, Table 6.A.8 'General Government Expenditure, by Type of Intervention' (based on CBS data, Mar-2026 vintage), NIS million row, col. 10",
+      "url": "https://www.boi.org.il/boi_files/Statistics/chapter6_english_2025.zip",
+      "note": "11.80% of GDP. Includes NII benefits (127.5bn in the dataset), other transfers to households and welfare services.",
+      "derived": false
+    },
+    "budget_interest": {
+      "label": "Financing expenses (interest)",
+      "value": 76.229,
+      "unit": "ILS_bn",
+      "basis": "General government (central + local + NII + NPIs), national-accounts basis, expenditure by function ('type of intervention'), current + capital expenditure, 2025, NIS current prices",
+      "source": "Bank of Israel Annual Report 2025, Statistical Appendix, Table 6.A.8 'General Government Expenditure, by Type of Intervention' (based on CBS data, Mar-2026 vintage), NIS million row, col. 15",
+      "url": "https://www.boi.org.il/boi_files/Statistics/chapter6_english_2025.zip",
+      "note": "3.62% of GDP. Matches the dataset's domestic interest 68.12 + interest abroad 8.107 = 76.23.",
+      "derived": false
+    },
+    "budget_infrastructure": {
+      "label": "Economic services (incl. transport infrastructure investment)",
+      "value": 75.116,
+      "unit": "ILS_bn",
+      "basis": "General government (central + local + NII + NPIs), national-accounts basis, expenditure by function ('type of intervention'), current + capital expenditure, 2025, NIS current prices",
+      "source": "Bank of Israel Annual Report 2025, Statistical Appendix, Table 6.A.8 'General Government Expenditure, by Type of Intervention' (based on CBS data, Mar-2026 vintage), NIS million row, col. 11",
+      "url": "https://www.boi.org.il/boi_files/Statistics/chapter6_english_2025.zip",
+      "note": "3.56% of GDP. Components: direct subsidies on production 18.16, capital transfers and credit benefits 15.42, investment in transport infrastructure 19.97, other economic services 21.56 (derived). Excludes the land-sale revenue offset (footnote c).",
+      "derived": false
+    },
+    "budget_transport_infrastructure": {
+      "label": "Of which: investment in transport infrastructure",
+      "value": 19.975,
+      "unit": "ILS_bn",
+      "basis": "General government (central + local + NII + NPIs), national-accounts basis, expenditure by function ('type of intervention'), current + capital expenditure, 2025, NIS current prices",
+      "source": "Bank of Israel Annual Report 2025, Statistical Appendix, Table 6.A.8 'General Government Expenditure, by Type of Intervention' (based on CBS data, Mar-2026 vintage), NIS million row, col. 14",
+      "url": "https://www.boi.org.il/boi_files/Statistics/chapter6_english_2025.zip",
+      "note": "Sub-item of budget_infrastructure; do not add it to the sum. 0.95% of GDP.",
+      "derived": false
+    },
+    "budget_public_order": {
+      "label": "Administrative services (general administration, foreign relations, public order, police, judiciary)",
+      "value": 72.224,
+      "unit": "ILS_bn",
+      "basis": "General government (central + local + NII + NPIs), national-accounts basis, expenditure by function ('type of intervention'), current + capital expenditure, 2025, NIS current prices",
+      "source": "Bank of Israel Annual Report 2025, Statistical Appendix, Table 6.A.8 'General Government Expenditure, by Type of Intervention' (based on CBS data, Mar-2026 vintage), NIS million row, col. 3",
+      "url": "https://www.boi.org.il/boi_files/Statistics/chapter6_english_2025.zip",
+      "note": "3.43% of GDP. BoI does not publish public order & safety on its own. Per the table's Explanations sheet, this column covers general administration, foreign relations, public order, police and the judiciary, so it overstates public order alone.",
+      "derived": false
+    },
+    "budget_other": {
+      "label": "Other functions (housing & community, culture/sport/religion, miscellaneous)",
+      "value": 54.873,
+      "unit": "ILS_bn",
+      "basis": "General government (central + local + NII + NPIs), national-accounts basis, expenditure by function ('type of intervention'), current + capital expenditure, 2025, NIS current prices",
+      "source": "Derived from Bank of Israel Annual Report 2025, Statistical Appendix, Table 6.A.8 'General Government Expenditure, by Type of Intervention' (based on CBS data, Mar-2026 vintage), NIS million row",
+      "url": "https://www.boi.org.il/boi_files/Statistics/chapter6_english_2025.zip",
+      "note": "Residual: housing & community services 16.70 + culture, entertainment, sport & religion 27.40 + miscellaneous 10.77 = 54.87. Together with the items above it sums to budget_total.",
+      "derived": true
+    },
+    "va_total": {
+      "label": "Gross value added, whole economy (basic prices)",
+      "value": 1936.794,
+      "unit": "ILS_bn",
+      "basis": "Gross value added at basic prices, by industry (ISIC Rev.4 / Israeli 2011 classification), production approach, 2025, current prices, CBS Oct-2026 vintage",
+      "source": "CBS Time-Series Databank (series API), National Accounts > GDP at basic prices, production approach, annual, current prices (updated 24-Oct-2026), series 66436",
+      "url": "https://apis.cbs.gov.il/series/data/list?id=66436&startPeriod=01-2025&endPeriod=12-2025&format=json&download=false&lang=en",
+      "note": "GVA 1,936.8 + net taxes on products 191.5 (series 66449) = 2,128.3 = the dataset's gdp_nominal. By sector: business sector 1,384.4, public services 353.8, ownership of dwellings 198.6.",
+      "derived": false
+    },
+    "va_manufacturing": {
+      "label": "Manufacturing, mining & quarrying (B+C)",
+      "value": 256.954,
+      "unit": "ILS_bn",
+      "basis": "Gross value added at basic prices, by industry (ISIC Rev.4 / Israeli 2011 classification), production approach, 2025, current prices, CBS Oct-2026 vintage",
+      "source": "CBS Time-Series Databank (series API), National Accounts > GDP at basic prices, production approach, annual, current prices (updated 24-Oct-2026), series 66444",
+      "url": "https://apis.cbs.gov.il/series/data/list?id=66444&startPeriod=01-2025&endPeriod=12-2025&format=json&download=false&lang=en",
+      "note": "13.3% of GVA. Excluding diamonds: 256.1 (series 66450). Includes high-tech manufacturing.",
+      "derived": false
+    },
+    "va_construction": {
+      "label": "Construction (F)",
+      "value": 103.011,
+      "unit": "ILS_bn",
+      "basis": "Gross value added at basic prices, by industry (ISIC Rev.4 / Israeli 2011 classification), production approach, 2025, current prices, CBS Oct-2026 vintage",
+      "source": "CBS Time-Series Databank (series API), National Accounts > GDP at basic prices, production approach, annual, current prices (updated 24-Oct-2026), series 66441",
+      "url": "https://apis.cbs.gov.il/series/data/list?id=66441&startPeriod=01-2025&endPeriod=12-2025&format=json&download=false&lang=en",
+      "note": "5.3% of GVA.",
+      "derived": false
+    },
+    "va_trade": {
+      "label": "Wholesale & retail trade, accommodation & food (G+I)",
+      "value": 206.775,
+      "unit": "ILS_bn",
+      "basis": "Gross value added at basic prices, by industry (ISIC Rev.4 / Israeli 2011 classification), production approach, 2025, current prices, CBS Oct-2026 vintage",
+      "source": "CBS Time-Series Databank (series API), National Accounts > GDP at basic prices, production approach, annual, current prices (updated 24-Oct-2026), series 66446 + 66806",
+      "url": "https://apis.cbs.gov.il/series/data/list?id=66446,66806&startPeriod=01-2025&endPeriod=12-2025&format=json&download=false&lang=en",
+      "note": "Trade & repair of vehicles (G) 164.72 + accommodation & food (I) 42.05. 10.7% of GVA.",
+      "derived": true
+    },
+    "va_info_comm": {
+      "label": "Information & communication (J)",
+      "value": 247.5,
+      "unit": "ILS_bn",
+      "basis": "Gross value added at basic prices, by industry (ISIC Rev.4 / Israeli 2011 classification), production approach, 2025, current prices, CBS Oct-2026 vintage",
+      "source": "CBS Time-Series Databank (series API), National Accounts > GDP at basic prices, production approach, annual, current prices (updated 24-Oct-2026), series 66443",
+      "url": "https://apis.cbs.gov.il/series/data/list?id=66443&startPeriod=01-2025&endPeriod=12-2025&format=json&download=false&lang=en",
+      "note": "12.8% of GVA. Includes software/computer programming, the core of services high-tech.",
+      "derived": false
+    },
+    "va_finance": {
+      "label": "Financial & insurance activities (K)",
+      "value": 110.336,
+      "unit": "ILS_bn",
+      "basis": "Gross value added at basic prices, by industry (ISIC Rev.4 / Israeli 2011 classification), production approach, 2025, current prices, CBS Oct-2026 vintage",
+      "source": "CBS Time-Series Databank (series API), National Accounts > GDP at basic prices, production approach, annual, current prices (updated 24-Oct-2026), series 66447",
+      "url": "https://apis.cbs.gov.il/series/data/list?id=66447&startPeriod=01-2025&endPeriod=12-2025&format=json&download=false&lang=en",
+      "note": "5.7% of GVA.",
+      "derived": false
+    },
+    "va_real_estate": {
+      "label": "Real estate activities (L) + ownership of dwellings",
+      "value": 238.416,
+      "unit": "ILS_bn",
+      "basis": "Gross value added at basic prices, by industry (ISIC Rev.4 / Israeli 2011 classification), production approach, 2025, current prices, CBS Oct-2026 vintage",
+      "source": "CBS Time-Series Databank (series API), National Accounts > GDP at basic prices, production approach, annual, current prices (updated 24-Oct-2026), series 66807 + 66438",
+      "url": "https://apis.cbs.gov.il/series/data/list?id=66807,66438&startPeriod=01-2025&endPeriod=12-2025&format=json&download=false&lang=en",
+      "note": "Real estate activities (L) 39.82 + ownership of dwellings (incl. imputed rent of owner-occupiers) 198.59. 12.3% of GVA.",
+      "derived": true
+    },
+    "va_public_services": {
+      "label": "Public administration & defence, education, health & social work (O+P+Q)",
+      "value": 399.864,
+      "unit": "ILS_bn",
+      "basis": "Gross value added at basic prices, by industry (ISIC Rev.4 / Israeli 2011 classification), production approach, 2025, current prices, CBS Oct-2026 vintage",
+      "source": "CBS Time-Series Databank (series API), National Accounts > GDP at basic prices, production approach, annual, current prices (updated 24-Oct-2026), series 66810 + 66811 + 66812",
+      "url": "https://apis.cbs.gov.il/series/data/list?id=66810,66811,66812&startPeriod=01-2025&endPeriod=12-2025&format=json&download=false&lang=en",
+      "note": "O 166.79 + P 116.72 + Q 116.35 = 399.86 (20.6% of GVA). This is an industry basis, so it includes private education and health providers. The institutional 'public services' sector is 353.83 (series 66437).",
+      "derived": true
+    },
+    "va_agriculture": {
+      "label": "Agriculture, forestry & fishing (A)",
+      "value": 27.237,
+      "unit": "ILS_bn",
+      "basis": "Gross value added at basic prices, by industry (ISIC Rev.4 / Israeli 2011 classification), production approach, 2025, current prices, CBS Oct-2026 vintage",
+      "source": "CBS Time-Series Databank (series API), National Accounts > GDP at basic prices, production approach, annual, current prices (updated 24-Oct-2026), series 66440",
+      "url": "https://apis.cbs.gov.il/series/data/list?id=66440&startPeriod=01-2025&endPeriod=12-2025&format=json&download=false&lang=en",
+      "note": "1.4% of GVA.",
+      "derived": false
+    },
+    "va_other": {
+      "label": "Other industries (utilities, transport, professional & admin services, arts & other)",
+      "value": 346.7,
+      "unit": "ILS_bn",
+      "basis": "Gross value added at basic prices, by industry (ISIC Rev.4 / Israeli 2011 classification), production approach, 2025, current prices, CBS Oct-2026 vintage",
+      "source": "Derived from CBS Time-Series Databank (series API), National Accounts > GDP at basic prices, production approach, annual, current prices (updated 24-Oct-2026)",
+      "url": "https://apis.cbs.gov.il/series/data/list?id=66436,66445,66442,66808,66809,66794&startPeriod=01-2025&endPeriod=12-2025&format=json&download=false&lang=en",
+      "note": "Residual of va_total. Equals electricity & water (D+E) 32.37 + transport & storage (H) 73.12 + professional, scientific & technical (M) 125.65 + administrative & support (N) 59.12 + arts/other services/households (R+S+T) 56.45 = 346.70 (the published series sum to within 0.001bn).",
+      "derived": true
+    },
+    "va_hightech": {
+      "label": "High-tech sector product (CBS high-tech definition)",
+      "value": 352.0,
+      "unit": "ILS_bn",
+      "basis": "High-tech industries' product (value added) as estimated by CBS and published by the Israel Innovation Authority, 2025, current prices",
+      "source": "Israel Innovation Authority, 'The State of High-Tech 2026' annual report and press release of 2-Jun-2026 (based on CBS estimates)",
+      "url": "https://innovationisrael.org.il/en/press_release/israeli-high-tech-report-2026/",
+      "note": "About NIS 352bn, up 8.2% in real terms; it accounts for ~50% of 2025 GDP growth. CBS high-tech definition: high-tech manufacturing (pharma, computers/electronics/optical, aircraft) + high-tech services (telecom, computer programming, R&D, etc.). It overlaps J, M and manufacturing, so it is not additive with the other va_ items. 352/1,936.8 GVA = 18.2%, consistent with the published 18.3% share, which appears to be on a value-added (basic prices) basis. 352/2,128.3 GDP = 16.5%. Report PDF: https://innovationisrael.org.il/en/wp-content/uploads/sites/3/2026/05/The-State-of-High-Tech-2026Eng.pdf. The IIA site blocks automated fetching, so the figures were verified via its search-indexed page and a syndicated copy of the press release.",
+      "derived": false
+    },
+    "va_hightech_share_pct": {
+      "label": "High-tech share of GDP (product)",
+      "value": 18.3,
+      "unit": "percent",
+      "basis": "High-tech product as % of national product, CBS estimate (IIA publication)",
+      "source": "Israel Innovation Authority, 'The State of High-Tech 2026' (CBS estimates)",
+      "url": "https://innovationisrael.org.il/en/press_release/israeli-high-tech-report-2026/",
+      "note": "Up from 17.7% in 2024. IIA notes CBS can revise these estimates back up to four years.",
+      "derived": false
+    },
+    "employees_hightech": {
+      "label": "High-tech employees",
+      "value": 400.0,
+      "unit": "persons_thousands",
+      "basis": "Employees in high-tech industries (CBS definition), 2025 annual average",
+      "source": "Israel Innovation Authority, 'The State of High-Tech 2026' press release, 2-Jun-2026 (based on CBS data)",
+      "url": "https://innovationisrael.org.il/en/press_release/israeli-high-tech-report-2026/",
+      "note": "About 400,000 = 11.4% of all employed persons (+2.3-2.5% vs 2024). R&D employees fell by ~3,500 (first decline in over a decade); their share of high-tech employment fell from 51% to 49%. This is a rounded figure.",
+      "derived": false
+    },
+    "exports_goods": {
+      "label": "Exports of goods (national accounts)",
+      "value": 286.681,
+      "unit": "ILS_bn",
+      "basis": "National accounts exports of goods and services, current prices (CBS Oct-2026 vintage)",
+      "source": "CBS, Macro-Economic Statistics Quarterly, Apr-Jun 2026, Table 1.5 'Export of goods and services', original data at current prices, 2025 row",
+      "url": "https://www.cbs.gov.il/he/publications/doclib/2026/macro_q202602/e_print.pdf",
+      "note": "Goods = manufacturing excl. diamonds (incl. mining) 274.522 + agriculture 5.153 + diamonds 7.006. With exports_services this sums to the dataset's exports_goods_services 599.532.",
+      "derived": false
+    },
+    "exports_services": {
+      "label": "Exports of services (national accounts)",
+      "value": 312.852,
+      "unit": "ILS_bn",
+      "basis": "National accounts exports of goods and services, current prices (CBS Oct-2026 vintage)",
+      "source": "CBS, Macro-Economic Statistics Quarterly, Apr-Jun 2026, Table 1.5 'Export of goods and services', original data at current prices, 2025 row",
+      "url": "https://www.cbs.gov.il/he/publications/doclib/2026/macro_q202602/e_print.pdf",
+      "note": "Services = tourism 10.953 + other services incl. start-ups 301.899. Excluding start-up companies: 304.452, so start-ups = 8.400 (derived).",
+      "derived": false
+    },
+    "exports_manufacturing_ex_diamonds_na": {
+      "label": "Of which goods: manufacturing (incl. mining) excl. diamonds",
+      "value": 274.522,
+      "unit": "ILS_bn",
+      "basis": "National accounts exports of goods and services, current prices (CBS Oct-2026 vintage)",
+      "source": "CBS, Macro-Economic Statistics Quarterly, Apr-Jun 2026, Table 1.5 'Export of goods and services', original data at current prices, 2025 row",
+      "url": "https://www.cbs.gov.il/he/publications/doclib/2026/macro_q202602/e_print.pdf",
+      "note": "National-accounts basis. It is much larger than the customs-based manufacturing exports (182.55, CBS foreign-trade statistics). CBS does not itemise the gap in these sources.",
+      "derived": false
+    },
+    "exports_tourism": {
+      "label": "Exports of tourism services (incoming tourism)",
+      "value": 10.953,
+      "unit": "ILS_bn",
+      "basis": "National accounts exports of goods and services, current prices (CBS Oct-2026 vintage)",
+      "source": "CBS, Macro-Economic Statistics Quarterly, Apr-Jun 2026, Table 1.5 'Export of goods and services', original data at current prices, 2025 row",
+      "url": "https://www.cbs.gov.il/he/publications/doclib/2026/macro_q202602/e_print.pdf",
+      "note": "Compare 18.220 in 2023 and 8.229 in 2024 (same table). BoP survey basis: travel services $3,231m (CBS series 84398).",
+      "derived": false
+    },
+    "exports_startups": {
+      "label": "Exports of start-up companies (services)",
+      "value": 8.4,
+      "unit": "ILS_bn",
+      "basis": "National accounts exports of goods and services, current prices (CBS Oct-2026 vintage)",
+      "source": "Derived from CBS, Macro-Economic Statistics Quarterly, Apr-Jun 2026, Table 1.5 'Export of goods and services', original data at current prices, 2025 row",
+      "url": "https://www.cbs.gov.il/he/publications/doclib/2026/macro_q202602/e_print.pdf",
+      "note": "Total services 312.852 minus services excl. start-up companies 304.452. CBS series 84397 gives $2,488m for start-ups and exceptional intangible transactions.",
+      "derived": true
+    },
+    "exports_diamonds": {
+      "label": "Exports of diamonds (net)",
+      "value": 7.006,
+      "unit": "ILS_bn",
+      "basis": "National accounts exports of goods and services, current prices (CBS Oct-2026 vintage)",
+      "source": "CBS, Macro-Economic Statistics Quarterly, Apr-Jun 2026, Table 1.5 'Export of goods and services', original data at current prices, 2025 row",
+      "url": "https://www.cbs.gov.il/he/publications/doclib/2026/macro_q202602/e_print.pdf",
+      "note": "National-accounts diamonds column. Customs basis, net: 7.031 (worked 5.113 + wholesale 1.918; CBS series 824368, 824367). Gross worked diamonds: 12.53. Exports fell sharply after US tariffs (BoI Annual Report 2025, ch. 2).",
+      "derived": false
+    },
+    "exports_hightech_services_usd": {
+      "label": "Exports of high-tech industry services (excl. start-ups)",
+      "value": 63.351,
+      "unit": "USD_bn",
+      "basis": "CBS services-exports survey (BoP basis), services exported by high-tech industries excl. start-up companies, 2025, monthly original data summed",
+      "source": "CBS Time-Series Databank, Exports of services, Table 2, series 84409 (updated 13-Aug-2026)",
+      "url": "https://apis.cbs.gov.il/series/data/list?id=84409&startPeriod=01-2025&endPeriod=12-2025&format=json&download=false&lang=en",
+      "note": "$63.35bn of $92.65bn total services exports (68.4%; series 84396). Includes computer programming & related (ISIC 62) $52.94bn (series 84413) and scientific R&D (ISIC 72) $9.19bn (series 84418). The BoP USD services total converts to more than the NA NIS total, because of the conversion method.",
+      "derived": false
+    },
+    "exports_hightech_services": {
+      "label": "Exports of high-tech industry services (excl. start-ups), NIS",
+      "value": 218.745,
+      "unit": "ILS_bn",
+      "basis": "USD value converted at the BoI 2025 average rate 3.4529",
+      "source": "Derived from CBS series 84409",
+      "url": "https://apis.cbs.gov.il/series/data/list?id=84409&startPeriod=01-2025&endPeriod=12-2025&format=json&download=false&lang=en",
+      "note": "63.351 x 3.4529 = 218.7. As a share check: 68.4% of NA services exports 312.85 = 213.9.",
+      "derived": true
+    },
+    "exports_goods_customs_total": {
+      "label": "Exports of goods, foreign-trade (customs) statistics, net",
+      "value": 193.178,
+      "unit": "ILS_bn",
+      "basis": "CBS foreign-trade statistics, goods exports net of returned exports, NIS current prices, 2025 (sum of monthly original data)",
+      "source": "CBS Time-Series Databank, Foreign Trade > Exports by commodity group, net (2011 classification), series 220019 (updated 8-Nov-2026)",
+      "url": "https://apis.cbs.gov.il/series/data/list?id=220019&startPeriod=01-2025&endPeriod=12-2025&format=json&download=false&lang=en",
+      "note": "$56,036m (series 19). This is the total for the customs-basis items below (chemicals/pharma, electronics, other). It is about NIS 93.5bn below the national-accounts goods exports (286.68).",
+      "derived": false
+    },
+    "exports_chemicals_pharma": {
+      "label": "Exports of chemicals & pharmaceuticals (ISIC 20+21)",
+      "value": 42.657,
+      "unit": "ILS_bn",
+      "basis": "CBS foreign-trade statistics, manufacturing exports by industry (2011 classification), NIS, 2025",
+      "source": "CBS Time-Series Databank, series 824158 (chemicals) + 824175 (pharmaceuticals)",
+      "url": "https://apis.cbs.gov.il/series/data/list?id=824158,824175&startPeriod=01-2025&endPeriod=12-2025&format=json&download=false&lang=en",
+      "note": "Chemicals and chemical products 35.885 ($10.38bn) + pharmaceuticals 6.772 ($1.96bn) = $12.34bn. Customs basis.",
+      "derived": true
+    },
+    "exports_electronics_chips": {
+      "label": "Exports of computer, electronic & optical products (ISIC 26)",
+      "value": 62.347,
+      "unit": "ILS_bn",
+      "basis": "CBS foreign-trade statistics, manufacturing exports by industry/technology intensity, NIS, 2025",
+      "source": "CBS Time-Series Databank, series 824232 ($: 624232)",
+      "url": "https://apis.cbs.gov.il/series/data/list?id=824232,624232,824233&startPeriod=01-2025&endPeriod=12-2025&format=json&download=false&lang=en",
+      "note": "$18.09bn. Of which electronic components and boards (ISIC 261, incl. chips) NIS 19.08bn / $5.55bn (series 824233/624233). Customs basis.",
+      "derived": false
+    },
+    "exports_hightech_manufacturing_usd": {
+      "label": "Exports of high-technology manufacturing industries (OECD intensity)",
+      "value": 22.063,
+      "unit": "USD_bn",
+      "basis": "CBS foreign-trade statistics, manufacturing exports by technological intensity, 2025",
+      "source": "CBS Time-Series Databank, series 624362 (NIS: 824362)",
+      "url": "https://apis.cbs.gov.il/series/data/list?id=624362,824362&startPeriod=01-2025&endPeriod=12-2025&format=json&download=false&lang=en",
+      "note": "NIS 76.03bn. = computers/electronics/optical $18.09bn + air & spacecraft $2.02bn + pharmaceuticals $1.96bn. High-tech manufacturing is 42.0% of manufacturing exports excl. diamonds ($52.48bn).",
+      "derived": false
+    },
+    "exports_goods_other_customs": {
+      "label": "Other goods exports, customs basis (residual)",
+      "value": 81.144,
+      "unit": "ILS_bn",
+      "basis": "CBS foreign-trade statistics, NIS, 2025",
+      "source": "Derived from CBS series 220019, 824367, 824368, 824158, 824175, 824232",
+      "url": "https://apis.cbs.gov.il/series/data/list?id=220019,824367,824368,824158,824175,824232&startPeriod=01-2025&endPeriod=12-2025&format=json&download=false&lang=en",
+      "note": "Customs total 193.178 - net diamonds 7.031 - chemicals & pharma 42.657 - electronics 62.347. Includes agriculture 5.16, machinery & metal products 25.61, medical instruments 8.03, aircraft 6.91, refined petroleum 3.33, food 4.84 etc., net of returned exports (-1.56).",
+      "derived": true
+    },
+    "exports_hightech_usd": {
+      "label": "High-tech exports, goods + services",
+      "value": 85.414,
+      "unit": "USD_bn",
+      "basis": "High-tech industry services exports (excl. start-ups) + high-tech manufacturing goods exports, CBS series",
+      "source": "Derived from CBS series 84409 + 624362; matches the Israel Innovation Authority's 'about $85bn'",
+      "url": "https://apis.cbs.gov.il/series/data/list?id=84409,624362&startPeriod=01-2025&endPeriod=12-2025&format=json&download=false&lang=en",
+      "note": "63.35 + 22.06 = 85.41. NIS at 3.4529: 294.9bn. IIA (State of High-Tech 2026) gives ~$85bn = 58% of total exports: https://innovationisrael.org.il/en/press_release/israeli-high-tech-report-2026/",
+      "derived": true
+    },
+    "exports_hightech_share_pct": {
+      "label": "High-tech share of exports",
+      "value": 58.236,
+      "unit": "percent",
+      "basis": "High-tech exports / (customs goods exports excl. diamonds + total services exports), USD",
+      "source": "Derived from CBS series 84409, 624362, 19, 624367, 624368, 84396; Israel Innovation Authority publishes 58%",
+      "url": "https://innovationisrael.org.il/en/press_release/israeli-high-tech-report-2026/",
+      "note": "85.41 / (54.02 goods excl. diamonds + 92.65 services) = 58.2%. IIA's published figure: 58%. As a share of NA exports converted to USD (599.5/3.4529 = 173.6): 49.2%.",
+      "derived": true
+    },
+    "exports_defense_usd": {
+      "label": "Defence exports, contracts signed (SIBAT)",
+      "value": 19.2,
+      "unit": "USD_bn",
+      "basis": "Value of defence export deals SIGNED in 2025 (contracts, not shipments or deliveries); not a national-accounts flow",
+      "source": "Israel Ministry of Defense / SIBAT, 2025 defence exports report (press release, Jun 2026)",
+      "url": "https://mod.gov.il/en/press-releases/press-room/all-time-defense-export-record-israel-crosses-the-19-billion-threshold",
+      "note": "Record for the 5th year running (2024: $14.8bn). Government-to-government deals ~$10bn (over half). Missiles, rockets & air defence 29%, observation & optronics 22%. Europe 36%, Asia-Pacific 32%. Because these are contract values that may be delivered over several years, do not add them to or compare them directly with the export flows above.",
+      "derived": false
+    },
+    "exports_defense": {
+      "label": "Defence exports, contracts signed (SIBAT), NIS",
+      "value": 66.296,
+      "unit": "ILS_bn",
+      "basis": "USD contract value converted at the BoI 2025 average rate 3.4529",
+      "source": "Derived from Israel MoD / SIBAT",
+      "url": "https://mod.gov.il/en/press-releases/press-room/all-time-defense-export-record-israel-crosses-the-19-billion-threshold",
+      "note": "19.2 x 3.4529. Contracts signed, not shipments.",
+      "derived": true
+    },
+    "exports_goods_share_us": {
+      "label": "Share of goods exports to the USA",
+      "value": 26.048,
+      "unit": "percent",
+      "basis": "CBS foreign-trade statistics by country, goods exports excl. ships, aircraft and diamonds, USD, 2025",
+      "source": "Derived from CBS Time-Series Databank series 11200 (USA) / 11849 (grand total)",
+      "url": "https://apis.cbs.gov.il/series/data/list?id=11200,11849&startPeriod=01-2025&endPeriod=12-2025&format=json&download=false&lang=en",
+      "note": "$13.99bn of $53.70bn. BoI Statistical Appendix Table 2.A.42 (Mar-2026 vintage): 26.0%.",
+      "derived": true
+    },
+    "exports_goods_share_eu": {
+      "label": "Share of goods exports to the EU-27",
+      "value": 28.612,
+      "unit": "percent",
+      "basis": "CBS foreign-trade statistics by country, goods exports excl. ships, aircraft and diamonds, USD, 2025",
+      "source": "Derived from CBS Time-Series Databank series 13621 (EU) / 11849 (grand total)",
+      "url": "https://apis.cbs.gov.il/series/data/list?id=13621,11849&startPeriod=01-2025&endPeriod=12-2025&format=json&download=false&lang=en",
+      "note": "$15.37bn of $53.70bn. All Europe: $17.82bn = 33.2% (series 221706). BoI Table 2.A.42 shows 30.8% for the EU-27 (earlier vintage; the table's column order also makes it ambiguous). This file uses the CBS figure.",
+      "derived": true
+    },
+    "imports_goods": {
+      "label": "Imports of goods f.o.b., excl. defence (national accounts)",
+      "value": 321.272,
+      "unit": "ILS_bn",
+      "basis": "National accounts imports, current prices (CBS Oct-2026 vintage)",
+      "source": "CBS, Macro-Economic Statistics Quarterly, Apr-Jun 2026, Table 1.6 'Import of goods and services', original data at current prices, 2025 row",
+      "url": "https://www.cbs.gov.il/he/publications/doclib/2026/macro_q202602/e_print.pdf",
+      "note": "With imports_services 194.735 and imports_defense 27.396 this sums to the dataset's imports_goods_services 543.403. On a c.i.f. basis, goods excl. defence = 338.249 (other goods 302.223 + diamonds 6.915 + fuel, ships & aircraft 29.111).",
+      "derived": false
+    },
+    "imports_services": {
+      "label": "Imports of services excl. defence (national accounts)",
+      "value": 194.735,
+      "unit": "ILS_bn",
+      "basis": "National accounts imports, current prices",
+      "source": "CBS, Macro-Economic Statistics Quarterly, Apr-Jun 2026, Table 1.6 'Import of goods and services', original data at current prices, 2025 row",
+      "url": "https://www.cbs.gov.il/he/publications/doclib/2026/macro_q202602/e_print.pdf",
+      "note": "Travel abroad (Israeli tourists) 38.859 + other services 155.877.",
+      "derived": false
+    },
+    "imports_defense": {
+      "label": "Defence imports (national accounts)",
+      "value": 27.396,
+      "unit": "ILS_bn",
+      "basis": "National accounts imports, current prices",
+      "source": "CBS, Macro-Economic Statistics Quarterly, Apr-Jun 2026, Table 1.6 'Import of goods and services', original data at current prices, 2025 row",
+      "url": "https://www.cbs.gov.il/he/publications/doclib/2026/macro_q202602/e_print.pdf",
+      "note": "Goods and services; CBS does not split them in this table.",
+      "derived": false
+    },
+    "imports_goods_customs_total": {
+      "label": "Imports of goods, foreign-trade (customs) statistics, c.i.f.",
+      "value": 326.744,
+      "unit": "ILS_bn",
+      "basis": "CBS foreign-trade statistics, goods imports by economic use, net (c.i.f.), NIS current prices, 2025 (sum of monthly original data)",
+      "source": "CBS Time-Series Databank, Foreign Trade > Foreign Trade Balance, Net > Imports by commodity group (updated 8-Nov-2026), series 220080",
+      "url": "https://apis.cbs.gov.il/series/data/list?id=220080,80&startPeriod=01-2025&endPeriod=12-2025&format=json&download=false&lang=en",
+      "note": "$94,811m. This is the total for the by-use items below. It excludes defence imports and differs from NA f.o.b. goods (321.27) by freight/insurance and coverage adjustments.",
+      "derived": false
+    },
+    "imports_consumer_goods": {
+      "label": "Imports of consumer goods",
+      "value": 90.366,
+      "unit": "ILS_bn",
+      "basis": "CBS foreign-trade statistics, goods imports by economic use, net (c.i.f.), NIS current prices, 2025 (sum of monthly original data)",
+      "source": "CBS Time-Series Databank, Foreign Trade > Foreign Trade Balance, Net > Imports by commodity group (updated 8-Nov-2026), series 271316",
+      "url": "https://apis.cbs.gov.il/series/data/list?id=271316,51316&startPeriod=01-2025&endPeriod=12-2025&format=json&download=false&lang=en",
+      "note": "$26.24bn. Durable and non-durable consumer goods, incl. vehicles.",
+      "derived": false
+    },
+    "imports_raw_materials": {
+      "label": "Imports of raw materials / production inputs (excl. fuel and diamonds)",
+      "value": 146.997,
+      "unit": "ILS_bn",
+      "basis": "CBS foreign-trade statistics, goods imports by economic use, net (c.i.f.), NIS current prices, 2025 (sum of monthly original data)",
+      "source": "CBS Time-Series Databank, Foreign Trade > Foreign Trade Balance, Net > Imports by commodity group (updated 8-Nov-2026), series 220072",
+      "url": "https://apis.cbs.gov.il/series/data/list?id=220072,72&startPeriod=01-2025&endPeriod=12-2025&format=json&download=false&lang=en",
+      "note": "$42.65bn.",
+      "derived": false
+    },
+    "imports_investment_goods": {
+      "label": "Imports of investment goods (excl. ships & aircraft)",
+      "value": 53.334,
+      "unit": "ILS_bn",
+      "basis": "CBS foreign-trade statistics, goods imports by economic use, net (c.i.f.), NIS current prices, 2025 (sum of monthly original data)",
+      "source": "CBS Time-Series Databank, Foreign Trade > Foreign Trade Balance, Net > Imports by commodity group (updated 8-Nov-2026), series 271297",
+      "url": "https://apis.cbs.gov.il/series/data/list?id=271297,51297&startPeriod=01-2025&endPeriod=12-2025&format=json&download=false&lang=en",
+      "note": "$15.51bn. Machinery, equipment and land vehicles for investment.",
+      "derived": false
+    },
+    "imports_fuel": {
+      "label": "Imports of fuels",
+      "value": 27.248,
+      "unit": "ILS_bn",
+      "basis": "CBS foreign-trade statistics, goods imports by economic use, net (c.i.f.), NIS current prices, 2025 (sum of monthly original data)",
+      "source": "CBS Time-Series Databank, Foreign Trade > Foreign Trade Balance, Net > Imports by commodity group (updated 8-Nov-2026), series 220082",
+      "url": "https://apis.cbs.gov.il/series/data/list?id=220082,82&startPeriod=01-2025&endPeriod=12-2025&format=json&download=false&lang=en",
+      "note": "$7.87bn.",
+      "derived": false
+    },
+    "imports_diamonds": {
+      "label": "Imports of diamonds (rough and worked, net)",
+      "value": 6.915,
+      "unit": "ILS_bn",
+      "basis": "CBS foreign-trade statistics, goods imports by economic use, net (c.i.f.), NIS current prices, 2025 (sum of monthly original data)",
+      "source": "CBS Time-Series Databank, Foreign Trade > Foreign Trade Balance, Net > Imports by commodity group (updated 8-Nov-2026), series 220068",
+      "url": "https://apis.cbs.gov.il/series/data/list?id=220068,68&startPeriod=01-2025&endPeriod=12-2025&format=json&download=false&lang=en",
+      "note": "$2.01bn. Identical to the NA diamonds column (6.915).",
+      "derived": false
+    },
+    "imports_other": {
+      "label": "Other goods imports (ships & aircraft, other)",
+      "value": 1.885,
+      "unit": "ILS_bn",
+      "basis": "CBS foreign-trade statistics, goods imports by economic use, net (c.i.f.), NIS current prices, 2025 (sum of monthly original data)",
+      "source": "Derived from CBS Time-Series Databank, Foreign Trade > Foreign Trade Balance, Net > Imports by commodity group (updated 8-Nov-2026)",
+      "url": "https://apis.cbs.gov.il/series/data/list?id=271288,220066,220065&startPeriod=01-2025&endPeriod=12-2025&format=json&download=false&lang=en",
+      "note": "Residual of the customs total: ships & aircraft 1.885 (series 271288) + other 0.0003, net of returned goods (-0.10).",
+      "derived": true
+    }
+  },
+  "caveats": [
+    "Reference year 2025, values in NIS bn current prices unless the unit says otherwise. USD items are converted at the BoI 2025 average representative rate 3.4529 (same as israel-data.json) and marked derived. CBS foreign-trade NIS series use CBS's own monthly conversion, so NIS/USD ratios differ slightly.",
+    "A (government by function): this is the Bank of Israel's functional classification of general-government expenditure ('type of intervention', Table 6.A.8). It is similar to COFOG but not identical. CBS's COFOG table for 2025 and the Accountant-General's 2025 budget execution by item were not used, to keep one basis. The functions sum to 953.9bn, 4.3bn more than the dataset's 949.6bn (Table 6.A.2(2)), because 6.A.8 adds back the land-sale revenue offset in housing/economic services. Public order is not published separately; it sits inside 'administrative services'. BoI fiscal detail is the March-2026 CBS vintage.",
+    "B (industries): GVA at basic prices from the CBS series databank (Oct-2026 vintage, the same vintage as the dataset's GDP). GVA 1,936.8 + net taxes on products 191.5 = GDP 2,128.3. The va_ items plus va_other sum exactly to va_total. Industry groups follow ISIC: 'public services' is the O+P+Q industry basis, and real estate includes imputed rent from owner-occupied dwellings. CBS's printed Table 2.1 (MESQ Apr-Jun 2026) is marked 'will be published next quarter', but the databank series are already updated.",
+    "B (high-tech): high-tech product (352bn, 18.3%) and employees (~400k) come from the Israel Innovation Authority's State of High-Tech 2026, based on CBS estimates and the CBS high-tech industry definition. They overlap several industries and are not additive. The 18.3% share matches GVA at basic prices (352/1,936.8), not GDP at market prices (16.5%). The IIA website blocked automated download, so these figures were checked via its indexed page and a syndicated copy of its 2-Jun-2026 press release, not the PDF itself.",
+    "C/D (trade): two bases are used and kept separate. (1) National accounts (CBS MESQ Tables 1.5/1.6): goods + services (+ defence imports) sum to the dataset totals 599.5 / 543.4. (2) CBS foreign-trade (customs) statistics for the by-product and by-use detail. These are internally consistent and sum to their own customs totals (exports 193.2, imports 326.7) via a derived residual. NA goods exports (286.7) exceed customs goods exports (193.2) by ~93.5bn; the sources used do not itemise this gap. So the customs-basis items cannot be read as shares of NA goods exports.",
+    "C (services): high-tech services exports come from CBS's services-exports survey (BoP basis, USD, excl. start-ups). High-tech exports of ~$85.4bn (services $63.35bn + high-tech manufacturing $22.06bn) reproduce IIA's ~$85bn. The 58% share uses goods exports excl. diamonds + total services as denominator; against NA exports in USD it is ~49%.",
+    "C (defence): SIBAT's $19.2bn is the value of contracts SIGNED in 2025, not deliveries. It is not a national-accounts or customs flow and must not be added to the export totals. Actual defence shipments are not separately published by CBS.",
+    "C (destinations): shares are for goods excl. ships, aircraft and diamonds (CBS series by country). Services exports by destination for 2025 were not found from an official source.",
+    "Not found or omitted: CBS COFOG breakdown of general-government expenditure for 2025; NII-only benefit totals by branch are already in israel-data.json; services imports by type beyond travel/other; high-tech share of employment beyond IIA's 11.4%."
+  ]
+}

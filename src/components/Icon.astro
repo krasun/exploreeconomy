@@ -1,0 +1,22 @@
+---
+/**
+ * Lucide icons (https://lucide.dev/icons) by kebab-case name, e.g. "landmark", "shield", "graduation-cap".
+ * Rendered inline at build time; unknown names fail the build.
+ */
+import * as lucide from 'lucide-static';
+
+interface Props { name?: string; size?: number; strokeWidth?: number }
+const { name, size = 20, strokeWidth = 1.75 } = Astro.props;
+
+const pascal = (s: string) => s.replace(/(^|-)([a-z0-9])/g, (_, __, c: string) => c.toUpperCase());
+let body: string | undefined;
+if (name) {
+  const svg = (lucide as unknown as Record<string, string>)[pascal(name)];
+  if (typeof svg !== 'string') throw new Error(`[canvas] Unknown Lucide icon "${name}" (see https://lucide.dev/icons)`);
+  body = svg.slice(svg.indexOf('>') + 1, svg.lastIndexOf('</svg>')).trim();
+}
+---
+{body && (
+  <svg class="icon" width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor"
+    stroke-width={strokeWidth} stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" set:html={body} />
+)}

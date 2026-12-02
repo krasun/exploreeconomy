@@ -1,0 +1,12 @@
+---
+import Base from '../layouts/Base.astro';
+import Canvas from '../components/Canvas.astro';
+import { canvases, getCanvas } from '../lib/load';
+
+/** Each country also has its own page at /<slug>; the home page shows the default one. */
+const DEFAULT_CANVAS = 'israel';
+const data = getCanvas(DEFAULT_CANVAS) ?? canvases[0];
+---
+<Base title={data.canvas.title} description={data.canvas.description}>
+  <Canvas data={data} />
+</Base>

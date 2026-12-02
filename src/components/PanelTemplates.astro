@@ -1,0 +1,143 @@
+---
+/** Panel contents (node, flow, about), rendered at build time and swapped in by the client script. */
+import Icon from './Icon.astro';
+import Sources from './Sources.astro';
+import T from './T.astro';
+import type { RenderCanvas, RenderEdge, RenderNode, SourceRow } from '../lib/load';
+import { pct, dualMoney } from '../lib/format';
+
+interface Props { data: RenderCanvas }
+const { data } = Astro.props;
+const { canvas, dataset, groups, nodes, edges, sources } = data;
+const nodeTitle: Record<string, string> = Object.fromEntries([...nodes, ...groups].map((n) => [n.id, n.title]));
+const groupIds = new Set(groups.map((g) => g.id));
+const target = (id: string) => (groupIds.has(id) ? { 'data-jump': id } : { 'data-select': `node:${id}` });
+const sourceByKey = new Map(sources.map((s) => [s.key, s]));
+const rowsFor = (keys: string[]): SourceRow[] => [...new Set(keys)].map((k) => sourceByKey.get(k)!).filter(Boolean);
+const flowText = (e: RenderEdge) => e.lines.join(' ');
+const money = (bn: number) => dualMoney(bn, dataset);
+const shareMap = (n: RenderNode) => new Map([...n.impact.out, ...n.impact.in].map((f) => [`${f.edge}:${f.other}`, f]));
+---
+  {nodes.map((n) => (
+    <template data-tpl={`node:${n.id}`}>
+      <p class="eyebrow">{n.eyebrow ?? n.groupTitle ?? 'Sector'}</p>
+      <h2 class={`tone-${n.tone}`}>{n.title}</h2>
+      {n.valueText && <p class="panel-value"><T t={n.valueText} /></p>}
+      {n.peopleText && <p class="panel-people"><Icon name="users" size={15} /><T t={n.peopleText} /></p>}
+      {n.shareRatio !== undefined && (
+        <div class={`share share--panel tone-${n.tone}`}>
+          <span class="share-bar"><span style={`width:${Math.min(100, n.shareRatio * 100).toFixed(1)}%`} /></span>
+          <span class="share-text">{n.shareText} of {(n.groupTitle ?? n.shareOf ?? '').toLowerCase()}</span>
+        </div>
+      )}
+      <p class="lead"><T t={n.summaryText} /></p>
+      {n.bodyText.map((t) => <p><T t={t} /></p>)}
+      {n.statsText.length > 0 && (
+        <dl class="stats">
+          {n.statsText.map((s) => <div><dt>{s.label}</dt><dd><T t={s.value} /></dd></div>)}
+        </dl>
+      )}
+      {n.effectsText.length > 0 && (
+        <section>
+          <h3>Ripple effects</h3>
+          <dl class="effects">
+            {n.effectsText.map((e) => (
+              <div>
+                <dt>{e.label}{e.note && <span><T t={e.note} /></span>}</dt>
+                <dd><T t={e.value} /></dd>
+              </div>
+            ))}
+          </dl>
+          {n.effectsNoteText && <p class="fine"><T t={n.effectsNoteText} /></p>}
+        </section>
+      )}
+      {(() => {
+        const shares = shareMap(n);
+        const reveal = edges.filter((e) => e.reveal && (e.from === n.id || e.to === n.id));
+        const sections: [string, RenderEdge[], 'from' | 'to', number][] = [
+          ['Money in', [...n.incoming, ...reveal.filter((e) => e.to === n.id)], 'from', n.impact.totalIn],
+          ['Money out', [...n.outgoing, ...reveal.filter((e) => e.from === n.id)], 'to', n.impact.totalOut],
+        ];
+        return sections.map(([heading, list, dir, total]) => list.length > 0 && (
+          <section>
+            <h3>{heading}{total > 0 && <span class="h3-total"><T t={money(total)} /></span>}</h3>
+            <ul class="flows">
+              {list.map((e) => {
+                const other = e.from === n.id ? e.to : e.from;
+                const f = shares.get(`${e.id}:${other}`);
+                // for money out: how much the receiver relies on it (replaces a separate "who depends" list)
+                const dep = dir === 'to' ? n.impact.dependsOn.find((d) => d.node === other) : undefined;
+                return (
+                  <li><button type="button" class="link" data-select={`edge:${e.id}`}>
+                    <span class="flow-peer">{dir} {nodeTitle[other]}{dep && ` · ${pct(dep.share)} of their inflows`}</span>
+                    <span class="flow-val"><T t={flowText(e) || nodeTitle[other]} /></span>
+                    {f && f.share < 0.995 && (
+                      <span class={`share tone-${e.tone}`}>
+                        <span class="share-bar"><span style={`width:${(f.share * 100).toFixed(1)}%`} /></span>
+                        <span class="share-text">{pct(f.share)}</span>
+                      </span>
+                    )}
+                  </button></li>
+                );
+              })}
+            </ul>
+          </section>
+        ));
+      })()}
+      {n.group && (
+        <p class="part-of">Part of <button type="button" class="link" data-jump={n.group}>{n.groupTitle}</button></p>
+      )}
+      <Sources rows={rowsFor([...n.refs, ...n.incoming.flatMap((e) => e.refs), ...n.outgoing.flatMap((e) => e.refs)])} />
+    </template>
+  ))}
+
+  {edges.map((e) => (
+    <template data-tpl={`edge:${e.id}`}>
+      <p class="eyebrow">Flow{e.both ? ' (both ways)' : ''}</p>
+      <h2 class="flow-head">
+        <button type="button" class="link" {...target(e.from)}>{nodeTitle[e.from]}</button>
+        <span aria-hidden="true">{e.both ? '⇄' : '→'}</span>
+        <button type="button" class="link" {...target(e.to)}>{nodeTitle[e.to]}</button>
+      </h2>
+      <p class="lead"><T t={flowText(e)} /></p>
+      {e.note && <p><T t={e.note} /></p>}
+      <Sources rows={rowsFor(e.refs)} />
+    </template>
+  ))}
+
+  <template data-tpl="about">
+    <p class="eyebrow">About</p>
+    <h2>{canvas.title}, {dataset.year}</h2>
+    {(canvas.about?.intro ?? []).map((t) => <p><T t={t} /></p>)}
+    <p>
+      Amounts are in current prices. Switch between NIS and USD at the bottom right; dollars use
+      ₪{dataset.usdIlsRate.toFixed(3)} per $1, the average of the Bank of Israel's daily rates in {dataset.year}.
+    </p>
+    {(canvas.about?.sources.length ?? 0) > 0 && (
+      <section>
+        <h3>Main sources</h3>
+        <ul class="about-sources">
+          {canvas.about!.sources.map((src) => (
+            <li>
+              <a href={src.url} target="_blank" rel="noopener noreferrer">{src.name} ↗</a>
+              {src.what && <span>{src.what}</span>}
+            </li>
+          ))}
+        </ul>
+      </section>
+    )}
+    {(canvas.about?.caveats.length ?? 0) > 0 && (
+      <section>
+        <h3>Good to know</h3>
+        <ul class="caveats">{canvas.about!.caveats.map((c) => <li><T t={c} /></li>)}</ul>
+      </section>
+    )}
+    <Sources rows={sources} heading="Every figure and its source" />
+    {dataset.caveats.length > 0 && (
+      <details class="sources">
+        <summary>Technical notes <span class="count">{dataset.caveats.length}</span></summary>
+        <ul class="caveats tech">{dataset.caveats.map((c) => <li>{c}</li>)}</ul>
+      </details>
+    )}
+  </template>
+

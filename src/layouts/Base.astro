@@ -1,0 +1,32 @@
+---
+import '@fontsource-variable/geist';
+import '@fontsource-variable/geist-mono';
+import '../styles/global.css';
+interface Props { title: string; description?: string }
+const { title, description = '' } = Astro.props;
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content" />
+    <meta name="color-scheme" content="light dark" />
+    <!-- status bar / browser chrome match the header in each scheme -->
+    <meta name="theme-color" media="(prefers-color-scheme: light)" content="#fafafa" />
+    <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0a0a0a" />
+    <meta name="description" content={description} />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <title>{title}</title>
+    <script is:inline>
+      // pick the currency before first paint: ?currency=usd|ils, else the saved choice
+      (function () {
+        var c = new URLSearchParams(location.search).get('currency');
+        if (!c) { try { c = localStorage.getItem('canvas-currency'); } catch (e) {} }
+        document.documentElement.dataset.currency = c === 'usd' ? 'usd' : 'ils';
+      })();
+    </script>
+  </head>
+  <body>
+    <slot />
+  </body>
+</html>

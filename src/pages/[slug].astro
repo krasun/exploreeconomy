@@ -1,0 +1,13 @@
+---
+import Base from '../layouts/Base.astro';
+import Canvas from '../components/Canvas.astro';
+import { canvases, type RenderCanvas } from '../lib/load';
+
+export function getStaticPaths() {
+  return canvases.map((data) => ({ params: { slug: data.canvas.slug }, props: { data } }));
+}
+const { data } = Astro.props as { data: RenderCanvas };
+---
+<Base title={data.canvas.title} description={data.canvas.description}>
+  <Canvas data={data} />
+</Base>

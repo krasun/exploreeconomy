@@ -1,0 +1,799 @@
+{
+  "year": 2025,
+  "figures": {
+    "split_defense_wages": {
+      "label": "Defence: wages / compensation of employees (to households)",
+      "value": 73.491,
+      "unit": "ILS_bn",
+      "basis": "Defence 2025: CBS 2025 national-accounts components + BoI 2025 defence imports; residual = domestic investment",
+      "source": "CBS Time-Series Databank, national accounts, defence consumption series 69957 (compensation of employees & production taxes 77.691), 69958 (intermediate consumption 55.013), 69961 (defence imports in consumption 17.756), 2025; BoI Statistical Appendix Tables 6.A.8 and 6.A.5 (direct defence imports 15.012); CBS MESQ Apr-Jun 2026 Table 1.6 (total defence imports 27.396); 2023 wage/payroll-tax ratio from CBS, General Government Accounts 2000-2023 (publication folder government_accounts23_1965, Mar 2025), Table 3 'Expenditure of the general government sector, by type, unit and function' (2023 sheet) and Table 8 'General government final consumption expenditure by type, unit and function' (2023 sheet)",
+      "url": "https://apis.cbs.gov.il/series/data/list?id=69957,69958,69961,69959,69960&startPeriod=01-2025&endPeriod=12-2025&format=json&download=false&lang=en",
+      "note": "77.691 (CBS compensation of employees + production taxes, defence, 2025) x 0.9459 (2023 share of compensation in CoE+taxes on production, CBS General Government Accounts Table 8, defence row) = 73.491. Includes imputed pension liability and reserve-duty pay recorded as compensation.",
+      "derived": true
+    },
+    "split_defense_purchases": {
+      "label": "Defence: purchases of goods & services + investment from domestic producers (to businesses)",
+      "value": 77.106,
+      "unit": "ILS_bn",
+      "basis": "Defence 2025: CBS 2025 national-accounts components + BoI 2025 defence imports; residual = domestic investment",
+      "source": "CBS Time-Series Databank, national accounts, defence consumption series 69957 (compensation of employees & production taxes 77.691), 69958 (intermediate consumption 55.013), 69961 (defence imports in consumption 17.756), 2025; BoI Statistical Appendix Tables 6.A.8 and 6.A.5 (direct defence imports 15.012); CBS MESQ Apr-Jun 2026 Table 1.6 (total defence imports 27.396); 2023 wage/payroll-tax ratio from CBS, General Government Accounts 2000-2023 (publication folder government_accounts23_1965, Mar 2025), Table 3 'Expenditure of the general government sector, by type, unit and function' (2023 sheet) and Table 8 'General government final consumption expenditure by type, unit and function' (2023 sheet)",
+      "url": "https://apis.cbs.gov.il/series/data/list?id=69957,69958,69961,69959,69960&startPeriod=01-2025&endPeriod=12-2025&format=json&download=false&lang=en",
+      "note": "Domestic current purchases 37.257 (CBS: intermediate consumption 55.013 - imports 17.756) + 39.849 residual = BoI total 179.449 - wages - production taxes - imports - domestic current purchases. The residual is mainly domestically produced defence gross capital formation (cross-check: CBS COFOG defence 2025 184.996 (Statistical Abstract 2026 ST25-01) - 77.691 - 55.013 = 52.3bn of investment and other capital spending, minus 9.64 imported => ~42.6; the ~2.7bn gap matches BoI's exclusion of taxes on defence imports). It nets out depreciation (26.712), which is in BoI's total but is not a cash flow.",
+      "derived": true
+    },
+    "split_defense_imports": {
+      "label": "Defence: defence imports (to rest of world)",
+      "value": 24.652,
+      "unit": "ILS_bn",
+      "basis": "Defence 2025: CBS 2025 national-accounts components + BoI 2025 defence imports; residual = domestic investment",
+      "source": "CBS Time-Series Databank, national accounts, defence consumption series 69957 (compensation of employees & production taxes 77.691), 69958 (intermediate consumption 55.013), 69961 (defence imports in consumption 17.756), 2025; BoI Statistical Appendix Tables 6.A.8 and 6.A.5 (direct defence imports 15.012); CBS MESQ Apr-Jun 2026 Table 1.6 (total defence imports 27.396); 2023 wage/payroll-tax ratio from CBS, General Government Accounts 2000-2023 (publication folder government_accounts23_1965, Mar 2025), Table 3 'Expenditure of the general government sector, by type, unit and function' (2023 sheet) and Table 8 'General government final consumption expenditure by type, unit and function' (2023 sheet)",
+      "url": "https://www.boi.org.il/boi_files/Statistics/chapter6_english_2025.zip",
+      "note": "15.012 (BoI Table 6.A.5 direct defence imports, 2025, excl. taxes on defence imports, consistent with Table 6.A.8 which excludes them) + 9.640 (CBS MESQ Table 1.6 total defence imports 27.396 minus defence imports in consumption 17.756 (Table 1.2) = imports recorded as defence investment, i.e. weapons systems capitalised under SNA2008) = 24.652. The 9.640 capital-imports part is an inference from two CBS tables; BoI (Annual Report 2025 ch.2) confirms defence investment-goods imports exist and rose ~50% 2023-2025 but gives no level. Includes US-aid-financed purchases.",
+      "derived": true
+    },
+    "split_defense_other": {
+      "label": "Defence: other (residual)",
+      "value": 4.199,
+      "unit": "ILS_bn",
+      "basis": "Defence 2025: CBS 2025 national-accounts components + BoI 2025 defence imports; residual = domestic investment",
+      "source": "CBS Time-Series Databank, national accounts, defence consumption series 69957 (compensation of employees & production taxes 77.691), 69958 (intermediate consumption 55.013), 69961 (defence imports in consumption 17.756), 2025; BoI Statistical Appendix Tables 6.A.8 and 6.A.5 (direct defence imports 15.012); CBS MESQ Apr-Jun 2026 Table 1.6 (total defence imports 27.396); 2023 wage/payroll-tax ratio from CBS, General Government Accounts 2000-2023 (publication folder government_accounts23_1965, Mar 2025), Table 3 'Expenditure of the general government sector, by type, unit and function' (2023 sheet) and Table 8 'General government final consumption expenditure by type, unit and function' (2023 sheet)",
+      "url": "https://apis.cbs.gov.il/series/data/list?id=69957,69958,69961,69959,69960&startPeriod=01-2025&endPeriod=12-2025&format=json&download=false&lang=en",
+      "note": "77.691 x (1-0.9459) = 4.199: taxes on production (mainly payroll/employer tax) paid by the defence establishment, which flow back to government.",
+      "derived": true
+    },
+    "split_education_wages": {
+      "label": "Education: wages / compensation of employees (to households)",
+      "value": 81.875,
+      "unit": "ILS_bn",
+      "basis": "2023 CBS cross-tab shares (latest available) applied to BoI 2025 function total",
+      "source": "CBS, General Government Accounts 2000-2023 (publication folder government_accounts23_1965, Mar 2025), Table 3 'Expenditure of the general government sector, by type, unit and function' (2023 sheet) and Table 8 'General government final consumption expenditure by type, unit and function' (2023 sheet); Bank of Israel Annual Report 2025, Statistical Appendix, Table 6.A.8 'General Government Expenditure, by Type of Intervention' (NIS million row, 2025)",
+      "url": "https://www.cbs.gov.il/he/publications/DocLib/2025/government_accounts23_1965/t03.xlsx",
+      "note": "137.456 (BoI 2025) x 59.56% (2023 share, CBS COFOG 09) = 81.875.",
+      "derived": true
+    },
+    "split_education_purchases": {
+      "label": "Education: purchases of goods & services + investment from domestic producers (to businesses)",
+      "value": 42.878,
+      "unit": "ILS_bn",
+      "basis": "2023 CBS cross-tab shares (latest available) applied to BoI 2025 function total",
+      "source": "CBS, General Government Accounts 2000-2023 (publication folder government_accounts23_1965, Mar 2025), Table 3 'Expenditure of the general government sector, by type, unit and function' (2023 sheet) and Table 8 'General government final consumption expenditure by type, unit and function' (2023 sheet); Bank of Israel Annual Report 2025, Statistical Appendix, Table 6.A.8 'General Government Expenditure, by Type of Intervention' (NIS million row, 2025)",
+      "url": "https://www.cbs.gov.il/he/publications/DocLib/2025/government_accounts23_1965/t03.xlsx",
+      "note": "137.456 (BoI 2025) x 31.19% (2023 share, CBS COFOG 09) = 42.878. Gross purchases of goods & services + social transfers in kind bought from market producers + gross capital formation (depreciation nets out). Some of this is imported; CBS does not split it.",
+      "derived": true
+    },
+    "split_education_other": {
+      "label": "Education: other (residual)",
+      "value": 12.703,
+      "unit": "ILS_bn",
+      "basis": "2023 CBS cross-tab shares (latest available) applied to BoI 2025 function total",
+      "source": "CBS, General Government Accounts 2000-2023 (publication folder government_accounts23_1965, Mar 2025), Table 3 'Expenditure of the general government sector, by type, unit and function' (2023 sheet) and Table 8 'General government final consumption expenditure by type, unit and function' (2023 sheet); Bank of Israel Annual Report 2025, Statistical Appendix, Table 6.A.8 'General Government Expenditure, by Type of Intervention' (NIS million row, 2025)",
+      "url": "https://www.cbs.gov.il/he/publications/DocLib/2025/government_accounts23_1965/t03.xlsx",
+      "note": "137.456 (BoI 2025) x 9.24% (2023 share, CBS COFOG 09) = 12.703. 'Other' = taxes on production (payroll tax, back to government) + current transfers n.e.c. (to non-profits and households, not split by CBS) + other capital spending.",
+      "derived": true
+    },
+    "split_health_wages": {
+      "label": "Health: wages / compensation of employees (to households)",
+      "value": 18.75,
+      "unit": "ILS_bn",
+      "basis": "2023 CBS cross-tab shares (latest available) applied to BoI 2025 function total",
+      "source": "CBS, General Government Accounts 2000-2023 (publication folder government_accounts23_1965, Mar 2025), Table 3 'Expenditure of the general government sector, by type, unit and function' (2023 sheet) and Table 8 'General government final consumption expenditure by type, unit and function' (2023 sheet); Bank of Israel Annual Report 2025, Statistical Appendix, Table 6.A.8 'General Government Expenditure, by Type of Intervention' (NIS million row, 2025)",
+      "url": "https://www.cbs.gov.il/he/publications/DocLib/2025/government_accounts23_1965/t03.xlsx",
+      "note": "109.722 (BoI 2025) x 17.09% (2023 share, CBS COFOG 07) = 18.750. Low because most hospital and HMO services are bought from market producers (in purchases).",
+      "derived": true
+    },
+    "split_health_purchases": {
+      "label": "Health: purchases of goods & services + investment from domestic producers (to businesses)",
+      "value": 83.36,
+      "unit": "ILS_bn",
+      "basis": "2023 CBS cross-tab shares (latest available) applied to BoI 2025 function total",
+      "source": "CBS, General Government Accounts 2000-2023 (publication folder government_accounts23_1965, Mar 2025), Table 3 'Expenditure of the general government sector, by type, unit and function' (2023 sheet) and Table 8 'General government final consumption expenditure by type, unit and function' (2023 sheet); Bank of Israel Annual Report 2025, Statistical Appendix, Table 6.A.8 'General Government Expenditure, by Type of Intervention' (NIS million row, 2025)",
+      "url": "https://www.cbs.gov.il/he/publications/DocLib/2025/government_accounts23_1965/t03.xlsx",
+      "note": "109.722 (BoI 2025) x 75.97% (2023 share, CBS COFOG 07) = 83.360. Gross purchases of goods & services + social transfers in kind bought from market producers + gross capital formation (depreciation nets out). Some of this is imported; CBS does not split it.",
+      "derived": true
+    },
+    "split_health_transfers_business": {
+      "label": "Health: subsidies & transfers to businesses / non-profits",
+      "value": 5.06,
+      "unit": "ILS_bn",
+      "basis": "2023 CBS cross-tab shares (latest available) applied to BoI 2025 function total",
+      "source": "CBS, General Government Accounts 2000-2023 (publication folder government_accounts23_1965, Mar 2025), Table 3 'Expenditure of the general government sector, by type, unit and function' (2023 sheet) and Table 8 'General government final consumption expenditure by type, unit and function' (2023 sheet); Bank of Israel Annual Report 2025, Statistical Appendix, Table 6.A.8 'General Government Expenditure, by Type of Intervention' (NIS million row, 2025)",
+      "url": "https://www.cbs.gov.il/he/publications/DocLib/2025/government_accounts23_1965/t03.xlsx",
+      "note": "109.722 (BoI 2025) x 4.61% (2023 share, CBS COFOG 07) = 5.060. Subsidies (e.g. to hospitals).",
+      "derived": true
+    },
+    "split_health_other": {
+      "label": "Health: other (residual)",
+      "value": 2.553,
+      "unit": "ILS_bn",
+      "basis": "2023 CBS cross-tab shares (latest available) applied to BoI 2025 function total",
+      "source": "CBS, General Government Accounts 2000-2023 (publication folder government_accounts23_1965, Mar 2025), Table 3 'Expenditure of the general government sector, by type, unit and function' (2023 sheet) and Table 8 'General government final consumption expenditure by type, unit and function' (2023 sheet); Bank of Israel Annual Report 2025, Statistical Appendix, Table 6.A.8 'General Government Expenditure, by Type of Intervention' (NIS million row, 2025)",
+      "url": "https://www.cbs.gov.il/he/publications/DocLib/2025/government_accounts23_1965/t03.xlsx",
+      "note": "109.722 (BoI 2025) x 2.33% (2023 share, CBS COFOG 07) = 2.553. 'Other' = taxes on production (payroll tax, back to government) + current transfers n.e.c. (to non-profits and households, not split by CBS) + other capital spending.",
+      "derived": true
+    },
+    "split_welfare_wages": {
+      "label": "Social security & welfare: wages / compensation of employees (to households)",
+      "value": 8.094,
+      "unit": "ILS_bn",
+      "basis": "Remainder after 2025 household transfers, split by 2023 shares (latest cross-tab)",
+      "source": "CBS, General Government Accounts 2000-2023 (publication folder government_accounts23_1965, Mar 2025), Table 3 'Expenditure of the general government sector, by type, unit and function' (2023 sheet) and Table 8 'General government final consumption expenditure by type, unit and function' (2023 sheet); Bank of Israel Annual Report 2025, Statistical Appendix, Table 6.A.8 'General Government Expenditure, by Type of Intervention' (NIS million row, 2025)",
+      "url": "https://www.cbs.gov.il/he/publications/DocLib/2025/government_accounts23_1965/t03.xlsx",
+      "note": "Remainder 248.799 x (1 - 0.7419) = 64.227 split by the 2023 structure of COFOG 10 non-transfer spending (CBS General Government Accounts Tables 3 & 8, 2023): compensation 6.219, production taxes 0.418, purchases incl. social transfers in kind from market producers 34.481 + investment 1.195, subsidies 0.006, other capital spending 7.034 (sum 49.353).",
+      "derived": true
+    },
+    "split_welfare_purchases": {
+      "label": "Social security & welfare: purchases of goods & services + investment from domestic producers (to businesses)",
+      "value": 46.428,
+      "unit": "ILS_bn",
+      "basis": "Remainder after 2025 household transfers, split by 2023 shares (latest cross-tab)",
+      "source": "CBS, General Government Accounts 2000-2023 (publication folder government_accounts23_1965, Mar 2025), Table 3 'Expenditure of the general government sector, by type, unit and function' (2023 sheet) and Table 8 'General government final consumption expenditure by type, unit and function' (2023 sheet); Bank of Israel Annual Report 2025, Statistical Appendix, Table 6.A.8 'General Government Expenditure, by Type of Intervention' (NIS million row, 2025)",
+      "url": "https://www.cbs.gov.il/he/publications/DocLib/2025/government_accounts23_1965/t03.xlsx",
+      "note": "Remainder 248.799 x (1 - 0.7419) = 64.227 split by the 2023 structure of COFOG 10 non-transfer spending (CBS General Government Accounts Tables 3 & 8, 2023): compensation 6.219, production taxes 0.418, purchases incl. social transfers in kind from market producers 34.481 + investment 1.195, subsidies 0.006, other capital spending 7.034 (sum 49.353). Includes in-kind benefits bought from market producers (e.g. long-term-care and institutional care providers, 28.9bn in 2023).",
+      "derived": true
+    },
+    "split_welfare_transfers_households": {
+      "label": "Social security & welfare: transfers to households",
+      "value": 184.573,
+      "unit": "ILS_bn",
+      "basis": "2025 CBS share (social protection: transfers to households / total) applied to BoI 2025 welfare total",
+      "source": "CBS Statistical Abstract of Israel 2026 No.77, Table ST25-02 'General government expenditure by unit and by function', 2025; Bank of Israel Annual Report 2025, Statistical Appendix, Table 6.A.8 'General Government Expenditure, by Type of Intervention' (NIS million row, 2025)",
+      "url": "https://www.cbs.gov.il/he/publications/DocLib/2026/25.ShnatonGeneralGovernmentSector/st25_02.xlsx",
+      "note": "248.799 x (190.282 / 256.495) = 184.573. Share = 2025 CBS 'thereof: transfers to households' within COFOG social protection (ST25-02), applied to the BoI total. Mostly NII benefits (old age, disability, child, unemployment, reserve-duty-related) plus ministry welfare allowances.",
+      "derived": true
+    },
+    "split_welfare_transfers_business": {
+      "label": "Social security & welfare: subsidies & transfers to businesses / non-profits",
+      "value": 0.008,
+      "unit": "ILS_bn",
+      "basis": "Remainder after 2025 household transfers, split by 2023 shares (latest cross-tab)",
+      "source": "CBS, General Government Accounts 2000-2023 (publication folder government_accounts23_1965, Mar 2025), Table 3 'Expenditure of the general government sector, by type, unit and function' (2023 sheet) and Table 8 'General government final consumption expenditure by type, unit and function' (2023 sheet); Bank of Israel Annual Report 2025, Statistical Appendix, Table 6.A.8 'General Government Expenditure, by Type of Intervention' (NIS million row, 2025)",
+      "url": "https://www.cbs.gov.il/he/publications/DocLib/2025/government_accounts23_1965/t03.xlsx",
+      "note": "Remainder 248.799 x (1 - 0.7419) = 64.227 split by the 2023 structure of COFOG 10 non-transfer spending (CBS General Government Accounts Tables 3 & 8, 2023): compensation 6.219, production taxes 0.418, purchases incl. social transfers in kind from market producers 34.481 + investment 1.195, subsidies 0.006, other capital spending 7.034 (sum 49.353).",
+      "derived": true
+    },
+    "split_welfare_other": {
+      "label": "Social security & welfare: other (residual)",
+      "value": 9.697,
+      "unit": "ILS_bn",
+      "basis": "Remainder after 2025 household transfers, split by 2023 shares (latest cross-tab)",
+      "source": "CBS, General Government Accounts 2000-2023 (publication folder government_accounts23_1965, Mar 2025), Table 3 'Expenditure of the general government sector, by type, unit and function' (2023 sheet) and Table 8 'General government final consumption expenditure by type, unit and function' (2023 sheet); Bank of Israel Annual Report 2025, Statistical Appendix, Table 6.A.8 'General Government Expenditure, by Type of Intervention' (NIS million row, 2025)",
+      "url": "https://www.cbs.gov.il/he/publications/DocLib/2025/government_accounts23_1965/t03.xlsx",
+      "note": "Remainder 248.799 x (1 - 0.7419) = 64.227 split by the 2023 structure of COFOG 10 non-transfer spending (CBS General Government Accounts Tables 3 & 8, 2023): compensation 6.219, production taxes 0.418, purchases incl. social transfers in kind from market producers 34.481 + investment 1.195, subsidies 0.006, other capital spending 7.034 (sum 49.353). 'Other' = production taxes + other capital expenditure (mostly old-age, recipients not specified by CBS).",
+      "derived": true
+    },
+    "split_interest_interest": {
+      "label": "Financing expenses (interest): interest (to bondholders)",
+      "value": 76.229,
+      "unit": "ILS_bn",
+      "basis": "General-government financing expenses (interest), 2025, national-accounts basis (BoI)",
+      "source": "Bank of Israel Annual Report 2025, Statistical Appendix, Table 6.A.8 'General Government Expenditure, by Type of Intervention' (NIS million row, 2025)",
+      "url": "https://www.boi.org.il/boi_files/Statistics/chapter6_english_2025.zip",
+      "note": "The whole function is interest. BoI Table 6.A.5 splits it into domestic interest 68.122 (banks, pension funds, other domestic bondholders) and interest paid abroad 8.107 (rest of world) = 76.229.",
+      "derived": false
+    },
+    "split_infrastructure_wages": {
+      "label": "Economic services: wages / compensation of employees (to households)",
+      "value": 5.238,
+      "unit": "ILS_bn",
+      "basis": "BoI 2025 sub-items (Table 6.A.8 cols 12-14) direct + 2023 shares for the residual",
+      "source": "Bank of Israel Annual Report 2025, Statistical Appendix, Table 6.A.8 'General Government Expenditure, by Type of Intervention' (NIS million row, 2025); CBS, General Government Accounts 2000-2023 (publication folder government_accounts23_1965, Mar 2025), Table 3 'Expenditure of the general government sector, by type, unit and function' (2023 sheet) and Table 8 'General government final consumption expenditure by type, unit and function' (2023 sheet)",
+      "url": "https://www.boi.org.il/boi_files/Statistics/chapter6_english_2025.zip",
+      "note": "'Other economic services' 21.558 (BoI 2025 residual of col. 11 after cols. 12-14) x 24.3% (2023 CBS COFOG 04 structure excl. transport investment, subsidies and capital transfers) = 5.238.",
+      "derived": true
+    },
+    "split_infrastructure_purchases": {
+      "label": "Economic services: purchases of goods & services + investment from domestic producers (to businesses)",
+      "value": 35.059,
+      "unit": "ILS_bn",
+      "basis": "BoI 2025 sub-items (Table 6.A.8 cols 12-14) direct + 2023 shares for the residual",
+      "source": "Bank of Israel Annual Report 2025, Statistical Appendix, Table 6.A.8 'General Government Expenditure, by Type of Intervention' (NIS million row, 2025); CBS, General Government Accounts 2000-2023 (publication folder government_accounts23_1965, Mar 2025), Table 3 'Expenditure of the general government sector, by type, unit and function' (2023 sheet) and Table 8 'General government final consumption expenditure by type, unit and function' (2023 sheet)",
+      "url": "https://www.boi.org.il/boi_files/Statistics/chapter6_english_2025.zip",
+      "note": "19.975 investment in transport infrastructure (BoI 2025, direct; incl. capital transfers to the road and railway companies, which pay contractors) + 15.084 = share of 'other economic services' (21.558) at the 2023 COFOG 04 structure excl. transport investment, subsidies and capital transfers (70.0% purchases+investment).",
+      "derived": true
+    },
+    "split_infrastructure_transfers_business": {
+      "label": "Economic services: subsidies & transfers to businesses / non-profits",
+      "value": 33.582,
+      "unit": "ILS_bn",
+      "basis": "BoI 2025 sub-items (Table 6.A.8 cols 12-14) direct + 2023 shares for the residual",
+      "source": "Bank of Israel Annual Report 2025, Statistical Appendix, Table 6.A.8 'General Government Expenditure, by Type of Intervention' (NIS million row, 2025); CBS, General Government Accounts 2000-2023 (publication folder government_accounts23_1965, Mar 2025), Table 3 'Expenditure of the general government sector, by type, unit and function' (2023 sheet) and Table 8 'General government final consumption expenditure by type, unit and function' (2023 sheet)",
+      "url": "https://www.boi.org.il/boi_files/Statistics/chapter6_english_2025.zip",
+      "note": "18.158 direct subsidies on local production (public transport, agriculture, Innovation Authority R&D fund, fuel) + 15.424 capital-account transfers and credit benefits (BoI 2025, direct) + 0.000 from 'other economic services' split = 33.582.",
+      "derived": true
+    },
+    "split_infrastructure_other": {
+      "label": "Economic services: other (residual)",
+      "value": 1.236,
+      "unit": "ILS_bn",
+      "basis": "BoI 2025 sub-items (Table 6.A.8 cols 12-14) direct + 2023 shares for the residual",
+      "source": "Bank of Israel Annual Report 2025, Statistical Appendix, Table 6.A.8 'General Government Expenditure, by Type of Intervention' (NIS million row, 2025); CBS, General Government Accounts 2000-2023 (publication folder government_accounts23_1965, Mar 2025), Table 3 'Expenditure of the general government sector, by type, unit and function' (2023 sheet) and Table 8 'General government final consumption expenditure by type, unit and function' (2023 sheet)",
+      "url": "https://www.boi.org.il/boi_files/Statistics/chapter6_english_2025.zip",
+      "note": "'Other economic services' 21.558 (BoI 2025 residual of col. 11 after cols. 12-14) x 5.7% (2023 CBS COFOG 04 structure excl. transport investment, subsidies and capital transfers) = 1.236. Production taxes and current transfers n.e.c.",
+      "derived": true
+    },
+    "split_public_order_wages": {
+      "label": "Administrative services & public order: wages / compensation of employees (to households)",
+      "value": 34.067,
+      "unit": "ILS_bn",
+      "basis": "2023 CBS cross-tab shares (latest available) applied to BoI 2025 function total",
+      "source": "CBS, General Government Accounts 2000-2023 (publication folder government_accounts23_1965, Mar 2025), Table 3 'Expenditure of the general government sector, by type, unit and function' (2023 sheet) and Table 8 'General government final consumption expenditure by type, unit and function' (2023 sheet); Bank of Israel Annual Report 2025, Statistical Appendix, Table 6.A.8 'General Government Expenditure, by Type of Intervention' (NIS million row, 2025)",
+      "url": "https://www.cbs.gov.il/he/publications/DocLib/2025/government_accounts23_1965/t03.xlsx",
+      "note": "72.224 (BoI 2025) x 47.17% (2023 share, CBS COFOG 01 excl. 01.7 interest + 03) = 34.067.",
+      "derived": true
+    },
+    "split_public_order_purchases": {
+      "label": "Administrative services & public order: purchases of goods & services + investment from domestic producers (to businesses)",
+      "value": 31.722,
+      "unit": "ILS_bn",
+      "basis": "2023 CBS cross-tab shares (latest available) applied to BoI 2025 function total",
+      "source": "CBS, General Government Accounts 2000-2023 (publication folder government_accounts23_1965, Mar 2025), Table 3 'Expenditure of the general government sector, by type, unit and function' (2023 sheet) and Table 8 'General government final consumption expenditure by type, unit and function' (2023 sheet); Bank of Israel Annual Report 2025, Statistical Appendix, Table 6.A.8 'General Government Expenditure, by Type of Intervention' (NIS million row, 2025)",
+      "url": "https://www.cbs.gov.il/he/publications/DocLib/2025/government_accounts23_1965/t03.xlsx",
+      "note": "72.224 (BoI 2025) x 43.92% (2023 share, CBS COFOG 01 excl. 01.7 interest + 03) = 31.722. Gross purchases of goods & services + social transfers in kind bought from market producers + gross capital formation (depreciation nets out). Some of this is imported; CBS does not split it.",
+      "derived": true
+    },
+    "split_public_order_other": {
+      "label": "Administrative services & public order: other (residual)",
+      "value": 6.435,
+      "unit": "ILS_bn",
+      "basis": "2023 CBS cross-tab shares (latest available) applied to BoI 2025 function total",
+      "source": "CBS, General Government Accounts 2000-2023 (publication folder government_accounts23_1965, Mar 2025), Table 3 'Expenditure of the general government sector, by type, unit and function' (2023 sheet) and Table 8 'General government final consumption expenditure by type, unit and function' (2023 sheet); Bank of Israel Annual Report 2025, Statistical Appendix, Table 6.A.8 'General Government Expenditure, by Type of Intervention' (NIS million row, 2025)",
+      "url": "https://www.cbs.gov.il/he/publications/DocLib/2025/government_accounts23_1965/t03.xlsx",
+      "note": "72.224 (BoI 2025) x 8.91% (2023 share, CBS COFOG 01 excl. 01.7 interest + 03) = 6.435. 'Other' = taxes on production (payroll tax, back to government) + current transfers n.e.c. (to non-profits and households, not split by CBS) + other capital spending.",
+      "derived": true
+    },
+    "split_other_wages": {
+      "label": "Other functions: wages / compensation of employees (to households)",
+      "value": 12.469,
+      "unit": "ILS_bn",
+      "basis": "2023 CBS cross-tab shares applied to BoI 2025 sub-function totals",
+      "source": "CBS, General Government Accounts 2000-2023 (publication folder government_accounts23_1965, Mar 2025), Table 3 'Expenditure of the general government sector, by type, unit and function' (2023 sheet) and Table 8 'General government final consumption expenditure by type, unit and function' (2023 sheet); Bank of Israel Annual Report 2025, Statistical Appendix, Table 6.A.8 'General Government Expenditure, by Type of Intervention' (NIS million row, 2025)",
+      "url": "https://www.cbs.gov.il/he/publications/DocLib/2025/government_accounts23_1965/t03.xlsx",
+      "note": "Sum over sub-functions: housing & community 16.701 (COFOG 06, land-sale offsets excluded as in BoI), culture/sport/religion 27.398 (COFOG 08), miscellaneous/environment 10.773 (COFOG 05), each split by its 2023 CBS type shares. Shares (06/08/05): 18.7% / 27.1% / 17.8%.",
+      "derived": true
+    },
+    "split_other_purchases": {
+      "label": "Other functions: purchases of goods & services + investment from domestic producers (to businesses)",
+      "value": 35.745,
+      "unit": "ILS_bn",
+      "basis": "2023 CBS cross-tab shares applied to BoI 2025 sub-function totals",
+      "source": "CBS, General Government Accounts 2000-2023 (publication folder government_accounts23_1965, Mar 2025), Table 3 'Expenditure of the general government sector, by type, unit and function' (2023 sheet) and Table 8 'General government final consumption expenditure by type, unit and function' (2023 sheet); Bank of Israel Annual Report 2025, Statistical Appendix, Table 6.A.8 'General Government Expenditure, by Type of Intervention' (NIS million row, 2025)",
+      "url": "https://www.cbs.gov.il/he/publications/DocLib/2025/government_accounts23_1965/t03.xlsx",
+      "note": "Sum over sub-functions: housing & community 16.701 (COFOG 06, land-sale offsets excluded as in BoI), culture/sport/religion 27.398 (COFOG 08), miscellaneous/environment 10.773 (COFOG 05), each split by its 2023 CBS type shares. Shares (06/08/05): 78.9% / 51.7% / 78.0%.",
+      "derived": true
+    },
+    "split_other_transfers_business": {
+      "label": "Other functions: subsidies & transfers to businesses / non-profits",
+      "value": 0.18,
+      "unit": "ILS_bn",
+      "basis": "2023 CBS cross-tab shares applied to BoI 2025 sub-function totals",
+      "source": "CBS, General Government Accounts 2000-2023 (publication folder government_accounts23_1965, Mar 2025), Table 3 'Expenditure of the general government sector, by type, unit and function' (2023 sheet) and Table 8 'General government final consumption expenditure by type, unit and function' (2023 sheet); Bank of Israel Annual Report 2025, Statistical Appendix, Table 6.A.8 'General Government Expenditure, by Type of Intervention' (NIS million row, 2025)",
+      "url": "https://www.cbs.gov.il/he/publications/DocLib/2025/government_accounts23_1965/t03.xlsx",
+      "note": "Sum over sub-functions: housing & community 16.701 (COFOG 06, land-sale offsets excluded as in BoI), culture/sport/religion 27.398 (COFOG 08), miscellaneous/environment 10.773 (COFOG 05), each split by its 2023 CBS type shares. Shares (06/08/05): 1.0% / 0.0% / 0.1%. Subsidies only.",
+      "derived": true
+    },
+    "split_other_other": {
+      "label": "Other functions: other (residual)",
+      "value": 6.479,
+      "unit": "ILS_bn",
+      "basis": "2023 CBS cross-tab shares applied to BoI 2025 sub-function totals",
+      "source": "CBS, General Government Accounts 2000-2023 (publication folder government_accounts23_1965, Mar 2025), Table 3 'Expenditure of the general government sector, by type, unit and function' (2023 sheet) and Table 8 'General government final consumption expenditure by type, unit and function' (2023 sheet); Bank of Israel Annual Report 2025, Statistical Appendix, Table 6.A.8 'General Government Expenditure, by Type of Intervention' (NIS million row, 2025)",
+      "url": "https://www.cbs.gov.il/he/publications/DocLib/2025/government_accounts23_1965/t03.xlsx",
+      "note": "Sum over sub-functions: housing & community 16.701 (COFOG 06, land-sale offsets excluded as in BoI), culture/sport/religion 27.398 (COFOG 08), miscellaneous/environment 10.773 (COFOG 05), each split by its 2023 CBS type shares. Shares (06/08/05): 1.4% / 21.2% / 4.0%. 'Other' = production taxes + current transfers (largely to religious and cultural non-profits; CBS does not split recipients) + other capital spending.",
+      "derived": true
+    },
+    "split_total_wages": {
+      "label": "All functions: wages / compensation of employees (to households)",
+      "value": 233.984,
+      "unit": "ILS_bn",
+      "basis": "Sum of the split_<function>_wages keys (2025)",
+      "source": "Derived from the split_* keys",
+      "url": "https://www.boi.org.il/boi_files/Statistics/chapter6_english_2025.zip",
+      "note": "Sum across the eight functions; the seven type totals add up to budget_total 953.868. Cross-check: CBS 2025 general-government compensation of employees = 25.1% x 933.354 = ~234bn (ST25-03, GFS basis); the national-accounts consumption figure (dataset compensation_of_employees_general_government) is 249.9bn.",
+      "derived": true
+    },
+    "split_total_purchases": {
+      "label": "All functions: purchases of goods & services + investment from domestic producers (to businesses)",
+      "value": 352.298,
+      "unit": "ILS_bn",
+      "basis": "Sum of the split_<function>_purchases keys (2025)",
+      "source": "Derived from the split_* keys",
+      "url": "https://www.boi.org.il/boi_files/Statistics/chapter6_english_2025.zip",
+      "note": "Sum across the eight functions; the seven type totals add up to budget_total 953.868.",
+      "derived": true
+    },
+    "split_total_imports": {
+      "label": "All functions: defence imports (to rest of world)",
+      "value": 24.652,
+      "unit": "ILS_bn",
+      "basis": "Sum of the split_<function>_imports keys (2025)",
+      "source": "Derived from the split_* keys",
+      "url": "https://www.boi.org.il/boi_files/Statistics/chapter6_english_2025.zip",
+      "note": "Sum across the eight functions; the seven type totals add up to budget_total 953.868.",
+      "derived": true
+    },
+    "split_total_transfers_households": {
+      "label": "All functions: transfers to households",
+      "value": 184.573,
+      "unit": "ILS_bn",
+      "basis": "Sum of the split_<function>_transfers_households keys (2025)",
+      "source": "Derived from the split_* keys",
+      "url": "https://www.boi.org.il/boi_files/Statistics/chapter6_english_2025.zip",
+      "note": "Sum across the eight functions; the seven type totals add up to budget_total 953.868.",
+      "derived": true
+    },
+    "split_total_transfers_business": {
+      "label": "All functions: subsidies & transfers to businesses / non-profits",
+      "value": 38.83,
+      "unit": "ILS_bn",
+      "basis": "Sum of the split_<function>_transfers_business keys (2025)",
+      "source": "Derived from the split_* keys",
+      "url": "https://www.boi.org.il/boi_files/Statistics/chapter6_english_2025.zip",
+      "note": "Sum across the eight functions; the seven type totals add up to budget_total 953.868.",
+      "derived": true
+    },
+    "split_total_interest": {
+      "label": "All functions: interest (to bondholders)",
+      "value": 76.229,
+      "unit": "ILS_bn",
+      "basis": "Sum of the split_<function>_interest keys (2025)",
+      "source": "Derived from the split_* keys",
+      "url": "https://www.boi.org.il/boi_files/Statistics/chapter6_english_2025.zip",
+      "note": "Sum across the eight functions; the seven type totals add up to budget_total 953.868.",
+      "derived": true
+    },
+    "split_total_other": {
+      "label": "All functions: other (residual)",
+      "value": 43.302,
+      "unit": "ILS_bn",
+      "basis": "Sum of the split_<function>_other keys (2025)",
+      "source": "Derived from the split_* keys",
+      "url": "https://www.boi.org.il/boi_files/Statistics/chapter6_english_2025.zip",
+      "note": "Sum across the eight functions; the seven type totals add up to budget_total 953.868.",
+      "derived": true
+    },
+    "io_import_content_private_consumption": {
+      "label": "Import content of household consumption (direct + indirect)",
+      "value": 26.1,
+      "unit": "percent",
+      "basis": "Structural ratio from IO table 2014. Share of household consumption at purchasers prices that is imports CIF + net taxes on imports",
+      "source": "CBS, Input-Output Tables 2014 (publication folder input_output14_1884, 2023), Intro Table E (sources: Tables 10, 12)",
+      "url": "https://www.cbs.gov.il/he/publications/DocLib/2023/input_output14_1884/intro_e.pdf",
+      "note": "CBS published value (2014: 26.1%, 2006: 28.3%). Thereof indirect imports (inputs into domestic production) 9.0%; the rest is direct imports, including consumption of residents abroad. Reproduced from Tables 12 and 3C: 26.11%.",
+      "derived": false
+    },
+    "io_net_taxes_share_private_consumption": {
+      "label": "Net taxes on domestic output in household consumption",
+      "value": 11.5,
+      "unit": "percent",
+      "basis": "Structural ratio from IO table 2014. Share of household consumption",
+      "source": "CBS, Input-Output Tables 2014 (publication folder input_output14_1884, 2023), Intro Table E",
+      "url": "https://www.cbs.gov.il/he/publications/DocLib/2023/input_output14_1884/intro_e.pdf",
+      "note": "CBS published (2014). VAT and other product taxes on domestic output + other taxes on production - subsidies.",
+      "derived": false
+    },
+    "io_domestic_va_share_private_consumption": {
+      "label": "Domestic value added in household consumption",
+      "value": 62.4,
+      "unit": "percent",
+      "basis": "Structural ratio from IO table 2014. GDP at basic prices (compensation + other value added) per shekel of household consumption",
+      "source": "CBS, Input-Output Tables 2014 (publication folder input_output14_1884, 2023), Intro Table E",
+      "url": "https://www.cbs.gov.il/he/publications/DocLib/2023/input_output14_1884/intro_e.pdf",
+      "note": "CBS published (2014: 62.4%; 2006: 59.8%). 26.1 + 11.5 + 62.4 = 100.",
+      "derived": false
+    },
+    "io_import_content_exports": {
+      "label": "Import content of exports (direct + indirect)",
+      "value": 36.9,
+      "unit": "percent",
+      "basis": "Structural ratio from IO table 2014. Exports of goods & services incl. consumption of non-residents",
+      "source": "CBS, Input-Output Tables 2014 (publication folder input_output14_1884, 2023), Intro Tables F and G",
+      "url": "https://www.cbs.gov.il/he/publications/DocLib/2023/input_output14_1884/intro_e.pdf",
+      "note": "CBS published (2014: 36.9%; 2006: 46.6%). Exports of goods & services excl. non-residents: 38.3%; consumption of non-residents (tourists, foreign workers, diplomats): 13.1%.",
+      "derived": false
+    },
+    "io_net_taxes_share_exports": {
+      "label": "Net taxes on domestic output in exports",
+      "value": 3.1,
+      "unit": "percent",
+      "basis": "Structural ratio from IO table 2014. Share of exports",
+      "source": "CBS, Input-Output Tables 2014 (publication folder input_output14_1884, 2023), Intro Table F",
+      "url": "https://www.cbs.gov.il/he/publications/DocLib/2023/input_output14_1884/intro_e.pdf",
+      "note": "CBS published (2014).",
+      "derived": false
+    },
+    "io_domestic_va_share_exports": {
+      "label": "Domestic value added in exports",
+      "value": 60.0,
+      "unit": "percent",
+      "basis": "Structural ratio from IO table 2014. GDP at basic prices per shekel of exports",
+      "source": "CBS, Input-Output Tables 2014 (publication folder input_output14_1884, 2023), Intro Table F",
+      "url": "https://www.cbs.gov.il/he/publications/DocLib/2023/input_output14_1884/intro_e.pdf",
+      "note": "CBS published (2014: 60.0%; 2006: 51.3%).",
+      "derived": false
+    },
+    "io_import_content_investment": {
+      "label": "Import content of fixed investment (direct + indirect)",
+      "value": 31.702,
+      "unit": "percent",
+      "basis": "Structural ratio from IO table 2014. Gross fixed capital formation at purchasers prices",
+      "source": "CBS, Input-Output Tables 2014 (publication folder input_output14_1884, 2023), Table 13 (primary inputs in GFCF) + Table 3C (direct imports and taxes in the GFCF column)",
+      "url": "https://www.cbs.gov.il/he/publications/DocLib/2023/input_output14_1884/t13.xlsx",
+      "note": "(Indirect imports incl. taxes 27,205.6 + direct imports CIF 35,071.2 + net taxes on direct imports 5,721.7) / GFCF 214,492.3 = 31.70%. Thereof indirect 12.68%. Same method reproduces CBS's published Table E/F values exactly.",
+      "derived": true
+    },
+    "io_net_taxes_share_investment": {
+      "label": "Net taxes on domestic output in fixed investment",
+      "value": 9.645,
+      "unit": "percent",
+      "basis": "Structural ratio from IO table 2014. Share of GFCF",
+      "source": "CBS, Input-Output Tables 2014 (publication folder input_output14_1884, 2023), Tables 13 and 3C",
+      "url": "https://www.cbs.gov.il/he/publications/DocLib/2023/input_output14_1884/t13.xlsx",
+      "note": "(1,225.3 + 4,607.6 - 75.7 + 14,929.9) / 214,492.3.",
+      "derived": true
+    },
+    "io_domestic_va_share_investment": {
+      "label": "Domestic value added in fixed investment",
+      "value": 58.647,
+      "unit": "percent",
+      "basis": "Structural ratio from IO table 2014. GDP at basic prices per shekel of GFCF",
+      "source": "CBS, Input-Output Tables 2014 (publication folder input_output14_1884, 2023), Tables 13 and 3C",
+      "url": "https://www.cbs.gov.il/he/publications/DocLib/2023/input_output14_1884/t13.xlsx",
+      "note": "(80,465.0 + 45,329.3) / 214,492.3.",
+      "derived": true
+    },
+    "io_import_content_government_consumption": {
+      "label": "Import content of government consumption (direct + indirect)",
+      "value": 11.686,
+      "unit": "percent",
+      "basis": "Structural ratio from IO table 2014. General-government final consumption (collective + individual)",
+      "source": "CBS, Input-Output Tables 2014 (publication folder input_output14_1884, 2023), Table 3C (symmetric IO table, 19 industries); Leontief inverse computed",
+      "url": "https://www.cbs.gov.il/he/publications/DocLib/2023/input_output14_1884/t03c.xlsx",
+      "note": "CBS publishes no primary-inputs table for government consumption, so this is computed: m'(I-A)^-1 y_G / total, 19-industry aggregation. Direct imports in the 2014 government columns are 0, so 2014 defence imports enter as intermediate inputs of industry O (public administration & defence). The same method misses CBS's published values by +0.6pp (household consumption), +1.5pp (GFCF) and -2.6pp (exports), so read it as +/-3pp. In 2025 defence imports alone were 11.2% of defence consumption (CBS: 17.756 / 157.990), so the 2025 import content of government consumption is likely above this 2014 figure.",
+      "derived": true
+    },
+    "io_net_taxes_share_government_consumption": {
+      "label": "Net taxes in government consumption",
+      "value": 8.524,
+      "unit": "percent",
+      "basis": "Structural ratio from IO table 2014. Share of government consumption",
+      "source": "CBS, Input-Output Tables 2014 (publication folder input_output14_1884, 2023), Table 3C; Leontief computation",
+      "url": "https://www.cbs.gov.il/he/publications/DocLib/2023/input_output14_1884/t03c.xlsx",
+      "note": "Computed (19-industry). Includes payroll/employer tax on public-sector wages (other taxes on production).",
+      "derived": true
+    },
+    "io_domestic_va_share_government_consumption": {
+      "label": "Domestic value added in government consumption",
+      "value": 79.79,
+      "unit": "percent",
+      "basis": "Structural ratio from IO table 2014. GDP at basic prices per shekel of government consumption",
+      "source": "CBS, Input-Output Tables 2014 (publication folder input_output14_1884, 2023), Table 3C; Leontief computation",
+      "url": "https://www.cbs.gov.il/he/publications/DocLib/2023/input_output14_1884/t03c.xlsx",
+      "note": "Computed (19-industry). It is high because government consumption is mostly public-sector labour.",
+      "derived": true
+    },
+    "io_compensation_share_private_consumption": {
+      "label": "Compensation of employees per shekel of household consumption",
+      "value": 25.671,
+      "unit": "percent",
+      "basis": "Structural ratio from IO table 2014. Direct + indirect compensation for jobs",
+      "source": "CBS, Input-Output Tables 2014 (publication folder input_output14_1884, 2023), Table 12",
+      "url": "https://www.cbs.gov.il/he/publications/DocLib/2023/input_output14_1884/t12.xlsx",
+      "note": "152,032 / 592,236.5. CBS \"compensation for jobs\" includes an imputation for non-employee (self-employed) jobs.",
+      "derived": true
+    },
+    "io_compensation_share_investment": {
+      "label": "Compensation of employees per shekel of fixed investment",
+      "value": 37.514,
+      "unit": "percent",
+      "basis": "Structural ratio from IO table 2014. Direct + indirect compensation for jobs",
+      "source": "CBS, Input-Output Tables 2014 (publication folder input_output14_1884, 2023), Table 13",
+      "url": "https://www.cbs.gov.il/he/publications/DocLib/2023/input_output14_1884/t13.xlsx",
+      "note": "80,465 / 214,492.3. Includes an imputation for self-employed jobs.",
+      "derived": true
+    },
+    "io_compensation_share_exports": {
+      "label": "Compensation of employees per shekel of exports",
+      "value": 33.198,
+      "unit": "percent",
+      "basis": "Structural ratio from IO table 2014. Exports incl. consumption of non-residents",
+      "source": "CBS, Input-Output Tables 2014 (publication folder input_output14_1884, 2023), Tables 14 and 15",
+      "url": "https://www.cbs.gov.il/he/publications/DocLib/2023/input_output14_1884/t14.xlsx",
+      "note": "(112,504.3 + Table 15 compensation) / 363,025.6. Includes an imputation for self-employed jobs.",
+      "derived": true
+    },
+    "io_compensation_share_government_consumption": {
+      "label": "Compensation of employees per shekel of government consumption",
+      "value": 60.141,
+      "unit": "percent",
+      "basis": "Structural ratio from IO table 2014. Direct + indirect",
+      "source": "CBS, Input-Output Tables 2014 (publication folder input_output14_1884, 2023), Table 3C; Leontief computation",
+      "url": "https://www.cbs.gov.il/he/publications/DocLib/2023/input_output14_1884/t03c.xlsx",
+      "note": "Computed (19-industry).",
+      "derived": true
+    },
+    "io_jobs_per_million_private_consumption": {
+      "label": "Jobs per NIS million of household consumption (direct + indirect)",
+      "value": 2.367,
+      "unit": "jobs_per_ILS_million",
+      "basis": "Structural ratio from IO table 2014. 2014 prices; employment by industry from CBS national accounts",
+      "source": "CBS, Input-Output Tables 2014 (publication folder input_output14_1884, 2023), Table 3C + CBS Time-Series Databank employed persons by industry 2014",
+      "url": "https://apis.cbs.gov.il/series/data/path?id=37,7,1,1&startPeriod=01-2014&endPeriod=12-2014&format=json&download=false&lang=en",
+      "note": "Jobs = persons employed (Israelis + registered and unregistered foreign workers + workers from Judea/Samaria/Gaza), 2014 annual average, CBS national-accounts employment series (catalog 37/7/1), in 12 industry groups; jobs per NIS million of 2014 output, propagated with the Leontief inverse of IO Table 3C. At 2014 prices: deflate 2025 shekels to 2014 prices (e.g. with the CBS GDP or final-demand deflator) before applying; no price adjustment is applied here. Head count, not full-time equivalents.",
+      "derived": true
+    },
+    "io_jobs_per_million_government_consumption": {
+      "label": "Jobs per NIS million of government consumption (direct + indirect)",
+      "value": 4.14,
+      "unit": "jobs_per_ILS_million",
+      "basis": "Structural ratio from IO table 2014. 2014 prices; employment by industry from CBS national accounts",
+      "source": "CBS, Input-Output Tables 2014 (publication folder input_output14_1884, 2023), Table 3C + CBS Time-Series Databank employed persons by industry 2014",
+      "url": "https://apis.cbs.gov.il/series/data/path?id=37,7,1,1&startPeriod=01-2014&endPeriod=12-2014&format=json&download=false&lang=en",
+      "note": "Jobs = persons employed (Israelis + registered and unregistered foreign workers + workers from Judea/Samaria/Gaza), 2014 annual average, CBS national-accounts employment series (catalog 37/7/1), in 12 industry groups; jobs per NIS million of 2014 output, propagated with the Leontief inverse of IO Table 3C. At 2014 prices: deflate 2025 shekels to 2014 prices (e.g. with the CBS GDP or final-demand deflator) before applying; no price adjustment is applied here. Head count, not full-time equivalents.",
+      "derived": true
+    },
+    "io_jobs_per_million_investment": {
+      "label": "Jobs per NIS million of fixed investment (direct + indirect)",
+      "value": 2.19,
+      "unit": "jobs_per_ILS_million",
+      "basis": "Structural ratio from IO table 2014. 2014 prices; employment by industry from CBS national accounts",
+      "source": "CBS, Input-Output Tables 2014 (publication folder input_output14_1884, 2023), Table 3C + CBS Time-Series Databank employed persons by industry 2014",
+      "url": "https://apis.cbs.gov.il/series/data/path?id=37,7,1,1&startPeriod=01-2014&endPeriod=12-2014&format=json&download=false&lang=en",
+      "note": "Jobs = persons employed (Israelis + registered and unregistered foreign workers + workers from Judea/Samaria/Gaza), 2014 annual average, CBS national-accounts employment series (catalog 37/7/1), in 12 industry groups; jobs per NIS million of 2014 output, propagated with the Leontief inverse of IO Table 3C. At 2014 prices: deflate 2025 shekels to 2014 prices (e.g. with the CBS GDP or final-demand deflator) before applying; no price adjustment is applied here. Head count, not full-time equivalents.",
+      "derived": true
+    },
+    "io_jobs_per_million_exports": {
+      "label": "Jobs per NIS million of exports (direct + indirect)",
+      "value": 2.039,
+      "unit": "jobs_per_ILS_million",
+      "basis": "Structural ratio from IO table 2014. 2014 prices; employment by industry from CBS national accounts",
+      "source": "CBS, Input-Output Tables 2014 (publication folder input_output14_1884, 2023), Table 3C + CBS Time-Series Databank employed persons by industry 2014",
+      "url": "https://apis.cbs.gov.il/series/data/path?id=37,7,1,1&startPeriod=01-2014&endPeriod=12-2014&format=json&download=false&lang=en",
+      "note": "Jobs = persons employed (Israelis + registered and unregistered foreign workers + workers from Judea/Samaria/Gaza), 2014 annual average, CBS national-accounts employment series (catalog 37/7/1), in 12 industry groups; jobs per NIS million of 2014 output, propagated with the Leontief inverse of IO Table 3C. At 2014 prices: deflate 2025 shekels to 2014 prices (e.g. with the CBS GDP or final-demand deflator) before applying; no price adjustment is applied here. Head count, not full-time equivalents.",
+      "derived": true
+    },
+    "io_import_content_industry_manufacturing": {
+      "label": "Manufacturing (C): total import content of output",
+      "value": 44.3,
+      "unit": "percent",
+      "basis": "Structural ratio from IO table 2014. Direct + indirect imports CIF as % of output of the industry (per unit of final demand)",
+      "source": "CBS, Input-Output Tables 2014 (publication folder input_output14_1884, 2023), Intro Table H1 (from Table 10)",
+      "url": "https://www.cbs.gov.il/he/publications/DocLib/2023/input_output14_1884/intro_e.pdf",
+      "note": "CBS published (2014).",
+      "derived": false
+    },
+    "io_domestic_va_share_industry_manufacturing": {
+      "label": "Manufacturing (C): domestic value added per shekel of final demand",
+      "value": 54.2,
+      "unit": "percent",
+      "basis": "Structural ratio from IO table 2014. Total coefficients of primary inputs: compensation + other value added",
+      "source": "CBS, Input-Output Tables 2014 (publication folder input_output14_1884, 2023), Table 10 'Total coefficients of primary inputs'",
+      "url": "https://www.cbs.gov.il/he/publications/DocLib/2023/input_output14_1884/t10.xlsx",
+      "note": "0.2863 + 0.2557. The rest is imports and net taxes.",
+      "derived": true
+    },
+    "io_compensation_share_industry_manufacturing": {
+      "label": "Manufacturing (C): compensation of employees per shekel of final demand",
+      "value": 28.63,
+      "unit": "percent",
+      "basis": "Structural ratio from IO table 2014. Total coefficient of compensation for jobs",
+      "source": "CBS, Input-Output Tables 2014 (publication folder input_output14_1884, 2023), Table 10",
+      "url": "https://www.cbs.gov.il/he/publications/DocLib/2023/input_output14_1884/t10.xlsx",
+      "note": "CBS total coefficient (direct + indirect).",
+      "derived": false
+    },
+    "io_jobs_per_million_industry_manufacturing": {
+      "label": "Manufacturing (C): jobs per NIS million of final demand",
+      "value": 1.667,
+      "unit": "jobs_per_ILS_million",
+      "basis": "Structural ratio from IO table 2014. 2014 prices; direct + indirect",
+      "source": "CBS, Input-Output Tables 2014 (publication folder input_output14_1884, 2023), Table 3C + CBS employed persons by industry 2014",
+      "url": "https://apis.cbs.gov.il/series/data/path?id=37,7,1,1&startPeriod=01-2014&endPeriod=12-2014&format=json&download=false&lang=en",
+      "note": "Jobs = persons employed (Israelis + registered and unregistered foreign workers + workers from Judea/Samaria/Gaza), 2014 annual average, CBS national-accounts employment series (catalog 37/7/1), in 12 industry groups; jobs per NIS million of 2014 output, propagated with the Leontief inverse of IO Table 3C. At 2014 prices: deflate 2025 shekels to 2014 prices (e.g. with the CBS GDP or final-demand deflator) before applying; no price adjustment is applied here. Head count, not full-time equivalents. Manufacturing employment excludes diamonds (CBS grouping); B and C share one coefficient.",
+      "derived": true
+    },
+    "io_import_content_industry_construction": {
+      "label": "Construction (F): total import content of output",
+      "value": 19.0,
+      "unit": "percent",
+      "basis": "Structural ratio from IO table 2014. Direct + indirect imports CIF as % of output of the industry (per unit of final demand)",
+      "source": "CBS, Input-Output Tables 2014 (publication folder input_output14_1884, 2023), Intro Table H1 (from Table 10)",
+      "url": "https://www.cbs.gov.il/he/publications/DocLib/2023/input_output14_1884/intro_e.pdf",
+      "note": "CBS published (2014).",
+      "derived": false
+    },
+    "io_domestic_va_share_industry_construction": {
+      "label": "Construction (F): domestic value added per shekel of final demand",
+      "value": 77.48,
+      "unit": "percent",
+      "basis": "Structural ratio from IO table 2014. Total coefficients of primary inputs: compensation + other value added",
+      "source": "CBS, Input-Output Tables 2014 (publication folder input_output14_1884, 2023), Table 10 'Total coefficients of primary inputs'",
+      "url": "https://www.cbs.gov.il/he/publications/DocLib/2023/input_output14_1884/t10.xlsx",
+      "note": "0.5009 + 0.2739. The rest is imports and net taxes.",
+      "derived": true
+    },
+    "io_compensation_share_industry_construction": {
+      "label": "Construction (F): compensation of employees per shekel of final demand",
+      "value": 50.09,
+      "unit": "percent",
+      "basis": "Structural ratio from IO table 2014. Total coefficient of compensation for jobs",
+      "source": "CBS, Input-Output Tables 2014 (publication folder input_output14_1884, 2023), Table 10",
+      "url": "https://www.cbs.gov.il/he/publications/DocLib/2023/input_output14_1884/t10.xlsx",
+      "note": "CBS total coefficient (direct + indirect).",
+      "derived": false
+    },
+    "io_jobs_per_million_industry_construction": {
+      "label": "Construction (F): jobs per NIS million of final demand",
+      "value": 3.272,
+      "unit": "jobs_per_ILS_million",
+      "basis": "Structural ratio from IO table 2014. 2014 prices; direct + indirect",
+      "source": "CBS, Input-Output Tables 2014 (publication folder input_output14_1884, 2023), Table 3C + CBS employed persons by industry 2014",
+      "url": "https://apis.cbs.gov.il/series/data/path?id=37,7,1,1&startPeriod=01-2014&endPeriod=12-2014&format=json&download=false&lang=en",
+      "note": "Jobs = persons employed (Israelis + registered and unregistered foreign workers + workers from Judea/Samaria/Gaza), 2014 annual average, CBS national-accounts employment series (catalog 37/7/1), in 12 industry groups; jobs per NIS million of 2014 output, propagated with the Leontief inverse of IO Table 3C. At 2014 prices: deflate 2025 shekels to 2014 prices (e.g. with the CBS GDP or final-demand deflator) before applying; no price adjustment is applied here. Head count, not full-time equivalents.",
+      "derived": true
+    },
+    "io_import_content_industry_ict": {
+      "label": "Information & communications (J): total import content of output",
+      "value": 14.5,
+      "unit": "percent",
+      "basis": "Structural ratio from IO table 2014. Direct + indirect imports CIF as % of output of the industry (per unit of final demand)",
+      "source": "CBS, Input-Output Tables 2014 (publication folder input_output14_1884, 2023), Intro Table H1 (from Table 10)",
+      "url": "https://www.cbs.gov.il/he/publications/DocLib/2023/input_output14_1884/intro_e.pdf",
+      "note": "CBS published (2014). High-tech is not separate at this level. ICT (J) and R&D services (M) are the nearest proxies; high-tech manufacturing sits inside C.",
+      "derived": false
+    },
+    "io_domestic_va_share_industry_ict": {
+      "label": "Information & communications (J): domestic value added per shekel of final demand",
+      "value": 83.82,
+      "unit": "percent",
+      "basis": "Structural ratio from IO table 2014. Total coefficients of primary inputs: compensation + other value added",
+      "source": "CBS, Input-Output Tables 2014 (publication folder input_output14_1884, 2023), Table 10 'Total coefficients of primary inputs'",
+      "url": "https://www.cbs.gov.il/he/publications/DocLib/2023/input_output14_1884/t10.xlsx",
+      "note": "0.4822 + 0.3560. The rest is imports and net taxes.",
+      "derived": true
+    },
+    "io_compensation_share_industry_ict": {
+      "label": "Information & communications (J): compensation of employees per shekel of final demand",
+      "value": 48.22,
+      "unit": "percent",
+      "basis": "Structural ratio from IO table 2014. Total coefficient of compensation for jobs",
+      "source": "CBS, Input-Output Tables 2014 (publication folder input_output14_1884, 2023), Table 10",
+      "url": "https://www.cbs.gov.il/he/publications/DocLib/2023/input_output14_1884/t10.xlsx",
+      "note": "CBS total coefficient (direct + indirect).",
+      "derived": false
+    },
+    "io_jobs_per_million_industry_ict": {
+      "label": "Information & communications (J): jobs per NIS million of final demand",
+      "value": 2.407,
+      "unit": "jobs_per_ILS_million",
+      "basis": "Structural ratio from IO table 2014. 2014 prices; direct + indirect",
+      "source": "CBS, Input-Output Tables 2014 (publication folder input_output14_1884, 2023), Table 3C + CBS employed persons by industry 2014",
+      "url": "https://apis.cbs.gov.il/series/data/path?id=37,7,1,1&startPeriod=01-2014&endPeriod=12-2014&format=json&download=false&lang=en",
+      "note": "Jobs = persons employed (Israelis + registered and unregistered foreign workers + workers from Judea/Samaria/Gaza), 2014 annual average, CBS national-accounts employment series (catalog 37/7/1), in 12 industry groups; jobs per NIS million of 2014 output, propagated with the Leontief inverse of IO Table 3C. At 2014 prices: deflate 2025 shekels to 2014 prices (e.g. with the CBS GDP or final-demand deflator) before applying; no price adjustment is applied here. Head count, not full-time equivalents.",
+      "derived": true
+    },
+    "io_import_content_industry_professional_scientific": {
+      "label": "Professional, scientific & technical incl. R&D (M): total import content of output",
+      "value": 16.9,
+      "unit": "percent",
+      "basis": "Structural ratio from IO table 2014. Direct + indirect imports CIF as % of output of the industry (per unit of final demand)",
+      "source": "CBS, Input-Output Tables 2014 (publication folder input_output14_1884, 2023), Intro Table H1 (from Table 10)",
+      "url": "https://www.cbs.gov.il/he/publications/DocLib/2023/input_output14_1884/intro_e.pdf",
+      "note": "CBS published (2014). High-tech is not separate at this level. ICT (J) and R&D services (M) are the nearest proxies; high-tech manufacturing sits inside C.",
+      "derived": false
+    },
+    "io_domestic_va_share_industry_professional_scientific": {
+      "label": "Professional, scientific & technical incl. R&D (M): domestic value added per shekel of final demand",
+      "value": 83.01,
+      "unit": "percent",
+      "basis": "Structural ratio from IO table 2014. Total coefficients of primary inputs: compensation + other value added",
+      "source": "CBS, Input-Output Tables 2014 (publication folder input_output14_1884, 2023), Table 10 'Total coefficients of primary inputs'",
+      "url": "https://www.cbs.gov.il/he/publications/DocLib/2023/input_output14_1884/t10.xlsx",
+      "note": "0.5403 + 0.2898. The rest is imports and net taxes.",
+      "derived": true
+    },
+    "io_compensation_share_industry_professional_scientific": {
+      "label": "Professional, scientific & technical incl. R&D (M): compensation of employees per shekel of final demand",
+      "value": 54.03,
+      "unit": "percent",
+      "basis": "Structural ratio from IO table 2014. Total coefficient of compensation for jobs",
+      "source": "CBS, Input-Output Tables 2014 (publication folder input_output14_1884, 2023), Table 10",
+      "url": "https://www.cbs.gov.il/he/publications/DocLib/2023/input_output14_1884/t10.xlsx",
+      "note": "CBS total coefficient (direct + indirect).",
+      "derived": false
+    },
+    "io_jobs_per_million_industry_professional_scientific": {
+      "label": "Professional, scientific & technical incl. R&D (M): jobs per NIS million of final demand",
+      "value": 2.118,
+      "unit": "jobs_per_ILS_million",
+      "basis": "Structural ratio from IO table 2014. 2014 prices; direct + indirect",
+      "source": "CBS, Input-Output Tables 2014 (publication folder input_output14_1884, 2023), Table 3C + CBS employed persons by industry 2014",
+      "url": "https://apis.cbs.gov.il/series/data/path?id=37,7,1,1&startPeriod=01-2014&endPeriod=12-2014&format=json&download=false&lang=en",
+      "note": "Jobs = persons employed (Israelis + registered and unregistered foreign workers + workers from Judea/Samaria/Gaza), 2014 annual average, CBS national-accounts employment series (catalog 37/7/1), in 12 industry groups; jobs per NIS million of 2014 output, propagated with the Leontief inverse of IO Table 3C. At 2014 prices: deflate 2025 shekels to 2014 prices (e.g. with the CBS GDP or final-demand deflator) before applying; no price adjustment is applied here. Head count, not full-time equivalents. L, M and N share one employment coefficient (CBS grouping).",
+      "derived": true
+    },
+    "defense_import_share_2025": {
+      "label": "Defence: imports as a share of defence consumption (direct, 2025)",
+      "value": 11.239,
+      "unit": "percent",
+      "basis": "2025 national accounts: defence imports in consumption / defence consumption",
+      "source": "CBS MESQ Apr-Jun 2026, Table 1.2 (defence consumption 157.990; imports 17.756)",
+      "url": "https://www.cbs.gov.il/he/publications/doclib/2026/macro_q202602/e_print.pdf",
+      "note": "17.756 / 157.990. Direct only (not an IO ratio). Including capitalised defence imports, total defence imports 27.396 (Table 1.6) = 15.3% of the BoI defence function (179.449). BoI basis (Table 6.A.5, excl. taxes): 15.012.",
+      "derived": true
+    },
+    "multiplier_public_consumption_boi_var": {
+      "label": "Fiscal multiplier: public consumption -> GDP (BoI research, VAR)",
+      "value": 0.7,
+      "unit": "ratio",
+      "basis": "Estimated: +NIS 1 of public consumption raises GDP by ~NIS 0.70 (quarterly VAR, 1986-2008)",
+      "source": "Mazar, Y. (2011), \"The Effect of Fiscal Policy and its Components on GDP in Israel\", Israel Economic Review 9(1), Bank of Israel (also BoI Discussion Paper 2009/2010)",
+      "url": "https://ideas.repec.org/a/boi/isrerv/v9y2011i1p1-28.html",
+      "note": "Abstract: a 1% shock to public consumption raises GDP 0.2%, private-sector demand 1%, private consumption 0.3% and private investment 1.3%. Local defence consumption has a moderate but persistent effect; civilian consumption a sharp but short-lived one; purchases have a bigger, more persistent effect than wages. Pre-war sample. URL is the RePEc listing of the BoI journal article (author page: https://boi.org.il/en/economic-roles/research-and-publications/our-researchers/mazar-yuval/).",
+      "derived": false
+    },
+    "multiplier_public_consumption_boi_fim": {
+      "label": "Multiplier assumed for public consumption & investment (BoI fiscal-impulse box)",
+      "value": 1.0,
+      "unit": "ratio",
+      "basis": "Parameter used in BoI Brookings Fiscal Impact Measure (2025 report)",
+      "source": "Bank of Israel Annual Report 2025 (Mar 2026), Box 2.1 'The fiscal impulse during the war', footnote 2 (pp. 44-45)",
+      "url": "https://www.boi.org.il/media/hjeigbtl/full-report-2025-english.pdf",
+      "note": "Assumed, not estimated. BoI notes that defence-led public consumption has a \"high multiplier but also considerable volatility\". BoI: \"the results may vary depending on the multipliers used\".",
+      "derived": false
+    },
+    "multiplier_transfers_boi_fim": {
+      "label": "Marginal propensity to consume out of transfer payments (BoI fiscal-impulse box)",
+      "value": 0.9,
+      "unit": "ratio",
+      "basis": "Parameter used in BoI Brookings Fiscal Impact Measure (2025 report)",
+      "source": "Bank of Israel Annual Report 2025 (Mar 2026), Box 2.1 'The fiscal impulse during the war', footnote 2 (pp. 44-45)",
+      "url": "https://www.boi.org.il/media/hjeigbtl/full-report-2025-english.pdf",
+      "note": "Brookings FIM value used by BoI; full effect within one year. An assumption. BoI: \"the results may vary depending on the multipliers used\".",
+      "derived": false
+    },
+    "multiplier_income_indirect_tax_boi_fim": {
+      "label": "Multiplier on income tax (excl. corporate) & indirect taxes (BoI fiscal-impulse box)",
+      "value": -0.6,
+      "unit": "ratio",
+      "basis": "Parameter used in BoI Brookings Fiscal Impact Measure (2025 report)",
+      "source": "Bank of Israel Annual Report 2025 (Mar 2026), Box 2.1 'The fiscal impulse during the war', footnote 2 (pp. 44-45)",
+      "url": "https://www.boi.org.il/media/hjeigbtl/full-report-2025-english.pdf",
+      "note": "Full effect within two years. Brookings value, assumption. BoI: \"the results may vary depending on the multipliers used\".",
+      "derived": false
+    },
+    "multiplier_corporate_tax_boi_fim": {
+      "label": "Multiplier on corporate tax (BoI fiscal-impulse box)",
+      "value": -0.4,
+      "unit": "ratio",
+      "basis": "Parameter used in BoI Brookings Fiscal Impact Measure (2025 report)",
+      "source": "Bank of Israel Annual Report 2025 (Mar 2026), Box 2.1 'The fiscal impulse during the war', footnote 2 (pp. 44-45)",
+      "url": "https://www.boi.org.il/media/hjeigbtl/full-report-2025-english.pdf",
+      "note": "Full effect within three years. Brookings value, assumption. BoI: \"the results may vary depending on the multipliers used\".",
+      "derived": false
+    },
+    "multiplier_tax_burden_growth_boi": {
+      "label": "GDP growth effect of +1pp tax burden (BoI-cited estimate)",
+      "value": -0.1,
+      "unit": "ratio",
+      "basis": "pp of annual GDP growth per +1pp of GDP in tax burden",
+      "source": "Bank of Israel Annual Report 2025, Chapter 6 (p. 171), citing Alinaghi & Reed (2021) and Brender & Politzer (2018)",
+      "url": "https://www.boi.org.il/media/hjeigbtl/full-report-2025-english.pdf",
+      "note": "BoI: a 1pp rise in the tax burden lowers annual GDP growth by about 0.1pp. Brender & Politzer (2018, BoI) find that a tax increase yields ~70% of its static revenue in the short term and roughly 100% after 3+ years.",
+      "derived": false
+    }
+  },
+  "caveats": [
+    "Reference year 2025. Split values are NIS bn, current prices, and sum exactly to the dataset's BoI Table 6.A.8 function totals (budget_*; total 953.868). The split_total_<type> keys sum across functions.",
+    "There is no 2025 function x economic-type cross-table. The latest official one is CBS 'General Government Accounts 2000-2023' Table 3 (expenditure by type, unit and function, 2023) with Table 8 (consumption by type and function, 2023). Its 2023 shares are applied to the 2025 BoI totals. 2025 data is used directly where it exists: defence (CBS 2025 national-accounts defence components + BoI/CBS defence imports), welfare household transfers (CBS ST25-02, 2025) and economic services (BoI 2025 sub-items). Every share-based value is derived:true and its note gives the computation.",
+    "Mapping of BoI functions to CBS COFOG for the shares: education=09, health=07, welfare=10, administrative/public order=01 excl. interest (01.7) + 03, economic services=04, other = housing 06 (land-sale offsets excluded, as in BoI) + culture/religion 08 + environment 05. BoI totals differ from CBS COFOG totals by a few bn (BoI 953.9 vs CBS 933.4 for 2025) because of BoI adjustments (land sales, taxes on defence imports, imputed items). Shares, not levels, are transferred.",
+    "Type definitions. wages = compensation of employees (incl. imputed pensions). purchases = gross purchases of goods & services + social transfers in kind bought from market producers (private/HMO hospital services, long-term care, etc.) + gross capital formation. Depreciation nets out (in production cost, deducted in the capital account). purchases are 'from producers', mostly domestic businesses; outside defence the imported part is not split by CBS (see the io_import_content_* ratios). transfers_business = subsidies (+ BoI capital transfers and credit benefits in economic services). other = taxes on production paid by government units (payroll/employer tax, flows back to government) + current transfers n.e.c. (CBS's 'interest and current transfers' column does not separate households from non-profits outside social protection) + other capital spending.",
+    "2023 base year caveat: 2023 includes the first war quarter; 2024-2025 defence and welfare were much larger. That is why defence and welfare household transfers use 2025 data directly. For education and health the type mix is structurally stable.",
+    "Defence imports: 24.652 = BoI direct defence imports in consumption 15.012 (excl. taxes, matching Table 6.A.8) + 9.640 imported defence capital goods. The 9.640 is inferred as CBS MESQ Table 1.6 total defence imports 27.396 minus Table 1.2 consumption imports 17.756. Treat it as +/-3bn. Much is US-FMF-financed.",
+    "Task 2: the latest CBS input-output table is for 2014 (published 2023). All io_* values are structural ratios from the 2014 IO table, not 2025 observations. The 2025 economy has a larger high-tech/ICT share, a stronger shekel and war-time defence imports, so import contents may differ by several pp.",
+    "Published CBS values (derived:false) are used where they exist: household consumption 26.1/11.5/62.4 and exports 36.9/3.1/60.0 (imports/net taxes/GDP), and industry import contents (Table H1). Investment uses the same CBS method from Tables 13 and 3C, which reproduces the published household-consumption and export figures exactly. Government consumption has no CBS table, so it is computed with a 19-industry Leontief inverse (error about +/-3pp).",
+    "Domestic value-added share uses CBS's definition (GDP at basic prices = compensation + other value added). Shares sum to 100 with imports (incl. net taxes on imports) and net taxes on domestic output (incl. other taxes on production less subsidies).",
+    "Jobs per NIS million are derived, not published by CBS. They use 2014 head counts (incl. foreign and Palestinian workers) by 12 CBS industry groups and 2014 shekels. Grouping forces shared coefficients (B+C; L+M+N; O+P+Q; R+S+T+X residual). Convert 2025 amounts to 2014 prices before applying them; no deflator is applied here.",
+    "Multipliers: BoI's 2025 fiscal-impulse box uses assumed Brookings parameters (public consumption/investment 1.0, transfers 0.9, income/indirect tax -0.6, corporate tax -0.4), not Israeli estimates. The only BoI econometric estimate found is Mazar (2011, 1986-2008 data): ~0.70 GDP per shekel of public consumption. No BoI estimate of the import content of defence spending was found beyond national-accounts defence imports; defense_import_share_2025 is a direct (not IO) ratio.",
+    "Not found: a 2024/2025 CBS function x type table (the General Government Accounts series ends at 2023); a CBS 2020-or-later IO table; an official high-tech-specific IO multiplier; MoF/Accountant-General general-government data by function x economic class (MoF budget execution covers the state budget only, not general government, so it was not used)."
+  ]
+}

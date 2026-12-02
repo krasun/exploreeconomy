@@ -1,0 +1,2789 @@
+{
+  "slug": "israel",
+  "title": "Israel",
+  "description": "Sectors of the Israeli economy and the money flowing between them, from official 2025 data.",
+  "dataset": "israel-2025",
+  "caption": "2025 · GDP {gdp_nominal}",
+  "nodes": [
+    {
+      "id": "government",
+      "title": "Government",
+      "icon": "landmark",
+      "x": 700,
+      "y": 0,
+      "w": 470,
+      "h": 210,
+      "summary": "State, local authorities and National Insurance. Collects taxes, pays benefits, buys and employs",
+      "body": [
+        "General government spent {general_government_total_expenditure} in 2025 and took in {general_government_total_revenue}, leaving a deficit of {general_government_deficit} ({general_government_deficit_pct_gdp} of GDP).",
+        "Defence cost {defense_expenditure}, about 7% of GDP, far above the pre-war level, because of the Gaza war and the June 2025 war with Iran."
+      ],
+      "stats": [
+        {
+          "label": "Spending",
+          "value": "{general_government_total_expenditure}"
+        },
+        {
+          "label": "Tax revenue",
+          "value": "{total_tax_revenue}"
+        },
+        {
+          "label": "Tax burden",
+          "value": "{tax_burden_pct_gdp} of GDP"
+        },
+        {
+          "label": "Defence",
+          "value": "{defense_expenditure}"
+        },
+        {
+          "label": "Deficit",
+          "value": "{general_government_deficit_pct_gdp} of GDP"
+        },
+        {
+          "label": "Public debt",
+          "value": "{gross_public_debt_pct_gdp} of GDP"
+        }
+      ],
+      "effects": [
+        {
+          "label": "Leaks abroad as imports",
+          "value": "{io_import_content_government_consumption}"
+        },
+        {
+          "label": "Stays as Israeli value added",
+          "value": "{io_domestic_va_share_government_consumption}"
+        },
+        {
+          "label": "Ends up as wages",
+          "value": "{io_compensation_share_government_consumption}"
+        },
+        {
+          "label": "Jobs supported",
+          "value": "{io_jobs_per_million_government_consumption}",
+          "note": "2014 prices"
+        },
+        {
+          "label": "GDP multiplier, public spending",
+          "value": "{multiplier_public_consumption_boi_fim}",
+          "note": "BoI assumption (2025 fiscal impulse)"
+        },
+        {
+          "label": "GDP multiplier, transfers",
+          "value": "{multiplier_transfers_boi_fim}",
+          "note": "BoI assumption"
+        },
+        {
+          "label": "GDP multiplier, income and indirect tax",
+          "value": "{multiplier_income_indirect_tax_boi_fim}",
+          "note": "BoI assumption"
+        },
+        {
+          "label": "Estimated multiplier, public consumption",
+          "value": "{multiplier_public_consumption_boi_var}",
+          "note": "Mazar 2011, data 1986–2008"
+        }
+      ],
+      "effectsNote": "Per shekel of government consumption; multipliers are BoI figures. Ratios from the CBS 2014 input-output table (latest), including supply chains.",
+      "people": "{general_government_employees} employees"
+    },
+    {
+      "id": "households",
+      "title": "Households",
+      "icon": "users",
+      "x": 0,
+      "y": 420,
+      "w": 470,
+      "h": 220,
+      "summary": "They earn, spend, save, borrow and pay taxes",
+      "body": [
+        "Households spent {private_consumption} on goods and services, close to half of GDP.",
+        "They owed {household_debt} at the end of the year, of which {household_housing_debt} was mortgages."
+      ],
+      "stats": [
+        {
+          "label": "Population",
+          "value": "{population_mean}"
+        },
+        {
+          "label": "Employed",
+          "value": "{employed_persons}"
+        },
+        {
+          "label": "Consumption",
+          "value": "{private_consumption}"
+        },
+        {
+          "label": "GDP per person",
+          "value": "{gdp_per_capita}"
+        },
+        {
+          "label": "Household debt",
+          "value": "{household_debt}"
+        },
+        {
+          "label": "Private saving rate",
+          "value": "{private_saving_rate}"
+        }
+      ],
+      "effects": [
+        {
+          "label": "Leaks abroad as imports",
+          "value": "{io_import_content_private_consumption}"
+        },
+        {
+          "label": "Stays as Israeli value added",
+          "value": "{io_domestic_va_share_private_consumption}"
+        },
+        {
+          "label": "Ends up as wages",
+          "value": "{io_compensation_share_private_consumption}"
+        },
+        {
+          "label": "Jobs supported",
+          "value": "{io_jobs_per_million_private_consumption}",
+          "note": "2014 prices"
+        },
+        {
+          "label": "their spending → imports",
+          "value": "{private_consumption*io_import_content_private_consumption}"
+        }
+      ],
+      "effectsNote": "Per shekel households spend. Ratios from the CBS 2014 input-output table (latest), including supply chains.",
+      "people": "{employed_persons} employed of {population_mean} people"
+    },
+    {
+      "id": "businesses",
+      "title": "Businesses",
+      "icon": "factory",
+      "x": 1400,
+      "y": 420,
+      "w": 470,
+      "h": 220,
+      "summary": "From corner makolets to chip makers. They hire, make and sell, export, invest and pay taxes",
+      "body": [
+        "The business sector paid {compensation_of_employees_business_sector} in wages. What is left of output after wages and indirect taxes, the operating surplus and mixed income, was roughly {gross_operating_surplus_and_mixed_income} (an estimate: CBS had not yet published the 2025 income split)."
+      ],
+      "stats": [
+        {
+          "label": "Wages paid",
+          "value": "{compensation_of_employees_business_sector}"
+        },
+        {
+          "label": "Operating surplus (est.)",
+          "value": "{gross_operating_surplus_and_mixed_income}"
+        },
+        {
+          "label": "Exports",
+          "value": "{exports_goods_services}"
+        },
+        {
+          "label": "Business debt",
+          "value": "{business_debt}"
+        }
+      ],
+      "effects": [
+        {
+          "label": "Leaks abroad as imports",
+          "value": "{io_import_content_investment}"
+        },
+        {
+          "label": "Stays as Israeli value added",
+          "value": "{io_domestic_va_share_investment}"
+        },
+        {
+          "label": "Ends up as wages",
+          "value": "{io_compensation_share_investment}"
+        },
+        {
+          "label": "Jobs supported",
+          "value": "{io_jobs_per_million_investment}",
+          "note": "2014 prices"
+        }
+      ],
+      "effectsNote": "Per shekel of investment. Ratios from the CBS 2014 input-output table (latest), including supply chains.",
+      "people": "{employed_persons} employed"
+    },
+    {
+      "id": "banks",
+      "title": "Banks and markets",
+      "icon": "vault",
+      "x": 700,
+      "y": 860,
+      "w": 470,
+      "h": 210,
+      "summary": "Banks, pension funds, insurers and the Tel Aviv exchange turn savings into loans and investment. Banks create new money when they lend",
+      "body": [
+        "The Bank of Israel's rate was {policy_rate_year_end} at the end of 2025, after a cut in November.",
+        "Banks lent {bank_credit_nonfinancial_private} to the private sector (outstanding, end of year). Households took {new_mortgages} in new mortgages during the year.",
+        "Construction and real estate hold {housing_credit_construction_real_estate} of bank credit, the largest share by industry, on top of {household_housing_debt} of household mortgages: much of the banking system rests on housing."
+      ],
+      "stats": [
+        {
+          "label": "BoI rate",
+          "value": "{policy_rate_year_end}"
+        },
+        {
+          "label": "Bank credit",
+          "value": "{bank_credit_nonfinancial_private}"
+        },
+        {
+          "label": "New mortgages",
+          "value": "{new_mortgages}"
+        },
+        {
+          "label": "Private saving",
+          "value": "{private_gross_saving}"
+        }
+      ]
+    },
+    {
+      "id": "rest-of-world",
+      "title": "Rest of the world",
+      "icon": "globe",
+      "tone": "violet",
+      "x": 1400,
+      "y": 860,
+      "w": 470,
+      "h": 210,
+      "summary": "Buys {exports_goods_services} of Israeli goods and services a year and sells Israel {imports_goods_services}",
+      "body": [
+        "Israel exports more than it imports, so it runs a current-account surplus: {current_account_balance} in 2025. High-tech services are the largest export.",
+        "High-tech goods and services made up {exports_hightech_share_pct} of exports. Of goods exports, {exports_goods_share_us} went to the US and {exports_goods_share_eu} to the EU.",
+        "{emp_nonisraeli_total} non-Israeli workers were employed in Israel, {emp_nonisraeli_construction} of them in construction."
+      ],
+      "stats": [
+        {
+          "label": "Exports",
+          "value": "{exports_goods_services}"
+        },
+        {
+          "label": "Imports",
+          "value": "{imports_goods_services}"
+        },
+        {
+          "label": "Current account",
+          "value": "{current_account_balance}"
+        },
+        {
+          "label": "FDI into Israel",
+          "value": "{fdi_into_israel_usd}"
+        }
+      ],
+      "effects": [
+        {
+          "label": "Leaks abroad as imports",
+          "value": "{io_import_content_exports}"
+        },
+        {
+          "label": "Stays as Israeli value added",
+          "value": "{io_domestic_va_share_exports}"
+        },
+        {
+          "label": "Ends up as wages",
+          "value": "{io_compensation_share_exports}"
+        },
+        {
+          "label": "Jobs supported",
+          "value": "{io_jobs_per_million_exports}",
+          "note": "2014 prices"
+        },
+        {
+          "label": "exports → imports used to make them",
+          "value": "{exports_goods_services*io_import_content_exports}"
+        }
+      ],
+      "effectsNote": "Per shekel of exports. Ratios from the CBS 2014 input-output table (latest), including supply chains."
+    },
+    {
+      "id": "b-welfare",
+      "variant": "item",
+      "group": "budget",
+      "tone": "blue",
+      "icon": "hand-heart",
+      "title": "Welfare and social security",
+      "x": 299,
+      "y": -628,
+      "value": "{budget_welfare}",
+      "summary": "Pensions, allowances, National Insurance benefits",
+      "share": "budget_welfare/budget_total",
+      "body": [
+        "Includes National Insurance benefits of {nii_benefits} paid in 2025, among them reserve-duty compensation."
+      ],
+      "effects": [
+        {
+          "label": "wages spent by households → imports",
+          "value": "{split_welfare_wages*io_import_content_private_consumption}",
+          "note": "if all spent"
+        },
+        {
+          "label": "benefits spent by households → imports",
+          "value": "{split_welfare_transfers_households*io_import_content_private_consumption}"
+        }
+      ],
+      "effectsNote": "Split by recipient: 2023 shares applied to 2025 totals (estimate).",
+      "flowsOf": "budget_welfare",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "b-defense",
+      "variant": "item",
+      "group": "budget",
+      "tone": "blue",
+      "icon": "shield",
+      "title": "Defence",
+      "x": 623,
+      "y": -628,
+      "value": "{budget_defense}",
+      "summary": "Army, reserves, procurement; war years",
+      "share": "budget_defense/budget_total",
+      "body": [
+        "This functional figure includes defence capital spending and imports, so it is larger than the national-accounts defence consumption of {defense_expenditure}."
+      ],
+      "effects": [
+        {
+          "label": "Defence imports in 2025",
+          "value": "{defense_import_share_2025}"
+        },
+        {
+          "label": "wages spent by households → imports",
+          "value": "{split_defense_wages*io_import_content_private_consumption}",
+          "note": "if all spent"
+        }
+      ],
+      "effectsNote": "Split by recipient: 2023 shares applied to 2025 totals (estimate).",
+      "flowsOf": "budget_defense",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "b-education",
+      "variant": "item",
+      "group": "budget",
+      "tone": "blue",
+      "icon": "graduation-cap",
+      "title": "Education",
+      "x": 947,
+      "y": -628,
+      "value": "{budget_education}",
+      "summary": "Schools, kindergartens, universities",
+      "share": "budget_education/budget_total",
+      "effects": [
+        {
+          "label": "wages spent by households → imports",
+          "value": "{split_education_wages*io_import_content_private_consumption}",
+          "note": "if all spent"
+        }
+      ],
+      "effectsNote": "Split by recipient: 2023 shares applied to 2025 totals (estimate).",
+      "flowsOf": "budget_education",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "b-health",
+      "variant": "item",
+      "group": "budget",
+      "tone": "blue",
+      "icon": "heart-pulse",
+      "title": "Health",
+      "x": 1271,
+      "y": -628,
+      "value": "{budget_health}",
+      "summary": "Health funds (kupot holim), hospitals",
+      "share": "budget_health/budget_total",
+      "effects": [
+        {
+          "label": "wages spent by households → imports",
+          "value": "{split_health_wages*io_import_content_private_consumption}",
+          "note": "if all spent"
+        }
+      ],
+      "effectsNote": "Split by recipient: 2023 shares applied to 2025 totals (estimate).",
+      "flowsOf": "budget_health",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "b-interest",
+      "variant": "item",
+      "group": "budget",
+      "tone": "blue",
+      "icon": "percent",
+      "title": "Interest on debt",
+      "x": 299,
+      "y": -408,
+      "value": "{budget_interest}",
+      "summary": "Financing costs of the public debt",
+      "share": "budget_interest/budget_total",
+      "flowsOf": "budget_interest",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "b-economic",
+      "variant": "item",
+      "group": "budget",
+      "tone": "blue",
+      "icon": "train-front",
+      "title": "Economic services",
+      "x": 623,
+      "y": -408,
+      "value": "{budget_infrastructure}",
+      "summary": "Transport, energy, agriculture, industry support",
+      "share": "budget_infrastructure/budget_total",
+      "body": [
+        "Of which investment in transport infrastructure: {budget_transport_infrastructure}."
+      ],
+      "flowsOf": "budget_infrastructure",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "b-admin",
+      "variant": "item",
+      "group": "budget",
+      "tone": "blue",
+      "icon": "scale",
+      "title": "Administration and order",
+      "x": 947,
+      "y": -408,
+      "value": "{budget_public_order}",
+      "summary": "Ministries, police, courts, foreign relations",
+      "share": "budget_public_order/budget_total",
+      "flowsOf": "budget_public_order",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "b-other",
+      "variant": "item",
+      "group": "budget",
+      "tone": "blue",
+      "icon": "ellipsis",
+      "title": "Other",
+      "x": 1271,
+      "y": -408,
+      "value": "{budget_other}",
+      "summary": "Housing, culture, sport, religion",
+      "share": "budget_other/budget_total",
+      "flowsOf": "budget_other",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "i-hightech",
+      "variant": "item",
+      "group": "industries",
+      "tone": "amber",
+      "icon": "cpu",
+      "title": "High-tech",
+      "x": 2082,
+      "y": 31,
+      "value": "{va_hightech}",
+      "summary": "Cuts across industries; {exports_hightech_share_pct} of all exports",
+      "share": "va_hightech/va_total",
+      "body": [
+        "High-tech cuts across the industries in this group (mostly information and communication, parts of manufacturing and R&D services), so it is not added to the total.",
+        "Its output was {va_hightech}, {va_hightech_share_pct} of GDP, and it produced {exports_hightech_share_pct} of all exports."
+      ],
+      "effects": [
+        {
+          "label": "Closest proxy: ICT import content",
+          "value": "{io_import_content_industry_ict}"
+        },
+        {
+          "label": "Closest proxy: R&D services import content",
+          "value": "{io_import_content_industry_professional_scientific}"
+        },
+        {
+          "label": "Average new mortgage",
+          "value": "{mortgage_years_pay_hightech}",
+          "note": "of one average wage"
+        }
+      ],
+      "effectsNote": "High-tech is not separate in the table; nearest industries shown. Ratios from the CBS 2014 input-output table (latest), including supply chains. Mortgage: average 2025 loan ÷ average annual wage here.",
+      "people": "{empjobs_hightech} jobs · {wage_hightech}",
+      "stats": [
+        {
+          "label": "Employee jobs",
+          "value": "{empjobs_hightech}"
+        },
+        {
+          "label": "Average wage",
+          "value": "{wage_hightech}"
+        },
+        {
+          "label": "Wage bill (gross)",
+          "value": "{wagebill_hightech}"
+        }
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "i-public",
+      "variant": "item",
+      "group": "industries",
+      "tone": "green",
+      "icon": "building-2",
+      "title": "Public services",
+      "x": 2406,
+      "y": 31,
+      "value": "{va_public_services}",
+      "summary": "Public administration, education, health",
+      "share": "va_public_services/va_total",
+      "people": "{emp_public_services} employed · {wage_public_services}",
+      "stats": [
+        {
+          "label": "Employed",
+          "value": "{emp_public_services}"
+        },
+        {
+          "label": "Average wage",
+          "value": "{wage_public_services}"
+        },
+        {
+          "label": "Wage bill (gross)",
+          "value": "{wagebill_public_services}"
+        },
+        {
+          "label": "Bank credit",
+          "value": "{credit_public_services}"
+        }
+      ],
+      "effects": [
+        {
+          "label": "Average new mortgage",
+          "value": "{mortgage_years_pay_public_services}",
+          "note": "of one average wage"
+        }
+      ],
+      "effectsNote": "Per shekel of output. Ratios from the CBS 2014 input-output table (latest), including supply chains. Mortgage: average 2025 loan ÷ average annual wage here.",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "i-manufacturing",
+      "variant": "item",
+      "group": "industries",
+      "tone": "green",
+      "icon": "factory",
+      "title": "Manufacturing",
+      "x": 2082,
+      "y": 251,
+      "value": "{va_manufacturing}",
+      "summary": "Including mining and quarrying",
+      "share": "va_manufacturing/va_total",
+      "effects": [
+        {
+          "label": "Import content",
+          "value": "{io_import_content_industry_manufacturing}"
+        },
+        {
+          "label": "Israeli value added",
+          "value": "{io_domestic_va_share_industry_manufacturing}"
+        },
+        {
+          "label": "Wages",
+          "value": "{io_compensation_share_industry_manufacturing}"
+        },
+        {
+          "label": "Jobs supported",
+          "value": "{io_jobs_per_million_industry_manufacturing}",
+          "note": "2014 prices"
+        },
+        {
+          "label": "Average new mortgage",
+          "value": "{mortgage_years_pay_manufacturing}",
+          "note": "of one average wage"
+        }
+      ],
+      "effectsNote": "Per shekel of output. Ratios from the CBS 2014 input-output table (latest), including supply chains. Mortgage: average 2025 loan ÷ average annual wage here.",
+      "people": "{emp_manufacturing} employed · {wage_manufacturing}",
+      "stats": [
+        {
+          "label": "Employed",
+          "value": "{emp_manufacturing}"
+        },
+        {
+          "label": "Average wage",
+          "value": "{wage_manufacturing}"
+        },
+        {
+          "label": "Wage bill (gross)",
+          "value": "{wagebill_manufacturing}"
+        },
+        {
+          "label": "Bank credit",
+          "value": "{credit_manufacturing}"
+        },
+        {
+          "label": "Share of business income tax (2023)",
+          "value": "{tax_manufacturing_2023}"
+        },
+        {
+          "label": "Non-Israeli workers",
+          "value": "{emp_nonisraeli_manufacturing}"
+        }
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "i-infocomm",
+      "variant": "item",
+      "group": "industries",
+      "tone": "green",
+      "icon": "radio-tower",
+      "title": "Information and communication",
+      "x": 2406,
+      "y": 251,
+      "value": "{va_info_comm}",
+      "summary": "Software, telecom, media",
+      "share": "va_info_comm/va_total",
+      "effects": [
+        {
+          "label": "Import content",
+          "value": "{io_import_content_industry_ict}"
+        },
+        {
+          "label": "Israeli value added",
+          "value": "{io_domestic_va_share_industry_ict}"
+        },
+        {
+          "label": "Wages",
+          "value": "{io_compensation_share_industry_ict}"
+        },
+        {
+          "label": "Jobs supported",
+          "value": "{io_jobs_per_million_industry_ict}",
+          "note": "2014 prices"
+        },
+        {
+          "label": "Average new mortgage",
+          "value": "{mortgage_years_pay_info_comm}",
+          "note": "of one average wage"
+        }
+      ],
+      "effectsNote": "Per shekel of output. Ratios from the CBS 2014 input-output table (latest), including supply chains. Mortgage: average 2025 loan ÷ average annual wage here.",
+      "people": "{emp_info_comm} employed · {wage_info_comm}",
+      "stats": [
+        {
+          "label": "Employed",
+          "value": "{emp_info_comm}"
+        },
+        {
+          "label": "Average wage",
+          "value": "{wage_info_comm}"
+        },
+        {
+          "label": "Wage bill (gross)",
+          "value": "{wagebill_info_comm}"
+        },
+        {
+          "label": "Bank credit",
+          "value": "{credit_info_comm}"
+        },
+        {
+          "label": "Share of business income tax (2023)",
+          "value": "{tax_info_comm_2023}"
+        }
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "i-realestate",
+      "variant": "item",
+      "group": "industries",
+      "tone": "green",
+      "icon": "house",
+      "title": "Real estate",
+      "x": 2082,
+      "y": 471,
+      "value": "{va_real_estate}",
+      "summary": "Including the imputed rent of owner-occupied homes",
+      "share": "va_real_estate/va_total",
+      "people": "{emp_real_estate} employed · {wage_real_estate}",
+      "stats": [
+        {
+          "label": "Employed",
+          "value": "{emp_real_estate}"
+        },
+        {
+          "label": "Average wage",
+          "value": "{wage_real_estate}"
+        },
+        {
+          "label": "Wage bill (gross)",
+          "value": "{wagebill_real_estate}"
+        },
+        {
+          "label": "Bank credit",
+          "value": "{credit_real_estate}"
+        },
+        {
+          "label": "Share of business income tax (2023)",
+          "value": "{tax_real_estate_2023}"
+        }
+      ],
+      "effects": [
+        {
+          "label": "Average new mortgage",
+          "value": "{mortgage_years_pay_real_estate}",
+          "note": "of one average wage"
+        }
+      ],
+      "effectsNote": "Per shekel of output. Ratios from the CBS 2014 input-output table (latest), including supply chains. Mortgage: average 2025 loan ÷ average annual wage here.",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "i-trade",
+      "variant": "item",
+      "group": "industries",
+      "tone": "green",
+      "icon": "shopping-cart",
+      "title": "Trade, hotels and food",
+      "x": 2406,
+      "y": 471,
+      "value": "{va_trade}",
+      "summary": "Wholesale, retail, accommodation, restaurants",
+      "share": "va_trade/va_total",
+      "people": "{emp_trade} employed · {wage_trade}",
+      "stats": [
+        {
+          "label": "Employed",
+          "value": "{emp_trade}"
+        },
+        {
+          "label": "Average wage",
+          "value": "{wage_trade}"
+        },
+        {
+          "label": "Wage bill (gross)",
+          "value": "{wagebill_trade}"
+        },
+        {
+          "label": "Bank credit",
+          "value": "{credit_trade}"
+        },
+        {
+          "label": "Share of business income tax (2023)",
+          "value": "{tax_trade_2023}"
+        }
+      ],
+      "effects": [
+        {
+          "label": "Average new mortgage",
+          "value": "{mortgage_years_pay_trade}",
+          "note": "of one average wage"
+        }
+      ],
+      "effectsNote": "Per shekel of output. Ratios from the CBS 2014 input-output table (latest), including supply chains. Mortgage: average 2025 loan ÷ average annual wage here.",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "i-finance",
+      "variant": "item",
+      "group": "industries",
+      "tone": "green",
+      "icon": "badge-dollar-sign",
+      "title": "Finance and insurance",
+      "x": 2082,
+      "y": 691,
+      "value": "{va_finance}",
+      "summary": "Banks, insurers, investment houses",
+      "share": "va_finance/va_total",
+      "people": "{emp_finance} employed · {wage_finance}",
+      "stats": [
+        {
+          "label": "Employed",
+          "value": "{emp_finance}"
+        },
+        {
+          "label": "Average wage",
+          "value": "{wage_finance}"
+        },
+        {
+          "label": "Wage bill (gross)",
+          "value": "{wagebill_finance}"
+        },
+        {
+          "label": "Bank credit",
+          "value": "{credit_finance}"
+        },
+        {
+          "label": "Share of business income tax (2023)",
+          "value": "{tax_finance_2023}"
+        }
+      ],
+      "effects": [
+        {
+          "label": "Average new mortgage",
+          "value": "{mortgage_years_pay_finance}",
+          "note": "of one average wage"
+        }
+      ],
+      "effectsNote": "Per shekel of output. Ratios from the CBS 2014 input-output table (latest), including supply chains. Mortgage: average 2025 loan ÷ average annual wage here.",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "i-construction",
+      "variant": "item",
+      "group": "industries",
+      "tone": "green",
+      "icon": "hard-hat",
+      "title": "Construction",
+      "x": 2406,
+      "y": 691,
+      "value": "{va_construction}",
+      "summary": "Housing and infrastructure building",
+      "share": "va_construction/va_total",
+      "effects": [
+        {
+          "label": "Import content",
+          "value": "{io_import_content_industry_construction}"
+        },
+        {
+          "label": "Israeli value added",
+          "value": "{io_domestic_va_share_industry_construction}"
+        },
+        {
+          "label": "Wages",
+          "value": "{io_compensation_share_industry_construction}"
+        },
+        {
+          "label": "Jobs supported",
+          "value": "{io_jobs_per_million_industry_construction}",
+          "note": "2014 prices"
+        },
+        {
+          "label": "Average new mortgage",
+          "value": "{mortgage_years_pay_construction}",
+          "note": "of one average wage"
+        }
+      ],
+      "effectsNote": "Per shekel of output. Ratios from the CBS 2014 input-output table (latest), including supply chains. Mortgage: average 2025 loan ÷ average annual wage here.",
+      "people": "{emp_construction} employed · {wage_construction}",
+      "stats": [
+        {
+          "label": "Employed",
+          "value": "{emp_construction}"
+        },
+        {
+          "label": "Average wage",
+          "value": "{wage_construction}"
+        },
+        {
+          "label": "Wage bill (gross)",
+          "value": "{wagebill_construction}"
+        },
+        {
+          "label": "Bank credit",
+          "value": "{credit_construction}"
+        },
+        {
+          "label": "Share of business income tax (2023)",
+          "value": "{tax_construction_2023}"
+        },
+        {
+          "label": "Non-Israeli workers",
+          "value": "{emp_nonisraeli_construction}"
+        }
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "i-agriculture",
+      "variant": "item",
+      "group": "industries",
+      "tone": "green",
+      "icon": "wheat",
+      "title": "Agriculture",
+      "x": 2082,
+      "y": 911,
+      "value": "{va_agriculture}",
+      "summary": "Farming, forestry and fishing",
+      "share": "va_agriculture/va_total",
+      "people": "{emp_agriculture} employed · {wage_agriculture}",
+      "stats": [
+        {
+          "label": "Employed",
+          "value": "{emp_agriculture}"
+        },
+        {
+          "label": "Average wage",
+          "value": "{wage_agriculture}"
+        },
+        {
+          "label": "Wage bill (gross)",
+          "value": "{wagebill_agriculture}"
+        },
+        {
+          "label": "Bank credit",
+          "value": "{credit_agriculture}"
+        },
+        {
+          "label": "Share of business income tax (2023)",
+          "value": "{tax_agriculture_2023}"
+        },
+        {
+          "label": "Non-Israeli workers",
+          "value": "{emp_nonisraeli_agriculture}"
+        }
+      ],
+      "effects": [
+        {
+          "label": "Average new mortgage",
+          "value": "{mortgage_years_pay_agriculture}",
+          "note": "of one average wage"
+        }
+      ],
+      "effectsNote": "Per shekel of output. Ratios from the CBS 2014 input-output table (latest), including supply chains. Mortgage: average 2025 loan ÷ average annual wage here.",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "i-other",
+      "variant": "item",
+      "group": "industries",
+      "tone": "green",
+      "icon": "layers",
+      "title": "Other industries",
+      "x": 2406,
+      "y": 911,
+      "value": "{va_other}",
+      "summary": "Utilities, transport, professional services, arts",
+      "share": "va_other/va_total",
+      "effects": [
+        {
+          "label": "Import content",
+          "value": "{io_import_content_industry_professional_scientific}"
+        },
+        {
+          "label": "Israeli value added",
+          "value": "{io_domestic_va_share_industry_professional_scientific}"
+        },
+        {
+          "label": "Wages",
+          "value": "{io_compensation_share_industry_professional_scientific}"
+        },
+        {
+          "label": "Jobs supported",
+          "value": "{io_jobs_per_million_industry_professional_scientific}",
+          "note": "2014 prices"
+        },
+        {
+          "label": "Average new mortgage",
+          "value": "{mortgage_years_pay_other}",
+          "note": "of one average wage"
+        }
+      ],
+      "effectsNote": "Per shekel of output. Ratios from the CBS 2014 input-output table (latest), including supply chains. Mortgage: average 2025 loan ÷ average annual wage here.",
+      "people": "{emp_other} employed · {wage_other}",
+      "stats": [
+        {
+          "label": "Employed",
+          "value": "{emp_other}"
+        },
+        {
+          "label": "Average wage",
+          "value": "{wage_other}"
+        },
+        {
+          "label": "Wage bill (gross)",
+          "value": "{wagebill_other}"
+        },
+        {
+          "label": "Bank credit",
+          "value": "{credit_other}"
+        },
+        {
+          "label": "Share of business income tax (2023)",
+          "value": "{tax_other_2023}"
+        }
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "x-services",
+      "variant": "item",
+      "group": "exports",
+      "tone": "violet",
+      "icon": "cloud",
+      "title": "Services",
+      "x": -283,
+      "y": 1570,
+      "value": "{exports_services}",
+      "summary": "Mostly software and R&D",
+      "share": "exports_services/exports_goods_services",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "x-goods",
+      "variant": "item",
+      "group": "exports",
+      "tone": "violet",
+      "icon": "package",
+      "title": "Goods",
+      "x": 41,
+      "y": 1570,
+      "value": "{exports_goods}",
+      "summary": "Industrial goods, chips, chemicals",
+      "share": "exports_goods/exports_goods_services",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "x-hightech-services",
+      "variant": "item",
+      "group": "exports",
+      "tone": "violet",
+      "icon": "code",
+      "title": "High-tech services",
+      "x": -283,
+      "y": 1350,
+      "value": "{exports_hightech_services_usd}",
+      "summary": "Software, R&D centres; survey basis",
+      "body": [
+        "Excludes start-ups, which exported another {exports_startups}."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "x-electronics",
+      "variant": "item",
+      "group": "exports",
+      "tone": "violet",
+      "icon": "microchip",
+      "title": "Electronics and chips",
+      "x": 41,
+      "y": 1350,
+      "value": "{exports_electronics_chips}",
+      "summary": "Share of goods exports, customs basis",
+      "share": "exports_electronics_chips/exports_goods_customs_total",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "x-chemicals",
+      "variant": "item",
+      "group": "exports",
+      "tone": "violet",
+      "icon": "flask-conical",
+      "title": "Chemicals and pharma",
+      "x": 365,
+      "y": 1350,
+      "value": "{exports_chemicals_pharma}",
+      "summary": "Share of goods exports, customs basis",
+      "share": "exports_chemicals_pharma/exports_goods_customs_total",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "x-defense",
+      "variant": "item",
+      "group": "exports",
+      "tone": "violet",
+      "icon": "shield-check",
+      "title": "Defence deals signed",
+      "x": 689,
+      "y": 1350,
+      "value": "{exports_defense_usd}",
+      "summary": "Contracts signed in 2025, not shipments",
+      "body": [
+        "SIBAT reports the value of defence export contracts signed during the year. Deliveries happen over several years, so this is not part of 2025 exports."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "x-tourism",
+      "variant": "item",
+      "group": "exports",
+      "tone": "violet",
+      "icon": "plane-landing",
+      "title": "Tourism",
+      "x": 365,
+      "y": 1570,
+      "value": "{exports_tourism}",
+      "summary": "Spending by visitors in Israel",
+      "share": "exports_tourism/exports_goods_services",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "x-diamonds",
+      "variant": "item",
+      "group": "exports",
+      "tone": "violet",
+      "icon": "gem",
+      "title": "Diamonds",
+      "x": 1013,
+      "y": 1350,
+      "value": "{exports_diamonds}",
+      "summary": "Net exports of diamonds",
+      "share": "exports_diamonds/exports_goods_services",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "m-goods",
+      "variant": "item",
+      "group": "imports",
+      "tone": "violet",
+      "icon": "package",
+      "title": "Goods",
+      "x": 1425,
+      "y": 1570,
+      "value": "{imports_goods}",
+      "summary": "Excluding defence imports",
+      "share": "imports_goods/imports_goods_services",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "m-services",
+      "variant": "item",
+      "group": "imports",
+      "tone": "violet",
+      "icon": "briefcase",
+      "title": "Services",
+      "x": 1749,
+      "y": 1570,
+      "value": "{imports_services}",
+      "summary": "Transport, travel abroad, business services",
+      "share": "imports_services/imports_goods_services",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "m-defense",
+      "variant": "item",
+      "group": "imports",
+      "tone": "violet",
+      "icon": "shield",
+      "title": "Defence imports",
+      "x": 2721,
+      "y": 1350,
+      "value": "{imports_defense}",
+      "summary": "Mostly US-financed equipment",
+      "share": "imports_defense/imports_goods_services",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "m-raw",
+      "variant": "item",
+      "group": "imports",
+      "tone": "violet",
+      "icon": "boxes",
+      "title": "Raw materials and inputs",
+      "x": 1749,
+      "y": 1350,
+      "value": "{imports_raw_materials}",
+      "summary": "Share of goods imports, customs basis",
+      "share": "imports_raw_materials/imports_goods_customs_total",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "m-consumer",
+      "variant": "item",
+      "group": "imports",
+      "tone": "violet",
+      "icon": "shopping-bag",
+      "title": "Consumer goods",
+      "x": 1425,
+      "y": 1350,
+      "value": "{imports_consumer_goods}",
+      "summary": "Cars, appliances, food, clothing",
+      "share": "imports_consumer_goods/imports_goods_customs_total",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "m-investment",
+      "variant": "item",
+      "group": "imports",
+      "tone": "violet",
+      "icon": "cog",
+      "title": "Machinery and equipment",
+      "x": 2073,
+      "y": 1350,
+      "value": "{imports_investment_goods}",
+      "summary": "Investment goods, excl. ships and aircraft",
+      "share": "imports_investment_goods/imports_goods_customs_total",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "m-fuel",
+      "variant": "item",
+      "group": "imports",
+      "tone": "violet",
+      "icon": "fuel",
+      "title": "Fuel",
+      "x": 2397,
+      "y": 1350,
+      "value": "{imports_fuel}",
+      "summary": "Oil and oil products, coal",
+      "share": "imports_fuel/imports_goods_customs_total",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "m-diamonds",
+      "variant": "item",
+      "group": "imports",
+      "tone": "violet",
+      "icon": "gem",
+      "title": "Diamonds",
+      "x": 2073,
+      "y": 1570,
+      "value": "{imports_diamonds}",
+      "summary": "Rough and polished, net",
+      "share": "imports_diamonds/imports_goods_customs_total",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-housing",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "house",
+      "title": "Housing",
+      "x": -1160,
+      "y": 31,
+      "value": "{cons_housing}",
+      "share": "cons_housing/private_consumption",
+      "summary": "Rent paid {cons_housing_rent_paid}; owners' imputed rent {cons_housing_imputed_rent}",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-food",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "shopping-basket",
+      "title": "Food, drink, tobacco",
+      "x": -836,
+      "y": 31,
+      "value": "{cons_food_bev_tobacco}",
+      "share": "cons_food_bev_tobacco/private_consumption",
+      "summary": "Mostly bought in shops and supermarkets",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-other",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "ellipsis",
+      "title": "Other",
+      "x": -512,
+      "y": 31,
+      "value": "{cons_other_residual}",
+      "share": "cons_other_residual/private_consumption",
+      "summary": "Furniture, appliances, abroad, non-profits",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-transport",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "bus",
+      "title": "Transport services",
+      "x": -1160,
+      "y": 251,
+      "value": "{cons_transport_services}",
+      "share": "cons_transport_services/private_consumption",
+      "summary": "Public transport, flights, car services",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-finance",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "badge-dollar-sign",
+      "title": "Finance and insurance",
+      "x": -836,
+      "y": 251,
+      "value": "{cons_finance_insurance}",
+      "share": "cons_finance_insurance/private_consumption",
+      "summary": "Bank fees, insurance, pension management",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-energy",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "zap",
+      "title": "Electricity, fuel, water",
+      "x": -512,
+      "y": 251,
+      "value": "{cons_fuel_electricity_water}",
+      "share": "cons_fuel_electricity_water/private_consumption",
+      "summary": "Utilities and fuel for homes",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-recreation",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "ticket",
+      "title": "Recreation and culture",
+      "x": -1160,
+      "y": 471,
+      "value": "{cons_recreation_services}",
+      "share": "cons_recreation_services/private_consumption",
+      "summary": "Leisure, sport, culture services",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-restaurants",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "utensils",
+      "title": "Restaurants and hotels",
+      "x": -836,
+      "y": 471,
+      "value": "{cons_restaurants_hotels}",
+      "share": "cons_restaurants_hotels/private_consumption",
+      "summary": "Eating out, holidays in Israel",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-education",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "graduation-cap",
+      "title": "Education",
+      "x": -512,
+      "y": 471,
+      "value": "{cons_education}",
+      "share": "cons_education/private_consumption",
+      "summary": "Paid by households; most is public",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-health",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "heart-pulse",
+      "title": "Health",
+      "x": -1160,
+      "y": 691,
+      "value": "{cons_health}",
+      "share": "cons_health/private_consumption",
+      "summary": "Paid by households; most is public",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-vehicles",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "car",
+      "title": "Vehicles",
+      "x": -836,
+      "y": 691,
+      "value": "{cons_vehicles}",
+      "share": "cons_vehicles/private_consumption",
+      "summary": "Almost all imported",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-communications",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "smartphone",
+      "title": "Communications",
+      "x": -512,
+      "y": 691,
+      "value": "{cons_communications}",
+      "share": "cons_communications/private_consumption",
+      "summary": "Phone, internet, TV",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-clothing",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "shirt",
+      "title": "Clothing and footwear",
+      "x": -1160,
+      "y": 911,
+      "value": "{cons_clothing_footwear}",
+      "share": "cons_clothing_footwear/private_consumption",
+      "summary": "Mostly imported",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "h-owners",
+      "variant": "item",
+      "group": "mortgages",
+      "tone": "amber",
+      "icon": "key-round",
+      "title": "Homeowners",
+      "x": -1067,
+      "y": 1335,
+      "value": "{owner_households_share_2023}",
+      "summary": "of households own their home (2023); {mortgage_households_share_2023} have a mortgage on it",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "h-mortgaged",
+      "variant": "item",
+      "group": "mortgages",
+      "tone": "amber",
+      "icon": "house",
+      "title": "Households with a mortgage",
+      "x": -743,
+      "y": 1335,
+      "value": "{mortgage_households_count_2023}",
+      "summary": "Average repayment {mortgage_avg_repayment_payers_2023} among payers (2023, derived count)",
+      "body": [
+        "Monthly mortgage repayment per owner household rises with income, from {mortgage_repayment_owners_decile_1_2023} in the lowest income decile to {mortgage_repayment_owners_decile_10_2023} in the highest (2023). Households headed by an employee repay {mortgage_repayment_employee_head_2023} on average, by a self-employed person {mortgage_repayment_selfemployed_head_2023}."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "h-persons",
+      "variant": "item",
+      "group": "mortgages",
+      "tone": "amber",
+      "icon": "users",
+      "title": "People with a mortgage",
+      "x": -1067,
+      "y": 1555,
+      "value": "{persons_with_mortgage_count_2024}",
+      "summary": "{persons_with_mortgage_share_2024} of adults (2024); more common at higher incomes",
+      "body": [
+        "Share of adults with a mortgage, by gross household income per person (2024): lowest band {persons_with_mortgage_share_income_le2000_2024}, middle band {persons_with_mortgage_share_income_2001_4000_2024}, highest band {persons_with_mortgage_share_income_gt4000_2024}.",
+        "No official source splits mortgage holders by industry or occupation; that needs CBS survey microdata. Each industry box instead shows how many years of its average wage an average new mortgage costs."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "h-debt",
+      "variant": "item",
+      "group": "mortgages",
+      "tone": "amber",
+      "icon": "landmark",
+      "title": "Mortgage debt",
+      "x": -743,
+      "y": 1555,
+      "value": "{household_housing_debt}",
+      "summary": "Outstanding at end of 2025; share of all household debt",
+      "share": "household_housing_debt/household_debt",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "h-new",
+      "variant": "item",
+      "group": "mortgages",
+      "tone": "amber",
+      "icon": "file-signature",
+      "title": "New mortgages",
+      "x": -1067,
+      "y": 1775,
+      "value": "{new_mortgages_volume_2025}",
+      "summary": "{new_mortgages_count_2025} loans in 2025; {mortgages_refinanced_2025} more refinanced",
+      "body": [
+        "About {young_borrowers_top2_quintiles_share_2025} of young first-home borrowers come from the top two income quintiles."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "h-avg",
+      "variant": "item",
+      "group": "mortgages",
+      "tone": "amber",
+      "icon": "calculator",
+      "title": "Average new loan",
+      "x": -743,
+      "y": 1775,
+      "value": "{new_mortgage_avg_size_2025}",
+      "summary": "Repayment {new_mortgage_avg_pti_2025} of income, loan-to-value {new_mortgage_avg_ltv_2025}",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "h-investors",
+      "variant": "item",
+      "group": "mortgages",
+      "tone": "amber",
+      "icon": "building",
+      "title": "Investor mortgages",
+      "x": -1067,
+      "y": 1995,
+      "value": "{new_mortgages_investor_2025}",
+      "summary": "Loans for buying an additional flat, 2025",
+      "share": "new_mortgages_investor_2025/new_mortgages_volume_2025",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "h-builders",
+      "variant": "item",
+      "group": "mortgages",
+      "tone": "amber",
+      "icon": "hard-hat",
+      "title": "Bank credit to builders",
+      "x": -743,
+      "y": 1995,
+      "value": "{housing_credit_construction_real_estate}",
+      "summary": "Construction and real estate firms; share of bank business credit",
+      "share": "housing_credit_construction_real_estate/business_bank_credit",
+      "w": 300,
+      "h": 196
+    }
+  ],
+  "edges": [
+    {
+      "id": "benefits",
+      "from": "government:left@0.25",
+      "to": "households:top@0.3",
+      "labelAt": 0.3,
+      "label": [
+        "benefits {social_transfers_to_households};",
+        "public workers' pay {compensation_of_employees_general_government}"
+      ],
+      "note": "Transfers include National Insurance benefits of {nii_benefits}, including reserve-duty compensation. Public workers' pay is general-government compensation of employees (civilian plus defence).",
+      "value": [
+        "social_transfers_to_households",
+        "compensation_of_employees_general_government"
+      ]
+    },
+    {
+      "id": "household-taxes",
+      "from": "households:top@0.75",
+      "to": "government:left@0.75",
+      "labelAt": 0.3,
+      "label": [
+        "income tax and NI",
+        "{household_direct_taxes_and_contributions}"
+      ],
+      "note": "Income tax on wages {income_tax_on_wages}, on the self-employed {income_tax_self_employed}, plus National Insurance and health contributions {social_security_and_health_contributions}.",
+      "value": "household_direct_taxes_and_contributions"
+    },
+    {
+      "id": "purchases",
+      "from": "government:right@0.25",
+      "to": "businesses:top@0.7",
+      "labelAt": 0.7,
+      "label": [
+        "buys goods and services",
+        "{government_purchases_from_businesses}"
+      ],
+      "note": "Civilian purchases, domestic defence purchases and government investment ({government_investment}). Total government consumption, including public wages, was {government_consumption_expenditure}.",
+      "value": "government_purchases_from_businesses"
+    },
+    {
+      "id": "business-taxes",
+      "from": "businesses:top@0.25",
+      "to": "government:right@0.75",
+      "labelAt": 0.7,
+      "label": [
+        "corporate tax {corporate_tax};",
+        "VAT {vat}"
+      ],
+      "note": "Businesses hand over VAT, but it is paid by their customers. All taxes on production and imports came to {taxes_on_production_and_imports}.",
+      "value": [
+        "corporate_tax",
+        "vat"
+      ]
+    },
+    {
+      "id": "spending",
+      "from": "households:right@0.25",
+      "to": "businesses:left@0.25",
+      "labelAt": 0.32,
+      "label": [
+        "spending",
+        "{private_consumption}"
+      ],
+      "value": "private_consumption"
+    },
+    {
+      "id": "wages",
+      "from": "businesses:left@0.75",
+      "to": "households:right@0.75",
+      "labelAt": 0.32,
+      "label": [
+        "wages {compensation_of_employees_business_sector};",
+        "profits and rent"
+      ],
+      "note": "Wages are business-sector compensation of employees. Profits, interest and rent also reach households, but the 2025 split of property income has not been published yet.",
+      "value": "compensation_of_employees_business_sector"
+    },
+    {
+      "id": "public-borrowing",
+      "from": "government:bottom",
+      "to": "banks:top",
+      "both": true,
+      "labelAt": 0.84,
+      "label": [
+        "borrows {general_government_deficit};",
+        "interest {government_interest_payments_domestic}"
+      ],
+      "note": "The deficit was financed mostly by selling bonds to banks, pension funds and other investors. Gross public debt reached {gross_public_debt} ({gross_public_debt_pct_gdp} of GDP). Interest shown is on domestic debt.",
+      "value": "government_interest_payments_domestic",
+      "valueBack": "general_government_deficit"
+    },
+    {
+      "id": "saving",
+      "from": "households:bottom@0.75",
+      "to": "banks:left@0.3",
+      "labelAt": 0.45,
+      "label": [
+        "saving, pensions,",
+        "loan repayments"
+      ],
+      "note": "Gross private saving was {private_gross_saving} ({private_saving_rate} of disposable income). This covers households and businesses together: a household-only figure for 2025 is not yet published."
+    },
+    {
+      "id": "loans",
+      "from": "banks:left@0.75",
+      "to": "households:bottom@0.3",
+      "labelAt": 0.55,
+      "label": [
+        "new mortgages",
+        "{new_mortgages}"
+      ],
+      "note": "Household debt stood at {household_debt}: mortgages {household_housing_debt} and other loans {household_nonhousing_debt}.",
+      "value": "new_mortgages"
+    },
+    {
+      "id": "business-credit",
+      "from": "banks:right@0.2",
+      "to": "businesses:bottom@0.25",
+      "both": true,
+      "labelAt": 0.4,
+      "label": [
+        "bank credit {business_bank_credit};",
+        "bonds, shares, interest"
+      ],
+      "note": "Bank credit outstanding at the end of 2025. Total business-sector debt, including bonds and foreign loans, was {business_debt}.",
+      "labelOffset": [
+        10,
+        -46
+      ]
+    },
+    {
+      "id": "trade",
+      "from": "businesses:bottom@0.7",
+      "to": "rest-of-world:top@0.7",
+      "both": true,
+      "tone": "violet",
+      "labelAt": 0.5,
+      "label": [
+        "exports {exports_goods_services};",
+        "imports {imports_goods_services}"
+      ],
+      "value": "imports_goods_services",
+      "valueBack": "exports_goods_services",
+      "note": "Money flows the opposite way to goods: the rest of the world pays Israeli businesses for exports, and Israeli buyers pay foreign sellers for imports."
+    },
+    {
+      "id": "fdi",
+      "from": "rest-of-world:left@0.5",
+      "to": "banks:right@0.6",
+      "tone": "violet",
+      "labelAt": 0.5,
+      "label": [
+        "invests in Israel",
+        "{fdi_into_israel_usd} FDI"
+      ],
+      "note": "Foreign direct investment into Israel was {fdi_into_israel} in 2025. Israelis invested {israeli_fdi_abroad} directly abroad.",
+      "value": "fdi_into_israel"
+    },
+    {
+      "id": "budget-detail",
+      "kind": "detail",
+      "from": "government:top",
+      "to": "budget:bottom",
+      "label": "spends {budget_total}",
+      "note": "General-government spending by function, Bank of Israel classification."
+    },
+    {
+      "id": "industries-detail",
+      "kind": "detail",
+      "from": "businesses:right",
+      "to": "industries:left",
+      "label": [
+        "value added",
+        "{va_total}"
+      ],
+      "note": "Gross value added at basic prices. Adding net taxes on products ({gdp_nominal} minus {va_total}) gives GDP."
+    },
+    {
+      "id": "exports-detail",
+      "kind": "detail",
+      "from": "rest-of-world:bottom@0.3",
+      "to": "exports:top@0.75",
+      "label": [
+        "buys from Israel",
+        "{exports_goods_services}"
+      ]
+    },
+    {
+      "id": "imports-detail",
+      "kind": "detail",
+      "from": "rest-of-world:bottom@0.7",
+      "to": "imports:top@0.25",
+      "label": [
+        "sells to Israel",
+        "{imports_goods_services}"
+      ]
+    },
+    {
+      "id": "b-defense-to-households",
+      "from": "b-defense:bottom@0.25",
+      "to": "households:top@0.5",
+      "reveal": true,
+      "value": [
+        "split_defense_wages"
+      ],
+      "label": [
+        "wages {split_defense_wages}"
+      ],
+      "labelAt": 0.42,
+      "note": "Split by type uses CBS 2023 shares (latest function-by-type table) applied to 2025 totals, so it is an estimate. The rest, {split_defense_other}, is mostly payroll tax and transfers to non-profits."
+    },
+    {
+      "id": "b-defense-to-businesses",
+      "from": "b-defense:bottom@0.6",
+      "to": "businesses:top@0.45",
+      "reveal": true,
+      "value": [
+        "split_defense_purchases"
+      ],
+      "label": [
+        "purchases {split_defense_purchases}"
+      ],
+      "labelAt": 0.42,
+      "note": "Split by type uses CBS 2023 shares (latest function-by-type table) applied to 2025 totals, so it is an estimate. The rest, {split_defense_other}, is mostly payroll tax and transfers to non-profits."
+    },
+    {
+      "id": "b-education-to-households",
+      "from": "b-education:bottom@0.25",
+      "to": "households:top@0.5",
+      "reveal": true,
+      "value": [
+        "split_education_wages"
+      ],
+      "label": [
+        "wages {split_education_wages}"
+      ],
+      "labelAt": 0.42,
+      "note": "Split by type uses CBS 2023 shares (latest function-by-type table) applied to 2025 totals, so it is an estimate. The rest, {split_education_other}, is mostly payroll tax and transfers to non-profits."
+    },
+    {
+      "id": "b-education-to-businesses",
+      "from": "b-education:bottom@0.6",
+      "to": "businesses:top@0.45",
+      "reveal": true,
+      "value": [
+        "split_education_purchases"
+      ],
+      "label": [
+        "purchases {split_education_purchases}"
+      ],
+      "labelAt": 0.42,
+      "note": "Split by type uses CBS 2023 shares (latest function-by-type table) applied to 2025 totals, so it is an estimate. The rest, {split_education_other}, is mostly payroll tax and transfers to non-profits."
+    },
+    {
+      "id": "b-health-to-households",
+      "from": "b-health:bottom@0.25",
+      "to": "households:top@0.5",
+      "reveal": true,
+      "value": [
+        "split_health_wages"
+      ],
+      "label": [
+        "wages {split_health_wages}"
+      ],
+      "labelAt": 0.42,
+      "note": "Split by type uses CBS 2023 shares (latest function-by-type table) applied to 2025 totals, so it is an estimate. The rest, {split_health_other}, is mostly payroll tax and transfers to non-profits."
+    },
+    {
+      "id": "b-health-to-businesses",
+      "from": "b-health:bottom@0.6",
+      "to": "businesses:top@0.45",
+      "reveal": true,
+      "value": [
+        "split_health_purchases",
+        "split_health_transfers_business"
+      ],
+      "label": [
+        "purchases {split_health_purchases}; subsidies {split_health_transfers_business}"
+      ],
+      "labelAt": 0.42,
+      "note": "Split by type uses CBS 2023 shares (latest function-by-type table) applied to 2025 totals, so it is an estimate. The rest, {split_health_other}, is mostly payroll tax and transfers to non-profits."
+    },
+    {
+      "id": "b-welfare-to-households",
+      "from": "b-welfare:bottom@0.25",
+      "to": "households:top@0.5",
+      "reveal": true,
+      "value": [
+        "split_welfare_wages",
+        "split_welfare_transfers_households"
+      ],
+      "label": [
+        "wages {split_welfare_wages}; benefits {split_welfare_transfers_households}"
+      ],
+      "labelAt": 0.42,
+      "note": "Split by type uses CBS 2023 shares (latest function-by-type table) applied to 2025 totals, so it is an estimate. The rest, {split_welfare_other}, is mostly payroll tax and transfers to non-profits."
+    },
+    {
+      "id": "b-welfare-to-businesses",
+      "from": "b-welfare:bottom@0.6",
+      "to": "businesses:top@0.45",
+      "reveal": true,
+      "value": [
+        "split_welfare_purchases"
+      ],
+      "label": [
+        "purchases {split_welfare_purchases}"
+      ],
+      "labelAt": 0.42,
+      "note": "Split by type uses CBS 2023 shares (latest function-by-type table) applied to 2025 totals, so it is an estimate. The rest, {split_welfare_other}, is mostly payroll tax and transfers to non-profits."
+    },
+    {
+      "id": "b-interest-to-banks",
+      "from": "b-interest:bottom@0.45",
+      "to": "banks:top@0.25",
+      "reveal": true,
+      "value": "split_interest_interest",
+      "label": [
+        "interest {split_interest_interest}"
+      ],
+      "labelAt": 0.42,
+      "note": "Split by type uses CBS 2023 shares (latest function-by-type table) applied to 2025 totals, so it is an estimate."
+    },
+    {
+      "id": "b-economic-to-households",
+      "from": "b-economic:bottom@0.25",
+      "to": "households:top@0.5",
+      "reveal": true,
+      "value": [
+        "split_infrastructure_wages"
+      ],
+      "label": [
+        "wages {split_infrastructure_wages}"
+      ],
+      "labelAt": 0.42,
+      "note": "Split by type uses CBS 2023 shares (latest function-by-type table) applied to 2025 totals, so it is an estimate. The rest, {split_infrastructure_other}, is mostly payroll tax and transfers to non-profits."
+    },
+    {
+      "id": "b-economic-to-businesses",
+      "from": "b-economic:bottom@0.6",
+      "to": "businesses:top@0.45",
+      "reveal": true,
+      "value": [
+        "split_infrastructure_purchases",
+        "split_infrastructure_transfers_business"
+      ],
+      "label": [
+        "purchases {split_infrastructure_purchases}; subsidies {split_infrastructure_transfers_business}"
+      ],
+      "labelAt": 0.42,
+      "note": "Split by type uses CBS 2023 shares (latest function-by-type table) applied to 2025 totals, so it is an estimate. The rest, {split_infrastructure_other}, is mostly payroll tax and transfers to non-profits."
+    },
+    {
+      "id": "b-admin-to-households",
+      "from": "b-admin:bottom@0.25",
+      "to": "households:top@0.5",
+      "reveal": true,
+      "value": [
+        "split_public_order_wages"
+      ],
+      "label": [
+        "wages {split_public_order_wages}"
+      ],
+      "labelAt": 0.42,
+      "note": "Split by type uses CBS 2023 shares (latest function-by-type table) applied to 2025 totals, so it is an estimate. The rest, {split_public_order_other}, is mostly payroll tax and transfers to non-profits."
+    },
+    {
+      "id": "b-admin-to-businesses",
+      "from": "b-admin:bottom@0.6",
+      "to": "businesses:top@0.45",
+      "reveal": true,
+      "value": [
+        "split_public_order_purchases"
+      ],
+      "label": [
+        "purchases {split_public_order_purchases}"
+      ],
+      "labelAt": 0.42,
+      "note": "Split by type uses CBS 2023 shares (latest function-by-type table) applied to 2025 totals, so it is an estimate. The rest, {split_public_order_other}, is mostly payroll tax and transfers to non-profits."
+    },
+    {
+      "id": "b-other-to-households",
+      "from": "b-other:bottom@0.25",
+      "to": "households:top@0.5",
+      "reveal": true,
+      "value": [
+        "split_other_wages"
+      ],
+      "label": [
+        "wages {split_other_wages}"
+      ],
+      "labelAt": 0.42,
+      "note": "Split by type uses CBS 2023 shares (latest function-by-type table) applied to 2025 totals, so it is an estimate. The rest, {split_other_other}, is mostly payroll tax and transfers to non-profits."
+    },
+    {
+      "id": "b-other-to-businesses",
+      "from": "b-other:bottom@0.6",
+      "to": "businesses:top@0.45",
+      "reveal": true,
+      "value": [
+        "split_other_purchases"
+      ],
+      "label": [
+        "purchases {split_other_purchases}"
+      ],
+      "labelAt": 0.42,
+      "note": "Split by type uses CBS 2023 shares (latest function-by-type table) applied to 2025 totals, so it is an estimate. The rest, {split_other_other}, is mostly payroll tax and transfers to non-profits."
+    },
+    {
+      "id": "trade-link-households-m-consumer",
+      "from": "households",
+      "to": "m-consumer",
+      "reveal": true,
+      "tone": "violet",
+      "value": "imports_consumer_goods",
+      "label": [
+        "consumer goods {imports_consumer_goods}"
+      ],
+      "note": "Households buy imported cars, appliances, food and clothing, mostly through Israeli importers and shops (customs basis).",
+      "labelAt": 0.86
+    },
+    {
+      "id": "trade-link-businesses-m-raw",
+      "from": "businesses",
+      "to": "m-raw",
+      "reveal": true,
+      "tone": "violet",
+      "value": "imports_raw_materials",
+      "label": [
+        "inputs {imports_raw_materials}"
+      ],
+      "note": "Factories and builders import raw materials and parts (customs basis, excluding fuel and diamonds).",
+      "labelAt": 0.86
+    },
+    {
+      "id": "trade-link-businesses-m-investment",
+      "from": "businesses",
+      "to": "m-investment",
+      "reveal": true,
+      "tone": "violet",
+      "value": "imports_investment_goods",
+      "label": [
+        "machinery {imports_investment_goods}"
+      ],
+      "note": "Imported machinery and equipment for investment (customs basis).",
+      "labelAt": 0.86
+    },
+    {
+      "id": "trade-link-businesses-m-fuel",
+      "from": "businesses",
+      "to": "m-fuel",
+      "reveal": true,
+      "tone": "violet",
+      "value": "imports_fuel",
+      "label": [
+        "fuel {imports_fuel}"
+      ],
+      "note": "Fuel is imported mainly by refineries and power producers; households pay for it at the pump and in electricity bills.",
+      "labelAt": 0.86
+    },
+    {
+      "id": "trade-link-b-defense-m-defense",
+      "from": "b-defense:bottom@0.8",
+      "to": "m-defense",
+      "reveal": true,
+      "tone": "violet",
+      "value": "split_defense_imports",
+      "label": [
+        "imports {split_defense_imports}"
+      ],
+      "note": "Defence imports in the budget split ({split_defense_imports}) versus {imports_defense} in the national accounts: the two sources classify purchases abroad slightly differently. A large part is financed by US military aid.",
+      "labelAt": 0.12
+    },
+    {
+      "id": "trade-link-i-hightech-x-hightech-services",
+      "from": "i-hightech",
+      "to": "x-hightech-services",
+      "reveal": true,
+      "tone": "violet",
+      "value": "exports_hightech_services",
+      "label": [
+        "{exports_hightech_services_usd} of services"
+      ],
+      "note": "Software, R&D centres and other high-tech services sold abroad (CBS survey, excluding start-ups).",
+      "labelAt": 0.86
+    },
+    {
+      "id": "trade-link-i-manufacturing-x-electronics",
+      "from": "i-manufacturing",
+      "to": "x-electronics",
+      "reveal": true,
+      "tone": "violet",
+      "value": "exports_electronics_chips",
+      "label": [
+        "chips, electronics {exports_electronics_chips}"
+      ],
+      "note": "Computers, electronic and optical products, including chips (customs basis).",
+      "labelAt": 0.86
+    },
+    {
+      "id": "trade-link-i-manufacturing-x-chemicals",
+      "from": "i-manufacturing",
+      "to": "x-chemicals",
+      "reveal": true,
+      "tone": "violet",
+      "value": "exports_chemicals_pharma",
+      "label": [
+        "chemicals, pharma {exports_chemicals_pharma}"
+      ],
+      "note": "Chemicals and pharmaceuticals (customs basis).",
+      "labelAt": 0.86
+    },
+    {
+      "id": "trade-link-i-manufacturing-x-diamonds",
+      "from": "i-manufacturing",
+      "to": "x-diamonds",
+      "reveal": true,
+      "tone": "violet",
+      "value": "exports_diamonds",
+      "label": [
+        "diamonds {exports_diamonds}"
+      ],
+      "note": "Polished and rough diamonds, net (national accounts).",
+      "labelAt": 0.86
+    },
+    {
+      "id": "trade-link-i-trade-x-tourism",
+      "from": "i-trade",
+      "to": "x-tourism",
+      "reveal": true,
+      "tone": "violet",
+      "value": "exports_tourism",
+      "label": [
+        "tourism {exports_tourism}"
+      ],
+      "note": "Spending by foreign visitors in hotels, restaurants and shops counts as a service export.",
+      "labelAt": 0.86
+    },
+    {
+      "id": "trade-link-i-manufacturing-x-defense",
+      "from": "i-manufacturing",
+      "to": "x-defense",
+      "reveal": true,
+      "tone": "violet",
+      "value": "exports_defense",
+      "label": [
+        "defence deals {exports_defense_usd}"
+      ],
+      "note": "Contracts signed in 2025 by defence manufacturers. Deliveries are spread over several years.",
+      "labelAt": 0.86
+    },
+    {
+      "id": "link-gov-public",
+      "kind": "detail",
+      "reveal": true,
+      "from": "government",
+      "to": "i-public",
+      "label": [
+        "runs most public services"
+      ],
+      "note": "Public administration, education and health are mostly produced by general government, which employs {general_government_employees} people."
+    },
+    {
+      "id": "link-banks-finance",
+      "kind": "detail",
+      "reveal": true,
+      "from": "banks",
+      "to": "i-finance",
+      "label": [
+        "the industry behind it"
+      ],
+      "note": "Banks, insurers and investment houses are the finance industry: value added {va_finance}."
+    },
+    {
+      "id": "link-economic-construction",
+      "reveal": true,
+      "from": "b-economic:bottom@0.8",
+      "to": "i-construction",
+      "label": [
+        "of which transport works {budget_transport_infrastructure}"
+      ],
+      "note": "Part of the purchases above: government investment in transport infrastructure, mostly built by construction firms.",
+      "kind": "detail"
+    },
+    {
+      "id": "link-infocomm-hightech",
+      "kind": "detail",
+      "reveal": true,
+      "from": "i-infocomm",
+      "to": "i-hightech",
+      "label": [
+        "largest part of high-tech"
+      ],
+      "note": "Most high-tech output comes from information and communication (software, telecom) and R&D services; high-tech overlaps these industries."
+    },
+    {
+      "id": "link-diamonds",
+      "kind": "detail",
+      "reveal": true,
+      "from": "m-diamonds",
+      "to": "x-diamonds",
+      "label": [
+        "rough in, polished out"
+      ],
+      "note": "Israel imports rough diamonds ({imports_diamonds}) and exports polished ones ({exports_diamonds})."
+    },
+    {
+      "id": "sp-s-housing",
+      "from": "s-housing",
+      "to": "i-realestate",
+      "reveal": true,
+      "showFor": "from",
+      "value": "cons_housing",
+      "label": [
+        "{cons_housing}"
+      ],
+      "note": "Household spending on this product goes mainly to this industry. CBS classifies consumption by product, so the match to industries is approximate."
+    },
+    {
+      "id": "sp-s-food",
+      "from": "s-food",
+      "to": "i-trade",
+      "reveal": true,
+      "showFor": "from",
+      "value": "cons_food_bev_tobacco",
+      "label": [
+        "{cons_food_bev_tobacco}"
+      ],
+      "note": "Household spending on this product goes mainly to this industry. CBS classifies consumption by product, so the match to industries is approximate."
+    },
+    {
+      "id": "sp-s-transport",
+      "from": "s-transport",
+      "to": "i-other",
+      "reveal": true,
+      "showFor": "from",
+      "value": "cons_transport_services",
+      "label": [
+        "{cons_transport_services}"
+      ],
+      "note": "Household spending on this product goes mainly to this industry. CBS classifies consumption by product, so the match to industries is approximate."
+    },
+    {
+      "id": "sp-s-finance",
+      "from": "s-finance",
+      "to": "i-finance",
+      "reveal": true,
+      "showFor": "from",
+      "value": "cons_finance_insurance",
+      "label": [
+        "{cons_finance_insurance}"
+      ],
+      "note": "Household spending on this product goes mainly to this industry. CBS classifies consumption by product, so the match to industries is approximate."
+    },
+    {
+      "id": "sp-s-energy",
+      "from": "s-energy",
+      "to": "i-other",
+      "reveal": true,
+      "showFor": "from",
+      "value": "cons_fuel_electricity_water",
+      "label": [
+        "{cons_fuel_electricity_water}"
+      ],
+      "note": "Household spending on this product goes mainly to this industry. CBS classifies consumption by product, so the match to industries is approximate."
+    },
+    {
+      "id": "sp-s-recreation",
+      "from": "s-recreation",
+      "to": "i-other",
+      "reveal": true,
+      "showFor": "from",
+      "value": "cons_recreation_services",
+      "label": [
+        "{cons_recreation_services}"
+      ],
+      "note": "Household spending on this product goes mainly to this industry. CBS classifies consumption by product, so the match to industries is approximate."
+    },
+    {
+      "id": "sp-s-restaurants",
+      "from": "s-restaurants",
+      "to": "i-trade",
+      "reveal": true,
+      "showFor": "from",
+      "value": "cons_restaurants_hotels",
+      "label": [
+        "{cons_restaurants_hotels}"
+      ],
+      "note": "Household spending on this product goes mainly to this industry. CBS classifies consumption by product, so the match to industries is approximate."
+    },
+    {
+      "id": "sp-s-education",
+      "from": "s-education",
+      "to": "i-public",
+      "reveal": true,
+      "showFor": "from",
+      "value": "cons_education",
+      "label": [
+        "{cons_education}"
+      ],
+      "note": "Household spending on this product goes mainly to this industry. CBS classifies consumption by product, so the match to industries is approximate."
+    },
+    {
+      "id": "sp-s-health",
+      "from": "s-health",
+      "to": "i-public",
+      "reveal": true,
+      "showFor": "from",
+      "value": "cons_health",
+      "label": [
+        "{cons_health}"
+      ],
+      "note": "Household spending on this product goes mainly to this industry. CBS classifies consumption by product, so the match to industries is approximate."
+    },
+    {
+      "id": "sp-s-vehicles",
+      "from": "s-vehicles",
+      "to": "m-consumer",
+      "reveal": true,
+      "showFor": "from",
+      "label": [
+        "mostly imported"
+      ],
+      "note": "Most of this is imported, sold through Israeli importers and shops.",
+      "kind": "detail",
+      "tone": "violet"
+    },
+    {
+      "id": "sp-s-communications",
+      "from": "s-communications",
+      "to": "i-infocomm",
+      "reveal": true,
+      "showFor": "from",
+      "value": "cons_communications",
+      "label": [
+        "{cons_communications}"
+      ],
+      "note": "Household spending on this product goes mainly to this industry. CBS classifies consumption by product, so the match to industries is approximate."
+    },
+    {
+      "id": "sp-s-clothing",
+      "from": "s-clothing",
+      "to": "m-consumer",
+      "reveal": true,
+      "showFor": "from",
+      "label": [
+        "mostly imported"
+      ],
+      "note": "Most of this is imported, sold through Israeli importers and shops.",
+      "kind": "detail",
+      "tone": "violet"
+    },
+    {
+      "id": "mg-hh",
+      "kind": "detail",
+      "from": "households:bottom@0.12",
+      "to": "mortgages:right@0.12",
+      "label": [
+        "homes and mortgages"
+      ]
+    },
+    {
+      "id": "mg-hh-spend",
+      "kind": "detail",
+      "from": "households:left@0.5",
+      "to": "spending:right@0.45",
+      "label": [
+        "spends {private_consumption}"
+      ]
+    },
+    {
+      "id": "mg-banks-new",
+      "reveal": true,
+      "from": "banks",
+      "to": "h-new",
+      "value": "new_mortgages_volume_2025",
+      "label": [
+        "lends {new_mortgages_volume_2025}"
+      ],
+      "note": "New mortgage lending by banks in 2025."
+    },
+    {
+      "id": "mg-new-builders",
+      "kind": "detail",
+      "reveal": true,
+      "from": "h-new",
+      "to": "i-construction",
+      "label": [
+        "pays for homes"
+      ],
+      "note": "Mortgage money pays for new homes (to developers and builders) and existing ones (to sellers)."
+    },
+    {
+      "id": "mg-builders-banks",
+      "kind": "detail",
+      "reveal": true,
+      "from": "h-builders",
+      "to": "banks",
+      "label": [
+        "{housing_credit_construction_real_estate} of bank credit"
+      ],
+      "note": "Builders and real-estate firms are the banks' largest business borrowers, so the same housing market drives both household and business credit."
+    },
+    {
+      "id": "mg-realestate-builders",
+      "kind": "detail",
+      "reveal": true,
+      "from": "i-realestate",
+      "to": "h-builders",
+      "label": [
+        "borrows {credit_real_estate}"
+      ]
+    },
+    {
+      "id": "mg-construction-builders",
+      "kind": "detail",
+      "reveal": true,
+      "from": "i-construction",
+      "to": "h-builders",
+      "label": [
+        "borrows {credit_construction}"
+      ]
+    },
+    {
+      "id": "cr-i-manufacturing",
+      "from": "banks",
+      "to": "i-manufacturing",
+      "reveal": true,
+      "showFor": "to",
+      "label": [
+        "bank credit {credit_manufacturing}"
+      ],
+      "note": "Bank loans outstanding to this industry at the end of 2025 (a stock, not a yearly flow).",
+      "tone": "gray",
+      "kind": "detail"
+    },
+    {
+      "id": "wb-i-manufacturing",
+      "from": "i-manufacturing",
+      "to": "households",
+      "reveal": true,
+      "showFor": "from",
+      "value": "wagebill_manufacturing",
+      "label": [
+        "wages {wagebill_manufacturing}",
+        "{emp_manufacturing} people"
+      ],
+      "note": "Gross wages: average wage × employee jobs × 12 (derived). Excludes employer contributions and the self-employed."
+    },
+    {
+      "id": "cr-i-construction",
+      "from": "banks",
+      "to": "i-construction",
+      "reveal": true,
+      "showFor": "to",
+      "label": [
+        "bank credit {credit_construction}"
+      ],
+      "note": "Bank loans outstanding to this industry at the end of 2025 (a stock, not a yearly flow).",
+      "tone": "gray",
+      "kind": "detail"
+    },
+    {
+      "id": "wb-i-construction",
+      "from": "i-construction",
+      "to": "households",
+      "reveal": true,
+      "showFor": "from",
+      "value": "wagebill_construction",
+      "label": [
+        "wages {wagebill_construction}",
+        "{emp_construction} people"
+      ],
+      "note": "Gross wages: average wage × employee jobs × 12 (derived). Excludes employer contributions and the self-employed."
+    },
+    {
+      "id": "cr-i-trade",
+      "from": "banks",
+      "to": "i-trade",
+      "reveal": true,
+      "showFor": "to",
+      "label": [
+        "bank credit {credit_trade}"
+      ],
+      "note": "Bank loans outstanding to this industry at the end of 2025 (a stock, not a yearly flow).",
+      "tone": "gray",
+      "kind": "detail"
+    },
+    {
+      "id": "wb-i-trade",
+      "from": "i-trade",
+      "to": "households",
+      "reveal": true,
+      "showFor": "from",
+      "value": "wagebill_trade",
+      "label": [
+        "wages {wagebill_trade}",
+        "{emp_trade} people"
+      ],
+      "note": "Gross wages: average wage × employee jobs × 12 (derived). Excludes employer contributions and the self-employed."
+    },
+    {
+      "id": "cr-i-infocomm",
+      "from": "banks",
+      "to": "i-infocomm",
+      "reveal": true,
+      "showFor": "to",
+      "label": [
+        "bank credit {credit_info_comm}"
+      ],
+      "note": "Bank loans outstanding to this industry at the end of 2025 (a stock, not a yearly flow).",
+      "tone": "gray",
+      "kind": "detail"
+    },
+    {
+      "id": "wb-i-infocomm",
+      "from": "i-infocomm",
+      "to": "households",
+      "reveal": true,
+      "showFor": "from",
+      "value": "wagebill_info_comm",
+      "label": [
+        "wages {wagebill_info_comm}",
+        "{emp_info_comm} people"
+      ],
+      "note": "Gross wages: average wage × employee jobs × 12 (derived). Excludes employer contributions and the self-employed."
+    },
+    {
+      "id": "cr-i-finance",
+      "from": "banks",
+      "to": "i-finance",
+      "reveal": true,
+      "showFor": "to",
+      "label": [
+        "bank credit {credit_finance}"
+      ],
+      "note": "Bank loans outstanding to this industry at the end of 2025 (a stock, not a yearly flow).",
+      "tone": "gray",
+      "kind": "detail"
+    },
+    {
+      "id": "wb-i-finance",
+      "from": "i-finance",
+      "to": "households",
+      "reveal": true,
+      "showFor": "from",
+      "value": "wagebill_finance",
+      "label": [
+        "wages {wagebill_finance}",
+        "{emp_finance} people"
+      ],
+      "note": "Gross wages: average wage × employee jobs × 12 (derived). Excludes employer contributions and the self-employed."
+    },
+    {
+      "id": "cr-i-realestate",
+      "from": "banks",
+      "to": "i-realestate",
+      "reveal": true,
+      "showFor": "to",
+      "label": [
+        "bank credit {credit_real_estate}"
+      ],
+      "note": "Bank loans outstanding to this industry at the end of 2025 (a stock, not a yearly flow).",
+      "tone": "gray",
+      "kind": "detail"
+    },
+    {
+      "id": "wb-i-realestate",
+      "from": "i-realestate",
+      "to": "households",
+      "reveal": true,
+      "showFor": "from",
+      "value": "wagebill_real_estate",
+      "label": [
+        "wages {wagebill_real_estate}",
+        "{emp_real_estate} people"
+      ],
+      "note": "Gross wages: average wage × employee jobs × 12 (derived). Excludes employer contributions and the self-employed."
+    },
+    {
+      "id": "cr-i-public",
+      "from": "banks",
+      "to": "i-public",
+      "reveal": true,
+      "showFor": "to",
+      "label": [
+        "bank credit {credit_public_services}"
+      ],
+      "note": "Bank loans outstanding to this industry at the end of 2025 (a stock, not a yearly flow).",
+      "tone": "gray",
+      "kind": "detail"
+    },
+    {
+      "id": "wb-i-public",
+      "from": "i-public",
+      "to": "households",
+      "reveal": true,
+      "showFor": "from",
+      "value": "wagebill_public_services",
+      "label": [
+        "wages {wagebill_public_services}",
+        "{emp_public_services} people"
+      ],
+      "note": "Gross wages: average wage × employee jobs × 12 (derived). Excludes employer contributions and the self-employed."
+    },
+    {
+      "id": "cr-i-agriculture",
+      "from": "banks",
+      "to": "i-agriculture",
+      "reveal": true,
+      "showFor": "to",
+      "label": [
+        "bank credit {credit_agriculture}"
+      ],
+      "note": "Bank loans outstanding to this industry at the end of 2025 (a stock, not a yearly flow).",
+      "tone": "gray",
+      "kind": "detail"
+    },
+    {
+      "id": "wb-i-agriculture",
+      "from": "i-agriculture",
+      "to": "households",
+      "reveal": true,
+      "showFor": "from",
+      "value": "wagebill_agriculture",
+      "label": [
+        "wages {wagebill_agriculture}",
+        "{emp_agriculture} people"
+      ],
+      "note": "Gross wages: average wage × employee jobs × 12 (derived). Excludes employer contributions and the self-employed."
+    },
+    {
+      "id": "cr-i-other",
+      "from": "banks",
+      "to": "i-other",
+      "reveal": true,
+      "showFor": "to",
+      "label": [
+        "bank credit {credit_other}"
+      ],
+      "note": "Bank loans outstanding to this industry at the end of 2025 (a stock, not a yearly flow).",
+      "tone": "gray",
+      "kind": "detail"
+    },
+    {
+      "id": "wb-i-other",
+      "from": "i-other",
+      "to": "households",
+      "reveal": true,
+      "showFor": "from",
+      "value": "wagebill_other",
+      "label": [
+        "wages {wagebill_other}",
+        "{emp_other} people"
+      ],
+      "note": "Gross wages: average wage × employee jobs × 12 (derived). Excludes employer contributions and the self-employed."
+    },
+    {
+      "id": "wb-i-hightech",
+      "from": "i-hightech",
+      "to": "households",
+      "reveal": true,
+      "showFor": "from",
+      "value": "wagebill_hightech",
+      "label": [
+        "wages {wagebill_hightech}",
+        "{empjobs_hightech} jobs"
+      ],
+      "note": "Gross wages: average wage × employee jobs × 12 (derived). Overlaps the industries it cuts across."
+    },
+    {
+      "id": "cr-detail",
+      "kind": "detail",
+      "from": "banks:right@0.85",
+      "to": "industries:bottom@0.3",
+      "label": [
+        "credit to industries {business_bank_credit}"
+      ],
+      "note": "Bank credit by industry is shown when you select an industry.",
+      "labelAt": 0.82
+    }
+  ],
+  "groups": [
+    {
+      "id": "budget",
+      "title": "Budget",
+      "subtitle": "Where general-government money goes · 2025",
+      "tone": "blue",
+      "x": 267,
+      "y": -728,
+      "w": 1336,
+      "h": 548
+    },
+    {
+      "id": "industries",
+      "title": "Industries",
+      "subtitle": "Value added by industry · 2025",
+      "tone": "green",
+      "x": 2050,
+      "y": -69,
+      "w": 688,
+      "h": 1208
+    },
+    {
+      "id": "exports",
+      "title": "Exports",
+      "subtitle": "What Israel sells abroad · 2025",
+      "tone": "violet",
+      "x": -315,
+      "y": 1250,
+      "w": 1660,
+      "h": 548
+    },
+    {
+      "id": "imports",
+      "title": "Imports",
+      "subtitle": "What Israel buys abroad · 2025",
+      "tone": "violet",
+      "x": 1393,
+      "y": 1250,
+      "w": 1660,
+      "h": 548
+    },
+    {
+      "id": "spending",
+      "title": "Household spending",
+      "subtitle": "What households buy · 2025",
+      "tone": "blue",
+      "x": -1192,
+      "y": -69,
+      "w": 1012,
+      "h": 1208
+    },
+    {
+      "id": "mortgages",
+      "title": "Homes and mortgages",
+      "subtitle": "Who owns, who borrows · 2025 unless marked",
+      "tone": "amber",
+      "x": -1099,
+      "y": 1235,
+      "w": 688,
+      "h": 988
+    }
+  ],
+  "about": {
+    "intro": [
+      "A map of how money moves through Israel's economy: between households, businesses, government, banks and the rest of the world, and down into the budget, industries, trade, household spending and mortgages.",
+      "Every number is for 2025 and comes from official open data. Click any box or flow to see its sources."
+    ],
+    "sources": [
+      {
+        "name": "CBS · Macro-Economic Statistics Quarterly, Apr–Jun 2026",
+        "url": "https://www.cbs.gov.il/he/publications/doclib/2026/macro_q202602/e_print.pdf",
+        "what": "GDP, consumption, exports and imports, value added by industry"
+      },
+      {
+        "name": "Bank of Israel · Annual Report 2025",
+        "url": "https://www.boi.org.il/media/hjeigbtl/full-report-2025-english.pdf",
+        "what": "Fiscal policy, credit, fiscal multipliers"
+      },
+      {
+        "name": "Bank of Israel · Annual Report 2025, Statistical Appendix",
+        "url": "https://www.boi.org.il/en/communication-and-publications/regular-publications/annual-report-statistical-appendix-and-complementary-data/statappendix2025",
+        "what": "Government spending by function, taxes, labour market, balance of payments"
+      },
+      {
+        "name": "Bank of Israel · Series database",
+        "url": "https://edge.boi.gov.il/FusionEdgeServer/sdmx/v2/data/dataflow/BOI.STATISTICS/EXR/1.0/RER_USD_ILS?startperiod=2025-01-01&endperiod=2025-12-31&format=csv",
+        "what": "Exchange rate, wages by industry, mortgages, credit by industry"
+      },
+      {
+        "name": "CBS · General Government Accounts 2000–2023",
+        "url": "https://www.cbs.gov.il/he/publications/DocLib/2025/government_accounts23_1965/",
+        "what": "Spending by function and type (2023 shares)"
+      },
+      {
+        "name": "CBS · Input-Output Tables 2014",
+        "url": "https://www.cbs.gov.il/he/publications/DocLib/2023/input_output14_1884/",
+        "what": "Ripple effects: import content, value added, jobs"
+      },
+      {
+        "name": "CBS · Household Expenditure Survey 2023",
+        "url": "https://www.cbs.gov.il/he/publications/DocLib/2026/1994/ta2.xlsx",
+        "what": "Homeownership and mortgage repayments"
+      },
+      {
+        "name": "Ministry of Finance · State tax revenue review",
+        "url": "https://www.gov.il/BlobFolder/reports/special-review-030424-1/he/Publications_special-review-030424-1.pdf",
+        "what": "Tax shares by industry (2023)"
+      },
+      {
+        "name": "Israel Innovation Authority · High-tech report 2026",
+        "url": "https://innovationisrael.org.il/en/press_release/israeli-high-tech-report-2026/",
+        "what": "High-tech output and exports"
+      },
+      {
+        "name": "Ministry of Defense (SIBAT) · 2025 defence exports",
+        "url": "https://mod.gov.il/en/press-releases/press-room/all-time-defense-export-record-israel-crosses-the-19-billion-threshold",
+        "what": "Defence export deals signed"
+      }
+    ],
+    "caveats": [
+      "A few figures are older because nothing newer is published: the spending split by type (2023 shares), ripple-effect ratios (2014 input-output table) and some survey data on homes and taxes (2023–2024). Each one is labelled with its year.",
+      "Some numbers are calculated here from published ones, such as wage bills, shares and chain effects. They are marked “derived” in the source list.",
+      "Flows are gross amounts from different accounts, so they do not add up to a balanced total.",
+      "2025 was a war year: defence spending, reserve-duty pay and the deficit were far above normal.",
+      "National-accounts totals come from CBS's mid-2026 revision; the Bank of Israel's fiscal tables use slightly earlier data, so some ratios to GDP differ by up to 0.3 points."
+    ]
+  }
+}

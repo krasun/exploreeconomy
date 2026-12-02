@@ -1,0 +1,486 @@
+{
+  "year": 2025,
+  "currency": "ILS",
+  "usdIlsRate": 3.4529,
+  "usdIlsRateSource": "Bank of Israel representative rate (RER_USD_ILS), simple average of 246 daily observations 2 Jan-31 Dec 2025 = 3.4529 (year-end 3.19); https://edge.boi.gov.il/FusionEdgeServer/sdmx/v2/data/dataflow/BOI.STATISTICS/EXR/1.0/RER_USD_ILS?startperiod=2025-01-01&endperiod=2025-12-31&format=csv",
+  "figures": {
+    "gdp_nominal": {
+      "value": 2128.3,
+      "unit": "ILS_bn",
+      "basis": "National accounts, GDP at market prices, current prices",
+      "source": "CBS, Macro-Economic Statistics Quarterly, Apr-Jun 2026 (latest vintage of 2025 annual national accounts), Table 1.1",
+      "url": "https://www.cbs.gov.il/he/publications/doclib/2026/macro_q202602/e_print.pdf",
+      "note": "NIS 2,128,300 million. Revised up from NIS 2,108bn in the BoI Annual Report (Mar-2026 vintage). Real growth 2025 now 3.5% (BoI report said 2.9%).",
+      "derived": false
+    },
+    "gdp_nominal_usd": {
+      "value": 616.38,
+      "unit": "USD_bn",
+      "basis": "GDP converted at BoI 2025 average representative rate",
+      "source": "Derived: CBS GDP / BoI average USD/ILS rate",
+      "url": "https://www.cbs.gov.il/he/publications/doclib/2026/macro_q202602/e_print.pdf",
+      "note": "2128.3 / 3.4529 = 616.4",
+      "derived": true
+    },
+    "population_mean": {
+      "value": 10123.1,
+      "unit": "persons_thousands",
+      "basis": "Annual mean permanent population (incl. foreigners counted by CBS)",
+      "source": "Bank of Israel Annual Report 2025, Statistical Appendix (based on CBS data, March-2026 vintage), Table 5.A.1",
+      "url": "https://www.boi.org.il/boi_files/Statistics/chapter5_english_2025.zip",
+      "note": "Cross-check: CBS GDP / GDP per capita (NIS 210,217, Table 1.7) = 10,124 thousand.",
+      "derived": false
+    },
+    "employed_persons": {
+      "value": 4341.4,
+      "unit": "persons_thousands",
+      "basis": "Labor Force Survey, Israeli employed persons, annual average",
+      "source": "Bank of Israel Annual Report 2025, Statistical Appendix (based on CBS data, March-2026 vintage), Table 5.A.3 (CBS LFS)",
+      "url": "https://www.boi.org.il/boi_files/Statistics/chapter5_english_2025.zip",
+      "note": "Israelis only; plus ~258k non-Israeli employees (Palestinians 48k, foreign workers 210k). From 2025 the LFS is re-weighted to 2022 census population definitions (series break).",
+      "derived": false
+    },
+    "general_government_employees": {
+      "value": 1615.5,
+      "unit": "persons_thousands",
+      "basis": "LFS employees in the general government (public services industries), annual average",
+      "source": "Bank of Israel Annual Report 2025, Statistical Appendix (based on CBS data, March-2026 vintage), Table 5.A.3",
+      "url": "https://www.boi.org.il/boi_files/Statistics/chapter5_english_2025.zip",
+      "note": "Employees in general-government industries (public administration, education, health, welfare incl. NPIs) per LFS; business-sector Israeli employees 2,725.9k.",
+      "derived": false
+    },
+    "gdp_per_capita": {
+      "value": 210.217,
+      "unit": "ILS_thousands",
+      "basis": "National accounts, current prices",
+      "source": "CBS, Macro-Economic Statistics Quarterly, Apr-Jun 2026 (latest vintage of 2025 annual national accounts), Table 1.7",
+      "url": "https://www.cbs.gov.il/he/publications/doclib/2026/macro_q202602/e_print.pdf",
+      "note": "NIS 210,217 per capita.",
+      "derived": false
+    },
+    "private_consumption": {
+      "value": 1020.08,
+      "unit": "ILS_bn",
+      "basis": "National accounts, private (household + NPISH) final consumption expenditure, current prices",
+      "source": "CBS, Macro-Economic Statistics Quarterly, Apr-Jun 2026 (latest vintage of 2025 annual national accounts), Table 1.1",
+      "url": "https://www.cbs.gov.il/he/publications/doclib/2026/macro_q202602/e_print.pdf",
+      "note": "NIS 1,020,080 million; 47.9% of GDP. BoI Mar-2026 vintage: NIS 1,024bn.",
+      "derived": false
+    },
+    "compensation_of_employees_total": {
+      "value": 928.556,
+      "unit": "ILS_bn",
+      "basis": "National accounts, compensation of employees by industry (wages + employer social contributions), current prices",
+      "source": "CBS, Macro-Economic Statistics Quarterly, Apr-Jun 2026 (latest vintage of 2025 annual national accounts), Table 2.2",
+      "url": "https://www.cbs.gov.il/he/publications/doclib/2026/macro_q202602/e_print.pdf",
+      "note": "Labor share of GDP = 928.6/2128.3 = 43.6%. Business-sector industries 662.7bn; general government & NPISH services 265.9bn.",
+      "derived": false
+    },
+    "compensation_of_employees_business_sector": {
+      "value": 662.668,
+      "unit": "ILS_bn",
+      "basis": "National accounts, compensation of employees in business-sector industries",
+      "source": "CBS, Macro-Economic Statistics Quarterly, Apr-Jun 2026 (latest vintage of 2025 annual national accounts), Table 2.2",
+      "url": "https://www.cbs.gov.il/he/publications/doclib/2026/macro_q202602/e_print.pdf",
+      "note": "Total minus 'services of general government and NPISH'.",
+      "derived": false
+    },
+    "compensation_of_employees_general_government": {
+      "value": 249.876,
+      "unit": "ILS_bn",
+      "basis": "National accounts, compensation of employees within general-government consumption expenditure (civilian 172.185 + defence 77.691)",
+      "source": "CBS, Macro-Economic Statistics Quarterly, Apr-Jun 2026 (latest vintage of 2025 annual national accounts), Table 1.2",
+      "url": "https://www.cbs.gov.il/he/publications/doclib/2026/macro_q202602/e_print.pdf",
+      "note": "172.185 + 77.691 = 249.876. Includes imputed government pension liability. Industry-basis alternative (general government + NPISH services industry, Table 2.2): 265.887bn.",
+      "derived": true
+    },
+    "gross_operating_surplus_and_mixed_income": {
+      "value": 943.579,
+      "unit": "ILS_bn",
+      "basis": "Income approach residual: GDP - compensation of employees - net taxes on production & imports",
+      "source": "Derived from CBS, Macro-Economic Statistics Quarterly, Apr-Jun 2026 (latest vintage of 2025 annual national accounts) (GDP, CoE) and Bank of Israel Annual Report 2025, Statistical Appendix (based on CBS data, March-2026 vintage) Table 6.A.11(2) (net taxes)",
+      "url": "https://www.cbs.gov.il/he/publications/doclib/2026/macro_q202602/e_print.pdf",
+      "note": "2128.3 - 928.556 - (205.509 net indirect taxes on domestic production + 50.656 net taxes on imports) = 943.5. Mixes CBS Aug-2026 and Mar-2026 vintages; includes owner-occupied imputed rent and consumption of fixed capital. CBS Table 2.1 (GDP by income) for 2025 marked 'will be published next quarter'. Household-sector property income (dividends, interest, rent) for 2025 is NOT available.",
+      "derived": true
+    },
+    "government_interest_payments_domestic": {
+      "value": 68.12,
+      "unit": "ILS_bn",
+      "basis": "General government (national accounts), nominal interest + indexation on domestic public debt",
+      "source": "Bank of Israel Annual Report 2025, Statistical Appendix (based on CBS data, March-2026 vintage), Table 6.A.2(2)/6.A.5",
+      "url": "https://www.boi.org.il/boi_files/Statistics/chapter6_english_2025.zip",
+      "note": "Property income paid by government to domestic holders (households, institutional investors, banks). Interest abroad additionally 8.107bn.",
+      "derived": false
+    },
+    "social_transfers_to_households": {
+      "value": 193.4,
+      "unit": "ILS_bn",
+      "basis": "General government (national accounts) current transfer payments to households, gross",
+      "source": "Bank of Israel Annual Report 2025, Statistical Appendix (based on CBS data, March-2026 vintage), Table 6.A.14(1) (CBS & NII data)",
+      "url": "https://www.boi.org.il/boi_files/Statistics/chapter6_english_2025.zip",
+      "note": "9.17% of GDP (Mar-2026 GDP). Includes NII benefits 127.5bn, other pensions/ Ministry of Defence/ Holocaust-survivor payments 29.8bn, plus other transfers; includes reserve-duty compensation paid via NII (~NIS 21bn per BoI Annual Report).",
+      "derived": false
+    },
+    "nii_benefits": {
+      "value": 127.5,
+      "unit": "ILS_bn",
+      "basis": "National Insurance Institute benefit payments (national accounts transfer basis)",
+      "source": "Bank of Israel Annual Report 2025, Statistical Appendix (based on CBS data, March-2026 vintage), Table 6.A.14(1)",
+      "url": "https://www.boi.org.il/boi_files/Statistics/chapter6_english_2025.zip",
+      "note": "Old-age & survivors 50.3bn, general disability 38.7bn, child allowance 10.2bn, etc.",
+      "derived": false
+    },
+    "income_tax_on_wages": {
+      "value": 115.048,
+      "unit": "ILS_bn",
+      "basis": "General government direct taxes: income tax on wages and salaries",
+      "source": "Bank of Israel Annual Report 2025, Statistical Appendix (based on CBS data, March-2026 vintage), Table 6.A.12",
+      "url": "https://www.boi.org.il/boi_files/Statistics/chapter6_english_2025.zip",
+      "note": "Withheld from employees.",
+      "derived": false
+    },
+    "income_tax_self_employed": {
+      "value": 34.825,
+      "unit": "ILS_bn",
+      "basis": "Income tax on self-employed",
+      "source": "Bank of Israel Annual Report 2025, Statistical Appendix (based on CBS data, March-2026 vintage), Table 6.A.12",
+      "url": "https://www.boi.org.il/boi_files/Statistics/chapter6_english_2025.zip",
+      "note": "",
+      "derived": false
+    },
+    "social_security_and_health_contributions": {
+      "value": 111.6,
+      "unit": "ILS_bn",
+      "basis": "NII contributions + health tax (general government receipts)",
+      "source": "Bank of Israel Annual Report 2025, Statistical Appendix (based on CBS data, March-2026 vintage), Table 6.A.12",
+      "url": "https://www.boi.org.il/boi_files/Statistics/chapter6_english_2025.zip",
+      "note": "NII on wages 67.0bn (employee + employer shares), on non-wage income 8.0bn, health tax 36.6bn.",
+      "derived": false
+    },
+    "household_direct_taxes_and_contributions": {
+      "value": 261.473,
+      "unit": "ILS_bn",
+      "basis": "Sum: income tax on wages + self-employed income tax + NII & health contributions",
+      "source": "Bank of Israel Annual Report 2025, Statistical Appendix (based on CBS data, March-2026 vintage), Table 6.A.12",
+      "url": "https://www.boi.org.il/boi_files/Statistics/chapter6_english_2025.zip",
+      "note": "115.048 + 34.825 + 111.6 = 261.5. Excludes capital-market withholding (31.0bn, partly households) and fees/fines (10.0bn). NII employer share is technically paid by employers.",
+      "derived": true
+    },
+    "corporate_tax": {
+      "value": 92.935,
+      "unit": "ILS_bn",
+      "basis": "Income tax on companies",
+      "source": "Bank of Israel Annual Report 2025, Statistical Appendix (based on CBS data, March-2026 vintage), Table 6.A.12",
+      "url": "https://www.boi.org.il/boi_files/Statistics/chapter6_english_2025.zip",
+      "note": "4.4% of GDP; jumped with the 2025 tax measures and surplus-profit levies.",
+      "derived": false
+    },
+    "vat": {
+      "value": 150.428,
+      "unit": "ILS_bn",
+      "basis": "Value added tax on domestic production",
+      "source": "Bank of Israel Annual Report 2025, Statistical Appendix (based on CBS data, March-2026 vintage), Table 6.A.15",
+      "url": "https://www.boi.org.il/boi_files/Statistics/chapter6_english_2025.zip",
+      "note": "VAT rate raised 17% -> 18% from Jan 2025.",
+      "derived": false
+    },
+    "taxes_on_production_and_imports": {
+      "value": 279.3,
+      "unit": "ILS_bn",
+      "basis": "Gross indirect taxes: on domestic production 228.4 + on imports 50.9",
+      "source": "Bank of Israel Annual Report 2025, Statistical Appendix (based on CBS data, March-2026 vintage), Tables 6.A.4/6.A.11(2)",
+      "url": "https://www.boi.org.il/boi_files/Statistics/chapter6_english_2025.zip",
+      "note": "228.4 + 50.9 = 279.3. Net of subsidies: 256.2bn.",
+      "derived": true
+    },
+    "total_direct_taxes": {
+      "value": 395.4,
+      "unit": "ILS_bn",
+      "basis": "General government direct taxes incl. income tax, NII, health tax, fees",
+      "source": "Bank of Israel Annual Report 2025, Statistical Appendix (based on CBS data, March-2026 vintage), Table 6.A.12",
+      "url": "https://www.boi.org.il/boi_files/Statistics/chapter6_english_2025.zip",
+      "note": "18.8% of GDP.",
+      "derived": false
+    },
+    "total_tax_revenue": {
+      "value": 694.0,
+      "unit": "ILS_bn",
+      "basis": "General government total taxes incl. NII/health contributions and property tax (national accounts)",
+      "source": "Bank of Israel Annual Report 2025, Statistical Appendix (based on CBS data, March-2026 vintage), Table 6.A.11(2)",
+      "url": "https://www.boi.org.il/boi_files/Statistics/chapter6_english_2025.zip",
+      "note": "Excluding the property-tax column: 674.8bn (Table 6.A.1(2)).",
+      "derived": false
+    },
+    "tax_burden_pct_gdp": {
+      "value": 32.92,
+      "unit": "percent",
+      "basis": "Total taxes / GDP (BoI, Mar-2026 GDP vintage)",
+      "source": "Bank of Israel Annual Report 2025, Statistical Appendix (based on CBS data, March-2026 vintage), Table 1.A.1 / 6.A.11(2)",
+      "url": "https://www.boi.org.il/boi_files/Statistics/a_1_e_2025.xlsx",
+      "note": "Against latest CBS GDP: 694.0/2128.3 = 32.6%.",
+      "derived": false
+    },
+    "government_purchases_from_businesses": {
+      "value": 254.037,
+      "unit": "ILS_bn",
+      "basis": "Domestic purchases: civilian purchases of goods & services (net) + defence domestic purchases + general government investment",
+      "source": "CBS, Macro-Economic Statistics Quarterly, Apr-Jun 2026 (latest vintage of 2025 annual national accounts) Table 1.2 (purchases); Bank of Israel Annual Report 2025, Statistical Appendix (based on CBS data, March-2026 vintage) Table 6.A.5 (investment)",
+      "url": "https://www.cbs.gov.il/he/publications/doclib/2026/macro_q202602/e_print.pdf",
+      "note": "157.830 + 37.257 + 58.950 = 254.0. Excludes defence imports (17.8bn, flows to RoW) and in-kind benefits bought from businesses.",
+      "derived": true
+    },
+    "government_consumption_expenditure": {
+      "value": 528.128,
+      "unit": "ILS_bn",
+      "basis": "National accounts general government final consumption expenditure",
+      "source": "CBS, Macro-Economic Statistics Quarterly, Apr-Jun 2026 (latest vintage of 2025 annual national accounts), Table 1.1",
+      "url": "https://www.cbs.gov.il/he/publications/doclib/2026/macro_q202602/e_print.pdf",
+      "note": "24.8% of GDP; civilian 370.1bn, defence 158.0bn.",
+      "derived": false
+    },
+    "government_investment": {
+      "value": 58.95,
+      "unit": "ILS_bn",
+      "basis": "General government investment incl. capital transfers financing investment",
+      "source": "Bank of Israel Annual Report 2025, Statistical Appendix (based on CBS data, March-2026 vintage), Table 6.A.5",
+      "url": "https://www.boi.org.il/boi_files/Statistics/chapter6_english_2025.zip",
+      "note": "2.8% of GDP; from 2022 includes defence investment.",
+      "derived": false
+    },
+    "general_government_total_expenditure": {
+      "value": 949.6,
+      "unit": "ILS_bn",
+      "basis": "General government, national accounts definition, excl. land-sale offsets",
+      "source": "Bank of Israel Annual Report 2025, Statistical Appendix (based on CBS data, March-2026 vintage), Table 6.A.2(2)",
+      "url": "https://www.boi.org.il/boi_files/Statistics/chapter6_english_2025.zip",
+      "note": "45.0% of GDP.",
+      "derived": false
+    },
+    "general_government_total_revenue": {
+      "value": 811.7,
+      "unit": "ILS_bn",
+      "basis": "General government total receipts, national accounts definition",
+      "source": "Bank of Israel Annual Report 2025, Statistical Appendix (based on CBS data, March-2026 vintage), Table 6.A.1(2)",
+      "url": "https://www.boi.org.il/boi_files/Statistics/chapter6_english_2025.zip",
+      "note": "38.5% of GDP.",
+      "derived": false
+    },
+    "defense_expenditure": {
+      "value": 157.99,
+      "unit": "ILS_bn",
+      "basis": "National accounts defence consumption expenditure (compensation 77.7 + domestic purchases 37.3 + imports 17.8 + CFC 26.7 - sales 1.4)",
+      "source": "CBS, Macro-Economic Statistics Quarterly, Apr-Jun 2026 (latest vintage of 2025 annual national accounts), Table 1.2",
+      "url": "https://www.cbs.gov.il/he/publications/doclib/2026/macro_q202602/e_print.pdf",
+      "note": "~7.4% of GDP. BoI basis (domestic defence consumption net + defence imports): 152.4bn = 7.2% of GDP. Central-government budget basis: 7.8% of GDP (BoI Table 6.1). Defence investment is recorded under government investment.",
+      "derived": false
+    },
+    "general_government_deficit": {
+      "value": 137.8,
+      "unit": "ILS_bn",
+      "basis": "General government total deficit, national accounts definition",
+      "source": "Bank of Israel Annual Report 2025, Statistical Appendix (based on CBS data, March-2026 vintage), Table 6.A.3",
+      "url": "https://www.boi.org.il/boi_files/Statistics/chapter6_english_2025.zip",
+      "note": "NIS -137,800m. Central-government budget-definition deficit was 4.7% of GDP.",
+      "derived": false
+    },
+    "general_government_deficit_pct_gdp": {
+      "value": 6.54,
+      "unit": "percent",
+      "basis": "General government total deficit / GDP",
+      "source": "Bank of Israel Annual Report 2025, Statistical Appendix (based on CBS data, March-2026 vintage), Table 1.A.1 / 6.A.3",
+      "url": "https://www.boi.org.il/boi_files/Statistics/a_1_e_2025.xlsx",
+      "note": "Against latest CBS GDP: 6.5%.",
+      "derived": false
+    },
+    "gross_public_debt": {
+      "value": 1444.0,
+      "unit": "ILS_bn",
+      "basis": "Gross public debt (government + local authorities, MoF/BoI definition), end-2025",
+      "source": "Bank of Israel Annual Report 2025, Statistical Appendix (based on CBS data, March-2026 vintage), Tables 6.A.3/6.A.18 (MoF data)",
+      "url": "https://www.boi.org.il/boi_files/Statistics/chapter6_english_2025.zip",
+      "note": "Government debt alone 1,416bn. CBS GFS general-government gross debt (Table 5.1 of MESQ): 1,412.5bn.",
+      "derived": false
+    },
+    "gross_public_debt_pct_gdp": {
+      "value": 68.5,
+      "unit": "percent",
+      "basis": "Gross public debt / GDP (year-end)",
+      "source": "Bank of Israel Annual Report 2025, Statistical Appendix (based on CBS data, March-2026 vintage), Table 6.A.3",
+      "url": "https://www.boi.org.il/boi_files/Statistics/chapter6_english_2025.zip",
+      "note": "68.46% in Table 1.A.1. Net public debt 66.4%.",
+      "derived": false
+    },
+    "exports_goods_services": {
+      "value": 599.532,
+      "unit": "ILS_bn",
+      "basis": "National accounts exports of goods and services, current prices",
+      "source": "CBS, Macro-Economic Statistics Quarterly, Apr-Jun 2026 (latest vintage of 2025 annual national accounts), Tables 1.1/1.5",
+      "url": "https://www.cbs.gov.il/he/publications/doclib/2026/macro_q202602/e_print.pdf",
+      "note": "28.2% of GDP; goods 286.7bn, services 312.9bn (incl. start-up sales). In USD approx 173.6bn at the average rate (BoI Mar-2026 vintage reported $166.3bn).",
+      "derived": false
+    },
+    "imports_goods_services": {
+      "value": 543.403,
+      "unit": "ILS_bn",
+      "basis": "National accounts imports of goods and services f.o.b., current prices",
+      "source": "CBS, Macro-Economic Statistics Quarterly, Apr-Jun 2026 (latest vintage of 2025 annual national accounts), Tables 1.1/1.6",
+      "url": "https://www.cbs.gov.il/he/publications/doclib/2026/macro_q202602/e_print.pdf",
+      "note": "Incl. defence imports 27.4bn. 25.5% of GDP.",
+      "derived": false
+    },
+    "current_account_balance": {
+      "value": 43.66,
+      "unit": "ILS_bn",
+      "basis": "Balance of payments current account surplus, USD converted at the average rate",
+      "source": "CBS, Macro-Economic Statistics Quarterly, Apr-Jun 2026 (latest vintage of 2025 annual national accounts), Table 6.1 ($12,644.5m)",
+      "url": "https://www.cbs.gov.il/he/publications/doclib/2026/macro_q202602/e_print.pdf",
+      "note": "USD 12.64bn x 3.4529 = 43.7bn = 2.1% of GDP. Revised up from $8.9bn (1.5% of GDP) in the BoI Mar-2026 report.",
+      "derived": true
+    },
+    "current_account_balance_usd": {
+      "value": 12.645,
+      "unit": "USD_bn",
+      "basis": "BoP current account (BPM6)",
+      "source": "CBS, Macro-Economic Statistics Quarterly, Apr-Jun 2026 (latest vintage of 2025 annual national accounts), Table 6.1",
+      "url": "https://www.cbs.gov.il/he/publications/doclib/2026/macro_q202602/e_print.pdf",
+      "note": "Goods -17.9, services +34.3, primary income -8.0, secondary income +4.2 ($bn).",
+      "derived": false
+    },
+    "fdi_into_israel": {
+      "value": 90.535,
+      "unit": "ILS_bn",
+      "basis": "BoP financial account: nonresidents' net direct investment in Israel (flows)",
+      "source": "Bank of Israel Annual Report 2025, Statistical Appendix (based on CBS data, March-2026 vintage), Table 2.A.48 (USD 26.22bn)",
+      "url": "https://www.boi.org.il/boi_files/Statistics/chapter4_english_2025.zip",
+      "note": "$26.22bn x 3.4529 = 90.5bn. Includes equity $26.6bn.",
+      "derived": true
+    },
+    "fdi_into_israel_usd": {
+      "value": 26.22,
+      "unit": "USD_bn",
+      "basis": "BoP net direct investment by nonresidents",
+      "source": "Bank of Israel Annual Report 2025, Statistical Appendix (based on CBS data, March-2026 vintage), Table 2.A.48(3); BoI Statistical Bulletin 2025",
+      "url": "https://www.boi.org.il/boi_files/Statistics/chapter4_english_2025.zip",
+      "note": "BoI Statistical Bulletin: '$26 billion were direct investments'.",
+      "derived": false
+    },
+    "israeli_fdi_abroad": {
+      "value": 49.963,
+      "unit": "ILS_bn",
+      "basis": "BoP: residents' net direct investment abroad (flows)",
+      "source": "Bank of Israel Annual Report 2025, Statistical Appendix (based on CBS data, March-2026 vintage), Table 2.A.48(2) (USD 14.47bn)",
+      "url": "https://www.boi.org.il/boi_files/Statistics/chapter4_english_2025.zip",
+      "note": "$14.47bn x 3.4529 = 50.0bn.",
+      "derived": true
+    },
+    "israeli_fdi_abroad_usd": {
+      "value": 14.47,
+      "unit": "USD_bn",
+      "basis": "BoP residents' net direct investment abroad",
+      "source": "Bank of Israel Annual Report 2025, Statistical Appendix (based on CBS data, March-2026 vintage), Table 2.A.48(2)",
+      "url": "https://www.boi.org.il/boi_files/Statistics/chapter4_english_2025.zip",
+      "note": "Total resident investment abroad $56.4bn incl. portfolio $23.5bn.",
+      "derived": false
+    },
+    "private_gross_saving": {
+      "value": 571.5,
+      "unit": "ILS_bn",
+      "basis": "Gross private saving (households + NPISH + business retained earnings), national accounts",
+      "source": "Bank of Israel Annual Report 2025, Statistical Appendix (based on CBS data, March-2026 vintage), Table 2.A.17",
+      "url": "https://www.boi.org.il/boi_files/Statistics/chapter2_english_2025.zip",
+      "note": "Household-sector-only saving for 2025 is NOT available (CBS institutional sector accounts lag).",
+      "derived": false
+    },
+    "private_saving_rate": {
+      "value": 35.8,
+      "unit": "percent",
+      "basis": "Gross private saving / gross private disposable income from all sources",
+      "source": "Bank of Israel Annual Report 2025, Statistical Appendix (based on CBS data, March-2026 vintage), Table 2.A.8",
+      "url": "https://www.boi.org.il/boi_files/Statistics/chapter2_english_2025.zip",
+      "note": "571.5/1,595 = 35.8%; net private saving rate 22.1%. Private saving = 27.3% of national income (BoI Table 2.6). Not a household-only rate.",
+      "derived": false
+    },
+    "household_debt": {
+      "value": 902.7,
+      "unit": "ILS_bn",
+      "basis": "Household debt outstanding, end-2025 (BoI)",
+      "source": "Bank of Israel Annual Report 2025, Statistical Appendix (based on CBS data, March-2026 vintage), Table 4.A.31",
+      "url": "https://www.boi.org.il/boi_files/Statistics/chapter4_english_2025.zip",
+      "note": "Housing 652.7bn (of which from banks 628bn), non-housing 250bn (from banks 178bn).",
+      "derived": false
+    },
+    "household_housing_debt": {
+      "value": 652.7,
+      "unit": "ILS_bn",
+      "basis": "Household housing (mortgage) debt outstanding, end-2025",
+      "source": "Bank of Israel Annual Report 2025, Statistical Appendix (based on CBS data, March-2026 vintage), Table 4.A.31",
+      "url": "https://www.boi.org.il/boi_files/Statistics/chapter4_english_2025.zip",
+      "note": "",
+      "derived": false
+    },
+    "household_nonhousing_debt": {
+      "value": 250.0,
+      "unit": "ILS_bn",
+      "basis": "Household non-housing debt outstanding, end-2025",
+      "source": "Bank of Israel Annual Report 2025, Table 4.1",
+      "url": "https://www.boi.org.il/media/hjeigbtl/full-report-2025-english.pdf",
+      "note": "902.7 - 652.7.",
+      "derived": false
+    },
+    "new_mortgages": {
+      "value": 106.0,
+      "unit": "ILS_bn",
+      "basis": "New mortgages taken by households from banks during 2025 (excl. refinancing)",
+      "source": "BoI press release \"Statistical Bulletin for 2025\" (16 Mar 2026)",
+      "url": "https://boi.org.il/media/3kefbdxu/2026-3-statistical-bulletin-pr-2025.pdf",
+      "note": "'approximately NIS 106 billion'. Mortgage refinancing additionally ~43.6bn (BoI Annual Report Box 4.1).",
+      "derived": false
+    },
+    "business_debt": {
+      "value": 1548.0,
+      "unit": "ILS_bn",
+      "basis": "Nonfinancial business sector debt outstanding, end-2025",
+      "source": "Bank of Israel Annual Report 2025, Statistical Appendix (based on CBS data, March-2026 vintage), Table 4.A.31",
+      "url": "https://www.boi.org.il/boi_files/Statistics/chapter4_english_2025.zip",
+      "note": "Bank loans 921.3, tradable bonds 331.2, nontradable/nonbank 116.7, abroad 178.3.",
+      "derived": false
+    },
+    "business_bank_credit": {
+      "value": 921.3,
+      "unit": "ILS_bn",
+      "basis": "Bank credit to the nonfinancial business sector, end-2025",
+      "source": "Bank of Israel Annual Report 2025, Statistical Appendix (based on CBS data, March-2026 vintage), Table 4.A.31",
+      "url": "https://www.boi.org.il/boi_files/Statistics/chapter4_english_2025.zip",
+      "note": "+18.3% in 2025.",
+      "derived": false
+    },
+    "bank_credit_nonfinancial_private": {
+      "value": 1727.3,
+      "unit": "ILS_bn",
+      "basis": "Bank credit to nonfinancial private sector = business 921.3 + household housing 628 + household non-housing 178",
+      "source": "Bank of Israel Annual Report 2025, Table 4.1",
+      "url": "https://www.boi.org.il/media/hjeigbtl/full-report-2025-english.pdf",
+      "note": "Derived sum; excludes bank credit to financial institutions and government.",
+      "derived": true
+    },
+    "policy_rate_year_end": {
+      "value": 4.25,
+      "unit": "percent",
+      "basis": "Bank of Israel policy rate at 31 Dec 2025",
+      "source": "Bank of Israel press release, interest rate decision 24 Nov 2025",
+      "url": "https://boi.org.il/media/ucyparat/november-24-2025.docx",
+      "note": "Cut from 4.50% to 4.25% on 24 Nov 2025 (first cut since Jan 2024); next cut to 4.00% in Jan 2026. Annual average 2025: 4.48%.",
+      "derived": false
+    }
+  },
+  "caveats": [
+    "Reference year 2025: complete annual national accounts, fiscal (general government) and BoP data exist for 2025 (BoI Annual Report 2025 published Mar 2026; CBS revised annual 2025 figures in the Apr-Jun 2026 Macro-Economic Statistics Quarterly). 2026 is incomplete.",
+    "Two vintages are used: national-accounts aggregates (GDP, consumption, exports/imports, compensation of employees, government consumption composition, current account) come from CBS's latest vintage (Aug/Sep 2026), while general-government fiscal detail (taxes, transfers, expenditure, deficit, debt), saving and BoP financial-account figures come from the BoI Annual Report 2025 Statistical Appendix (CBS data as of Mar 2026). The later vintage raised 2025 GDP by ~1% (2,108 -> 2,128bn) and real growth from 2.9% to 3.5%. Percent-of-GDP ratios quoted from BoI use the older GDP.",
+    "CBS has not yet published 2025 GDP by income components (Table 2.1 'next quarter') or 2025 household institutional-sector accounts, so household saving rate, household property income (dividends/interest/rent) and an official operating surplus figure are unavailable; the operating-surplus figure is a derived residual and private-sector (not household) saving is given instead.",
+    "War distortions: the Gaza war (since Oct 2023) and the 12-day war with Iran (June 2025, 'Rising Lion') inflated defence spending (~7-8% of GDP), reserve-duty pay (~NIS 21bn via NII), property-tax-fund compensation, and depressed the labour supply (Palestinian workers, reservists). Operation 'Roaring Lion' (Feb 2026) falls outside the reference year.",
+    "2025 tax measures (VAT 17%->18%, frozen brackets, surtax, bank levy) lifted the tax burden to ~32.9% of GDP, so 2025 revenue is not representative of earlier years.",
+    "Strong shekel appreciation in 2025 (USD/ILS from ~3.65 to 3.19, -12.5% Dec/Dec) means USD conversions are sensitive to the rate; the average rate is used throughout. BoP USD flows converted to NIS are derived.",
+    "Flows in the circular diagram are gross and drawn from different accounts (production, distribution, government finance, BoP); they will not net to zero exactly. Compensation of employees includes employer social contributions; NII contributions include the employer share.",
+    "The BoI 'general government employees' figure is an LFS industry-based count (public services incl. NPIs serving government), not an administrative headcount; 2025 LFS figures were re-based to 2022 Census definitions."
+  ]
+}

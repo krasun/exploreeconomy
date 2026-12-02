@@ -1,0 +1,152 @@
+---
+import Icon from './Icon.astro';
+import type { RenderCanvas, RenderEdge, RenderNode } from '../lib/load';
+import { pct, toText } from '../lib/format';
+import T from './T.astro';
+import PanelTemplates from './PanelTemplates.astro';
+
+interface Props { data: RenderCanvas }
+const { data } = Astro.props;
+const { canvas, groups, nodes, edges, bounds, caption } = data;
+
+const tones = ['blue', 'violet', 'green', 'amber', 'red', 'gray'];
+const nodeTitle: Record<string, string> = Object.fromEntries([...nodes, ...groups].map((n) => [n.id, n.title]));
+const flowText = (e: RenderEdge) => e.lines.join(' ');
+const variantOf = Object.fromEntries(nodes.map((n) => [n.id, n.variant]));
+/** A hidden detail flow into a big sector box stays hidden when that sector is selected (it would add one line per budget item). */
+const quietFor = (e: RenderEdge) => {
+  if (!e.reveal) return undefined;
+  if (e.showFor === 'from') return e.to;
+  if (e.showFor === 'to') return e.from;
+  if (e.showFor === 'both') return undefined;
+  return variantOf[e.to] === 'sector' ? e.to : undefined;
+};
+
+/** Client payload: for each node, edge widths/percent badges and neighbour badges to apply on selection. */
+function impactPayload(n: RenderNode) {
+  const { impact } = n;
+  const all = [...impact.out, ...impact.in];
+  const max = Math.max(0, ...all.map((f) => f.amount));
+  const edgesOut: Record<string, { w: number; parts: string[] }> = {};
+  for (const [list, dir] of [[impact.out, 'out'], [impact.in, 'in']] as const) {
+    for (const f of list) {
+      const cur = (edgesOut[f.edge] ??= { w: 0, parts: [] });
+      cur.w = Math.max(cur.w, max ? 2 + 8 * (f.amount / max) : 2);
+      if (f.share < 0.995) cur.parts.push(`${pct(f.share)} ${dir}`); // a single flow is trivially 100%
+    }
+  }
+  const edgesFinal = Object.fromEntries(Object.entries(edgesOut).map(([id, v]) => [id, {
+    w: Math.round(v.w * 10) / 10,
+    // one direction only → just the number; both → "27% out · 12% in"
+    text: v.parts.length === 0 ? '' : v.parts.length === 1 ? v.parts[0].replace(/ (out|in)$/, '') : v.parts.join(' · '),
+  }]));
+  const nodesOut: Record<string, string> = {};
+  for (const d of impact.dependsOn) nodesOut[d.node] = `${pct(d.share)} of its inflows come from here`;
+  for (const d of impact.feeds) {
+    const t = `${pct(d.share)} of its outflows go here`;
+    nodesOut[d.node] = nodesOut[d.node] ? `${nodesOut[d.node].replace(' come from here', ' from here')} · ${t.replace(' go here', ' here')}` : t;
+  }
+  return { edges: edgesFinal, nodes: nodesOut };
+}
+const payload = Object.fromEntries(nodes.map((n) => [n.id, impactPayload(n)]));
+---
+<div class="app" data-canvas data-bounds={JSON.stringify(bounds)}>
+  <header class="hud-top">
+    <div class="title-block">
+      <h1>{canvas.title}</h1>
+      {caption && <p class="caption"><T t={caption} /></p>}
+    </div>
+    {groups.length > 0 && (
+      <nav class="jump" aria-label="Jump to">
+        <button type="button" data-jump="all">Overview</button>
+        {groups.map((g) => <button type="button" data-jump={g.id}>{g.title}</button>)}
+      </nav>
+    )}
+    <button class="sources-btn" type="button" data-open="about">About</button>
+  </header>
+
+  <div class="cur-switch cur-float" role="group" aria-label="Currency">
+    <button type="button" data-currency="ils" aria-pressed="true">₪ NIS</button>
+    <button type="button" data-currency="usd" aria-pressed="false">$ USD</button>
+  </div>
+
+  <div class="viewport" data-viewport tabindex="0" aria-label={`${canvas.title}: diagram. Drag to pan, scroll or pinch to zoom.`}>
+    <div class="world" data-world>
+      {groups.map((g) => (
+        <div class={`group tone-${g.tone}`} data-group={g.id} data-box={JSON.stringify({ x: g.x, y: g.y, w: g.w, h: g.h })}
+          style={`left:${g.x}px;top:${g.y}px;width:${g.w}px;height:${g.h}px`}>
+          <button type="button" class="group-label" data-jump={g.id}>
+            <span class="group-title">{g.title}</span>
+            {g.subtitle && <span class="group-sub">{g.subtitle}</span>}
+          </button>
+        </div>
+      ))}
+
+      <svg class="edges" width="1" height="1" aria-hidden="true">
+        <defs>
+          {tones.map((t) => (
+            <marker id={`arrow-${t}`} class={`tone-${t}`} viewBox="0 0 10 10" refX="8" refY="5"
+              markerWidth="3.6" markerHeight="3.6" markerUnits="strokeWidth" orient="auto-start-reverse">
+              <path d="M0,0 L10,5 L0,10 z" class="arrowhead" />
+            </marker>
+          ))}
+        </defs>
+        {edges.map((e) => (
+          <g class={`edge edge--${e.kind} tone-${e.tone}${e.reveal ? ' is-reveal' : ''}`} data-edge={e.id} data-from={e.from} data-to={e.to}
+            data-quiet-for={quietFor(e)}>
+            <path class="edge-line" d={e.d} marker-end={e.kind === 'flow' ? `url(#arrow-${e.tone})` : undefined}
+              marker-start={e.both && e.kind === 'flow' ? `url(#arrow-${e.tone})` : undefined} />
+          </g>
+        ))}
+      </svg>
+
+      {nodes.map((n) => (
+        <button type="button" class={`node node--${n.variant} tone-${n.tone}`} data-node={n.id} data-group={n.group}
+          style={`left:${n.x}px;top:${n.y}px;width:${n.w}px;height:${n.h}px`}>
+          <span class="node-head">
+            <Icon name={n.icon} size={n.variant === 'item' ? 16 : 20} />
+            <span class="node-title">{n.title}</span>
+          </span>
+          {n.valueText && <span class="node-value"><T t={n.valueText} /></span>}
+          {n.peopleText && <span class="node-people"><Icon name="users" size={13} /><T t={n.peopleText} /></span>}
+          {n.shareRatio !== undefined && (
+            <span class="share" title={`${n.shareText} of ${n.shareOf}`}>
+              <span class="share-bar"><span style={`width:${Math.min(100, n.shareRatio * 100).toFixed(1)}%`} /></span>
+              <span class="share-text">{n.shareText}</span>
+            </span>
+          )}
+          <span class="node-summary"><T t={n.summaryText} /></span>
+        </button>
+      ))}
+
+      {edges.filter((e) => e.label).map((e) => (
+        <button type="button" class={`flow-label tone-${e.tone}${e.reveal ? ' is-reveal' : ''}`} data-edge-label={e.id}
+          data-quiet-for={quietFor(e)}
+          data-from={e.from} data-to={e.to} style={`left:${e.label!.x}px;top:${e.label!.y}px`}
+          aria-label={`${nodeTitle[e.from]} to ${nodeTitle[e.to]}: ${toText(flowText(e))}`}>
+          {e.lines.map((l) => <span><T t={l} /></span>)}
+        </button>
+      ))}
+    </div>
+  </div>
+
+  <div class="controls" role="toolbar" aria-label="Zoom">
+    <button type="button" data-zoom="out" aria-label="Zoom out">−</button>
+    <button type="button" data-zoom="fit" aria-label="Fit to screen">Fit</button>
+    <button type="button" data-zoom="in" aria-label="Zoom in">+</button>
+  </div>
+
+  <aside class="panel" data-panel hidden aria-live="polite">
+    <button type="button" class="panel-close" data-close aria-label="Close panel">×</button>
+    <div class="panel-body" data-panel-body></div>
+  </aside>
+
+  <PanelTemplates data={data} />
+
+  <script is:inline type="application/json" data-impact set:html={JSON.stringify(payload).replace(/</g, '\\u003c')}></script>
+</div>
+
+<script>
+  import { initCanvas } from '../scripts/canvas';
+  document.querySelectorAll<HTMLElement>('[data-canvas]').forEach(initCanvas);
+</script>

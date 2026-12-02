@@ -1,0 +1,7 @@
+---
+/** Renders canvas text, turning dual-currency markers into NIS/USD spans (see lib/format.ts). */
+import { toHtml } from '../lib/format';
+interface Props { t?: string }
+const { t = '' } = Astro.props;
+---
+<Fragment set:html={toHtml(t)} />
