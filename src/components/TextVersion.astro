@@ -50,4 +50,5 @@ const flowLine = (e: (typeof edges)[number]) =>
     {(canvas.about?.sources ?? []).map((s) => <li><a href={s.url}>{s.name}</a>{s.what && `: ${s.what}`}</li>)}
   </ul>
   <p>{sources.length} figures, each from official open data for {ds.year}. Dollar amounts use ₪{ds.usdIlsRate.toFixed(3)} per $1.</p>
+  <p>Made by <a href="https://dmytrokrasun.com">Dmytro Krasun</a>.</p>
 </article>
