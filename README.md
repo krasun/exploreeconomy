@@ -1,21 +1,21 @@
 # Explore Economy
 
-**[exploreeconomy.com](https://exploreeconomy.com)** shows how money moves through a country's economy:
+**[ExploreEconomy.com](https://ExploreEconomy.com)** shows how money moves through a country's economy:
 between households, businesses, government, banks and the rest of the world, and down into the budget,
 industries, trade, household spending and mortgages. Every number is from official open data for one year,
 and every figure links to its source.
 
 The first country is **Israel, 2025**:
 
-- [exploreeconomy.com/israel](https://exploreeconomy.com/israel): the interactive map of sectors and money flows
+- [ExploreEconomy.com/israel](https://ExploreEconomy.com/israel): the interactive map of sectors and money flows
 
 ### Canvas view
 
-[![Canvas view: sectors of the Israeli economy and the money flowing between them](docs/screenshots/canvas.png)](https://exploreeconomy.com/israel)
+[![Canvas view: sectors of the Israeli economy and the money flowing between them](docs/screenshots/canvas.png)](https://ExploreEconomy.com/israel)
 
 Click any box or flow for details, ripple effects and sources:
 
-[![Canvas view with the Households panel open](docs/screenshots/canvas-panel.png)](https://exploreeconomy.com/israel#node:households)
+[![Canvas view with the Households panel open](docs/screenshots/canvas-panel.png)](https://ExploreEconomy.com/israel#node:households)
 
 ## Run it locally
 
@@ -43,7 +43,7 @@ src/scripts/canvas.ts           client-side pan / zoom / selection
 ```
 
 Each country is one canvas at `/<slug>` (e.g. `/israel`); the home page `/` shows the default country (`DEFAULT_CANVAS` in `src/pages/index.astro`); to add a country, add a dataset and a canvas file.
-Each page has a canonical URL on `https://exploreeconomy.com` (the `site` in `astro.config.mjs`), Open Graph and
+Each page has a canonical URL on `https://ExploreEconomy.com` (the `site` in `astro.config.mjs`), Open Graph and
 Twitter cards (`public/og/`), schema.org `Dataset` data (`src/lib/seo.ts`), a `sitemap.xml` and `robots.txt`, and a
 visually hidden text version of the whole map (`src/components/TextVersion.astro`) for search engines and screen readers.
 The build fails on schema errors, unknown node ids, unknown icons and unknown figure keys.
