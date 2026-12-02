@@ -108,7 +108,7 @@ const shareMap = (n: RenderNode) => new Map([...n.impact.out, ...n.impact.in].ma
   <template data-tpl="about">
     <p class="eyebrow">About</p>
     <h2>{canvas.title}, {dataset.year}</h2>
-    <p class="credit">Made by <a href="https://dmytrokrasun.com" target="_blank" rel="noopener">Dmytro Krasun</a></p>
+    <p class="credit">Made by <a href="https://dmytrokrasun.com" target="_blank" rel="noopener">Dmytro Krasun</a> · <a href="https://github.com/krasun/exploreeconomy" target="_blank" rel="noopener">Source on GitHub</a></p>
     {(canvas.about?.intro ?? []).map((t) => <p><T t={t} /></p>)}
     <p>
       Amounts are in current prices. Switch between NIS and USD at the bottom right; dollars use
