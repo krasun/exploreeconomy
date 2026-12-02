@@ -701,10 +701,29 @@ button, a, [role='button'], summary {
   animation: pointer-in 160ms var(--ease-out);
 }
 .pointer svg { flex: none; color: var(--tone-blue); }
+.pointer { transition: scale 120ms cubic-bezier(0.2, 0.7, 0.2, 1); }
 .pointer:active { scale: 0.96; }
 @media (hover: hover) and (pointer: fine) { .pointer:hover { color: var(--ink); } }
 @keyframes pointer-in { from { opacity: 0; } }
 @media (pointer: coarse) { .pointer { height: 36px; font-size: 14px; } }
+/* phones: the same chips in one row above the sheet peek, scrolled sideways, never over the cards */
+.pointers.is-tray {
+  inset: auto 0 auto 0;
+  display: flex; gap: 8px; align-items: center;
+  height: 48px;
+  padding: 0 calc(16px + env(safe-area-inset-right, 0px)) 0 calc(16px + env(safe-area-inset-left, 0px));
+  touch-action: pan-x; /* the row scrolls sideways; a vertical swipe on it does nothing */
+  overflow-x: auto; overscroll-behavior-x: contain; scrollbar-width: none;
+  -webkit-mask-image: linear-gradient(to right, transparent, #000 16px, #000 calc(100% - 16px), transparent);
+  mask-image: linear-gradient(to right, transparent, #000 16px, #000 calc(100% - 16px), transparent);
+  pointer-events: auto;
+  transition: opacity 180ms var(--ease-out), translate 180ms var(--ease-out);
+}
+.pointers.is-tray::-webkit-scrollbar { display: none; }
+.pointers.is-tray:empty { display: none; }
+.pointers.is-tray .pointer { position: static; flex: none; max-width: 70vw; }
+/* out of the way while you drag the map; slides back when you let go */
+.app:has(.is-dragging) .pointers.is-tray { opacity: 0; translate: 0 8px; pointer-events: none; }
 
 /* Short landscape phones: one-row header (title + nav + About), no GDP chip, to keep map height */
 @media (max-height: 500px) and (orientation: landscape) {

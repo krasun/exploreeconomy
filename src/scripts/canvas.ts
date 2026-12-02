@@ -13,6 +13,7 @@ const DRAG_THRESHOLD = 4;
 interface View { x: number; y: number; k: number }
 interface Box { x: number; y: number; w: number; h: number }
 
+const TRAY_H = 56; // phones: room above the sheet for the row of off-screen connections
 const clamp = (v: number, lo: number, hi: number) => Math.min(hi, Math.max(lo, v));
 
 export function initCanvas(root: HTMLElement) {
@@ -400,10 +401,15 @@ export function initCanvas(root: HTMLElement) {
 
   /** The free part of the screen: below the header, left of (or above) the panel. */
   function freeArea() {
-    const { w, h } = visibleRect();
+    const { w, h: full } = visibleRect();
     const top = headerH();
+    // phones: keep a strip above the sheet for the tray of off-screen connections, so it never covers a card
+    const h = trayMode() ? full - TRAY_H : full;
     return { left: 0, top, right: w, bottom: h, cx: w / 2, cy: top + (h - top) / 2 };
   }
+
+  /** Phones (sheet peeking): off-screen connections sit in one scrollable row above the sheet, not on the edges. */
+  const trayMode = () => sheet.isSheet() && sheet.covered() > 0 && sheet.isCollapsed();
 
   /**
    * Camera after a click: the selected box goes to the centre of the free area. The zoom is chosen so
@@ -449,7 +455,9 @@ export function initCanvas(root: HTMLElement) {
   function updatePointers() {
     const anchor = selected?.startsWith('node:') || selected?.startsWith('edge:')
       ? root.querySelector<HTMLElement>('.node.is-selected, .flow-label.is-selected') : null;
-    if (!anchor) { pointerLayer.replaceChildren(); return; }
+    const tray = trayMode();
+    pointerLayer.classList.toggle('is-tray', tray);
+    if (!anchor || (sheet.isSheet() && !tray)) { pointerLayer.replaceChildren(); delete pointerLayer.dataset.key; return; }
     const f = freeArea();
     // keep clear of the zoom / currency controls in the bottom corners
     const area = { left: f.left + 16, right: f.right - 16, top: f.top + 12, bottom: f.bottom - 64 };
@@ -482,6 +490,27 @@ export function initCanvas(root: HTMLElement) {
       chip.setAttribute('aria-label', `Go to ${title}`);
       chips.push({ el: chip, side, x: ax + dx * t, y: ay + dy * t });
     });
+
+    if (tray) {
+      // nearest first; rebuild only when the set changes (keeps the row's scroll and avoids re-fading), else just turn the arrows
+      chips.sort((p, q) => Math.hypot(p.x - ax, p.y - ay) - Math.hypot(q.x - ax, q.y - ay));
+      pointerLayer.style.bottom = `${sheet.covered() + 8}px`;
+      const key = chips.map((c) => c.el.dataset.select).join('|');
+      if (pointerLayer.dataset.key === key) {
+        chips.forEach((c) => {
+          const svg = pointerLayer.querySelector<SVGElement>(`[data-select="${CSS.escape(c.el.dataset.select!)}"] svg`);
+          const fresh = c.el.querySelector('svg');
+          if (svg && fresh) svg.style.transform = fresh.style.transform;
+        });
+      } else {
+        pointerLayer.dataset.key = key;
+        pointerLayer.replaceChildren(...chips.map((c) => c.el));
+        pointerLayer.scrollLeft = 0;
+      }
+      return;
+    }
+    pointerLayer.style.bottom = '';
+    delete pointerLayer.dataset.key;
     // small screens: only the nearest few, so the chips don't bury the map
     if (f.right - f.left < 600 && chips.length > 4) {
       chips.sort((p, q) => Math.hypot(p.x - ax, p.y - ay) - Math.hypot(q.x - ax, q.y - ay));
