@@ -53,7 +53,11 @@ const payload = Object.fromEntries(nodes.map((n) => [n.id, impactPayload(n)]));
 <div class="app" data-canvas data-bounds={JSON.stringify(bounds)}>
   <header class="hud-top">
     <div class="title-block">
-      <h1>{canvas.title}</h1>
+      <nav class="crumbs" aria-label="Breadcrumb">
+        <a class="crumb" href="/">Explore Economy</a>
+        <span class="crumb-sep" aria-hidden="true">/</span>
+        <h1>{canvas.title}</h1>
+      </nav>
       {caption && <p class="caption"><T t={caption} /></p>}
     </div>
     {groups.length > 0 && (
@@ -62,10 +66,7 @@ const payload = Object.fromEntries(nodes.map((n) => [n.id, impactPayload(n)]));
         {groups.map((g) => <button type="button" data-jump={g.id}>{g.title}</button>)}
       </nav>
     )}
-    <div class="head-actions">
-      <a class="sources-btn" href="/" title="All economies"><Icon name="layout-grid" size={15} /><span>All economies</span></a>
-      <button class="sources-btn" type="button" data-open="about">About</button>
-    </div>
+    <button class="sources-btn" type="button" data-open="about">About</button>
   </header>
 
   <div class="cur-switch cur-float" role="group" aria-label="Currency">
