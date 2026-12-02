@@ -3,7 +3,7 @@ import { existsSync } from 'node:fs';
 import { join } from 'node:path';
 import type { RenderCanvas } from './load';
 
-export const SITE_NAME = 'Explore Economy';
+export const SITE_NAME = 'Explore Economies';
 
 /**
  * A country's images, by convention: public/og/<slug>.png (1200×630, social preview) and

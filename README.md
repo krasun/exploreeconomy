@@ -1,4 +1,4 @@
-# Explore Economy
+# Explore Economies
 
 **[ExploreEconomy.com](https://ExploreEconomy.com)** shows how money moves through a country's economy:
 between households, businesses, government, banks and the rest of the world, and down into the budget,
