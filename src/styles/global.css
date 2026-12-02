@@ -2,7 +2,7 @@
    a fine line grid, Geist + Geist Mono, with a cool blue accent. */
 
 :root {
-  color-scheme: light;
+  color-scheme: light; /* light only, whatever the OS setting */
   --bg: #fafafa;
   --grid: rgba(0, 0, 0, 0.022);
   --card: #ffffff;
@@ -30,61 +30,6 @@
 
   --sans: 'Geist Variable', ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
   --mono: 'Geist Mono Variable', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
-}
-
-@media (prefers-color-scheme: dark) {
-  :root:not([data-theme='light']) {
-    color-scheme: dark;
-    --bg: #0a0a0a;
-    --grid: rgba(255, 255, 255, 0.028);
-    --card: #151515;
-    --border: #262626;
-    --border-strong: #3d3d3d;
-    --ink: #ededed;
-    --ink-soft: #a1a1a1;
-    --ink-faint: #737373;
-    --chip: #0f0f0f;
-    --panel: #0f0f0f;
-    --hover: #1c1c1c;
-    --inverse-bg: #ededed;
-    --inverse-ink: #0a0a0a;
-    --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.4);
-    --shadow: 0 0 0 1px rgba(255, 255, 255, 0.02), 0 8px 24px -4px rgba(0, 0, 0, 0.6);
-    --card-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.04), 0 4px 16px -2px rgba(0, 0, 0, 0.5);
-    --card-shadow-hover: inset 0 1px 0 rgba(255, 255, 255, 0.06), 0 12px 32px -4px rgba(0, 0, 0, 0.7);
-    --tone-blue: #3e95ff;
-    --tone-violet: #a78bfa;
-    --tone-green: #4ade80;
-    --tone-amber: #f5a524;
-    --tone-red: #ff6369;
-    --tone-gray: #8f8f8f;
-  }
-}
-:root[data-theme='dark'] {
-  color-scheme: dark;
-  --bg: #0a0a0a;
-  --grid: rgba(255, 255, 255, 0.028);
-  --card: #151515;
-  --border: #262626;
-  --border-strong: #3d3d3d;
-  --ink: #ededed;
-  --ink-soft: #a1a1a1;
-  --ink-faint: #737373;
-  --chip: #0f0f0f;
-  --panel: #0f0f0f;
-  --hover: #1c1c1c;
-  --inverse-bg: #ededed;
-  --inverse-ink: #0a0a0a;
-  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.4);
-  --shadow: 0 0 0 1px rgba(255, 255, 255, 0.02), 0 8px 24px -4px rgba(0, 0, 0, 0.6);
-  --card-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.04), 0 4px 16px -2px rgba(0, 0, 0, 0.5);
-  --card-shadow-hover: inset 0 1px 0 rgba(255, 255, 255, 0.06), 0 12px 32px -4px rgba(0, 0, 0, 0.7);
-  --tone-blue: #3e95ff;
-  --tone-violet: #a78bfa;
-  --tone-green: #4ade80;
-  --tone-amber: #f5a524;
-  --tone-red: #ff6369;
-  --tone-gray: #8f8f8f;
 }
 
 * { box-sizing: border-box; }
