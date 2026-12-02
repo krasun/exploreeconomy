@@ -658,13 +658,19 @@ button, a, [role='button'], summary {
 /* panel entrance: only when it opens (class set by the script), never when content swaps */
 .panel.is-entering { animation: panel-in 200ms var(--ease-out); }
 @keyframes panel-in { from { opacity: 0; transform: translateX(12px); } }
+/* exit mirrors the entrance (scripts/panel.ts sets the class, then hides the panel when it ends) */
+.panel.is-leaving { animation: panel-out 150ms var(--ease-out) forwards; pointer-events: none; }
+@keyframes panel-out { to { opacity: 0; transform: translateX(12px); } }
+@keyframes sheet-out { to { transform: translateY(100%); } }
 @keyframes sheet-in { from { transform: translateY(100%); } } /* slides up from the bottom edge to its peek or full height */
 
 /* reduced motion: keep the fades, drop movement and size changes */
 @media (prefers-reduced-motion: reduce) {
   .edge-line { transition: opacity 200ms linear; }
   .panel.is-entering { animation: panel-fade 150ms linear; }
+  .panel.is-leaving { animation: panel-fade-out 150ms linear forwards; }
   @keyframes panel-fade { from { opacity: 0; } }
+  @keyframes panel-fade-out { to { opacity: 0; } }
   .controls button:active, .jump button:active, .cur-switch button:active, .sources-btn:active, .panel-close:active { transform: none; }
 }
 
@@ -709,6 +715,7 @@ button, a, [role='button'], summary {
 }
 @media (max-width: 900px) and (min-height: 501px) {
   .panel.is-entering { animation: sheet-in 300ms var(--ease-drawer); }
+  .panel.is-leaving { animation: sheet-out 240ms var(--ease-drawer) forwards; }
 }
 
 /* text version of the map, for screen readers and search engines */
@@ -775,5 +782,6 @@ button, a, [role='button'], summary {
   @media (prefers-reduced-motion: reduce) {
     .panel { transition: none; }
     .panel.is-entering { animation: panel-fade 150ms linear; }
+    .panel.is-leaving { animation: panel-fade-out 150ms linear forwards; }
   }
 }

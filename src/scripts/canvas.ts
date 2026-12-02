@@ -1,5 +1,6 @@
 /** Infinite-canvas behaviour: pan, zoom (wheel / pinch / buttons / keys), selection and the details panel. */
 import { initSheet } from './sheet';
+import { cancelHide, hidePanel, panelOpen } from './panel';
 
 const MIN_ZOOM = 0.15;
 const MAX_ZOOM = 3;
@@ -157,7 +158,7 @@ export function initCanvas(root: HTMLElement) {
     const r = viewport.getBoundingClientRect();
     let w = r.width, h = r.height;
     if (sheet.isSheet()) h -= sheet.covered(); // bottom sheet: its settled height, even while it slides
-    else if (!panel.hidden) w -= panel.getBoundingClientRect().width; // side panel
+    else if (panelOpen(panel)) w -= panel.getBoundingClientRect().width; // side panel
     return { w, h };
   }
 
@@ -299,7 +300,7 @@ export function initCanvas(root: HTMLElement) {
     world.classList.toggle('has-selection', !!ref && ref !== 'sources' && ref !== 'about');
 
     if (!ref) {
-      panel.hidden = true;
+      hidePanel(panel);
       if (updateHash) history.replaceState(null, '', location.pathname + location.search);
       return;
     }
@@ -335,9 +336,10 @@ export function initCanvas(root: HTMLElement) {
 
     panelBody.replaceChildren(tpl.content.cloneNode(true));
     const mode = opts.sheet ?? (ref === 'about' ? 'expand' : 'collapse');
-    if (mode === 'expand' || (mode === 'keep' && panel.hidden)) sheet.expand();
+    if (mode === 'expand' || (mode === 'keep' && !panelOpen(panel))) sheet.expand();
     else if (mode === 'collapse') sheet.collapse();
-    if (panel.hidden) {
+    const reopening = cancelHide(panel);
+    if (panel.hidden || reopening) {
       panel.hidden = false;
       // replay the entrance only when the panel opens, not when its content changes
       panel.classList.remove('is-entering');
