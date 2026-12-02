@@ -1,0 +1,53 @@
+---
+/**
+ * Plain-text version of a canvas: every sector, part and money flow as headings, lists and sentences.
+ * Read by screen readers and search engines; visually hidden because the map shows the same thing.
+ */
+import type { RenderCanvas } from '../lib/load';
+
+interface Props { data: RenderCanvas; view?: string }
+const { data, view = 'map' } = Astro.props;
+const { canvas, dataset: ds, nodes, groups, edges, sources } = data;
+const MARK = /([^]*)([^]*)/g;
+/** Both currencies, as plain text: "₪1.2 trillion ($330 billion)". */
+const txt = (s?: string) => (s ?? '').replace(MARK, '$1 ($2)');
+const title: Record<string, string> = Object.fromEntries([...nodes, ...groups].map((n) => [n.id, n.title]));
+const sectors = nodes.filter((n) => !n.group);
+const flowsOf = (id: string) => edges.filter((e) => e.from === id || e.to === id);
+const flowLine = (e: (typeof edges)[number]) =>
+  `${title[e.from]} ${e.both ? 'and' : 'to'} ${title[e.to]}${e.lines.length ? `: ${txt(e.lines.join(' '))}` : ''}`;
+---
+<article class="text-version" aria-labelledby="tv-title">
+  <h2 id="tv-title">{canvas.title}'s economy in {ds.year}: sectors and money flows ({view})</h2>
+  <p>{canvas.description}</p>
+  {(canvas.about?.intro ?? []).map((t) => <p>{txt(t)}</p>)}
+
+  <h3>Sectors</h3>
+  {sectors.map((n) => (
+    <section>
+      <h4>{n.title}</h4>
+      {n.valueText && <p>{txt(n.valueText)}</p>}
+      {n.peopleText && <p>{txt(n.peopleText)}</p>}
+      <p>{txt(n.summaryText)}</p>
+      {n.bodyText.map((t) => <p>{txt(t)}</p>)}
+      {flowsOf(n.id).length > 0 && <ul>{flowsOf(n.id).map((e) => <li>{flowLine(e)}</li>)}</ul>}
+    </section>
+  ))}
+
+  {groups.map((g) => (
+    <section>
+      <h3>{g.title}</h3>
+      <ul>
+        {nodes.filter((n) => n.group === g.id).map((n) => (
+          <li>{n.title}{n.valueText && `: ${txt(n.valueText)}`}. {txt(n.summaryText)}</li>
+        ))}
+      </ul>
+    </section>
+  ))}
+
+  <h3>Sources</h3>
+  <ul>
+    {(canvas.about?.sources ?? []).map((s) => <li><a href={s.url}>{s.name}</a>{s.what && `: ${s.what}`}</li>)}
+  </ul>
+  <p>{sources.length} figures, each from official open data for {ds.year}. Dollar amounts use ₪{ds.usdIlsRate.toFixed(3)} per $1.</p>
+</article>

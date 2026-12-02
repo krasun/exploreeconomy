@@ -749,3 +749,9 @@ button, a, [role='button'], summary {
 @media (max-width: 900px) and (min-height: 501px) {
   .panel.is-entering { animation-name: sheet-in; }
 }
+
+/* text version of the map, for screen readers and search engines */
+.text-version {
+  position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
+  overflow: hidden; clip: rect(0 0 0 0); clip-path: inset(50%); white-space: nowrap; border: 0;
+}

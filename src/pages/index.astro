@@ -1,12 +1,16 @@
 ---
 import Base from '../layouts/Base.astro';
 import Canvas from '../components/Canvas.astro';
+import TextVersion from '../components/TextVersion.astro';
 import { canvases, getCanvas } from '../lib/load';
+import { canvasMeta } from '../lib/seo';
 
 /** Each country also has its own page at /<slug>; the home page shows the default one. */
 const DEFAULT_CANVAS = 'israel';
 const data = getCanvas(DEFAULT_CANVAS) ?? canvases[0];
+const meta = canvasMeta(data, Astro.site);
 ---
-<Base title={data.canvas.title} description={data.canvas.description}>
+<Base title={meta.title} description={meta.description} canonical={meta.path} jsonLd={meta.jsonLd}>
   <Canvas data={data} />
+  <TextVersion data={data} view="interactive map" />
 </Base>

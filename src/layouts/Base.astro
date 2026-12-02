@@ -2,8 +2,26 @@
 import '@fontsource-variable/geist';
 import '@fontsource-variable/geist-mono';
 import '../styles/global.css';
-interface Props { title: string; description?: string }
-const { title, description = '' } = Astro.props;
+
+import { SITE_NAME } from '../lib/seo';
+
+interface Props {
+  title: string;
+  description?: string;
+  /** Canonical path, e.g. "/israel"; defaults to this page's path. */
+  canonical?: string;
+  /** Social preview image, a path under public/. */
+  image?: string;
+  /** Extra JSON-LD object(s) describing the page. */
+  jsonLd?: object | object[];
+}
+const { title, description = '', canonical, image = '/og/israel.png', jsonLd } = Astro.props;
+const url = new URL(canonical ?? Astro.url.pathname, Astro.site).href;
+const imageUrl = new URL(image, Astro.site).href;
+const ld = [
+  { '@context': 'https://schema.org', '@type': 'WebSite', name: SITE_NAME, url: new URL('/', Astro.site).href },
+  ...(jsonLd ? [jsonLd].flat() : []),
+];
 ---
 <!doctype html>
 <html lang="en">
@@ -14,9 +32,26 @@ const { title, description = '' } = Astro.props;
     <!-- status bar / browser chrome match the header in each scheme -->
     <meta name="theme-color" media="(prefers-color-scheme: light)" content="#fafafa" />
     <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0a0a0a" />
-    <meta name="description" content={description} />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <title>{title}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={url} />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="sitemap" href="/sitemap.xml" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content={SITE_NAME} />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={url} />
+    <meta property="og:image" content={imageUrl} />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={title} />
+    <meta name="twitter:description" content={description} />
+    <meta name="twitter:image" content={imageUrl} />
+    <script is:inline type="application/ld+json" set:html={JSON.stringify(ld).replace(/</g, '\\u003c')} />
+
     <script is:inline>
       // pick the currency before first paint: ?currency=usd|ils, else the saved choice
       (function () {

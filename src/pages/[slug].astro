@@ -1,13 +1,17 @@
 ---
 import Base from '../layouts/Base.astro';
 import Canvas from '../components/Canvas.astro';
+import TextVersion from '../components/TextVersion.astro';
 import { canvases, type RenderCanvas } from '../lib/load';
+import { canvasMeta } from '../lib/seo';
 
 export function getStaticPaths() {
   return canvases.map((data) => ({ params: { slug: data.canvas.slug }, props: { data } }));
 }
 const { data } = Astro.props as { data: RenderCanvas };
+const meta = canvasMeta(data, Astro.site);
 ---
-<Base title={data.canvas.title} description={data.canvas.description}>
+<Base title={meta.title} description={meta.description} canonical={meta.path} jsonLd={meta.jsonLd}>
   <Canvas data={data} />
+  <TextVersion data={data} view="interactive map" />
 </Base>
