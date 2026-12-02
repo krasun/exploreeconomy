@@ -380,6 +380,6 @@ function resolveLens(l: Lens, file: string, ds: Dataset, nodes: RenderNode[], ed
 
 export const canvases: RenderCanvas[] = Object.entries(canvasFiles)
   .map(([p, m]) => resolve(parseOrThrow(canvasSchema, m.default, p), p))
-  .sort((a, b) => a.canvas.slug.localeCompare(b.canvas.slug));
+  .sort((a, b) => a.canvas.title.localeCompare(b.canvas.title, 'en'));
 
 export const getCanvas = (slug: string) => canvases.find((c) => c.canvas.slug === slug);

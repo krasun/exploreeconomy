@@ -5,9 +5,10 @@ between households, businesses, government, banks and the rest of the world, and
 industries, trade, household spending and mortgages. Every number is from official open data for one year,
 and every figure links to its source.
 
-The first country is **Israel, 2025**:
+Countries, each an interactive map of sectors and money flows:
 
-- [ExploreEconomy.com/israel](https://ExploreEconomy.com/israel): the interactive map of sectors and money flows
+- **Israel, 2025**: [ExploreEconomy.com/israel](https://ExploreEconomy.com/israel)
+- **Singapore, 2025**: [ExploreEconomy.com/singapore](https://ExploreEconomy.com/singapore)
 
 ### Canvas view
 

@@ -1,0 +1,4270 @@
+{
+  "slug": "singapore",
+  "title": "Singapore",
+  "description": "Sectors of Singapore's economy and the money flowing between them, from official 2025 data.",
+  "dataset": "singapore-2025",
+  "caption": "2025 · GDP {gdp_nominal}",
+  "nodes": [
+    {
+      "id": "government",
+      "title": "Government",
+      "icon": "landmark",
+      "x": 700,
+      "y": 0,
+      "w": 470,
+      "h": 210,
+      "summary": "Ministries and statutory boards. Collects taxes and returns on the reserves, pays for services, and saves a surplus",
+      "body": [
+        "In FY2025 (April 2025 to March 2026) the government took in {general_government_total_revenue} and spent {general_government_total_expenditure}, leaving an overall surplus of {overall_fiscal_position}, about {overall_fiscal_position%gdp_nominal} of GDP.",
+        "Taxes are low for a rich country, {tax_burden_pct_gdp} of GDP, with no capital gains tax and no social-security tax. Corporate tax is the largest tax ({corporate_tax}), ahead of GST ({vat}) and personal income tax ({income_tax_on_wages}).",
+        "The next-largest source of money is not a tax: the Net Investment Returns Contribution, {nirc}, up to half of the expected long-term real returns on the reserves managed by GIC, MAS and Temasek. The size of the reserves is not published.",
+        "Gross government debt is {gross_public_debt} ({gross_public_debt_pct_gdp} of GDP), but it does not pay for spending. It is issued to give CPF savings a safe home ({government_debt_cpf_ssgs} in special securities), to supply the bond market and for MAS. By law the money raised is invested, not spent, and the government has no net debt. Only {government_debt_singa} of infrastructure bonds pays for projects."
+      ],
+      "stats": [
+        {
+          "label": "Spending, FY2025",
+          "value": "{general_government_total_expenditure}"
+        },
+        {
+          "label": "Revenue, FY2025",
+          "value": "{general_government_total_revenue}"
+        },
+        {
+          "label": "Tax burden",
+          "value": "{tax_burden_pct_gdp} of GDP"
+        },
+        {
+          "label": "Overall surplus",
+          "value": "{overall_fiscal_position}"
+        },
+        {
+          "label": "Returns on reserves (NIRC)",
+          "value": "{nirc}"
+        },
+        {
+          "label": "Gross debt (invested, not spent)",
+          "value": "{gross_public_debt_pct_gdp} of GDP"
+        }
+      ],
+      "effects": [
+        {
+          "label": "Leaks abroad as imports",
+          "value": "{io_import_content_government_consumption}"
+        },
+        {
+          "label": "Stays as Singapore value added",
+          "value": "{io_domestic_va_share_government_consumption}"
+        },
+        {
+          "label": "Ends up as wages",
+          "value": "{io_compensation_share_government_consumption}"
+        },
+        {
+          "label": "Jobs supported",
+          "value": "{io_jobs_per_million_government_consumption}",
+          "note": "estimate, 2023 prices"
+        },
+        {
+          "label": "Budget 2026 effect on real GDP",
+          "value": "{budget2026_real_gdp_impact_mas}",
+          "note": "MAS model simulation"
+        },
+        {
+          "label": "Fiscal impulse, FY2026",
+          "value": "{fiscal_impulse_fy2026_mof}",
+          "note": "MOF projection, % of GDP"
+        }
+      ],
+      "effectsNote": "Per dollar of government consumption. Ratios from SingStat's 2023 input-output table (latest), including supply chains; jobs are our estimate, head counts at 2023 prices. No official fiscal multiplier is published for Singapore.",
+      "people": "{general_government_employees} public service employees"
+    },
+    {
+      "id": "households",
+      "title": "Households",
+      "icon": "users",
+      "x": 0,
+      "y": 420,
+      "w": 470,
+      "h": 220,
+      "summary": "They earn, spend, save into CPF, borrow for homes and pay taxes",
+      "body": [
+        "{population_mean} people live in Singapore: {population_resident} residents ({population_citizens} citizens and {population_pr} permanent residents) and {population_nonresident} non-residents, most of them foreign workers and their families. Household surveys, such as home ownership, cover residents only.",
+        "Households spent {private_consumption} on goods and services, only {private_consumption%gdp_nominal} of GDP: much of what Singapore produces is trade and the profits of foreign-owned firms.",
+        "They save a lot: {personal_saving_rate} of disposable income, counting compulsory CPF contributions. CPF balances stand at {cpf_balances}. Household debt is {household_debt}, of which {household_housing_debt} is for homes, against a net worth of {household_net_worth}."
+      ],
+      "stats": [
+        {
+          "label": "Population",
+          "value": "{population_mean}"
+        },
+        {
+          "label": "Residents",
+          "value": "{population_resident}"
+        },
+        {
+          "label": "Employed",
+          "value": "{employed_persons}"
+        },
+        {
+          "label": "Consumption",
+          "value": "{private_consumption}"
+        },
+        {
+          "label": "GDP per person",
+          "value": "{gdp_per_capita}"
+        },
+        {
+          "label": "Personal saving rate",
+          "value": "{personal_saving_rate}"
+        },
+        {
+          "label": "Household debt",
+          "value": "{household_debt}"
+        },
+        {
+          "label": "CPF balances",
+          "value": "{cpf_balances}"
+        }
+      ],
+      "effects": [
+        {
+          "label": "Leaks abroad as imports",
+          "value": "{io_import_content_private_consumption}"
+        },
+        {
+          "label": "Stays as Singapore value added",
+          "value": "{io_domestic_va_share_private_consumption}"
+        },
+        {
+          "label": "Ends up as wages",
+          "value": "{io_compensation_share_private_consumption}"
+        },
+        {
+          "label": "Jobs supported",
+          "value": "{io_jobs_per_million_private_consumption}",
+          "note": "estimate, 2023 prices"
+        },
+        {
+          "label": "their spending → imports",
+          "value": "{private_consumption*io_import_content_private_consumption}"
+        }
+      ],
+      "effectsNote": "Per dollar households spend. Ratios from SingStat's 2023 input-output table (latest), including supply chains; jobs are our estimate, head counts at 2023 prices.",
+      "people": "{employed_persons} employed of {population_mean} people"
+    },
+    {
+      "id": "businesses",
+      "title": "Businesses",
+      "icon": "factory",
+      "x": 1400,
+      "y": 420,
+      "w": 470,
+      "h": 220,
+      "summary": "From hawker stalls to chip fabs, refineries and commodity traders. Foreign-owned firms make about half of business value added",
+      "body": [
+        "Businesses paid {compensation_of_employees_business_sector} in wages, including employers' CPF contributions. Their gross operating surplus, what is left after wages and taxes on production, was {gross_operating_surplus_and_mixed_income}; wages are only {compensation_share_of_gva_pct} of value added, because chip plants, refineries and trading and holding companies earn a lot with few workers.",
+        "Foreign-owned firms produce {foreign_affiliates_va_share} of business value added (2024), and much of their profit goes to owners abroad: {primary_income_payments} of income was paid out of Singapore in 2025.",
+        "They rely on {foreign_workforce_total} foreign workers: {foreign_workforce_ep} professionals on Employment Passes, {foreign_workforce_spass} mid-skilled workers on S Passes and {foreign_workforce_work_permit} on Work Permits, of whom {foreign_workforce_mdw} are domestic workers employed by households. Employers paid {foreign_worker_levy} in foreign worker levies in FY2025."
+      ],
+      "stats": [
+        {
+          "label": "Wages paid",
+          "value": "{compensation_of_employees_business_sector}"
+        },
+        {
+          "label": "Operating surplus",
+          "value": "{gross_operating_surplus_and_mixed_income}"
+        },
+        {
+          "label": "Exports",
+          "value": "{exports_goods_services}"
+        },
+        {
+          "label": "Bank credit",
+          "value": "{business_bank_credit}"
+        },
+        {
+          "label": "Foreign-owned share of value added",
+          "value": "{foreign_affiliates_va_share}"
+        },
+        {
+          "label": "Foreign workforce",
+          "value": "{foreign_workforce_total}"
+        }
+      ],
+      "effects": [
+        {
+          "label": "Leaks abroad as imports",
+          "value": "{io_import_content_investment}"
+        },
+        {
+          "label": "Stays as Singapore value added",
+          "value": "{io_domestic_va_share_investment}"
+        },
+        {
+          "label": "Ends up as wages",
+          "value": "{io_compensation_share_investment}"
+        },
+        {
+          "label": "Jobs supported",
+          "value": "{io_jobs_per_million_investment}",
+          "note": "estimate, 2023 prices"
+        }
+      ],
+      "effectsNote": "Per dollar of investment. Ratios from SingStat's 2023 input-output table (latest), including supply chains; jobs are our estimate, head counts at 2023 prices.",
+      "people": "{employment_total_year_end} jobs, {foreign_workforce_total} held by foreign workers"
+    },
+    {
+      "id": "banks",
+      "title": "Banks, CPF and reserves",
+      "icon": "vault",
+      "x": 700,
+      "y": 860,
+      "w": 470,
+      "h": 210,
+      "summary": "Banks lend, the CPF Board holds members' compulsory savings, and GIC, MAS and Temasek invest the nation's reserves",
+      "body": [
+        "Singapore has no policy interest rate. MAS steers the Singapore dollar against a basket of currencies (the S$NEER band) and lets interest rates follow world rates. The 3-month SORA, the money-market benchmark, was {policy_rate_year_end} at the end of 2025, against an average of {sora_3m_avg_2025} over the year.",
+        "Banks had lent {bank_credit_total_residents} to residents by the end of the year: {business_bank_credit} to businesses and {bank_consumer_loans} to consumers, most of it {bank_housing_loans} of housing loans. Real estate and construction firms owe {housing_credit_construction_real_estate}.",
+        "CPF is compulsory saving, not a tax. Workers and employers paid {cpf_contributions} into members' own accounts in 2025. The CPF Board invests it in special government securities and credited {cpf_interest_credited} of interest; members withdrew {cpf_withdrawals}, {cpf_withdrawals_housing_2025} of it for housing. Balances stand at {cpf_balances}.",
+        "The reserves are invested mostly abroad. Their size is not published; part of their returns comes back to the budget as the NIRC ({nirc})."
+      ],
+      "stats": [
+        {
+          "label": "3-month SORA, end-2025",
+          "value": "{policy_rate_year_end}"
+        },
+        {
+          "label": "Bank loans to residents",
+          "value": "{bank_credit_total_residents}"
+        },
+        {
+          "label": "New housing loans",
+          "value": "{new_mortgages}"
+        },
+        {
+          "label": "CPF contributions",
+          "value": "{cpf_contributions}"
+        },
+        {
+          "label": "CPF balances",
+          "value": "{cpf_balances}"
+        },
+        {
+          "label": "Personal saving",
+          "value": "{personal_saving}"
+        }
+      ]
+    },
+    {
+      "id": "rest-of-world",
+      "title": "Rest of the world",
+      "icon": "globe",
+      "tone": "violet",
+      "x": 1400,
+      "y": 860,
+      "w": 470,
+      "h": 210,
+      "summary": "Buys {exports_goods_services} of goods and services from Singapore, {exports_goods_services%gdp_nominal} of GDP, and sells it {imports_goods_services}",
+      "body": [
+        "Singapore is a trading hub: {exports_reexports%exports_goods_customs_total} of its merchandise exports are re-exports, goods that pass through for a thin margin. Of every dollar of exports, about {io_import_content_exports} is imported content.",
+        "The largest flow to the world is income, not goods: {primary_income_payments} was paid abroad in 2025, mostly profits of foreign-owned firms, against {primary_income_receipts} received. The income account balance was {net_income_account_gdp} of GDP, so gross national income ({gni_nominal}) is well below GDP.",
+        "The current-account surplus was {current_account_balance}. Direct investment into Singapore was {fdi_into_country}, and Singapore firms invested {fdi_abroad} abroad. The largest goods markets are Hong Kong ({exports_goods_share_hong_kong}), China ({exports_goods_share_china}), Malaysia ({exports_goods_share_malaysia}) and the US ({exports_goods_share_us}); Taiwan ({imports_goods_share_taiwan}) and China ({imports_goods_share_china}) sell the most to Singapore.",
+        "Transfers abroad, including foreign workers' remittances home, were {secondary_income_payments}."
+      ],
+      "stats": [
+        {
+          "label": "Exports",
+          "value": "{exports_goods_services}"
+        },
+        {
+          "label": "Imports",
+          "value": "{imports_goods_services}"
+        },
+        {
+          "label": "Income paid abroad",
+          "value": "{primary_income_payments}"
+        },
+        {
+          "label": "Current account",
+          "value": "{current_account_balance}"
+        },
+        {
+          "label": "FDI into Singapore",
+          "value": "{fdi_into_country_usd}"
+        },
+        {
+          "label": "Re-exports",
+          "value": "{exports_reexports}"
+        }
+      ],
+      "effects": [
+        {
+          "label": "Leaks abroad as imports",
+          "value": "{io_import_content_exports}"
+        },
+        {
+          "label": "Stays as Singapore value added",
+          "value": "{io_domestic_va_share_exports}"
+        },
+        {
+          "label": "Ends up as wages",
+          "value": "{io_compensation_share_exports}"
+        },
+        {
+          "label": "Jobs supported",
+          "value": "{io_jobs_per_million_exports}",
+          "note": "estimate, 2023 prices"
+        },
+        {
+          "label": "exports → imports used to make them",
+          "value": "{exports_goods_services*io_import_content_exports}"
+        }
+      ],
+      "effectsNote": "Per dollar of exports. Ratios from SingStat's 2023 input-output table (latest), including supply chains; jobs are our estimate, head counts at 2023 prices."
+    },
+    {
+      "id": "b-economic",
+      "variant": "item",
+      "group": "budget",
+      "tone": "blue",
+      "icon": "train-front",
+      "title": "Transport and economy",
+      "x": 299,
+      "y": -628,
+      "value": "{budget_infrastructure}",
+      "summary": "MRT lines and roads, trade and industry agencies, workforce training",
+      "share": "budget_infrastructure/budget_total",
+      "body": [
+        "Transport alone cost {budget_ministry_mot}, of which {budget_transport_infrastructure} was development spending on rail and roads. The rest goes to the Ministry of Trade and Industry and its agencies, the Ministry of Manpower's workforce programmes, and IMDA and the Cyber Security Agency.",
+        "Grants of {split_infrastructure_transfers_business} go mostly to statutory boards such as the Land Transport Authority and the Economic Development Board, which then hire contractors or pay incentives."
+      ],
+      "flowsOf": "budget_infrastructure",
+      "effects": [
+        {
+          "label": "wages spent by households → imports",
+          "value": "{split_infrastructure_wages*io_import_content_private_consumption}",
+          "note": "if all spent"
+        }
+      ],
+      "effectsNote": "Split by type of spending: FY2025 revised estimates (MOF object classes).",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "b-defense",
+      "variant": "item",
+      "group": "budget",
+      "tone": "blue",
+      "icon": "shield",
+      "title": "Defence",
+      "x": 623,
+      "y": -628,
+      "value": "{budget_defense}",
+      "summary": "The SAF and National Service, operations and equipment",
+      "share": "budget_defense/budget_total",
+      "body": [
+        "MINDEF reports one 'military expenditure' sum of {split_defense_other}, covering SAF pay, operations and procurement, so defence wages and imports cannot be separated."
+      ],
+      "flowsOf": "budget_defense",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "b-health",
+      "variant": "item",
+      "group": "budget",
+      "tone": "blue",
+      "icon": "heart-pulse",
+      "title": "Health",
+      "x": 947,
+      "y": -628,
+      "value": "{budget_health}",
+      "summary": "Public hospitals and polyclinics, subsidies, help with premiums",
+      "share": "budget_health/budget_total",
+      "body": [
+        "Most of it, {split_health_transfers_business}, is paid as grants to the public healthcare clusters and other providers, which employ the doctors and nurses."
+      ],
+      "flowsOf": "budget_health",
+      "effects": [
+        {
+          "label": "wages spent by households → imports",
+          "value": "{split_health_wages*io_import_content_private_consumption}",
+          "note": "if all spent"
+        }
+      ],
+      "effectsNote": "Split by type of spending: FY2025 revised estimates (MOF object classes).",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "b-other",
+      "variant": "item",
+      "group": "budget",
+      "tone": "blue",
+      "icon": "house",
+      "title": "Housing, environment, culture",
+      "x": 1271,
+      "y": -628,
+      "value": "{budget_other}",
+      "summary": "HDB housing grants, environment and water, community and youth",
+      "share": "budget_other/budget_total",
+      "body": [
+        "National Development, mostly housing grants through HDB, cost {budget_ministry_mnd}; Sustainability and the Environment {budget_ministry_mse}; Culture, Community and Youth {budget_ministry_mccy}."
+      ],
+      "flowsOf": "budget_other",
+      "effects": [
+        {
+          "label": "wages spent by households → imports",
+          "value": "{split_other_wages*io_import_content_private_consumption}",
+          "note": "if all spent"
+        }
+      ],
+      "effectsNote": "Split by type of spending: FY2025 revised estimates (MOF object classes).",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "b-education",
+      "variant": "item",
+      "group": "budget",
+      "tone": "blue",
+      "icon": "graduation-cap",
+      "title": "Education",
+      "x": 299,
+      "y": -408,
+      "value": "{budget_education}",
+      "summary": "Schools, universities, polytechnics and ITE",
+      "share": "budget_education/budget_total",
+      "body": [
+        "Teachers' pay is in the ministry's wage bill; grants of {split_education_transfers_business} go to the autonomous universities, polytechnics and ITE."
+      ],
+      "flowsOf": "budget_education",
+      "effects": [
+        {
+          "label": "wages spent by households → imports",
+          "value": "{split_education_wages*io_import_content_private_consumption}",
+          "note": "if all spent"
+        }
+      ],
+      "effectsNote": "Split by type of spending: FY2025 revised estimates (MOF object classes).",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "b-admin",
+      "variant": "item",
+      "group": "budget",
+      "tone": "blue",
+      "icon": "scale",
+      "title": "Security and administration",
+      "x": 623,
+      "y": -408,
+      "value": "{budget_public_order}",
+      "summary": "Police, civil defence, prisons, foreign affairs, finance, law",
+      "share": "budget_public_order/budget_total",
+      "body": [
+        "Home Affairs, which runs the police, civil defence and prisons, cost {budget_ministry_mha}; Foreign Affairs {budget_ministry_mfa}; and central administration (Finance, the Prime Minister's Office, Law, the organs of state and Smart Nation) {budget_sector_government_administration}."
+      ],
+      "flowsOf": "budget_public_order",
+      "effects": [
+        {
+          "label": "wages spent by households → imports",
+          "value": "{split_public_order_wages*io_import_content_private_consumption}",
+          "note": "if all spent"
+        }
+      ],
+      "effectsNote": "Split by type of spending: FY2025 revised estimates (MOF object classes).",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "b-welfare",
+      "variant": "item",
+      "group": "budget",
+      "tone": "blue",
+      "icon": "hand-heart",
+      "title": "Social support",
+      "x": 947,
+      "y": -408,
+      "value": "{budget_welfare}",
+      "summary": "Workfare, Silver Support, ComCare and family schemes",
+      "share": "budget_welfare/budget_total",
+      "body": [
+        "Social and Family Development plus the Ministry of Manpower's payouts to low-wage and older workers. Special transfers such as the SG60 vouchers ({sg60_vouchers}) and GST Vouchers ({gst_voucher_fund_spending}) are paid outside this total.",
+        "Much of Singapore's social safety net runs through CPF accounts, which members fund themselves, rather than through the budget."
+      ],
+      "flowsOf": "budget_welfare",
+      "effects": [
+        {
+          "label": "wages spent by households → imports",
+          "value": "{split_welfare_wages*io_import_content_private_consumption}",
+          "note": "if all spent"
+        }
+      ],
+      "effectsNote": "Split by type of spending: FY2025 revised estimates (MOF object classes).",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "b-interest",
+      "variant": "item",
+      "group": "budget",
+      "tone": "blue",
+      "icon": "percent",
+      "title": "Interest",
+      "x": 1271,
+      "y": -408,
+      "value": "{budget_interest}",
+      "summary": "Only on SINGA infrastructure bonds; other interest is paid outside the budget",
+      "share": "budget_interest/budget_total",
+      "body": [
+        "Interest on the rest of the debt ({government_interest_payments_domestic}) is paid by the Government Securities Fund from the returns on investing the money borrowed, not from the budget."
+      ],
+      "flowsOf": "budget_interest",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "i-hightech",
+      "variant": "item",
+      "group": "industries",
+      "tone": "amber",
+      "icon": "cpu",
+      "title": "Digital economy",
+      "x": 2082,
+      "y": 31,
+      "value": "{va_hightech}",
+      "share": "va_hightech/va_total",
+      "summary": "Cuts across industries; {va_hightech_share_pct} of GDP by IMDA's count",
+      "body": [
+        "Singapore has no official high-tech sector. The closest measure is IMDA's digital economy: the information and communications industry ({va_ict_sector}) plus the value added by digital work in every other industry ({va_digitalisation_other_sectors}). It is broader than a sector and overlaps the other cards, so it is not added to the total.",
+        "{employees_hightech} tech professionals work across all industries, at a median of {wage_hightech} a month against {wage_total} for all full-time residents."
+      ],
+      "effects": [
+        {
+          "label": "Closest proxy: ICT import content",
+          "value": "{io_import_content_industry_ict}"
+        },
+        {
+          "label": "Closest proxy: ICT value added",
+          "value": "{io_domestic_va_share_industry_ict}"
+        },
+        {
+          "label": "Years of pay for an HDB resale flat",
+          "value": "{mortgage_years_pay_hightech}",
+          "note": "median resident"
+        }
+      ],
+      "effectsNote": "The digital economy is not separate in the input-output table; the information and communications industry is shown. Per dollar of final demand for this industry's output. Ratios from SingStat's 2023 input-output table (latest), including supply chains; jobs are our estimate at 2023 prices. Flat: average 2025 HDB resale price ÷ a year of one full-time resident's median pay here.",
+      "people": "{employees_hightech} tech professionals · {wage_hightech}",
+      "stats": [
+        {
+          "label": "Tech professionals",
+          "value": "{employees_hightech}"
+        },
+        {
+          "label": "Median wage, tech jobs",
+          "value": "{wage_hightech}"
+        },
+        {
+          "label": "Wage bill (indicative)",
+          "value": "{wagebill_hightech}"
+        },
+        {
+          "label": "I&C industry",
+          "value": "{va_ict_sector}"
+        }
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "i-wholesale",
+      "variant": "item",
+      "group": "industries",
+      "tone": "green",
+      "icon": "store",
+      "title": "Wholesale and retail",
+      "x": 2406,
+      "y": 31,
+      "value": "{va_wholesale_retail}",
+      "summary": "Wholesale is a fifth of value added: commodity traders book global deals here with few workers",
+      "share": "va_wholesale_retail/va_total",
+      "body": [
+        "Wholesale trade alone added {va_wholesale}, against {va_retail} for retail. Much of it is merchanting: oil, metal and farm-commodity traders and electronics distributors that buy and sell goods abroad and book the margin in Singapore.",
+        "It pays the largest share of company income tax, {tax_wholesale_retail_ya2025}."
+      ],
+      "effects": [
+        {
+          "label": "Import content",
+          "value": "{io_import_content_industry_wholesale}"
+        },
+        {
+          "label": "Singapore value added",
+          "value": "{io_domestic_va_share_industry_wholesale}"
+        },
+        {
+          "label": "Wages",
+          "value": "{io_compensation_share_industry_wholesale}"
+        },
+        {
+          "label": "Jobs supported",
+          "value": "{io_jobs_per_million_industry_wholesale}",
+          "note": "estimate, 2023 prices"
+        },
+        {
+          "label": "Output multiplier",
+          "value": "{io_output_multiplier_industry_wholesale}"
+        },
+        {
+          "label": "Years of pay for an HDB resale flat",
+          "value": "{mortgage_years_pay_wholesale_retail}",
+          "note": "median resident"
+        }
+      ],
+      "effectsNote": "Per dollar of final demand for this industry's output. Ratios from SingStat's 2023 input-output table (latest), including supply chains; jobs are our estimate at 2023 prices. Flat: average 2025 HDB resale price ÷ a year of one full-time resident's median pay here.",
+      "people": "{emp_wholesale_retail} employed · {wage_wholesale_retail}",
+      "stats": [
+        {
+          "label": "Employed (incl. foreign workers)",
+          "value": "{emp_wholesale_retail}"
+        },
+        {
+          "label": "Median resident wage",
+          "value": "{wage_wholesale_retail}"
+        },
+        {
+          "label": "Pay per worker, all workers",
+          "value": "{comp_per_worker_wholesale_retail}"
+        },
+        {
+          "label": "Wage bill (incl. employer CPF)",
+          "value": "{wagebill_wholesale_retail}"
+        },
+        {
+          "label": "Bank credit",
+          "value": "{credit_wholesale_retail}"
+        },
+        {
+          "label": "Share of company income tax",
+          "value": "{tax_wholesale_retail_ya2025}"
+        }
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "i-manufacturing",
+      "variant": "item",
+      "group": "industries",
+      "tone": "green",
+      "icon": "factory",
+      "title": "Manufacturing",
+      "x": 2730,
+      "y": 31,
+      "value": "{va_manufacturing}",
+      "summary": "Chips, precision engineering, pharma, petrochemicals; capital-heavy and mostly foreign-owned",
+      "share": "va_manufacturing/va_total",
+      "body": [
+        "Electronics, mostly semiconductors, added {va_mfg_electronics}; precision engineering {va_mfg_precision_engineering}, biomedical {va_mfg_biomedical}, chemicals {va_mfg_chemicals} and transport engineering (ships, rigs, aircraft parts) {va_mfg_transport_engineering}. Semiconductors alone are about {semiconductors_gdp_share} of GDP.",
+        "Only {io_domestic_va_share_industry_manufacturing} of each dollar of manufactured output stays in Singapore as value added; the rest is imported parts and materials."
+      ],
+      "effects": [
+        {
+          "label": "Import content",
+          "value": "{io_import_content_industry_manufacturing}"
+        },
+        {
+          "label": "Singapore value added",
+          "value": "{io_domestic_va_share_industry_manufacturing}"
+        },
+        {
+          "label": "Wages",
+          "value": "{io_compensation_share_industry_manufacturing}"
+        },
+        {
+          "label": "Jobs supported",
+          "value": "{io_jobs_per_million_industry_manufacturing}",
+          "note": "estimate, 2023 prices"
+        },
+        {
+          "label": "Output multiplier",
+          "value": "{io_output_multiplier_industry_manufacturing}"
+        },
+        {
+          "label": "Years of pay for an HDB resale flat",
+          "value": "{mortgage_years_pay_manufacturing}",
+          "note": "median resident"
+        }
+      ],
+      "effectsNote": "Per dollar of final demand for this industry's output. Ratios from SingStat's 2023 input-output table (latest), including supply chains; jobs are our estimate at 2023 prices. Flat: average 2025 HDB resale price ÷ a year of one full-time resident's median pay here.",
+      "people": "{emp_manufacturing} employed · {wage_manufacturing}",
+      "stats": [
+        {
+          "label": "Employed (incl. foreign workers)",
+          "value": "{emp_manufacturing}"
+        },
+        {
+          "label": "Median resident wage",
+          "value": "{wage_manufacturing}"
+        },
+        {
+          "label": "Pay per worker, all workers",
+          "value": "{comp_per_worker_manufacturing}"
+        },
+        {
+          "label": "Wage bill (incl. employer CPF)",
+          "value": "{wagebill_manufacturing}"
+        },
+        {
+          "label": "Bank credit",
+          "value": "{credit_manufacturing}"
+        },
+        {
+          "label": "Share of company income tax",
+          "value": "{tax_manufacturing_ya2025}"
+        },
+        {
+          "label": "Foreign workers (estimate)",
+          "value": "{emp_nonresident_manufacturing}"
+        }
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "i-finance",
+      "variant": "item",
+      "group": "industries",
+      "tone": "green",
+      "icon": "landmark",
+      "title": "Finance and insurance",
+      "x": 2082,
+      "y": 251,
+      "value": "{va_finance}",
+      "summary": "Banks, wealth managers, insurers, fund managers and holding companies",
+      "share": "va_finance/va_total",
+      "body": [
+        "Finance pays {tax_finance_ya2025} of company income tax and the highest pay per worker, {comp_per_worker_finance} a month on average."
+      ],
+      "effects": [
+        {
+          "label": "Import content",
+          "value": "{io_import_content_industry_finance}"
+        },
+        {
+          "label": "Singapore value added",
+          "value": "{io_domestic_va_share_industry_finance}"
+        },
+        {
+          "label": "Wages",
+          "value": "{io_compensation_share_industry_finance}"
+        },
+        {
+          "label": "Jobs supported",
+          "value": "{io_jobs_per_million_industry_finance}",
+          "note": "estimate, 2023 prices"
+        },
+        {
+          "label": "Output multiplier",
+          "value": "{io_output_multiplier_industry_finance}"
+        },
+        {
+          "label": "Years of pay for an HDB resale flat",
+          "value": "{mortgage_years_pay_finance}",
+          "note": "median resident"
+        }
+      ],
+      "effectsNote": "Per dollar of final demand for this industry's output. Ratios from SingStat's 2023 input-output table (latest), including supply chains; jobs are our estimate at 2023 prices. Flat: average 2025 HDB resale price ÷ a year of one full-time resident's median pay here.",
+      "people": "{emp_finance} employed · {wage_finance}",
+      "stats": [
+        {
+          "label": "Employed (incl. foreign workers)",
+          "value": "{emp_finance}"
+        },
+        {
+          "label": "Median resident wage",
+          "value": "{wage_finance}"
+        },
+        {
+          "label": "Pay per worker, all workers",
+          "value": "{comp_per_worker_finance}"
+        },
+        {
+          "label": "Wage bill (incl. employer CPF)",
+          "value": "{wagebill_finance}"
+        },
+        {
+          "label": "Bank credit",
+          "value": "{credit_finance}"
+        },
+        {
+          "label": "Share of company income tax",
+          "value": "{tax_finance_ya2025}"
+        }
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "i-transport",
+      "variant": "item",
+      "group": "industries",
+      "tone": "green",
+      "icon": "ship",
+      "title": "Transport and storage",
+      "x": 2406,
+      "y": 251,
+      "value": "{va_transport}",
+      "summary": "The port, Changi airport, shipping lines and logistics",
+      "share": "va_transport/va_total",
+      "body": [
+        "Shipping and air transport sold {exp_transport} of services abroad in 2025, {exp_sea_freight} of it sea freight."
+      ],
+      "effects": [
+        {
+          "label": "Years of pay for an HDB resale flat",
+          "value": "{mortgage_years_pay_transport}",
+          "note": "median resident"
+        }
+      ],
+      "effectsNote": "No input-output ratios are published for this industry on its own. Flat: average 2025 HDB resale price ÷ a year of one full-time resident's median pay here.",
+      "people": "{emp_transport} employed · {wage_transport}",
+      "stats": [
+        {
+          "label": "Employed (incl. foreign workers)",
+          "value": "{emp_transport}"
+        },
+        {
+          "label": "Median resident wage",
+          "value": "{wage_transport}"
+        },
+        {
+          "label": "Pay per worker, all workers",
+          "value": "{comp_per_worker_transport}"
+        },
+        {
+          "label": "Wage bill (incl. employer CPF)",
+          "value": "{wagebill_transport}"
+        },
+        {
+          "label": "Bank credit",
+          "value": "{credit_transport}"
+        },
+        {
+          "label": "Share of company income tax",
+          "value": "{tax_transport_ya2025}"
+        }
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "i-public",
+      "variant": "item",
+      "group": "industries",
+      "tone": "green",
+      "icon": "graduation-cap",
+      "title": "Public services",
+      "x": 2730,
+      "y": 251,
+      "value": "{va_public_services}",
+      "summary": "Public administration and defence, education, health and social services",
+      "share": "va_public_services/va_total",
+      "body": [
+        "Mostly paid for by the government, which employs {general_government_employees} people in ministries and statutory boards; public hospitals and universities are funded by grants.",
+        "Total employment here is not published apart from arts and other services: together with the 'Other industries' card it is {emp_public_services_and_other}, including {emp_nonresident_mdw} domestic workers."
+      ],
+      "effects": [
+        {
+          "label": "Years of pay for an HDB resale flat",
+          "value": "{mortgage_years_pay_public_services}",
+          "note": "median resident"
+        }
+      ],
+      "effectsNote": "No input-output ratios are published for this industry on its own. Flat: average 2025 HDB resale price ÷ a year of one full-time resident's median pay here.",
+      "people": "{emp_resident_public_services} residents employed · {wage_public_services}",
+      "stats": [
+        {
+          "label": "Residents employed",
+          "value": "{emp_resident_public_services}"
+        },
+        {
+          "label": "Median resident wage",
+          "value": "{wage_public_services}"
+        },
+        {
+          "label": "Wage bill (incl. employer CPF)",
+          "value": "{wagebill_public_services}"
+        },
+        {
+          "label": "Share of company income tax",
+          "value": "{tax_public_services_ya2025}"
+        }
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "i-realestate",
+      "variant": "item",
+      "group": "industries",
+      "tone": "green",
+      "icon": "building",
+      "title": "Real estate",
+      "x": 2082,
+      "y": 471,
+      "value": "{va_real_estate}",
+      "summary": "Developers, agents, property managers, and the rent owners would pay themselves",
+      "share": "va_real_estate/va_total",
+      "body": [
+        "Includes {va_ownership_dwellings} of ownership of dwellings, the rent homeowners would pay if they rented their own homes."
+      ],
+      "effects": [
+        {
+          "label": "Years of pay for an HDB resale flat",
+          "value": "{mortgage_years_pay_real_estate}",
+          "note": "median resident"
+        }
+      ],
+      "effectsNote": "No input-output ratios are published for this industry on its own. Flat: average 2025 HDB resale price ÷ a year of one full-time resident's median pay here.",
+      "people": "{emp_real_estate} employed · {wage_real_estate}",
+      "stats": [
+        {
+          "label": "Employed (incl. foreign workers)",
+          "value": "{emp_real_estate}"
+        },
+        {
+          "label": "Median resident wage",
+          "value": "{wage_real_estate}"
+        },
+        {
+          "label": "Pay per worker, all workers",
+          "value": "{comp_per_worker_real_estate}"
+        },
+        {
+          "label": "Wage bill (incl. employer CPF)",
+          "value": "{wagebill_real_estate}"
+        },
+        {
+          "label": "Bank credit",
+          "value": "{credit_real_estate}"
+        },
+        {
+          "label": "Share of company income tax",
+          "value": "{tax_real_estate_ya2025}"
+        }
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "i-infocomm",
+      "variant": "item",
+      "group": "industries",
+      "tone": "green",
+      "icon": "network",
+      "title": "Information and communications",
+      "x": 2406,
+      "y": 471,
+      "value": "{va_info_comm}",
+      "summary": "Software, IT services, telecoms, media and online platforms",
+      "share": "va_info_comm/va_total",
+      "body": [
+        "The core of the digital economy, which also counts digital work done in other industries."
+      ],
+      "effects": [
+        {
+          "label": "Import content",
+          "value": "{io_import_content_industry_ict}"
+        },
+        {
+          "label": "Singapore value added",
+          "value": "{io_domestic_va_share_industry_ict}"
+        },
+        {
+          "label": "Wages",
+          "value": "{io_compensation_share_industry_ict}"
+        },
+        {
+          "label": "Jobs supported",
+          "value": "{io_jobs_per_million_industry_ict}",
+          "note": "estimate, 2023 prices"
+        },
+        {
+          "label": "Output multiplier",
+          "value": "{io_output_multiplier_industry_ict}"
+        },
+        {
+          "label": "Years of pay for an HDB resale flat",
+          "value": "{mortgage_years_pay_info_comm}",
+          "note": "median resident"
+        }
+      ],
+      "effectsNote": "Per dollar of final demand for this industry's output. Ratios from SingStat's 2023 input-output table (latest), including supply chains; jobs are our estimate at 2023 prices. Flat: average 2025 HDB resale price ÷ a year of one full-time resident's median pay here.",
+      "people": "{emp_info_comm} employed · {wage_info_comm}",
+      "stats": [
+        {
+          "label": "Employed (incl. foreign workers)",
+          "value": "{emp_info_comm}"
+        },
+        {
+          "label": "Median resident wage",
+          "value": "{wage_info_comm}"
+        },
+        {
+          "label": "Pay per worker, all workers",
+          "value": "{comp_per_worker_info_comm}"
+        },
+        {
+          "label": "Wage bill (incl. employer CPF)",
+          "value": "{wagebill_info_comm}"
+        },
+        {
+          "label": "Bank credit",
+          "value": "{credit_info_comm}"
+        },
+        {
+          "label": "Share of company income tax",
+          "value": "{tax_info_comm_ya2025}"
+        }
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "i-professional",
+      "variant": "item",
+      "group": "industries",
+      "tone": "green",
+      "icon": "briefcase",
+      "title": "Professional services",
+      "x": 2730,
+      "y": 471,
+      "value": "{va_professional}",
+      "summary": "Regional headquarters, legal, accounting, consulting, advertising, R&D",
+      "share": "va_professional/va_total",
+      "body": [
+        "Regional headquarters of multinationals sell management services to affiliates abroad ({exp_business_management} of exports), and advertising and market research earned {exp_advertising} abroad.",
+        "Bank credit is shown for professional, administrative and support services together."
+      ],
+      "effects": [
+        {
+          "label": "Import content",
+          "value": "{io_import_content_industry_professional_scientific}"
+        },
+        {
+          "label": "Singapore value added",
+          "value": "{io_domestic_va_share_industry_professional_scientific}"
+        },
+        {
+          "label": "Wages",
+          "value": "{io_compensation_share_industry_professional_scientific}"
+        },
+        {
+          "label": "Jobs supported",
+          "value": "{io_jobs_per_million_industry_professional_scientific}",
+          "note": "estimate, 2023 prices"
+        },
+        {
+          "label": "Output multiplier",
+          "value": "{io_output_multiplier_industry_professional_scientific}"
+        },
+        {
+          "label": "Years of pay for an HDB resale flat",
+          "value": "{mortgage_years_pay_professional}",
+          "note": "median resident"
+        }
+      ],
+      "effectsNote": "Per dollar of final demand for this industry's output. Ratios from SingStat's 2023 input-output table (latest), including supply chains; jobs are our estimate at 2023 prices. Flat: average 2025 HDB resale price ÷ a year of one full-time resident's median pay here.",
+      "people": "{emp_professional} employed · {wage_professional}",
+      "stats": [
+        {
+          "label": "Employed (incl. foreign workers)",
+          "value": "{emp_professional}"
+        },
+        {
+          "label": "Median resident wage",
+          "value": "{wage_professional}"
+        },
+        {
+          "label": "Pay per worker, all workers",
+          "value": "{comp_per_worker_professional}"
+        },
+        {
+          "label": "Wage bill (incl. employer CPF)",
+          "value": "{wagebill_professional}"
+        },
+        {
+          "label": "Bank credit",
+          "value": "{credit_professional_admin}"
+        },
+        {
+          "label": "Share of company income tax",
+          "value": "{tax_professional_ya2025}"
+        }
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "i-construction",
+      "variant": "item",
+      "group": "industries",
+      "tone": "green",
+      "icon": "hard-hat",
+      "title": "Construction",
+      "x": 2082,
+      "y": 691,
+      "value": "{va_construction}",
+      "summary": "HDB flats, MRT lines, condos, industrial plants; mostly foreign workers",
+      "share": "va_construction/va_total",
+      "body": [
+        "Most construction workers are foreigners on Work Permits: about {emp_nonresident_construction} of {emp_construction} (estimate). They earn far less than residents: compensation per worker averages {comp_per_worker_construction} a month, against a resident median of {wage_construction}."
+      ],
+      "effects": [
+        {
+          "label": "Import content",
+          "value": "{io_import_content_industry_construction}"
+        },
+        {
+          "label": "Singapore value added",
+          "value": "{io_domestic_va_share_industry_construction}"
+        },
+        {
+          "label": "Wages",
+          "value": "{io_compensation_share_industry_construction}"
+        },
+        {
+          "label": "Jobs supported",
+          "value": "{io_jobs_per_million_industry_construction}",
+          "note": "estimate, 2023 prices"
+        },
+        {
+          "label": "Output multiplier",
+          "value": "{io_output_multiplier_industry_construction}"
+        },
+        {
+          "label": "Years of pay for an HDB resale flat",
+          "value": "{mortgage_years_pay_construction}",
+          "note": "median resident"
+        }
+      ],
+      "effectsNote": "Per dollar of final demand for this industry's output. Ratios from SingStat's 2023 input-output table (latest), including supply chains; jobs are our estimate at 2023 prices. Flat: average 2025 HDB resale price ÷ a year of one full-time resident's median pay here.",
+      "people": "{emp_construction} employed · {wage_construction}",
+      "stats": [
+        {
+          "label": "Employed (incl. foreign workers)",
+          "value": "{emp_construction}"
+        },
+        {
+          "label": "Median resident wage",
+          "value": "{wage_construction}"
+        },
+        {
+          "label": "Pay per worker, all workers",
+          "value": "{comp_per_worker_construction}"
+        },
+        {
+          "label": "Wage bill (incl. employer CPF)",
+          "value": "{wagebill_construction}"
+        },
+        {
+          "label": "Bank credit",
+          "value": "{credit_construction}"
+        },
+        {
+          "label": "Share of company income tax",
+          "value": "{tax_construction_ya2025}"
+        },
+        {
+          "label": "Foreign workers (estimate)",
+          "value": "{emp_nonresident_construction}"
+        }
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "i-admin",
+      "variant": "item",
+      "group": "industries",
+      "tone": "green",
+      "icon": "clipboard-list",
+      "title": "Administrative and support",
+      "x": 2406,
+      "y": 691,
+      "value": "{va_admin_support}",
+      "summary": "Cleaning, security, rental and leasing, travel agencies, employment agencies",
+      "share": "va_admin_support/va_total",
+      "body": [
+        "Besides cleaning, security and employment agencies, it includes rental and leasing firms. Bank credit is counted with professional services."
+      ],
+      "effects": [
+        {
+          "label": "Years of pay for an HDB resale flat",
+          "value": "{mortgage_years_pay_admin_support}",
+          "note": "median resident"
+        }
+      ],
+      "effectsNote": "No input-output ratios are published for this industry on its own. Flat: average 2025 HDB resale price ÷ a year of one full-time resident's median pay here.",
+      "people": "{emp_admin_support} employed · {wage_admin_support}",
+      "stats": [
+        {
+          "label": "Employed (incl. foreign workers)",
+          "value": "{emp_admin_support}"
+        },
+        {
+          "label": "Median resident wage",
+          "value": "{wage_admin_support}"
+        },
+        {
+          "label": "Pay per worker, all workers",
+          "value": "{comp_per_worker_admin_support}"
+        },
+        {
+          "label": "Wage bill (incl. employer CPF)",
+          "value": "{wagebill_admin_support}"
+        },
+        {
+          "label": "Share of company income tax",
+          "value": "{tax_admin_support_ya2025}"
+        }
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "i-accommodation",
+      "variant": "item",
+      "group": "industries",
+      "tone": "green",
+      "icon": "utensils-crossed",
+      "title": "Hotels and food",
+      "x": 2730,
+      "y": 691,
+      "value": "{va_accommodation_food}",
+      "summary": "Hawker stalls, restaurants, hotels; the lowest median pay of any industry",
+      "share": "va_accommodation_food/va_total",
+      "body": [
+        "Hotels added {va_accommodation} and food and beverage services {va_food_beverage}. Visitors spent {exports_tourism} in Singapore, a service export."
+      ],
+      "effects": [
+        {
+          "label": "Years of pay for an HDB resale flat",
+          "value": "{mortgage_years_pay_accommodation_food}",
+          "note": "median resident"
+        }
+      ],
+      "effectsNote": "No input-output ratios are published for this industry on its own. Flat: average 2025 HDB resale price ÷ a year of one full-time resident's median pay here.",
+      "people": "{emp_accommodation_food} employed · {wage_accommodation_food}",
+      "stats": [
+        {
+          "label": "Employed (incl. foreign workers)",
+          "value": "{emp_accommodation_food}"
+        },
+        {
+          "label": "Median resident wage",
+          "value": "{wage_accommodation_food}"
+        },
+        {
+          "label": "Pay per worker, all workers",
+          "value": "{comp_per_worker_accommodation_food}"
+        },
+        {
+          "label": "Wage bill (incl. employer CPF)",
+          "value": "{wagebill_accommodation_food}"
+        },
+        {
+          "label": "Bank credit",
+          "value": "{credit_accommodation_food}"
+        },
+        {
+          "label": "Share of company income tax",
+          "value": "{tax_accommodation_food_ya2025}"
+        },
+        {
+          "label": "Foreign workers (estimate)",
+          "value": "{emp_nonresident_accommodation_food}"
+        }
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "i-other",
+      "variant": "item",
+      "group": "industries",
+      "tone": "green",
+      "icon": "layers",
+      "title": "Other industries",
+      "x": 2082,
+      "y": 911,
+      "value": "{va_other}",
+      "summary": "Power and water, arts and recreation, casinos, personal services, domestic work",
+      "share": "va_other/va_total",
+      "body": [
+        "Utilities added {va_utilities}. Households employing {emp_nonresident_mdw} migrant domestic workers are counted here too.",
+        "Bank credit shown is MAS's 'other industries', which also covers public services."
+      ],
+      "people": "{emp_nonresident_mdw} domestic workers · {wage_other}",
+      "stats": [
+        {
+          "label": "Median resident wage",
+          "value": "{wage_other}"
+        },
+        {
+          "label": "Wage bill (incl. employer CPF)",
+          "value": "{wagebill_other}"
+        },
+        {
+          "label": "Bank credit",
+          "value": "{credit_other}"
+        },
+        {
+          "label": "Share of company income tax",
+          "value": "{tax_other_ya2025}"
+        }
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "x-goods",
+      "variant": "item",
+      "group": "exports",
+      "tone": "violet",
+      "icon": "package",
+      "title": "Goods",
+      "x": 203,
+      "y": 1350,
+      "value": "{exports_goods}",
+      "summary": "National accounts, incl. merchanting; customs count {exports_goods_customs_total}",
+      "share": "exports_goods/exports_goods_services",
+      "body": [
+        "The national accounts add merchanting, goods that Singapore traders buy and sell abroad without bringing them in. Product and partner cards below use the customs count, {exports_goods_customs_total}."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "x-services",
+      "variant": "item",
+      "group": "exports",
+      "tone": "violet",
+      "icon": "cloud",
+      "title": "Services",
+      "x": 851,
+      "y": 1570,
+      "value": "{exports_services}",
+      "summary": "Shipping, advertising, finance, regional headquarters",
+      "share": "exports_services/exports_goods_services",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "x-reexports",
+      "variant": "item",
+      "group": "exports",
+      "tone": "violet",
+      "icon": "repeat",
+      "title": "Re-exports",
+      "x": 527,
+      "y": 1350,
+      "value": "{exports_reexports}",
+      "summary": "Goods passing through; made here: {exports_domestic}",
+      "share": "exports_reexports/exports_goods_customs_total",
+      "body": [
+        "Re-exports are imported and shipped on with little processing, so only a thin margin stays in Singapore. Domestic exports, made or processed here, were {exports_domestic}: {exports_nodx} non-oil and {exports_domestic_oil} oil."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "x-electronics",
+      "variant": "item",
+      "group": "exports",
+      "tone": "violet",
+      "icon": "microchip",
+      "title": "Electronics and chips",
+      "x": 851,
+      "y": 1350,
+      "value": "{exports_electronics_chips}",
+      "summary": "Chips {exports_integrated_circuits}; mostly re-exported",
+      "share": "exports_electronics_chips/exports_goods_customs_total",
+      "body": [
+        "Of {exports_electronics_chips} of electronics exports, {exports_domestic_electronics} were made in Singapore; the rest were re-exports ({electronics_reexports})."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "x-machinery",
+      "variant": "item",
+      "group": "exports",
+      "tone": "violet",
+      "icon": "cog",
+      "title": "Machinery and equipment",
+      "x": 1175,
+      "y": 1350,
+      "value": "{exports_machinery_non_electronic}",
+      "summary": "Non-electronic machinery and transport equipment, incl. chip-making tools",
+      "share": "exports_machinery_non_electronic/exports_goods_customs_total",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "x-oil",
+      "variant": "item",
+      "group": "exports",
+      "tone": "violet",
+      "icon": "fuel",
+      "title": "Oil and bunker fuel",
+      "x": 203,
+      "y": 1570,
+      "value": "{exports_petroleum}",
+      "summary": "Refined fuels; {exports_oil_bunkers} of fuel sold to ships counts as an export",
+      "share": "exports_petroleum/exports_goods_customs_total",
+      "body": [
+        "Bunker fuel, sold to ships calling at Singapore, is counted as a domestic export of goods."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "x-chemicals",
+      "variant": "item",
+      "group": "exports",
+      "tone": "violet",
+      "icon": "flask-conical",
+      "title": "Chemicals and pharma",
+      "x": 527,
+      "y": 1570,
+      "value": "{exports_chemicals_pharma}",
+      "summary": "Petrochemicals from Jurong Island, medicines",
+      "share": "exports_chemicals_pharma/exports_goods_customs_total",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "x-transport",
+      "variant": "item",
+      "group": "exports",
+      "tone": "violet",
+      "icon": "ship",
+      "title": "Shipping and air transport",
+      "x": 1175,
+      "y": 1570,
+      "value": "{exp_transport}",
+      "summary": "Sea freight {exp_sea_freight}; port and airline services",
+      "share": "exp_transport/exports_services",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "x-advertising",
+      "variant": "item",
+      "group": "exports",
+      "tone": "violet",
+      "icon": "megaphone",
+      "title": "Advertising and market research",
+      "x": 203,
+      "y": 1790,
+      "value": "{exp_advertising}",
+      "summary": "Booked here by multinationals' regional centres",
+      "share": "exp_advertising/exports_services",
+      "body": [
+        "Unusually large for a country this size: global firms sell advertising across Asia from regional centres in Singapore."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "x-finance",
+      "variant": "item",
+      "group": "exports",
+      "tone": "violet",
+      "icon": "landmark",
+      "title": "Financial services",
+      "x": 527,
+      "y": 1790,
+      "value": "{exp_finance}",
+      "summary": "Banking, wealth and fund management; insurance {exp_insurance} more",
+      "share": "exp_finance/exports_services",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "x-hq",
+      "variant": "item",
+      "group": "exports",
+      "tone": "violet",
+      "icon": "building-2",
+      "title": "Regional headquarters",
+      "x": 851,
+      "y": 1790,
+      "value": "{exp_business_management}",
+      "summary": "Management services sold to affiliates abroad",
+      "share": "exp_business_management/exports_services",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "x-tourism",
+      "variant": "item",
+      "group": "exports",
+      "tone": "violet",
+      "icon": "plane",
+      "title": "Tourism",
+      "x": 1175,
+      "y": 1790,
+      "value": "{exports_tourism}",
+      "summary": "{visitor_arrivals} visitors spent money here",
+      "share": "exports_tourism/exports_services",
+      "body": [
+        "Visitors' spending counts as a service export. The Tourism Board's own count of tourism receipts is {tourism_receipts}."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "m-goods",
+      "variant": "item",
+      "group": "imports",
+      "tone": "violet",
+      "icon": "package",
+      "title": "Goods",
+      "x": 1587,
+      "y": 1350,
+      "value": "{imports_goods}",
+      "summary": "National accounts; customs count {imports_goods_customs_total}",
+      "share": "imports_goods/imports_goods_services",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "m-services",
+      "variant": "item",
+      "group": "imports",
+      "tone": "violet",
+      "icon": "cloud",
+      "title": "Services",
+      "x": 2235,
+      "y": 1570,
+      "value": "{imports_services}",
+      "summary": "Transport, management fees, IT, R&D, travel",
+      "share": "imports_services/imports_goods_services",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "m-electronics",
+      "variant": "item",
+      "group": "imports",
+      "tone": "violet",
+      "icon": "microchip",
+      "title": "Electronics",
+      "x": 1911,
+      "y": 1350,
+      "value": "{imports_electronics}",
+      "summary": "Semiconductors {imports_semiconductors}; much is re-exported",
+      "share": "imports_electronics/imports_goods_customs_total",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "m-fuel",
+      "variant": "item",
+      "group": "imports",
+      "tone": "violet",
+      "icon": "fuel",
+      "title": "Oil",
+      "x": 2235,
+      "y": 1350,
+      "value": "{imports_fuel}",
+      "summary": "Crude and products for refineries and ships; gas {imports_gas} more",
+      "share": "imports_fuel/imports_goods_customs_total",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "m-machinery",
+      "variant": "item",
+      "group": "imports",
+      "tone": "violet",
+      "icon": "cog",
+      "title": "Machinery and equipment",
+      "x": 2559,
+      "y": 1350,
+      "value": "{imports_machinery_transport_other}",
+      "summary": "Non-electronic machinery, vehicles, aircraft and parts",
+      "share": "imports_machinery_transport_other/imports_goods_customs_total",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "m-consumer",
+      "variant": "item",
+      "group": "imports",
+      "tone": "violet",
+      "icon": "shopping-bag",
+      "title": "Instruments and consumer goods",
+      "x": 1587,
+      "y": 1570,
+      "value": "{imports_misc_manufactures}",
+      "summary": "Instruments, clothing, footwear, furniture",
+      "share": "imports_misc_manufactures/imports_goods_customs_total",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "m-chemicals",
+      "variant": "item",
+      "group": "imports",
+      "tone": "violet",
+      "icon": "flask-conical",
+      "title": "Chemicals and pharma",
+      "x": 1911,
+      "y": 1570,
+      "value": "{imports_chemicals_pharma}",
+      "summary": "Medicines {imports_pharma}",
+      "share": "imports_chemicals_pharma/imports_goods_customs_total",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "m-food",
+      "variant": "item",
+      "group": "imports",
+      "tone": "violet",
+      "icon": "wheat",
+      "title": "Food and drink",
+      "x": 2559,
+      "y": 1790,
+      "value": "{imports_food_bev}",
+      "summary": "Most food is imported",
+      "share": "imports_food_bev/imports_goods_customs_total",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "m-transport",
+      "variant": "item",
+      "group": "imports",
+      "tone": "violet",
+      "icon": "truck",
+      "title": "Transport services",
+      "x": 2559,
+      "y": 1570,
+      "value": "{imp_transport}",
+      "summary": "Freight and fares paid to foreign carriers",
+      "share": "imp_transport/imports_services",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "m-hq",
+      "variant": "item",
+      "group": "imports",
+      "tone": "violet",
+      "icon": "building-2",
+      "title": "Management services",
+      "x": 1587,
+      "y": 1790,
+      "value": "{imp_business_management}",
+      "summary": "Management and consulting bought from abroad",
+      "share": "imp_business_management/imports_services",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "m-digital",
+      "variant": "item",
+      "group": "imports",
+      "tone": "violet",
+      "icon": "server",
+      "title": "Cloud, software, telecoms",
+      "x": 1911,
+      "y": 1790,
+      "value": "{imp_info_comm}",
+      "summary": "Computer and telecom services; R&D {imp_rnd} more",
+      "share": "imp_info_comm/imports_services",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "m-travel",
+      "variant": "item",
+      "group": "imports",
+      "tone": "violet",
+      "icon": "luggage",
+      "title": "Travel abroad",
+      "x": 2235,
+      "y": 1790,
+      "value": "{imp_travel}",
+      "summary": "Residents' spending on trips abroad",
+      "share": "imp_travel/imports_services",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-misc",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "shield-check",
+      "title": "Insurance, finance, personal care",
+      "x": -1160,
+      "y": 141,
+      "value": "{cons_misc_goods_services}",
+      "summary": "Insurance and bank fees, personal care, jewellery",
+      "share": "cons_misc_goods_services/private_consumption",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-housing",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "house",
+      "title": "Housing and utilities",
+      "x": -836,
+      "y": 141,
+      "value": "{cons_housing_utilities}",
+      "summary": "Rent, the rent owners would pay themselves, power, water, gas",
+      "share": "cons_housing_utilities/private_consumption",
+      "body": [
+        "Not split further: imputed rent of owner-occupiers, actual rent and utilities are published only together."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-abroad",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "luggage",
+      "title": "Spending abroad",
+      "x": -512,
+      "y": 141,
+      "value": "{cons_abroad}",
+      "summary": "Residents' trips and shopping overseas",
+      "share": "cons_abroad/private_consumption",
+      "body": [
+        "Household spending counts what residents buy anywhere, so their spending abroad is added and visitors' spending in Singapore ({cons_less_nonresidents}) is taken out of the product totals."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-transport",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "car",
+      "title": "Cars and transport",
+      "x": -1160,
+      "y": 361,
+      "value": "{cons_transport}",
+      "summary": "Cars and COEs, fuel, MRT, buses, taxis",
+      "share": "cons_transport/private_consumption",
+      "body": [
+        "Includes buying cars, whose price includes the Certificate of Entitlement, a permit to own a car for ten years sold at auction. COE premiums brought the government {vehicle_quota_premiums} in FY2025."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-restaurants",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "utensils-crossed",
+      "title": "Restaurants and hotels",
+      "x": -836,
+      "y": 361,
+      "value": "{cons_restaurants_hotels}",
+      "summary": "Hawker centres, food courts, restaurants, hotels",
+      "share": "cons_restaurants_hotels/private_consumption",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-recreation",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "ticket",
+      "title": "Recreation and culture",
+      "x": -512,
+      "y": 361,
+      "value": "{cons_recreation}",
+      "summary": "Holidays, entertainment, gadgets, sport",
+      "share": "cons_recreation/private_consumption",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-health",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "stethoscope",
+      "title": "Health",
+      "x": -1160,
+      "y": 581,
+      "value": "{cons_health}",
+      "summary": "Doctors, hospitals, medicines",
+      "share": "cons_health/private_consumption",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-food",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "shopping-basket",
+      "title": "Food, drink, tobacco",
+      "x": -836,
+      "y": 581,
+      "value": "{cons_food_bev_tobacco}",
+      "summary": "Groceries for home",
+      "share": "cons_food_bev_tobacco/private_consumption",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-education",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "book-open",
+      "title": "Education",
+      "x": -512,
+      "y": 581,
+      "value": "{cons_education}",
+      "summary": "School and university fees, tuition",
+      "share": "cons_education/private_consumption",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-furnishings",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "sofa",
+      "title": "Home and domestic help",
+      "x": -1160,
+      "y": 801,
+      "value": "{cons_furnishings}",
+      "summary": "Furniture, appliances and domestic workers' pay",
+      "share": "cons_furnishings/private_consumption",
+      "body": [
+        "Includes the pay of {foreign_workforce_mdw} migrant domestic workers employed by households."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-clothing",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "shirt",
+      "title": "Clothing and footwear",
+      "x": -836,
+      "y": 801,
+      "value": "{cons_clothing_footwear}",
+      "summary": "Mostly imported",
+      "share": "cons_clothing_footwear/private_consumption",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-communications",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "smartphone",
+      "title": "Communications",
+      "x": -512,
+      "y": 801,
+      "value": "{cons_communications}",
+      "summary": "Mobile, internet, phones",
+      "share": "cons_communications/private_consumption",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "h-owners",
+      "variant": "item",
+      "group": "mortgages",
+      "tone": "amber",
+      "icon": "key-round",
+      "title": "Homeowners",
+      "x": -932,
+      "y": 1225,
+      "value": "{owner_households_share_2025}",
+      "summary": "of resident households own their home (2025), most on a 99-year HDB lease",
+      "body": [
+        "{resident_households_2025} resident households. Non-residents, most of them foreign workers, are not in these surveys; many live in dormitories, rented rooms or their employer's home."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "h-hdb",
+      "variant": "item",
+      "group": "mortgages",
+      "tone": "amber",
+      "icon": "building-2",
+      "title": "HDB flats",
+      "x": -608,
+      "y": 1225,
+      "value": "{households_in_hdb_share_2025}",
+      "summary": "of resident households live in public flats built and sold by HDB",
+      "body": [
+        "HDB is developer, seller and lender: it builds flats, sells them on 99-year leases ({hdb_flats_sold_2025} flats sold in 2025; {hdb_new_flat_bookings_fy2025} new flats booked in FY2025) and lends to buyers. It is funded by government grants and loans."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "h-resale",
+      "variant": "item",
+      "group": "mortgages",
+      "tone": "amber",
+      "icon": "repeat",
+      "title": "HDB resale market",
+      "x": -932,
+      "y": 1445,
+      "value": "{hdb_resale_avg_price_2025}",
+      "summary": "average resale price; {hdb_resale_transactions_2025} resales, prices up {hdb_resale_price_index_change_2025} in 2025",
+      "body": [
+        "An average resale flat costs {mortgage_years_pay_total} of a median resident's pay; new flats from HDB are much cheaper. Private home prices rose {private_property_price_index_change_2025}."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "h-cpf",
+      "variant": "item",
+      "group": "mortgages",
+      "tone": "amber",
+      "icon": "piggy-bank",
+      "title": "CPF used for housing",
+      "x": -608,
+      "y": 1445,
+      "value": "{cpf_withdrawals_housing_2025}",
+      "summary": "taken from CPF accounts in 2025 for down payments and monthly instalments",
+      "body": [
+        "Most mortgage payments come out of CPF Ordinary Accounts rather than take-home pay, so household spending surveys show little of the cost. Singapore publishes no count of households with a mortgage."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "h-bank-loans",
+      "variant": "item",
+      "group": "mortgages",
+      "tone": "amber",
+      "icon": "banknote",
+      "title": "Owed to banks",
+      "x": -932,
+      "y": 1665,
+      "value": "{household_housing_debt_banks}",
+      "summary": "Housing loans from banks and finance companies; average loan-to-value {housing_loans_avg_ltv_outstanding_2025}",
+      "share": "household_housing_debt_banks/household_housing_debt",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "h-hdb-loans",
+      "variant": "item",
+      "group": "mortgages",
+      "tone": "amber",
+      "icon": "house",
+      "title": "Owed to HDB",
+      "x": -608,
+      "y": 1665,
+      "value": "{household_housing_debt_hdb}",
+      "summary": "Concessionary HDB loans to flat buyers",
+      "share": "household_housing_debt_hdb/household_housing_debt",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "h-new",
+      "variant": "item",
+      "group": "mortgages",
+      "tone": "amber",
+      "icon": "file-signature",
+      "title": "New housing loans",
+      "x": -932,
+      "y": 1885,
+      "value": "{new_mortgages_volume_2025}",
+      "summary": "granted by banks in 2025; HDB loans not included",
+      "body": [
+        "Loan limits granted by banks and finance companies, which may include refinancing with a new bank. No count of loans or average size is published."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "h-investors",
+      "variant": "item",
+      "group": "mortgages",
+      "tone": "amber",
+      "icon": "building",
+      "title": "Investment property",
+      "x": -608,
+      "y": 1885,
+      "value": "{new_mortgages_investor_2025}",
+      "summary": "New bank loans for homes bought to let; {housing_loans_investment_outstanding} outstanding",
+      "share": "new_mortgages_investor_2025/new_mortgages_volume_2025",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "h-limits",
+      "variant": "item",
+      "group": "mortgages",
+      "tone": "amber",
+      "icon": "gauge",
+      "title": "Borrowing limits",
+      "x": -932,
+      "y": 2105,
+      "value": "{tdsr_limit}",
+      "summary": "of income is the most all debt repayments may take; {msr_limit} for mortgages on HDB flats",
+      "body": [
+        "MAS caps total debt repayments at {tdsr_limit} of gross income (the Total Debt Servicing Ratio). For HDB flats and executive condominiums, mortgage payments are also capped at {msr_limit} (the Mortgage Servicing Ratio)."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "h-builders",
+      "variant": "item",
+      "group": "mortgages",
+      "tone": "amber",
+      "icon": "hard-hat",
+      "title": "Bank credit to builders",
+      "x": -608,
+      "y": 2105,
+      "value": "{housing_credit_construction_real_estate}",
+      "summary": "Construction and real estate firms; share of bank business credit",
+      "share": "housing_credit_construction_real_estate/business_bank_credit",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "ai-funding",
+      "lens": "ai",
+      "variant": "item",
+      "tone": "blue",
+      "icon": "rocket",
+      "title": "AI funding and Big Tech compute",
+      "eyebrow": "AI impact · money in",
+      "x": 2082,
+      "y": -330,
+      "value": "{ai_capital_raised_2025}",
+      "share": "ai_core_capital_2025/ai_capital_raised_2025",
+      "summary": "Raised by Singapore start-ups in 2025; {ai_core_share_of_capital} went to AI",
+      "body": [
+        "Singapore-based start-ups raised {ai_capital_raised_2025} of venture money in 2025, and AI companies about {ai_core_capital_2025} of it. Much of it pays for teams across the region. There were few exits, and Singapore has no capital gains tax, so there is no exit-tax story here.",
+        "The bigger money is cloud and data centres: AWS plans to invest {aws_investment_sg} in Singapore by 2028 and Microsoft {microsoft_investment_sg} by 2029. These are multi-year company pledges, not 2025 spending.",
+        "Nvidia billed {nvidia_revenue_billed_singapore_fy2025} of revenue to Singapore in its year to January 2025. That is where customers are billed, not where the chips go: shipments to Singapore are a small fraction, and the sum does not appear in Singapore's trade data.",
+        "The government has pledged more than {ai_national_program_budget} over five years for its National AI Strategy, {ai_compute_gov} for compute and {ai_rnd_plan_2025_2030} for AI research in 2025–2030."
+      ],
+      "stats": [
+        {
+          "label": "Raised, all start-ups",
+          "value": "{ai_capital_raised_2025}"
+        },
+        {
+          "label": "Of it, AI",
+          "value": "{ai_core_capital_2025}"
+        },
+        {
+          "label": "AWS pledge, by 2028",
+          "value": "{aws_investment_sg}"
+        },
+        {
+          "label": "Microsoft pledge, by 2029",
+          "value": "{microsoft_investment_sg}"
+        },
+        {
+          "label": "AI start-ups",
+          "value": "{ai_companies_count}+"
+        }
+      ]
+    },
+    {
+      "id": "ai-abroad",
+      "lens": "ai",
+      "variant": "item",
+      "tone": "violet",
+      "icon": "globe",
+      "title": "Chips, data centres and profits abroad",
+      "eyebrow": "AI impact · money out",
+      "x": 2406,
+      "y": -330,
+      "value": "{hightech_goods_imports}",
+      "summary": "Electronics imported in 2025, most of it shipped on; {primary_income_payments} of income paid abroad",
+      "body": [
+        "AI runs on chips and servers made abroad. Singapore imported {hightech_goods_imports} of electronics in 2025, {ic_imports} of it chips, but re-exported {electronics_reexports}: the trading hub, not hardware installed here. Data centres already use about {data_centers_electricity_share} of the country's electricity.",
+        "Singapore also makes chips: semiconductors are about {semiconductors_gdp_share} of GDP, mostly in foreign-owned plants. Foreign investors earned {fdi_income_semiconductors_2024} from Singapore's semiconductor firms in 2024.",
+        "Foreign-owned firms produce {foreign_affiliates_va_share} of business value added, so much of any AI gain in profits goes to owners abroad. The income account balance was already {net_income_account_gdp} of GDP in 2025."
+      ],
+      "stats": [
+        {
+          "label": "Electronics imports",
+          "value": "{hightech_goods_imports}"
+        },
+        {
+          "label": "Electronics re-exports",
+          "value": "{electronics_reexports}"
+        },
+        {
+          "label": "Income paid abroad",
+          "value": "{primary_income_payments}"
+        },
+        {
+          "label": "Foreign-owned share of value added",
+          "value": "{foreign_affiliates_va_share}"
+        },
+        {
+          "label": "Data centres' share of electricity",
+          "value": "{data_centers_electricity_share}"
+        }
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "id": "benefits",
+      "from": "government:left@0.25",
+      "to": "households:top@0.3",
+      "labelAt": 0.3,
+      "label": [
+        "transfers {social_transfers_to_households};",
+        "public workers' pay {compensation_of_employees_general_government}"
+      ],
+      "value": [
+        "social_transfers_to_households",
+        "compensation_of_employees_general_government"
+      ],
+      "note": "Transfers are our estimate for FY2025: cash schemes such as Workfare and Silver Support, special transfers such as the SG60 and CDC vouchers, and GST Vouchers. Most help reaches households in kind, through subsidised hospitals, schools and HDB flats, or as top-ups to CPF accounts, and is not counted here. Public workers' pay is general-government compensation of employees in 2025."
+    },
+    {
+      "id": "household-taxes",
+      "from": "households:top@0.75",
+      "to": "government:left@0.75",
+      "labelAt": 0.3,
+      "label": [
+        "income tax",
+        "{household_direct_taxes_and_contributions}"
+      ],
+      "value": "household_direct_taxes_and_contributions",
+      "note": "Personal income tax, FY2025. There is no social-security tax: CPF contributions go into members' own accounts (see the CPF flow). Households also pay property tax and stamp duty on homes, and car buyers paid {vehicle_quota_premiums} in COE premiums for the right to own a car."
+    },
+    {
+      "id": "purchases",
+      "from": "government:right@0.25",
+      "to": "businesses:top@0.7",
+      "labelAt": 0.7,
+      "label": [
+        "buys goods and services",
+        "{government_purchases_from_businesses}"
+      ],
+      "value": "government_purchases_from_businesses",
+      "note": "Our estimate for 2025: government consumption less public pay and depreciation, plus public investment ({government_investment}). Total government consumption was {government_consumption_expenditure}."
+    },
+    {
+      "id": "business-taxes",
+      "from": "businesses:top@0.25",
+      "to": "government:right@0.75",
+      "labelAt": 0.7,
+      "label": [
+        "corporate tax {corporate_tax};",
+        "GST {vat}"
+      ],
+      "value": [
+        "corporate_tax",
+        "vat"
+      ],
+      "note": "FY2025. Businesses hand over GST, but it is paid by their customers. Employers also paid {foreign_worker_levy} in foreign worker levies. All taxes on production and imports came to {taxes_on_production_and_imports} in 2025."
+    },
+    {
+      "id": "spending",
+      "from": "households:right@0.25",
+      "to": "businesses:left@0.25",
+      "labelAt": 0.32,
+      "label": [
+        "spending",
+        "{private_consumption}"
+      ],
+      "value": "private_consumption"
+    },
+    {
+      "id": "wages",
+      "from": "businesses:left@0.75",
+      "to": "households:right@0.75",
+      "labelAt": 0.32,
+      "label": [
+        "wages {compensation_of_employees_business_sector};",
+        "profits and rent"
+      ],
+      "value": "compensation_of_employees_business_sector",
+      "note": "Compensation of employees paid by businesses in 2025, including employers' CPF contributions and the pay of foreign workers, part of which is sent home. Profits, interest and rent also reach households, but most operating surplus stays with companies or goes to their owners abroad."
+    },
+    {
+      "id": "nirc",
+      "from": "banks:top@0.3",
+      "to": "government:bottom@0.3",
+      "labelAt": 0.75,
+      "label": [
+        "returns on reserves",
+        "NIRC {nirc}"
+      ],
+      "value": "nirc",
+      "note": "FY2025. Up to half of the expected long-term real returns on the reserves managed by GIC, MAS and Temasek is credited to the budget each year. The reserves are invested mostly abroad, so this is ultimately income earned in the rest of the world."
+    },
+    {
+      "id": "public-debt",
+      "from": "government:bottom@0.7",
+      "to": "banks:top@0.7",
+      "labelAt": 0.75,
+      "label": [
+        "surplus saved {overall_fiscal_position};",
+        "interest on SGS {government_interest_payments_domestic}"
+      ],
+      "value": [
+        "overall_fiscal_position",
+        "government_interest_payments_domestic"
+      ],
+      "note": "The FY2025 overall surplus is added to the reserves. Interest on government securities is paid by the Government Securities Fund out of investment income, not by the budget: mostly to the CPF Board, which pays the interest credited to members, and to MAS. The budget itself paid only {budget_interest} of interest, on SINGA infrastructure bonds."
+    },
+    {
+      "id": "cpf",
+      "from": "households:bottom@0.75",
+      "to": "banks:left@0.3",
+      "both": true,
+      "labelAt": 0.45,
+      "label": [
+        "CPF savings {cpf_contributions};",
+        "withdrawals {cpf_withdrawals}"
+      ],
+      "value": "cpf_contributions",
+      "valueBack": "cpf_withdrawals",
+      "note": "CPF is compulsory saving into members' own accounts, not a tax. In 2025 employees and employers paid in {cpf_contributions}, and members withdrew {cpf_withdrawals} for housing, healthcare and retirement, {cpf_withdrawals_housing_2025} of it for housing. The CPF Board invests the money in special government securities and credited {cpf_interest_credited} of interest to members' accounts."
+    },
+    {
+      "id": "loans",
+      "from": "banks:left@0.75",
+      "to": "households:bottom@0.3",
+      "labelAt": 0.55,
+      "label": [
+        "new housing loans",
+        "{new_mortgages}"
+      ],
+      "value": "new_mortgages",
+      "note": "Housing loans granted by banks and finance companies in 2025 (loan limits, which may include refinancing with a new bank). HDB lends to flat buyers too: {household_housing_debt_hdb} outstanding. Household debt stood at {household_debt}: housing {household_housing_debt} and other loans {household_nonhousing_debt}."
+    },
+    {
+      "id": "business-credit",
+      "from": "banks:right@0.2",
+      "to": "businesses:bottom@0.25",
+      "both": true,
+      "labelAt": 0.4,
+      "label": [
+        "bank credit {business_bank_credit};",
+        "bonds, shares, interest"
+      ],
+      "labelOffset": [
+        10,
+        -46
+      ],
+      "note": "Bank loans to resident businesses outstanding at the end of 2025, a stock rather than a yearly flow. Bonds and loans from abroad are not included."
+    },
+    {
+      "id": "trade",
+      "from": "businesses:bottom@0.7",
+      "to": "rest-of-world:top@0.7",
+      "both": true,
+      "tone": "violet",
+      "labelAt": 0.5,
+      "label": [
+        "exports {exports_goods_services};",
+        "imports {imports_goods_services}"
+      ],
+      "value": "imports_goods_services",
+      "valueBack": "exports_goods_services",
+      "note": "Money flows the opposite way to goods: the world pays Singapore firms for exports, and Singapore buyers pay foreign sellers for imports. National-accounts basis: goods exports of {exports_goods} include merchanting, goods bought and sold abroad by Singapore traders without entering the country; the customs count is {exports_goods_customs_total}."
+    },
+    {
+      "id": "income-abroad",
+      "from": "businesses:right@0.85",
+      "to": "rest-of-world:right@0.3",
+      "tone": "violet",
+      "bend": 150,
+      "labelAt": 0.5,
+      "label": [
+        "profits and income paid abroad",
+        "{primary_income_payments}"
+      ],
+      "value": "primary_income_payments",
+      "note": "Primary income paid to non-residents in 2025: mostly dividends and retained profits of foreign-owned firms, plus interest and the pay of cross-border workers. Singapore residents, including the reserves, received {primary_income_receipts}. The 2025 split by industry is not yet published; in 2024 foreign direct investors earned {fdi_income_2024} in Singapore."
+    },
+    {
+      "id": "fdi",
+      "from": "rest-of-world:left@0.5",
+      "to": "banks:right@0.6",
+      "tone": "violet",
+      "labelAt": 0.5,
+      "label": [
+        "invests in Singapore",
+        "{fdi_into_country} FDI"
+      ],
+      "value": "fdi_into_country",
+      "note": "Direct investment into Singapore in 2025 (balance of payments). Singapore firms invested {fdi_abroad} directly abroad."
+    },
+    {
+      "id": "remittances",
+      "from": "households:bottom@0.5",
+      "to": "rest-of-world:bottom@0.5",
+      "tone": "violet",
+      "bend": 420,
+      "reveal": true,
+      "labelAt": 0.5,
+      "label": [
+        "transfers abroad {secondary_income_payments}"
+      ],
+      "value": "secondary_income_payments",
+      "note": "Secondary income paid abroad in 2025, which includes foreign workers' remittances home along with other transfers; remittances alone are not published."
+    },
+    {
+      "id": "budget-detail",
+      "from": "government:top",
+      "to": "budget:bottom",
+      "kind": "detail",
+      "label": "spends {budget_total}",
+      "note": "FY2025 spending by ministry, grouped by function (revised estimates from Budget 2026, the latest detail), plus interest on SINGA bonds. Special transfers, top-ups to endowment funds and spending from those funds are outside this total."
+    },
+    {
+      "id": "industries-detail",
+      "from": "businesses:right",
+      "to": "industries:left",
+      "kind": "detail",
+      "label": [
+        "value added",
+        "{va_total}"
+      ],
+      "note": "Gross value added at basic prices, 2025. Adding net taxes on products ({gdp_nominal} minus {va_total}) gives GDP."
+    },
+    {
+      "id": "exports-detail",
+      "from": "rest-of-world:bottom@0.3",
+      "to": "exports:top@0.75",
+      "kind": "detail",
+      "label": [
+        "buys from Singapore",
+        "{exports_goods_services}"
+      ]
+    },
+    {
+      "id": "imports-detail",
+      "from": "rest-of-world:bottom@0.7",
+      "to": "imports:top@0.25",
+      "kind": "detail",
+      "label": [
+        "sells to Singapore",
+        "{imports_goods_services}"
+      ]
+    },
+    {
+      "id": "cr-detail",
+      "from": "banks:right@0.85",
+      "to": "industries:bottom@0.3",
+      "kind": "detail",
+      "labelAt": 0.82,
+      "label": [
+        "credit to industries {business_bank_credit}"
+      ],
+      "note": "Bank credit by industry is shown when you select an industry."
+    },
+    {
+      "id": "mg-hh",
+      "from": "households:bottom@0.12",
+      "to": "mortgages:right@0.12",
+      "kind": "detail",
+      "label": [
+        "homes and mortgages"
+      ]
+    },
+    {
+      "id": "mg-hh-spend",
+      "from": "households:left@0.5",
+      "to": "spending:right@0.45",
+      "kind": "detail",
+      "label": [
+        "spends {private_consumption}"
+      ]
+    },
+    {
+      "id": "b-welfare-to-households",
+      "from": "b-welfare:bottom@0.25",
+      "to": "households:top@0.5",
+      "reveal": true,
+      "value": [
+        "split_welfare_wages",
+        "split_welfare_transfers_households"
+      ],
+      "label": [
+        "wages {split_welfare_wages}; payouts {split_welfare_transfers_households}"
+      ],
+      "labelAt": 0.42,
+      "note": "FY2025 revised estimates by ministry and type of spending (MOF object classes), grouped by function; an estimate. Wages are the ministry's own manpower costs; staff of statutory boards, hospitals and universities are paid from the grants."
+    },
+    {
+      "id": "b-welfare-to-businesses",
+      "from": "b-welfare:bottom@0.6",
+      "to": "businesses:top@0.45",
+      "reveal": true,
+      "value": [
+        "split_welfare_purchases"
+      ],
+      "label": [
+        "purchases {split_welfare_purchases}"
+      ],
+      "labelAt": 0.42,
+      "note": "FY2025 revised estimates by ministry and type of spending (MOF object classes), grouped by function; an estimate. Purchases are other operating spending plus the ministry's own development spending."
+    },
+    {
+      "id": "b-welfare-grants",
+      "from": "b-welfare:bottom@0.85",
+      "to": "i-public",
+      "reveal": true,
+      "value": [
+        "split_welfare_transfers_business"
+      ],
+      "label": [
+        "grants to care providers {split_welfare_transfers_business}"
+      ],
+      "labelAt": 0.3,
+      "note": "FY2025 revised estimates by ministry and type of spending (MOF object classes), grouped by function; an estimate. Grants go to government-owned statutory boards, public hospitals, universities and charities, not to private firms."
+    },
+    {
+      "id": "b-defense-to-businesses",
+      "from": "b-defense:bottom@0.6",
+      "to": "businesses:top@0.45",
+      "reveal": true,
+      "value": [
+        "split_defense_purchases"
+      ],
+      "label": [
+        "purchases {split_defense_purchases}"
+      ],
+      "labelAt": 0.42,
+      "note": "FY2025 revised estimates by ministry and type of spending (MOF object classes), grouped by function; an estimate. Only the ministry's own operating and development spending; the military expenditure of {split_defense_other}, which also buys equipment, is not split."
+    },
+    {
+      "id": "b-education-to-households",
+      "from": "b-education:bottom@0.25",
+      "to": "households:top@0.5",
+      "reveal": true,
+      "value": [
+        "split_education_wages",
+        "split_education_transfers_households"
+      ],
+      "label": [
+        "wages {split_education_wages}; payouts {split_education_transfers_households}"
+      ],
+      "labelAt": 0.42,
+      "note": "FY2025 revised estimates by ministry and type of spending (MOF object classes), grouped by function; an estimate. Wages are the ministry's own manpower costs; staff of statutory boards, hospitals and universities are paid from the grants."
+    },
+    {
+      "id": "b-education-to-businesses",
+      "from": "b-education:bottom@0.6",
+      "to": "businesses:top@0.45",
+      "reveal": true,
+      "value": [
+        "split_education_purchases"
+      ],
+      "label": [
+        "purchases {split_education_purchases}"
+      ],
+      "labelAt": 0.42,
+      "note": "FY2025 revised estimates by ministry and type of spending (MOF object classes), grouped by function; an estimate. Purchases are other operating spending plus the ministry's own development spending."
+    },
+    {
+      "id": "b-education-grants",
+      "from": "b-education:bottom@0.85",
+      "to": "i-public",
+      "reveal": true,
+      "value": [
+        "split_education_transfers_business"
+      ],
+      "label": [
+        "grants to universities {split_education_transfers_business}"
+      ],
+      "labelAt": 0.3,
+      "note": "FY2025 revised estimates by ministry and type of spending (MOF object classes), grouped by function; an estimate. Grants go to government-owned statutory boards, public hospitals, universities and charities, not to private firms."
+    },
+    {
+      "id": "b-health-to-households",
+      "from": "b-health:bottom@0.25",
+      "to": "households:top@0.5",
+      "reveal": true,
+      "value": [
+        "split_health_wages",
+        "split_health_transfers_households"
+      ],
+      "label": [
+        "wages {split_health_wages}; payouts {split_health_transfers_households}"
+      ],
+      "labelAt": 0.42,
+      "note": "FY2025 revised estimates by ministry and type of spending (MOF object classes), grouped by function; an estimate. Wages are the ministry's own manpower costs; staff of statutory boards, hospitals and universities are paid from the grants."
+    },
+    {
+      "id": "b-health-to-businesses",
+      "from": "b-health:bottom@0.6",
+      "to": "businesses:top@0.45",
+      "reveal": true,
+      "value": [
+        "split_health_purchases"
+      ],
+      "label": [
+        "purchases {split_health_purchases}"
+      ],
+      "labelAt": 0.42,
+      "note": "FY2025 revised estimates by ministry and type of spending (MOF object classes), grouped by function; an estimate. Purchases are other operating spending plus the ministry's own development spending."
+    },
+    {
+      "id": "b-health-grants",
+      "from": "b-health:bottom@0.85",
+      "to": "i-public",
+      "reveal": true,
+      "value": [
+        "split_health_transfers_business"
+      ],
+      "label": [
+        "grants to hospitals {split_health_transfers_business}"
+      ],
+      "labelAt": 0.3,
+      "note": "FY2025 revised estimates by ministry and type of spending (MOF object classes), grouped by function; an estimate. Grants go to government-owned statutory boards, public hospitals, universities and charities, not to private firms."
+    },
+    {
+      "id": "b-economic-to-households",
+      "from": "b-economic:bottom@0.25",
+      "to": "households:top@0.5",
+      "reveal": true,
+      "value": [
+        "split_infrastructure_wages"
+      ],
+      "label": [
+        "wages {split_infrastructure_wages}"
+      ],
+      "labelAt": 0.42,
+      "note": "FY2025 revised estimates by ministry and type of spending (MOF object classes), grouped by function; an estimate. Wages are the ministry's own manpower costs; staff of statutory boards, hospitals and universities are paid from the grants."
+    },
+    {
+      "id": "b-economic-to-businesses",
+      "from": "b-economic:bottom@0.6",
+      "to": "businesses:top@0.45",
+      "reveal": true,
+      "value": [
+        "split_infrastructure_purchases"
+      ],
+      "label": [
+        "purchases {split_infrastructure_purchases}"
+      ],
+      "labelAt": 0.42,
+      "note": "FY2025 revised estimates by ministry and type of spending (MOF object classes), grouped by function; an estimate. Purchases are other operating spending plus the ministry's own development spending."
+    },
+    {
+      "id": "b-admin-to-households",
+      "from": "b-admin:bottom@0.25",
+      "to": "households:top@0.5",
+      "reveal": true,
+      "value": [
+        "split_public_order_wages"
+      ],
+      "label": [
+        "wages {split_public_order_wages}"
+      ],
+      "labelAt": 0.42,
+      "note": "FY2025 revised estimates by ministry and type of spending (MOF object classes), grouped by function; an estimate. Wages are the ministry's own manpower costs; staff of statutory boards, hospitals and universities are paid from the grants."
+    },
+    {
+      "id": "b-admin-to-businesses",
+      "from": "b-admin:bottom@0.6",
+      "to": "businesses:top@0.45",
+      "reveal": true,
+      "value": [
+        "split_public_order_purchases"
+      ],
+      "label": [
+        "purchases {split_public_order_purchases}"
+      ],
+      "labelAt": 0.42,
+      "note": "FY2025 revised estimates by ministry and type of spending (MOF object classes), grouped by function; an estimate. Purchases are other operating spending plus the ministry's own development spending."
+    },
+    {
+      "id": "b-other-to-households",
+      "from": "b-other:bottom@0.25",
+      "to": "households:top@0.5",
+      "reveal": true,
+      "value": [
+        "split_other_wages"
+      ],
+      "label": [
+        "wages {split_other_wages}"
+      ],
+      "labelAt": 0.42,
+      "note": "FY2025 revised estimates by ministry and type of spending (MOF object classes), grouped by function; an estimate. Wages are the ministry's own manpower costs; staff of statutory boards, hospitals and universities are paid from the grants."
+    },
+    {
+      "id": "b-other-to-businesses",
+      "from": "b-other:bottom@0.6",
+      "to": "businesses:top@0.45",
+      "reveal": true,
+      "value": [
+        "split_other_purchases"
+      ],
+      "label": [
+        "purchases {split_other_purchases}"
+      ],
+      "labelAt": 0.42,
+      "note": "FY2025 revised estimates by ministry and type of spending (MOF object classes), grouped by function; an estimate. Purchases are other operating spending plus the ministry's own development spending."
+    },
+    {
+      "id": "b-other-grants",
+      "from": "b-other:bottom@0.85",
+      "to": "h-hdb",
+      "reveal": true,
+      "value": [
+        "split_other_transfers_business"
+      ],
+      "label": [
+        "grants to HDB and other boards {split_other_transfers_business}"
+      ],
+      "labelAt": 0.3,
+      "note": "FY2025 revised estimates by ministry and type of spending (MOF object classes), grouped by function; an estimate. Grants go to government-owned statutory boards, public hospitals, universities and charities, not to private firms."
+    },
+    {
+      "id": "b-interest-to-banks",
+      "from": "b-interest:bottom@0.45",
+      "to": "banks:top@0.5",
+      "reveal": true,
+      "value": "split_interest_interest",
+      "label": [
+        "interest {split_interest_interest}"
+      ],
+      "labelAt": 0.42,
+      "note": "Interest and loan costs on SINGA bonds, which finance long-lived infrastructure such as rail lines."
+    },
+    {
+      "id": "wb-i-wholesale",
+      "from": "i-wholesale",
+      "to": "households",
+      "reveal": true,
+      "showFor": "from",
+      "value": "wagebill_wholesale_retail",
+      "label": [
+        "wages {wagebill_wholesale_retail}",
+        "{emp_wholesale_retail} people"
+      ],
+      "note": "Compensation of employees in this industry, 2025 (national accounts): wages, bonuses and employers' CPF contributions, including foreign workers' pay."
+    },
+    {
+      "id": "cr-i-wholesale",
+      "from": "banks",
+      "to": "i-wholesale",
+      "reveal": true,
+      "showFor": "to",
+      "kind": "detail",
+      "tone": "gray",
+      "label": [
+        "bank credit {credit_wholesale_retail}"
+      ],
+      "note": "Bank loans outstanding to resident firms in this industry at the end of 2025 (a stock, not a yearly flow)."
+    },
+    {
+      "id": "wb-i-manufacturing",
+      "from": "i-manufacturing",
+      "to": "households",
+      "reveal": true,
+      "showFor": "from",
+      "value": "wagebill_manufacturing",
+      "label": [
+        "wages {wagebill_manufacturing}",
+        "{emp_manufacturing} people"
+      ],
+      "note": "Compensation of employees in this industry, 2025 (national accounts): wages, bonuses and employers' CPF contributions, including foreign workers' pay."
+    },
+    {
+      "id": "cr-i-manufacturing",
+      "from": "banks",
+      "to": "i-manufacturing",
+      "reveal": true,
+      "showFor": "to",
+      "kind": "detail",
+      "tone": "gray",
+      "label": [
+        "bank credit {credit_manufacturing}"
+      ],
+      "note": "Bank loans outstanding to resident firms in this industry at the end of 2025 (a stock, not a yearly flow)."
+    },
+    {
+      "id": "wb-i-finance",
+      "from": "i-finance",
+      "to": "households",
+      "reveal": true,
+      "showFor": "from",
+      "value": "wagebill_finance",
+      "label": [
+        "wages {wagebill_finance}",
+        "{emp_finance} people"
+      ],
+      "note": "Compensation of employees in this industry, 2025 (national accounts): wages, bonuses and employers' CPF contributions, including foreign workers' pay."
+    },
+    {
+      "id": "cr-i-finance",
+      "from": "banks",
+      "to": "i-finance",
+      "reveal": true,
+      "showFor": "to",
+      "kind": "detail",
+      "tone": "gray",
+      "label": [
+        "bank credit {credit_finance}"
+      ],
+      "note": "Bank loans outstanding to resident firms in this industry at the end of 2025 (a stock, not a yearly flow)."
+    },
+    {
+      "id": "wb-i-transport",
+      "from": "i-transport",
+      "to": "households",
+      "reveal": true,
+      "showFor": "from",
+      "value": "wagebill_transport",
+      "label": [
+        "wages {wagebill_transport}",
+        "{emp_transport} people"
+      ],
+      "note": "Compensation of employees in this industry, 2025 (national accounts): wages, bonuses and employers' CPF contributions, including foreign workers' pay."
+    },
+    {
+      "id": "cr-i-transport",
+      "from": "banks",
+      "to": "i-transport",
+      "reveal": true,
+      "showFor": "to",
+      "kind": "detail",
+      "tone": "gray",
+      "label": [
+        "bank credit {credit_transport}"
+      ],
+      "note": "Bank loans outstanding to resident firms in this industry at the end of 2025 (a stock, not a yearly flow)."
+    },
+    {
+      "id": "wb-i-public",
+      "from": "i-public",
+      "to": "households",
+      "reveal": true,
+      "showFor": "from",
+      "value": "wagebill_public_services",
+      "label": [
+        "wages {wagebill_public_services}"
+      ],
+      "note": "Compensation of employees in this industry, 2025 (national accounts): wages, bonuses and employers' CPF contributions, including foreign workers' pay."
+    },
+    {
+      "id": "wb-i-realestate",
+      "from": "i-realestate",
+      "to": "households",
+      "reveal": true,
+      "showFor": "from",
+      "value": "wagebill_real_estate",
+      "label": [
+        "wages {wagebill_real_estate}",
+        "{emp_real_estate} people"
+      ],
+      "note": "Compensation of employees in this industry, 2025 (national accounts): wages, bonuses and employers' CPF contributions, including foreign workers' pay."
+    },
+    {
+      "id": "cr-i-realestate",
+      "from": "banks",
+      "to": "i-realestate",
+      "reveal": true,
+      "showFor": "to",
+      "kind": "detail",
+      "tone": "gray",
+      "label": [
+        "bank credit {credit_real_estate}"
+      ],
+      "note": "Bank loans outstanding to resident firms in this industry at the end of 2025 (a stock, not a yearly flow)."
+    },
+    {
+      "id": "wb-i-infocomm",
+      "from": "i-infocomm",
+      "to": "households",
+      "reveal": true,
+      "showFor": "from",
+      "value": "wagebill_info_comm",
+      "label": [
+        "wages {wagebill_info_comm}",
+        "{emp_info_comm} people"
+      ],
+      "note": "Compensation of employees in this industry, 2025 (national accounts): wages, bonuses and employers' CPF contributions, including foreign workers' pay."
+    },
+    {
+      "id": "cr-i-infocomm",
+      "from": "banks",
+      "to": "i-infocomm",
+      "reveal": true,
+      "showFor": "to",
+      "kind": "detail",
+      "tone": "gray",
+      "label": [
+        "bank credit {credit_info_comm}"
+      ],
+      "note": "Bank loans outstanding to resident firms in this industry at the end of 2025 (a stock, not a yearly flow)."
+    },
+    {
+      "id": "wb-i-professional",
+      "from": "i-professional",
+      "to": "households",
+      "reveal": true,
+      "showFor": "from",
+      "value": "wagebill_professional",
+      "label": [
+        "wages {wagebill_professional}",
+        "{emp_professional} people"
+      ],
+      "note": "Compensation of employees in this industry, 2025 (national accounts): wages, bonuses and employers' CPF contributions, including foreign workers' pay."
+    },
+    {
+      "id": "cr-i-professional",
+      "from": "banks",
+      "to": "i-professional",
+      "reveal": true,
+      "showFor": "to",
+      "kind": "detail",
+      "tone": "gray",
+      "label": [
+        "bank credit {credit_professional_admin}"
+      ],
+      "note": "Bank loans outstanding to resident firms in this industry at the end of 2025 (a stock, not a yearly flow)."
+    },
+    {
+      "id": "wb-i-construction",
+      "from": "i-construction",
+      "to": "households",
+      "reveal": true,
+      "showFor": "from",
+      "value": "wagebill_construction",
+      "label": [
+        "wages {wagebill_construction}",
+        "{emp_construction} people"
+      ],
+      "note": "Compensation of employees in this industry, 2025 (national accounts): wages, bonuses and employers' CPF contributions, including foreign workers' pay."
+    },
+    {
+      "id": "cr-i-construction",
+      "from": "banks",
+      "to": "i-construction",
+      "reveal": true,
+      "showFor": "to",
+      "kind": "detail",
+      "tone": "gray",
+      "label": [
+        "bank credit {credit_construction}"
+      ],
+      "note": "Bank loans outstanding to resident firms in this industry at the end of 2025 (a stock, not a yearly flow)."
+    },
+    {
+      "id": "wb-i-admin",
+      "from": "i-admin",
+      "to": "households",
+      "reveal": true,
+      "showFor": "from",
+      "value": "wagebill_admin_support",
+      "label": [
+        "wages {wagebill_admin_support}",
+        "{emp_admin_support} people"
+      ],
+      "note": "Compensation of employees in this industry, 2025 (national accounts): wages, bonuses and employers' CPF contributions, including foreign workers' pay."
+    },
+    {
+      "id": "wb-i-accommodation",
+      "from": "i-accommodation",
+      "to": "households",
+      "reveal": true,
+      "showFor": "from",
+      "value": "wagebill_accommodation_food",
+      "label": [
+        "wages {wagebill_accommodation_food}",
+        "{emp_accommodation_food} people"
+      ],
+      "note": "Compensation of employees in this industry, 2025 (national accounts): wages, bonuses and employers' CPF contributions, including foreign workers' pay."
+    },
+    {
+      "id": "cr-i-accommodation",
+      "from": "banks",
+      "to": "i-accommodation",
+      "reveal": true,
+      "showFor": "to",
+      "kind": "detail",
+      "tone": "gray",
+      "label": [
+        "bank credit {credit_accommodation_food}"
+      ],
+      "note": "Bank loans outstanding to resident firms in this industry at the end of 2025 (a stock, not a yearly flow)."
+    },
+    {
+      "id": "wb-i-other",
+      "from": "i-other",
+      "to": "households",
+      "reveal": true,
+      "showFor": "from",
+      "value": "wagebill_other",
+      "label": [
+        "wages {wagebill_other}"
+      ],
+      "note": "Compensation of employees in this industry, 2025 (national accounts): wages, bonuses and employers' CPF contributions, including foreign workers' pay."
+    },
+    {
+      "id": "cr-i-other",
+      "from": "banks",
+      "to": "i-other",
+      "reveal": true,
+      "showFor": "to",
+      "kind": "detail",
+      "tone": "gray",
+      "label": [
+        "bank credit {credit_other}"
+      ],
+      "note": "Bank loans outstanding to resident firms in this industry at the end of 2025 (a stock, not a yearly flow)."
+    },
+    {
+      "id": "wb-i-hightech",
+      "from": "i-hightech",
+      "to": "households",
+      "reveal": true,
+      "showFor": "from",
+      "value": "wagebill_hightech",
+      "label": [
+        "wages {wagebill_hightech}",
+        "{employees_hightech} tech professionals"
+      ],
+      "note": "Indicative: tech professionals × median tech wage × 12, without bonuses or employer CPF, so likely an underestimate. Overlaps the industries it cuts across."
+    },
+    {
+      "id": "link-gov-public",
+      "from": "government",
+      "to": "i-public",
+      "kind": "detail",
+      "reveal": true,
+      "label": [
+        "runs most public services"
+      ],
+      "note": "Public administration, education and health are mostly produced or paid for by the government and its statutory boards, which employ {general_government_employees} people."
+    },
+    {
+      "id": "link-banks-finance",
+      "from": "banks",
+      "to": "i-finance",
+      "kind": "detail",
+      "reveal": true,
+      "label": [
+        "the industry behind it"
+      ],
+      "note": "Banks, insurers, fund managers and holding companies are the finance industry: value added {va_finance}."
+    },
+    {
+      "id": "link-economic-construction",
+      "from": "b-economic:bottom@0.8",
+      "to": "i-construction",
+      "kind": "detail",
+      "reveal": true,
+      "label": [
+        "of which rail and roads {budget_transport_infrastructure}"
+      ],
+      "note": "Part of transport spending: development spending on MRT lines and roads, built mostly by construction firms."
+    },
+    {
+      "id": "link-infocomm-hightech",
+      "from": "i-infocomm",
+      "to": "i-hightech",
+      "kind": "detail",
+      "reveal": true,
+      "label": [
+        "core of the digital economy"
+      ],
+      "note": "The information and communications industry ({va_ict_sector}) is a third of the digital economy; the rest is digital work in other industries."
+    },
+    {
+      "id": "trade-link-i-manufacturing-x-electronics",
+      "from": "i-manufacturing",
+      "to": "x-electronics",
+      "reveal": true,
+      "tone": "violet",
+      "labelAt": 0.86,
+      "value": "exports_domestic_electronics",
+      "label": [
+        "made here {exports_domestic_electronics}"
+      ],
+      "note": "Domestic exports of electronics (customs basis). The rest of the {exports_electronics_chips} is re-exports."
+    },
+    {
+      "id": "trade-link-i-manufacturing-x-chemicals",
+      "from": "i-manufacturing",
+      "to": "x-chemicals",
+      "reveal": true,
+      "tone": "violet",
+      "labelAt": 0.86,
+      "value": [
+        "exports_domestic_pharma",
+        "exports_domestic_petrochemicals"
+      ],
+      "label": [
+        "pharma {exports_domestic_pharma}; petrochemicals {exports_domestic_petrochemicals}"
+      ],
+      "note": "Domestic exports of pharmaceuticals and petrochemicals (customs basis)."
+    },
+    {
+      "id": "trade-link-i-manufacturing-x-oil",
+      "from": "i-manufacturing",
+      "to": "x-oil",
+      "reveal": true,
+      "tone": "violet",
+      "labelAt": 0.86,
+      "value": "exports_domestic_oil",
+      "label": [
+        "refined fuel and bunkers {exports_domestic_oil}"
+      ],
+      "note": "Oil domestic exports: products of Singapore's refineries and bunker fuel sold to ships (customs basis)."
+    },
+    {
+      "id": "trade-link-i-manufacturing-x-machinery",
+      "from": "i-manufacturing",
+      "to": "x-machinery",
+      "reveal": true,
+      "tone": "violet",
+      "labelAt": 0.86,
+      "value": "exports_domestic_specialised_machinery",
+      "label": [
+        "specialised machinery {exports_domestic_specialised_machinery}"
+      ],
+      "note": "Domestic exports of specialised machinery, including semiconductor equipment (customs basis)."
+    },
+    {
+      "id": "trade-link-i-transport-x-transport",
+      "from": "i-transport",
+      "to": "x-transport",
+      "reveal": true,
+      "tone": "violet",
+      "labelAt": 0.86,
+      "value": "exp_transport",
+      "label": [
+        "{exp_transport} of services"
+      ],
+      "note": "Freight, port and passenger services sold to non-residents (balance of payments, by type of service)."
+    },
+    {
+      "id": "trade-link-i-accommodation-x-tourism",
+      "from": "i-accommodation",
+      "to": "x-tourism",
+      "reveal": true,
+      "tone": "violet",
+      "labelAt": 0.86,
+      "value": "exports_tourism",
+      "label": [
+        "tourism {exports_tourism}"
+      ],
+      "note": "Spending by foreign visitors in hotels, restaurants, shops and casinos counts as a service export."
+    },
+    {
+      "id": "trade-link-i-finance-x-finance",
+      "from": "i-finance",
+      "to": "x-finance",
+      "reveal": true,
+      "tone": "violet",
+      "labelAt": 0.86,
+      "value": "exp_finance",
+      "label": [
+        "financial services {exp_finance}"
+      ],
+      "note": "Financial services sold to non-residents (balance of payments, by type of service)."
+    },
+    {
+      "id": "trade-link-i-professional-x-hq",
+      "from": "i-professional",
+      "to": "x-hq",
+      "reveal": true,
+      "tone": "violet",
+      "labelAt": 0.86,
+      "value": "exp_business_management",
+      "label": [
+        "HQ services {exp_business_management}"
+      ],
+      "note": "Exports are classified by type of service, not by the industry of the firm selling it, so the match to this industry is approximate."
+    },
+    {
+      "id": "trade-link-i-professional-x-advertising",
+      "from": "i-professional",
+      "to": "x-advertising",
+      "reveal": true,
+      "tone": "violet",
+      "labelAt": 0.86,
+      "value": "exp_advertising",
+      "label": [
+        "advertising {exp_advertising}"
+      ],
+      "note": "Exports are classified by type of service, not by the industry of the firm selling it; much of this is sold by regional centres of global internet and media firms."
+    },
+    {
+      "id": "link-wholesale-reexports",
+      "from": "i-wholesale",
+      "to": "x-reexports",
+      "kind": "detail",
+      "reveal": true,
+      "label": [
+        "traders re-export"
+      ],
+      "note": "Wholesalers and distributors import goods and ship them on: re-exports were {exports_reexports}."
+    },
+    {
+      "id": "link-electronics",
+      "from": "m-electronics",
+      "to": "x-electronics",
+      "kind": "detail",
+      "reveal": true,
+      "label": [
+        "chips in, chips out"
+      ],
+      "note": "Singapore imported {imports_electronics} of electronics and re-exported {electronics_reexports}: most of it is the trading hub at work, not equipment installed here."
+    },
+    {
+      "id": "trade-link-businesses-m-fuel",
+      "from": "businesses",
+      "to": "m-fuel",
+      "reveal": true,
+      "tone": "violet",
+      "labelAt": 0.86,
+      "value": "imports_fuel",
+      "label": [
+        "oil {imports_fuel}"
+      ],
+      "note": "Crude oil and products bought by refineries, traders and bunker suppliers; much leaves again as refined fuel and ship fuel."
+    },
+    {
+      "id": "trade-link-businesses-m-machinery",
+      "from": "businesses",
+      "to": "m-machinery",
+      "reveal": true,
+      "tone": "violet",
+      "labelAt": 0.86,
+      "value": "imports_machinery_transport_other",
+      "label": [
+        "machinery {imports_machinery_transport_other}"
+      ],
+      "note": "Non-electronic machinery and transport equipment (customs basis), for investment and for re-export."
+    },
+    {
+      "id": "trade-link-households-m-travel",
+      "from": "s-abroad",
+      "to": "m-travel",
+      "kind": "detail",
+      "reveal": true,
+      "label": [
+        "the same trips, counted as imports"
+      ],
+      "note": "Residents' spending abroad is part of household consumption ({cons_abroad}) and appears in the balance of payments as travel imports ({imp_travel}); the two measures differ slightly."
+    },
+    {
+      "id": "sp-s-misc",
+      "from": "s-misc",
+      "to": "i-finance",
+      "reveal": true,
+      "showFor": "from",
+      "value": "cons_misc_goods_services",
+      "label": [
+        "{cons_misc_goods_services}"
+      ],
+      "note": "Household spending on this product goes mainly to this industry. Spending is classified by product, so the match to industries is approximate."
+    },
+    {
+      "id": "sp-s-housing",
+      "from": "s-housing",
+      "to": "i-realestate",
+      "reveal": true,
+      "showFor": "from",
+      "value": "cons_housing_utilities",
+      "label": [
+        "{cons_housing_utilities}"
+      ],
+      "note": "Household spending on this product goes mainly to this industry. Spending is classified by product, so the match to industries is approximate."
+    },
+    {
+      "id": "sp-s-transport",
+      "from": "s-transport",
+      "to": "i-transport",
+      "reveal": true,
+      "showFor": "from",
+      "value": "cons_transport",
+      "label": [
+        "{cons_transport}"
+      ],
+      "note": "Household spending on this product goes mainly to this industry. Spending is classified by product, so the match to industries is approximate."
+    },
+    {
+      "id": "sp-s-restaurants",
+      "from": "s-restaurants",
+      "to": "i-accommodation",
+      "reveal": true,
+      "showFor": "from",
+      "value": "cons_restaurants_hotels",
+      "label": [
+        "{cons_restaurants_hotels}"
+      ],
+      "note": "Household spending on this product goes mainly to this industry. Spending is classified by product, so the match to industries is approximate."
+    },
+    {
+      "id": "sp-s-recreation",
+      "from": "s-recreation",
+      "to": "i-other",
+      "reveal": true,
+      "showFor": "from",
+      "value": "cons_recreation",
+      "label": [
+        "{cons_recreation}"
+      ],
+      "note": "Household spending on this product goes mainly to this industry. Spending is classified by product, so the match to industries is approximate."
+    },
+    {
+      "id": "sp-s-health",
+      "from": "s-health",
+      "to": "i-public",
+      "reveal": true,
+      "showFor": "from",
+      "value": "cons_health",
+      "label": [
+        "{cons_health}"
+      ],
+      "note": "Household spending on this product goes mainly to this industry. Spending is classified by product, so the match to industries is approximate."
+    },
+    {
+      "id": "sp-s-food",
+      "from": "s-food",
+      "to": "i-wholesale",
+      "reveal": true,
+      "showFor": "from",
+      "value": "cons_food_bev_tobacco",
+      "label": [
+        "{cons_food_bev_tobacco}"
+      ],
+      "note": "Household spending on this product goes mainly to this industry. Spending is classified by product, so the match to industries is approximate."
+    },
+    {
+      "id": "sp-s-education",
+      "from": "s-education",
+      "to": "i-public",
+      "reveal": true,
+      "showFor": "from",
+      "value": "cons_education",
+      "label": [
+        "{cons_education}"
+      ],
+      "note": "Household spending on this product goes mainly to this industry. Spending is classified by product, so the match to industries is approximate."
+    },
+    {
+      "id": "sp-s-furnishings",
+      "from": "s-furnishings",
+      "to": "i-other",
+      "reveal": true,
+      "showFor": "from",
+      "value": "cons_furnishings",
+      "label": [
+        "{cons_furnishings}"
+      ],
+      "note": "Household spending on this product goes mainly to this industry. Spending is classified by product, so the match to industries is approximate."
+    },
+    {
+      "id": "sp-s-communications",
+      "from": "s-communications",
+      "to": "i-infocomm",
+      "reveal": true,
+      "showFor": "from",
+      "value": "cons_communications",
+      "label": [
+        "{cons_communications}"
+      ],
+      "note": "Household spending on this product goes mainly to this industry. Spending is classified by product, so the match to industries is approximate."
+    },
+    {
+      "id": "sp-s-abroad",
+      "from": "s-abroad",
+      "to": "rest-of-world",
+      "reveal": true,
+      "showFor": "from",
+      "tone": "violet",
+      "value": "cons_abroad",
+      "label": [
+        "{cons_abroad}"
+      ],
+      "note": "Spent abroad by Singapore residents: it goes straight to the rest of the world."
+    },
+    {
+      "id": "sp-s-clothing",
+      "from": "s-clothing",
+      "to": "m-consumer",
+      "reveal": true,
+      "showFor": "from",
+      "kind": "detail",
+      "tone": "violet",
+      "label": []
+    },
+    {
+      "id": "sp-s-food-imports",
+      "from": "s-food",
+      "to": "m-food",
+      "reveal": true,
+      "showFor": "from",
+      "kind": "detail",
+      "tone": "violet",
+      "label": []
+    },
+    {
+      "id": "mg-banks-new",
+      "from": "banks",
+      "to": "h-new",
+      "reveal": true,
+      "value": "new_mortgages_volume_2025",
+      "label": [
+        "lends {new_mortgages_volume_2025}"
+      ],
+      "note": "New housing loans granted by banks and finance companies in 2025."
+    },
+    {
+      "id": "mg-cpf-housing",
+      "from": "banks",
+      "to": "h-cpf",
+      "reveal": true,
+      "value": "cpf_withdrawals_housing_2025",
+      "label": [
+        "CPF pays {cpf_withdrawals_housing_2025}"
+      ],
+      "note": "Withdrawn from members' CPF accounts, held by the CPF Board, for home purchases and mortgage instalments ({cpf_withdrawals_housing_2025} in 2025)."
+    },
+    {
+      "id": "mg-hdb-lends",
+      "from": "government",
+      "to": "h-hdb-loans",
+      "kind": "detail",
+      "reveal": true,
+      "label": [
+        "HDB lends"
+      ],
+      "note": "HDB is a statutory board: it lends to flat buyers at a concessionary rate. Households owed it {household_housing_debt_hdb} at the end of 2025."
+    },
+    {
+      "id": "mg-new-builders",
+      "from": "h-new",
+      "to": "i-construction",
+      "kind": "detail",
+      "reveal": true,
+      "label": [
+        "pays for homes"
+      ],
+      "note": "Loan money pays for new homes (to developers) and existing ones (to sellers)."
+    },
+    {
+      "id": "mg-builders-banks",
+      "from": "h-builders",
+      "to": "banks",
+      "kind": "detail",
+      "reveal": true,
+      "label": [
+        "{housing_credit_construction_real_estate} of bank credit"
+      ],
+      "note": "Real-estate developers are the banks' largest business borrowers, so the same housing market drives both household and business credit."
+    },
+    {
+      "id": "mg-realestate-builders",
+      "from": "i-realestate",
+      "to": "h-builders",
+      "kind": "detail",
+      "reveal": true,
+      "label": [
+        "borrows {credit_real_estate}"
+      ]
+    },
+    {
+      "id": "mg-construction-builders",
+      "from": "i-construction",
+      "to": "h-builders",
+      "kind": "detail",
+      "reveal": true,
+      "label": [
+        "borrows {credit_construction}"
+      ]
+    },
+    {
+      "id": "ai-capital",
+      "from": "ai-funding:bottom@0.8",
+      "to": "i-hightech:top@0.75",
+      "lens": "ai",
+      "tone": "blue",
+      "label": "AI start-up funding {ai_core_capital_2025}",
+      "value": "ai_core_capital_2025",
+      "labelAt": 0.3,
+      "labelOffset": [
+        -120,
+        0
+      ],
+      "note": "Venture money raised by Singapore-based AI start-ups in 2025: {ai_capital_raised_2025} raised by all start-ups, {ai_core_share_of_capital} of it by AI companies (EY-Parthenon for Enterprise Singapore)."
+    },
+    {
+      "id": "ai-gov",
+      "from": "ai-funding:left@0.55",
+      "to": "government:right@0.12",
+      "lens": "ai",
+      "tone": "blue",
+      "labelAt": 0.45,
+      "label": [
+        "National AI Strategy",
+        "{ai_national_program_budget}+ over five years"
+      ],
+      "note": "Government pledges are multi-year and not published by year: more than {ai_national_program_budget} for the National AI Strategy 2.0 from 2024, {ai_compute_gov} for AI compute and {ai_rnd_plan_2025_2030} for the National AI R&D Plan. Firms can deduct 400% of up to {ai_eis_deduction_cap} a year of AI spending from taxable income."
+    },
+    {
+      "id": "ai-leak",
+      "from": "i-hightech:top@0.95",
+      "to": "ai-abroad:bottom@0.15",
+      "lens": "ai",
+      "tone": "violet",
+      "labelAt": 0.7,
+      "labelOffset": [
+        120,
+        0
+      ],
+      "label": "chips, cloud, profits abroad",
+      "note": "Imported chips and servers and the profits of foreign-owned firms leave the economy. Electronics imports were {hightech_goods_imports} in 2025, mostly re-exported; income paid abroad was {primary_income_payments}."
+    }
+  ],
+  "groups": [
+    {
+      "id": "budget",
+      "title": "Budget",
+      "subtitle": "Where government money goes · FY2025",
+      "tone": "blue",
+      "x": 267,
+      "y": -728,
+      "w": 1336,
+      "h": 548,
+      "layout": {
+        "side": "top",
+        "cols": 4,
+        "order": [
+          "b-economic",
+          "b-defense",
+          "b-health",
+          "b-other",
+          "b-education",
+          "b-admin",
+          "b-welfare",
+          "b-interest"
+        ]
+      }
+    },
+    {
+      "id": "industries",
+      "title": "Industries",
+      "subtitle": "Value added by industry · 2025",
+      "tone": "green",
+      "x": 2050,
+      "y": -69,
+      "w": 1012,
+      "h": 1208,
+      "layout": {
+        "side": "right",
+        "cols": 3,
+        "order": [
+          "i-hightech",
+          "i-wholesale",
+          "i-manufacturing",
+          "i-finance",
+          "i-transport",
+          "i-public",
+          "i-realestate",
+          "i-infocomm",
+          "i-professional",
+          "i-construction",
+          "i-admin",
+          "i-accommodation",
+          "i-other"
+        ]
+      }
+    },
+    {
+      "id": "exports",
+      "title": "Exports",
+      "subtitle": "What Singapore sells abroad · 2025",
+      "tone": "violet",
+      "x": 171,
+      "y": 1250,
+      "w": 1336,
+      "h": 768,
+      "layout": {
+        "side": "bottom",
+        "cols": 4,
+        "order": [
+          "x-goods",
+          "x-reexports",
+          "x-electronics",
+          "x-machinery",
+          "x-oil",
+          "x-chemicals",
+          "x-services",
+          "x-transport",
+          "x-advertising",
+          "x-finance",
+          "x-hq",
+          "x-tourism"
+        ]
+      }
+    },
+    {
+      "id": "imports",
+      "title": "Imports",
+      "subtitle": "What Singapore buys abroad · 2025",
+      "tone": "violet",
+      "x": 1555,
+      "y": 1250,
+      "w": 1336,
+      "h": 768,
+      "layout": {
+        "side": "bottom",
+        "cols": 4,
+        "order": [
+          "m-goods",
+          "m-electronics",
+          "m-fuel",
+          "m-machinery",
+          "m-consumer",
+          "m-chemicals",
+          "m-services",
+          "m-transport",
+          "m-hq",
+          "m-digital",
+          "m-travel",
+          "m-food"
+        ]
+      }
+    },
+    {
+      "id": "spending",
+      "title": "Household spending",
+      "subtitle": "What households buy · 2025",
+      "tone": "blue",
+      "x": -1192,
+      "y": 41,
+      "w": 1012,
+      "h": 988,
+      "layout": {
+        "side": "left",
+        "cols": 3
+      }
+    },
+    {
+      "id": "mortgages",
+      "title": "Homes and mortgages",
+      "subtitle": "Who owns, who lends · 2025 unless marked",
+      "tone": "amber",
+      "x": -964,
+      "y": 1125,
+      "w": 688,
+      "h": 1208,
+      "layout": {
+        "side": "left",
+        "cols": 2,
+        "order": [
+          "h-owners",
+          "h-hdb",
+          "h-resale",
+          "h-cpf",
+          "h-bank-loans",
+          "h-hdb-loans",
+          "h-new",
+          "h-investors",
+          "h-limits",
+          "h-builders"
+        ]
+      }
+    }
+  ],
+  "about": {
+    "intro": [
+      "A map of how money moves through Singapore's economy: between households, businesses, government, banks and the rest of the world, and down into the budget, industries, trade, household spending and homes.",
+      "Figures are for 2025 and come from official open data; the government budget is for FY2025 (April 2025 to March 2026). Click any box or flow to see its sources."
+    ],
+    "sources": [
+      {
+        "name": "SingStat · Table Builder: GDP by industry",
+        "url": "https://tablebuilder.singstat.gov.sg/table/TS/M015731",
+        "what": "GDP, value added by industry; other Table Builder series give consumption, trade, balance of payments, CPF and the exchange rate (each linked in the source list)"
+      },
+      {
+        "name": "SingStat · Input-Output Tables 2023, primary inputs by final demand",
+        "url": "https://tablebuilder.singstat.gov.sg/api/table/tabledata/C060028",
+        "what": "Ripple effects: import content, value added, wages"
+      },
+      {
+        "name": "MOF · Analysis of Revenue and Expenditure FY2026",
+        "url": "https://isomer-user-content.by.gov.sg/153/b25a4bb9-db1b-428d-ab48-4528e0ee0d37/fy2026_analysis_of_revenue_and_expenditure_2026.pdf",
+        "what": "FY2025 spending by ministry and sector, special transfers, fund top-ups"
+      },
+      {
+        "name": "MOF · Revenue and Expenditure Estimates FY2026/2027",
+        "url": "https://isomer-user-content.by.gov.sg/153/c72498dd-0ea7-459a-a125-3ecaf1023081/fy2026_revenue_and_expenditure_estimates_for_fy2026-fy2027.pdf",
+        "what": "Spending by type (wages, purchases, grants, transfers) for each ministry"
+      },
+      {
+        "name": "Accountant-General's Department · Government Financial Statements FY2025/2026",
+        "url": "https://www.parliament.gov.sg/api/media/860c52ca-a6a1-4bd8-b783-6473684473ea/Cmd.7.2026.pdf",
+        "what": "Audited revenue and taxes, NIRC, overall surplus, government debt and interest"
+      },
+      {
+        "name": "MAS · Data on housing and bridging loans, Q4 2025",
+        "url": "https://www.mas.gov.sg/-/media/mas/statistics/monthly-statistical-bulletin/housing-loans_q4-2025.pdf",
+        "what": "New housing loans, investment-property loans, loan-to-value"
+      },
+      {
+        "name": "MOM · Foreign workforce numbers",
+        "url": "https://www.mom.gov.sg/documents-and-publications/foreign-workforce-numbers",
+        "what": "Work pass holders by type"
+      },
+      {
+        "name": "MOM · Median income by industry, 2001–2025",
+        "url": "https://isomer-user-content.by.gov.sg/411/f4cfbf31-817c-4ca9-a1f3-a335319ce9a0/mrsd_50_Res_Ind_income.xlsx",
+        "what": "Resident wages by industry"
+      },
+      {
+        "name": "HDB resale flat prices · data.gov.sg",
+        "url": "https://data.gov.sg/datasets/d_8b84c4ee58e3cfc0ece0d773c8ca6abc/view",
+        "what": "HDB resale prices and transactions"
+      },
+      {
+        "name": "IMDA · Singapore Digital Economy Report 2026",
+        "url": "https://www.imda.gov.sg/assets/8e4d9951-bc53-4612-80ba-77ee4feaa6da",
+        "what": "Digital economy, tech workforce, firms using AI"
+      },
+      {
+        "name": "IMF · Impact of AI on Singapore's Labor Market (SIP/2024/040)",
+        "url": "https://www.elibrary.imf.org/view/journals/018/2024/040/article-A001-en.xml",
+        "what": "Jobs exposed to AI, likely helped and at risk"
+      }
+    ],
+    "caveats": [
+      "Singapore has no policy interest rate: MAS manages the exchange rate instead. The rate shown is the 3-month SORA, a money-market rate.",
+      "The government ran a surplus, and its large gross debt is not borrowing to spend: it is issued to invest CPF savings and supply the bond market, and the money is invested. Interest on it is paid outside the budget.",
+      "CPF contributions are compulsory saving into each member's own account, not a tax, so tax as a share of GDP is not comparable with countries that have social-security taxes.",
+      "The budget is the central government's for FY2025 (April 2025 to March 2026). Spending by ministry and type uses revised estimates, the latest detail; statutory boards' own spending, the CPF Board and the reserves are outside it.",
+      "Exports are larger than GDP because Singapore is a trading hub: most goods exports are re-exports, and goods trade is counted two ways (national accounts with merchanting for the big flows, customs for products and partners).",
+      "About a third of the people in Singapore are non-residents. They are in GDP, wages and employment, but not in household surveys such as home ownership, resident wage medians or AI exposure.",
+      "Some numbers are calculated here from published ones, such as transfers to households, government purchases, jobs per dollar and AI exposure by industry. They are marked as derived or Estimate in the source list.",
+      "Flows are gross amounts from different accounts and years (calendar 2025, FY2025, 2024 where newer is not published), so they do not add up to a balanced total."
+    ]
+  },
+  "lenses": [
+    {
+      "id": "ai",
+      "button": "AI impact",
+      "buttonShort": "AI",
+      "icon": "trending-up-down",
+      "title": "AI in Singapore's economy",
+      "intro": [
+        "Where AI money comes in, where it spreads, where it leaks abroad, and whose jobs it reaches.",
+        "The cards and flows that carry the story stay lit, and the two cards marked AI exist only here. Industry cards show the share of residents' jobs exposed to AI."
+      ],
+      "highlight": {
+        "nodes": [
+          "rest-of-world",
+          "businesses",
+          "households",
+          "government",
+          "banks",
+          "industries",
+          "x-electronics",
+          "x-reexports",
+          "m-electronics"
+        ],
+        "edges": [
+          "fdi",
+          "trade",
+          "income-abroad",
+          "wages",
+          "household-taxes",
+          "business-taxes",
+          "industries-detail",
+          "exports-detail",
+          "imports-detail",
+          "trade-link-i-manufacturing-x-electronics",
+          "link-electronics",
+          "wb-i-hightech",
+          "wb-i-infocomm",
+          "link-infocomm-hightech"
+        ]
+      },
+      "overlays": {
+        "i-manufacturing": {
+          "bar": "ai_exposure_manufacturing",
+          "barText": "{ai_exposed_persons_manufacturing} residents' jobs exposed · {ai_exposure_manufacturing}",
+          "stats": [
+            {
+              "label": "Residents in highly exposed jobs",
+              "value": "{ai_exposed_persons_manufacturing}",
+              "note": "estimate"
+            },
+            {
+              "label": "Firms using AI, 2025",
+              "value": "{ai_firms_using_manufacturing}",
+              "note": "IMDA, all firms"
+            },
+            {
+              "label": "Firms using AI, 2026",
+              "value": "{ai_firms_using_2026_manufacturing}",
+              "note": "MOM, firms with 10+ staff"
+            }
+          ],
+          "body": [
+            "Covers residents only; foreign workers on the factory floor are mostly in less exposed jobs."
+          ]
+        },
+        "i-construction": {
+          "bar": "ai_exposure_construction",
+          "barText": "{ai_exposed_persons_construction} residents' jobs exposed · {ai_exposure_construction}",
+          "stats": [
+            {
+              "label": "Residents in highly exposed jobs",
+              "value": "{ai_exposed_persons_construction}",
+              "note": "estimate"
+            },
+            {
+              "label": "Firms using AI, 2025",
+              "value": "{ai_firms_using_construction}",
+              "note": "IMDA, all firms"
+            },
+            {
+              "label": "Firms using AI, 2026",
+              "value": "{ai_firms_using_2026_construction}",
+              "note": "MOM, firms with 10+ staff"
+            }
+          ],
+          "body": [
+            "Covers residents only. Most construction workers are foreigners on Work Permits in manual jobs with low exposure, so the share of all jobs exposed is lower than shown."
+          ]
+        },
+        "i-wholesale": {
+          "bar": "ai_exposure_wholesale_retail",
+          "barText": "{ai_exposed_persons_wholesale_retail} residents' jobs exposed · {ai_exposure_wholesale_retail}",
+          "stats": [
+            {
+              "label": "Residents in highly exposed jobs",
+              "value": "{ai_exposed_persons_wholesale_retail}",
+              "note": "estimate"
+            },
+            {
+              "label": "Firms using AI, 2025",
+              "value": "{ai_firms_using_wholesale}",
+              "note": "IMDA, all firms"
+            },
+            {
+              "label": "Firms using AI, 2026",
+              "value": "{ai_firms_using_2026_wholesale}",
+              "note": "MOM, firms with 10+ staff"
+            }
+          ]
+        },
+        "i-accommodation": {
+          "bar": "ai_exposure_accommodation_food",
+          "barText": "{ai_exposed_persons_accommodation_food} residents' jobs exposed · {ai_exposure_accommodation_food}",
+          "stats": [
+            {
+              "label": "Residents in highly exposed jobs",
+              "value": "{ai_exposed_persons_accommodation_food}",
+              "note": "estimate"
+            },
+            {
+              "label": "Firms using AI, 2025",
+              "value": "{ai_firms_using_accommodation_food}",
+              "note": "IMDA, all firms"
+            },
+            {
+              "label": "Firms using AI, 2026",
+              "value": "{ai_firms_using_2026_food_beverage}",
+              "note": "MOM, firms with 10+ staff"
+            }
+          ]
+        },
+        "i-transport": {
+          "bar": "ai_exposure_transport",
+          "barText": "{ai_exposed_persons_transport} residents' jobs exposed · {ai_exposure_transport}",
+          "stats": [
+            {
+              "label": "Residents in highly exposed jobs",
+              "value": "{ai_exposed_persons_transport}",
+              "note": "estimate"
+            },
+            {
+              "label": "Firms using AI, 2025",
+              "value": "{ai_firms_using_transport}",
+              "note": "IMDA, all firms"
+            },
+            {
+              "label": "Firms using AI, 2026",
+              "value": "{ai_firms_using_2026_transport}",
+              "note": "MOM, firms with 10+ staff"
+            }
+          ]
+        },
+        "i-infocomm": {
+          "bar": "ai_exposure_info_comm",
+          "barText": "{ai_exposed_persons_info_comm} residents' jobs exposed · {ai_exposure_info_comm}",
+          "stats": [
+            {
+              "label": "Residents in highly exposed jobs",
+              "value": "{ai_exposed_persons_info_comm}",
+              "note": "estimate"
+            },
+            {
+              "label": "Firms using AI, 2025",
+              "value": "{ai_firms_using_information_communication}",
+              "note": "IMDA, all firms"
+            },
+            {
+              "label": "Firms using AI, 2026",
+              "value": "{ai_firms_using_2026_information_communication}",
+              "note": "MOM, firms with 10+ staff"
+            }
+          ]
+        },
+        "i-finance": {
+          "bar": "ai_exposure_finance",
+          "barText": "{ai_exposed_persons_finance} residents' jobs exposed · {ai_exposure_finance}",
+          "stats": [
+            {
+              "label": "Residents in highly exposed jobs",
+              "value": "{ai_exposed_persons_finance}",
+              "note": "estimate"
+            },
+            {
+              "label": "Firms using AI, 2025",
+              "value": "{ai_firms_using_financial_services}",
+              "note": "IMDA, all firms"
+            },
+            {
+              "label": "Firms using AI, 2026",
+              "value": "{ai_firms_using_2026_financial_services}",
+              "note": "MOM, firms with 10+ staff"
+            }
+          ]
+        },
+        "i-professional": {
+          "bar": "ai_exposure_professional",
+          "barText": "{ai_exposed_persons_professional} residents' jobs exposed · {ai_exposure_professional}",
+          "stats": [
+            {
+              "label": "Residents in highly exposed jobs",
+              "value": "{ai_exposed_persons_professional}",
+              "note": "estimate"
+            },
+            {
+              "label": "Firms using AI, 2025",
+              "value": "{ai_firms_using_professional}",
+              "note": "IMDA, all firms"
+            },
+            {
+              "label": "Firms using AI, 2026",
+              "value": "{ai_firms_using_2026_professional}",
+              "note": "MOM, firms with 10+ staff"
+            }
+          ]
+        },
+        "i-admin": {
+          "bar": "ai_exposure_admin_support",
+          "barText": "{ai_exposed_persons_admin_support} residents' jobs exposed · {ai_exposure_admin_support}",
+          "stats": [
+            {
+              "label": "Residents in highly exposed jobs",
+              "value": "{ai_exposed_persons_admin_support}",
+              "note": "estimate"
+            },
+            {
+              "label": "Firms using AI, 2025",
+              "value": "{ai_firms_using_real_estate_admin}",
+              "note": "IMDA, all firms"
+            },
+            {
+              "label": "Firms using AI, 2026",
+              "value": "{ai_firms_using_2026_admin_support}",
+              "note": "MOM, firms with 10+ staff"
+            }
+          ],
+          "body": [
+            "Firms using AI in 2025 are shown for real estate and administrative services together."
+          ]
+        },
+        "i-realestate": {
+          "bar": "ai_exposure_real_estate",
+          "barText": "{ai_exposed_persons_real_estate} residents' jobs exposed · {ai_exposure_real_estate}",
+          "stats": [
+            {
+              "label": "Residents in highly exposed jobs",
+              "value": "{ai_exposed_persons_real_estate}",
+              "note": "estimate"
+            },
+            {
+              "label": "Firms using AI, 2025",
+              "value": "{ai_firms_using_real_estate_admin}",
+              "note": "IMDA, all firms"
+            },
+            {
+              "label": "Firms using AI, 2026",
+              "value": "{ai_firms_using_2026_real_estate}",
+              "note": "MOM, firms with 10+ staff"
+            }
+          ],
+          "body": [
+            "Left out of the what-if totals: much of this industry's value added is the rent homeowners would pay themselves, which AI does not change. Firms using AI in 2025 are shown for real estate and administrative services together."
+          ]
+        },
+        "i-public": {
+          "bar": "ai_exposure_public_services",
+          "barText": "{ai_exposed_persons_public_services} residents' jobs exposed · {ai_exposure_public_services}",
+          "stats": [
+            {
+              "label": "Residents in highly exposed jobs",
+              "value": "{ai_exposed_persons_public_services}",
+              "note": "estimate"
+            }
+          ],
+          "body": [
+            "Left out of the what-if totals: public services are measured by what they cost, so time AI saves here does not show up as GDP.",
+            "Firms using AI in 2026: education {ai_firms_using_2026_education}, health and social services {ai_firms_using_2026_health_social}."
+          ]
+        },
+        "i-hightech": {
+          "barText": "{employees_hightech} tech professionals · {wage_hightech} median",
+          "stats": [
+            {
+              "label": "Tech professionals",
+              "value": "{employees_hightech}"
+            },
+            {
+              "label": "Information and communications jobs exposed",
+              "value": "{ai_exposure_info_comm}"
+            },
+            {
+              "label": "I&C firms using AI, 2025",
+              "value": "{ai_firms_using_information_communication}"
+            }
+          ],
+          "body": [
+            "There is no exposure estimate for the digital economy as such; the information and communications card shows its core. It overlaps the other industries and is left out of the what-if."
+          ]
+        },
+        "i-other": {
+          "stats": [],
+          "body": [
+            "No exposure estimate matches this group (utilities, arts, casinos, personal and domestic services), so it is left out of the what-if. Most migrant domestic workers, counted here, are in jobs with low exposure."
+          ]
+        },
+        "households": {
+          "bar": "ai_exposed_share_total",
+          "barText": "{ai_exposed_persons_total} residents in AI-exposed jobs · {ai_exposed_share_total}",
+          "body": [
+            "The IMF finds {ai_exposed_share_total} of employed residents in jobs highly exposed to AI. They split almost evenly: {ai_helped_share_total} of all workers are likely to be helped by AI, {ai_replace_share_total} are exposed with a real risk of replacement.",
+            "Women are more exposed than men ({ai_exposed_share_women} against {ai_exposed_share_men}) and more often at risk ({ai_replace_share_women} against {ai_replace_share_men}).",
+            "Non-resident workers are not in these figures; most Work Permit holders do manual jobs with low exposure."
+          ],
+          "stats": [
+            {
+              "label": "Residents in exposed jobs",
+              "value": "{ai_exposed_persons_total}"
+            },
+            {
+              "label": "Likely helped",
+              "value": "{ai_helped_persons_total}"
+            },
+            {
+              "label": "At risk of replacement",
+              "value": "{ai_replace_persons_total}"
+            },
+            {
+              "label": "Jobs AI could largely automate",
+              "value": "{amro_ai_automation_share}",
+              "note": "AMRO/ILO"
+            },
+            {
+              "label": "Workers using AI tools, 2026",
+              "value": "{workers_using_ai_2026}"
+            }
+          ]
+        },
+        "government": {
+          "barText": "More than {ai_national_program_budget} pledged for AI over five years",
+          "body": [
+            "The National AI Strategy 2.0 has more than {ai_national_program_budget} over five years from 2024, {ai_compute_gov} more goes to AI compute and {ai_rnd_plan_2025_2030} to AI research in 2025–2030; the Enterprise Compute Initiative adds {enterprise_compute_initiative}. The wider Research, Innovation and Enterprise 2030 plan is {rie2030_budget}.",
+            "Firms may deduct 400% of up to {ai_eis_deduction_cap} a year of qualifying AI spending. With low tax rates and no capital gains tax, extra AI profits bring the state less than in high-tax countries."
+          ],
+          "stats": [
+            {
+              "label": "National AI Strategy",
+              "value": "{ai_national_program_budget}",
+              "note": "five years"
+            },
+            {
+              "label": "AI compute",
+              "value": "{ai_compute_gov}"
+            },
+            {
+              "label": "AI R&D plan, 2025–2030",
+              "value": "{ai_rnd_plan_2025_2030}"
+            },
+            {
+              "label": "Target: AI practitioners",
+              "value": "{ai_practitioners_target}"
+            }
+          ]
+        }
+      },
+      "steps": [
+        {
+          "id": "in",
+          "title": "Money in: start-ups and Big Tech compute",
+          "focus": [
+            "ai-funding",
+            "i-hightech"
+          ],
+          "body": [
+            "Singapore start-ups raised {ai_capital_raised_2025} in 2025, and {ai_core_share_of_capital} of it went to AI companies. The larger sums are cloud and data-centre pledges: {aws_investment_sg} from AWS by 2028 and {microsoft_investment_sg} from Microsoft by 2029.",
+            "Nvidia's 'Singapore' revenue, {nvidia_revenue_billed_singapore_fy2025} in its year to January 2025, is where its customers are billed, not where the chips are used, and it is not in Singapore's data."
+          ],
+          "stats": [
+            {
+              "label": "Raised, all start-ups",
+              "value": "{ai_capital_raised_2025}"
+            },
+            {
+              "label": "Of it, AI",
+              "value": "{ai_core_capital_2025}"
+            },
+            {
+              "label": "Cloud pledges (AWS)",
+              "value": "{aws_investment_sg}",
+              "note": "by 2028"
+            },
+            {
+              "label": "FDI into Singapore",
+              "value": "{fdi_into_country}",
+              "note": "all industries"
+            }
+          ]
+        },
+        {
+          "id": "spread",
+          "title": "Spreads: digital work, wages, taxes",
+          "focus": [
+            "i-hightech",
+            "i-infocomm",
+            "households",
+            "government"
+          ],
+          "body": [
+            "The digital economy, IMDA's measure of digital work across all industries, added {va_hightech}, {va_hightech_share_pct} of GDP. {employees_hightech} tech professionals earn a median {wage_hightech} a month, against {wage_total} for all full-time residents.",
+            "{ai_firms_using_2025} of firms used AI in 2025 ({ai_firms_using_information_communication} in information and communications, {ai_firms_using_nonsme_2025} of larger firms). A separate survey of firms with 10 or more staff found {ai_firms_using_2026} using it in early 2026.",
+            "Wages come back as income tax and profits as corporate tax, both at low rates; there is no capital gains tax on start-up exits."
+          ],
+          "stats": [
+            {
+              "label": "Digital economy",
+              "value": "{va_hightech}"
+            },
+            {
+              "label": "Tech professionals",
+              "value": "{employees_hightech}"
+            },
+            {
+              "label": "Firms using AI, 2025",
+              "value": "{ai_firms_using_2025}"
+            },
+            {
+              "label": "Workers using AI tools, 2026",
+              "value": "{workers_using_ai_2026}"
+            }
+          ]
+        },
+        {
+          "id": "leak",
+          "title": "Leaks: chips pass through, profits go abroad",
+          "focus": [
+            "ai-abroad",
+            "x-electronics",
+            "rest-of-world"
+          ],
+          "body": [
+            "Most AI hardware that enters Singapore leaves again: {hightech_goods_imports} of electronics came in during 2025 and {electronics_reexports} was re-exported. Data centres use about {data_centers_electricity_share} of the country's electricity.",
+            "Foreign-owned firms produce {foreign_affiliates_va_share} of business value added, and {primary_income_payments} of income was paid abroad in 2025, so a large part of any AI profit belongs to owners elsewhere."
+          ],
+          "stats": [
+            {
+              "label": "Electronics imports",
+              "value": "{hightech_goods_imports}"
+            },
+            {
+              "label": "Electronics re-exports",
+              "value": "{electronics_reexports}"
+            },
+            {
+              "label": "Income paid abroad",
+              "value": "{primary_income_payments}"
+            },
+            {
+              "label": "Foreign-owned share of value added",
+              "value": "{foreign_affiliates_va_share}",
+              "note": "2024"
+            }
+          ]
+        },
+        {
+          "id": "jobs",
+          "title": "Jobs: who is exposed",
+          "focus": [
+            "industries"
+          ],
+          "body": [
+            "{ai_exposed_share_total} of employed residents work in jobs highly exposed to AI, about {ai_exposed_persons_total} people. For about half of them AI is more likely to help: {ai_helped_share_total} of all workers are likely helped and {ai_replace_share_total}, about {ai_replace_persons_total}, are exposed with a real risk of replacement. There is no split of that risk by industry.",
+            "By our estimate exposure is highest in finance ({ai_exposure_finance}), information and communications ({ai_exposure_info_comm}) and professional services ({ai_exposure_professional}), lowest in transport ({ai_exposure_transport}) and hotels and food ({ai_exposure_accommodation_food}).",
+            "So far few firms cut jobs because of AI: {ai_firms_reduced_headcount} of AI-using firms reduced headcount."
+          ],
+          "stats": [
+            {
+              "label": "Residents in exposed jobs",
+              "value": "{ai_exposed_persons_total}"
+            },
+            {
+              "label": "Likely helped",
+              "value": "{ai_helped_persons_total}"
+            },
+            {
+              "label": "At risk of replacement",
+              "value": "{ai_replace_persons_total}"
+            },
+            {
+              "label": "AI users that cut headcount",
+              "value": "{ai_firms_reduced_headcount}"
+            }
+          ]
+        }
+      ],
+      "scenario": {
+        "title": "What if AI pays off",
+        "label": "Output gain in AI-exposed jobs",
+        "max": 5,
+        "step": 0.25,
+        "body": [
+          "Suppose AI lets people in exposed jobs produce more in the same hours. For comparison, AMRO's scenarios for Singapore put AI's boost to productivity growth between {ai_productivity_low} and {ai_productivity_high}, and its baseline adds about {ai_output_gain_longrun} to potential output in the long run."
+        ],
+        "sectors": [
+          {
+            "node": "i-manufacturing",
+            "va": "va_manufacturing",
+            "exposure": "ai_exposure_manufacturing",
+            "wagebill": "wagebill_manufacturing"
+          },
+          {
+            "node": "i-construction",
+            "va": "va_construction",
+            "exposure": "ai_exposure_construction",
+            "wagebill": "wagebill_construction"
+          },
+          {
+            "node": "i-wholesale",
+            "va": "va_wholesale_retail",
+            "exposure": "ai_exposure_wholesale_retail",
+            "wagebill": "wagebill_wholesale_retail"
+          },
+          {
+            "node": "i-accommodation",
+            "va": "va_accommodation_food",
+            "exposure": "ai_exposure_accommodation_food",
+            "wagebill": "wagebill_accommodation_food"
+          },
+          {
+            "node": "i-transport",
+            "va": "va_transport",
+            "exposure": "ai_exposure_transport",
+            "wagebill": "wagebill_transport"
+          },
+          {
+            "node": "i-infocomm",
+            "va": "va_info_comm",
+            "exposure": "ai_exposure_info_comm",
+            "wagebill": "wagebill_info_comm"
+          },
+          {
+            "node": "i-finance",
+            "va": "va_finance",
+            "exposure": "ai_exposure_finance",
+            "wagebill": "wagebill_finance"
+          },
+          {
+            "node": "i-professional",
+            "va": "va_professional",
+            "exposure": "ai_exposure_professional",
+            "wagebill": "wagebill_professional"
+          },
+          {
+            "node": "i-admin",
+            "va": "va_admin_support",
+            "exposure": "ai_exposure_admin_support",
+            "wagebill": "wagebill_admin_support"
+          }
+        ],
+        "incomeTaxRate": [
+          "income_tax_on_wages",
+          "compensation_of_employees_total"
+        ],
+        "corporateTaxRate": [
+          "corporate_tax",
+          "gross_operating_surplus_and_mixed_income"
+        ],
+        "importContent": "io_import_content_industry_ict",
+        "domesticValueAdded": "io_domestic_va_share_industry_ict",
+        "targets": {
+          "wages": "households",
+          "tax": "government",
+          "profits": "businesses",
+          "imports": "ai-abroad"
+        },
+        "note": "A scenario, not a forecast: one year, first round only. It leaves out job losses, prices and who captures the gain. Exposure covers residents only but is applied to each industry's whole value added, which overstates the gain where foreign workers do most of the work (construction, manufacturing). Real estate, public services, other industries and the digital economy are left out of the totals (see their cards)."
+      },
+      "method": [
+        "Exposure: the IMF's 2024 Selected Issues paper on AI and Singapore's labour market, {ai_exposed_share_total} of employed residents in highly exposed jobs, using the 2022 Labour Force Survey. By industry it is our estimate: each industry's occupation mix in the June 2025 Labour Force Survey with the IMF's occupation mapping, calibrated to the IMF total. Residents only.",
+        "Exposed workers: June 2025 employed residents × the exposure share. The IMF's split between likely helped and at risk is economy-wide only.",
+        "Funding: EY-Parthenon for Enterprise Singapore, Singapore Venture Funding Landscape 2025 (industry data). Cloud pledges are company announcements; Nvidia's billing figures come from its filings.",
+        "What-if: extra value added = gain × exposed share × the industry's 2025 value added. The wage part follows each industry's compensation of employees ÷ value added; the rest is profit. Taxes use average rates (personal income tax ÷ compensation of employees; corporate tax ÷ operating surplus), which are low in Singapore. Extra imports use the import content of the information and communications industry (SingStat input-output table, 2023).",
+        "Figures marked Estimate are derived here; Industry data comes from non-official sources. Everything else is official."
+      ]
+    }
+  ]
+}
