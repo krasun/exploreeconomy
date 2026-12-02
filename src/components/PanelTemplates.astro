@@ -108,6 +108,7 @@ const shareMap = (n: RenderNode) => new Map([...n.impact.out, ...n.impact.in].ma
   <template data-tpl="about">
     <p class="eyebrow">About</p>
     <h2>{canvas.title}, {dataset.year}</h2>
+    <p class="credit">Made by <a href="https://dmytrokrasun.com" target="_blank" rel="noopener">Dmytro Krasun</a></p>
     {(canvas.about?.intro ?? []).map((t) => <p><T t={t} /></p>)}
     <p>
       Amounts are in current prices. Switch between NIS and USD at the bottom right; dollars use
@@ -139,6 +140,5 @@ const shareMap = (n: RenderNode) => new Map([...n.impact.out, ...n.impact.in].ma
         <ul class="caveats tech">{dataset.caveats.map((c) => <li>{c}</li>)}</ul>
       </details>
     )}
-    <p class="fine credit">Made by <a href="https://dmytrokrasun.com" target="_blank" rel="noopener">Dmytro Krasun</a></p>
   </template>
 
