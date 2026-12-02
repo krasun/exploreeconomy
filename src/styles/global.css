@@ -761,5 +761,10 @@ button, a, [role='button'], summary {
     background: var(--hover); color: var(--ink);
     font: 500 13.5px var(--sans);
   }
-  .panel.is-collapsed .sheet-toggle:active .sheet-hint { transform: scale(0.96); }
+  /* press feedback the moment a finger lands on the peek, not on release */
+  .sheet-hint { transition: transform 120ms cubic-bezier(0.2, 0.7, 0.2, 1), background 120ms; }
+  .panel.is-collapsed .sheet-toggle:active .sheet-hint { transform: scale(0.96); background: var(--border); }
+  .sheet-toggle:active::before { background: var(--ink-faint); }
+  /* the sheet sits over the bottom corners: hide the zoom and currency controls instead of leaving them half covered (pinch still zooms) */
+  .app:has(> .panel:not([hidden])) :is(.controls, .cur-float) { visibility: hidden; }
 }
