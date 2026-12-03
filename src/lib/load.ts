@@ -102,6 +102,7 @@ export interface RenderLens {
   icon?: string;
   title: string;
   intro: string[];
+  post?: { title: string; url: string };
   overlays: Record<string, { barRatio?: number; barText?: string; stats: Stat[]; body: string[] }>;
   steps: { id: string; title: string; focus: string[]; body: string[]; stats: Stat[] }[];
   scenario?: { title: string; label: string; body: string[]; note?: string; payload: ScenarioPayload };
@@ -370,6 +371,7 @@ function resolveLens(l: Lens, file: string, ds: Dataset, nodes: RenderNode[], ed
     icon: l.icon,
     title: l.title,
     intro: l.intro.map(f),
+    post: l.post,
     overlays,
     steps,
     scenario,

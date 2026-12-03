@@ -44,6 +44,8 @@ export const lensSchema = z.object({
   /** Panel heading. */
   title: z.string(),
   intro: z.array(z.string()).default([]),
+  /** A write-up of this story, linked under the intro. */
+  post: z.object({ title: z.string(), url: z.string().url() }).optional(),
   /** Nodes and edges that carry the story; everything else fades while the lens is on. Group ids light up all their members. */
   highlight: z.object({ nodes: z.array(z.string()).default([]), edges: z.array(z.string()).default([]) }),
   /** Extra lines on cards and in their panels while the lens is on. */

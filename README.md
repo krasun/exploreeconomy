@@ -21,6 +21,8 @@ Click any box or flow for details, ripple effects and sources:
 
 ### AI impact
 
+Background and findings: [AI and an economy built on technology](https://dmytrokrasun.com/posts/ai-and-an-economy-built-on-technology/).
+
 The **AI impact** button tells a second story on the same map: how AI money moves through the economy.
 The cards and flows that carry it stay lit and the rest fades. A panel walks through it in steps, each with
 a *Show on map* button:
