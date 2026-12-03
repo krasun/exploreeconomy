@@ -673,12 +673,6 @@ export function initCanvas(root: HTMLElement) {
   function setMode(mode: 'chart' | 'game') {
     document.documentElement.dataset.mode = mode;
     modeBtn?.setAttribute('aria-pressed', String(mode === 'game'));
-    // the button names what it switches to
-    const label = mode === 'game' ? 'Chart view' : 'Game view';
-    modeBtn?.setAttribute('aria-label', label);
-    modeBtn?.setAttribute('title', label);
-    const text = modeBtn?.querySelector('[data-mode-label]');
-    if (text) text.textContent = label;
     document.querySelector('meta[name="theme-color"]')?.setAttribute('content', mode === 'game' ? '#0a0f1c' : '#fafafa');
     try { localStorage.setItem(MODE_KEY, mode); } catch { /* storage unavailable */ }
   }

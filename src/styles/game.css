@@ -1,4 +1,4 @@
-/* Game view: the same canvas, same data, reskinned like a strategy-game board.
+/* Playful view: the same canvas, same data, reskinned like a strategy-game board.
    Switched by the round button floating top right on the board (data-mode on <html>), remembered like a theme.
    Scoped to .app so the home page keeps the chart look. */
 
@@ -30,7 +30,6 @@
   font: 500 13.5px var(--sans);
   transition: max-width 220ms var(--ease-out), opacity 160ms var(--ease-out), margin 220ms var(--ease-out);
 }
-:root[data-mode='game'] .mode-label { font: 600 12.5px var(--mono); text-transform: uppercase; letter-spacing: 0.04em; }
 .mode-float:focus-visible .mode-label { max-width: 120px; opacity: 1; margin: 0 8px 0 4px; }
 .mode-float:active { transform: scale(0.94); }
 @media (hover: hover) and (pointer: fine) {
@@ -272,7 +271,7 @@
   border-bottom: 1px solid #2a3a5e;
   box-shadow: 0 1px 0 rgba(245, 197, 66, 0.25), 0 8px 24px -8px rgba(0, 0, 0, 0.8);
 }
-:root[data-mode='game'] .title-block h1 { font-family: var(--mono); text-transform: uppercase; letter-spacing: 0.08em; color: var(--gold); }
+:root[data-mode='game'] .title-block h1 { font-family: var(--mono); text-transform: uppercase; letter-spacing: -0.01em; color: var(--gold); }
 :root[data-mode='game'] .caption { border-color: #2a3a5e; border-radius: 4px; }
 :root[data-mode='game'] .jump { border-radius: 4px; box-shadow: inset 0 0 0 1px #24324f; }
 :root[data-mode='game'] .jump button { border-radius: 3px; font-family: var(--mono); text-transform: uppercase; font-size: 12px; letter-spacing: 0.04em; }
