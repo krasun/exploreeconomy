@@ -18,9 +18,12 @@ html:has(> body.page), body.page { overscroll-behavior: auto; }
 .home-head h1 { margin: 0; font-size: 40px; line-height: 1.1; font-weight: 600; letter-spacing: -0.035em; }
 .home-head p { margin: 12px 0 0; max-width: 520px; font-size: 17px; color: var(--ink-soft); }
 
+.list { max-width: 560px; }
+.list-bar { display: flex; align-items: center; justify-content: flex-end; gap: 10px; margin-bottom: 10px; }
+.list-label { font-size: 13px; color: var(--ink-faint); }
+
 .countries {
   list-style: none; margin: 0; padding: 0;
-  max-width: 560px;
   background: var(--card);
   border-radius: 14px;
   box-shadow: var(--card-shadow);
