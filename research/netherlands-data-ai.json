@@ -1,0 +1,1313 @@
+{
+  "area": "ai",
+  "figures": {
+    "ai_exposed_share_total": {
+      "label": "Jobs highly exposed to AI",
+      "value": 64.9,
+      "unit": "percent",
+      "basis": "Share of employed persons (15+, 2025) in highly AI-exposed occupations (ISCO 1-4)",
+      "source": "Derived: Eurostat lfsa_eisn2 (EU-LFS 2025, NACE x ISCO major group) and lfsa_egai2d (ISCO 2-digit), with the IMF exposure/complementarity occupation mapping",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_eisn2?geo=NL&sex=T&unit=THS_PER&sinceTimePeriod=2023",
+      "note": "Own estimate from Eurostat EU-LFS 2025 (employed persons 15+, NACE section x ISCO-08 major group, lfsa_eisn2), using the IMF exposure/complementarity framework (Felten et al. AIOE + Pizzinelli et al. 2023) as applied in IMF SIP/2026/061 for Israel: highly exposed = ISCO 1-4 (managers, professionals, technicians/associate professionals, clerical). At risk (high exposure, low complementarity) = clerical (ISCO 4) + business & administration and ICT professionals (ISCO 24+25: 61.8% of professionals outside health and teaching, national 2-digit mix, lfsa_egai2d) + ICT technicians (ISCO 35: 4.5% of ISCO 3). Health professionals (ISCO 22) are all placed in Q and teaching professionals (ISCO 23) in P. Likely helped = exposed minus at risk. Not covered: sales workers (ISCO 52), which the IMF Israel paper counts as exposed/low-complementarity, are left in low exposure because LFS does not split ISCO 5 by industry. Suppressed small LFS cells counted as 0; 'no response' rows excluded. No IMF/OECD/CPB paper publishes these shares for the Netherlands. Total over NACE A-U = 9659.0k employed with known industry. Cross-check: IMF puts advanced economies at ~60% (Cazzaniga et al. 2024); Israel 67.2% (IMF). DNB (Nov 2026, Eloundou GPT-exposure measure) finds ~half of workers in jobs where AI can speed up >=40% of tasks and ~a quarter at >=50% (see dnb_ai_exposed_share_40/50).",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_helped_share_total": {
+      "label": "Exposed, likely helped by AI",
+      "value": 41.2,
+      "unit": "percent",
+      "basis": "High exposure, high complementarity, share of employed persons 2025",
+      "source": "Derived: Eurostat lfsa_eisn2 (EU-LFS 2025, NACE x ISCO major group) and lfsa_egai2d (ISCO 2-digit), with the IMF exposure/complementarity occupation mapping",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_egai2d?geo=NL&sex=T&unit=THS_PER&age=Y_GE15&time=2025",
+      "note": "Own estimate from Eurostat EU-LFS 2025 (employed persons 15+, NACE section x ISCO-08 major group, lfsa_eisn2), using the IMF exposure/complementarity framework (Felten et al. AIOE + Pizzinelli et al. 2023) as applied in IMF SIP/2026/061 for Israel: highly exposed = ISCO 1-4 (managers, professionals, technicians/associate professionals, clerical). At risk (high exposure, low complementarity) = clerical (ISCO 4) + business & administration and ICT professionals (ISCO 24+25: 61.8% of professionals outside health and teaching, national 2-digit mix, lfsa_egai2d) + ICT technicians (ISCO 35: 4.5% of ISCO 3). Health professionals (ISCO 22) are all placed in Q and teaching professionals (ISCO 23) in P. Likely helped = exposed minus at risk. Not covered: sales workers (ISCO 52), which the IMF Israel paper counts as exposed/low-complementarity, are left in low exposure because LFS does not split ISCO 5 by industry. Suppressed small LFS cells counted as 0; 'no response' rows excluded. No IMF/OECD/CPB paper publishes these shares for the Netherlands. Israel (IMF): 44.1%.",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_replace_share_total": {
+      "label": "Exposed, at risk of replacement",
+      "value": 23.7,
+      "unit": "percent",
+      "basis": "High exposure, low complementarity, share of employed persons 2025",
+      "source": "Derived: Eurostat lfsa_eisn2 (EU-LFS 2025, NACE x ISCO major group) and lfsa_egai2d (ISCO 2-digit), with the IMF exposure/complementarity occupation mapping",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_egai2d?geo=NL&sex=T&unit=THS_PER&age=Y_GE15&time=2025",
+      "note": "Own estimate from Eurostat EU-LFS 2025 (employed persons 15+, NACE section x ISCO-08 major group, lfsa_eisn2), using the IMF exposure/complementarity framework (Felten et al. AIOE + Pizzinelli et al. 2023) as applied in IMF SIP/2026/061 for Israel: highly exposed = ISCO 1-4 (managers, professionals, technicians/associate professionals, clerical). At risk (high exposure, low complementarity) = clerical (ISCO 4) + business & administration and ICT professionals (ISCO 24+25: 61.8% of professionals outside health and teaching, national 2-digit mix, lfsa_egai2d) + ICT technicians (ISCO 35: 4.5% of ISCO 3). Health professionals (ISCO 22) are all placed in Q and teaching professionals (ISCO 23) in P. Likely helped = exposed minus at risk. Not covered: sales workers (ISCO 52), which the IMF Israel paper counts as exposed/low-complementarity, are left in low exposure because LFS does not split ISCO 5 by industry. Suppressed small LFS cells counted as 0; 'no response' rows excluded. No IMF/OECD/CPB paper publishes these shares for the Netherlands. Nationally: clerical 807.3k + business/admin and ICT professionals 1,452.1k + ICT technicians 76.1k = 2,335.5k. Israel (IMF): 23.1%.",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_low_share_total": {
+      "label": "Low exposure to AI",
+      "value": 35.1,
+      "unit": "percent",
+      "basis": "Employed persons in ISCO 5-9 and armed forces, 2025",
+      "source": "Derived: Eurostat lfsa_eisn2 (EU-LFS 2025, NACE x ISCO major group) and lfsa_egai2d (ISCO 2-digit), with the IMF exposure/complementarity occupation mapping",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_eisn2?geo=NL&sex=T&unit=THS_PER&sinceTimePeriod=2023",
+      "note": "100 - ai_exposed_share_total. Service & sales, farm, craft, machine operators, elementary occupations.",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_exposed_share_men": {
+      "label": "Men in highly exposed jobs",
+      "value": 62.5,
+      "unit": "percent",
+      "basis": "Share of employed men (15+, 2025) in ISCO 1-4",
+      "source": "Derived: Eurostat lfsa_egais (EU-LFS 2025, occupation by sex)",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_egais?geo=NL&age=Y_GE15&unit=THS_PER&time=2025",
+      "note": "(414.9+1678.9+820.2+337.2)/(5227.7-29.6 no response) = 62.5%. Helped/at-risk split by sex not computed (teaching/health professionals by sex not in the same table).",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_exposed_share_women": {
+      "label": "Women in highly exposed jobs",
+      "value": 67.0,
+      "unit": "percent",
+      "basis": "Share of employed women (15+, 2025) in ISCO 1-4",
+      "source": "Derived: Eurostat lfsa_egais (EU-LFS 2025, occupation by sex)",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_egais?geo=NL&age=Y_GE15&unit=THS_PER&time=2025",
+      "note": "(177.9+1583.1+882.0+470.1)/(4671.3-22.1) = 67.0%. Women are more often clerical (470k vs 337k men), the most at-risk group.",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "dnb_ai_exposed_share_50": {
+      "label": "Workers whose tasks AI could speed up by half or more (DNB)",
+      "value": 25,
+      "unit": "percent",
+      "basis": "Share of the workforce in occupations where AI can speed up at least 50% of tasks (Eloundou et al. 2024, average of the two beta measures), CBS employment Q2 2026",
+      "source": "DNB Analysis 'The economic impact of AI in the Netherlands' (Hoeberichts, Klaver, Van Moock, Ruland, Swierstra; Nov 2026), section 3.1 and Figure 7",
+      "url": "https://www.dnb.nl/media/0jwng5tp/the-economic-impact-of-ai-in-the-netherlands.pdf",
+      "note": "Text: 'around a quarter of the workforce are in jobs where AI can speed up the performance of at least half of their tasks'. Rounded in the source. Measures technical potential, not use or job loss. Netherlands equivalent of a central-bank estimate (Israel: boi_ai_replaceable_share slot).",
+      "derived": false,
+      "tier": "official"
+    },
+    "dnb_ai_exposed_share_40": {
+      "label": "Workers whose tasks AI could speed up by 40% or more (DNB)",
+      "value": 50,
+      "unit": "percent",
+      "basis": "As dnb_ai_exposed_share_50 with a 40%-of-tasks threshold",
+      "source": "DNB Analysis 'The economic impact of AI in the Netherlands' (Hoeberichts, Klaver, Van Moock, Ruland, Swierstra; Nov 2026), section 3.1 and Figure 7",
+      "url": "https://www.dnb.nl/media/0jwng5tp/the-economic-impact-of-ai-in-the-netherlands.pdf",
+      "note": "Text: 'If the threshold is set at 40% of tasks, this amounts to around half of the workforce.'",
+      "derived": false,
+      "tier": "official"
+    },
+    "dnb_ai_exposed_highly_educated_share": {
+      "label": "Highly educated among workers in high-exposure jobs (DNB)",
+      "value": 62,
+      "unit": "percent",
+      "basis": "HBO/university graduates as share of workers in high-exposure occupations (vs 45% of all workers)",
+      "source": "DNB Analysis 'The economic impact of AI in the Netherlands' (Hoeberichts, Klaver, Van Moock, Ruland, Swierstra; Nov 2026), section 3.1 and Figure 7",
+      "url": "https://www.dnb.nl/media/0jwng5tp/the-economic-impact-of-ai-in-the-netherlands.pdf",
+      "note": "Software developers, accountants and policy advisers score highest; cleaners and carers are large, low-exposure groups.",
+      "derived": false,
+      "tier": "official"
+    },
+    "cbs_workers_think_ai_can_do_work": {
+      "label": "Workers who think AI could partly do their job",
+      "value": 41,
+      "unit": "percent",
+      "basis": "Share of people in paid work who think their work can partly be replaced by AI (CBS survey)",
+      "source": "CBS news 2026/09 'Bijna helft werkenden denkt dat AI werk kan doen'",
+      "url": "https://www.cbs.nl/nl-nl/nieuws/2026/09/bijna-helft-werkenden-denkt-dat-ai-werk-kan-doen",
+      "note": "Perception survey, not an exposure measure. Seen in search results (CBS release Feb 2026); survey year 2025.",
+      "derived": false,
+      "tier": "official"
+    },
+    "ai_exposure_manufacturing": {
+      "label": "Jobs highly exposed to AI: manufacturing",
+      "value": 60.2,
+      "unit": "percent",
+      "basis": "Share of employed persons in ISCO 1-4, NACE C, EU-LFS 2025",
+      "source": "Derived: Eurostat lfsa_eisn2 (EU-LFS 2025, NACE x ISCO major group) and lfsa_egai2d (ISCO 2-digit), with the IMF exposure/complementarity occupation mapping",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_eisn2?geo=NL&sex=T&unit=THS_PER&sinceTimePeriod=2023",
+      "note": "LFS employed 792.6k. Clerical alone 10.5%. See ai_exposed_share_total for the rule.",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_replace_manufacturing": {
+      "label": "Exposed and at risk of replacement: manufacturing",
+      "value": 25.9,
+      "unit": "percent",
+      "basis": "High exposure, low complementarity, share of all employed in NACE C, EU-LFS 2025",
+      "source": "Derived: Eurostat lfsa_eisn2 (EU-LFS 2025, NACE x ISCO major group) and lfsa_egai2d (ISCO 2-digit), with the IMF exposure/complementarity occupation mapping",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_egai2d?geo=NL&sex=T&unit=THS_PER&age=Y_GE15&time=2025",
+      "note": "Clerical + share of professionals that are business/admin or ICT (national 2-digit mix outside health/teaching, 61.8%) + ICT technicians (4.5% of ISCO 3). The national mix is a strong assumption for single industries (e.g. ICT professionals are a larger share in J, so J is likely understated). Likely helped: 34.2%.",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_exposed_persons_manufacturing": {
+      "label": "Workers in AI-exposed jobs: manufacturing",
+      "value": 455.7,
+      "unit": "persons_thousands",
+      "basis": "National-accounts employment 2025 (persons) x exposure share",
+      "source": "Derived: Eurostat nama_10_a64_e employment x ai_exposure_manufacturing",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_a64_e?geo=NL&time=2025&unit=THS_PER&unit=THS_JOB",
+      "note": "emp_manufacturing 757k (C) x 60.2%. Exposure share from LFS applied to national-accounts persons (includes cross-border workers).",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_exposed_wagebill_manufacturing": {
+      "label": "Wages in AI-exposed jobs: manufacturing",
+      "value": 26.7,
+      "unit": "LCU_bn",
+      "basis": "Wages and salaries (D11) 2025 x exposure share",
+      "source": "Derived: Eurostat nama_10_a64 D11 x ai_exposure_manufacturing",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_a64?geo=NL&time=2025&unit=CP_MEUR&na_item=D1&na_item=D11",
+      "note": "D11 EUR 44.405bn x 60.2%. Assumes exposed jobs earn the industry average; they mostly earn more, so this is a lower bound.",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_exposure_construction": {
+      "label": "Jobs highly exposed to AI: construction",
+      "value": 45.6,
+      "unit": "percent",
+      "basis": "Share of employed persons in ISCO 1-4, NACE F, EU-LFS 2025",
+      "source": "Derived: Eurostat lfsa_eisn2 (EU-LFS 2025, NACE x ISCO major group) and lfsa_egai2d (ISCO 2-digit), with the IMF exposure/complementarity occupation mapping",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_eisn2?geo=NL&sex=T&unit=THS_PER&sinceTimePeriod=2023",
+      "note": "LFS employed 450.6k. Clerical alone 11.6%. See ai_exposed_share_total for the rule.",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_replace_construction": {
+      "label": "Exposed and at risk of replacement: construction",
+      "value": 18.7,
+      "unit": "percent",
+      "basis": "High exposure, low complementarity, share of all employed in NACE F, EU-LFS 2025",
+      "source": "Derived: Eurostat lfsa_eisn2 (EU-LFS 2025, NACE x ISCO major group) and lfsa_egai2d (ISCO 2-digit), with the IMF exposure/complementarity occupation mapping",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_egai2d?geo=NL&sex=T&unit=THS_PER&age=Y_GE15&time=2025",
+      "note": "Clerical + share of professionals that are business/admin or ICT (national 2-digit mix outside health/teaching, 61.8%) + ICT technicians (4.5% of ISCO 3). The national mix is a strong assumption for single industries (e.g. ICT professionals are a larger share in J, so J is likely understated). Likely helped: 26.9%.",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_exposed_persons_construction": {
+      "label": "Workers in AI-exposed jobs: construction",
+      "value": 274.5,
+      "unit": "persons_thousands",
+      "basis": "National-accounts employment 2025 (persons) x exposure share",
+      "source": "Derived: Eurostat nama_10_a64_e employment x ai_exposure_construction",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_a64_e?geo=NL&time=2025&unit=THS_PER&unit=THS_JOB",
+      "note": "emp_construction 602k (F) x 45.6%. Exposure share from LFS applied to national-accounts persons (includes cross-border workers).",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_exposed_wagebill_construction": {
+      "label": "Wages in AI-exposed jobs: construction",
+      "value": 9.6,
+      "unit": "LCU_bn",
+      "basis": "Wages and salaries (D11) 2025 x exposure share",
+      "source": "Derived: Eurostat nama_10_a64 D11 x ai_exposure_construction",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_a64?geo=NL&time=2025&unit=CP_MEUR&na_item=D1&na_item=D11",
+      "note": "D11 EUR 21.016bn x 45.6%. Assumes exposed jobs earn the industry average; they mostly earn more, so this is a lower bound.",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_exposure_trade": {
+      "label": "Jobs highly exposed to AI: trade (wholesale, retail, hotels & restaurants)",
+      "value": 34.2,
+      "unit": "percent",
+      "basis": "Share of employed persons in ISCO 1-4, NACE G+I, EU-LFS 2025",
+      "source": "Derived: Eurostat lfsa_eisn2 (EU-LFS 2025, NACE x ISCO major group) and lfsa_egai2d (ISCO 2-digit), with the IMF exposure/complementarity occupation mapping",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_eisn2?geo=NL&sex=T&unit=THS_PER&sinceTimePeriod=2023",
+      "note": "LFS employed 1882.4k. Clerical alone 7.8%. Excludes sales workers (ISCO 52), so trade is understated. See ai_exposed_share_total for the rule.",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_replace_trade": {
+      "label": "Exposed and at risk of replacement: trade (wholesale, retail, hotels & restaurants)",
+      "value": 13.9,
+      "unit": "percent",
+      "basis": "High exposure, low complementarity, share of all employed in NACE G+I, EU-LFS 2025",
+      "source": "Derived: Eurostat lfsa_eisn2 (EU-LFS 2025, NACE x ISCO major group) and lfsa_egai2d (ISCO 2-digit), with the IMF exposure/complementarity occupation mapping",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_egai2d?geo=NL&sex=T&unit=THS_PER&age=Y_GE15&time=2025",
+      "note": "Clerical + share of professionals that are business/admin or ICT (national 2-digit mix outside health/teaching, 61.8%) + ICT technicians (4.5% of ISCO 3). The national mix is a strong assumption for single industries (e.g. ICT professionals are a larger share in J, so J is likely understated). Likely helped: 20.3%.",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_exposed_persons_trade": {
+      "label": "Workers in AI-exposed jobs: trade (wholesale, retail, hotels & restaurants)",
+      "value": 698.0,
+      "unit": "persons_thousands",
+      "basis": "National-accounts employment 2025 (persons) x exposure share",
+      "source": "Derived: Eurostat nama_10_a64_e employment x ai_exposure_trade",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_a64_e?geo=NL&time=2025&unit=THS_PER&unit=THS_JOB",
+      "note": "emp_trade 2041k (G 1527 + I 514) x 34.2%. Exposure share from LFS applied to national-accounts persons (includes cross-border workers).",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_exposed_wagebill_trade": {
+      "label": "Wages in AI-exposed jobs: trade (wholesale, retail, hotels & restaurants)",
+      "value": 21.5,
+      "unit": "LCU_bn",
+      "basis": "Wages and salaries (D11) 2025 x exposure share",
+      "source": "Derived: Eurostat nama_10_a64 D11 x ai_exposure_trade",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_a64?geo=NL&time=2025&unit=CP_MEUR&na_item=D1&na_item=D11",
+      "note": "D11 EUR 62.783bn x 34.2%. Assumes exposed jobs earn the industry average; they mostly earn more, so this is a lower bound.",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_exposure_info_comm": {
+      "label": "Jobs highly exposed to AI: information & communication",
+      "value": 94.2,
+      "unit": "percent",
+      "basis": "Share of employed persons in ISCO 1-4, NACE J, EU-LFS 2025",
+      "source": "Derived: Eurostat lfsa_eisn2 (EU-LFS 2025, NACE x ISCO major group) and lfsa_egai2d (ISCO 2-digit), with the IMF exposure/complementarity occupation mapping",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_eisn2?geo=NL&sex=T&unit=THS_PER&sinceTimePeriod=2023",
+      "note": "LFS employed 437.6k. Clerical alone 5.7%. See ai_exposed_share_total for the rule.",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_replace_info_comm": {
+      "label": "Exposed and at risk of replacement: information & communication",
+      "value": 49.0,
+      "unit": "percent",
+      "basis": "High exposure, low complementarity, share of all employed in NACE J, EU-LFS 2025",
+      "source": "Derived: Eurostat lfsa_eisn2 (EU-LFS 2025, NACE x ISCO major group) and lfsa_egai2d (ISCO 2-digit), with the IMF exposure/complementarity occupation mapping",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_egai2d?geo=NL&sex=T&unit=THS_PER&age=Y_GE15&time=2025",
+      "note": "Clerical + share of professionals that are business/admin or ICT (national 2-digit mix outside health/teaching, 61.8%) + ICT technicians (4.5% of ISCO 3). The national mix is a strong assumption for single industries (e.g. ICT professionals are a larger share in J, so J is likely understated). Likely helped: 45.2%.",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_exposed_persons_info_comm": {
+      "label": "Workers in AI-exposed jobs: information & communication",
+      "value": 357.0,
+      "unit": "persons_thousands",
+      "basis": "National-accounts employment 2025 (persons) x exposure share",
+      "source": "Derived: Eurostat nama_10_a64_e employment x ai_exposure_info_comm",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_a64_e?geo=NL&time=2025&unit=THS_PER&unit=THS_JOB",
+      "note": "emp_info_comm 379k (J) x 94.2%. Exposure share from LFS applied to national-accounts persons (includes cross-border workers).",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_exposed_wagebill_info_comm": {
+      "label": "Wages in AI-exposed jobs: information & communication",
+      "value": 23.4,
+      "unit": "LCU_bn",
+      "basis": "Wages and salaries (D11) 2025 x exposure share",
+      "source": "Derived: Eurostat nama_10_a64 D11 x ai_exposure_info_comm",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_a64?geo=NL&time=2025&unit=CP_MEUR&na_item=D1&na_item=D11",
+      "note": "D11 EUR 24.866bn x 94.2%. Assumes exposed jobs earn the industry average; they mostly earn more, so this is a lower bound.",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_exposure_finance": {
+      "label": "Jobs highly exposed to AI: finance & insurance",
+      "value": 96.7,
+      "unit": "percent",
+      "basis": "Share of employed persons in ISCO 1-4, NACE K, EU-LFS 2025",
+      "source": "Derived: Eurostat lfsa_eisn2 (EU-LFS 2025, NACE x ISCO major group) and lfsa_egai2d (ISCO 2-digit), with the IMF exposure/complementarity occupation mapping",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_eisn2?geo=NL&sex=T&unit=THS_PER&sinceTimePeriod=2023",
+      "note": "LFS employed 266.9k. Clerical alone 11.0%. See ai_exposed_share_total for the rule.",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_replace_finance": {
+      "label": "Exposed and at risk of replacement: finance & insurance",
+      "value": 45.3,
+      "unit": "percent",
+      "basis": "High exposure, low complementarity, share of all employed in NACE K, EU-LFS 2025",
+      "source": "Derived: Eurostat lfsa_eisn2 (EU-LFS 2025, NACE x ISCO major group) and lfsa_egai2d (ISCO 2-digit), with the IMF exposure/complementarity occupation mapping",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_egai2d?geo=NL&sex=T&unit=THS_PER&age=Y_GE15&time=2025",
+      "note": "Clerical + share of professionals that are business/admin or ICT (national 2-digit mix outside health/teaching, 61.8%) + ICT technicians (4.5% of ISCO 3). The national mix is a strong assumption for single industries (e.g. ICT professionals are a larger share in J, so J is likely understated). Likely helped: 51.4%.",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_exposed_persons_finance": {
+      "label": "Workers in AI-exposed jobs: finance & insurance",
+      "value": 216.6,
+      "unit": "persons_thousands",
+      "basis": "National-accounts employment 2025 (persons) x exposure share",
+      "source": "Derived: Eurostat nama_10_a64_e employment x ai_exposure_finance",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_a64_e?geo=NL&time=2025&unit=THS_PER&unit=THS_JOB",
+      "note": "emp_finance 224k (K) x 96.7%. Exposure share from LFS applied to national-accounts persons (includes cross-border workers).",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_exposed_wagebill_finance": {
+      "label": "Wages in AI-exposed jobs: finance & insurance",
+      "value": 18.7,
+      "unit": "LCU_bn",
+      "basis": "Wages and salaries (D11) 2025 x exposure share",
+      "source": "Derived: Eurostat nama_10_a64 D11 x ai_exposure_finance",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_a64?geo=NL&time=2025&unit=CP_MEUR&na_item=D1&na_item=D11",
+      "note": "D11 EUR 19.375bn x 96.7%. Assumes exposed jobs earn the industry average; they mostly earn more, so this is a lower bound.",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_exposure_real_estate": {
+      "label": "Jobs highly exposed to AI: real estate",
+      "value": 86.3,
+      "unit": "percent",
+      "basis": "Share of employed persons in ISCO 1-4, NACE L, EU-LFS 2025",
+      "source": "Derived: Eurostat lfsa_eisn2 (EU-LFS 2025, NACE x ISCO major group) and lfsa_egai2d (ISCO 2-digit), with the IMF exposure/complementarity occupation mapping",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_eisn2?geo=NL&sex=T&unit=THS_PER&sinceTimePeriod=2023",
+      "note": "LFS employed 82.4k. Clerical alone 18.2%. See ai_exposed_share_total for the rule.",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_replace_real_estate": {
+      "label": "Exposed and at risk of replacement: real estate",
+      "value": 32.2,
+      "unit": "percent",
+      "basis": "High exposure, low complementarity, share of all employed in NACE L, EU-LFS 2025",
+      "source": "Derived: Eurostat lfsa_eisn2 (EU-LFS 2025, NACE x ISCO major group) and lfsa_egai2d (ISCO 2-digit), with the IMF exposure/complementarity occupation mapping",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_egai2d?geo=NL&sex=T&unit=THS_PER&age=Y_GE15&time=2025",
+      "note": "Clerical + share of professionals that are business/admin or ICT (national 2-digit mix outside health/teaching, 61.8%) + ICT technicians (4.5% of ISCO 3). The national mix is a strong assumption for single industries (e.g. ICT professionals are a larger share in J, so J is likely understated). Likely helped: 54.1%.",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_exposed_persons_real_estate": {
+      "label": "Workers in AI-exposed jobs: real estate",
+      "value": 71.6,
+      "unit": "persons_thousands",
+      "basis": "National-accounts employment 2025 (persons) x exposure share",
+      "source": "Derived: Eurostat nama_10_a64_e employment x ai_exposure_real_estate",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_a64_e?geo=NL&time=2025&unit=THS_PER&unit=THS_JOB",
+      "note": "emp_real_estate 83k (L) x 86.3%. Exposure share from LFS applied to national-accounts persons (includes cross-border workers).",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_exposed_wagebill_real_estate": {
+      "label": "Wages in AI-exposed jobs: real estate",
+      "value": 3.8,
+      "unit": "LCU_bn",
+      "basis": "Wages and salaries (D11) 2025 x exposure share",
+      "source": "Derived: Eurostat nama_10_a64 D11 x ai_exposure_real_estate",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_a64?geo=NL&time=2025&unit=CP_MEUR&na_item=D1&na_item=D11",
+      "note": "D11 EUR 4.367bn x 86.3%. Assumes exposed jobs earn the industry average; they mostly earn more, so this is a lower bound.",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_exposure_public_services": {
+      "label": "Jobs highly exposed to AI: public administration, education, health",
+      "value": 78.4,
+      "unit": "percent",
+      "basis": "Share of employed persons in ISCO 1-4, NACE O+P+Q, EU-LFS 2025",
+      "source": "Derived: Eurostat lfsa_eisn2 (EU-LFS 2025, NACE x ISCO major group) and lfsa_egai2d (ISCO 2-digit), with the IMF exposure/complementarity occupation mapping",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_eisn2?geo=NL&sex=T&unit=THS_PER&sinceTimePeriod=2023",
+      "note": "LFS employed 3209.9k. Clerical alone 5.5%. Includes teachers and health professionals, which the IMF framework rates as exposed but highly complementary. See ai_exposed_share_total for the rule.",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_replace_public_services": {
+      "label": "Exposed and at risk of replacement: public administration, education, health",
+      "value": 17.8,
+      "unit": "percent",
+      "basis": "High exposure, low complementarity, share of all employed in NACE O+P+Q, EU-LFS 2025",
+      "source": "Derived: Eurostat lfsa_eisn2 (EU-LFS 2025, NACE x ISCO major group) and lfsa_egai2d (ISCO 2-digit), with the IMF exposure/complementarity occupation mapping",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_egai2d?geo=NL&sex=T&unit=THS_PER&age=Y_GE15&time=2025",
+      "note": "Clerical + share of professionals that are business/admin or ICT (national 2-digit mix outside health/teaching, 61.8%) + ICT technicians (4.5% of ISCO 3). The national mix is a strong assumption for single industries (e.g. ICT professionals are a larger share in J, so J is likely understated). Likely helped: 60.6%.",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_exposed_persons_public_services": {
+      "label": "Workers in AI-exposed jobs: public administration, education, health",
+      "value": 2357.5,
+      "unit": "persons_thousands",
+      "basis": "National-accounts employment 2025 (persons) x exposure share",
+      "source": "Derived: Eurostat nama_10_a64_e employment x ai_exposure_public_services",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_a64_e?geo=NL&time=2025&unit=THS_PER&unit=THS_JOB",
+      "note": "emp_public_services 3007k (O 684 + P 641 + Q 1682) x 78.4%. Exposure share from LFS applied to national-accounts persons (includes cross-border workers).",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_exposed_wagebill_public_services": {
+      "label": "Wages in AI-exposed jobs: public administration, education, health",
+      "value": 102.9,
+      "unit": "LCU_bn",
+      "basis": "Wages and salaries (D11) 2025 x exposure share",
+      "source": "Derived: Eurostat nama_10_a64 D11 x ai_exposure_public_services",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_a64?geo=NL&time=2025&unit=CP_MEUR&na_item=D1&na_item=D11",
+      "note": "D11 EUR 131.304bn x 78.4%. Assumes exposed jobs earn the industry average; they mostly earn more, so this is a lower bound.",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_exposure_agriculture": {
+      "label": "Jobs highly exposed to AI: agriculture",
+      "value": 22.4,
+      "unit": "percent",
+      "basis": "Share of employed persons in ISCO 1-4, NACE A, EU-LFS 2025",
+      "source": "Derived: Eurostat lfsa_eisn2 (EU-LFS 2025, NACE x ISCO major group) and lfsa_egai2d (ISCO 2-digit), with the IMF exposure/complementarity occupation mapping",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_eisn2?geo=NL&sex=T&unit=THS_PER&sinceTimePeriod=2023",
+      "note": "LFS employed 161.6k. Clerical alone 5.4%. See ai_exposed_share_total for the rule.",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_replace_agriculture": {
+      "label": "Exposed and at risk of replacement: agriculture",
+      "value": 9.5,
+      "unit": "percent",
+      "basis": "High exposure, low complementarity, share of all employed in NACE A, EU-LFS 2025",
+      "source": "Derived: Eurostat lfsa_eisn2 (EU-LFS 2025, NACE x ISCO major group) and lfsa_egai2d (ISCO 2-digit), with the IMF exposure/complementarity occupation mapping",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_egai2d?geo=NL&sex=T&unit=THS_PER&age=Y_GE15&time=2025",
+      "note": "Clerical + share of professionals that are business/admin or ICT (national 2-digit mix outside health/teaching, 61.8%) + ICT technicians (4.5% of ISCO 3). The national mix is a strong assumption for single industries (e.g. ICT professionals are a larger share in J, so J is likely understated). Likely helped: 12.9%.",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_exposed_persons_agriculture": {
+      "label": "Workers in AI-exposed jobs: agriculture",
+      "value": 44.1,
+      "unit": "persons_thousands",
+      "basis": "National-accounts employment 2025 (persons) x exposure share",
+      "source": "Derived: Eurostat nama_10_a64_e employment x ai_exposure_agriculture",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_a64_e?geo=NL&time=2025&unit=THS_PER&unit=THS_JOB",
+      "note": "emp_agriculture 197k (A) x 22.4%. Exposure share from LFS applied to national-accounts persons (includes cross-border workers).",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_exposed_wagebill_agriculture": {
+      "label": "Wages in AI-exposed jobs: agriculture",
+      "value": 0.9,
+      "unit": "LCU_bn",
+      "basis": "Wages and salaries (D11) 2025 x exposure share",
+      "source": "Derived: Eurostat nama_10_a64 D11 x ai_exposure_agriculture",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_a64?geo=NL&time=2025&unit=CP_MEUR&na_item=D1&na_item=D11",
+      "note": "D11 EUR 4.015bn x 22.4%. Assumes exposed jobs earn the industry average; they mostly earn more, so this is a lower bound.",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_exposure_other": {
+      "label": "Jobs highly exposed to AI: other industries",
+      "value": 69.3,
+      "unit": "percent",
+      "basis": "Share of employed persons in ISCO 1-4, NACE B,D,E,H,M,N,R,S,T,U, EU-LFS 2025",
+      "source": "Derived: Eurostat lfsa_eisn2 (EU-LFS 2025, NACE x ISCO major group) and lfsa_egai2d (ISCO 2-digit), with the IMF exposure/complementarity occupation mapping",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_eisn2?geo=NL&sex=T&unit=THS_PER&sinceTimePeriod=2023",
+      "note": "LFS employed 2375.0k. Clerical alone 10.6%. See ai_exposed_share_total for the rule.",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_replace_other": {
+      "label": "Exposed and at risk of replacement: other industries",
+      "value": 33.0,
+      "unit": "percent",
+      "basis": "High exposure, low complementarity, share of all employed in NACE B,D,E,H,M,N,R,S,T,U, EU-LFS 2025",
+      "source": "Derived: Eurostat lfsa_eisn2 (EU-LFS 2025, NACE x ISCO major group) and lfsa_egai2d (ISCO 2-digit), with the IMF exposure/complementarity occupation mapping",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_egai2d?geo=NL&sex=T&unit=THS_PER&age=Y_GE15&time=2025",
+      "note": "Clerical + share of professionals that are business/admin or ICT (national 2-digit mix outside health/teaching, 61.8%) + ICT technicians (4.5% of ISCO 3). The national mix is a strong assumption for single industries (e.g. ICT professionals are a larger share in J, so J is likely understated). Likely helped: 36.3%.",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_exposed_persons_other": {
+      "label": "Workers in AI-exposed jobs: other industries",
+      "value": 2128.9,
+      "unit": "persons_thousands",
+      "basis": "National-accounts employment 2025 (persons) x exposure share",
+      "source": "Derived: Eurostat nama_10_a64_e employment x ai_exposure_other",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_a64_e?geo=NL&time=2025&unit=THS_PER&unit=THS_JOB",
+      "note": "emp_other 3072k (B+D 50 + H 439 + M+N 2073 + E,R,S,T 510) x 69.3%. Exposure share from LFS applied to national-accounts persons (includes cross-border workers).",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_exposed_wagebill_other": {
+      "label": "Wages in AI-exposed jobs: other industries",
+      "value": 81.6,
+      "unit": "LCU_bn",
+      "basis": "Wages and salaries (D11) 2025 x exposure share",
+      "source": "Derived: Eurostat nama_10_a64 D11 x ai_exposure_other",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_a64?geo=NL&time=2025&unit=CP_MEUR&na_item=D1&na_item=D11",
+      "note": "D11 EUR 117.727bn x 69.3%. Assumes exposed jobs earn the industry average; they mostly earn more, so this is a lower bound.",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_exposed_persons_total": {
+      "label": "Workers in AI-exposed jobs",
+      "value": 6604.0,
+      "unit": "persons_thousands",
+      "basis": "Sum of industry estimates (national-accounts persons 2025, 10,362k)",
+      "source": "Derived: sum of ai_exposed_persons_<industry>",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_a64_e?geo=NL&time=2025&unit=THS_PER&unit=THS_JOB",
+      "note": "= 63.7% of 10,362k employed persons (nama_10_a64_e).",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_replace_persons_total": {
+      "label": "Workers exposed and at risk of replacement",
+      "value": 2474.0,
+      "unit": "persons_thousands",
+      "basis": "Sum over industries of employed persons x ai_replace_<industry>",
+      "source": "Derived: sum of emp_<industry> x ai_replace_<industry>",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_a64_e?geo=NL&time=2025&unit=THS_PER&unit=THS_JOB",
+      "note": "",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_helped_persons_total": {
+      "label": "Workers exposed and likely helped",
+      "value": 4130.0,
+      "unit": "persons_thousands",
+      "basis": "ai_exposed_persons_total - ai_replace_persons_total",
+      "source": "Derived",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_a64_e?geo=NL&time=2025&unit=THS_PER&unit=THS_JOB",
+      "note": "",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_exposed_wagebill_total": {
+      "label": "Wages in AI-exposed jobs",
+      "value": 289.1,
+      "unit": "LCU_bn",
+      "basis": "Sum of industry D11 x exposure (total D11 EUR 429.9bn)",
+      "source": "Derived: sum of ai_exposed_wagebill_<industry>",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_a64?geo=NL&time=2025&unit=CP_MEUR&na_item=D1&na_item=D11",
+      "note": "= 67.3% of D11 total.",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_income_tax_exposed": {
+      "label": "Income tax on wages in AI-exposed jobs",
+      "value": 46.2,
+      "unit": "LCU_bn",
+      "basis": "Wages in AI-exposed jobs x average income tax on wages",
+      "source": "Derived: ai_exposed_wagebill_total x (income_tax_on_wages 89.3 / compensation of employees D1 559.4), as in the Israel dataset",
+      "url": "https://opendata.cbs.nl/ODataApi/odata/84120NED/TypedDataSet?$filter=Perioden%20eq%20%272025JJ00%27",
+      "note": "289.1 x 15.96%. income_tax_on_wages = loonheffing tax part (fiscal research file, CBS 84120NED), which also covers pensions and benefits. Exposed jobs pay above-average wages and Dutch income tax is progressive, so this understates.",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_firms_using_2025": {
+      "label": "Firms using AI, 2025",
+      "value": 33,
+      "unit": "percent",
+      "basis": "Share of firms with 10+ employed persons using at least one AI technology, 2025",
+      "source": "CBS StatLine 86120NED 'ICT-gebruik bij bedrijven; bedrijfstak, 2025' (published 12-Dec-2025), topic 'AI gebruikt' (AIGebruikt_53)",
+      "url": "https://opendata.cbs.nl/ODataApi/odata/86120NED/TypedDataSet",
+      "note": "SBI C-N + Q (total). Eurostat isoc_eb_ai (E_AI_TANY, GE10): 33.21% (EU-27: 19.95%); 2024: 23.1%. Large firms (250+): 67.6%; 10-49: 28.8%.",
+      "derived": false,
+      "tier": "official"
+    },
+    "ai_firms_using_manufacturing": {
+      "label": "Firms using AI, 2025 (manufacturing)",
+      "value": 29,
+      "unit": "percent",
+      "basis": "Share of firms with 10+ employed persons using at least one AI technology, 2025",
+      "source": "CBS StatLine 86120NED 'ICT-gebruik bij bedrijven; bedrijfstak, 2025' (published 12-Dec-2025), topic 'AI gebruikt' (AIGebruikt_53)",
+      "url": "https://opendata.cbs.nl/ODataApi/odata/86120NED/TypedDataSet",
+      "note": "SBI C. Machinery 40, refineries & chemicals 40, electrical/electronic 37, food 23.",
+      "derived": false,
+      "tier": "official"
+    },
+    "ai_firms_using_construction": {
+      "label": "Firms using AI, 2025 (construction)",
+      "value": 21,
+      "unit": "percent",
+      "basis": "Share of firms with 10+ employed persons using at least one AI technology, 2025",
+      "source": "CBS StatLine 86120NED 'ICT-gebruik bij bedrijven; bedrijfstak, 2025' (published 12-Dec-2025), topic 'AI gebruikt' (AIGebruikt_53)",
+      "url": "https://opendata.cbs.nl/ODataApi/odata/86120NED/TypedDataSet",
+      "note": "SBI F.",
+      "derived": false,
+      "tier": "official"
+    },
+    "ai_firms_using_wholesale_retail": {
+      "label": "Firms using AI, 2025 (wholesale retail)",
+      "value": 30,
+      "unit": "percent",
+      "basis": "Share of firms with 10+ employed persons using at least one AI technology, 2025",
+      "source": "CBS StatLine 86120NED 'ICT-gebruik bij bedrijven; bedrijfstak, 2025' (published 12-Dec-2025), topic 'AI gebruikt' (AIGebruikt_53)",
+      "url": "https://opendata.cbs.nl/ODataApi/odata/86120NED/TypedDataSet",
+      "note": "SBI G. Wholesale 35, retail 27, car trade 19.",
+      "derived": false,
+      "tier": "official"
+    },
+    "ai_firms_using_information_communication": {
+      "label": "Firms using AI, 2025 (information communication)",
+      "value": 70,
+      "unit": "percent",
+      "basis": "Share of firms with 10+ employed persons using at least one AI technology, 2025",
+      "source": "CBS StatLine 86120NED 'ICT-gebruik bij bedrijven; bedrijfstak, 2025' (published 12-Dec-2025), topic 'AI gebruikt' (AIGebruikt_53)",
+      "url": "https://opendata.cbs.nl/ODataApi/odata/86120NED/TypedDataSet",
+      "note": "SBI J. IT services 71, publishing/media 59.",
+      "derived": false,
+      "tier": "official"
+    },
+    "ai_firms_using_financial_services": {
+      "label": "Firms using AI, 2025 (financial services)",
+      "value": 59,
+      "unit": "percent",
+      "basis": "Share of firms with 10+ employed persons using at least one AI technology, 2025",
+      "source": "CBS StatLine 86120NED 'ICT-gebruik bij bedrijven; bedrijfstak, 2025' (published 12-Dec-2025), topic 'AI gebruikt' (AIGebruikt_53)",
+      "url": "https://opendata.cbs.nl/ODataApi/odata/86120NED/TypedDataSet",
+      "note": "SBI K. Banks 50, insurers 75. Not in Eurostat's isoc_eb_ain2 (financial sector excluded there).",
+      "derived": false,
+      "tier": "official"
+    },
+    "ai_firms_using_hightech_services": {
+      "label": "Firms using AI, 2025 (ICT sector)",
+      "value": 66,
+      "unit": "percent",
+      "basis": "Share of firms with 10+ employed persons using at least one AI technology, 2025",
+      "source": "CBS StatLine 86120NED 'ICT-gebruik bij bedrijven; bedrijfstak, 2025' (published 12-Dec-2025), topic 'AI gebruikt' (AIGebruikt_53)",
+      "url": "https://opendata.cbs.nl/ODataApi/odata/86120NED/TypedDataSet",
+      "note": "SBI ICT sector (CBS definition). No official 'high-tech services' grouping in NL; CBS ICT sector used.",
+      "derived": false,
+      "tier": "official"
+    },
+    "ai_firms_using_professional": {
+      "label": "Firms using AI, 2025 (professional services)",
+      "value": 55,
+      "unit": "percent",
+      "basis": "Share of firms with 10+ employed persons using at least one AI technology, 2025",
+      "source": "CBS StatLine 86120NED 'ICT-gebruik bij bedrijven; bedrijfstak, 2025' (published 12-Dec-2025), topic 'AI gebruikt' (AIGebruikt_53)",
+      "url": "https://opendata.cbs.nl/ODataApi/odata/86120NED/TypedDataSet",
+      "note": "SBI M. Advertising & market research 75, research 57, legal & management consulting 53.",
+      "derived": false,
+      "tier": "official"
+    },
+    "ai_firms_using_transport": {
+      "label": "Firms using AI, 2025 (transport)",
+      "value": 20,
+      "unit": "percent",
+      "basis": "Share of firms with 10+ employed persons using at least one AI technology, 2025",
+      "source": "CBS StatLine 86120NED 'ICT-gebruik bij bedrijven; bedrijfstak, 2025' (published 12-Dec-2025), topic 'AI gebruikt' (AIGebruikt_53)",
+      "url": "https://opendata.cbs.nl/ODataApi/odata/86120NED/TypedDataSet",
+      "note": "SBI H.",
+      "derived": false,
+      "tier": "official"
+    },
+    "ai_firms_using_accommodation_food": {
+      "label": "Firms using AI, 2025 (hotels & restaurants)",
+      "value": 16,
+      "unit": "percent",
+      "basis": "Share of firms with 10+ employed persons using at least one AI technology, 2025",
+      "source": "CBS StatLine 86120NED 'ICT-gebruik bij bedrijven; bedrijfstak, 2025' (published 12-Dec-2025), topic 'AI gebruikt' (AIGebruikt_53)",
+      "url": "https://opendata.cbs.nl/ODataApi/odata/86120NED/TypedDataSet",
+      "note": "SBI I.",
+      "derived": false,
+      "tier": "official"
+    },
+    "ai_firms_using_admin_support": {
+      "label": "Firms using AI, 2025 (rental & other business services)",
+      "value": 31,
+      "unit": "percent",
+      "basis": "Share of firms with 10+ employed persons using at least one AI technology, 2025",
+      "source": "CBS StatLine 86120NED 'ICT-gebruik bij bedrijven; bedrijfstak, 2025' (published 12-Dec-2025), topic 'AI gebruikt' (AIGebruikt_53)",
+      "url": "https://opendata.cbs.nl/ODataApi/odata/86120NED/TypedDataSet",
+      "note": "SBI N. Temp agencies 34.",
+      "derived": false,
+      "tier": "official"
+    },
+    "ai_firms_using_health_social": {
+      "label": "Firms using AI, 2025 (health & social care)",
+      "value": 28,
+      "unit": "percent",
+      "basis": "Share of firms with 10+ employed persons using at least one AI technology, 2025",
+      "source": "CBS StatLine 86120NED 'ICT-gebruik bij bedrijven; bedrijfstak, 2025' (published 12-Dec-2025), topic 'AI gebruikt' (AIGebruikt_53)",
+      "url": "https://opendata.cbs.nl/ODataApi/odata/86120NED/TypedDataSet",
+      "note": "SBI Q.",
+      "derived": false,
+      "tier": "official"
+    },
+    "ai_firms_using_energy_water": {
+      "label": "Firms using AI, 2025 (energy, water, waste)",
+      "value": 31,
+      "unit": "percent",
+      "basis": "Share of firms with 10+ employed persons using at least one AI technology, 2025",
+      "source": "CBS StatLine 86120NED 'ICT-gebruik bij bedrijven; bedrijfstak, 2025' (published 12-Dec-2025), topic 'AI gebruikt' (AIGebruikt_53)",
+      "url": "https://opendata.cbs.nl/ODataApi/odata/86120NED/TypedDataSet",
+      "note": "SBI D-E.",
+      "derived": false,
+      "tier": "official"
+    },
+    "ai_firms_using_2026": {
+      "label": "Firms using AI, 2026",
+      "value": 61,
+      "unit": "percent",
+      "basis": "Share of firms with 10+ employed persons using at least one of eight AI technologies, 2026",
+      "source": "CBS StatLine 86368NED 'ICT-gebruik bij bedrijven; bedrijfstak, 2026' (published 26-Nov-2026), topic AIGebruikt_82",
+      "url": "https://opendata.cbs.nl/ODataApi/odata/86368NED/TypedDataSet",
+      "note": "Not comparable with 2025 (33%): new SBI 2025 classification, total covers C-O and R, and eight technologies asked (cloud generative-AI software alone: 24%). By industry 2026: ICT 91, finance 82, specialist business services 81, real estate 77, manufacturing 58, construction 54, trade 55, transport 43, hotels & restaurants 43, health 64.",
+      "derived": false,
+      "tier": "official"
+    },
+    "ai_firms_using_eu_2025": {
+      "label": "Firms using AI, 2025, EU-27",
+      "value": 19.95,
+      "unit": "percent",
+      "basis": "EU-27 share of enterprises (10+) using any AI technology",
+      "source": "Eurostat isoc_eb_ai, E_AI_TANY, GE10",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_eb_ai?geo=NL&geo=EU27_2020&time=2025&time=2024&indic_is=E_AI_TANY&unit=PC_ENT",
+      "note": "For comparison: NL 33.21%.",
+      "derived": false,
+      "tier": "official"
+    },
+    "ai_capital_raised_2025": {
+      "label": "Capital raised by Dutch tech, 2025",
+      "value": 2.64,
+      "unit": "LCU_bn",
+      "basis": "Venture capital invested in Dutch tech companies, 2025 (Dealroom)",
+      "source": "Techleap / Dealroom, 'State of Dutch Tech Report 2026' (Feb 2026; data for 2025), linked from https://techleap.nl/reports/state-of-dutch-tech-report-2026, p.3 and p.27",
+      "url": "https://framerusercontent.com/assets/bGWDIKYnsjjUnrR6nwd85qL53Do.pdf",
+      "note": "EUR 2.64bn across 265 deals; +11% on 2024 (EUR 2.37bn in the 2026 edition's chart) while deal count fell 15%. The 2025 edition reported EUR 3.1bn for 2024 (Dealroom revisions/definition). Published in EUR (Israel key was USD).",
+      "derived": false,
+      "tier": "industry"
+    },
+    "ai_core_share_of_capital": {
+      "label": "Share that went to AI companies",
+      "value": 27,
+      "unit": "percent",
+      "basis": "Share of Dutch VC going to AI companies, 2025",
+      "source": "Techleap / Dealroom, 'State of Dutch Tech Report 2026' (Feb 2026; data for 2025), linked from https://techleap.nl/reports/state-of-dutch-tech-report-2026, p.6 and p.34",
+      "url": "https://framerusercontent.com/assets/bGWDIKYnsjjUnrR6nwd85qL53Do.pdf",
+      "note": "Europe 32%, US 60%, UK 38%, Germany 41%, France 43%, Sweden 58%. Average Dutch AI round EUR 9.6m.",
+      "derived": false,
+      "tier": "industry"
+    },
+    "ai_core_capital_2025": {
+      "label": "Capital raised by AI companies",
+      "value": 0.71,
+      "unit": "LCU_bn",
+      "basis": "ai_capital_raised_2025 x ai_core_share_of_capital",
+      "source": "Derived from Techleap/Dealroom 2026",
+      "url": "https://framerusercontent.com/assets/bGWDIKYnsjjUnrR6nwd85qL53Do.pdf",
+      "note": "2.64 x 27% = EUR 0.71bn.",
+      "derived": true,
+      "tier": "industry"
+    },
+    "ai_investment_foreign_share": {
+      "label": "Dutch AI investment from foreign investors",
+      "value": 75,
+      "unit": "percent",
+      "basis": "Share of AI investment in Dutch start-ups from non-Dutch investors, 2025",
+      "source": "Techleap / Dealroom, 'State of Dutch Tech Report 2026' (Feb 2026; data for 2025), linked from https://techleap.nl/reports/state-of-dutch-tech-report-2026, p.6 (75%) and p.35 (76%)",
+      "url": "https://framerusercontent.com/assets/bGWDIKYnsjjUnrR6nwd85qL53Do.pdf",
+      "note": "US investors 37% (25% in 2024), other European 31% (52%), Dutch 24%. The report gives 75% in the summary and 76% in the chart.",
+      "derived": false,
+      "tier": "industry"
+    },
+    "deeptech_share_of_capital": {
+      "label": "Share of Dutch VC going to deep tech",
+      "value": 41,
+      "unit": "percent",
+      "basis": "Deep tech share of total VC, 2025",
+      "source": "Techleap / Dealroom, 'State of Dutch Tech Report 2026' (Feb 2026; data for 2025), linked from https://techleap.nl/reports/state-of-dutch-tech-report-2026",
+      "url": "https://techleap.nl/reports/state-of-dutch-tech-report-2026",
+      "note": "",
+      "derived": false,
+      "tier": "industry"
+    },
+    "ai_exits_ipos_2025": {
+      "label": "Dutch tech IPOs in 2025",
+      "value": 0,
+      "unit": "count",
+      "basis": "Number of IPOs by Dutch tech companies, 2025",
+      "source": "Techleap / Dealroom, 'State of Dutch Tech Report 2026' (Feb 2026; data for 2025), linked from https://techleap.nl/reports/state-of-dutch-tech-report-2026, p.28",
+      "url": "https://framerusercontent.com/assets/bGWDIKYnsjjUnrR6nwd85qL53Do.pdf",
+      "note": "'No IPOs recorded for Dutch tech companies in 2025'; >90% of exits were acquisitions; 11 IPOs out of 888 exits 2019-2025 (1.2%). Exit values not published.",
+      "derived": false,
+      "tier": "industry"
+    },
+    "ai_companies_share": {
+      "label": "AI companies in the Dutch tech ecosystem",
+      "value": 9,
+      "unit": "percent",
+      "basis": "AI companies as share of 11,301 verified Dutch tech companies (19% of scale-ups)",
+      "source": "Techleap / Dealroom, 'State of Dutch Tech Report 2026' (Feb 2026; data for 2025), linked from https://techleap.nl/reports/state-of-dutch-tech-report-2026, p.6",
+      "url": "https://framerusercontent.com/assets/bGWDIKYnsjjUnrR6nwd85qL53Do.pdf",
+      "note": "Implies roughly 1,000 AI companies (not published as a count).",
+      "derived": false,
+      "tier": "industry"
+    },
+    "ai_talent_density": {
+      "label": "AI professionals per 10,000 people",
+      "value": 10.9,
+      "unit": "ratio",
+      "basis": "AI professionals per 10,000 inhabitants (highest in Europe)",
+      "source": "Techleap / Dealroom, 'State of Dutch Tech Report 2026' (Feb 2026; data for 2025), linked from https://techleap.nl/reports/state-of-dutch-tech-report-2026",
+      "url": "https://framerusercontent.com/assets/bGWDIKYnsjjUnrR6nwd85qL53Do.pdf",
+      "note": "About 70% work in incumbent sectors, not start-ups.",
+      "derived": false,
+      "tier": "industry"
+    },
+    "vc_early_gdp_share": {
+      "label": "Seed and early-stage VC, % of GDP",
+      "value": 0.07,
+      "unit": "percent",
+      "basis": "Seed/early-stage venture capital as % of GDP, 2025",
+      "source": "IMF Country Report 26/198 'Kingdom of the Netherlands—The Netherlands: Selected Issues' (July 2026), paper 'High-Tech Sector' (SIP/2026/087 'Sustaining High-Tech Leadership in a Fragmenting World'), section on gaps in access to finance",
+      "url": "https://www.imf.org/en/publications/cr/issues/2026/07/24/kingdom-of-the-netherlands-the-netherlands-selected-issues-578080",
+      "note": "Sweden 0.1%, US 0.29%. Later-stage VC: NL 0.03% of GDP vs US 0.33%.",
+      "derived": false,
+      "tier": "official"
+    },
+    "hightech_va_share": {
+      "label": "High-tech share of value added",
+      "value": 11,
+      "unit": "percent",
+      "basis": "High-tech sectors' share of gross value added",
+      "source": "IMF Country Report 26/198 'Kingdom of the Netherlands—The Netherlands: Selected Issues' (July 2026), paper 'High-Tech Sector' (SIP/2026/087 'Sustaining High-Tech Leadership in a Fragmenting World'), section 1.B",
+      "url": "https://www.imf.org/en/publications/cr/issues/2026/07/24/kingdom-of-the-netherlands-the-netherlands-selected-issues-578080",
+      "note": "About 6% of employment. Foreign value added exceeds one-third of high-tech exports; about 60% of high-tech value added depends on foreign final demand.",
+      "derived": false,
+      "tier": "official"
+    },
+    "asml_share_hightech_market_cap": {
+      "label": "ASML share of listed Dutch high-tech market value",
+      "value": 60,
+      "unit": "percent",
+      "basis": "Share of one semiconductor-equipment company (ASML) in listed Dutch high-tech market capitalisation, end-2025",
+      "source": "IMF Country Report 26/198 'Kingdom of the Netherlands—The Netherlands: Selected Issues' (July 2026), paper 'High-Tech Sector' (SIP/2026/087 'Sustaining High-Tech Leadership in a Fragmenting World'), section 1.C",
+      "url": "https://www.imf.org/en/publications/cr/issues/2026/07/24/kingdom-of-the-netherlands-the-netherlands-selected-issues-578080",
+      "note": "The IMF does not name the company; ASML is the only Dutch listed semiconductor-equipment firm of that size.",
+      "derived": false,
+      "tier": "official"
+    },
+    "asml_net_sales_2025": {
+      "label": "ASML net sales, 2025",
+      "value": 32.667,
+      "unit": "LCU_bn",
+      "basis": "ASML total net sales, 2025 (US GAAP)",
+      "source": "ASML Annual Report 2025, Financial performance section, p.54",
+      "url": "https://ourbrand.asml.com/m/419103cb23dfeaa4/original/asml-2025-annual-report-financial-performance-section.pdf",
+      "note": "Net system sales 24,474.3m (+12.4%), service & field options 8,193.0m (+26.2%). Gross margin 52.8%. CFO: 'sales grew 15.6% ... driven by continuing growth in AI'. Net income EUR 9.6bn (press release 28-Jan-2026). R&D EUR 4,698.8m. Company accounts, not national statistics.",
+      "derived": false,
+      "tier": "industry"
+    },
+    "asml_euv_systems_2025": {
+      "label": "ASML EUV systems sold, 2025",
+      "value": 48,
+      "unit": "count",
+      "basis": "EUV systems recognised in sales (units), 2025",
+      "source": "ASML Annual Report 2025, Financial performance KPIs, p.53",
+      "url": "https://ourbrand.asml.com/m/419103cb23dfeaa4/original/asml-2025-annual-report-financial-performance-section.pdf",
+      "note": "2024: 44. Total lithography systems 327 (2024: 418). EUV cannot be shipped to China (Dutch export licence requirement since 2019).",
+      "derived": false,
+      "tier": "industry"
+    },
+    "asml_china_sales_2025": {
+      "label": "ASML external sales booked in China, 2025",
+      "value": 9.521,
+      "unit": "LCU_bn",
+      "basis": "Net external sales of ASML's Chinese group entities, 2025 (country-by-country)",
+      "source": "ASML Tax Report 2025, country table (NL, US, Taiwan, South Korea, China)",
+      "url": "https://ourbrand.asml.com/m/642da1f825f36c01/original/asml-2025-tax-report.pdf",
+      "note": "= 29% of 32.67bn. Taiwan 8.34bn, South Korea 8.17bn, US 4.09bn. Press (SCMP, Jan 2026) reports China at 33% of 2025 sales (41% in 2024), with the CFO guiding ~20% for 2026 under US/Dutch export controls on advanced DUV immersion tools.",
+      "derived": false,
+      "tier": "industry"
+    },
+    "asml_employees_nl": {
+      "label": "ASML employees in the Netherlands",
+      "value": 23.5,
+      "unit": "persons_thousands",
+      "basis": "ASML FTEs based in the Netherlands, 2025",
+      "source": "ASML Tax Report 2025, p.4 and p.9",
+      "url": "https://ourbrand.asml.com/m/642da1f825f36c01/original/asml-2025-tax-report.pdf",
+      "note": "'over 23,500 based in the Netherlands' of 44,209 FTE worldwide (53%); 70% of R&D staff in NL. ASML announced ~1,700 net job cuts, mainly in NL, in Jan 2026.",
+      "derived": false,
+      "tier": "industry"
+    },
+    "asml_income_tax_paid_nl": {
+      "label": "ASML corporate income tax paid in the Netherlands, 2025",
+      "value": 1.223,
+      "unit": "LCU_bn",
+      "basis": "Income tax paid by ASML's Dutch entities, 2025 (country-by-country report)",
+      "source": "ASML Tax Report 2025, country table",
+      "url": "https://ourbrand.asml.com/m/642da1f825f36c01/original/asml-2025-tax-report.pdf",
+      "note": "NL income before tax EUR 10.2bn, tax expense 1.67bn (Innovation box 9% rate on qualifying profits). Group income tax paid 1.656bn. Netherlands analogue of Israel's 'tax on the Wiz sale'.",
+      "derived": false,
+      "tier": "industry"
+    },
+    "chipmaking_machines_exports": {
+      "label": "Exports of chip-making machines (HS 8486)",
+      "value": 25.92,
+      "unit": "LCU_bn",
+      "basis": "Exports of machines for making semiconductors (HS 8486), 2025",
+      "source": "Eurostat Comext DS-045409 (EU trade by HS, community concept)",
+      "url": "https://ec.europa.eu/eurostat/api/comext/dissemination/statistics/1.0/data/DS-045409?reporter=NL&partner=WORLD&product=8471&product=8542&product=8486&product=8473&product=8517&flow=1&flow=2&indicators=VALUE_IN_EUROS&freq=A&time=2025&time=2024",
+      "note": "2024: 24.15bn. Overwhelmingly ASML lithography. Imports of HS 8486: 7.42bn.",
+      "derived": false,
+      "tier": "official"
+    },
+    "chipmaking_machines_exports_china": {
+      "label": "Chip-making machine exports to China (HS 8486)",
+      "value": 7.69,
+      "unit": "LCU_bn",
+      "basis": "Exports of HS 8486 to China, 2025",
+      "source": "Eurostat Comext DS-045409",
+      "url": "https://ec.europa.eu/eurostat/api/comext/dissemination/statistics/1.0/data/DS-045409?reporter=NL&partner=CN&partner=TW&partner=KR&partner=US&partner=JP&product=8486&flow=2&indicators=VALUE_IN_EUROS&freq=A&time=2025&time=2024",
+      "note": "= 29.7% of HS 8486 exports (2024: 9.29bn, 38.5%). Taiwan 6.36bn (3.50), South Korea 6.24bn (5.20), US 3.70bn.",
+      "derived": false,
+      "tier": "official"
+    },
+    "ai_national_program_budget": {
+      "label": "AiNed: national AI programme (Growth Fund)",
+      "value": 0.276,
+      "unit": "LCU_bn",
+      "basis": "Maximum National Growth Fund contribution to the AiNed AI programme (awarded April 2021: 44m grant, 44m conditional, 188m reserved)",
+      "source": "Government of the Netherlands, 'Innovative projects given additional EUR 1.35 billion boost due to funding from National Growth Fund' (21-Apr-2021)",
+      "url": "https://www.government.nl/topics/enterprise-and-innovation/news/2021/04/21/innovative-projects-given-additional-%E2%82%AC1.35-billion-boost-due-to-funding-from-national-growth-fund",
+      "note": "The proposal asked for EUR 1.05bn of a 2.1bn programme (CPB analysis, March 2021: https://www.cpb.nl/sites/default/files/omnidownload/CPB-Analyse-voorstel-G-NGF-AINed.pdf). Multi-year, not 2025 spending. Amounts seen in search snippet of the government release; total programme figures read from the CPB PDF.",
+      "derived": false,
+      "tier": "official"
+    },
+    "ai_factory_groningen_gov": {
+      "label": "Government money for the AI factory in Groningen",
+      "value": 0.07,
+      "unit": "LCU_bn",
+      "basis": "Central-government contribution to the Groningen AI factory (AI-fabriek), announced June 2025",
+      "source": "Rijksoverheid news 27-Jun-2025 'Nederland zet in op 200 miljoen euro voor AI-fabriek in Groningen'",
+      "url": "https://www.rijksoverheid.nl/actueel/nieuws/2025/06/27/nederland-zet-in-op-200-miljoen-euro-voor-aifabriek-in-groningen",
+      "note": "Total ~EUR 200m: national 70m + region (Groningen/Noord-Drenthe, Nij Begun) up to 60m + EU EuroHPC ~71.7m (approved 9-Oct-2025). Defence also co-invests. Netherlands analogue of Israel's ai_supercomputer_gov.",
+      "derived": false,
+      "tier": "official"
+    },
+    "ai_factory_groningen_total": {
+      "label": "AI factory in Groningen, total investment",
+      "value": 0.2,
+      "unit": "LCU_bn",
+      "basis": "Total public investment (national, regional, EU) in the Groningen AI factory",
+      "source": "Rijksoverheid news 27-Jun-2025",
+      "url": "https://www.rijksoverheid.nl/actueel/nieuws/2025/06/27/nederland-zet-in-op-200-miljoen-euro-voor-aifabriek-in-groningen",
+      "note": "Operational from 2026-27.",
+      "derived": false,
+      "tier": "official"
+    },
+    "project_beethoven": {
+      "label": "Project Beethoven (Brainport chip ecosystem)",
+      "value": 2.5,
+      "unit": "LCU_bn",
+      "basis": "Public-private package for the Eindhoven/ASML region (housing, infrastructure, education)",
+      "source": "IMF Country Report 26/198 'Kingdom of the Netherlands—The Netherlands: Selected Issues' (July 2026), paper 'High-Tech Sector' (SIP/2026/087 'Sustaining High-Tech Leadership in a Fragmenting World'), Appendix IV",
+      "url": "https://www.imf.org/en/publications/cr/issues/2026/07/24/kingdom-of-the-netherlands-the-netherlands-selected-issues-578080",
+      "note": "Announced March 2024 to keep ASML in NL; multi-year, part private and regional.",
+      "derived": false,
+      "tier": "official"
+    },
+    "data_centers_electricity_share": {
+      "label": "Data centres' share of electricity (2025)",
+      "value": 5.0,
+      "unit": "percent",
+      "basis": "Electricity delivered to data centres as share of total Dutch electricity consumption, 2025 (provisional)",
+      "source": "CBS news 18-Nov-2026 'Data centres consume 5 percent of the Netherlands' electricity'",
+      "url": "https://www.cbs.nl/en-gb/news/2026/47/data-centres-consume-5-percent-of-the-netherlands-electricity",
+      "note": "5,664 GWh, +12% on 2024 (4.6%); 1.5% in 2017. ~200 data centres; ~50 large ones (>10 GWh) take ~90%. 2nd-highest share in the EU after Ireland (2024). Israel figure was 2024.",
+      "derived": false,
+      "tier": "official"
+    },
+    "data_centers_electricity_gwh": {
+      "label": "Electricity used by data centres, 2025",
+      "value": 5664,
+      "unit": "count",
+      "basis": "GWh delivered to data centres, 2025 (provisional)",
+      "source": "CBS news 18-Nov-2026",
+      "url": "https://www.cbs.nl/en-gb/news/2026/47/data-centres-consume-5-percent-of-the-netherlands-electricity",
+      "note": "Unit is GWh (no GWh unit in schema; shown as count).",
+      "derived": false,
+      "tier": "official"
+    },
+    "microsoft_middenmeer_twh": {
+      "label": "Microsoft Middenmeer data centre electricity, 2025",
+      "value": 1.17,
+      "unit": "ratio",
+      "basis": "TWh used by Microsoft's Middenmeer campus in 2025 (RVO data), about 1% of Dutch consumption",
+      "source": "NOS 'Eén Microsoft-datacenter gebruikt 1 procent van alle stroom in Nederland' (2026)",
+      "url": "https://nos.nl/artikel/2622984-een-microsoft-datacenter-gebruikt-1-procent-van-alle-stroom-in-nederland",
+      "note": "Unit TWh. Google (Eemshaven, Middenmeer) does not publish NL consumption. Investment amounts by Microsoft/Google in NL are not published for 2025. Seen in search summary only.",
+      "derived": false,
+      "tier": "industry"
+    },
+    "hightech_goods_imports": {
+      "label": "Imports of computers and chips",
+      "value": 66.13,
+      "unit": "LCU_bn",
+      "basis": "Imports of computers (HS 8471), integrated circuits (HS 8542) and computer parts (HS 8473), 2025",
+      "source": "Eurostat Comext DS-045409",
+      "url": "https://ec.europa.eu/eurostat/api/comext/dissemination/statistics/1.0/data/DS-045409?reporter=NL&partner=WORLD&product=8471&product=8542&product=8486&product=8473&product=8517&flow=1&flow=2&indicators=VALUE_IN_EUROS&freq=A&time=2025&time=2024",
+      "note": "8471 45.57 + 8542 13.96 + 8473 6.60 = 66.13bn (2024: 58.68bn). Community concept: includes goods imported by NL distribution hubs and re-exported (exports of the same codes 62.1bn), so most is transit, not Dutch AI demand. Narrow proxy (servers/GPUs are in 8471/8473). Eurostat htec_trd_group4 (broad high-tech) ends in 2022 (imports 177.2bn).",
+      "derived": true,
+      "tier": "official"
+    },
+    "primary_income_payments": {
+      "label": "Income paid abroad (primary income debits)",
+      "value": 412.4,
+      "unit": "LCU_bn",
+      "basis": "Primary income paid to non-residents, 2025 (BPM6)",
+      "source": "Eurostat bop_c6_a (DNB transmission), IN1 debit",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/bop_c6_a?geo=NL&partner=WRL_REST&currency=MIO_EUR&sinceTimePeriod=2024&stk_flow=CRE&stk_flow=DEB&stk_flow=BAL&bop_item=IN1&bop_item=D4P__D__F&bop_item=CA",
+      "note": "2024: 427.1bn. Inflated by special financial institutions (SFIs / brievenbusmaatschappijen) that pass income through NL; DNB also publishes BoP excluding SFIs (not used here).",
+      "derived": false,
+      "tier": "official"
+    },
+    "fdi_income_payments": {
+      "label": "Income paid to foreign direct investors",
+      "value": 291.0,
+      "unit": "LCU_bn",
+      "basis": "Direct investment income debits (dividends, reinvested earnings, interest), 2025",
+      "source": "Eurostat bop_c6_a, D4P__D__F debit",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/bop_c6_a?geo=NL&partner=WRL_REST&currency=MIO_EUR&sinceTimePeriod=2024&stk_flow=CRE&stk_flow=DEB&stk_flow=BAL&bop_item=IN1&bop_item=D4P__D__F&bop_item=CA",
+      "note": "2024: 299.8bn. Mostly SFI pass-through. Receipts 300.5bn; net +9.5bn.",
+      "derived": false,
+      "tier": "official"
+    },
+    "net_income_account_gdp": {
+      "label": "Net income paid abroad",
+      "value": 1.6,
+      "unit": "percent",
+      "basis": "Net primary income balance (-18.8bn) as % of GDP, 2025",
+      "source": "Derived: Eurostat bop_c6_a IN1 balance / nama_10_gdp B1GQ",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/bop_c6_a?geo=NL&partner=WRL_REST&currency=MIO_EUR&sinceTimePeriod=2024&stk_flow=CRE&stk_flow=DEB&stk_flow=BAL&bop_item=IN1&bop_item=D4P__D__F&bop_item=CA",
+      "note": "-18,849m / 1,170,579m GDP = -1.6% (2024: -13.6bn). Sign: positive value = net payment abroad, as in the Israel key.",
+      "derived": true,
+      "tier": "official"
+    },
+    "nonresident_income_increase": {
+      "label": "Rise in net income paid abroad, 2025",
+      "value": 5.2,
+      "unit": "LCU_bn",
+      "basis": "Change in net primary income payments 2024->2025",
+      "source": "Derived: Eurostat bop_c6_a IN1 balance",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/bop_c6_a?geo=NL&partner=WRL_REST&currency=MIO_EUR&sinceTimePeriod=2024&stk_flow=CRE&stk_flow=DEB&stk_flow=BAL&bop_item=IN1&bop_item=D4P__D__F&bop_item=CA",
+      "note": "-18.849 - (-13.618). Not AI-specific.",
+      "derived": true,
+      "tier": "official"
+    },
+    "foreign_controlled_va_share": {
+      "label": "Value added by foreign-controlled firms (2024)",
+      "value": 25.7,
+      "unit": "percent",
+      "basis": "Foreign-controlled firms' share of value added at factor cost, business economy (B-S excl. O), 2024",
+      "source": "CBS StatLine 85821NED 'Buitenlandse zeggenschap bedrijven in Nederland; kerncijfers, bedrijfstak' (2024, modified 9-Oct-2026)",
+      "url": "https://opendata.cbs.nl/ODataApi/odata/85821NED/TypedDataSet?$filter=Perioden%20eq%20%272024JJ00%27",
+      "note": "191,924m of 745,454m, from 19,995 firms (0.8% of firms). Info & comm 45.7%, manufacturing 43.7%, trade 36.9%, finance 9.0%.",
+      "derived": true,
+      "tier": "official"
+    },
+    "foreign_controlled_emp_share": {
+      "label": "Workers at foreign-controlled firms (2024)",
+      "value": 15.6,
+      "unit": "percent",
+      "basis": "Share of persons employed in the business economy working at foreign-controlled firms, 2024",
+      "source": "CBS StatLine 85821NED 'Buitenlandse zeggenschap bedrijven in Nederland; kerncijfers, bedrijfstak' (2024, modified 9-Oct-2026)",
+      "url": "https://opendata.cbs.nl/ODataApi/odata/85821NED/TypedDataSet?$filter=Perioden%20eq%20%272024JJ00%27",
+      "note": "1,365k of 8,739k. Info & comm 30.3%, manufacturing 35.3%.",
+      "derived": true,
+      "tier": "official"
+    },
+    "foreign_controlled_rnd_share_manufacturing": {
+      "label": "Manufacturing R&D done by foreign-controlled firms (2024)",
+      "value": 31.7,
+      "unit": "percent",
+      "basis": "Foreign-controlled firms' share of in-house R&D spending in manufacturing, 2024",
+      "source": "CBS StatLine 85821NED 'Buitenlandse zeggenschap bedrijven in Nederland; kerncijfers, bedrijfstak' (2024, modified 9-Oct-2026)",
+      "url": "https://opendata.cbs.nl/ODataApi/odata/85821NED/TypedDataSet?$filter=Perioden%20eq%20%272024JJ00%27",
+      "note": "2,870m of 9,046m. Closest Dutch analogue to Israel's foreign_funded_rnd_share.",
+      "derived": true,
+      "tier": "official"
+    },
+    "ai_productivity_low": {
+      "label": "AI productivity boost, low estimate",
+      "value": 0.1,
+      "unit": "pp_per_year",
+      "basis": "Extra labour-productivity growth per year from AI, low end of studies reviewed",
+      "source": "SER (Social and Economic Council) advisory report 'AI en werk' (2025), chapter 4 'Welke bredere (macro-)effecten heeft AI?', p.61",
+      "url": "https://www.ser.nl/-/media/ser/downloads/adviezen/2025/ai-en-werk.pdf",
+      "note": "Text: 'van 0,1 procentpunt tot meer dan 2,5 procentpunt additionele arbeidsproductiviteitsgroei per jaar' (overview in Filippucci et al. 2024). Not NL-specific. No CPB estimate found; DNB (Nov 2026) gives no number.",
+      "derived": false,
+      "tier": "official"
+    },
+    "ai_productivity_high": {
+      "label": "AI productivity boost, high estimate",
+      "value": 2.5,
+      "unit": "pp_per_year",
+      "basis": "Extra labour-productivity growth per year from AI, high end ('more than 2.5')",
+      "source": "SER (Social and Economic Council) advisory report 'AI en werk' (2025), chapter 4 'Welke bredere (macro-)effecten heeft AI?', p.61",
+      "url": "https://www.ser.nl/-/media/ser/downloads/adviezen/2025/ai-en-werk.pdf",
+      "note": "See ai_productivity_low.",
+      "derived": false,
+      "tier": "official"
+    },
+    "ai_productivity_oecd_low": {
+      "label": "AI productivity boost, OECD low",
+      "value": 0.25,
+      "unit": "pp_per_year",
+      "basis": "OECD (Filippucci et al. 2025) range, cited for NL debate",
+      "source": "R. Inklaar (RUG), ESB 111(4859), 2-Jul-2026, 'Productiviteitswinst door AI op microniveau levert nog geen macrowonder op'",
+      "url": "https://esb.nu/productiviteitswinst-door-ai-op-microniveau-levert-nog-geen-macrowonder-op/",
+      "note": "OECD 0.25-0.6 pp; Acemoglu <0.07 pp TFP/yr over 10 years; Anthropic (Tamkin & McCrory 2025) 1.8 pp upper bound. Context: CPB structural productivity growth 0.7%/yr (CEP 2025).",
+      "derived": false,
+      "tier": "estimate"
+    },
+    "ai_productivity_oecd_high": {
+      "label": "AI productivity boost, OECD high",
+      "value": 0.6,
+      "unit": "pp_per_year",
+      "basis": "See ai_productivity_oecd_low",
+      "source": "ESB / Inklaar (2026)",
+      "url": "https://esb.nu/productiviteitswinst-door-ai-op-microniveau-levert-nog-geen-macrowonder-op/",
+      "note": "",
+      "derived": false,
+      "tier": "estimate"
+    }
+  },
+  "industry_breakdowns": {
+    "ai_exposure_by_group_lfs_2025": {
+      "manufacturing": {
+        "lfs_emp": 792.6,
+        "exposed": 60.2,
+        "replace": 25.9,
+        "helped": 34.2,
+        "clerical": 10.5
+      },
+      "construction": {
+        "lfs_emp": 450.6,
+        "exposed": 45.6,
+        "replace": 18.7,
+        "helped": 26.9,
+        "clerical": 11.6
+      },
+      "trade": {
+        "lfs_emp": 1882.4,
+        "exposed": 34.2,
+        "replace": 13.9,
+        "helped": 20.3,
+        "clerical": 7.8
+      },
+      "wholesale_retail": {
+        "lfs_emp": 1410.3,
+        "exposed": 38.6,
+        "replace": 16.6,
+        "helped": 22.0,
+        "clerical": 9.3
+      },
+      "accommodation_food": {
+        "lfs_emp": 472.1,
+        "exposed": 21.0,
+        "replace": 5.9,
+        "helped": 15.0,
+        "clerical": 3.6
+      },
+      "transport": {
+        "lfs_emp": 467.9,
+        "exposed": 45.8,
+        "replace": 26.7,
+        "helped": 19.1,
+        "clerical": 20.1
+      },
+      "info_comm": {
+        "lfs_emp": 437.6,
+        "exposed": 94.2,
+        "replace": 49.0,
+        "helped": 45.2,
+        "clerical": 5.7
+      },
+      "finance": {
+        "lfs_emp": 266.9,
+        "exposed": 96.7,
+        "replace": 45.3,
+        "helped": 51.4,
+        "clerical": 11.0
+      },
+      "real_estate": {
+        "lfs_emp": 82.4,
+        "exposed": 86.3,
+        "replace": 32.2,
+        "helped": 54.1,
+        "clerical": 18.2
+      },
+      "business_services": {
+        "lfs_emp": 1334.2,
+        "exposed": 78.7,
+        "replace": 37.0,
+        "helped": 41.6,
+        "clerical": 8.5
+      },
+      "mining_energy": {
+        "lfs_emp": 66.5,
+        "exposed": 90.7,
+        "replace": 41.0,
+        "helped": 49.7,
+        "clerical": 11.0
+      },
+      "public_services": {
+        "lfs_emp": 3209.9,
+        "exposed": 78.4,
+        "replace": 17.8,
+        "helped": 60.6,
+        "clerical": 5.5
+      },
+      "agriculture": {
+        "lfs_emp": 161.6,
+        "exposed": 22.4,
+        "replace": 9.5,
+        "helped": 12.9,
+        "clerical": 5.4
+      },
+      "other_services": {
+        "lfs_emp": 506.4,
+        "exposed": 63.3,
+        "replace": 27.2,
+        "helped": 36.2,
+        "clerical": 7.3
+      },
+      "other": {
+        "lfs_emp": 2375.0,
+        "exposed": 69.3,
+        "replace": 33.0,
+        "helped": 36.3,
+        "clerical": 10.6
+      },
+      "total": {
+        "lfs_emp": 9659.0,
+        "exposed": 64.9,
+        "replace": 23.7,
+        "helped": 41.2,
+        "clerical": 8.2
+      }
+    }
+  },
+  "lens_cards": [
+    {
+      "id": "ai-asml",
+      "title": "ASML and the AI chip supply chain",
+      "keys": [
+        "asml_net_sales_2025",
+        "asml_euv_systems_2025",
+        "chipmaking_machines_exports",
+        "chipmaking_machines_exports_china",
+        "asml_china_sales_2025",
+        "asml_employees_nl",
+        "asml_income_tax_paid_nl",
+        "asml_share_hightech_market_cap",
+        "project_beethoven"
+      ],
+      "body": "AI chip demand reaches the Netherlands through ASML: every advanced AI chip is printed on its EUV machines, which may not be sold to China. Export controls cut China's share of Dutch chip-machine exports from 38% to 30% in 2025."
+    },
+    {
+      "id": "ai-datacentres",
+      "title": "Data centres and profits abroad",
+      "keys": [
+        "data_centers_electricity_share",
+        "data_centers_electricity_gwh",
+        "microsoft_middenmeer_twh",
+        "foreign_controlled_va_share",
+        "ai_investment_foreign_share",
+        "hightech_goods_imports",
+        "net_income_account_gdp"
+      ],
+      "body": "US cloud firms run their European AI on Dutch power: data centres use 5% of electricity. A quarter of business value added is made by foreign-controlled firms, whose profits are paid abroad, and three-quarters of AI venture money comes from abroad."
+    }
+  ],
+  "caveats": [
+    "AI exposure by industry for the Netherlands is our estimate: no IMF, OECD, CPB or DNB paper publishes industry shares for NL. We apply the IMF framework (high exposure = managers, professionals, technicians, clerks; at risk = clerks + business/admin and ICT professionals + ICT technicians) to Eurostat LFS 2025 occupation-by-industry data. Industry at-risk shares use the national mix of professionals, so they are rough.",
+    "Exposure measures what AI could technically do, not what it will do to jobs. DNB, with a different measure (Eloundou et al.), puts about a quarter of workers in jobs where AI can speed up half or more of their tasks.",
+    "CBS changed the AI question and industry classification (SBI 2025) in 2026, so firms using AI went from 33% (2025) to 61% (2026) partly by definition.",
+    "Venture capital, ASML and data-centre figures are industry or company data (Techleap/Dealroom, ASML annual and tax reports, NOS), not official statistics.",
+    "Dutch balance-of-payments income flows are inflated by special financial institutions (mailbox companies); gross income paid abroad (EUR 412bn) is not a measure of profits leaving the real economy.",
+    "Computer and chip imports include large Rotterdam/Schiphol distribution flows that are re-exported.",
+    "The productivity range (0.1-2.5 pp a year) is from studies reviewed by the SER; it is not a Dutch forecast."
+  ],
+  "gaps": [
+    "ai_exposure_hightech / ai_replace_hightech / ai_exposed_persons_hightech / ai_exposed_wagebill_hightech: LFS occupation x industry is only by NACE section, so the hightech grouping (C21, C26, J61, J62-63, M72) can't be done. Use info_comm (94.2% exposed) or apply J's share to wagebill_hightech (29.5bn) as a further estimate.",
+    "No published Netherlands helped/at-risk split (IMF NL Article IV 2025 and 2026 selected issues cover productivity and the high-tech sector, not AI exposure). Our industry at-risk figures assume the national professional mix in each industry; J is likely understated, public services may be overstated.",
+    "boi_ai_replaceable_share/_persons/boi_ai_complementary_share: no Dutch central-bank 'replaceable' estimate; DNB's exposure shares (25% at >=50% of tasks, ~50% at >=40%) added as dnb_ai_exposed_share_50/_40.",
+    "ai_hightech_no_job_cuts: no Dutch equivalent found.",
+    "ai_capital_broad_2025 / ai_capital_broad_share: Techleap gives one AI definition only (27%).",
+    "ai_exits_2025 / ai_exits_excl_mega_2025: Techleap publishes exit counts (no IPOs in 2025, >90% acquisitions) but no exit values. wiz_deal_value / wiz_tax_paid: no Dutch mega-exit; ASML's Dutch corporate tax (asml_income_tax_paid_nl, EUR 1.22bn) is the closest story.",
+    "ai_companies_count: only a share (9% of 11,301 tech firms). CBS AI-monitor 2024 has counts of 'AI companies' (not fetched).",
+    "ai_expert_shortage: none; Techleap projects 300,000 additional tech specialists needed by 2030 (not added).",
+    "ai_nagel_proposal: Israel-specific. multinationals_in_israel / nvidia_israel_employees / nimbus_value: Israel-specific; replaced by foreign_controlled_*, asml_* and ai_factory_groningen_*.",
+    "Data-centre investment amounts (Microsoft Middenmeer, Google Eemshaven) are not published for 2025; only Microsoft's electricity use (1.17 TWh) via NOS/RVO.",
+    "foreign_funded_rnd_share: not looked up (CBS R&D statistics by source of funds); foreign_controlled_rnd_share_manufacturing (31.7%) used instead.",
+    "CPB: no CPB estimate of AI's productivity effect found (CPB CEP 2025 puts structural productivity growth at 0.7%/yr). The SER range is used for the slider.",
+    "ai_income_tax_exposed uses the average loonheffing rate on compensation; also covers pension/benefit tax, and ignores progressivity.",
+    "ai_firms_using_real_estate: suppressed by CBS for 2025 (77% in 2026).",
+    "Suggested lens-only card 1: 'ASML and the AI chip supply chain' (rest-of-world side): chip-machine exports 25.9bn (China 7.7bn, down from 9.3bn under export controls), ASML sales 32.7bn, 48 EUV systems, 23,500 Dutch staff, EUR 1.22bn Dutch corporate tax, 60% of listed Dutch high-tech value; pairs with Project Beethoven 2.5bn.",
+    "Suggested lens-only card 2: 'Data centres and profits abroad': 5.0% of electricity (5,664 GWh, ~50 large sites take 90%), Microsoft Middenmeer alone ~1%; foreign-controlled firms 25.7% of business value added and 45.7% in info & comm; 75% of AI venture money from abroad; computers and chips imports 66bn (mostly re-exported)."
+  ]
+}

@@ -1,0 +1,4545 @@
+{
+  "slug": "netherlands",
+  "title": "Netherlands",
+  "description": "Sectors of the Dutch economy and the money flowing between them, from official 2025 data.",
+  "dataset": "netherlands-2025",
+  "caption": "2025 · GDP {gdp_nominal}",
+  "nodes": [
+    {
+      "id": "government",
+      "title": "Government",
+      "icon": "landmark",
+      "x": 700,
+      "y": 0,
+      "w": 470,
+      "h": 210,
+      "summary": "The state, municipalities, provinces, water boards and social security funds. Collects taxes and premiums, pays benefits and buys care",
+      "body": [
+        "In 2025 general government took in {general_government_total_revenue} and spent {general_government_total_expenditure}, a deficit of {general_government_deficit} ({general_government_deficit_pct_gdp} of GDP). Gross debt is {gross_public_debt}, only {gross_public_debt_pct_gdp} of GDP.",
+        "Taxes and statutory premiums came to {total_tax_revenue}, {tax_burden_pct_gdp} of GDP. The largest taxes are wage tax (loonbelasting, {income_tax_on_wages}), VAT (BTW, {vat}) and corporate tax (vennootschapsbelasting, {corporate_tax}). Premiums are counted apart from taxes: {social_security_and_health_contributions} for the state pension and other national insurance, employee insurance against unemployment and disability, and the income-related health contribution.",
+        "Basic health insurance (Zvw) is sold by private insurers but counts as government: the premiums are contributions, and the {split_health_in_kind_care} of care the insurers buy from hospitals, GPs and pharmacies is government spending. Occupational pension funds are not government; they are on the Banks, pension funds and markets card."
+      ],
+      "stats": [
+        {
+          "label": "Spending",
+          "value": "{general_government_total_expenditure}"
+        },
+        {
+          "label": "Revenue",
+          "value": "{general_government_total_revenue}"
+        },
+        {
+          "label": "Deficit",
+          "value": "{general_government_deficit}"
+        },
+        {
+          "label": "Tax burden (taxes and premiums)",
+          "value": "{tax_burden_pct_gdp} of GDP"
+        },
+        {
+          "label": "Gross debt",
+          "value": "{gross_public_debt_pct_gdp} of GDP"
+        },
+        {
+          "label": "Defence, NATO definition",
+          "value": "{defense_expenditure}"
+        }
+      ],
+      "effects": [
+        {
+          "label": "Leaks abroad as imports",
+          "value": "{io_import_content_government_consumption}"
+        },
+        {
+          "label": "Stays as Dutch value added",
+          "value": "{io_domestic_va_share_government_consumption}"
+        },
+        {
+          "label": "Ends up as wages",
+          "value": "{io_compensation_share_government_consumption}"
+        },
+        {
+          "label": "Jobs supported",
+          "value": "{io_jobs_per_million_government_consumption}",
+          "note": "head counts, 2024 prices"
+        },
+        {
+          "label": "€1 more purchases → GDP",
+          "value": "{multiplier_public_purchases_cpb_saffier}",
+          "note": "CPB Saffier 3.0 model result"
+        },
+        {
+          "label": "€1 more benefits → GDP",
+          "value": "{multiplier_transfers_cpb_saffier}",
+          "note": "CPB Saffier 3.0 model result"
+        },
+        {
+          "label": "€1 more wage and income tax → GDP",
+          "value": "{multiplier_income_tax_cpb_saffier}",
+          "note": "CPB Saffier 3.0 model result"
+        }
+      ],
+      "effectsNote": "Per euro of government consumption. Ratios from the 2024 input-output table (Eurostat, industry by industry; the latest), including supply chains. Jobs are head counts, part-timers and the self-employed included, at 2024 prices; in full-time equivalents they are lower. Multipliers are CPB's Saffier 3.0 model simulations (2023), not measured effects.",
+      "people": "{general_government_employees} people work for government"
+    },
+    {
+      "id": "households",
+      "title": "Households",
+      "icon": "users",
+      "x": 0,
+      "y": 420,
+      "w": 470,
+      "h": 220,
+      "summary": "They earn, spend, pay taxes and premiums, save for pensions and borrow for homes",
+      "body": [
+        "{population_mean} people live in the Netherlands and {employed_persons} work, {self_employed_persons} of them self-employed, many as zzp'ers (freelancers without staff). Part-time work is more common than anywhere else in the EU, so pay per job is low next to full-time pay.",
+        "Households spent {private_consumption}, {private_consumption%gdp_nominal} of GDP. They save a lot, {household_saving_rate} of disposable income, mostly through compulsory occupational pensions: their pension entitlements are worth {household_pension_entitlements}.",
+        "They owe {household_debt}, {household_housing_debt} of it on mortgages, against a net worth of {household_net_worth} including pension entitlements."
+      ],
+      "stats": [
+        {
+          "label": "Population",
+          "value": "{population_mean}"
+        },
+        {
+          "label": "Employed",
+          "value": "{employed_persons}"
+        },
+        {
+          "label": "Self-employed",
+          "value": "{self_employed_persons}"
+        },
+        {
+          "label": "Consumption",
+          "value": "{private_consumption}"
+        },
+        {
+          "label": "GDP per person",
+          "value": "{gdp_per_capita}"
+        },
+        {
+          "label": "Saving rate",
+          "value": "{household_saving_rate}"
+        },
+        {
+          "label": "Household debt",
+          "value": "{household_debt}"
+        },
+        {
+          "label": "Pension entitlements",
+          "value": "{household_pension_entitlements}"
+        }
+      ],
+      "effects": [
+        {
+          "label": "Leaks abroad as imports",
+          "value": "{io_import_content_private_consumption}"
+        },
+        {
+          "label": "Stays as Dutch value added",
+          "value": "{io_domestic_va_share_private_consumption}"
+        },
+        {
+          "label": "Ends up as wages",
+          "value": "{io_compensation_share_private_consumption}"
+        },
+        {
+          "label": "Jobs supported",
+          "value": "{io_jobs_per_million_private_consumption}",
+          "note": "head counts, 2024 prices"
+        },
+        {
+          "label": "their spending → imports",
+          "value": "{private_consumption*io_import_content_private_consumption}"
+        }
+      ],
+      "effectsNote": "Per euro households spend. Ratios from the 2024 input-output table (Eurostat, industry by industry; the latest), including supply chains. Jobs are head counts, part-timers and the self-employed included, at 2024 prices; in full-time equivalents they are lower. Taxes on imported products count as taxes here, not imports.",
+      "people": "{employed_persons} employed of {population_mean} people"
+    },
+    {
+      "id": "businesses",
+      "title": "Businesses",
+      "icon": "factory",
+      "x": 1400,
+      "y": 420,
+      "w": 470,
+      "h": 220,
+      "summary": "From greenhouses and bakeries to Shell, ASML and the port of Rotterdam; plus the holding companies of global firms",
+      "body": [
+        "Businesses paid {compensation_of_employees_business_sector} to employees, including employers' social and pension premiums. Their operating surplus, which includes the income of the self-employed, was {gross_operating_surplus_and_mixed_income}.",
+        "Foreign-controlled firms made {foreign_controlled_va_share} of business value added in 2024. Many multinationals also keep holding and financing companies here, often called mailbox companies. They pass large sums of dividends and interest through the Netherlands with few staff, which swells the income and investment flows with the rest of the world.",
+        "About {emp_temp_agencies} people work through temp agencies. They are counted in business services, not in the factories, warehouses and shops where they work."
+      ],
+      "stats": [
+        {
+          "label": "Pay to employees",
+          "value": "{compensation_of_employees_business_sector}"
+        },
+        {
+          "label": "Operating surplus",
+          "value": "{gross_operating_surplus_and_mixed_income}"
+        },
+        {
+          "label": "Exports",
+          "value": "{exports_goods_services}"
+        },
+        {
+          "label": "Bank credit",
+          "value": "{business_bank_credit}"
+        },
+        {
+          "label": "Debt (loans and bonds)",
+          "value": "{business_debt}"
+        },
+        {
+          "label": "Foreign-controlled share of value added",
+          "value": "{foreign_controlled_va_share}"
+        }
+      ],
+      "effects": [
+        {
+          "label": "Leaks abroad as imports",
+          "value": "{io_import_content_investment}"
+        },
+        {
+          "label": "Stays as Dutch value added",
+          "value": "{io_domestic_va_share_investment}"
+        },
+        {
+          "label": "Ends up as wages",
+          "value": "{io_compensation_share_investment}"
+        },
+        {
+          "label": "Jobs supported",
+          "value": "{io_jobs_per_million_investment}",
+          "note": "head counts, 2024 prices"
+        }
+      ],
+      "effectsNote": "Per euro of investment. Ratios from the 2024 input-output table (Eurostat, industry by industry; the latest), including supply chains. Jobs are head counts, part-timers and the self-employed included, at 2024 prices; in full-time equivalents they are lower.",
+      "people": "{employed_persons} at work in all industries, {self_employed_persons} self-employed"
+    },
+    {
+      "id": "banks",
+      "title": "Banks, pension funds and markets",
+      "icon": "vault",
+      "x": 700,
+      "y": 860,
+      "w": 470,
+      "h": 210,
+      "summary": "Banks lend for homes and firms; pension funds invest {pension_fund_assets} of compulsory pension savings",
+      "body": [
+        "Interest rates are set in Frankfurt. The European Central Bank's deposit facility rate, which steers rates across the euro area, was {policy_rate_year_end} at the end of 2025. De Nederlandsche Bank (DNB) supervises Dutch banks and pension funds but does not set rates.",
+        "Banks lent {bank_credit_nonfinancial_private} to Dutch households and firms: {household_mortgage_debt_banks} in mortgages and {business_bank_credit} to companies. New mortgages cost {mortgage_rate_new_dec_2025} in December 2025.",
+        "Most employees must save for retirement through an occupational pension fund. Pension funds and insurers received {pension_contributions_received} of contributions in 2025, counting employers' premiums and the return credited on members' entitlements, and paid {pension_benefits_paid} in pensions and benefits. Pension funds hold {pension_fund_assets}, much of it invested abroad, and with insurers they hold about {household_mortgage_debt_institutional} of Dutch mortgages.",
+        "The system is being rebuilt. Under the Future of Pensions Act (Wtp), funds move from promised benefits to personal pension pots: {wtp_funds_transitioned_2026} funds had switched by 1 January 2026, most of the rest switch in 2027 and all by 2028."
+      ],
+      "stats": [
+        {
+          "label": "ECB deposit rate, end-2025",
+          "value": "{policy_rate_year_end}"
+        },
+        {
+          "label": "Bank credit to the private sector",
+          "value": "{bank_credit_nonfinancial_private}"
+        },
+        {
+          "label": "Mortgage debt",
+          "value": "{household_housing_debt}"
+        },
+        {
+          "label": "New mortgages",
+          "value": "{new_mortgages}"
+        },
+        {
+          "label": "Pension fund assets",
+          "value": "{pension_fund_assets}"
+        },
+        {
+          "label": "Pension contributions",
+          "value": "{pension_contributions_received}"
+        }
+      ],
+      "people": "{mortgage_households_count_2025} households with a mortgage"
+    },
+    {
+      "id": "rest-of-world",
+      "title": "Rest of the world",
+      "icon": "globe",
+      "tone": "violet",
+      "x": 1400,
+      "y": 860,
+      "w": 470,
+      "h": 210,
+      "summary": "Buys {exports_goods_services} of Dutch goods and services, {exports_goods_services%gdp_nominal} of GDP, and sells {imports_goods_services} to the Netherlands",
+      "body": [
+        "The Netherlands is a gateway to Europe: Rotterdam, Schiphol and the distribution centres behind them move goods for the whole continent. Re-exports, goods imported and shipped on, were {exports_reexports}, {exports_reexports%exports_goods_services} of exports. They add little: about {cbs_domestic_va_share_reexports_2025} of each euro of re-exports stays as Dutch value added, against {cbs_domestic_va_share_domestic_goods_exports_2025} for Dutch-made goods and {cbs_domestic_va_share_services_exports_2025} for services (CBS).",
+        "Goods trade is counted three ways. The national accounts, used for the flows on this map, put goods exports at {exports_goods}. Trade statistics show {exports_goods_customs_total}, because they include {exports_not_physically_nl} of goods that Dutch firms buy and sell abroad without them entering the country. Border-crossing statistics are used only for single products.",
+        "Gross income flows are swollen by mailbox companies: {primary_income_paid_abroad} of income was paid abroad and {primary_income_received_abroad} received, much of it passing straight through. Net, the Netherlands paid out {net_income_account_gdp} of GDP. Direct investment into the country was negative, {fdi_into_country}: foreign parents took money out, mostly by unwinding such structures.",
+        "The current-account surplus was {current_account_balance}. Germany ({exports_goods_share_germany}) and Belgium ({exports_goods_share_belgium}) buy the most Dutch goods; Germany ({imports_goods_share_germany}) and the US ({imports_goods_share_us}) sell the most to the Netherlands."
+      ],
+      "stats": [
+        {
+          "label": "Exports",
+          "value": "{exports_goods_services}"
+        },
+        {
+          "label": "Imports",
+          "value": "{imports_goods_services}"
+        },
+        {
+          "label": "Re-exports",
+          "value": "{exports_reexports}"
+        },
+        {
+          "label": "Current account",
+          "value": "{current_account_balance}"
+        },
+        {
+          "label": "Net income paid abroad",
+          "value": "{net_income_account_gdp} of GDP"
+        },
+        {
+          "label": "FDI into the Netherlands",
+          "value": "{fdi_into_country}"
+        }
+      ],
+      "effects": [
+        {
+          "label": "Leaks abroad as imports",
+          "value": "{io_import_content_exports}"
+        },
+        {
+          "label": "Stays as Dutch value added",
+          "value": "{io_domestic_va_share_exports}"
+        },
+        {
+          "label": "Ends up as wages",
+          "value": "{io_compensation_share_exports}"
+        },
+        {
+          "label": "Jobs supported",
+          "value": "{io_jobs_per_million_exports}",
+          "note": "head counts, 2024 prices"
+        },
+        {
+          "label": "Exports without re-exports: Dutch value added",
+          "value": "{io_domestic_va_share_exports_excl_reexports}"
+        },
+        {
+          "label": "exports → imports used to make them",
+          "value": "{exports_goods_services*io_import_content_exports}"
+        }
+      ],
+      "effectsNote": "Per euro of exports. Ratios from the 2024 input-output table (Eurostat, industry by industry; the latest), including supply chains. Jobs are head counts, part-timers and the self-employed included, at 2024 prices; in full-time equivalents they are lower. CBS's own 2025 estimate: {cbs_domestic_va_share_exports_2025} of each export euro is Dutch value added."
+    },
+    {
+      "id": "b-welfare",
+      "variant": "item",
+      "group": "budget",
+      "tone": "blue",
+      "icon": "hand-heart",
+      "title": "Social protection",
+      "x": 299,
+      "y": -628,
+      "value": "{budget_welfare}",
+      "summary": "State pension (AOW), unemployment and disability benefits, child benefit, allowances, long-term care",
+      "share": "budget_welfare/budget_total",
+      "body": [
+        "Old age, mostly the AOW state pension, took {budget_old_age}; sickness and disability {budget_sickness_disability}.",
+        "{split_welfare_in_kind_care} of it is long-term care (Wlz) and municipal home care and youth care, bought from care providers and given to people in kind. It is booked as a benefit to households, but the money goes to the providers.",
+        "Occupational pensions are paid by pension funds, not by government, and are not in this total."
+      ],
+      "flowsOf": "budget_welfare",
+      "effects": [
+        {
+          "label": "wages spent by households → imports",
+          "value": "{split_welfare_wages*io_import_content_private_consumption}",
+          "note": "if all spent"
+        },
+        {
+          "label": "€1 more benefits → GDP",
+          "value": "{multiplier_transfers_cpb_saffier}",
+          "note": "CPB Saffier 3.0 model result"
+        }
+      ],
+      "effectsNote": "Split by type of spending: CBS national accounts, 2025. The multiplier is a CPB model simulation (Saffier 3.0, 2023) for the whole economy, not a measured effect.",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "b-health",
+      "variant": "item",
+      "group": "budget",
+      "tone": "blue",
+      "icon": "heart-pulse",
+      "title": "Health",
+      "x": 623,
+      "y": -628,
+      "value": "{budget_health}",
+      "summary": "Basic health insurance (Zvw): hospitals, GPs, medicines",
+      "share": "budget_health/budget_total",
+      "body": [
+        "Almost all of it, {split_health_in_kind_care}, is care that health insurers buy for their customers from hospitals, GPs, pharmacies and other providers. The national accounts book it as a benefit in kind to households; on this map it goes to the care providers, most of them private non-profits, in public services.",
+        "Households also pay {cons_health} out of their own pockets (see household spending)."
+      ],
+      "flowsOf": "budget_health",
+      "effects": [
+        {
+          "label": "wages spent by households → imports",
+          "value": "{split_health_wages*io_import_content_private_consumption}",
+          "note": "if all spent"
+        },
+        {
+          "label": "€1 more health spending → GDP",
+          "value": "{multiplier_health_spending_cpb_saffier}",
+          "note": "CPB Saffier 3.0 model result"
+        }
+      ],
+      "effectsNote": "Split by type of spending: CBS national accounts, 2025. The multiplier is a CPB model simulation (Saffier 3.0, 2023) for the whole economy, not a measured effect.",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "b-education",
+      "variant": "item",
+      "group": "budget",
+      "tone": "blue",
+      "icon": "graduation-cap",
+      "title": "Education",
+      "x": 947,
+      "y": -628,
+      "value": "{budget_education}",
+      "summary": "Schools, universities, vocational colleges, student grants",
+      "share": "budget_education/budget_total",
+      "body": [
+        "Publicly funded schools, including the many run by religious and private foundations, count as government, so teachers' pay is the wage part ({split_education_wages})."
+      ],
+      "flowsOf": "budget_education",
+      "effects": [
+        {
+          "label": "wages spent by households → imports",
+          "value": "{split_education_wages*io_import_content_private_consumption}",
+          "note": "if all spent"
+        },
+        {
+          "label": "€1 more purchases → GDP",
+          "value": "{multiplier_public_purchases_cpb_saffier}",
+          "note": "CPB Saffier 3.0 model result"
+        }
+      ],
+      "effectsNote": "Split by type of spending: CBS national accounts, 2025. The multiplier is a CPB model simulation (Saffier 3.0, 2023) for the whole economy, not a measured effect.",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "b-admin",
+      "variant": "item",
+      "group": "budget",
+      "tone": "blue",
+      "icon": "scale",
+      "title": "Administration and public order",
+      "x": 1271,
+      "y": -628,
+      "value": "{budget_public_order}",
+      "summary": "Police, courts, prisons, tax office, foreign aid, councils",
+      "share": "budget_public_order/budget_total",
+      "body": [
+        "The police alone cost {budget_police}. Official statistics also put interest on the public debt under general services; here it is shown on its own."
+      ],
+      "flowsOf": "budget_public_order",
+      "effects": [
+        {
+          "label": "wages spent by households → imports",
+          "value": "{split_public_order_wages*io_import_content_private_consumption}",
+          "note": "if all spent"
+        },
+        {
+          "label": "€1 more public employment → GDP",
+          "value": "{multiplier_public_employment_cpb_saffier}",
+          "note": "CPB Saffier 3.0 model result"
+        }
+      ],
+      "effectsNote": "Split by type of spending: CBS national accounts, 2025. The multiplier is a CPB model simulation (Saffier 3.0, 2023) for the whole economy, not a measured effect.",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "b-economic",
+      "variant": "item",
+      "group": "budget",
+      "tone": "blue",
+      "icon": "train-front",
+      "title": "Economy and transport",
+      "x": 299,
+      "y": -408,
+      "value": "{budget_infrastructure}",
+      "summary": "Roads, rail and waterways, energy, farming, business support",
+      "share": "budget_infrastructure/budget_total",
+      "body": [
+        "Transport took {budget_transport}, of which {budget_transport_infrastructure} was investment in roads, rail and waterways. Subsidies to businesses came to {split_infrastructure_transfers_business}."
+      ],
+      "flowsOf": "budget_infrastructure",
+      "effects": [
+        {
+          "label": "wages spent by households → imports",
+          "value": "{split_infrastructure_wages*io_import_content_private_consumption}",
+          "note": "if all spent"
+        },
+        {
+          "label": "€1 more purchases → GDP",
+          "value": "{multiplier_public_purchases_cpb_saffier}",
+          "note": "CPB Saffier 3.0 model result"
+        }
+      ],
+      "effectsNote": "Split by type of spending: CBS national accounts, 2025. The multiplier is a CPB model simulation (Saffier 3.0, 2023) for the whole economy, not a measured effect.",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "b-other",
+      "variant": "item",
+      "group": "budget",
+      "tone": "blue",
+      "icon": "trees",
+      "title": "Environment, housing, culture",
+      "x": 623,
+      "y": -408,
+      "value": "{budget_other}",
+      "summary": "Waste and water, nature, housing and neighbourhoods, sport and culture",
+      "share": "budget_other/budget_total",
+      "body": [],
+      "flowsOf": "budget_other",
+      "effects": [
+        {
+          "label": "wages spent by households → imports",
+          "value": "{split_other_wages*io_import_content_private_consumption}",
+          "note": "if all spent"
+        },
+        {
+          "label": "€1 more purchases → GDP",
+          "value": "{multiplier_public_purchases_cpb_saffier}",
+          "note": "CPB Saffier 3.0 model result"
+        }
+      ],
+      "effectsNote": "Split by type of spending: CBS national accounts, 2025. The multiplier is a CPB model simulation (Saffier 3.0, 2023) for the whole economy, not a measured effect.",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "b-defense",
+      "variant": "item",
+      "group": "budget",
+      "tone": "blue",
+      "icon": "shield",
+      "title": "Defence",
+      "x": 947,
+      "y": -408,
+      "value": "{budget_defense}",
+      "summary": "Armed forces, equipment, support for Ukraine",
+      "share": "budget_defense/budget_total",
+      "body": [
+        "National accounts put defence at {budget_defense}. NATO's wider definition, which adds items such as military pensions and support for Ukraine, gives {defense_expenditure}, {defense_pct_gdp_nato} of GDP by NATO's measure. At the 2025 NATO summit in The Hague, allies agreed to raise core defence spending much further by 2035.",
+        "{split_defense_other} is spending not split by type, which includes support for Ukraine."
+      ],
+      "flowsOf": "budget_defense",
+      "effects": [
+        {
+          "label": "wages spent by households → imports",
+          "value": "{split_defense_wages*io_import_content_private_consumption}",
+          "note": "if all spent"
+        },
+        {
+          "label": "€1 more purchases → GDP",
+          "value": "{multiplier_public_purchases_cpb_saffier}",
+          "note": "CPB Saffier 3.0 model result"
+        }
+      ],
+      "effectsNote": "Split by type of spending: CBS national accounts, 2025. The multiplier is a CPB model simulation (Saffier 3.0, 2023) for the whole economy, not a measured effect.",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "b-interest",
+      "variant": "item",
+      "group": "budget",
+      "tone": "blue",
+      "icon": "percent",
+      "title": "Interest",
+      "x": 1271,
+      "y": -408,
+      "value": "{budget_interest}",
+      "summary": "On Dutch state bonds and other public debt",
+      "share": "budget_interest/budget_total",
+      "body": [
+        "Paid to bondholders at home and abroad; no split by creditor is published."
+      ],
+      "flowsOf": "budget_interest",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "i-hightech",
+      "variant": "item",
+      "group": "industries",
+      "tone": "amber",
+      "icon": "cpu",
+      "title": "High-tech",
+      "x": 2082,
+      "y": 31,
+      "value": "{va_hightech}",
+      "share": "va_hightech/va_total",
+      "summary": "Pharma, electronics, telecoms, IT and R&D; {va_hightech_share_pct} of GDP, without ASML",
+      "body": [
+        "The Netherlands has no official high-tech series. This estimate applies the OECD list of high-tech industries used for Israel (pharmaceuticals, electronics, telecoms, IT services and scientific R&D) to CBS industry data. It cuts across the other cards and is not added to the total.",
+        "ASML is not in it: it makes machines and is counted in manufacturing (machinery, {va_mfg_machinery}).",
+        "{employees_hightech} employees earn on average {wage_hightech} a month per job, against {wage_total} across all industries."
+      ],
+      "effects": [
+        {
+          "label": "Closest proxy: ICT import content",
+          "value": "{io_import_content_industry_ict}"
+        },
+        {
+          "label": "Closest proxy: ICT Dutch value added",
+          "value": "{io_domestic_va_share_industry_ict}"
+        },
+        {
+          "label": "Years of pay for an average home",
+          "value": "{mortgage_years_pay_hightech}",
+          "note": "pay per job"
+        }
+      ],
+      "effectsNote": "High-tech is not separate in the input-output table; information and communication is shown. Per euro of final demand for this industry's output. 2024 input-output table (Eurostat), including supply chains; jobs are head counts at 2024 prices. Home: average 2025 price of an existing home ÷ a year of average pay per job here.",
+      "people": "{employees_hightech} employees · {wage_hightech}",
+      "stats": [
+        {
+          "label": "Employees",
+          "value": "{employees_hightech}"
+        },
+        {
+          "label": "Average pay per job",
+          "value": "{wage_hightech}"
+        },
+        {
+          "label": "Wage bill",
+          "value": "{wagebill_hightech}"
+        },
+        {
+          "label": "Share of GDP",
+          "value": "{va_hightech_share_pct}"
+        }
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "i-manufacturing",
+      "variant": "item",
+      "group": "industries",
+      "tone": "green",
+      "icon": "factory",
+      "title": "Manufacturing",
+      "x": 2406,
+      "y": 251,
+      "value": "{va_manufacturing}",
+      "summary": "Food, chemicals, refining and machinery, including ASML",
+      "share": "va_manufacturing/va_total",
+      "body": [
+        "Machinery added {va_mfg_machinery} with {emp_mfg_machinery} workers. It includes ASML, the only maker of the EUV machines that print the most advanced chips; ASML is classed as machinery, so it is not in the high-tech estimate.",
+        "Food and drink added {va_mfg_food}, pharmaceuticals {va_mfg_pharma}, chemicals {va_mfg_chemicals}, electronics {va_mfg_electronics} and Rotterdam's oil refineries {va_mfg_refining}. Foreign-controlled firms do {foreign_controlled_rnd_share_manufacturing} of manufacturing R&D (2024)."
+      ],
+      "effects": [
+        {
+          "label": "Import content",
+          "value": "{io_import_content_industry_manufacturing}"
+        },
+        {
+          "label": "Dutch value added",
+          "value": "{io_domestic_va_share_industry_manufacturing}"
+        },
+        {
+          "label": "Wages",
+          "value": "{io_compensation_share_industry_manufacturing}"
+        },
+        {
+          "label": "Jobs supported",
+          "value": "{io_jobs_per_million_industry_manufacturing}",
+          "note": "head counts, 2024 prices"
+        },
+        {
+          "label": "Output multiplier",
+          "value": "{io_output_multiplier_industry_manufacturing}"
+        },
+        {
+          "label": "Years of pay for an average home",
+          "value": "{mortgage_years_pay_manufacturing}",
+          "note": "pay per job"
+        }
+      ],
+      "effectsNote": "Per euro of final demand for this industry's output. 2024 input-output table (Eurostat), including supply chains; jobs are head counts at 2024 prices. Home: average 2025 price of an existing home ÷ a year of average pay per job here.",
+      "people": "{emp_manufacturing} employed · {wage_manufacturing}",
+      "stats": [
+        {
+          "label": "Employed (incl. self-employed)",
+          "value": "{emp_manufacturing}"
+        },
+        {
+          "label": "Employee jobs",
+          "value": "{empjobs_manufacturing}"
+        },
+        {
+          "label": "Average pay per job",
+          "value": "{wage_manufacturing}"
+        },
+        {
+          "label": "Wages and salaries",
+          "value": "{wagebill_manufacturing}"
+        }
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "i-wholesale",
+      "variant": "item",
+      "group": "industries",
+      "tone": "green",
+      "icon": "store",
+      "title": "Wholesale and retail",
+      "x": 2082,
+      "y": 251,
+      "value": "{va_wholesale_retail}",
+      "summary": "Wholesalers supply customers across Europe; shops serve Dutch customers",
+      "share": "va_wholesale_retail/va_total",
+      "body": [
+        "Wholesale added {va_wholesale} and retail {va_retail}. Much of wholesale is the re-export trade: goods arrive, are stored and repacked, and are sold on. What the Netherlands earns on it is the margin, part of the {exports_trade_transport_margins} of trade and transport margins on exports.",
+        "Ripple effects are for wholesale trade."
+      ],
+      "effects": [
+        {
+          "label": "Import content",
+          "value": "{io_import_content_industry_wholesale}"
+        },
+        {
+          "label": "Dutch value added",
+          "value": "{io_domestic_va_share_industry_wholesale}"
+        },
+        {
+          "label": "Wages",
+          "value": "{io_compensation_share_industry_wholesale}"
+        },
+        {
+          "label": "Jobs supported",
+          "value": "{io_jobs_per_million_industry_wholesale}",
+          "note": "head counts, 2024 prices"
+        },
+        {
+          "label": "Output multiplier",
+          "value": "{io_output_multiplier_industry_wholesale}"
+        },
+        {
+          "label": "Years of pay for an average home",
+          "value": "{mortgage_years_pay_wholesale_retail}",
+          "note": "pay per job"
+        }
+      ],
+      "effectsNote": "Per euro of final demand for this industry's output. 2024 input-output table (Eurostat), including supply chains; jobs are head counts at 2024 prices. Home: average 2025 price of an existing home ÷ a year of average pay per job here.",
+      "people": "{emp_wholesale_retail} employed · {wage_wholesale_retail}",
+      "stats": [
+        {
+          "label": "Employed (incl. self-employed)",
+          "value": "{emp_wholesale_retail}"
+        },
+        {
+          "label": "Employee jobs",
+          "value": "{empjobs_wholesale_retail}"
+        },
+        {
+          "label": "Average pay per job",
+          "value": "{wage_wholesale_retail}"
+        },
+        {
+          "label": "Wages and salaries",
+          "value": "{wagebill_wholesale_retail}"
+        },
+        {
+          "label": "Bank credit, March 2026",
+          "value": "{credit_wholesale_retail_2026m03}"
+        }
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "i-business",
+      "variant": "item",
+      "group": "industries",
+      "tone": "green",
+      "icon": "briefcase",
+      "title": "Business services",
+      "x": 2730,
+      "y": 31,
+      "value": "{va_business_services}",
+      "summary": "Consultants, lawyers, head offices, R&D, temp agencies, cleaning",
+      "share": "va_business_services/va_total",
+      "body": [
+        "Professional services (law, accounting, consulting, head offices, engineering, R&D) added {va_professional}, and administrative and support services {va_admin_support}.",
+        "Temp agencies alone added {va_temp_agencies}. Their {emp_temp_agencies} workers are counted here, not in the factories, warehouses and shops where they work.",
+        "Ripple effects and bank credit (March 2026) are for professional services only."
+      ],
+      "effects": [
+        {
+          "label": "Import content",
+          "value": "{io_import_content_industry_professional_scientific}"
+        },
+        {
+          "label": "Dutch value added",
+          "value": "{io_domestic_va_share_industry_professional_scientific}"
+        },
+        {
+          "label": "Wages",
+          "value": "{io_compensation_share_industry_professional_scientific}"
+        },
+        {
+          "label": "Jobs supported",
+          "value": "{io_jobs_per_million_industry_professional_scientific}",
+          "note": "head counts, 2024 prices"
+        },
+        {
+          "label": "Output multiplier",
+          "value": "{io_output_multiplier_industry_professional_scientific}"
+        },
+        {
+          "label": "Years of pay for an average home",
+          "value": "{mortgage_years_pay_business_services}",
+          "note": "pay per job"
+        }
+      ],
+      "effectsNote": "Per euro of final demand for this industry's output. 2024 input-output table (Eurostat), including supply chains; jobs are head counts at 2024 prices. Home: average 2025 price of an existing home ÷ a year of average pay per job here.",
+      "people": "{emp_business_services} employed · {wage_business_services}",
+      "stats": [
+        {
+          "label": "Employed (incl. self-employed)",
+          "value": "{emp_business_services}"
+        },
+        {
+          "label": "Employee jobs",
+          "value": "{empjobs_business_services}"
+        },
+        {
+          "label": "Average pay per job",
+          "value": "{wage_business_services}"
+        },
+        {
+          "label": "Wages and salaries",
+          "value": "{wagebill_business_services}"
+        },
+        {
+          "label": "Bank credit, March 2026",
+          "value": "{credit_professional_2026m03}"
+        }
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "i-public",
+      "variant": "item",
+      "group": "industries",
+      "tone": "green",
+      "icon": "graduation-cap",
+      "title": "Public services",
+      "x": 2406,
+      "y": 31,
+      "value": "{va_public_services}",
+      "summary": "Public administration, defence, schools, hospitals and care",
+      "share": "va_public_services/va_total",
+      "body": [
+        "Public administration and defence added {va_public_admin_defence}, education {va_education} and health and social care {va_health_social}.",
+        "Most hospitals, care homes and many schools are private non-profits paid with public money: health insurers, the long-term care fund and municipalities buy their care, and the state funds the schools."
+      ],
+      "effects": [
+        {
+          "label": "Years of pay for an average home",
+          "value": "{mortgage_years_pay_public_services}",
+          "note": "pay per job"
+        }
+      ],
+      "effectsNote": "No input-output ratios for this industry on its own. Home: average 2025 price of an existing home ÷ a year of average pay per job here.",
+      "people": "{emp_public_services} employed · {wage_public_services}",
+      "stats": [
+        {
+          "label": "Employed (incl. self-employed)",
+          "value": "{emp_public_services}"
+        },
+        {
+          "label": "Employee jobs",
+          "value": "{empjobs_public_services}"
+        },
+        {
+          "label": "Average pay per job",
+          "value": "{wage_public_services}"
+        },
+        {
+          "label": "Wages and salaries",
+          "value": "{wagebill_public_services}"
+        }
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "i-realestate",
+      "variant": "item",
+      "group": "industries",
+      "tone": "green",
+      "icon": "building",
+      "title": "Real estate",
+      "x": 2730,
+      "y": 251,
+      "value": "{va_real_estate}",
+      "summary": "Housing associations, landlords, agents, and the rent owners would pay themselves",
+      "share": "va_real_estate/va_total",
+      "body": [
+        "Includes {va_ownership_dwellings} of imputed rent, what owner-occupiers would pay if they rented their own homes.",
+        "Housing associations, which own {social_housing_share} of all homes, borrow heavily: real estate firms owe banks {credit_real_estate_2026m03} (March 2026), {credit_real_estate_2026m03%credit_total_business_2026m03} of all bank credit to businesses."
+      ],
+      "effects": [
+        {
+          "label": "Years of pay for an average home",
+          "value": "{mortgage_years_pay_real_estate}",
+          "note": "pay per job"
+        }
+      ],
+      "effectsNote": "No input-output ratios for this industry on its own. Home: average 2025 price of an existing home ÷ a year of average pay per job here.",
+      "people": "{emp_real_estate} employed · {wage_real_estate}",
+      "stats": [
+        {
+          "label": "Employed (incl. self-employed)",
+          "value": "{emp_real_estate}"
+        },
+        {
+          "label": "Employee jobs",
+          "value": "{empjobs_real_estate}"
+        },
+        {
+          "label": "Average pay per job",
+          "value": "{wage_real_estate}"
+        },
+        {
+          "label": "Wages and salaries",
+          "value": "{wagebill_real_estate}"
+        },
+        {
+          "label": "Bank credit, March 2026",
+          "value": "{credit_real_estate_2026m03}"
+        }
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "i-construction",
+      "variant": "item",
+      "group": "industries",
+      "tone": "green",
+      "icon": "hard-hat",
+      "title": "Construction",
+      "x": 2082,
+      "y": 471,
+      "value": "{va_construction}",
+      "summary": "Homes, roads, dikes and offices; many builders work for themselves",
+      "share": "va_construction/va_total",
+      "body": [
+        "{emp_construction} people work in construction but there are only {empjobs_construction} employee jobs: many builders are self-employed. Their income counts as profit, not wages, so the wage share understates what labour earns."
+      ],
+      "effects": [
+        {
+          "label": "Import content",
+          "value": "{io_import_content_industry_construction}"
+        },
+        {
+          "label": "Dutch value added",
+          "value": "{io_domestic_va_share_industry_construction}"
+        },
+        {
+          "label": "Wages",
+          "value": "{io_compensation_share_industry_construction}"
+        },
+        {
+          "label": "Jobs supported",
+          "value": "{io_jobs_per_million_industry_construction}",
+          "note": "head counts, 2024 prices"
+        },
+        {
+          "label": "Output multiplier",
+          "value": "{io_output_multiplier_industry_construction}"
+        },
+        {
+          "label": "Years of pay for an average home",
+          "value": "{mortgage_years_pay_construction}",
+          "note": "pay per job"
+        }
+      ],
+      "effectsNote": "Per euro of final demand for this industry's output. 2024 input-output table (Eurostat), including supply chains; jobs are head counts at 2024 prices. Home: average 2025 price of an existing home ÷ a year of average pay per job here.",
+      "people": "{emp_construction} employed · {wage_construction}",
+      "stats": [
+        {
+          "label": "Employed (incl. self-employed)",
+          "value": "{emp_construction}"
+        },
+        {
+          "label": "Employee jobs",
+          "value": "{empjobs_construction}"
+        },
+        {
+          "label": "Average pay per job",
+          "value": "{wage_construction}"
+        },
+        {
+          "label": "Wages and salaries",
+          "value": "{wagebill_construction}"
+        }
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "i-finance",
+      "variant": "item",
+      "group": "industries",
+      "tone": "green",
+      "icon": "landmark",
+      "title": "Finance and insurance",
+      "x": 2406,
+      "y": 471,
+      "value": "{va_finance}",
+      "summary": "Banks, insurers, pension administrators, payment firms",
+      "share": "va_finance/va_total",
+      "body": [
+        "The pension funds' own value added is counted here; the savings they manage ({pension_fund_assets}) are on the Banks, pension funds and markets card."
+      ],
+      "effects": [
+        {
+          "label": "Import content",
+          "value": "{io_import_content_industry_finance}"
+        },
+        {
+          "label": "Dutch value added",
+          "value": "{io_domestic_va_share_industry_finance}"
+        },
+        {
+          "label": "Wages",
+          "value": "{io_compensation_share_industry_finance}"
+        },
+        {
+          "label": "Jobs supported",
+          "value": "{io_jobs_per_million_industry_finance}",
+          "note": "head counts, 2024 prices"
+        },
+        {
+          "label": "Output multiplier",
+          "value": "{io_output_multiplier_industry_finance}"
+        },
+        {
+          "label": "Years of pay for an average home",
+          "value": "{mortgage_years_pay_finance}",
+          "note": "pay per job"
+        }
+      ],
+      "effectsNote": "Per euro of final demand for this industry's output. 2024 input-output table (Eurostat), including supply chains; jobs are head counts at 2024 prices. Home: average 2025 price of an existing home ÷ a year of average pay per job here.",
+      "people": "{emp_finance} employed · {wage_finance}",
+      "stats": [
+        {
+          "label": "Employed (incl. self-employed)",
+          "value": "{emp_finance}"
+        },
+        {
+          "label": "Employee jobs",
+          "value": "{empjobs_finance}"
+        },
+        {
+          "label": "Average pay per job",
+          "value": "{wage_finance}"
+        },
+        {
+          "label": "Wages and salaries",
+          "value": "{wagebill_finance}"
+        }
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "i-infocomm",
+      "variant": "item",
+      "group": "industries",
+      "tone": "green",
+      "icon": "network",
+      "title": "Information and communication",
+      "x": 2730,
+      "y": 471,
+      "value": "{va_info_comm}",
+      "summary": "Software, IT services, telecoms, publishing, platforms",
+      "share": "va_info_comm/va_total",
+      "body": [
+        "IT services added {va_it_services}. Many of the larger firms are foreign-owned. The core of the high-tech estimate."
+      ],
+      "effects": [
+        {
+          "label": "Import content",
+          "value": "{io_import_content_industry_ict}"
+        },
+        {
+          "label": "Dutch value added",
+          "value": "{io_domestic_va_share_industry_ict}"
+        },
+        {
+          "label": "Wages",
+          "value": "{io_compensation_share_industry_ict}"
+        },
+        {
+          "label": "Jobs supported",
+          "value": "{io_jobs_per_million_industry_ict}",
+          "note": "head counts, 2024 prices"
+        },
+        {
+          "label": "Output multiplier",
+          "value": "{io_output_multiplier_industry_ict}"
+        },
+        {
+          "label": "Years of pay for an average home",
+          "value": "{mortgage_years_pay_info_comm}",
+          "note": "pay per job"
+        }
+      ],
+      "effectsNote": "Per euro of final demand for this industry's output. 2024 input-output table (Eurostat), including supply chains; jobs are head counts at 2024 prices. Home: average 2025 price of an existing home ÷ a year of average pay per job here.",
+      "people": "{emp_info_comm} employed · {wage_info_comm}",
+      "stats": [
+        {
+          "label": "Employed (incl. self-employed)",
+          "value": "{emp_info_comm}"
+        },
+        {
+          "label": "Employee jobs",
+          "value": "{empjobs_info_comm}"
+        },
+        {
+          "label": "Average pay per job",
+          "value": "{wage_info_comm}"
+        },
+        {
+          "label": "Wages and salaries",
+          "value": "{wagebill_info_comm}"
+        }
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "i-transport",
+      "variant": "item",
+      "group": "industries",
+      "tone": "green",
+      "icon": "ship",
+      "title": "Transport and logistics",
+      "x": 2082,
+      "y": 691,
+      "value": "{va_transport}",
+      "summary": "Port of Rotterdam, Schiphol, KLM, trucking and warehouses",
+      "share": "va_transport/va_total",
+      "body": [
+        "Land transport and pipelines added {va_land_transport}, warehousing and port and airport services {va_warehousing_logistics}, air transport {va_air_transport} and shipping {va_water_transport}.",
+        "Transport firms sold {exp_transport} of services abroad."
+      ],
+      "effects": [
+        {
+          "label": "Import content",
+          "value": "{io_import_content_industry_transport}"
+        },
+        {
+          "label": "Dutch value added",
+          "value": "{io_domestic_va_share_industry_transport}"
+        },
+        {
+          "label": "Wages",
+          "value": "{io_compensation_share_industry_transport}"
+        },
+        {
+          "label": "Jobs supported",
+          "value": "{io_jobs_per_million_industry_transport}",
+          "note": "head counts, 2024 prices"
+        },
+        {
+          "label": "Output multiplier",
+          "value": "{io_output_multiplier_industry_transport}"
+        },
+        {
+          "label": "Years of pay for an average home",
+          "value": "{mortgage_years_pay_transport}",
+          "note": "pay per job"
+        }
+      ],
+      "effectsNote": "Per euro of final demand for this industry's output. 2024 input-output table (Eurostat), including supply chains; jobs are head counts at 2024 prices. Home: average 2025 price of an existing home ÷ a year of average pay per job here.",
+      "people": "{emp_transport} employed · {wage_transport}",
+      "stats": [
+        {
+          "label": "Employed (incl. self-employed)",
+          "value": "{emp_transport}"
+        },
+        {
+          "label": "Employee jobs",
+          "value": "{empjobs_transport}"
+        },
+        {
+          "label": "Average pay per job",
+          "value": "{wage_transport}"
+        },
+        {
+          "label": "Wages and salaries",
+          "value": "{wagebill_transport}"
+        }
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "i-mining",
+      "variant": "item",
+      "group": "industries",
+      "tone": "green",
+      "icon": "flame",
+      "title": "Mining and energy",
+      "x": 2730,
+      "y": 691,
+      "value": "{va_mining_energy}",
+      "summary": "Natural gas, now winding down, and power and gas supply",
+      "share": "va_mining_energy/va_total",
+      "body": [
+        "Gas extraction added only {va_mining}. The Groningen field, once Europe's largest, stopped producing in 2023 after earthquakes caused by the extraction and was closed by law in 2024. Electricity and gas supply added {va_energy_supply}."
+      ],
+      "effects": [
+        {
+          "label": "Years of pay for an average home",
+          "value": "{mortgage_years_pay_mining_energy}",
+          "note": "pay per job"
+        }
+      ],
+      "effectsNote": "No input-output ratios for this industry on its own. Home: average 2025 price of an existing home ÷ a year of average pay per job here.",
+      "people": "{emp_mining_energy} employed · {wage_mining_energy}",
+      "stats": [
+        {
+          "label": "Employed (incl. self-employed)",
+          "value": "{emp_mining_energy}"
+        },
+        {
+          "label": "Employee jobs",
+          "value": "{empjobs_mining_energy}"
+        },
+        {
+          "label": "Average pay per job",
+          "value": "{wage_mining_energy}"
+        },
+        {
+          "label": "Wages and salaries",
+          "value": "{wagebill_mining_energy}"
+        }
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "i-other",
+      "variant": "item",
+      "group": "industries",
+      "tone": "green",
+      "icon": "layers",
+      "title": "Other industries",
+      "x": 2406,
+      "y": 691,
+      "value": "{va_other}",
+      "summary": "Water and waste, arts, sport, recreation, hairdressers and other services",
+      "share": "va_other/va_total",
+      "body": [
+        "Water supply and waste management added {va_utilities_water_waste}."
+      ],
+      "effects": [
+        {
+          "label": "Years of pay for an average home",
+          "value": "{mortgage_years_pay_other}",
+          "note": "pay per job"
+        }
+      ],
+      "effectsNote": "No input-output ratios for this industry on its own. Home: average 2025 price of an existing home ÷ a year of average pay per job here.",
+      "people": "{emp_other} employed · {wage_other}",
+      "stats": [
+        {
+          "label": "Employed (incl. self-employed)",
+          "value": "{emp_other}"
+        },
+        {
+          "label": "Employee jobs",
+          "value": "{empjobs_other}"
+        },
+        {
+          "label": "Average pay per job",
+          "value": "{wage_other}"
+        },
+        {
+          "label": "Wages and salaries",
+          "value": "{wagebill_other}"
+        }
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "i-accommodation",
+      "variant": "item",
+      "group": "industries",
+      "tone": "green",
+      "icon": "utensils-crossed",
+      "title": "Hotels and restaurants",
+      "x": 2082,
+      "y": 911,
+      "value": "{va_accommodation_food}",
+      "summary": "Restaurants, cafés and hotels; many short part-time jobs",
+      "share": "va_accommodation_food/va_total",
+      "body": [
+        "Pay per job is the lowest of any industry, {wage_accommodation_food} a month, mostly because the jobs are short: many are part-time jobs held by students.",
+        "Foreign visitors spent {exports_tourism} in the Netherlands, a service export."
+      ],
+      "effects": [
+        {
+          "label": "Years of pay for an average home",
+          "value": "{mortgage_years_pay_accommodation_food}",
+          "note": "pay per job"
+        }
+      ],
+      "effectsNote": "No input-output ratios for this industry on its own. Home: average 2025 price of an existing home ÷ a year of average pay per job here.",
+      "people": "{emp_accommodation_food} employed · {wage_accommodation_food}",
+      "stats": [
+        {
+          "label": "Employed (incl. self-employed)",
+          "value": "{emp_accommodation_food}"
+        },
+        {
+          "label": "Employee jobs",
+          "value": "{empjobs_accommodation_food}"
+        },
+        {
+          "label": "Average pay per job",
+          "value": "{wage_accommodation_food}"
+        },
+        {
+          "label": "Wages and salaries",
+          "value": "{wagebill_accommodation_food}"
+        }
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "i-agriculture",
+      "variant": "item",
+      "group": "industries",
+      "tone": "green",
+      "icon": "wheat",
+      "title": "Agriculture",
+      "x": 2406,
+      "y": 911,
+      "value": "{va_agriculture}",
+      "summary": "Greenhouses, dairy, flowers and bulbs, much of it for export",
+      "share": "va_agriculture/va_total",
+      "body": [
+        "Farms exported {exp_agriculture} of their own produce and the food industry {exports_food_industry} more; flowers, plants and bulbs alone came to {exports_flowers_plants}.",
+        "Farming borrows heavily for its size: {credit_agriculture_2026m03} of bank credit (March 2026)."
+      ],
+      "effects": [
+        {
+          "label": "Years of pay for an average home",
+          "value": "{mortgage_years_pay_agriculture}",
+          "note": "pay per job"
+        }
+      ],
+      "effectsNote": "No input-output ratios for this industry on its own. Home: average 2025 price of an existing home ÷ a year of average pay per job here.",
+      "people": "{emp_agriculture} employed · {wage_agriculture}",
+      "stats": [
+        {
+          "label": "Employed (incl. self-employed)",
+          "value": "{emp_agriculture}"
+        },
+        {
+          "label": "Employee jobs",
+          "value": "{empjobs_agriculture}"
+        },
+        {
+          "label": "Average pay per job",
+          "value": "{wage_agriculture}"
+        },
+        {
+          "label": "Wages and salaries",
+          "value": "{wagebill_agriculture}"
+        },
+        {
+          "label": "Bank credit, March 2026",
+          "value": "{credit_agriculture_2026m03}"
+        }
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "x-goods",
+      "variant": "item",
+      "group": "exports",
+      "tone": "violet",
+      "icon": "package",
+      "title": "Goods",
+      "x": 203,
+      "y": 1350,
+      "value": "{exports_goods}",
+      "summary": "National accounts; trade statistics count {exports_goods_customs_total}",
+      "share": "exports_goods/exports_goods_services",
+      "body": [
+        "Goods exports are made of Dutch-made goods ({exports_goods_dutch_made}), re-exports ({exports_reexports_goods}) and trade and transport margins. Trade statistics count more because they include goods Dutch firms trade abroad without bringing them in."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "x-services",
+      "variant": "item",
+      "group": "exports",
+      "tone": "violet",
+      "icon": "cloud",
+      "title": "Services",
+      "x": 1175,
+      "y": 1570,
+      "value": "{exports_services}",
+      "summary": "Transport, business services, IT, licences",
+      "share": "exports_services/exports_goods_services",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "x-dutch-made",
+      "variant": "item",
+      "group": "exports",
+      "tone": "violet",
+      "icon": "factory",
+      "title": "Made in the Netherlands",
+      "x": 527,
+      "y": 1350,
+      "value": "{exports_goods_dutch_made}",
+      "summary": "About {cbs_domestic_va_share_domestic_goods_exports_2025} of each euro stays as Dutch value added",
+      "share": "exports_goods_dutch_made/exports_goods",
+      "body": [
+        "Goods made or processed by Dutch firms. Manufacturing and mining firms sold {exports_manufacturing_ex_diamonds_na} of them."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "x-reexports",
+      "variant": "item",
+      "group": "exports",
+      "tone": "violet",
+      "icon": "repeat",
+      "title": "Re-exports",
+      "x": 851,
+      "y": 1350,
+      "value": "{exports_reexports}",
+      "summary": "Imported and shipped on; only about {cbs_domestic_va_share_reexports_2025} of each euro stays here",
+      "share": "exports_reexports/exports_goods_services",
+      "body": [
+        "Goods arrive through Rotterdam, Schiphol and the distribution centres behind them and leave for other countries, often after storage or repacking. They are valued at their import price, so the Netherlands earns mainly the margins: {exports_trade_transport_margins} of trade and transport margins on all exports.",
+        "Includes {exports_reexports_goods} of goods and some services. CBS's trade statistics count {exports_reexports_customs}."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "x-not-nl",
+      "variant": "item",
+      "group": "exports",
+      "tone": "violet",
+      "icon": "globe",
+      "title": "Traded abroad, never here",
+      "x": 1175,
+      "y": 1350,
+      "value": "{exports_not_physically_nl}",
+      "summary": "Goods Dutch firms buy and sell abroad; only in trade statistics",
+      "share": "exports_not_physically_nl/exports_goods_customs_total",
+      "body": [
+        "Commodities and other goods bought and sold by Dutch-based firms without crossing the Dutch border. They are in CBS's trade statistics ({exports_goods_customs_total}) but not in the national-accounts goods exports, and have no product breakdown."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "x-asml",
+      "variant": "item",
+      "group": "exports",
+      "tone": "violet",
+      "icon": "microchip",
+      "title": "Chip-making machines",
+      "x": 203,
+      "y": 1570,
+      "value": "{exports_chipmaking_machinery_hs8486}",
+      "summary": "Mostly ASML's lithography systems; {chipmaking_machines_exports_china} went to China",
+      "body": [
+        "Machines and parts for making semiconductors (border-crossing statistics), most of them ASML's. Export controls limit what may be sold to China."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "x-chemicals",
+      "variant": "item",
+      "group": "exports",
+      "tone": "violet",
+      "icon": "flask-conical",
+      "title": "Chemicals and pharma",
+      "x": 527,
+      "y": 1570,
+      "value": "{exports_chemicals_pharma}",
+      "summary": "Dutch-made petrochemicals, plastics and medicines",
+      "share": "exports_chemicals_pharma/exports_goods_dutch_made",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "x-food",
+      "variant": "item",
+      "group": "exports",
+      "tone": "violet",
+      "icon": "wheat",
+      "title": "Food and flowers",
+      "x": 851,
+      "y": 1570,
+      "value": "{exports_food_industry}",
+      "summary": "Food industry; plus {exp_agriculture} from farms, flowers and bulbs {exports_flowers_plants}",
+      "share": "exports_food_industry/exports_goods_dutch_made",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "x-transport",
+      "variant": "item",
+      "group": "exports",
+      "tone": "violet",
+      "icon": "ship",
+      "title": "Transport services",
+      "x": 527,
+      "y": 1790,
+      "value": "{exp_transport}",
+      "summary": "Shipping, trucking, KLM, port and airport services",
+      "share": "exp_transport/exports_services",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "x-business",
+      "variant": "item",
+      "group": "exports",
+      "tone": "violet",
+      "icon": "briefcase",
+      "title": "Business services",
+      "x": 203,
+      "y": 1790,
+      "value": "{exp_prof_admin_services}",
+      "summary": "Head offices, consulting, engineering, travel agencies",
+      "share": "exp_prof_admin_services/exports_services",
+      "body": [
+        "Sold by professional and support-service firms, including the head-office services of multinationals' Dutch holding companies. Licence fees for patents and brands, {svc_exp_ip_charges} by type of service, are partly earned here too."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "x-ict",
+      "variant": "item",
+      "group": "exports",
+      "tone": "violet",
+      "icon": "network",
+      "title": "IT and telecoms",
+      "x": 851,
+      "y": 1790,
+      "value": "{exp_info_comm}",
+      "summary": "Software, IT and telecom services",
+      "share": "exp_info_comm/exports_services",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "x-tourism",
+      "variant": "item",
+      "group": "exports",
+      "tone": "violet",
+      "icon": "plane",
+      "title": "Tourism",
+      "x": 1175,
+      "y": 1790,
+      "value": "{exports_tourism}",
+      "summary": "What foreign visitors spent in the Netherlands",
+      "body": [
+        "Visitors' spending counts as a service export. Counting their transport too, the tourism accounts put it at {tourism_inbound_spending_tsa}."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "m-goods",
+      "variant": "item",
+      "group": "imports",
+      "tone": "violet",
+      "icon": "package",
+      "title": "Goods",
+      "x": 1587,
+      "y": 1350,
+      "value": "{imports_goods}",
+      "summary": "National accounts; trade statistics count {imports_goods_customs_total}",
+      "share": "imports_goods/imports_goods_services",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "m-services",
+      "variant": "item",
+      "group": "imports",
+      "tone": "violet",
+      "icon": "cloud",
+      "title": "Services",
+      "x": 2559,
+      "y": 1570,
+      "value": "{imports_services}",
+      "summary": "Transport, business services, licences, travel",
+      "share": "imports_services/imports_goods_services",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "m-reexport",
+      "variant": "item",
+      "group": "imports",
+      "tone": "violet",
+      "icon": "repeat",
+      "title": "Bought to ship on",
+      "x": 1911,
+      "y": 1350,
+      "value": "{imports_for_reexport}",
+      "summary": "Goods passing straight through to other countries",
+      "share": "imports_for_reexport/imports_goods",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "m-inputs",
+      "variant": "item",
+      "group": "imports",
+      "tone": "violet",
+      "icon": "factory",
+      "title": "Inputs for Dutch industry",
+      "x": 2235,
+      "y": 1350,
+      "value": "{imports_raw_materials}",
+      "summary": "Parts, materials and energy, incl. crude oil {imports_crude_oil}",
+      "share": "imports_raw_materials/imports_goods",
+      "body": [
+        "Includes crude oil for Rotterdam's refineries and gas: with Groningen closed, more gas comes from abroad, including {imports_lng} of LNG. Oil and gas are inside this figure, not on top of it."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "m-consumer",
+      "variant": "item",
+      "group": "imports",
+      "tone": "violet",
+      "icon": "shopping-bag",
+      "title": "Consumer goods",
+      "x": 2559,
+      "y": 1350,
+      "value": "{imports_consumer_goods}",
+      "summary": "Cars, clothes and electronics sold to households as they are",
+      "share": "imports_consumer_goods/imports_goods",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "m-investment",
+      "variant": "item",
+      "group": "imports",
+      "tone": "violet",
+      "icon": "cog",
+      "title": "Investment goods",
+      "x": 1587,
+      "y": 1570,
+      "value": "{imports_investment_goods}",
+      "summary": "Machinery, equipment, vehicles, software",
+      "share": "imports_investment_goods/imports_goods",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "m-chips",
+      "variant": "item",
+      "group": "imports",
+      "tone": "violet",
+      "icon": "cpu",
+      "title": "Computers and chips",
+      "x": 1911,
+      "y": 1570,
+      "value": "{hightech_goods_imports}",
+      "summary": "Mostly passing through to other EU countries",
+      "body": [
+        "Computers, servers and chips (border-crossing statistics). Most are imported by distribution hubs and re-exported, so this says little about Dutch demand."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "m-food",
+      "variant": "item",
+      "group": "imports",
+      "tone": "violet",
+      "icon": "shopping-basket",
+      "title": "Food and farm products",
+      "x": 2235,
+      "y": 1570,
+      "value": "{imports_food_agri}",
+      "summary": "Food, drink, feed and oils (trade statistics)",
+      "share": "imports_food_agri/imports_goods_customs_total",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "m-transport",
+      "variant": "item",
+      "group": "imports",
+      "tone": "violet",
+      "icon": "truck",
+      "title": "Transport services",
+      "x": 1911,
+      "y": 1790,
+      "value": "{svc_imp_transport}",
+      "summary": "Freight and fares paid to foreign carriers",
+      "share": "svc_imp_transport/svc_imp_total_its",
+      "body": [
+        "Services by type come from CBS's trade-in-services statistics, which total more than the national accounts; they are used for shares only."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "m-business",
+      "variant": "item",
+      "group": "imports",
+      "tone": "violet",
+      "icon": "building-2",
+      "title": "Business services",
+      "x": 1587,
+      "y": 1790,
+      "value": "{svc_imp_business}",
+      "summary": "Consulting, R&D, head-office services",
+      "share": "svc_imp_business/svc_imp_total_its",
+      "body": [
+        "Services by type come from CBS's trade-in-services statistics, which total more than the national accounts; they are used for shares only."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "m-ip",
+      "variant": "item",
+      "group": "imports",
+      "tone": "violet",
+      "icon": "key-round",
+      "title": "Licences and royalties",
+      "x": 2235,
+      "y": 1790,
+      "value": "{svc_imp_ip_charges}",
+      "summary": "Patents, software and brands; {svc_exp_ip_charges} earned the other way",
+      "share": "svc_imp_ip_charges/svc_imp_total_its",
+      "body": [
+        "Much of it moves between parts of the same multinational, through Dutch licensing companies.",
+        "Services by type come from CBS's trade-in-services statistics, which total more than the national accounts; they are used for shares only."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "m-travel",
+      "variant": "item",
+      "group": "imports",
+      "tone": "violet",
+      "icon": "luggage",
+      "title": "Travel abroad",
+      "x": 2559,
+      "y": 1790,
+      "value": "{svc_imp_travel}",
+      "summary": "Dutch residents' spending on trips abroad",
+      "share": "svc_imp_travel/svc_imp_total_its",
+      "body": [
+        "Services by type come from CBS's trade-in-services statistics, which total more than the national accounts; they are used for shares only."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-housing",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "house",
+      "title": "Housing",
+      "x": -1160,
+      "y": -189,
+      "value": "{cons_housing}",
+      "summary": "Rent and the rent owners would pay themselves",
+      "share": "cons_housing/private_consumption",
+      "body": [
+        "Owner-occupiers' imputed rent, what they would pay if they rented their own homes, is {cons_housing_imputed_rent}; rent actually paid is {cons_housing_rent_paid}, much of it to housing associations. Owners' mortgage interest is not consumption."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-food",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "shopping-basket",
+      "title": "Food, drink, tobacco",
+      "x": -836,
+      "y": -189,
+      "value": "{cons_food_bev_tobacco}",
+      "summary": "Groceries for home",
+      "share": "cons_food_bev_tobacco/private_consumption",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-restaurants",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "utensils-crossed",
+      "title": "Restaurants and hotels",
+      "x": -512,
+      "y": -189,
+      "value": "{cons_restaurants_hotels}",
+      "summary": "Eating out, cafés, hotels",
+      "share": "cons_restaurants_hotels/private_consumption",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-finance",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "shield-check",
+      "title": "Insurance and finance",
+      "x": -1160,
+      "y": 31,
+      "value": "{cons_finance_insurance}",
+      "summary": "Insurance and bank fees",
+      "share": "cons_finance_insurance/private_consumption",
+      "body": [
+        "Premiums for basic health insurance (Zvw) are not here: they count as contributions to government."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-car-running",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "fuel",
+      "title": "Running a car",
+      "x": -836,
+      "y": 31,
+      "value": "{cons_vehicle_running}",
+      "summary": "Fuel, repairs, parking",
+      "share": "cons_vehicle_running/private_consumption",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-recreation",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "ticket",
+      "title": "Recreation and holidays",
+      "x": -512,
+      "y": 31,
+      "value": "{cons_recreation_services}",
+      "summary": "Package holidays, sport, events, streaming",
+      "share": "cons_recreation_services/private_consumption",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-abroad",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "luggage",
+      "title": "Spending abroad",
+      "x": -1160,
+      "y": 251,
+      "value": "{cons_abroad}",
+      "summary": "Trips and shopping in other countries",
+      "share": "cons_abroad/private_consumption",
+      "body": [
+        "Household spending counts what residents buy anywhere, so their spending abroad is added and visitors' spending in the Netherlands ({cons_less_nonresidents}) is taken out of the product totals."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-clothing",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "shirt",
+      "title": "Clothing and footwear",
+      "x": -836,
+      "y": 251,
+      "value": "{cons_clothing_footwear}",
+      "summary": "Mostly imported",
+      "share": "cons_clothing_footwear/private_consumption",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-energy",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "zap",
+      "title": "Energy and water",
+      "x": -512,
+      "y": 251,
+      "value": "{cons_fuel_electricity_water}",
+      "summary": "Gas, electricity, heat, water",
+      "share": "cons_fuel_electricity_water/private_consumption",
+      "body": [
+        "Household energy (gas, electricity and heat) was {cons_household_energy}."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-hobbies",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "bike",
+      "title": "Recreation goods",
+      "x": -1160,
+      "y": 471,
+      "value": "{cons_recreation_goods}",
+      "summary": "Gadgets, garden, pets, books",
+      "share": "cons_recreation_goods/private_consumption",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-health",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "stethoscope",
+      "title": "Health, out of pocket",
+      "x": -836,
+      "y": 471,
+      "value": "{cons_health}",
+      "summary": "Medicines and care that insurance does not pay",
+      "share": "cons_health/private_consumption",
+      "body": [
+        "Only what households pay themselves, such as the deductible and medicines not covered. Care paid by basic health insurance is government spending (see the Health card in the budget)."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-vehicles",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "car",
+      "title": "Buying cars and bikes",
+      "x": -512,
+      "y": 471,
+      "value": "{cons_vehicles}",
+      "summary": "New and used cars, e-bikes",
+      "share": "cons_vehicles/private_consumption",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-furniture",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "sofa",
+      "title": "Furniture and furnishings",
+      "x": -1160,
+      "y": 691,
+      "value": "{cons_furniture}",
+      "summary": "Furniture, carpets, home textiles",
+      "share": "cons_furniture/private_consumption",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-transport",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "train-front",
+      "title": "Public transport and travel",
+      "x": -836,
+      "y": 691,
+      "value": "{cons_transport_services}",
+      "summary": "Trains, buses, flights, taxis",
+      "share": "cons_transport_services/private_consumption",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-appliances",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "washing-machine",
+      "title": "Appliances and electronics",
+      "x": -512,
+      "y": 691,
+      "value": "{cons_appliances}",
+      "summary": "Appliances, computers, phones, software",
+      "share": "cons_appliances/private_consumption",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-personal",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "sparkles",
+      "title": "Personal care",
+      "x": -1160,
+      "y": 911,
+      "value": "{cons_personal_care}",
+      "summary": "Hairdressers, cosmetics",
+      "share": "cons_personal_care/private_consumption",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-communications",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "smartphone",
+      "title": "Communications",
+      "x": -836,
+      "y": 911,
+      "value": "{cons_communications}",
+      "summary": "Mobile, internet, TV",
+      "share": "cons_communications/private_consumption",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-care",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "baby",
+      "title": "Childcare and home help",
+      "x": -512,
+      "y": 911,
+      "value": "{cons_social_work}",
+      "summary": "Own payments for childcare and elderly care",
+      "share": "cons_social_work/private_consumption",
+      "body": [
+        "Parents' own share of childcare costs and own contributions to home help and elderly care; most of the cost is paid by government."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-education",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "book-open",
+      "title": "Education",
+      "x": -1160,
+      "y": 1131,
+      "value": "{cons_education}",
+      "summary": "Tuition and course fees",
+      "share": "cons_education/private_consumption",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "h-owners",
+      "variant": "item",
+      "group": "mortgages",
+      "tone": "amber",
+      "icon": "key-round",
+      "title": "Homeowners",
+      "x": -1256,
+      "y": 1555,
+      "value": "{owner_households_share_2025}",
+      "summary": "of households own their home; {mortgage_payers_share_of_owners_2025} of owners have a mortgage",
+      "body": [
+        "Ownership rises steeply with income: {owner_share_decile_1_2025} of households in the lowest income tenth own their home, {owner_share_decile_10_2025} in the highest (1 January 2025, CBS registers)."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "h-mortgaged",
+      "variant": "item",
+      "group": "mortgages",
+      "tone": "amber",
+      "icon": "users",
+      "title": "Households with a mortgage",
+      "x": -932,
+      "y": 1555,
+      "value": "{mortgage_households_count_2025}",
+      "summary": "{mortgage_households_share_2025} of all households; {mortgage_avg_debt_payers_2025} owed on average",
+      "body": [
+        "At 1 January 2025 (CBS registers). Average debt is highest in the top income tenth, {mortgage_debt_payers_decile_10_2025}."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "h-debt",
+      "variant": "item",
+      "group": "mortgages",
+      "tone": "amber",
+      "icon": "banknote",
+      "title": "Mortgage debt",
+      "x": -608,
+      "y": 1555,
+      "value": "{household_housing_debt}",
+      "summary": "owed at the end of 2025, {household_housing_debt%gdp_nominal} of GDP",
+      "body": [
+        "DNB's count of mortgages from Dutch lenders. CBS's register count is lower because it nets off savings accounts linked to some mortgages."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "h-banks",
+      "variant": "item",
+      "group": "mortgages",
+      "tone": "amber",
+      "icon": "landmark",
+      "title": "Owed to banks",
+      "x": -1256,
+      "y": 1775,
+      "value": "{household_mortgage_debt_banks}",
+      "summary": "Bank mortgages; banks lend {mortgage_rate_new_dec_2025} on new loans",
+      "share": "household_mortgage_debt_banks/household_housing_debt",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "h-pension",
+      "variant": "item",
+      "group": "mortgages",
+      "tone": "amber",
+      "icon": "piggy-bank",
+      "title": "Owed to pension funds and insurers",
+      "x": -932,
+      "y": 1775,
+      "value": "{household_mortgage_debt_institutional}",
+      "summary": "Pension savings lent straight to home buyers",
+      "share": "household_mortgage_debt_institutional/household_housing_debt",
+      "body": [
+        "Pension funds, insurers and investment funds hold mortgages directly, often through specialist lenders: households' pension money comes back to them as home loans."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "h-new",
+      "variant": "item",
+      "group": "mortgages",
+      "tone": "amber",
+      "icon": "file-signature",
+      "title": "New mortgages",
+      "x": -608,
+      "y": 1775,
+      "value": "{new_mortgages_volume_2025}",
+      "summary": "{new_mortgages_count_2025} registered, {new_mortgage_avg_size_2025} on average; includes remortgages",
+      "body": [
+        "Kadaster counts every mortgage registered, by any lender, including {mortgages_refinanced_count_2025} remortgages and top-ups, so it is more than lending for home purchases."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "h-prices",
+      "variant": "item",
+      "group": "mortgages",
+      "tone": "amber",
+      "icon": "tag",
+      "title": "Home prices",
+      "x": -1256,
+      "y": 1995,
+      "value": "{home_avg_price_2025}",
+      "summary": "average price of an existing home; {home_sales_2025} sold in 2025",
+      "body": [
+        "An average home costs {mortgage_years_pay_total} of average pay per job, from {mortgage_years_pay_finance} in finance to {mortgage_years_pay_accommodation_food} in hotels and restaurants."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "h-relief",
+      "variant": "item",
+      "group": "mortgages",
+      "tone": "amber",
+      "icon": "percent",
+      "title": "Mortgage interest deduction",
+      "x": -932,
+      "y": 1995,
+      "value": "{mortgage_interest_deduction_cost_2025}",
+      "summary": "of tax relief for owners' mortgage interest (hypotheekrenteaftrek)",
+      "body": [
+        "Owners deduct mortgage interest from taxable income. In return they add a notional rent, the eigenwoningforfait, to their income; the Miljoenennota records it at {eigenwoningforfait_2025} (negative because it raises tax), partly offsetting the deduction."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "h-social",
+      "variant": "item",
+      "group": "mortgages",
+      "tone": "amber",
+      "icon": "building-2",
+      "title": "Housing associations",
+      "x": -608,
+      "y": 1995,
+      "value": "{social_housing_share}",
+      "summary": "of all homes are rented out by housing associations, at {social_housing_avg_rent_2025} a month on average",
+      "body": [
+        "{social_housing_dwellings} homes. Housing associations (woningcorporaties) are private non-profits that borrow with a guarantee backed by the state; rents rose {rent_increase_2025} in July 2025."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "h-investors",
+      "variant": "item",
+      "group": "mortgages",
+      "tone": "amber",
+      "icon": "building",
+      "title": "Investors",
+      "x": -1256,
+      "y": 2215,
+      "value": "{investor_home_purchases_2025}",
+      "summary": "homes bought by investors, {investor_share_purchases_2025} of purchases; they sold far more",
+      "body": [
+        "After rent controls were extended to mid-priced homes in July 2024 and the tax on rental wealth rose, private landlords became net sellers: they sold many more rental homes than they bought."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "h-costs",
+      "variant": "item",
+      "group": "mortgages",
+      "tone": "amber",
+      "icon": "wallet",
+      "title": "Monthly housing costs",
+      "x": -932,
+      "y": 2215,
+      "value": "{owner_net_housing_cost_2024}",
+      "summary": "owners' average net cost (2024); tenants pay {renter_net_housing_cost_2024}",
+      "body": [
+        "For owners: mortgage interest and repayment net of the tax deduction, plus property tax, insurance and upkeep. No Dutch statistic gives the bare monthly mortgage payment."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "h-rules",
+      "variant": "item",
+      "group": "mortgages",
+      "tone": "amber",
+      "icon": "gauge",
+      "title": "Borrowing rules",
+      "x": -608,
+      "y": 2215,
+      "value": "{max_ltv_rule}",
+      "summary": "of a home's value is the most a buyer may borrow; income caps the rest",
+      "body": [
+        "Loans up to {nhg_limit_2025} can carry the National Mortgage Guarantee (NHG), backed by the state, which lowers the interest rate. How much a household may borrow also depends on its income."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "ai-asml",
+      "lens": "ai",
+      "variant": "item",
+      "tone": "blue",
+      "icon": "microchip",
+      "title": "ASML and the AI chip supply chain",
+      "eyebrow": "AI impact · money in",
+      "x": 2082,
+      "y": -330,
+      "value": "{asml_net_sales_2025}",
+      "summary": "ASML's sales in 2025; every advanced AI chip is printed on its EUV machines",
+      "body": [
+        "AI chip demand reaches the Netherlands mainly through ASML in Veldhoven, the only maker of extreme-ultraviolet (EUV) lithography machines, which print the most advanced chips. It sold {asml_euv_systems_2025} EUV systems in 2025, and its sales reached {asml_net_sales_2025}. It is classed as machinery, so it is in manufacturing, not in the high-tech estimate.",
+        "Chip-making machines worth {chipmaking_machines_exports} were exported in 2025. Export controls cut China's part to {chipmaking_machines_exports_china}, less than in 2024; ASML booked {asml_china_sales_2025} of sales there.",
+        "ASML employs {asml_employees_nl} people in the Netherlands and paid {asml_income_tax_paid_nl} of Dutch corporate tax. It is {asml_share_hightech_market_cap} of the stock-market value of listed Dutch high-tech firms. Project Beethoven ({project_beethoven} over several years, part of it private and regional) invests in the region around it to keep it there.",
+        "Company accounts, not national statistics."
+      ],
+      "stats": [
+        {
+          "label": "ASML net sales",
+          "value": "{asml_net_sales_2025}"
+        },
+        {
+          "label": "EUV systems sold",
+          "value": "{asml_euv_systems_2025}"
+        },
+        {
+          "label": "Chip-machine exports",
+          "value": "{chipmaking_machines_exports}"
+        },
+        {
+          "label": "Of which to China",
+          "value": "{chipmaking_machines_exports_china}"
+        },
+        {
+          "label": "Dutch corporate tax paid",
+          "value": "{asml_income_tax_paid_nl}"
+        },
+        {
+          "label": "Employees in the Netherlands",
+          "value": "{asml_employees_nl}"
+        }
+      ]
+    },
+    {
+      "id": "ai-datacentres",
+      "lens": "ai",
+      "variant": "item",
+      "tone": "violet",
+      "icon": "server",
+      "title": "Data centres and profits abroad",
+      "eyebrow": "AI impact · money out",
+      "x": 2406,
+      "y": -330,
+      "value": "{data_centers_electricity_share}",
+      "summary": "of Dutch electricity went to data centres in 2025; foreign-controlled firms make {foreign_controlled_va_share} of business value added",
+      "body": [
+        "US cloud firms run much of their European computing from Dutch data centres. Data centres used {data_centers_electricity_gwh} GWh in 2025, {data_centers_electricity_share} of the country's electricity; Microsoft's site in Middenmeer alone used about {microsoft_middenmeer_twh:raw} TWh. How much they invest is not published.",
+        "The profits mostly belong to owners abroad. Foreign-controlled firms made {foreign_controlled_va_share} of business value added in 2024, and {ai_investment_foreign_share} of the venture money for Dutch AI start-ups came from abroad.",
+        "Computers and chips worth {hightech_goods_imports} were imported in 2025, most of them for distribution across Europe rather than Dutch use. Net income paid abroad rose by {nonresident_income_increase} in 2025, for reasons not specific to AI."
+      ],
+      "stats": [
+        {
+          "label": "Data centres' share of electricity",
+          "value": "{data_centers_electricity_share}"
+        },
+        {
+          "label": "Foreign-controlled share of value added",
+          "value": "{foreign_controlled_va_share}",
+          "note": "2024"
+        },
+        {
+          "label": "AI venture money from abroad",
+          "value": "{ai_investment_foreign_share}"
+        },
+        {
+          "label": "Computer and chip imports",
+          "value": "{hightech_goods_imports}"
+        },
+        {
+          "label": "Net income paid abroad",
+          "value": "{net_income_account_gdp} of GDP"
+        }
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "id": "benefits",
+      "from": "government:left@0.25",
+      "to": "households:top@0.3",
+      "labelAt": 0.3,
+      "label": [
+        "benefits {social_transfers_to_households};",
+        "public pay {compensation_of_employees_general_government}"
+      ],
+      "value": [
+        "social_transfers_to_households",
+        "compensation_of_employees_general_government"
+      ],
+      "note": "Cash benefits in 2025: the AOW state pension, unemployment and disability benefits, child benefit, social assistance and allowances for rent and health insurance ({social_insurance_benefits_cash} of it paid by the social security funds). Care given in kind goes to the care providers and is shown on the flow to businesses. Public pay is general-government compensation of employees, including teachers at publicly funded schools."
+    },
+    {
+      "id": "household-taxes",
+      "from": "households:top@0.75",
+      "to": "government:left@0.75",
+      "labelAt": 0.3,
+      "label": [
+        "wage tax, income tax,",
+        "premiums {household_direct_taxes_and_contributions}"
+      ],
+      "value": "household_direct_taxes_and_contributions",
+      "note": "Wage tax ({income_tax_on_wages}, withheld from wages, pensions and benefits), income tax on assessment ({income_tax_self_employed}) and statutory premiums ({social_security_and_health_contributions}): national insurance, employee insurance and the health contribution, including the parts employers pay. Payments into occupational pension funds are not taxes and go to the pension funds (see the pensions flow)."
+    },
+    {
+      "id": "purchases",
+      "from": "government:right@0.25",
+      "to": "businesses:top@0.7",
+      "labelAt": 0.7,
+      "label": [
+        "buys {government_purchases_from_businesses};",
+        "care for households {social_transfers_in_kind_purchased}"
+      ],
+      "value": [
+        "government_purchases_from_businesses",
+        "social_transfers_in_kind_purchased"
+      ],
+      "note": "Purchases are goods and services used by government plus public investment ({government_investment}), imports included. Care for households is what basic health insurance (Zvw), long-term care (Wlz) and municipalities buy from hospitals, GPs, pharmacies, care homes and home-care firms. The national accounts book it as a benefit in kind to households, but the money goes to the providers, most of them private non-profits."
+    },
+    {
+      "id": "business-taxes",
+      "from": "businesses:top@0.25",
+      "to": "government:right@0.75",
+      "labelAt": 0.7,
+      "label": [
+        "corporate tax {corporate_tax};",
+        "VAT {vat}"
+      ],
+      "value": [
+        "corporate_tax",
+        "vat"
+      ],
+      "note": "Businesses hand over VAT, but their customers pay it. They also collect excise duties ({excise_duties}) and energy tax ({energy_tax}), and withhold dividend tax ({dividend_tax}) for their shareholders. All taxes on production and imports came to {taxes_on_production_and_imports}."
+    },
+    {
+      "id": "spending",
+      "from": "households:right@0.25",
+      "to": "businesses:left@0.25",
+      "labelAt": 0.32,
+      "label": [
+        "spending",
+        "{private_consumption}"
+      ],
+      "value": "private_consumption"
+    },
+    {
+      "id": "wages",
+      "from": "businesses:left@0.75",
+      "to": "households:right@0.75",
+      "labelAt": 0.32,
+      "label": [
+        "pay {compensation_of_employees_business_sector};",
+        "profits and rent"
+      ],
+      "value": "compensation_of_employees_business_sector",
+      "note": "Compensation of employees paid by businesses in 2025, including employers' social and pension premiums. The self-employed earn profits, not wages: their income is in the operating surplus ({gross_operating_surplus_and_mixed_income}), along with company profits, interest and rent."
+    },
+    {
+      "id": "pensions",
+      "from": "households:bottom@0.75",
+      "to": "banks:left@0.3",
+      "both": true,
+      "labelAt": 0.45,
+      "label": [
+        "pension premiums {pension_contributions_received};",
+        "pensions {pension_benefits_paid}"
+      ],
+      "value": "pension_contributions_received",
+      "valueBack": "pension_benefits_paid",
+      "note": "Occupational pensions are private, not government: employers and employees pay into pension funds (and insurers' group schemes), which pay pensions back. Contributions include the return credited on members' entitlements. Premiums are deducted from taxable income ({pension_tax_relief_premiums} of tax relief) and pensions are taxed when paid. The AOW state pension is separate and paid by government."
+    },
+    {
+      "id": "loans",
+      "from": "banks:left@0.75",
+      "to": "households:bottom@0.3",
+      "labelAt": 0.55,
+      "label": [
+        "new mortgages",
+        "{new_mortgages}"
+      ],
+      "value": "new_mortgages",
+      "note": "Mortgages registered with Kadaster in 2025, from all lenders (banks, insurers, pension funds and other investors), including {mortgages_refinanced_count_2025} remortgages and top-ups, so it is more than lending for home purchases. Households owed {household_housing_debt} on mortgages at the end of 2025."
+    },
+    {
+      "id": "public-debt",
+      "from": "government:bottom@0.7",
+      "to": "banks:top@0.7",
+      "both": true,
+      "labelAt": 0.75,
+      "label": [
+        "interest {government_interest_payments_total};",
+        "borrows {general_government_deficit}"
+      ],
+      "value": "government_interest_payments_total",
+      "valueBack": "general_government_deficit",
+      "note": "Interest on the public debt in 2025, and the deficit borrowed, mostly by selling Dutch state bonds (DSLs). Many of the bonds are held abroad; no split of the interest by creditor is published."
+    },
+    {
+      "id": "business-credit",
+      "from": "banks:right@0.2",
+      "to": "businesses:bottom@0.25",
+      "both": true,
+      "labelAt": 0.4,
+      "label": [
+        "bank credit {business_bank_credit};",
+        "bonds, shares, interest"
+      ],
+      "labelOffset": [
+        10,
+        -46
+      ],
+      "note": "Bank loans to non-financial companies outstanding at the end of 2025, a stock rather than a yearly flow. Companies owe {business_debt} in all (loans and bonds, without loans between companies of the same group)."
+    },
+    {
+      "id": "trade",
+      "from": "businesses:bottom@0.7",
+      "to": "rest-of-world:top@0.7",
+      "both": true,
+      "tone": "violet",
+      "labelAt": 0.5,
+      "label": [
+        "exports {exports_goods_services};",
+        "imports {imports_goods_services}"
+      ],
+      "value": "imports_goods_services",
+      "valueBack": "exports_goods_services",
+      "note": "Money flows the opposite way to goods: the world pays Dutch firms for exports, and Dutch buyers pay foreign sellers for imports. National-accounts basis. Re-exports ({exports_reexports}, {exports_reexports%exports_goods_services} of exports), goods bought abroad and sold on, which leave little value in the Netherlands."
+    },
+    {
+      "id": "income-abroad",
+      "from": "businesses:right@0.85",
+      "to": "rest-of-world:right@0.3",
+      "tone": "violet",
+      "bend": 150,
+      "labelAt": 0.5,
+      "label": [
+        "net income paid abroad",
+        "{net_income_account_gdp} of GDP"
+      ],
+      "note": "Net primary income paid abroad in 2025. Gross, {primary_income_paid_abroad} was paid abroad and {primary_income_received_abroad} received, {fdi_income_payments} of the payments to foreign direct investors. Most of it passes through mailbox companies, holding and financing firms of multinationals that receive income from abroad and pay it on, so the gross figures say little about profits leaving the real economy. The flow has no width on the map for that reason."
+    },
+    {
+      "id": "fdi",
+      "from": "rest-of-world:left@0.5",
+      "to": "banks:right@0.6",
+      "tone": "violet",
+      "labelAt": 0.5,
+      "label": [
+        "direct investment",
+        "{fdi_into_country}: money taken out"
+      ],
+      "note": "Direct investment into the Netherlands was negative in 2025: foreign parent companies withdrew more than they put in, mostly by winding down holding and financing structures. Dutch firms invested {country_fdi_abroad} abroad. These flows are dominated by such structures and say little about investment in Dutch plants and offices."
+    },
+    {
+      "id": "pensions-abroad",
+      "from": "banks:bottom@0.5",
+      "to": "rest-of-world:bottom@0.5",
+      "tone": "violet",
+      "bend": 420,
+      "kind": "detail",
+      "reveal": true,
+      "labelAt": 0.5,
+      "label": [
+        "pension savings invested abroad"
+      ],
+      "note": "Pension funds hold {pension_fund_assets} of assets, much of it in foreign shares and bonds, so a large part of Dutch retirement income will come from abroad."
+    },
+    {
+      "id": "budget-detail",
+      "from": "government:top",
+      "to": "budget:bottom",
+      "kind": "detail",
+      "label": "spends {budget_total}",
+      "note": "General-government spending in 2025 by function (COFOG), CBS national accounts. Interest on the public debt is shown on its own."
+    },
+    {
+      "id": "industries-detail",
+      "from": "businesses:right",
+      "to": "industries:left",
+      "kind": "detail",
+      "label": [
+        "value added",
+        "{va_total}"
+      ],
+      "note": "Gross value added at basic prices, 2025. Adding taxes on products less subsidies gives GDP ({gdp_nominal})."
+    },
+    {
+      "id": "exports-detail",
+      "from": "rest-of-world:bottom@0.3",
+      "to": "exports:top@0.75",
+      "kind": "detail",
+      "label": [
+        "buys from the Netherlands",
+        "{exports_goods_services}"
+      ]
+    },
+    {
+      "id": "imports-detail",
+      "from": "rest-of-world:bottom@0.7",
+      "to": "imports:top@0.25",
+      "kind": "detail",
+      "label": [
+        "sells to the Netherlands",
+        "{imports_goods_services}"
+      ]
+    },
+    {
+      "id": "cr-detail",
+      "from": "banks:right@0.85",
+      "to": "industries:bottom@0.3",
+      "kind": "detail",
+      "labelAt": 0.82,
+      "label": [
+        "credit to firms {credit_total_business_2026m03}, March 2026"
+      ],
+      "note": "Bank credit by industry is published for only four industries, and the nearest date available is March 2026; it is shown when you select those industries."
+    },
+    {
+      "id": "mg-hh",
+      "from": "households:bottom@0.12",
+      "to": "mortgages:right@0.12",
+      "kind": "detail",
+      "label": [
+        "homes and mortgages"
+      ]
+    },
+    {
+      "id": "mg-hh-spend",
+      "from": "households:left@0.5",
+      "to": "spending:right@0.45",
+      "kind": "detail",
+      "label": [
+        "spends {private_consumption}"
+      ]
+    },
+    {
+      "id": "b-welfare-to-households",
+      "from": "b-welfare:bottom@0.25",
+      "to": "households:top@0.5",
+      "reveal": true,
+      "value": [
+        "split_welfare_wages",
+        "split_welfare_transfers_households"
+      ],
+      "label": [
+        "wages {split_welfare_wages}; benefits {split_welfare_transfers_households}"
+      ],
+      "labelAt": 0.42,
+      "note": "General government, 2025, CBS national accounts: spending by function (COFOG) and by transaction. Benefits include {split_welfare_in_kind_care} of long-term care and municipal care bought from providers and given in kind; that part reaches the care providers (see the link to public services)."
+    },
+    {
+      "id": "b-welfare-to-businesses",
+      "from": "b-welfare:bottom@0.6",
+      "to": "businesses:top@0.45",
+      "reveal": true,
+      "value": [
+        "split_welfare_purchases",
+        "split_welfare_transfers_business"
+      ],
+      "label": [
+        "purchases {split_welfare_purchases}; subsidies {split_welfare_transfers_business}"
+      ],
+      "labelAt": 0.42,
+      "note": "General government, 2025, CBS national accounts: spending by function (COFOG) and by transaction. Purchases are goods and services used plus investment; subsidies are paid to producers."
+    },
+    {
+      "id": "b-welfare-care",
+      "from": "b-welfare:bottom@0.85",
+      "to": "i-public",
+      "reveal": true,
+      "kind": "detail",
+      "labelAt": 0.3,
+      "label": [
+        "of which care in kind {split_welfare_in_kind_care}"
+      ],
+      "note": "Long-term care (Wlz) and municipal home care and youth care, bought from care homes and home-care providers. Part of the benefits flow to households in the accounts, but paid to the providers."
+    },
+    {
+      "id": "b-health-to-households",
+      "from": "b-health:bottom@0.25",
+      "to": "households:top@0.5",
+      "reveal": true,
+      "value": [
+        "split_health_wages"
+      ],
+      "label": [
+        "wages {split_health_wages}"
+      ],
+      "labelAt": 0.42,
+      "note": "General government, 2025, CBS national accounts: spending by function (COFOG) and by transaction. Wages are compensation of government employees in this function."
+    },
+    {
+      "id": "b-health-to-businesses",
+      "from": "b-health:bottom@0.6",
+      "to": "businesses:top@0.45",
+      "reveal": true,
+      "value": [
+        "split_health_purchases",
+        "split_health_transfers_business"
+      ],
+      "label": [
+        "purchases {split_health_purchases}; subsidies {split_health_transfers_business}"
+      ],
+      "labelAt": 0.42,
+      "note": "General government, 2025, CBS national accounts: spending by function (COFOG) and by transaction. Purchases are goods and services used plus investment; subsidies are paid to producers."
+    },
+    {
+      "id": "b-health-care",
+      "from": "b-health:bottom@0.85",
+      "to": "i-public",
+      "reveal": true,
+      "labelAt": 0.3,
+      "value": "split_health_in_kind_care",
+      "label": [
+        "care bought from providers {split_health_in_kind_care}"
+      ],
+      "note": "Care that basic health insurance (Zvw) buys from hospitals, GPs, pharmacies and other providers. The national accounts book it as a benefit in kind to households; the money goes to the providers. Cash health benefits are tiny."
+    },
+    {
+      "id": "b-education-to-households",
+      "from": "b-education:bottom@0.25",
+      "to": "households:top@0.5",
+      "reveal": true,
+      "value": [
+        "split_education_wages",
+        "split_education_transfers_households"
+      ],
+      "label": [
+        "wages {split_education_wages}; benefits {split_education_transfers_households}"
+      ],
+      "labelAt": 0.42,
+      "note": "General government, 2025, CBS national accounts: spending by function (COFOG) and by transaction. Wages are compensation of government employees in this function."
+    },
+    {
+      "id": "b-education-to-businesses",
+      "from": "b-education:bottom@0.6",
+      "to": "businesses:top@0.45",
+      "reveal": true,
+      "value": [
+        "split_education_purchases",
+        "split_education_transfers_business"
+      ],
+      "label": [
+        "purchases {split_education_purchases}; subsidies {split_education_transfers_business}"
+      ],
+      "labelAt": 0.42,
+      "note": "General government, 2025, CBS national accounts: spending by function (COFOG) and by transaction. Purchases are goods and services used plus investment; subsidies are paid to producers."
+    },
+    {
+      "id": "b-admin-to-households",
+      "from": "b-admin:bottom@0.25",
+      "to": "households:top@0.5",
+      "reveal": true,
+      "value": [
+        "split_public_order_wages"
+      ],
+      "label": [
+        "wages {split_public_order_wages}"
+      ],
+      "labelAt": 0.42,
+      "note": "General government, 2025, CBS national accounts: spending by function (COFOG) and by transaction. Wages are compensation of government employees in this function."
+    },
+    {
+      "id": "b-admin-to-businesses",
+      "from": "b-admin:bottom@0.6",
+      "to": "businesses:top@0.45",
+      "reveal": true,
+      "value": [
+        "split_public_order_purchases",
+        "split_public_order_transfers_business"
+      ],
+      "label": [
+        "purchases {split_public_order_purchases}; subsidies {split_public_order_transfers_business}"
+      ],
+      "labelAt": 0.42,
+      "note": "General government, 2025, CBS national accounts: spending by function (COFOG) and by transaction. Purchases are goods and services used plus investment; subsidies are paid to producers."
+    },
+    {
+      "id": "b-economic-to-households",
+      "from": "b-economic:bottom@0.25",
+      "to": "households:top@0.5",
+      "reveal": true,
+      "value": [
+        "split_infrastructure_wages"
+      ],
+      "label": [
+        "wages {split_infrastructure_wages}"
+      ],
+      "labelAt": 0.42,
+      "note": "General government, 2025, CBS national accounts: spending by function (COFOG) and by transaction. Wages are compensation of government employees in this function."
+    },
+    {
+      "id": "b-economic-to-businesses",
+      "from": "b-economic:bottom@0.6",
+      "to": "businesses:top@0.45",
+      "reveal": true,
+      "value": [
+        "split_infrastructure_purchases",
+        "split_infrastructure_transfers_business"
+      ],
+      "label": [
+        "purchases {split_infrastructure_purchases}; subsidies {split_infrastructure_transfers_business}"
+      ],
+      "labelAt": 0.42,
+      "note": "General government, 2025, CBS national accounts: spending by function (COFOG) and by transaction. Purchases are goods and services used plus investment; subsidies are paid to producers."
+    },
+    {
+      "id": "b-other-to-households",
+      "from": "b-other:bottom@0.25",
+      "to": "households:top@0.5",
+      "reveal": true,
+      "value": [
+        "split_other_wages"
+      ],
+      "label": [
+        "wages {split_other_wages}"
+      ],
+      "labelAt": 0.42,
+      "note": "General government, 2025, CBS national accounts: spending by function (COFOG) and by transaction. Wages are compensation of government employees in this function."
+    },
+    {
+      "id": "b-other-to-businesses",
+      "from": "b-other:bottom@0.6",
+      "to": "businesses:top@0.45",
+      "reveal": true,
+      "value": [
+        "split_other_purchases",
+        "split_other_transfers_business"
+      ],
+      "label": [
+        "purchases {split_other_purchases}; subsidies {split_other_transfers_business}"
+      ],
+      "labelAt": 0.42,
+      "note": "General government, 2025, CBS national accounts: spending by function (COFOG) and by transaction. Purchases are goods and services used plus investment; subsidies are paid to producers."
+    },
+    {
+      "id": "b-defense-to-households",
+      "from": "b-defense:bottom@0.25",
+      "to": "households:top@0.5",
+      "reveal": true,
+      "value": [
+        "split_defense_wages"
+      ],
+      "label": [
+        "wages {split_defense_wages}"
+      ],
+      "labelAt": 0.42,
+      "note": "General government, 2025, CBS national accounts: spending by function (COFOG) and by transaction. Pay of the armed forces and defence staff."
+    },
+    {
+      "id": "b-defense-to-businesses",
+      "from": "b-defense:bottom@0.6",
+      "to": "businesses:top@0.45",
+      "reveal": true,
+      "value": [
+        "split_defense_purchases",
+        "split_defense_transfers_business"
+      ],
+      "label": [
+        "purchases {split_defense_purchases}; subsidies {split_defense_transfers_business}"
+      ],
+      "labelAt": 0.42,
+      "note": "General government, 2025, CBS national accounts: spending by function (COFOG) and by transaction. Purchases are goods and services used plus investment; subsidies are paid to producers."
+    },
+    {
+      "id": "b-interest-to-banks",
+      "from": "b-interest:bottom@0.45",
+      "to": "banks:top@0.5",
+      "reveal": true,
+      "value": "split_interest_interest",
+      "label": [
+        "interest {split_interest_interest}"
+      ],
+      "labelAt": 0.42,
+      "note": "Interest on Dutch state bonds and other public debt, paid to holders at home and abroad."
+    },
+    {
+      "id": "wb-i-hightech",
+      "from": "i-hightech",
+      "to": "households",
+      "reveal": true,
+      "showFor": "from",
+      "value": "wagebill_hightech",
+      "label": [
+        "wages {wagebill_hightech}",
+        "{employees_hightech} employees"
+      ],
+      "note": "Wages and salaries in the high-tech industries (estimate, national accounts). Overlaps the industries it cuts across."
+    },
+    {
+      "id": "wb-i-manufacturing",
+      "from": "i-manufacturing",
+      "to": "households",
+      "reveal": true,
+      "showFor": "from",
+      "value": "wagebill_manufacturing",
+      "label": [
+        "wages {wagebill_manufacturing}",
+        "{empjobs_manufacturing} jobs"
+      ],
+      "note": "Wages and salaries in this industry, 2025 (national accounts): gross pay before tax, without employers' social and pension premiums. The self-employed are not included. Pay is per job, and many jobs are part-time."
+    },
+    {
+      "id": "wb-i-wholesale",
+      "from": "i-wholesale",
+      "to": "households",
+      "reveal": true,
+      "showFor": "from",
+      "value": "wagebill_wholesale_retail",
+      "label": [
+        "wages {wagebill_wholesale_retail}",
+        "{empjobs_wholesale_retail} jobs"
+      ],
+      "note": "Wages and salaries in this industry, 2025 (national accounts): gross pay before tax, without employers' social and pension premiums. The self-employed are not included. Pay is per job, and many jobs are part-time."
+    },
+    {
+      "id": "cr-i-wholesale",
+      "from": "banks",
+      "to": "i-wholesale",
+      "reveal": true,
+      "showFor": "to",
+      "kind": "detail",
+      "tone": "gray",
+      "label": [
+        "bank credit {credit_wholesale_retail_2026m03}, Mar 2026"
+      ],
+      "note": "Bank loans outstanding to Dutch firms in this industry at the end of March 2026 (DNB), the nearest date available; a stock, not a yearly flow."
+    },
+    {
+      "id": "wb-i-business",
+      "from": "i-business",
+      "to": "households",
+      "reveal": true,
+      "showFor": "from",
+      "value": "wagebill_business_services",
+      "label": [
+        "wages {wagebill_business_services}",
+        "{empjobs_business_services} jobs"
+      ],
+      "note": "Wages and salaries in this industry, 2025 (national accounts): gross pay before tax, without employers' social and pension premiums. The self-employed are not included. Pay is per job, and many jobs are part-time."
+    },
+    {
+      "id": "cr-i-business",
+      "from": "banks",
+      "to": "i-business",
+      "reveal": true,
+      "showFor": "to",
+      "kind": "detail",
+      "tone": "gray",
+      "label": [
+        "bank credit {credit_professional_2026m03}, Mar 2026"
+      ],
+      "note": "Bank loans outstanding to Dutch firms in this industry at the end of March 2026 (DNB), the nearest date available; a stock, not a yearly flow."
+    },
+    {
+      "id": "wb-i-public",
+      "from": "i-public",
+      "to": "households",
+      "reveal": true,
+      "showFor": "from",
+      "value": "wagebill_public_services",
+      "label": [
+        "wages {wagebill_public_services}",
+        "{empjobs_public_services} jobs"
+      ],
+      "note": "Wages and salaries in this industry, 2025 (national accounts): gross pay before tax, without employers' social and pension premiums. The self-employed are not included. Pay is per job, and many jobs are part-time."
+    },
+    {
+      "id": "wb-i-realestate",
+      "from": "i-realestate",
+      "to": "households",
+      "reveal": true,
+      "showFor": "from",
+      "value": "wagebill_real_estate",
+      "label": [
+        "wages {wagebill_real_estate}",
+        "{empjobs_real_estate} jobs"
+      ],
+      "note": "Wages and salaries in this industry, 2025 (national accounts): gross pay before tax, without employers' social and pension premiums. The self-employed are not included. Pay is per job, and many jobs are part-time."
+    },
+    {
+      "id": "cr-i-realestate",
+      "from": "banks",
+      "to": "i-realestate",
+      "reveal": true,
+      "showFor": "to",
+      "kind": "detail",
+      "tone": "gray",
+      "label": [
+        "bank credit {credit_real_estate_2026m03}, Mar 2026"
+      ],
+      "note": "Bank loans outstanding to Dutch firms in this industry at the end of March 2026 (DNB), the nearest date available; a stock, not a yearly flow."
+    },
+    {
+      "id": "wb-i-construction",
+      "from": "i-construction",
+      "to": "households",
+      "reveal": true,
+      "showFor": "from",
+      "value": "wagebill_construction",
+      "label": [
+        "wages {wagebill_construction}",
+        "{empjobs_construction} jobs"
+      ],
+      "note": "Wages and salaries in this industry, 2025 (national accounts): gross pay before tax, without employers' social and pension premiums. The self-employed are not included. Pay is per job, and many jobs are part-time."
+    },
+    {
+      "id": "wb-i-finance",
+      "from": "i-finance",
+      "to": "households",
+      "reveal": true,
+      "showFor": "from",
+      "value": "wagebill_finance",
+      "label": [
+        "wages {wagebill_finance}",
+        "{empjobs_finance} jobs"
+      ],
+      "note": "Wages and salaries in this industry, 2025 (national accounts): gross pay before tax, without employers' social and pension premiums. The self-employed are not included. Pay is per job, and many jobs are part-time."
+    },
+    {
+      "id": "wb-i-infocomm",
+      "from": "i-infocomm",
+      "to": "households",
+      "reveal": true,
+      "showFor": "from",
+      "value": "wagebill_info_comm",
+      "label": [
+        "wages {wagebill_info_comm}",
+        "{empjobs_info_comm} jobs"
+      ],
+      "note": "Wages and salaries in this industry, 2025 (national accounts): gross pay before tax, without employers' social and pension premiums. The self-employed are not included. Pay is per job, and many jobs are part-time."
+    },
+    {
+      "id": "wb-i-transport",
+      "from": "i-transport",
+      "to": "households",
+      "reveal": true,
+      "showFor": "from",
+      "value": "wagebill_transport",
+      "label": [
+        "wages {wagebill_transport}",
+        "{empjobs_transport} jobs"
+      ],
+      "note": "Wages and salaries in this industry, 2025 (national accounts): gross pay before tax, without employers' social and pension premiums. The self-employed are not included. Pay is per job, and many jobs are part-time."
+    },
+    {
+      "id": "wb-i-mining",
+      "from": "i-mining",
+      "to": "households",
+      "reveal": true,
+      "showFor": "from",
+      "value": "wagebill_mining_energy",
+      "label": [
+        "wages {wagebill_mining_energy}",
+        "{empjobs_mining_energy} jobs"
+      ],
+      "note": "Wages and salaries in this industry, 2025 (national accounts): gross pay before tax, without employers' social and pension premiums. The self-employed are not included. Pay is per job, and many jobs are part-time."
+    },
+    {
+      "id": "wb-i-other",
+      "from": "i-other",
+      "to": "households",
+      "reveal": true,
+      "showFor": "from",
+      "value": "wagebill_other",
+      "label": [
+        "wages {wagebill_other}",
+        "{empjobs_other} jobs"
+      ],
+      "note": "Wages and salaries in this industry, 2025 (national accounts): gross pay before tax, without employers' social and pension premiums. The self-employed are not included. Pay is per job, and many jobs are part-time."
+    },
+    {
+      "id": "wb-i-accommodation",
+      "from": "i-accommodation",
+      "to": "households",
+      "reveal": true,
+      "showFor": "from",
+      "value": "wagebill_accommodation_food",
+      "label": [
+        "wages {wagebill_accommodation_food}",
+        "{empjobs_accommodation_food} jobs"
+      ],
+      "note": "Wages and salaries in this industry, 2025 (national accounts): gross pay before tax, without employers' social and pension premiums. The self-employed are not included. Pay is per job, and many jobs are part-time."
+    },
+    {
+      "id": "wb-i-agriculture",
+      "from": "i-agriculture",
+      "to": "households",
+      "reveal": true,
+      "showFor": "from",
+      "value": "wagebill_agriculture",
+      "label": [
+        "wages {wagebill_agriculture}",
+        "{empjobs_agriculture} jobs"
+      ],
+      "note": "Wages and salaries in this industry, 2025 (national accounts): gross pay before tax, without employers' social and pension premiums. The self-employed are not included. Pay is per job, and many jobs are part-time."
+    },
+    {
+      "id": "cr-i-agriculture",
+      "from": "banks",
+      "to": "i-agriculture",
+      "reveal": true,
+      "showFor": "to",
+      "kind": "detail",
+      "tone": "gray",
+      "label": [
+        "bank credit {credit_agriculture_2026m03}, Mar 2026"
+      ],
+      "note": "Bank loans outstanding to Dutch firms in this industry at the end of March 2026 (DNB), the nearest date available; a stock, not a yearly flow."
+    },
+    {
+      "id": "link-gov-public",
+      "from": "government",
+      "to": "i-public",
+      "kind": "detail",
+      "reveal": true,
+      "label": [
+        "pays for most public services"
+      ],
+      "note": "Public administration, defence and publicly funded schools are government; hospitals and care providers are private non-profits paid through health insurance, the long-term care fund and municipalities."
+    },
+    {
+      "id": "link-banks-finance",
+      "from": "banks",
+      "to": "i-finance",
+      "kind": "detail",
+      "reveal": true,
+      "label": [
+        "the industry behind it"
+      ],
+      "note": "Banks, insurers and pension administrators are the finance industry: value added {va_finance}."
+    },
+    {
+      "id": "link-economic-construction",
+      "from": "b-economic:bottom@0.8",
+      "to": "i-construction",
+      "kind": "detail",
+      "reveal": true,
+      "label": [
+        "of which transport investment {budget_transport_infrastructure}"
+      ],
+      "note": "Investment in roads, rail and waterways, built mostly by construction firms."
+    },
+    {
+      "id": "link-infocomm-hightech",
+      "from": "i-infocomm",
+      "to": "i-hightech",
+      "kind": "detail",
+      "reveal": true,
+      "label": [
+        "core of high-tech"
+      ],
+      "note": "IT services and telecoms are most of the high-tech estimate; pharmaceuticals, electronics and R&D make up the rest."
+    },
+    {
+      "id": "trade-link-i-manufacturing-x-asml",
+      "from": "i-manufacturing",
+      "to": "x-asml",
+      "reveal": true,
+      "tone": "violet",
+      "labelAt": 0.86,
+      "value": "exports_chipmaking_machinery_hs8486",
+      "label": [
+        "chip machines {exports_chipmaking_machinery_hs8486}"
+      ],
+      "note": "Exports of machines and parts for making semiconductors (border-crossing statistics), mostly ASML's lithography systems; some are re-exports of foreign tools."
+    },
+    {
+      "id": "trade-link-i-manufacturing-x-chemicals",
+      "from": "i-manufacturing",
+      "to": "x-chemicals",
+      "reveal": true,
+      "tone": "violet",
+      "labelAt": 0.86,
+      "value": "exports_chemicals_pharma",
+      "label": [
+        "chemicals and pharma {exports_chemicals_pharma}"
+      ],
+      "note": "Dutch-made exports of the chemical and pharmaceutical industries (national accounts)."
+    },
+    {
+      "id": "trade-link-i-manufacturing-x-food",
+      "from": "i-manufacturing",
+      "to": "x-food",
+      "reveal": true,
+      "tone": "violet",
+      "labelAt": 0.86,
+      "value": "exports_food_industry",
+      "label": [
+        "food industry {exports_food_industry}"
+      ],
+      "note": "Dutch-made exports of the food, drink and tobacco industry (national accounts)."
+    },
+    {
+      "id": "trade-link-i-agriculture-x-food",
+      "from": "i-agriculture",
+      "to": "x-food",
+      "reveal": true,
+      "tone": "violet",
+      "labelAt": 0.86,
+      "value": "exp_agriculture",
+      "label": [
+        "from farms {exp_agriculture}"
+      ],
+      "note": "Exports of Dutch farms, greenhouses and fisheries (national accounts)."
+    },
+    {
+      "id": "trade-link-i-transport-x-transport",
+      "from": "i-transport",
+      "to": "x-transport",
+      "reveal": true,
+      "tone": "violet",
+      "labelAt": 0.86,
+      "value": "exp_transport",
+      "label": [
+        "{exp_transport} of services"
+      ],
+      "note": "Services sold abroad by transport and storage firms (national accounts)."
+    },
+    {
+      "id": "trade-link-i-business-x-business",
+      "from": "i-business",
+      "to": "x-business",
+      "reveal": true,
+      "tone": "violet",
+      "labelAt": 0.86,
+      "value": "exp_prof_admin_services",
+      "label": [
+        "{exp_prof_admin_services} of services"
+      ],
+      "note": "Services sold abroad by professional and support-service firms, R&D firms excluded (national accounts). Includes head-office services of holding companies."
+    },
+    {
+      "id": "trade-link-i-infocomm-x-ict",
+      "from": "i-infocomm",
+      "to": "x-ict",
+      "reveal": true,
+      "tone": "violet",
+      "labelAt": 0.86,
+      "value": "exp_info_comm",
+      "label": [
+        "{exp_info_comm} of services"
+      ],
+      "note": "Services sold abroad by telecom and IT firms (national accounts)."
+    },
+    {
+      "id": "link-accommodation-tourism",
+      "from": "i-accommodation",
+      "to": "x-tourism",
+      "kind": "detail",
+      "reveal": true,
+      "label": [
+        "visitors pay"
+      ],
+      "note": "Spending by foreign visitors in hotels, restaurants, shops and museums counts as a service export ({exports_tourism})."
+    },
+    {
+      "id": "link-wholesale-reexports",
+      "from": "i-wholesale",
+      "to": "x-reexports",
+      "kind": "detail",
+      "reveal": true,
+      "label": [
+        "traders re-export"
+      ],
+      "note": "Wholesalers and distributors import goods and sell them on abroad: re-exports were {exports_reexports}. Their earnings are the margins, not the value of the goods."
+    },
+    {
+      "id": "link-reexport-in-out",
+      "from": "m-reexport",
+      "to": "x-reexports",
+      "kind": "detail",
+      "reveal": true,
+      "label": [
+        "in and straight out"
+      ],
+      "note": "{imports_for_reexport} of goods imports were destined for re-export, {imports_for_reexport%imports_goods} of all goods imports."
+    },
+    {
+      "id": "link-chips-reexports",
+      "from": "m-chips",
+      "to": "x-reexports",
+      "kind": "detail",
+      "reveal": true,
+      "label": [
+        "mostly shipped on"
+      ],
+      "note": "Computers and chips are largely imported by distribution centres and sold on to other countries."
+    },
+    {
+      "id": "trade-link-businesses-m-inputs",
+      "from": "businesses",
+      "to": "m-inputs",
+      "reveal": true,
+      "tone": "violet",
+      "labelAt": 0.86,
+      "value": "imports_raw_materials",
+      "label": [
+        "inputs {imports_raw_materials}"
+      ],
+      "note": "Imported goods used by Dutch industries, including crude oil and gas for refineries and chemical plants (national accounts)."
+    },
+    {
+      "id": "trade-link-households-m-travel",
+      "from": "s-abroad",
+      "to": "m-travel",
+      "kind": "detail",
+      "reveal": true,
+      "label": [
+        "the same trips, counted as imports"
+      ],
+      "note": "Residents' spending abroad is part of household consumption ({cons_abroad}) and appears in trade in services as travel imports ({svc_imp_travel}); the two measures differ."
+    },
+    {
+      "id": "sp-s-housing",
+      "from": "s-housing",
+      "to": "i-realestate",
+      "reveal": true,
+      "showFor": "from",
+      "value": "cons_housing",
+      "label": [
+        "{cons_housing}"
+      ],
+      "note": "Household spending on this product goes mainly to this industry. Spending is classified by product, so the match to industries is approximate."
+    },
+    {
+      "id": "sp-s-food",
+      "from": "s-food",
+      "to": "i-wholesale",
+      "reveal": true,
+      "showFor": "from",
+      "value": "cons_food_bev_tobacco",
+      "label": [
+        "{cons_food_bev_tobacco}"
+      ],
+      "note": "Household spending on this product goes mainly to this industry. Spending is classified by product, so the match to industries is approximate."
+    },
+    {
+      "id": "sp-s-restaurants",
+      "from": "s-restaurants",
+      "to": "i-accommodation",
+      "reveal": true,
+      "showFor": "from",
+      "value": "cons_restaurants_hotels",
+      "label": [
+        "{cons_restaurants_hotels}"
+      ],
+      "note": "Household spending on this product goes mainly to this industry. Spending is classified by product, so the match to industries is approximate."
+    },
+    {
+      "id": "sp-s-finance",
+      "from": "s-finance",
+      "to": "i-finance",
+      "reveal": true,
+      "showFor": "from",
+      "value": "cons_finance_insurance",
+      "label": [
+        "{cons_finance_insurance}"
+      ],
+      "note": "Household spending on this product goes mainly to this industry. Spending is classified by product, so the match to industries is approximate."
+    },
+    {
+      "id": "sp-s-recreation",
+      "from": "s-recreation",
+      "to": "i-other",
+      "reveal": true,
+      "showFor": "from",
+      "value": "cons_recreation_services",
+      "label": [
+        "{cons_recreation_services}"
+      ],
+      "note": "Household spending on this product goes mainly to this industry. Spending is classified by product, so the match to industries is approximate."
+    },
+    {
+      "id": "sp-s-energy",
+      "from": "s-energy",
+      "to": "i-mining",
+      "reveal": true,
+      "showFor": "from",
+      "value": "cons_fuel_electricity_water",
+      "label": [
+        "{cons_fuel_electricity_water}"
+      ],
+      "note": "Household spending on this product goes mainly to this industry. Spending is classified by product, so the match to industries is approximate."
+    },
+    {
+      "id": "sp-s-hobbies",
+      "from": "s-hobbies",
+      "to": "i-wholesale",
+      "reveal": true,
+      "showFor": "from",
+      "value": "cons_recreation_goods",
+      "label": [
+        "{cons_recreation_goods}"
+      ],
+      "note": "Household spending on this product goes mainly to this industry. Spending is classified by product, so the match to industries is approximate."
+    },
+    {
+      "id": "sp-s-health",
+      "from": "s-health",
+      "to": "i-public",
+      "reveal": true,
+      "showFor": "from",
+      "value": "cons_health",
+      "label": [
+        "{cons_health}"
+      ],
+      "note": "Household spending on this product goes mainly to this industry. Spending is classified by product, so the match to industries is approximate."
+    },
+    {
+      "id": "sp-s-furniture",
+      "from": "s-furniture",
+      "to": "i-wholesale",
+      "reveal": true,
+      "showFor": "from",
+      "value": "cons_furniture",
+      "label": [
+        "{cons_furniture}"
+      ],
+      "note": "Household spending on this product goes mainly to this industry. Spending is classified by product, so the match to industries is approximate."
+    },
+    {
+      "id": "sp-s-transport",
+      "from": "s-transport",
+      "to": "i-transport",
+      "reveal": true,
+      "showFor": "from",
+      "value": "cons_transport_services",
+      "label": [
+        "{cons_transport_services}"
+      ],
+      "note": "Household spending on this product goes mainly to this industry. Spending is classified by product, so the match to industries is approximate."
+    },
+    {
+      "id": "sp-s-personal",
+      "from": "s-personal",
+      "to": "i-other",
+      "reveal": true,
+      "showFor": "from",
+      "value": "cons_personal_care",
+      "label": [
+        "{cons_personal_care}"
+      ],
+      "note": "Household spending on this product goes mainly to this industry. Spending is classified by product, so the match to industries is approximate."
+    },
+    {
+      "id": "sp-s-communications",
+      "from": "s-communications",
+      "to": "i-infocomm",
+      "reveal": true,
+      "showFor": "from",
+      "value": "cons_communications",
+      "label": [
+        "{cons_communications}"
+      ],
+      "note": "Household spending on this product goes mainly to this industry. Spending is classified by product, so the match to industries is approximate."
+    },
+    {
+      "id": "sp-s-care",
+      "from": "s-care",
+      "to": "i-public",
+      "reveal": true,
+      "showFor": "from",
+      "value": "cons_social_work",
+      "label": [
+        "{cons_social_work}"
+      ],
+      "note": "Household spending on this product goes mainly to this industry. Spending is classified by product, so the match to industries is approximate."
+    },
+    {
+      "id": "sp-s-education",
+      "from": "s-education",
+      "to": "i-public",
+      "reveal": true,
+      "showFor": "from",
+      "value": "cons_education",
+      "label": [
+        "{cons_education}"
+      ],
+      "note": "Household spending on this product goes mainly to this industry. Spending is classified by product, so the match to industries is approximate."
+    },
+    {
+      "id": "sp-s-abroad",
+      "from": "s-abroad",
+      "to": "rest-of-world",
+      "reveal": true,
+      "showFor": "from",
+      "tone": "violet",
+      "value": "cons_abroad",
+      "label": [
+        "{cons_abroad}"
+      ],
+      "note": "Spent abroad by Dutch residents: it goes straight to the rest of the world."
+    },
+    {
+      "id": "sp-s-clothing",
+      "from": "s-clothing",
+      "to": "m-consumer",
+      "reveal": true,
+      "showFor": "from",
+      "kind": "detail",
+      "tone": "violet",
+      "label": [
+        "mostly imported"
+      ],
+      "note": "Most clothing and footwear is imported and sold through Dutch shops."
+    },
+    {
+      "id": "sp-s-vehicles",
+      "from": "s-vehicles",
+      "to": "m-consumer",
+      "reveal": true,
+      "showFor": "from",
+      "kind": "detail",
+      "tone": "violet",
+      "label": [
+        "imported cars"
+      ],
+      "note": "The Netherlands makes few cars; almost all are imported and sold through Dutch dealers."
+    },
+    {
+      "id": "mg-banks-new",
+      "from": "banks",
+      "to": "h-new",
+      "reveal": true,
+      "value": "new_mortgages_volume_2025",
+      "label": [
+        "lends {new_mortgages_volume_2025}"
+      ],
+      "note": "Mortgages registered in 2025 by all lenders, remortgages included (Kadaster)."
+    },
+    {
+      "id": "mg-pension-banks",
+      "from": "h-pension",
+      "to": "banks",
+      "kind": "detail",
+      "reveal": true,
+      "label": [
+        "pension funds and insurers lend"
+      ],
+      "note": "Pension funds and insurers held about {household_mortgage_debt_institutional} of Dutch mortgages at the end of 2025."
+    },
+    {
+      "id": "mg-gov-relief",
+      "from": "government",
+      "to": "h-relief",
+      "kind": "detail",
+      "reveal": true,
+      "label": [
+        "tax relief {mortgage_interest_deduction_cost_2025}"
+      ],
+      "note": "Tax not collected rather than a payment: the budgetary cost of the mortgage interest deduction in 2025 (Miljoenennota 2027)."
+    },
+    {
+      "id": "mg-social-realestate",
+      "from": "h-social",
+      "to": "i-realestate",
+      "kind": "detail",
+      "reveal": true,
+      "label": [
+        "borrow from banks"
+      ],
+      "note": "Housing associations are counted in real estate, which owes banks {credit_real_estate_2026m03} (March 2026), much of it lent by public banks with a state-backed guarantee."
+    },
+    {
+      "id": "mg-new-builders",
+      "from": "h-new",
+      "to": "i-construction",
+      "kind": "detail",
+      "reveal": true,
+      "label": [
+        "pays for homes"
+      ],
+      "note": "Loan money pays for new homes (to builders and developers) and existing ones (to sellers)."
+    },
+    {
+      "id": "ai-chips",
+      "from": "ai-asml:bottom@0.3",
+      "to": "i-manufacturing:top@0.75",
+      "lens": "ai",
+      "tone": "blue",
+      "label": "chip machines sold abroad {chipmaking_machines_exports}",
+      "value": "chipmaking_machines_exports",
+      "labelAt": 0.12,
+      "labelOffset": [
+        -190,
+        -10
+      ],
+      "note": "Chip makers around the world pay ASML and its suppliers for lithography machines and parts (border-crossing statistics, HS 8486)."
+    },
+    {
+      "id": "ai-asml-tax",
+      "from": "ai-asml:left@0.55",
+      "to": "government:right@0.12",
+      "lens": "ai",
+      "tone": "blue",
+      "labelAt": 0.45,
+      "label": [
+        "ASML corporate tax",
+        "{asml_income_tax_paid_nl}"
+      ],
+      "value": "asml_income_tax_paid_nl",
+      "note": "Corporate income tax ASML paid in the Netherlands in 2025 (company tax report). The other way, the state backs Project Beethoven ({project_beethoven}, multi-year) and the AiNed programme ({ai_national_program_budget} from the National Growth Fund)."
+    },
+    {
+      "id": "ai-vc",
+      "from": "rest-of-world:right@0.7",
+      "to": "i-hightech:left@0.6",
+      "lens": "ai",
+      "tone": "blue",
+      "labelAt": 0.5,
+      "bend": 260,
+      "label": [
+        "AI start-up funding {ai_core_capital_2025}",
+        "{ai_investment_foreign_share} from abroad"
+      ],
+      "value": "ai_core_capital_2025",
+      "note": "Venture money raised by Dutch AI start-ups in 2025: {ai_capital_raised_2025} for all Dutch tech, {ai_core_share_of_capital} of it for AI (Techleap and Dealroom, industry data). {ai_investment_foreign_share} came from investors abroad."
+    },
+    {
+      "id": "ai-leak",
+      "from": "i-hightech:top@0.95",
+      "to": "ai-datacentres:bottom@0.15",
+      "lens": "ai",
+      "tone": "violet",
+      "labelAt": 0.7,
+      "labelOffset": [
+        120,
+        0
+      ],
+      "label": "cloud, chips, profits abroad",
+      "note": "Cloud services, imported hardware and the profits of foreign-owned firms leave the economy. Foreign-controlled firms made {foreign_controlled_va_share} of business value added in 2024."
+    }
+  ],
+  "groups": [
+    {
+      "id": "budget",
+      "title": "Budget",
+      "subtitle": "Where government money goes · 2025",
+      "tone": "blue",
+      "x": 267,
+      "y": -728,
+      "w": 1336,
+      "h": 548,
+      "layout": {
+        "side": "top",
+        "cols": 4,
+        "order": [
+          "b-welfare",
+          "b-health",
+          "b-education",
+          "b-admin",
+          "b-economic",
+          "b-other",
+          "b-defense",
+          "b-interest"
+        ]
+      }
+    },
+    {
+      "id": "industries",
+      "title": "Industries",
+      "subtitle": "Value added by industry · 2025",
+      "tone": "green",
+      "x": 2050,
+      "y": -69,
+      "w": 1012,
+      "h": 1208,
+      "layout": {
+        "side": "right",
+        "cols": 3,
+        "order": [
+          "i-hightech",
+          "i-public",
+          "i-business",
+          "i-wholesale",
+          "i-manufacturing",
+          "i-realestate",
+          "i-construction",
+          "i-finance",
+          "i-infocomm",
+          "i-transport",
+          "i-other",
+          "i-mining",
+          "i-accommodation",
+          "i-agriculture"
+        ]
+      }
+    },
+    {
+      "id": "exports",
+      "title": "Exports",
+      "subtitle": "What the Netherlands sells abroad · 2025",
+      "tone": "violet",
+      "x": 171,
+      "y": 1250,
+      "w": 1336,
+      "h": 768,
+      "layout": {
+        "side": "bottom",
+        "cols": 4,
+        "order": [
+          "x-goods",
+          "x-dutch-made",
+          "x-reexports",
+          "x-not-nl",
+          "x-asml",
+          "x-chemicals",
+          "x-food",
+          "x-services",
+          "x-business",
+          "x-transport",
+          "x-ict",
+          "x-tourism"
+        ]
+      }
+    },
+    {
+      "id": "imports",
+      "title": "Imports",
+      "subtitle": "What the Netherlands buys abroad · 2025",
+      "tone": "violet",
+      "x": 1555,
+      "y": 1250,
+      "w": 1336,
+      "h": 768,
+      "layout": {
+        "side": "bottom",
+        "cols": 4,
+        "order": [
+          "m-goods",
+          "m-reexport",
+          "m-inputs",
+          "m-consumer",
+          "m-investment",
+          "m-chips",
+          "m-food",
+          "m-services",
+          "m-business",
+          "m-transport",
+          "m-ip",
+          "m-travel"
+        ]
+      }
+    },
+    {
+      "id": "spending",
+      "title": "Household spending",
+      "subtitle": "What households buy · 2025",
+      "tone": "blue",
+      "x": -1192,
+      "y": -289,
+      "w": 1012,
+      "h": 1648,
+      "layout": {
+        "side": "left",
+        "cols": 3
+      }
+    },
+    {
+      "id": "mortgages",
+      "title": "Homes and mortgages",
+      "subtitle": "Who owns, who lends · 2025 unless marked",
+      "tone": "amber",
+      "x": -1288,
+      "y": 1455,
+      "w": 1012,
+      "h": 988,
+      "layout": {
+        "side": "left",
+        "cols": 3,
+        "order": [
+          "h-owners",
+          "h-mortgaged",
+          "h-debt",
+          "h-banks",
+          "h-pension",
+          "h-new",
+          "h-prices",
+          "h-relief",
+          "h-social",
+          "h-investors",
+          "h-costs",
+          "h-rules"
+        ]
+      }
+    }
+  ],
+  "about": {
+    "intro": [
+      "A map of how money moves through the Dutch economy: between households, businesses, government, banks and pension funds, and the rest of the world, and down into the budget, industries, trade, household spending and homes.",
+      "Figures are for 2025 and come from official open data, mostly CBS (Statistics Netherlands) through StatLine and Eurostat. Click any box or flow to see its sources."
+    ],
+    "sources": [
+      {
+        "name": "Eurostat · National accounts by industry (nama_10_a64), Netherlands",
+        "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_a64?geo=NL&time=2025&unit=CP_MEUR&na_item=B1G",
+        "what": "Value added, employment and wages by industry, as sent by CBS"
+      },
+      {
+        "name": "CBS StatLine · Government spending by function and transaction (84122NED)",
+        "url": "https://opendata.cbs.nl/ODataApi/odata/84122NED/TypedDataSet?$filter=Perioden%20eq%20%272025JJ00%27%20and%20Sectoren%20eq%20%27A044938%27",
+        "what": "Budget by function, split into wages, purchases, benefits and subsidies"
+      },
+      {
+        "name": "CBS StatLine · Taxes and statutory premiums (84120NED)",
+        "url": "https://opendata.cbs.nl/ODataApi/odata/84120NED/TypedDataSet?$filter=Perioden%20eq%20%272025JJ00%27",
+        "what": "Wage tax, VAT, corporate tax, premiums"
+      },
+      {
+        "name": "CBS StatLine · Earnings from exports: re-exports and Dutch-made goods (86068NED)",
+        "url": "https://opendata.cbs.nl/ODataApi/odata/86068NED/TypedDataSet?$filter=Perioden%20ge%20'2023JJ00'",
+        "what": "Dutch value added per euro of re-exports, goods and services"
+      },
+      {
+        "name": "CBS StatLine · International trade in goods (85427NED)",
+        "url": "https://opendata.cbs.nl/ODataApi/odata/85427NED/TypedDataSet?$filter=Perioden%20eq%20'2025JJ00'%20and%20Landen%20eq%20'T001047'",
+        "what": "Trade statistics, products and partners"
+      },
+      {
+        "name": "Eurostat · Input-output table 2024, Netherlands (naio_10_cp1750)",
+        "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/naio_10_cp1750?geo=NL&unit=MIO_EUR&stk_flow=DOM&time=2024",
+        "what": "Ripple effects: import content, value added, wages, jobs"
+      },
+      {
+        "name": "Eurostat · Balance of payments (bop_c6_a), Netherlands",
+        "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/bop_c6_a?geo=NL&time=2025&currency=MIO_EUR&partner=WRL_REST&sector10=S1&sectpart=S1&bop_item=CA&bop_item=IN1&bop_item=D1&bop_item=FA",
+        "what": "Current account, income paid and received, direct investment"
+      },
+      {
+        "name": "DNB · Size and breakdown of the mortgage market",
+        "url": "https://www.dnb.nl/en/statistics/dashboards/residential-mortgages/size-and-breakdown-of-the-mortgage-market/",
+        "what": "Mortgage debt and who holds it"
+      },
+      {
+        "name": "DNB · Bank lending to businesses by industry (March 2026)",
+        "url": "https://www.dnb.nl/en/general-news/statistical-news/2026/almost-half-of-corporate-lending-goes-to-smes-interest-rates-slightly-higher/",
+        "what": "Bank credit by industry"
+      },
+      {
+        "name": "Rijksfinanciën · Miljoenennota 2027, annex (tax expenditures)",
+        "url": "https://www.eerstekamer.nl/nonav/behandeling/20260915/brief_regering_bijlagenboek_bij_de/document3/f=/vn0xljz6yvyl.pdf",
+        "what": "Mortgage interest deduction, eigenwoningforfait, pension tax relief"
+      },
+      {
+        "name": "Kadaster · Mortgage market, second half of 2025",
+        "url": "https://www.kadaster.nl/-/hypotheekmarkt-2e-halfjaar-2025-bijna-100-miljard-aan-hypotheken-verstrekt-1",
+        "what": "New mortgages registered"
+      },
+      {
+        "name": "CPB · Effects of policy variants in Saffier 3.0 (2023)",
+        "url": "https://www.cpb.nl/sites/default/files/omnidownload/CPB-Publicatie-Macro-economische-en-budgettaire-effecten-beleidsvarianten-saffier-3-0.pdf",
+        "what": "Fiscal multipliers (model results)"
+      },
+      {
+        "name": "ECB · Deposit facility rate",
+        "url": "https://data-api.ecb.europa.eu/service/data/FM/D.U2.EUR.4F.KR.DFR.LEV?startPeriod=2025-01-01&endPeriod=2025-12-31&format=csvdata",
+        "what": "Policy rate for the euro area; ECB reference rates give the dollar rate"
+      },
+      {
+        "name": "Techleap / Dealroom · State of Dutch Tech 2026",
+        "url": "https://framerusercontent.com/assets/bGWDIKYnsjjUnrR6nwd85qL53Do.pdf",
+        "what": "Venture capital and AI funding (industry data)"
+      }
+    ],
+    "caveats": [
+      "The Netherlands is a trading hub. Re-exports, goods bought abroad and sold on, are about a third of exports, and only a small part of their value stays in the country. Goods trade is counted three ways (national accounts, trade statistics, border crossings); the big flows use the national accounts.",
+      "Multinationals' holding and financing companies (mailbox companies) pass huge sums of income and investment through the Netherlands. Gross income paid abroad and direct investment are therefore shown with care: the map uses net income, and inward investment was negative in 2025.",
+      "Occupational pension funds are private, not government. Their premiums and pensions flow between households and the Banks, pension funds and markets card, and are outside the tax burden.",
+      "Basic health insurance counts as government. The care it pays for is booked as a benefit in kind to households, but the map shows that money going to the care providers. Household health spending is out-of-pocket only.",
+      "Interest rates are set by the European Central Bank for the whole euro area, not by DNB.",
+      "Pay is per job, and the Dutch work part time more than anyone else in the EU, so monthly pay looks low next to full-time pay. The many self-employed are counted as employed but not in wages.",
+      "Bank credit by industry is for March 2026, the nearest date available, and only for four industries. New mortgages include remortgages and loans from all lenders.",
+      "Some numbers are calculated here from published ones, such as the high-tech sector (which leaves out ASML), ripple effects and AI exposure by industry. They are marked as derived or Estimate in the source list.",
+      "Flows are gross amounts from different accounts and dates, so they do not add up to a balanced total."
+    ]
+  },
+  "lenses": [
+    {
+      "id": "ai",
+      "button": "AI impact",
+      "buttonShort": "AI",
+      "icon": "trending-up-down",
+      "title": "AI in the Dutch economy",
+      "intro": [
+        "Where AI money comes in, where it spreads, where it leaks abroad, and whose jobs it reaches.",
+        "The cards and flows that carry the story stay lit, and the two cards marked AI exist only here. Industry cards show the share of jobs highly exposed to AI."
+      ],
+      "highlight": {
+        "nodes": [
+          "rest-of-world",
+          "businesses",
+          "households",
+          "government",
+          "banks",
+          "industries",
+          "x-asml",
+          "x-reexports",
+          "m-chips"
+        ],
+        "edges": [
+          "fdi",
+          "trade",
+          "income-abroad",
+          "wages",
+          "household-taxes",
+          "business-taxes",
+          "industries-detail",
+          "exports-detail",
+          "imports-detail",
+          "trade-link-i-manufacturing-x-asml",
+          "link-chips-reexports",
+          "wb-i-hightech",
+          "wb-i-infocomm",
+          "link-infocomm-hightech"
+        ]
+      },
+      "overlays": {
+        "i-manufacturing": {
+          "bar": "ai_exposure_manufacturing",
+          "barText": "{ai_exposure_manufacturing} of jobs highly exposed",
+          "stats": [
+            {
+              "label": "Workers in highly exposed jobs",
+              "value": "{ai_exposed_persons_manufacturing}",
+              "note": "estimate"
+            },
+            {
+              "label": "Exposed and at risk of replacement",
+              "value": "{ai_replace_manufacturing}",
+              "note": "share of all jobs, estimate"
+            },
+            {
+              "label": "Firms using AI, 2025",
+              "value": "{ai_firms_using_manufacturing}",
+              "note": "CBS"
+            }
+          ],
+          "body": []
+        },
+        "i-construction": {
+          "bar": "ai_exposure_construction",
+          "barText": "{ai_exposure_construction} of jobs highly exposed",
+          "stats": [
+            {
+              "label": "Workers in highly exposed jobs",
+              "value": "{ai_exposed_persons_construction}",
+              "note": "estimate"
+            },
+            {
+              "label": "Exposed and at risk of replacement",
+              "value": "{ai_replace_construction}",
+              "note": "share of all jobs, estimate"
+            },
+            {
+              "label": "Firms using AI, 2025",
+              "value": "{ai_firms_using_construction}",
+              "note": "CBS"
+            }
+          ],
+          "body": [
+            "Many builders are self-employed; exposure covers all workers, but the what-if wage part covers employees only."
+          ]
+        },
+        "i-wholesale": {
+          "bar": "ai_exposure_trade",
+          "barText": "{ai_exposure_trade} of jobs highly exposed (shared estimate)",
+          "stats": [
+            {
+              "label": "Workers in highly exposed jobs",
+              "value": "{ai_exposed_persons_trade}",
+              "note": "one estimate for trade, hotels and restaurants together"
+            },
+            {
+              "label": "Exposed and at risk of replacement",
+              "value": "{ai_replace_trade}",
+              "note": "share of all jobs, estimate"
+            },
+            {
+              "label": "Firms using AI, 2025",
+              "value": "{ai_firms_using_wholesale_retail}",
+              "note": "CBS"
+            }
+          ],
+          "body": [
+            "There is no separate estimate for this industry: the bar shows one estimate for trade, hotels and restaurants together.",
+            "Shop and sales workers are counted as not exposed, so trade is understated."
+          ]
+        },
+        "i-accommodation": {
+          "bar": "ai_exposure_trade",
+          "barText": "{ai_exposure_trade} of jobs highly exposed (shared estimate)",
+          "stats": [
+            {
+              "label": "Workers in highly exposed jobs",
+              "value": "{ai_exposed_persons_trade}",
+              "note": "one estimate for trade, hotels and restaurants together"
+            },
+            {
+              "label": "Exposed and at risk of replacement",
+              "value": "{ai_replace_trade}",
+              "note": "share of all jobs, estimate"
+            },
+            {
+              "label": "Firms using AI, 2025",
+              "value": "{ai_firms_using_accommodation_food}",
+              "note": "CBS"
+            }
+          ],
+          "body": [
+            "There is no separate estimate for this industry: the bar shows one estimate for trade, hotels and restaurants together.",
+            "Shop and sales workers are counted as not exposed, so trade is understated."
+          ]
+        },
+        "i-infocomm": {
+          "bar": "ai_exposure_info_comm",
+          "barText": "{ai_exposure_info_comm} of jobs highly exposed",
+          "stats": [
+            {
+              "label": "Workers in highly exposed jobs",
+              "value": "{ai_exposed_persons_info_comm}",
+              "note": "estimate"
+            },
+            {
+              "label": "Exposed and at risk of replacement",
+              "value": "{ai_replace_info_comm}",
+              "note": "share of all jobs, estimate"
+            },
+            {
+              "label": "Firms using AI, 2025",
+              "value": "{ai_firms_using_information_communication}",
+              "note": "CBS"
+            }
+          ],
+          "body": []
+        },
+        "i-finance": {
+          "bar": "ai_exposure_finance",
+          "barText": "{ai_exposure_finance} of jobs highly exposed",
+          "stats": [
+            {
+              "label": "Workers in highly exposed jobs",
+              "value": "{ai_exposed_persons_finance}",
+              "note": "estimate"
+            },
+            {
+              "label": "Exposed and at risk of replacement",
+              "value": "{ai_replace_finance}",
+              "note": "share of all jobs, estimate"
+            },
+            {
+              "label": "Firms using AI, 2025",
+              "value": "{ai_firms_using_financial_services}",
+              "note": "CBS"
+            }
+          ],
+          "body": []
+        },
+        "i-business": {
+          "bar": "ai_exposure_other",
+          "barText": "{ai_exposure_other} of jobs highly exposed (shared estimate)",
+          "stats": [
+            {
+              "label": "Workers in highly exposed jobs",
+              "value": "{ai_exposed_persons_other}",
+              "note": "one estimate for transport, business services, energy, water and other services together"
+            },
+            {
+              "label": "Exposed and at risk of replacement",
+              "value": "{ai_replace_other}",
+              "note": "share of all jobs, estimate"
+            },
+            {
+              "label": "Firms using AI, 2025: professional services",
+              "value": "{ai_firms_using_professional}",
+              "note": "CBS"
+            },
+            {
+              "label": "Firms using AI, 2025: support services",
+              "value": "{ai_firms_using_admin_support}",
+              "note": "CBS"
+            }
+          ],
+          "body": [
+            "There is no separate estimate for this industry: the bar shows one estimate for transport, business services, energy, water and other services together."
+          ]
+        },
+        "i-transport": {
+          "bar": "ai_exposure_other",
+          "barText": "{ai_exposure_other} of jobs highly exposed (shared estimate)",
+          "stats": [
+            {
+              "label": "Workers in highly exposed jobs",
+              "value": "{ai_exposed_persons_other}",
+              "note": "one estimate for transport, business services, energy, water and other services together"
+            },
+            {
+              "label": "Exposed and at risk of replacement",
+              "value": "{ai_replace_other}",
+              "note": "share of all jobs, estimate"
+            },
+            {
+              "label": "Firms using AI, 2025",
+              "value": "{ai_firms_using_transport}",
+              "note": "CBS"
+            }
+          ],
+          "body": [
+            "There is no separate estimate for this industry: the bar shows one estimate for transport, business services, energy, water and other services together."
+          ]
+        },
+        "i-mining": {
+          "bar": "ai_exposure_other",
+          "barText": "{ai_exposure_other} of jobs highly exposed (shared estimate)",
+          "stats": [
+            {
+              "label": "Workers in highly exposed jobs",
+              "value": "{ai_exposed_persons_other}",
+              "note": "one estimate for transport, business services, energy, water and other services together"
+            },
+            {
+              "label": "Exposed and at risk of replacement",
+              "value": "{ai_replace_other}",
+              "note": "share of all jobs, estimate"
+            },
+            {
+              "label": "Firms using AI, 2025: energy, water, waste",
+              "value": "{ai_firms_using_energy_water}",
+              "note": "CBS"
+            }
+          ],
+          "body": [
+            "There is no separate estimate for this industry: the bar shows one estimate for transport, business services, energy, water and other services together."
+          ]
+        },
+        "i-other": {
+          "bar": "ai_exposure_other",
+          "barText": "{ai_exposure_other} of jobs highly exposed (shared estimate)",
+          "stats": [
+            {
+              "label": "Workers in highly exposed jobs",
+              "value": "{ai_exposed_persons_other}",
+              "note": "one estimate for transport, business services, energy, water and other services together"
+            },
+            {
+              "label": "Exposed and at risk of replacement",
+              "value": "{ai_replace_other}",
+              "note": "share of all jobs, estimate"
+            }
+          ],
+          "body": [
+            "There is no separate estimate for this industry: the bar shows one estimate for transport, business services, energy, water and other services together."
+          ]
+        },
+        "i-agriculture": {
+          "bar": "ai_exposure_agriculture",
+          "barText": "{ai_exposure_agriculture} of jobs highly exposed",
+          "stats": [
+            {
+              "label": "Workers in highly exposed jobs",
+              "value": "{ai_exposed_persons_agriculture}",
+              "note": "estimate"
+            },
+            {
+              "label": "Exposed and at risk of replacement",
+              "value": "{ai_replace_agriculture}",
+              "note": "share of all jobs, estimate"
+            }
+          ],
+          "body": []
+        },
+        "i-realestate": {
+          "bar": "ai_exposure_real_estate",
+          "barText": "{ai_exposure_real_estate} of jobs highly exposed",
+          "stats": [
+            {
+              "label": "Workers in highly exposed jobs",
+              "value": "{ai_exposed_persons_real_estate}",
+              "note": "estimate"
+            },
+            {
+              "label": "Exposed and at risk of replacement",
+              "value": "{ai_replace_real_estate}",
+              "note": "share of all jobs, estimate"
+            }
+          ],
+          "body": [
+            "Left out of the what-if totals: much of this industry's value added is the rent owners would pay themselves, which AI does not change."
+          ]
+        },
+        "i-public": {
+          "bar": "ai_exposure_public_services",
+          "barText": "{ai_exposure_public_services} of jobs highly exposed",
+          "stats": [
+            {
+              "label": "Workers in highly exposed jobs",
+              "value": "{ai_exposed_persons_public_services}",
+              "note": "estimate"
+            },
+            {
+              "label": "Exposed and at risk of replacement",
+              "value": "{ai_replace_public_services}",
+              "note": "share of all jobs, estimate"
+            },
+            {
+              "label": "Firms using AI, 2025: health and social care",
+              "value": "{ai_firms_using_health_social}",
+              "note": "CBS"
+            }
+          ],
+          "body": [
+            "Most exposed jobs here are teachers, doctors and nurses, whom AI is more likely to help than replace. Left out of the what-if totals: public services are measured by what they cost, so time AI saves here does not show up as GDP."
+          ]
+        },
+        "i-hightech": {
+          "barText": "{employees_hightech} employees · {wage_hightech} per job",
+          "stats": [
+            {
+              "label": "Venture money raised, Dutch tech",
+              "value": "{ai_capital_raised_2025}",
+              "note": "industry data"
+            },
+            {
+              "label": "Of it, AI companies",
+              "value": "{ai_core_capital_2025}"
+            },
+            {
+              "label": "ICT firms using AI, 2025",
+              "value": "{ai_firms_using_hightech_services}",
+              "note": "CBS"
+            },
+            {
+              "label": "AI professionals per 10,000 people",
+              "value": "{ai_talent_density:raw}",
+              "note": "industry data"
+            }
+          ],
+          "body": [
+            "There is no exposure estimate for high-tech as such; information and communication, its core, is {ai_exposure_info_comm} exposed. It overlaps the other industries and is left out of the what-if totals."
+          ]
+        },
+        "households": {
+          "bar": "ai_exposed_share_total",
+          "barText": "{ai_exposed_persons_total} workers in AI-exposed jobs · {ai_exposed_share_total}",
+          "body": [
+            "By our estimate, following the IMF's method, {ai_exposed_share_total} of workers are in jobs highly exposed to AI. For most of them AI is more likely to help: {ai_helped_share_total} of all workers are likely helped and {ai_replace_share_total} are exposed with a real risk of replacement.",
+            "Women are more exposed than men ({ai_exposed_share_women} against {ai_exposed_share_men}). DNB, measuring differently, finds about {dnb_ai_exposed_share_50} of workers in jobs where AI could speed up half or more of their tasks. {cbs_workers_think_ai_can_do_work} of workers think AI could partly do their job."
+          ],
+          "stats": [
+            {
+              "label": "Workers in exposed jobs",
+              "value": "{ai_exposed_persons_total}",
+              "note": "estimate"
+            },
+            {
+              "label": "Likely helped",
+              "value": "{ai_helped_persons_total}",
+              "note": "estimate"
+            },
+            {
+              "label": "At risk of replacement",
+              "value": "{ai_replace_persons_total}",
+              "note": "estimate"
+            },
+            {
+              "label": "Wages in exposed jobs",
+              "value": "{ai_exposed_wagebill_total}",
+              "note": "estimate"
+            }
+          ]
+        },
+        "government": {
+          "barText": "AiNed: {ai_national_program_budget} from the Growth Fund",
+          "body": [
+            "The national AI programme AiNed was awarded {ai_national_program_budget} from the National Growth Fund, spread over several years: it is not 2025 spending. The state also put {ai_factory_groningen_gov} into an AI factory in Groningen ({ai_factory_groningen_total} with the region and the EU) and backs Project Beethoven ({project_beethoven}, multi-year) around ASML.",
+            "ASML paid {asml_income_tax_paid_nl} of corporate tax. Workers in AI-exposed jobs pay about {ai_income_tax_exposed} of wage tax (estimate), so changes in their pay matter for the budget."
+          ],
+          "stats": [
+            {
+              "label": "AiNed, Growth Fund",
+              "value": "{ai_national_program_budget}",
+              "note": "maximum, multi-year"
+            },
+            {
+              "label": "AI factory Groningen",
+              "value": "{ai_factory_groningen_gov}",
+              "note": "state share"
+            },
+            {
+              "label": "Project Beethoven",
+              "value": "{project_beethoven}",
+              "note": "multi-year"
+            },
+            {
+              "label": "ASML corporate tax",
+              "value": "{asml_income_tax_paid_nl}"
+            }
+          ]
+        }
+      },
+      "steps": [
+        {
+          "id": "in",
+          "title": "Money in: chip machines and venture capital",
+          "focus": [
+            "ai-asml",
+            "i-manufacturing",
+            "i-hightech"
+          ],
+          "body": [
+            "The biggest AI money reaching the Netherlands is not start-up funding but orders for chip-making machines: ASML's sales were {asml_net_sales_2025} in 2025, and {chipmaking_machines_exports} of such machines were exported.",
+            "Dutch tech start-ups raised {ai_capital_raised_2025}, and {ai_core_share_of_capital} of it went to AI companies; {ai_investment_foreign_share} of the AI money came from abroad. There were no tech stock-market listings in 2025, and early-stage venture capital is small, {vc_early_gdp_share} of GDP."
+          ],
+          "stats": [
+            {
+              "label": "ASML net sales",
+              "value": "{asml_net_sales_2025}",
+              "note": "company accounts"
+            },
+            {
+              "label": "Chip-machine exports",
+              "value": "{chipmaking_machines_exports}"
+            },
+            {
+              "label": "Venture money, Dutch tech",
+              "value": "{ai_capital_raised_2025}",
+              "note": "industry data"
+            },
+            {
+              "label": "Of it, AI",
+              "value": "{ai_core_capital_2025}"
+            }
+          ]
+        },
+        {
+          "id": "spread",
+          "title": "Spreads: wages, taxes and AI use",
+          "focus": [
+            "i-hightech",
+            "i-infocomm",
+            "households",
+            "government"
+          ],
+          "body": [
+            "High-tech industries added {va_hightech} by our estimate, without ASML; their {employees_hightech} employees earn on average {wage_hightech} a month per job, against {wage_total} across the economy.",
+            "{ai_firms_using_2025} of Dutch firms used AI in 2025, against {ai_firms_using_eu_2025} across the EU, and {ai_firms_using_information_communication} in information and communication. CBS found {ai_firms_using_2026} in 2026, but changed its question, so part of the jump is definition.",
+            "Wages come back as wage tax and premiums, profits as corporate tax: ASML alone paid {asml_income_tax_paid_nl}."
+          ],
+          "stats": [
+            {
+              "label": "High-tech value added",
+              "value": "{va_hightech}",
+              "note": "estimate"
+            },
+            {
+              "label": "Firms using AI, 2025",
+              "value": "{ai_firms_using_2025}"
+            },
+            {
+              "label": "EU average",
+              "value": "{ai_firms_using_eu_2025}"
+            },
+            {
+              "label": "ASML corporate tax",
+              "value": "{asml_income_tax_paid_nl}"
+            }
+          ]
+        },
+        {
+          "id": "leak",
+          "title": "Leaks: data centres, hardware and owners abroad",
+          "focus": [
+            "ai-datacentres",
+            "m-chips",
+            "rest-of-world"
+          ],
+          "body": [
+            "Data centres, mostly run by US cloud firms, used {data_centers_electricity_share} of Dutch electricity in 2025. Their profits, like those of other foreign-controlled firms ({foreign_controlled_va_share} of business value added), mostly go to owners abroad.",
+            "Computers and chips worth {hightech_goods_imports} were imported, but most were shipped on to other countries. Gross income flows abroad are swollen by mailbox companies; net, the Netherlands paid out {net_income_account_gdp} of GDP."
+          ],
+          "stats": [
+            {
+              "label": "Data centres' share of electricity",
+              "value": "{data_centers_electricity_share}"
+            },
+            {
+              "label": "Computer and chip imports",
+              "value": "{hightech_goods_imports}"
+            },
+            {
+              "label": "Foreign-controlled share of value added",
+              "value": "{foreign_controlled_va_share}",
+              "note": "2024"
+            },
+            {
+              "label": "Net income paid abroad",
+              "value": "{net_income_account_gdp} of GDP"
+            }
+          ]
+        },
+        {
+          "id": "jobs",
+          "title": "Jobs: who is exposed",
+          "focus": [
+            "industries"
+          ],
+          "body": [
+            "By our estimate {ai_exposed_share_total} of workers, about {ai_exposed_persons_total} people, are in jobs highly exposed to AI. For most AI is more likely to help: {ai_helped_share_total} of all workers are likely helped and {ai_replace_share_total}, about {ai_replace_persons_total}, are exposed with a real risk of replacement.",
+            "Exposure is highest in finance ({ai_exposure_finance}) and information and communication ({ai_exposure_info_comm}), lowest in agriculture ({ai_exposure_agriculture}) and trade, hotels and restaurants ({ai_exposure_trade}). Public services ({ai_exposure_public_services}) are highly exposed but mostly teachers and care staff, whom AI is more likely to help."
+          ],
+          "stats": [
+            {
+              "label": "Workers in exposed jobs",
+              "value": "{ai_exposed_persons_total}",
+              "note": "estimate"
+            },
+            {
+              "label": "Likely helped",
+              "value": "{ai_helped_persons_total}",
+              "note": "estimate"
+            },
+            {
+              "label": "At risk of replacement",
+              "value": "{ai_replace_persons_total}",
+              "note": "estimate"
+            },
+            {
+              "label": "Speed-up of half the tasks or more",
+              "value": "{dnb_ai_exposed_share_50}",
+              "note": "DNB"
+            }
+          ]
+        }
+      ],
+      "scenario": {
+        "title": "What if AI pays off",
+        "label": "Output gain in AI-exposed jobs",
+        "max": 5,
+        "step": 0.25,
+        "body": [
+          "Suppose AI lets people in exposed jobs produce more in the same hours. For comparison, studies reviewed by the SER put AI's boost to labour productivity growth between {ai_productivity_low} and {ai_productivity_high}; the OECD's range is {ai_productivity_oecd_low} to {ai_productivity_oecd_high}. None of these is a Dutch forecast."
+        ],
+        "sectors": [
+          {
+            "node": "i-manufacturing",
+            "va": "va_manufacturing",
+            "exposure": "ai_exposure_manufacturing",
+            "wagebill": "wagebill_manufacturing"
+          },
+          {
+            "node": "i-construction",
+            "va": "va_construction",
+            "exposure": "ai_exposure_construction",
+            "wagebill": "wagebill_construction"
+          },
+          {
+            "node": "i-wholesale",
+            "va": "va_wholesale_retail",
+            "exposure": "ai_exposure_trade",
+            "wagebill": "wagebill_wholesale_retail"
+          },
+          {
+            "node": "i-accommodation",
+            "va": "va_accommodation_food",
+            "exposure": "ai_exposure_trade",
+            "wagebill": "wagebill_accommodation_food"
+          },
+          {
+            "node": "i-infocomm",
+            "va": "va_info_comm",
+            "exposure": "ai_exposure_info_comm",
+            "wagebill": "wagebill_info_comm"
+          },
+          {
+            "node": "i-finance",
+            "va": "va_finance",
+            "exposure": "ai_exposure_finance",
+            "wagebill": "wagebill_finance"
+          },
+          {
+            "node": "i-business",
+            "va": "va_business_services",
+            "exposure": "ai_exposure_other",
+            "wagebill": "wagebill_business_services"
+          },
+          {
+            "node": "i-transport",
+            "va": "va_transport",
+            "exposure": "ai_exposure_other",
+            "wagebill": "wagebill_transport"
+          },
+          {
+            "node": "i-mining",
+            "va": "va_mining_energy",
+            "exposure": "ai_exposure_other",
+            "wagebill": "wagebill_mining_energy"
+          },
+          {
+            "node": "i-other",
+            "va": "va_other",
+            "exposure": "ai_exposure_other",
+            "wagebill": "wagebill_other"
+          },
+          {
+            "node": "i-agriculture",
+            "va": "va_agriculture",
+            "exposure": "ai_exposure_agriculture",
+            "wagebill": "wagebill_agriculture"
+          }
+        ],
+        "incomeTaxRate": [
+          "income_tax_on_wages",
+          "compensation_of_employees_total"
+        ],
+        "corporateTaxRate": [
+          "corporate_tax",
+          "gross_operating_surplus_and_mixed_income"
+        ],
+        "importContent": "io_import_content_industry_ict",
+        "domesticValueAdded": "io_domestic_va_share_industry_ict",
+        "targets": {
+          "wages": "households",
+          "tax": "government",
+          "profits": "businesses",
+          "imports": "ai-datacentres"
+        },
+        "note": "A scenario, not a forecast: one year, first round only. It leaves out job losses, prices and who captures the gain. Several industries share one exposure estimate (trade with hotels and restaurants; transport, business services, energy and other services together). The wage part uses wages and salaries without employers' premiums, and the operating surplus includes the self-employed. Real estate, public services and high-tech are left out of the totals (see their cards)."
+      },
+      "method": [
+        "Exposure: our estimate. No IMF, OECD, CPB or DNB study publishes AI exposure by industry for the Netherlands, so we apply the IMF's occupation framework (managers, professionals, technicians and clerks are highly exposed; clerks, business and ICT professionals and ICT technicians are at risk of replacement) to Eurostat's 2025 Labour Force Survey by industry and occupation: {ai_exposed_share_total} of workers in all. Industry at-risk shares assume the national mix of professionals, so they are rough.",
+        "Exposure measures what AI could technically do, not what it will do to jobs.",
+        "Funding: Techleap and Dealroom, State of Dutch Tech 2026 (industry data). ASML figures come from its annual and tax reports; data-centre electricity from CBS.",
+        "Firms using AI: CBS ICT survey of businesses. The 2026 survey changed the question and the industry classification.",
+        "What-if: extra value added = gain × exposed share × the industry's 2025 value added. The wage part follows each industry's wages and salaries ÷ value added; the rest is profit. Taxes use average rates (wage tax ÷ compensation of employees; corporate tax ÷ operating surplus). Extra imports use the import content of information and communication (input-output table 2024).",
+        "Figures marked Estimate are derived here; Industry data comes from non-official sources. Everything else is official."
+      ]
+    }
+  ]
+}
