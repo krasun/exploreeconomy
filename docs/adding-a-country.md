@@ -1,7 +1,7 @@
 # Adding a country
 
 A country is three things: a **dataset** (numbers with sources), a **canvas** (layout and text that reference
-those numbers by key) and two **images**. The research is most of the work; the build checks the rest.
+those numbers by key) and one **image**. The research is most of the work; the build checks the rest.
 
 Israel is the reference: `src/data/datasets/israel-2025.json`, `src/data/canvases/israel.json` and the raw notes in
 `research/`. Reuse its figure keys wherever the concept is the same, so the canvas text can be copied and edited
@@ -98,9 +98,8 @@ no people count is not finished.
    `"layout": { "side": "top" | "right" | "bottom" | "left", "cols": 3, "order": [...] }`, then run
    `python3 scripts/layout_groups.py src/data/canvases/<slug>.json` to size the groups, place them around the
    sectors and lay out their cards. Fill `about` with the main sources and plain-language caveats.
-4. **Images**: `public/previews/<slug>.jpg` (1200×750, home page card) and `public/og/<slug>.png` (1200×630,
-   social preview), picked up by name. Screenshots of the finished map work. Until they exist the build warns and
-   the page goes out without them.
+4. **Image**: `public/og/<slug>.png` (1200×630, social preview), picked up by name. A screenshot of the finished
+   map works. Until it exists the build warns and the page goes out without it.
 5. **Check**: `npm run build` fails on unknown figure keys, node ids and icons. Then on the dev server: click every
    box and flow (value, people, flows in and out, sources), switch NIS/USD, open About, try a phone width.
-   The home page card, sitemap and text version pick the new canvas up on their own.
+   The home page list, sitemap and text version pick the new canvas up on their own.

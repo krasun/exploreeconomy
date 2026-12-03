@@ -65,7 +65,7 @@ src/scripts/canvas.ts           client-side pan / zoom / selection
 src/scripts/lens.ts             lenses (AI impact): view switch, what-if slider and its maths
 ```
 
-Each country is one canvas at `/<slug>` (e.g. `/israel`); the home page `/` lists every country as a card with a preview image (`public/previews/<slug>.jpg`). To add a country, follow [docs/adding-a-country.md](docs/adding-a-country.md): what to research, the data rules and the files to add.
+Each country is one canvas at `/<slug>` (e.g. `/israel`); the home page `/` lists every country. To add a country, follow [docs/adding-a-country.md](docs/adding-a-country.md): what to research, the data rules and the files to add.
 Each page has a canonical URL on `https://ExploreEconomy.com` (the `site` in `astro.config.mjs`), Open Graph and
 Twitter cards (`public/og/`), schema.org `Dataset` data (`src/lib/seo.ts`), a `sitemap.xml` and `robots.txt`, and a
 visually hidden text version of the whole map (`src/components/TextVersion.astro`) for search engines and screen readers.

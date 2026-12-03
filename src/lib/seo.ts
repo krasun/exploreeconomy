@@ -6,9 +6,8 @@ import type { RenderCanvas } from './load';
 export const SITE_NAME = 'Explore Economies';
 
 /**
- * A country's images, by convention: public/og/<slug>.png (1200×630, social preview) and
- * public/previews/<slug>.jpg (1200×750, home page card). A missing one is left out with a warning,
- * so a new country builds before its screenshots exist.
+ * A country's social preview image, by convention public/og/<slug>.png (1200×630). A missing one is
+ * left out with a warning, so a new country builds before its screenshot exists.
  */
 export function canvasImages(slug: string) {
   const find = (path: string, what: string) => {
@@ -16,7 +15,7 @@ export function canvasImages(slug: string) {
     console.warn(`[canvas] ${slug}: no ${what} at public/${path}`);
     return undefined;
   };
-  return { og: find(`og/${slug}.png`, 'social preview image'), preview: find(`previews/${slug}.jpg`, 'home page preview') };
+  return { og: find(`og/${slug}.png`, 'social preview image') };
 }
 
 export function canvasMeta(data: RenderCanvas, site: URL | undefined) {

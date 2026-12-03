@@ -1,20 +1,19 @@
 ---
-/** Home: one card per country, each a preview linking to its map. */
+/** Home: a list of countries, each row linking to its map. */
 import Base from '../layouts/Base.astro';
 import { canvases } from '../lib/load';
 import { toText } from '../lib/format';
 import { SITE_NAME, canvasImages } from '../lib/seo';
 import '../styles/home.css';
 
-const cards = canvases.map(({ canvas, caption, dataset }) => ({
+const rows = canvases.map(({ canvas, caption, dataset }) => ({
   href: `/${canvas.slug}`,
   title: canvas.title,
   meta: caption ? toText(caption) : String(dataset.year),
-  description: canvas.description,
-  ...canvasImages(canvas.slug),
+  og: canvasImages(canvas.slug).og,
 }));
 // the home page shares the first country's social image
-const homeImage = cards.find((c) => c.og)?.og;
+const homeImage = rows.find((c) => c.og)?.og;
 const description = 'Interactive maps of how money moves through an economy, from official open data.';
 ---
 <Base title={`${SITE_NAME}: interactive maps of how money moves through an economy`} description={description} canonical="/" image={homeImage} bodyClass="page">
@@ -24,20 +23,13 @@ const description = 'Interactive maps of how money moves through an economy, fro
       <p>{description}</p>
     </header>
 
-    <ul class="cards" role="list">
-      {cards.map((c) => (
+    <ul class="countries" role="list">
+      {rows.map((c) => (
         <li>
-          <a class="card" href={c.href}>
-            <div class="card-img">
-              {c.preview && <img src={c.preview} alt={`Map of ${c.title}'s economy: sectors and the money flowing between them`} width="1200" height="750" loading="eager" />}
-            </div>
-            <div class="card-body">
-              <div class="card-title">
-                <h2>{c.title}</h2>
-                <span class="card-meta">{c.meta}</span>
-              </div>
-              <span class="card-desc">{c.description}</span>
-            </div>
+          <a class="country" href={c.href}>
+            <span class="country-name">{c.title}</span>
+            <span class="country-meta">{c.meta}</span>
+            <svg class="country-arrow" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6" /></svg>
           </a>
         </li>
       ))}
