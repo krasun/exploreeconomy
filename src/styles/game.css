@@ -1,0 +1,307 @@
+/* Game view: the same canvas, same data, reskinned like a strategy-game board.
+   Switched by the round button floating top right on the board (data-mode on <html>), remembered like a theme.
+   Scoped to .app so the home page keeps the chart look. */
+
+/* ---------- the toggle: a round button floating on the board, top right under the header ---------- */
+
+.mode-float {
+  position: absolute;
+  z-index: 5; /* under the panel, which covers it while open */
+  top: calc(var(--hud-h, 64px) + 16px);
+  right: calc(20px + env(safe-area-inset-right, 0px));
+  display: inline-flex; align-items: center; justify-content: flex-end;
+  height: 40px; min-width: 40px; padding: 0 10px;
+  border: 1px solid var(--border);
+  border-radius: 99px;
+  background: var(--card);
+  color: var(--ink-soft);
+  box-shadow: var(--shadow);
+  cursor: pointer;
+  transition: color 0.15s, background 0.15s, box-shadow 0.2s, transform 120ms cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+.mode-float .icon { flex: none; order: 2; }
+/* the name slides out to the left of the icon on hover / keyboard focus; touch screens show the icon only */
+.mode-label {
+  order: 1;
+  max-width: 0;
+  overflow: hidden;
+  opacity: 0;
+  white-space: nowrap;
+  font: 500 13.5px var(--sans);
+  transition: max-width 220ms var(--ease-out), opacity 160ms var(--ease-out), margin 220ms var(--ease-out);
+}
+:root[data-mode='game'] .mode-label { font: 600 12.5px var(--mono); text-transform: uppercase; letter-spacing: 0.04em; }
+.mode-float:focus-visible .mode-label { max-width: 120px; opacity: 1; margin: 0 8px 0 4px; }
+.mode-float:active { transform: scale(0.94); }
+@media (hover: hover) and (pointer: fine) {
+  .mode-float:hover .mode-label { max-width: 120px; opacity: 1; margin: 0 8px 0 4px; }
+  .mode-float[aria-pressed='false']:hover { color: var(--ink); background: var(--hover); }
+}
+@media (max-width: 720px) {
+  .mode-float { top: calc(var(--hud-h, 64px) + 12px); right: calc(16px + env(safe-area-inset-right, 0px)); }
+}
+/* phones: the details sheet slides up over the board; hide the toggle like the zoom and currency controls */
+@media (max-width: 900px) and (min-height: 501px) {
+  .app:has(> .panel:not([hidden])) .mode-float { visibility: hidden; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .mode-label { transition: none; }
+}
+
+/* ---------- palette ---------- */
+
+:root[data-mode='game'] { color-scheme: dark; }
+:root[data-mode='game'] body:has(.app) { background: #0a0f1c; }
+:root[data-mode='game'] .app {
+  --bg: #0a0f1c;
+  --grid: rgba(120, 170, 255, 0.07);
+  --card: #111a2e;
+  --border: #22304d;
+  --border-strong: #3a4c73;
+  --ink: #eef3ff;
+  --ink-soft: #a9b6d3;
+  --ink-faint: #6c7ca0;
+  --chip: #111a2e;
+  --panel: #0f1729;
+  --hover: #1a2540;
+  --inverse-bg: #f5c542;
+  --inverse-ink: #1a1200;
+  --shadow-sm: 0 1px 0 rgba(255, 255, 255, 0.04) inset;
+  --shadow: 0 0 0 1px #22304d, 0 10px 30px -6px rgba(0, 0, 0, 0.6);
+  --card-shadow: 0 0 0 1px color-mix(in srgb, var(--tone, #3a4c73) 35%, #1c2742), 0 8px 24px -8px rgba(0, 0, 0, 0.7);
+  --card-shadow-hover: 0 0 0 1px var(--tone, #3a4c73), 0 0 24px -4px color-mix(in srgb, var(--tone, #3a4c73) 60%, transparent);
+
+  --tone-blue: #4da3ff;
+  --tone-violet: #a78bfa;
+  --tone-green: #4ade80;
+  --tone-amber: #fbbf24;
+  --tone-red: #f87171;
+  --tone-gray: #94a3b8;
+
+  --gold: #f5c542;
+  --mana: #7dd3fc;
+
+  color: var(--ink);
+  background: radial-gradient(ellipse at 50% 40%, #101a33 0%, #0a0f1c 60%, #05080f 100%);
+}
+
+/* board: a faint hex lattice instead of the line grid, and a vignette over the edges */
+:root[data-mode='game'] .viewport {
+  background-image:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='97' viewBox='0 0 56 97'%3E%3Cpath d='M28 0 56 16v32L28 64 0 48V16zM28 64v33M0 16 0 0M56 16V0' fill='none' stroke='%237aa8ff' stroke-opacity='.09' stroke-width='1'/%3E%3C/svg%3E");
+}
+:root[data-mode='game'] .app::after {
+  content: '';
+  position: absolute; inset: 0; z-index: 3;
+  pointer-events: none;
+  background: radial-gradient(ellipse at center, transparent 55%, rgba(2, 4, 10, 0.55) 100%);
+}
+
+/* ---------- regions (groups) ---------- */
+
+:root[data-mode='game'] .group {
+  border-radius: 18px;
+  background:
+    radial-gradient(ellipse at 50% 0%, color-mix(in srgb, var(--tone) 12%, transparent), transparent 70%),
+    color-mix(in srgb, var(--tone) 5%, transparent);
+  box-shadow:
+    inset 0 0 0 1.5px color-mix(in srgb, var(--tone) 35%, transparent),
+    inset 0 0 80px color-mix(in srgb, var(--tone) 8%, transparent);
+  outline: 1px dashed color-mix(in srgb, var(--tone) 30%, transparent);
+  outline-offset: 8px;
+}
+:root[data-mode='game'] .group-label {
+  top: -22px;
+  left: 28px;
+  padding: 8px 18px 8px 16px;
+  background: linear-gradient(180deg, color-mix(in srgb, var(--tone) 30%, #111a2e), #111a2e);
+  border-radius: 6px;
+  box-shadow: 0 0 0 1.5px var(--tone), 0 6px 18px -4px rgba(0, 0, 0, 0.7);
+  clip-path: polygon(0 0, 100% 0, calc(100% - 12px) 50%, 100% 100%, 0 100%);
+  padding-right: 34px;
+}
+:root[data-mode='game'] .group-title {
+  font: 700 22px/1.1 var(--mono);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--ink);
+}
+:root[data-mode='game'] .group-sub { color: color-mix(in srgb, var(--tone) 70%, var(--ink-soft)); font-size: 12.5px; }
+
+/* ---------- units (nodes) ---------- */
+
+:root[data-mode='game'] .node {
+  border-radius: 10px;
+  background:
+    linear-gradient(180deg, color-mix(in srgb, var(--tone) 14%, #131d33) 0%, #0f1729 42%);
+  box-shadow: var(--card-shadow), inset 0 1px 0 rgba(255, 255, 255, 0.06);
+}
+/* corner brackets: a targeting frame on every card */
+:root[data-mode='game'] .node::before {
+  content: '';
+  position: absolute; inset: 6px;
+  pointer-events: none;
+  --c: color-mix(in srgb, var(--tone) 75%, transparent);
+  background:
+    linear-gradient(var(--c), var(--c)) top left / 14px 2px,
+    linear-gradient(var(--c), var(--c)) top left / 2px 14px,
+    linear-gradient(var(--c), var(--c)) top right / 14px 2px,
+    linear-gradient(var(--c), var(--c)) top right / 2px 14px,
+    linear-gradient(var(--c), var(--c)) bottom left / 14px 2px,
+    linear-gradient(var(--c), var(--c)) bottom left / 2px 14px,
+    linear-gradient(var(--c), var(--c)) bottom right / 14px 2px,
+    linear-gradient(var(--c), var(--c)) bottom right / 2px 14px;
+  background-repeat: no-repeat;
+  opacity: 0.8;
+}
+@media (hover: hover) and (pointer: fine) {
+  :root[data-mode='game'] .node:hover { box-shadow: var(--card-shadow-hover), inset 0 1px 0 rgba(255, 255, 255, 0.08); }
+}
+
+:root[data-mode='game'] .node-title {
+  font-family: var(--mono);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+  font-size: 24px;
+}
+:root[data-mode='game'] .node--item .node-title { font-size: 14px; color: var(--ink); letter-spacing: 0.04em; }
+
+/* unit badge: the icon sits in a filled hexagon */
+:root[data-mode='game'] .node .icon {
+  padding: 8px;
+  border: 0;
+  border-radius: 0;
+  color: #0a0f1c;
+  background: var(--tone);
+  clip-path: polygon(25% 3%, 75% 3%, 100% 50%, 75% 97%, 25% 97%, 0 50%);
+  filter: drop-shadow(0 0 6px color-mix(in srgb, var(--tone) 70%, transparent));
+}
+:root[data-mode='game'] .node--item .icon { padding: 6px; }
+
+/* money reads as gold, people as a second resource */
+:root[data-mode='game'] .node-value {
+  color: var(--gold);
+  font-family: var(--mono);
+  letter-spacing: -0.02em;
+  text-shadow: 0 0 14px rgba(245, 197, 66, 0.35);
+}
+:root[data-mode='game'] .node-value::before {
+  content: '';
+  display: inline-block;
+  width: 0.55em; height: 0.55em;
+  margin-right: 0.35em;
+  vertical-align: 0.12em;
+  border-radius: 99px;
+  background: radial-gradient(circle at 35% 35%, #fff3c4, var(--gold) 45%, #a8760a);
+  box-shadow: 0 0 8px rgba(245, 197, 66, 0.6);
+}
+:root[data-mode='game'] .node-people { color: var(--mana); }
+:root[data-mode='game'] .node-people .icon { color: var(--mana) !important; background: none !important; clip-path: none; filter: none; padding: 0; }
+:root[data-mode='game'] .node-summary { color: var(--ink-soft); }
+:root[data-mode='game'] .node--item .node-summary { color: var(--ink-faint); }
+
+/* share bars become segmented health bars */
+:root[data-mode='game'] .share-bar {
+  height: 8px;
+  border-radius: 2px;
+  background: #0a1020;
+  box-shadow: inset 0 0 0 1px #24324f;
+}
+:root[data-mode='game'] .share-bar > span {
+  border-radius: 1px;
+  background:
+    repeating-linear-gradient(90deg, transparent 0 9px, rgba(10, 15, 28, 0.85) 9px 11px),
+    linear-gradient(180deg, color-mix(in srgb, var(--tone) 60%, #fff), var(--tone));
+  box-shadow: 0 0 8px color-mix(in srgb, var(--tone) 60%, transparent);
+}
+:root[data-mode='game'] .share-text { color: var(--ink-soft); }
+
+/* ---------- supply routes (edges) ---------- */
+
+:root[data-mode='game'] .edge-line {
+  stroke-dasharray: 10 8;
+  filter: drop-shadow(0 0 3px color-mix(in srgb, var(--tone) 80%, transparent));
+  animation: game-route 1.4s linear infinite;
+}
+:root[data-mode='game'] .edge--detail .edge-line { stroke-dasharray: 3 7; animation-duration: 2.4s; }
+@keyframes game-route { to { stroke-dashoffset: -18; } }
+:root[data-mode='game'] .world.has-selection .edge:not(.is-related) .edge-line { animation: none; filter: none; }
+
+:root[data-mode='game'] .flow-label {
+  background: #0d1426;
+  border-radius: 4px;
+  color: var(--ink);
+  box-shadow: 0 0 0 1px color-mix(in srgb, var(--tone) 55%, transparent), 0 4px 14px -4px rgba(0, 0, 0, 0.8);
+}
+:root[data-mode='game'] .flow-label[data-pct]::after { color: #0a0f1c; border-radius: 3px; }
+
+/* ---------- selection ---------- */
+
+:root[data-mode='game'] .world.has-selection .node:not(.is-selected, .is-related) {
+  background: #0c1322;
+  box-shadow: 0 0 0 1px #18223a;
+}
+:root[data-mode='game'] .world.has-selection .node:not(.is-selected, .is-related)::before { opacity: 0.15; }
+:root[data-mode='game'] .node.is-selected {
+  box-shadow:
+    0 0 0 2px var(--tone),
+    0 0 0 6px color-mix(in srgb, var(--tone) 22%, transparent),
+    0 0 40px 4px color-mix(in srgb, var(--tone) 45%, transparent);
+  animation: game-pulse 1.8s ease-in-out infinite;
+}
+:root[data-mode='game'] .node.is-selected::before { opacity: 1; inset: -10px; }
+@keyframes game-pulse {
+  50% {
+    box-shadow:
+      0 0 0 2px var(--tone),
+      0 0 0 10px color-mix(in srgb, var(--tone) 12%, transparent),
+      0 0 56px 8px color-mix(in srgb, var(--tone) 55%, transparent);
+  }
+}
+:root[data-mode='game'] .node[data-impact]::after {
+  border-radius: 4px;
+  font-weight: 700;
+  box-shadow: 0 0 0 1px #a8760a, 0 0 14px rgba(245, 197, 66, 0.5);
+}
+
+/* ---------- HUD ---------- */
+
+:root[data-mode='game'] .hud-top {
+  background: linear-gradient(180deg, rgba(10, 15, 28, 0.96), rgba(10, 15, 28, 0.82));
+  border-bottom: 1px solid #2a3a5e;
+  box-shadow: 0 1px 0 rgba(245, 197, 66, 0.25), 0 8px 24px -8px rgba(0, 0, 0, 0.8);
+}
+:root[data-mode='game'] .title-block h1 { font-family: var(--mono); text-transform: uppercase; letter-spacing: 0.08em; color: var(--gold); }
+:root[data-mode='game'] .caption { border-color: #2a3a5e; border-radius: 4px; }
+:root[data-mode='game'] .jump { border-radius: 4px; box-shadow: inset 0 0 0 1px #24324f; }
+:root[data-mode='game'] .jump button { border-radius: 3px; font-family: var(--mono); text-transform: uppercase; font-size: 12px; letter-spacing: 0.04em; }
+:root[data-mode='game'] .jump button.is-current { background: var(--gold); color: #1a1200; }
+:root[data-mode='game'] :is(.sources-btn, .lens-btn) { border-radius: 4px; box-shadow: inset 0 0 0 1px #2a3a5e; }
+
+:root[data-mode='game'] .mode-float[aria-pressed='true'] {
+  background: var(--gold);
+  color: #1a1200;
+  border-color: #a8760a;
+  box-shadow: 0 0 0 4px rgba(245, 197, 66, 0.2), 0 0 20px rgba(245, 197, 66, 0.55);
+}
+
+:root[data-mode='game'] :is(.controls, .cur-float) { border-radius: 4px; border-color: #2a3a5e; }
+:root[data-mode='game'] .cur-switch button { border-radius: 3px; }
+
+:root[data-mode='game'] .panel {
+  border-radius: 6px;
+  border-color: #2a3a5e;
+  background: linear-gradient(180deg, #121c33, #0d1426 120px);
+  box-shadow: 0 0 0 1px rgba(245, 197, 66, 0.18), 0 20px 50px -10px rgba(0, 0, 0, 0.8);
+}
+:root[data-mode='game'] .panel h2 { font-family: var(--mono); text-transform: uppercase; letter-spacing: 0.01em; font-size: 26px; }
+:root[data-mode='game'] .panel .panel-value { color: var(--gold) !important; font-family: var(--mono); }
+:root[data-mode='game'] .panel .eyebrow { color: var(--gold) !important; }
+
+/* ---------- motion ---------- */
+
+@media (prefers-reduced-motion: reduce) {
+  :root[data-mode='game'] .edge-line,
+  :root[data-mode='game'] .node.is-selected { animation: none; }
+}

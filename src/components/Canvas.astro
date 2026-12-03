@@ -88,6 +88,11 @@ const payload = Object.fromEntries(nodes.map((n) => [n.id, impactPayload(n)]));
     </div>
   </header>
 
+  <button class="mode-btn mode-float" type="button" data-mode-toggle aria-pressed="false" aria-label="Game view" title="Game view">
+    <Icon name="gamepad-2" size={18} />
+    <span class="mode-label" data-mode-label>Game view</span>
+  </button>
+
   <div class="cur-switch cur-float" role="group" aria-label="Currency">
     <button type="button" data-currency="local" aria-pressed="true">{data.dataset.currency.symbol} {data.dataset.currency.name}</button>
     <button type="button" data-currency="usd" aria-pressed="false">$ USD</button>

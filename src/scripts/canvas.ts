@@ -666,6 +666,28 @@ export function initCanvas(root: HTMLElement) {
   // the inline script in <head> already chose the initial currency (URL param or saved choice)
   setCurrency(document.documentElement.dataset.currency === 'usd' ? 'usd' : 'local');
 
+  /* ---------- look: chart / game, remembered per browser (like a theme switch) ---------- */
+
+  const MODE_KEY = 'canvas-mode';
+  const modeBtn = root.querySelector<HTMLButtonElement>('[data-mode-toggle]');
+  function setMode(mode: 'chart' | 'game') {
+    document.documentElement.dataset.mode = mode;
+    modeBtn?.setAttribute('aria-pressed', String(mode === 'game'));
+    // the button names what it switches to
+    const label = mode === 'game' ? 'Chart view' : 'Game view';
+    modeBtn?.setAttribute('aria-label', label);
+    modeBtn?.setAttribute('title', label);
+    const text = modeBtn?.querySelector('[data-mode-label]');
+    if (text) text.textContent = label;
+    document.querySelector('meta[name="theme-color"]')?.setAttribute('content', mode === 'game' ? '#0a0f1c' : '#fafafa');
+    try { localStorage.setItem(MODE_KEY, mode); } catch { /* storage unavailable */ }
+  }
+  modeBtn?.addEventListener('click', () => setMode(document.documentElement.dataset.mode === 'game' ? 'chart' : 'game'));
+  setMode(document.documentElement.dataset.mode === 'game' ? 'game' : 'chart');
+  // the toggle floats on the board just under the header, whose height changes with wrapping
+  const hud = root.querySelector<HTMLElement>('.hud-top');
+  if (hud) new ResizeObserver(() => root.style.setProperty('--hud-h', `${hud.offsetHeight}px`)).observe(hud);
+
   /* ---------- lenses (e.g. the AI view) ---------- */
 
   lens = initLens(root, { select, selected: () => selected, frame });
