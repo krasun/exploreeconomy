@@ -1,7 +1,10 @@
 /**
- * The site's Worker. Static pages are served from assets (wrangler.jsonc); only /p/* runs here: a
+ * The site's Worker. Static pages are served from assets (wrangler.jsonc); /p/* runs here: a
  * first-party proxy for Pirsch Analytics (https://docs.pirsch.io/advanced/cf-workers), so the script and
  * its requests stay on our domain and the access key stays server-side.
+ *
+ * Requests that match no asset also land here. Asset paths are case-sensitive, so /Singapore or /ISRAEL
+ * would be a 404: they get a 301 to the lowercase page, which is the canonical URL.
  *
  * Secret: PIRSCH_ACCESS_KEY (Pirsch → Settings → Integration → Add Client, type "Access Key"), set with
  * `npx wrangler secret put PIRSCH_ACCESS_KEY`. Without it the proxy accepts requests and drops them.
@@ -21,7 +24,14 @@ export default {
 		if (path === EVENT && request.method === "POST") return event(request, env);
 		if (path === SESSION && request.method === "POST") return session(request, env);
 		if (path.startsWith("/p/")) return new Response(null, { status: 404 });
-		return env.ASSETS.fetch(request); // anything that reaches the Worker outside /p/* is a page
+		// no asset matched (or it would not have reached the Worker): try the lowercase spelling
+		const lower = path.toLowerCase();
+		if (lower !== path && (request.method === "GET" || request.method === "HEAD")) {
+			const to = new URL(request.url);
+			to.pathname = lower;
+			return Response.redirect(to.href, 301);
+		}
+		return env.ASSETS.fetch(request);
 	},
 };
 
