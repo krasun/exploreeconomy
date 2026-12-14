@@ -116,7 +116,8 @@
       "note": "Households alone 182.946; NPISH 5.09. 60.9% of GDP.",
       "derived": false,
       "tier": "official",
-      "period": "2025"
+      "period": "2025",
+      "measure": "flow"
     },
     "private_consumption_households": {
       "label": "Household final consumption (national concept)",
@@ -164,7 +165,8 @@
       "note": "Goods 73.825, services 60.077. 43.4% of GDP.",
       "derived": false,
       "tier": "official",
-      "period": "2025"
+      "period": "2025",
+      "measure": "flow"
     },
     "exports_goods": {
       "label": "Exports of goods (national accounts)",
@@ -200,7 +202,8 @@
       "note": "Goods 104.539, services 27.078. 42.7% of GDP.",
       "derived": false,
       "tier": "official",
-      "period": "2025"
+      "period": "2025",
+      "measure": "flow"
     },
     "imports_goods": {
       "label": "Imports of goods (national accounts)",
@@ -500,7 +503,8 @@
       "note": "Teachers, doctors and nurses of the SNS, police, soldiers and civil servants of the state, the autonomous regions (Azores, Madeira) and municipalities.",
       "derived": false,
       "tier": "official",
-      "period": "2025"
+      "period": "2025",
+      "measure": "flow"
     },
     "compensation_of_employees_business_sector": {
       "label": "Compensation of employees paid by businesses and other employers",
@@ -512,7 +516,8 @@
       "note": "148.577 - 32.631. Non-financial corporations 103.287, financial corporations 5.22, households & NPISH as employers 7.439.",
       "derived": true,
       "tier": "official",
-      "period": "2025"
+      "period": "2025",
+      "measure": "flow"
     },
     "compensation_received_from_abroad": {
       "label": "Compensation of employees received from abroad (net)",
@@ -668,7 +673,8 @@
       "note": "Long-term 163.085, short-term 4.866. 54% of GDP. Mostly mortgages (see household_housing_debt).",
       "derived": false,
       "tier": "official",
-      "period": "2025"
+      "period": "2025",
+      "measure": "stock"
     },
     "household_deposits": {
       "label": "Household currency and deposits",
@@ -741,7 +747,8 @@
       "note": "153.78 + 47.193. Non-consolidated loans 180.678. Banco de Portugal's wider \"indebtedness\" (incl. trade credit) of private NFCs: about 309bn.",
       "derived": true,
       "tier": "official",
-      "period": "2025"
+      "period": "2025",
+      "measure": "stock"
     },
     "current_account_balance": {
       "label": "Current account balance",
@@ -861,7 +868,8 @@
       "note": "2024: 10.711.",
       "derived": false,
       "tier": "official",
-      "period": "2025"
+      "period": "2025",
+      "measure": "flow"
     },
     "svc_imp_transport": {
       "label": "Services imports: transport",
@@ -885,7 +893,8 @@
       "note": "2024: 5.155.",
       "derived": false,
       "tier": "official",
-      "period": "2025"
+      "period": "2025",
+      "measure": "flow"
     },
     "svc_imp_ict": {
       "label": "Services imports: telecommunications, computer and information services",
@@ -909,7 +918,8 @@
       "note": "2024: 9.682.",
       "derived": false,
       "tier": "official",
-      "period": "2025"
+      "period": "2025",
+      "measure": "flow"
     },
     "svc_imp_business": {
       "label": "Services imports: other business services",
@@ -945,7 +955,8 @@
       "note": "2024: 0.928.",
       "derived": false,
       "tier": "official",
-      "period": "2025"
+      "period": "2025",
+      "measure": "flow"
     },
     "svc_exp_financial": {
       "label": "Services exports: financial services",
@@ -1173,7 +1184,8 @@
       "note": "Receipts on Portuguese investment abroad only 5.643. Foreign-owned firms (Autoeuropa, energy, banks, hotels) send home more than Portuguese multinationals earn abroad.",
       "derived": false,
       "tier": "official",
-      "period": "2025"
+      "period": "2025",
+      "measure": "flow"
     },
     "fdi_income_receipts": {
       "label": "Income received on direct investment abroad",
@@ -1366,7 +1378,8 @@
       "note": "Jan 2025: 101.6. Banco de Portugal household indebtedness for housing (all lenders) 114.3bn.",
       "derived": false,
       "tier": "official",
-      "period": "2025"
+      "period": "2025",
+      "measure": "stock"
     },
     "new_mortgages_all_2025": {
       "label": "New loans for permanent homes, 2025 (incl. renegotiations and transfers)",
@@ -1390,7 +1403,8 @@
       "note": "New business volume (excluding renegotiations and transfers) on loans for permanent residential property. 2024: 11.86bn.",
       "derived": false,
       "tier": "official",
-      "period": "2025"
+      "period": "2025",
+      "measure": "flow"
     },
     "new_mortgages_volume_2025": {
       "label": "New mortgages (excl. renegotiations and transfers), 2025",
@@ -2242,19 +2256,8 @@
       "note": "0.7% of GDP; 2024: 2.107 (0.7%). Surpluses in 2023 (1.1%), 2024 and 2025; 2010 deficit was 11.4% (gov_10dd_edpt1).",
       "derived": false,
       "tier": "official",
-      "period": "2025"
-    },
-    "general_government_deficit": {
-      "label": "Budget balance (negative = surplus)",
-      "value": -2.045,
-      "unit": "LCU_bn",
-      "basis": "Calendar 2025, general government (S13), ESA 2010; minus net lending",
-      "source": "Eurostat gov_10a_main",
-      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10a_main?geo=PT&time=2025&unit=MIO_EUR&sector=S13",
-      "note": "Negative because 2025 closed with a surplus; kept for comparability with countries that run deficits.",
-      "derived": true,
-      "tier": "official",
-      "period": "2025"
+      "period": "2025",
+      "measure": "balance"
     },
     "general_government_surplus_pct_gdp": {
       "label": "Budget surplus, % of GDP",
@@ -2278,7 +2281,8 @@
       "note": "2024: 270.859.",
       "derived": false,
       "tier": "official",
-      "period": "2025"
+      "period": "2025",
+      "measure": "stock"
     },
     "gross_public_debt_pct_gdp": {
       "label": "Government debt, % of GDP",
@@ -2350,7 +2354,8 @@
       "note": "Intermediate consumption 15.408 + investment 8.844. Excludes care bought for households (D632, 5.947), e.g. medicines and private hospitals under SNS agreements, shown separately.",
       "derived": true,
       "tier": "official",
-      "period": "2025"
+      "period": "2025",
+      "measure": "flow"
     },
     "social_transfers_to_households": {
       "label": "Pensions and other cash benefits",
@@ -2362,7 +2367,8 @@
       "note": "15.9% of GDP. Old age 31.591, survivors 5.223, unemployment 1.677. Paid by social security 32.346, central government (mostly CGA civil-servant pensions) 15.264, local 1.454.",
       "derived": false,
       "tier": "official",
-      "period": "2025"
+      "period": "2025",
+      "measure": "flow"
     },
     "social_transfers_in_kind_purchased": {
       "label": "Care and services bought for households (in kind)",
@@ -2374,7 +2380,8 @@
       "note": "Pharmacy reimbursements, private hospitals and clinics under SNS agreements, social care places; paid to private providers.",
       "derived": false,
       "tier": "official",
-      "period": "2025"
+      "period": "2025",
+      "measure": "flow"
     },
     "old_age_pensions_cash_2025": {
       "label": "Old-age pensions paid (cash)",
@@ -2590,7 +2597,8 @@
       "note": "EU structural funds and recovery-plan (PRR) grants for investment. In national accounts the grants are recorded when the funded spending happens, not when the cash arrives. Current transfers from the EU (D7) 1.137 more. 2024: 2.533.",
       "derived": false,
       "tier": "official",
-      "period": "2025"
+      "period": "2025",
+      "measure": "flow"
     },
     "eu_current_transfers_received": {
       "label": "EU current transfers received by government",
@@ -2650,7 +2658,8 @@
       "note": "Standard rate 23% on the mainland (22% Madeira, 16% Azores); 6% on food staples and hotels, 13% on restaurants.",
       "derived": false,
       "tier": "official",
-      "period": "2025"
+      "period": "2025",
+      "measure": "flow"
     },
     "taxes_on_production_and_imports": {
       "label": "Taxes on production and imports",
@@ -2698,7 +2707,8 @@
       "note": "Includes the municipal and state surcharges (derramas).",
       "derived": false,
       "tier": "official",
-      "period": "2025"
+      "period": "2025",
+      "measure": "flow"
     },
     "social_security_and_health_contributions": {
       "label": "Social contributions (actual)",
@@ -2746,7 +2756,8 @@
       "note": "IRS 19.209 + employers' contributions 21.092 + households' contributions 11.973. Includes employer-paid contributions, as in the Israel figure.",
       "derived": true,
       "tier": "official",
-      "period": "2025"
+      "period": "2025",
+      "measure": "flow"
     },
     "other_current_taxes": {
       "label": "Other current taxes (incl. IUC vehicle tax)",
@@ -2806,7 +2817,8 @@
       "note": "D1 compensation of employees.",
       "derived": false,
       "tier": "official",
-      "period": "2024"
+      "period": "2024",
+      "measure": "flow"
     },
     "split_welfare_purchases": {
       "label": "Social protection (COFOG 10): purchases and investment, 2024",
@@ -2818,7 +2830,8 @@
       "note": "P2 intermediate consumption + P5 gross capital formation.",
       "derived": true,
       "tier": "official",
-      "period": "2024"
+      "period": "2024",
+      "measure": "flow"
     },
     "split_welfare_transfers_households": {
       "label": "Social protection (COFOG 10): benefits and care for households, 2024",
@@ -2830,7 +2843,8 @@
       "note": "D62 cash benefits 44.227 + D632 in kind bought from providers 1.415.",
       "derived": true,
       "tier": "official",
-      "period": "2024"
+      "period": "2024",
+      "measure": "flow"
     },
     "split_welfare_transfers_business": {
       "label": "Social protection (COFOG 10): subsidies to business, 2024",
@@ -2842,7 +2856,8 @@
       "note": "D3 subsidies.",
       "derived": false,
       "tier": "official",
-      "period": "2024"
+      "period": "2024",
+      "measure": "flow"
     },
     "split_welfare_other": {
       "label": "Social protection (COFOG 10): other transfers and capital transfers, 2024",
@@ -2890,7 +2905,8 @@
       "note": "D1 compensation of employees.",
       "derived": false,
       "tier": "official",
-      "period": "2024"
+      "period": "2024",
+      "measure": "flow"
     },
     "split_health_purchases": {
       "label": "Health (COFOG 07): purchases and investment, 2024",
@@ -2902,7 +2918,8 @@
       "note": "P2 intermediate consumption + P5 gross capital formation.",
       "derived": true,
       "tier": "official",
-      "period": "2024"
+      "period": "2024",
+      "measure": "flow"
     },
     "split_health_transfers_households": {
       "label": "Health (COFOG 07): benefits and care for households, 2024",
@@ -2914,7 +2931,8 @@
       "note": "D62 cash benefits 1.621 + D632 in kind bought from providers 3.75.",
       "derived": true,
       "tier": "official",
-      "period": "2024"
+      "period": "2024",
+      "measure": "flow"
     },
     "split_health_transfers_business": {
       "label": "Health (COFOG 07): subsidies to business, 2024",
@@ -2926,7 +2944,8 @@
       "note": "D3 subsidies.",
       "derived": false,
       "tier": "official",
-      "period": "2024"
+      "period": "2024",
+      "measure": "flow"
     },
     "split_health_other": {
       "label": "Health (COFOG 07): other transfers and capital transfers, 2024",
@@ -2974,7 +2993,8 @@
       "note": "D1 compensation of employees.",
       "derived": false,
       "tier": "official",
-      "period": "2024"
+      "period": "2024",
+      "measure": "flow"
     },
     "split_education_purchases": {
       "label": "Education (COFOG 09): purchases and investment, 2024",
@@ -2986,7 +3006,8 @@
       "note": "P2 intermediate consumption + P5 gross capital formation.",
       "derived": true,
       "tier": "official",
-      "period": "2024"
+      "period": "2024",
+      "measure": "flow"
     },
     "split_education_transfers_households": {
       "label": "Education (COFOG 09): benefits and care for households, 2024",
@@ -2998,7 +3019,8 @@
       "note": "D62 cash benefits 0.537 + D632 in kind bought from providers 0.567.",
       "derived": true,
       "tier": "official",
-      "period": "2024"
+      "period": "2024",
+      "measure": "flow"
     },
     "split_education_transfers_business": {
       "label": "Education (COFOG 09): subsidies to business, 2024",
@@ -3010,7 +3032,8 @@
       "note": "D3 subsidies.",
       "derived": false,
       "tier": "official",
-      "period": "2024"
+      "period": "2024",
+      "measure": "flow"
     },
     "split_education_other": {
       "label": "Education (COFOG 09): other transfers and capital transfers, 2024",
@@ -3046,7 +3069,8 @@
       "note": "D1 compensation of employees.",
       "derived": false,
       "tier": "official",
-      "period": "2024"
+      "period": "2024",
+      "measure": "flow"
     },
     "split_infrastructure_purchases": {
       "label": "Economic affairs: transport, energy, industry, farming (COFOG 04): purchases and investment, 2024",
@@ -3058,7 +3082,8 @@
       "note": "P2 intermediate consumption + P5 gross capital formation.",
       "derived": true,
       "tier": "official",
-      "period": "2024"
+      "period": "2024",
+      "measure": "flow"
     },
     "split_infrastructure_transfers_households": {
       "label": "Economic affairs: transport, energy, industry, farming (COFOG 04): benefits and care for households, 2024",
@@ -3082,7 +3107,8 @@
       "note": "D3 subsidies.",
       "derived": false,
       "tier": "official",
-      "period": "2024"
+      "period": "2024",
+      "measure": "flow"
     },
     "split_infrastructure_other": {
       "label": "Economic affairs: transport, energy, industry, farming (COFOG 04): other transfers and capital transfers, 2024",
@@ -3118,7 +3144,8 @@
       "note": "D1 compensation of employees.",
       "derived": false,
       "tier": "official",
-      "period": "2024"
+      "period": "2024",
+      "measure": "flow"
     },
     "split_defense_purchases": {
       "label": "Defence (COFOG 02): purchases and investment, 2024",
@@ -3130,7 +3157,8 @@
       "note": "P2 intermediate consumption + P5 gross capital formation.",
       "derived": true,
       "tier": "official",
-      "period": "2024"
+      "period": "2024",
+      "measure": "flow"
     },
     "split_defense_transfers_households": {
       "label": "Defence (COFOG 02): benefits and care for households, 2024",
@@ -3154,7 +3182,8 @@
       "note": "D3 subsidies.",
       "derived": false,
       "tier": "official",
-      "period": "2024"
+      "period": "2024",
+      "measure": "flow"
     },
     "split_defense_other": {
       "label": "Defence (COFOG 02): other transfers and capital transfers, 2024",
@@ -3190,7 +3219,8 @@
       "note": "D1 compensation of employees.",
       "derived": false,
       "tier": "official",
-      "period": "2024"
+      "period": "2024",
+      "measure": "flow"
     },
     "split_public_order_purchases": {
       "label": "General public services excl. debt interest, plus police, courts and prisons (COFOG 01 excl. 01.7, and 03): purchases and investment, 2024",
@@ -3202,7 +3232,8 @@
       "note": "P2 intermediate consumption + P5 gross capital formation.",
       "derived": true,
       "tier": "official",
-      "period": "2024"
+      "period": "2024",
+      "measure": "flow"
     },
     "split_public_order_transfers_households": {
       "label": "General public services excl. debt interest, plus police, courts and prisons (COFOG 01 excl. 01.7, and 03): benefits and care for households, 2024",
@@ -3226,7 +3257,8 @@
       "note": "D3 subsidies.",
       "derived": false,
       "tier": "official",
-      "period": "2024"
+      "period": "2024",
+      "measure": "flow"
     },
     "split_public_order_other": {
       "label": "General public services excl. debt interest, plus police, courts and prisons (COFOG 01 excl. 01.7, and 03): other transfers and capital transfers, 2024",
@@ -3346,7 +3378,8 @@
       "note": "D1 compensation of employees.",
       "derived": false,
       "tier": "official",
-      "period": "2024"
+      "period": "2024",
+      "measure": "flow"
     },
     "split_other_purchases": {
       "label": "Environment, housing and community, recreation and culture (COFOG 05, 06, 08): purchases and investment, 2024",
@@ -3358,7 +3391,8 @@
       "note": "P2 intermediate consumption + P5 gross capital formation.",
       "derived": true,
       "tier": "official",
-      "period": "2024"
+      "period": "2024",
+      "measure": "flow"
     },
     "split_other_transfers_households": {
       "label": "Environment, housing and community, recreation and culture (COFOG 05, 06, 08): benefits and care for households, 2024",
@@ -3370,7 +3404,8 @@
       "note": "D62 cash benefits 0.001 + D632 in kind bought from providers 0.026.",
       "derived": true,
       "tier": "official",
-      "period": "2024"
+      "period": "2024",
+      "measure": "flow"
     },
     "split_other_transfers_business": {
       "label": "Environment, housing and community, recreation and culture (COFOG 05, 06, 08): subsidies to business, 2024",
@@ -3382,7 +3417,8 @@
       "note": "D3 subsidies.",
       "derived": false,
       "tier": "official",
-      "period": "2024"
+      "period": "2024",
+      "measure": "flow"
     },
     "split_other_other": {
       "label": "Environment, housing and community, recreation and culture (COFOG 05, 06, 08): other transfers and capital transfers, 2024",
@@ -4762,7 +4798,8 @@
       "note": "EUR 15,540m. Compensation of employees (D1): 19,826m.",
       "derived": false,
       "tier": "official",
-      "period": "2025"
+      "period": "2025",
+      "measure": "flow"
     },
     "mortgage_years_pay_manufacturing": {
       "label": "Years of average pay to buy the average home: Manufacturing (C)",
@@ -4822,7 +4859,8 @@
       "note": "EUR 846m. Compensation of employees (D1): 1,065m.",
       "derived": true,
       "tier": "official",
-      "period": "2025"
+      "period": "2025",
+      "measure": "flow"
     },
     "mortgage_years_pay_mining_energy": {
       "label": "Years of average pay to buy the average home: Mining, electricity & gas supply (B+D)",
@@ -4882,7 +4920,8 @@
       "note": "EUR 7,658m. Compensation of employees (D1): 9,664m.",
       "derived": false,
       "tier": "official",
-      "period": "2025"
+      "period": "2025",
+      "measure": "flow"
     },
     "mortgage_years_pay_construction": {
       "label": "Years of average pay to buy the average home: Construction (F)",
@@ -4942,7 +4981,8 @@
       "note": "EUR 15,325m. Compensation of employees (D1): 19,480m.",
       "derived": false,
       "tier": "official",
-      "period": "2025"
+      "period": "2025",
+      "measure": "flow"
     },
     "mortgage_years_pay_wholesale_retail": {
       "label": "Years of average pay to buy the average home: Wholesale & retail trade, motor-vehicle repair (G)",
@@ -5002,7 +5042,8 @@
       "note": "EUR 6,168m. Compensation of employees (D1): 7,851m.",
       "derived": false,
       "tier": "official",
-      "period": "2025"
+      "period": "2025",
+      "measure": "flow"
     },
     "mortgage_years_pay_transport": {
       "label": "Years of average pay to buy the average home: Transport & storage (H)",
@@ -5062,7 +5103,8 @@
       "note": "EUR 7,144m. Compensation of employees (D1): 8,734m.",
       "derived": false,
       "tier": "official",
-      "period": "2025"
+      "period": "2025",
+      "measure": "flow"
     },
     "mortgage_years_pay_accommodation_food": {
       "label": "Years of average pay to buy the average home: Accommodation & food services (I) - hotels, restaurants, cafes",
@@ -5122,7 +5164,8 @@
       "note": "EUR 6,500m. Compensation of employees (D1): 8,427m.",
       "derived": false,
       "tier": "official",
-      "period": "2025"
+      "period": "2025",
+      "measure": "flow"
     },
     "mortgage_years_pay_info_comm": {
       "label": "Years of average pay to buy the average home: Information & communication (J)",
@@ -5182,7 +5225,8 @@
       "note": "EUR 3,854m. Compensation of employees (D1): 5,231m.",
       "derived": false,
       "tier": "official",
-      "period": "2025"
+      "period": "2025",
+      "measure": "flow"
     },
     "mortgage_years_pay_finance": {
       "label": "Years of average pay to buy the average home: Financial & insurance activities (K)",
@@ -5242,7 +5286,8 @@
       "note": "EUR 1,215m. Compensation of employees (D1): 1,546m.",
       "derived": false,
       "tier": "official",
-      "period": "2025"
+      "period": "2025",
+      "measure": "flow"
     },
     "mortgage_years_pay_real_estate": {
       "label": "Years of average pay to buy the average home: Real estate activities (L) incl. owner-occupied dwellings",
@@ -5302,7 +5347,8 @@
       "note": "EUR 14,068m. Compensation of employees (D1): 17,904m.",
       "derived": false,
       "tier": "official",
-      "period": "2025"
+      "period": "2025",
+      "measure": "flow"
     },
     "mortgage_years_pay_business_services": {
       "label": "Years of average pay to buy the average home: Professional & business services (M+N)",
@@ -5362,7 +5408,8 @@
       "note": "EUR 30,436m. Compensation of employees (D1): 40,422m.",
       "derived": false,
       "tier": "official",
-      "period": "2025"
+      "period": "2025",
+      "measure": "flow"
     },
     "mortgage_years_pay_public_services": {
       "label": "Years of average pay to buy the average home: Public administration & defence, education, health & social work (O+P+Q)",
@@ -5422,7 +5469,8 @@
       "note": "EUR 1,566m. Compensation of employees (D1): 1,982m.",
       "derived": false,
       "tier": "official",
-      "period": "2025"
+      "period": "2025",
+      "measure": "flow"
     },
     "mortgage_years_pay_agriculture": {
       "label": "Years of average pay to buy the average home: Agriculture, forestry & fishing (A)",
@@ -5482,7 +5530,8 @@
       "note": "EUR 5,351m. Compensation of employees (D1): 6,444m.",
       "derived": true,
       "tier": "official",
-      "period": "2025"
+      "period": "2025",
+      "measure": "flow"
     },
     "mortgage_years_pay_other": {
       "label": "Years of average pay to buy the average home: Other industries: water & waste (E), arts & recreation (R), other services (S), households as employers (T)",
@@ -5638,7 +5687,8 @@
       "note": "Sum the industry or sector components of this measure in the cited table for the indicated grouping.",
       "derived": true,
       "tier": "estimate",
-      "period": "2024"
+      "period": "2024",
+      "measure": "flow"
     },
     "mortgage_years_pay_hightech": {
       "label": "Years of average pay to buy the average home: high-tech",
@@ -6526,7 +6576,8 @@
       "derived": true,
       "tier": "official",
       "period": "2025",
-      "status": "preliminary"
+      "status": "preliminary",
+      "measure": "flow"
     },
     "imports_investment_goods": {
       "label": "Imports of capital goods (machinery and parts, BEC 4)",
@@ -6627,7 +6678,8 @@
       "note": "12.4% of goods exports. Imports of the same chapter 14.24bn.",
       "derived": false,
       "tier": "official",
-      "period": "2025"
+      "period": "2025",
+      "measure": "flow"
     },
     "exports_machinery_hs84": {
       "label": "Exports: Machinery and mechanical appliances (HS 84)",
@@ -7047,7 +7099,8 @@
       "note": "9.2% of goods exports; the traditional northern industries.",
       "derived": true,
       "tier": "official",
-      "period": "2025"
+      "period": "2025",
+      "measure": "flow"
     },
     "exports_agrifood_hs01_24": {
       "label": "Agri-food exports (HS 01-24)",
@@ -7827,7 +7880,8 @@
       "note": "20.6% of household consumption (domestic concept, 205.187bn).",
       "derived": true,
       "tier": "official",
-      "period": "2025"
+      "period": "2025",
+      "measure": "flow"
     },
     "cons_food": {
       "label": "Household spending: Food and non-alcoholic drinks",
@@ -7863,7 +7917,8 @@
       "note": "16.3% of household consumption (domestic concept, 205.187bn).",
       "derived": false,
       "tier": "official",
-      "period": "2025"
+      "period": "2025",
+      "measure": "flow"
     },
     "cons_housing_rent_paid": {
       "label": "Household spending: Rent actually paid",
@@ -7911,7 +7966,8 @@
       "note": "3.3% of household consumption (domestic concept, 205.187bn).",
       "derived": true,
       "tier": "official",
-      "period": "2025"
+      "period": "2025",
+      "measure": "flow"
     },
     "cons_furniture": {
       "label": "Household spending: Furnishings and household equipment",
@@ -7923,7 +7979,8 @@
       "note": "4.6% of household consumption (domestic concept, 205.187bn).",
       "derived": false,
       "tier": "official",
-      "period": "2025"
+      "period": "2025",
+      "measure": "flow"
     },
     "cons_appliances": {
       "label": "Household spending: Household appliances",
@@ -7947,7 +8004,8 @@
       "note": "5.8% of household consumption (domestic concept, 205.187bn).",
       "derived": false,
       "tier": "official",
-      "period": "2025"
+      "period": "2025",
+      "measure": "flow"
     },
     "cons_transport": {
       "label": "Household spending: Transport",
@@ -7983,7 +8041,8 @@
       "note": "6.4% of household consumption (domestic concept, 205.187bn).",
       "derived": false,
       "tier": "official",
-      "period": "2025"
+      "period": "2025",
+      "measure": "flow"
     },
     "cons_transport_services": {
       "label": "Household spending: Transport services",
@@ -7995,7 +8054,8 @@
       "note": "2.1% of household consumption (domestic concept, 205.187bn).",
       "derived": false,
       "tier": "official",
-      "period": "2025"
+      "period": "2025",
+      "measure": "flow"
     },
     "cons_communications": {
       "label": "Household spending: Information and communication",
@@ -8007,7 +8067,8 @@
       "note": "2.3% of household consumption (domestic concept, 205.187bn).",
       "derived": false,
       "tier": "official",
-      "period": "2025"
+      "period": "2025",
+      "measure": "flow"
     },
     "cons_recreation": {
       "label": "Household spending: Recreation, sport and culture",
@@ -8031,7 +8092,8 @@
       "note": "3.2% of household consumption (domestic concept, 205.187bn).",
       "derived": true,
       "tier": "official",
-      "period": "2025"
+      "period": "2025",
+      "measure": "flow"
     },
     "cons_recreation_goods": {
       "label": "Household spending: Recreation goods",
@@ -8043,7 +8105,8 @@
       "note": "1.8% of household consumption (domestic concept, 205.187bn).",
       "derived": true,
       "tier": "official",
-      "period": "2025"
+      "period": "2025",
+      "measure": "flow"
     },
     "cons_education": {
       "label": "Household spending: Education",
@@ -8055,7 +8118,8 @@
       "note": "1.4% of household consumption (domestic concept, 205.187bn).",
       "derived": false,
       "tier": "official",
-      "period": "2025"
+      "period": "2025",
+      "measure": "flow"
     },
     "cons_restaurants_hotels": {
       "label": "Household spending: Restaurants and accommodation",
@@ -8067,7 +8131,8 @@
       "note": "15.5% of household consumption (domestic concept, 205.187bn).",
       "derived": false,
       "tier": "official",
-      "period": "2025"
+      "period": "2025",
+      "measure": "flow"
     },
     "cons_restaurants": {
       "label": "Household spending: Restaurants, cafes and bars",
@@ -8103,7 +8168,8 @@
       "note": "4.1% of household consumption (domestic concept, 205.187bn).",
       "derived": false,
       "tier": "official",
-      "period": "2025"
+      "period": "2025",
+      "measure": "flow"
     },
     "cons_personal_care": {
       "label": "Household spending: Personal care, social protection and other",
@@ -8115,7 +8181,8 @@
       "note": "6.4% of household consumption (domestic concept, 205.187bn).",
       "derived": false,
       "tier": "official",
-      "period": "2025"
+      "period": "2025",
+      "measure": "flow"
     },
     "cons_social_work": {
       "label": "Household spending: Social protection (care homes, childcare)",
@@ -8127,7 +8194,8 @@
       "note": "1.5% of household consumption (domestic concept, 205.187bn).",
       "derived": false,
       "tier": "official",
-      "period": "2025"
+      "period": "2025",
+      "measure": "flow"
     },
     "cons_total_domestic": {
       "label": "Household consumption, domestic concept (COICOP total)",
@@ -8151,7 +8219,8 @@
       "note": "Medicines (HS 30) 4.88, plastics (39) 3.46, rubber and tyres (40) 1.77.",
       "derived": true,
       "tier": "official",
-      "period": "2025"
+      "period": "2025",
+      "measure": "flow"
     },
     "exports_forest_products": {
       "label": "Exports of wood, cork, pulp and paper (HS 44-49)",
@@ -8163,7 +8232,8 @@
       "note": "Wood (44) 0.90, cork (45) 1.09, pulp (47) 0.74, paper (48) 2.33, printed matter (49) 0.07.",
       "derived": true,
       "tier": "official",
-      "period": "2025"
+      "period": "2025",
+      "measure": "flow"
     },
     "exports_machinery_electrical": {
       "label": "Exports of machinery and electrical equipment (HS 84+85)",
@@ -8175,7 +8245,8 @@
       "note": "HS 84 + 85, 2025.",
       "derived": true,
       "tier": "official",
-      "period": "2025"
+      "period": "2025",
+      "measure": "flow"
     },
     "imports_machinery_electrical": {
       "label": "Imports of machinery and electrical equipment (HS 84+85)",
@@ -10707,6 +10778,19 @@
       "note": "Cash pensions of social security and the CGA.",
       "derived": true,
       "period": "2025"
+    },
+    "government_net_lending": {
+      "label": "Signed government budget balance",
+      "value": 2.045,
+      "unit": "LCU_bn",
+      "basis": "Calendar 2025, general government (S13), ESA 2010; net lending B9",
+      "source": "Eurostat gov_10a_main",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10a_main?geo=PT&time=2025&unit=MIO_EUR&sector=S13",
+      "note": "Positive for surplus, negative for borrowing. Equals general_government_surplus.",
+      "derived": true,
+      "tier": "official",
+      "period": "2025",
+      "measure": "balance"
     }
   },
   "caveats": [

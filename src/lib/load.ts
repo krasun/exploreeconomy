@@ -146,7 +146,7 @@ function resolve(canvas: Canvas, file: string): RenderCanvas {
     return (Array.isArray(keys) ? keys : [keys]).reduce((sum, k) => {
       const f = ds.figures[k];
       if (!f) throw new Error(`[canvas] Unknown figure "${k}" in value of ${where}`);
-      if (f.measure === 'stock') throw new Error(`[canvas] Stock "${k}" cannot be an annual flow in ${where}`);
+      if (f.measure === 'stock' || f.measure === 'balance') throw new Error(`[canvas] Stock or balance "${k}" cannot be an annual flow in ${where}`);
       if (f.value < 0) throw new Error(`[canvas] Negative directed amount "${k}" in ${where}`);
       if (f.unit === 'LCU_bn') return sum + f.value;
       if (f.unit === 'USD_bn') return sum + f.value * ds.usdRate;
@@ -161,6 +161,7 @@ function resolve(canvas: Canvas, file: string): RenderCanvas {
     const lines = Array.isArray(e.label) ? e.label : [e.label];
     const where = `${file} edge ${a.node}→${b.node}`;
     if (e.kind !== 'flow' && (e.value || e.valueBack)) throw new Error(`[canvas] Non-flow amount in ${where}`);
+    if (e.valueBack && !e.both) throw new Error(`[canvas] Reverse amount without two-way arrow in ${where}`);
     const p = pointAt(c, e.labelAt);
     const fromTone = toneOf(a.node), toTone = toneOf(b.node);
     return {
@@ -183,6 +184,8 @@ function resolve(canvas: Canvas, file: string): RenderCanvas {
       inLens: [],
     };
   });
+
+  if (new Set(edges.map((e) => e.id)).size !== edges.length) throw new Error(`[canvas] Duplicate edge id in ${file}`);
 
   /* ---------- flow shares ---------- */
   // Directed money flows. Revealed (detail-split) edges are excluded from the totals so the same money is not counted twice.
