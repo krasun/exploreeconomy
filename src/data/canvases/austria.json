@@ -45,9 +45,32 @@
         {
           "label": "Debt interest",
           "value": "{interest}"
+        },
+        {
+          "label": "Individual income taxes including holding gains",
+          "value": "{personal_tax}"
+        },
+        {
+          "label": "Corporate income taxes including holding gains",
+          "value": "{profit_tax}"
         }
       ],
-      "people": "{population_mean} residents"
+      "people": "{population_mean} residents",
+      "effects": [
+        {
+          "label": "Import content",
+          "value": "{io_government_imports}"
+        },
+        {
+          "label": "Domestic value added",
+          "value": "{io_government_value}"
+        },
+        {
+          "label": "Employee compensation",
+          "value": "{io_government_labour}"
+        }
+      ],
+      "effectsNote": "Per euro of demand in 2024, including supplier effects. Compensation is included in value added. Product taxes and subsidies can leave a gap."
     },
     {
       "id": "households",
@@ -79,7 +102,22 @@
           "value": "{taxes}"
         }
       ],
-      "people": "{population_mean} residents"
+      "people": "{population_mean} residents",
+      "effects": [
+        {
+          "label": "Import content",
+          "value": "{io_households_imports}"
+        },
+        {
+          "label": "Domestic value added",
+          "value": "{io_households_value}"
+        },
+        {
+          "label": "Employee compensation",
+          "value": "{io_households_labour}"
+        }
+      ],
+      "effectsNote": "Per euro of demand in 2024, including supplier effects. Compensation is included in value added. Product taxes and subsidies can leave a gap."
     },
     {
       "id": "businesses",
@@ -133,6 +171,18 @@
         {
           "label": "Nonfinancial companies’ consolidated loan liabilities",
           "value": "{business_debt}"
+        },
+        {
+          "label": "New house purchase rate · December",
+          "value": "{mortgage_rate}"
+        },
+        {
+          "label": "House purchase business · 2025",
+          "value": "{mortgage_new}"
+        },
+        {
+          "label": "Housing loans outstanding · December",
+          "value": "{mortgage_stock}"
         }
       ],
       "people": "{population_mean} residents across the economy"
@@ -159,7 +209,22 @@
           "value": "{imports_goods_services}"
         }
       ],
-      "people": "{emp_total} employed domestically"
+      "people": "{emp_total} employed domestically",
+      "effects": [
+        {
+          "label": "Import content",
+          "value": "{io_rest_of_world_imports}"
+        },
+        {
+          "label": "Domestic value added",
+          "value": "{io_rest_of_world_value}"
+        },
+        {
+          "label": "Employee compensation",
+          "value": "{io_rest_of_world_labour}"
+        }
+      ],
+      "effectsNote": "Per euro of demand in 2024, including supplier effects. Compensation is included in value added. Product taxes and subsidies can leave a gap."
     },
     {
       "id": "b-1",
@@ -334,7 +399,22 @@
       "x": 2082,
       "y": 141,
       "w": 300,
-      "h": 196
+      "h": 196,
+      "effects": [
+        {
+          "label": "Import content",
+          "value": "{io_i_agriculture_imports}"
+        },
+        {
+          "label": "Domestic value added",
+          "value": "{io_i_agriculture_value}"
+        },
+        {
+          "label": "Employee compensation",
+          "value": "{io_i_agriculture_labour}"
+        }
+      ],
+      "effectsNote": "Per euro of demand in 2024, including supplier effects. Compensation is included in value added. Product taxes and subsidies can leave a gap."
     },
     {
       "id": "i-industry",
@@ -359,7 +439,22 @@
       "x": 2406,
       "y": 141,
       "w": 300,
-      "h": 196
+      "h": 196,
+      "effects": [
+        {
+          "label": "Import content",
+          "value": "{io_i_industry_imports}"
+        },
+        {
+          "label": "Domestic value added",
+          "value": "{io_i_industry_value}"
+        },
+        {
+          "label": "Employee compensation",
+          "value": "{io_i_industry_labour}"
+        }
+      ],
+      "effectsNote": "Per euro of demand in 2024, including supplier effects. Compensation is included in value added. Product taxes and subsidies can leave a gap."
     },
     {
       "id": "i-construction",
@@ -384,7 +479,22 @@
       "x": 2730,
       "y": 141,
       "w": 300,
-      "h": 196
+      "h": 196,
+      "effects": [
+        {
+          "label": "Import content",
+          "value": "{io_i_construction_imports}"
+        },
+        {
+          "label": "Domestic value added",
+          "value": "{io_i_construction_value}"
+        },
+        {
+          "label": "Employee compensation",
+          "value": "{io_i_construction_labour}"
+        }
+      ],
+      "effectsNote": "Per euro of demand in 2024, including supplier effects. Compensation is included in value added. Product taxes and subsidies can leave a gap."
     },
     {
       "id": "i-trade",
@@ -409,7 +519,22 @@
       "x": 2082,
       "y": 361,
       "w": 300,
-      "h": 196
+      "h": 196,
+      "effects": [
+        {
+          "label": "Import content",
+          "value": "{io_i_trade_imports}"
+        },
+        {
+          "label": "Domestic value added",
+          "value": "{io_i_trade_value}"
+        },
+        {
+          "label": "Employee compensation",
+          "value": "{io_i_trade_labour}"
+        }
+      ],
+      "effectsNote": "Per euro of demand in 2024, including supplier effects. Compensation is included in value added. Product taxes and subsidies can leave a gap."
     },
     {
       "id": "i-tech",
@@ -434,7 +559,22 @@
       "x": 2406,
       "y": 361,
       "w": 300,
-      "h": 196
+      "h": 196,
+      "effects": [
+        {
+          "label": "Import content",
+          "value": "{io_i_tech_imports}"
+        },
+        {
+          "label": "Domestic value added",
+          "value": "{io_i_tech_value}"
+        },
+        {
+          "label": "Employee compensation",
+          "value": "{io_i_tech_labour}"
+        }
+      ],
+      "effectsNote": "Per euro of demand in 2024, including supplier effects. Compensation is included in value added. Product taxes and subsidies can leave a gap."
     },
     {
       "id": "i-finance",
@@ -459,7 +599,22 @@
       "x": 2730,
       "y": 361,
       "w": 300,
-      "h": 196
+      "h": 196,
+      "effects": [
+        {
+          "label": "Import content",
+          "value": "{io_i_finance_imports}"
+        },
+        {
+          "label": "Domestic value added",
+          "value": "{io_i_finance_value}"
+        },
+        {
+          "label": "Employee compensation",
+          "value": "{io_i_finance_labour}"
+        }
+      ],
+      "effectsNote": "Per euro of demand in 2024, including supplier effects. Compensation is included in value added. Product taxes and subsidies can leave a gap."
     },
     {
       "id": "i-realestate",
@@ -484,7 +639,22 @@
       "x": 2082,
       "y": 581,
       "w": 300,
-      "h": 196
+      "h": 196,
+      "effects": [
+        {
+          "label": "Import content",
+          "value": "{io_i_realestate_imports}"
+        },
+        {
+          "label": "Domestic value added",
+          "value": "{io_i_realestate_value}"
+        },
+        {
+          "label": "Employee compensation",
+          "value": "{io_i_realestate_labour}"
+        }
+      ],
+      "effectsNote": "Per euro of demand in 2024, including supplier effects. Compensation is included in value added. Product taxes and subsidies can leave a gap."
     },
     {
       "id": "i-business",
@@ -509,7 +679,22 @@
       "x": 2406,
       "y": 581,
       "w": 300,
-      "h": 196
+      "h": 196,
+      "effects": [
+        {
+          "label": "Import content",
+          "value": "{io_i_business_imports}"
+        },
+        {
+          "label": "Domestic value added",
+          "value": "{io_i_business_value}"
+        },
+        {
+          "label": "Employee compensation",
+          "value": "{io_i_business_labour}"
+        }
+      ],
+      "effectsNote": "Per euro of demand in 2024, including supplier effects. Compensation is included in value added. Product taxes and subsidies can leave a gap."
     },
     {
       "id": "i-public",
@@ -534,7 +719,22 @@
       "x": 2730,
       "y": 581,
       "w": 300,
-      "h": 196
+      "h": 196,
+      "effects": [
+        {
+          "label": "Import content",
+          "value": "{io_i_public_imports}"
+        },
+        {
+          "label": "Domestic value added",
+          "value": "{io_i_public_value}"
+        },
+        {
+          "label": "Employee compensation",
+          "value": "{io_i_public_labour}"
+        }
+      ],
+      "effectsNote": "Per euro of demand in 2024, including supplier effects. Compensation is included in value added. Product taxes and subsidies can leave a gap."
     },
     {
       "id": "i-other",
@@ -559,7 +759,22 @@
       "x": 2082,
       "y": 801,
       "w": 300,
-      "h": 196
+      "h": 196,
+      "effects": [
+        {
+          "label": "Import content",
+          "value": "{io_i_other_imports}"
+        },
+        {
+          "label": "Domestic value added",
+          "value": "{io_i_other_value}"
+        },
+        {
+          "label": "Employee compensation",
+          "value": "{io_i_other_labour}"
+        }
+      ],
+      "effectsNote": "Per euro of demand in 2024, including supplier effects. Compensation is included in value added. Product taxes and subsidies can leave a gap."
     },
     {
       "id": "i-manufacturing",
@@ -575,7 +790,22 @@
       "x": 2406,
       "y": 801,
       "w": 300,
-      "h": 196
+      "h": 196,
+      "effects": [
+        {
+          "label": "Import content",
+          "value": "{io_i_manufacturing_imports}"
+        },
+        {
+          "label": "Domestic value added",
+          "value": "{io_i_manufacturing_value}"
+        },
+        {
+          "label": "Employee compensation",
+          "value": "{io_i_manufacturing_labour}"
+        }
+      ],
+      "effectsNote": "Per euro of demand in 2024, including supplier effects. Compensation is included in value added. Product taxes and subsidies can leave a gap."
     },
     {
       "id": "x-goods",
@@ -853,12 +1083,28 @@
       "title": "Owners with loans",
       "value": "{mortgaged}",
       "summary": "Share of people by housing tenure. Owners with loans are included in owners.",
-      "stats": [],
+      "stats": [
+        {
+          "label": "New house purchase rate · December",
+          "value": "{mortgage_rate}"
+        },
+        {
+          "label": "House purchase business · 2025",
+          "value": "{mortgage_new}"
+        },
+        {
+          "label": "Housing loans outstanding · December",
+          "value": "{mortgage_stock}"
+        }
+      ],
       "tone": "amber",
       "x": -608,
       "y": 1335,
       "w": 300,
-      "h": 196
+      "h": 196,
+      "body": [
+        "Lenders recorded {mortgage_new} of new housing business, including renegotiations. The December rate was {mortgage_rate}. The year-end balance of {mortgage_stock} covers euro-area households and nonprofits borrowing from these institutions. It uses a different perimeter from resident household debt."
+      ]
     },
     {
       "id": "h-renters",
@@ -1119,5 +1365,94 @@
         "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/ilc_lvho02?geo=AT&time=2025"
       }
     ]
-  }
+  },
+  "lenses": [
+    {
+      "id": "ai",
+      "button": "AI scenario",
+      "buttonShort": "AI",
+      "title": "AI adoption in two industries",
+      "intro": [
+        "Eurostat measures adoption among enterprises with ten or more people employed. The slider tests a hypothetical gain in construction and information and communication only."
+      ],
+      "highlight": {
+        "nodes": [
+          "i-construction",
+          "i-tech"
+        ]
+      },
+      "steps": [
+        {
+          "id": "construction",
+          "title": "Construction",
+          "focus": [
+            "i-construction"
+          ],
+          "body": [
+            "{ai_construction} of surveyed enterprises used AI. The whole sector produced {va_construction} in value added."
+          ]
+        },
+        {
+          "id": "tech",
+          "title": "Information and communication",
+          "focus": [
+            "i-tech"
+          ],
+          "body": [
+            "{ai_tech} of surveyed enterprises used AI. The whole sector produced {va_tech} in value added."
+          ]
+        }
+      ],
+      "overlays": {
+        "i-construction": {
+          "bar": "ai_construction",
+          "barText": "{ai_construction} of firms use AI"
+        },
+        "i-tech": {
+          "bar": "ai_tech",
+          "barText": "{ai_tech} of firms use AI"
+        }
+      },
+      "scenario": {
+        "title": "If adopting firms increase output",
+        "label": "Output gain at adopters",
+        "max": 5,
+        "step": 0.25,
+        "body": [
+          "Assume adopters account for the same share of sector output as their share of surveyed enterprises. This strong assumption ignores firm size and smaller firms."
+        ],
+        "sectors": [
+          {
+            "node": "i-construction",
+            "va": "va_construction",
+            "wagebill": "pay_construction",
+            "exposure": "ai_construction"
+          },
+          {
+            "node": "i-tech",
+            "va": "va_tech",
+            "wagebill": "pay_tech",
+            "exposure": "ai_tech"
+          }
+        ],
+        "incomeTaxRate": [
+          "personal_tax",
+          "compensation"
+        ],
+        "corporateTaxRate": [
+          "profit_tax",
+          "non_compensation"
+        ],
+        "importContent": "io_i_tech_imports",
+        "domesticValueAdded": "io_i_tech_value",
+        "targets": {
+          "wages": "households",
+          "profits": "businesses",
+          "tax": "government",
+          "imports": "rest-of-world"
+        },
+        "note": "Illustration only. Wage shares split the gain. Tax proxies divide personal taxes by compensation and corporate taxes by remaining value added. Imports use 2024 information and communication input ratios for both industries."
+      }
+    }
+  ]
 }

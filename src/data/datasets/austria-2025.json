@@ -1099,6 +1099,512 @@
       "period": "2025",
       "tier": "official",
       "measure": "ratio"
+    },
+    "mortgage_rate": {
+      "label": "New house purchase rate · December",
+      "value": 3.38,
+      "unit": "percent",
+      "period": "2025",
+      "url": "https://data-api.ecb.europa.eu/service/data/MIR/M.AT.B.A2C.A.R.A.2250.EUR.N?startPeriod=2025-01&endPeriod=2025-12&format=csvdata",
+      "source": "ECB · M.AT.B.A2C.A.R.A.2250.EUR.N",
+      "note": "Austria, Annualised agreed rate (AAR) / Narrowly defined effective rate (NDER), Credit and other institutions (MFI except MMFs and central banks) reporting sector - Lending for house purchase excluding revolving loans and overdrafts, convenience and extended credit card debt, Total initial rate fixation, New business coverage, Households and non-profit institutions serving households (S.14 and S.15) sector, denominated in Euro. December observation.",
+      "measure": "ratio",
+      "derived": false
+    },
+    "mortgage_new": {
+      "label": "House purchase business · 2025",
+      "value": 22.72,
+      "unit": "LCU_bn",
+      "period": "2025",
+      "url": "https://data-api.ecb.europa.eu/service/data/MIR/M.AT.B.A2C.A.B.A.2250.EUR.N?startPeriod=2025-01&endPeriod=2025-12&format=csvdata",
+      "source": "ECB · M.AT.B.A2C.A.B.A.2250.EUR.N",
+      "note": "Austria, Business volume (outstanding amount / new business), Credit and other institutions (MFI except MMFs and central banks) reporting sector - Lending for house purchase excluding revolving loans and overdrafts, convenience and extended credit card debt, Total initial rate fixation, New business coverage, Households and non-profit institutions serving households (S.14 and S.15) sector, denominated in Euro. Sum of monthly new business including renegotiations, million euros divided by 1,000.",
+      "measure": "flow",
+      "derived": true
+    },
+    "mortgage_stock": {
+      "label": "Housing loans outstanding · December",
+      "value": 138.136,
+      "unit": "LCU_bn",
+      "period": "2025",
+      "url": "https://data-api.ecb.europa.eu/service/data/BSI/M.AT.N.A.A22.A.1.U2.2250.Z01.E?startPeriod=2025-01&endPeriod=2025-12&format=csvdata",
+      "source": "ECB · M.AT.N.A.A22.A.1.U2.2250.Z01.E",
+      "note": "Austria, Outstanding amounts at the end of the period (stocks), MFIs excluding ESCB reporting sector - Lending for house purchase, Total maturity, All currencies combined - Euro area (changing composition) counterpart, Households and non-profit institutions serving households (S.14 and S.15) sector, denominated in Euro, data Neither seasonally nor working day adjusted. December observation. Million euros divided by 1,000.",
+      "measure": "stock",
+      "derived": true
+    },
+    "io_households_imports": {
+      "label": "Import content · Households",
+      "value": 26.25871795765356,
+      "unit": "percent",
+      "period": "2024",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/naio_10_fcp_ii4?time=2024&c_dest=AT&unit=MIO_EUR",
+      "source": "Eurostat FIGARO · naio_10_fcp_ii4",
+      "note": "2024 FIGARO. For €1 of demand, multiply the domestic Leontief inverse by domestic final demand. Weight resulting output by imported inputs, gross value added or compensation per unit of output. Include direct imports. Industry shocks use domestic output weights. Supply table https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/naio_10_fcp_ii4?time=2024&c_orig=AT&unit=MIO_EUR",
+      "derived": true
+    },
+    "io_households_value": {
+      "label": "Domestic value added · Households",
+      "value": 60.19419589197591,
+      "unit": "percent",
+      "period": "2024",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/naio_10_fcp_ii4?time=2024&c_dest=AT&unit=MIO_EUR",
+      "source": "Eurostat FIGARO · naio_10_fcp_ii4",
+      "note": "2024 FIGARO. For €1 of demand, multiply the domestic Leontief inverse by domestic final demand. Weight resulting output by imported inputs, gross value added or compensation per unit of output. Include direct imports. Industry shocks use domestic output weights. Supply table https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/naio_10_fcp_ii4?time=2024&c_orig=AT&unit=MIO_EUR",
+      "derived": true
+    },
+    "io_households_labour": {
+      "label": "Employee compensation · Households",
+      "value": 28.459964251312464,
+      "unit": "percent",
+      "period": "2024",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/naio_10_fcp_ii4?time=2024&c_dest=AT&unit=MIO_EUR",
+      "source": "Eurostat FIGARO · naio_10_fcp_ii4",
+      "note": "2024 FIGARO. For €1 of demand, multiply the domestic Leontief inverse by domestic final demand. Weight resulting output by imported inputs, gross value added or compensation per unit of output. Include direct imports. Industry shocks use domestic output weights. Supply table https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/naio_10_fcp_ii4?time=2024&c_orig=AT&unit=MIO_EUR",
+      "derived": true
+    },
+    "io_government_imports": {
+      "label": "Import content · Government",
+      "value": 12.799607358961875,
+      "unit": "percent",
+      "period": "2024",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/naio_10_fcp_ii4?time=2024&c_dest=AT&unit=MIO_EUR",
+      "source": "Eurostat FIGARO · naio_10_fcp_ii4",
+      "note": "2024 FIGARO. For €1 of demand, multiply the domestic Leontief inverse by domestic final demand. Weight resulting output by imported inputs, gross value added or compensation per unit of output. Include direct imports. Industry shocks use domestic output weights. Supply table https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/naio_10_fcp_ii4?time=2024&c_orig=AT&unit=MIO_EUR",
+      "derived": true
+    },
+    "io_government_value": {
+      "label": "Domestic value added · Government",
+      "value": 82.86963183279703,
+      "unit": "percent",
+      "period": "2024",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/naio_10_fcp_ii4?time=2024&c_dest=AT&unit=MIO_EUR",
+      "source": "Eurostat FIGARO · naio_10_fcp_ii4",
+      "note": "2024 FIGARO. For €1 of demand, multiply the domestic Leontief inverse by domestic final demand. Weight resulting output by imported inputs, gross value added or compensation per unit of output. Include direct imports. Industry shocks use domestic output weights. Supply table https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/naio_10_fcp_ii4?time=2024&c_orig=AT&unit=MIO_EUR",
+      "derived": true
+    },
+    "io_government_labour": {
+      "label": "Employee compensation · Government",
+      "value": 57.141866580759036,
+      "unit": "percent",
+      "period": "2024",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/naio_10_fcp_ii4?time=2024&c_dest=AT&unit=MIO_EUR",
+      "source": "Eurostat FIGARO · naio_10_fcp_ii4",
+      "note": "2024 FIGARO. For €1 of demand, multiply the domestic Leontief inverse by domestic final demand. Weight resulting output by imported inputs, gross value added or compensation per unit of output. Include direct imports. Industry shocks use domestic output weights. Supply table https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/naio_10_fcp_ii4?time=2024&c_orig=AT&unit=MIO_EUR",
+      "derived": true
+    },
+    "io_rest_of_world_imports": {
+      "label": "Import content · Rest of the world",
+      "value": 40.19730799095317,
+      "unit": "percent",
+      "period": "2024",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/naio_10_fcp_ii4?time=2024&c_dest=AT&unit=MIO_EUR",
+      "source": "Eurostat FIGARO · naio_10_fcp_ii4",
+      "note": "2024 FIGARO. For €1 of demand, multiply the domestic Leontief inverse by domestic final demand. Weight resulting output by imported inputs, gross value added or compensation per unit of output. Include direct imports. Industry shocks use domestic output weights. Supply table https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/naio_10_fcp_ii4?time=2024&c_orig=AT&unit=MIO_EUR",
+      "derived": true
+    },
+    "io_rest_of_world_value": {
+      "label": "Domestic value added · Rest of the world",
+      "value": 59.00096161444415,
+      "unit": "percent",
+      "period": "2024",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/naio_10_fcp_ii4?time=2024&c_dest=AT&unit=MIO_EUR",
+      "source": "Eurostat FIGARO · naio_10_fcp_ii4",
+      "note": "2024 FIGARO. For €1 of demand, multiply the domestic Leontief inverse by domestic final demand. Weight resulting output by imported inputs, gross value added or compensation per unit of output. Include direct imports. Industry shocks use domestic output weights. Supply table https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/naio_10_fcp_ii4?time=2024&c_orig=AT&unit=MIO_EUR",
+      "derived": true
+    },
+    "io_rest_of_world_labour": {
+      "label": "Employee compensation · Rest of the world",
+      "value": 34.04699415695337,
+      "unit": "percent",
+      "period": "2024",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/naio_10_fcp_ii4?time=2024&c_dest=AT&unit=MIO_EUR",
+      "source": "Eurostat FIGARO · naio_10_fcp_ii4",
+      "note": "2024 FIGARO. For €1 of demand, multiply the domestic Leontief inverse by domestic final demand. Weight resulting output by imported inputs, gross value added or compensation per unit of output. Include direct imports. Industry shocks use domestic output weights. Supply table https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/naio_10_fcp_ii4?time=2024&c_orig=AT&unit=MIO_EUR",
+      "derived": true
+    },
+    "io_i_agriculture_imports": {
+      "label": "Import content · Farming, forestry and fishing",
+      "value": 19.42576653570304,
+      "unit": "percent",
+      "period": "2024",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/naio_10_fcp_ii4?time=2024&c_dest=AT&unit=MIO_EUR",
+      "source": "Eurostat FIGARO · naio_10_fcp_ii4",
+      "note": "2024 FIGARO. For €1 of demand, multiply the domestic Leontief inverse by domestic final demand. Weight resulting output by imported inputs, gross value added or compensation per unit of output. Include direct imports. Industry shocks use domestic output weights. Supply table https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/naio_10_fcp_ii4?time=2024&c_orig=AT&unit=MIO_EUR",
+      "derived": true
+    },
+    "io_i_agriculture_value": {
+      "label": "Domestic value added · Farming, forestry and fishing",
+      "value": 79.36657922469713,
+      "unit": "percent",
+      "period": "2024",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/naio_10_fcp_ii4?time=2024&c_dest=AT&unit=MIO_EUR",
+      "source": "Eurostat FIGARO · naio_10_fcp_ii4",
+      "note": "2024 FIGARO. For €1 of demand, multiply the domestic Leontief inverse by domestic final demand. Weight resulting output by imported inputs, gross value added or compensation per unit of output. Include direct imports. Industry shocks use domestic output weights. Supply table https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/naio_10_fcp_ii4?time=2024&c_orig=AT&unit=MIO_EUR",
+      "derived": true
+    },
+    "io_i_agriculture_labour": {
+      "label": "Employee compensation · Farming, forestry and fishing",
+      "value": 19.610694301905756,
+      "unit": "percent",
+      "period": "2024",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/naio_10_fcp_ii4?time=2024&c_dest=AT&unit=MIO_EUR",
+      "source": "Eurostat FIGARO · naio_10_fcp_ii4",
+      "note": "2024 FIGARO. For €1 of demand, multiply the domestic Leontief inverse by domestic final demand. Weight resulting output by imported inputs, gross value added or compensation per unit of output. Include direct imports. Industry shocks use domestic output weights. Supply table https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/naio_10_fcp_ii4?time=2024&c_orig=AT&unit=MIO_EUR",
+      "derived": true
+    },
+    "io_i_industry_imports": {
+      "label": "Import content · Industry including energy",
+      "value": 45.76281875346936,
+      "unit": "percent",
+      "period": "2024",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/naio_10_fcp_ii4?time=2024&c_dest=AT&unit=MIO_EUR",
+      "source": "Eurostat FIGARO · naio_10_fcp_ii4",
+      "note": "2024 FIGARO. For €1 of demand, multiply the domestic Leontief inverse by domestic final demand. Weight resulting output by imported inputs, gross value added or compensation per unit of output. Include direct imports. Industry shocks use domestic output weights. Supply table https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/naio_10_fcp_ii4?time=2024&c_orig=AT&unit=MIO_EUR",
+      "derived": true
+    },
+    "io_i_industry_value": {
+      "label": "Domestic value added · Industry including energy",
+      "value": 53.67902813760019,
+      "unit": "percent",
+      "period": "2024",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/naio_10_fcp_ii4?time=2024&c_dest=AT&unit=MIO_EUR",
+      "source": "Eurostat FIGARO · naio_10_fcp_ii4",
+      "note": "2024 FIGARO. For €1 of demand, multiply the domestic Leontief inverse by domestic final demand. Weight resulting output by imported inputs, gross value added or compensation per unit of output. Include direct imports. Industry shocks use domestic output weights. Supply table https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/naio_10_fcp_ii4?time=2024&c_orig=AT&unit=MIO_EUR",
+      "derived": true
+    },
+    "io_i_industry_labour": {
+      "label": "Employee compensation · Industry including energy",
+      "value": 27.963830406032443,
+      "unit": "percent",
+      "period": "2024",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/naio_10_fcp_ii4?time=2024&c_dest=AT&unit=MIO_EUR",
+      "source": "Eurostat FIGARO · naio_10_fcp_ii4",
+      "note": "2024 FIGARO. For €1 of demand, multiply the domestic Leontief inverse by domestic final demand. Weight resulting output by imported inputs, gross value added or compensation per unit of output. Include direct imports. Industry shocks use domestic output weights. Supply table https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/naio_10_fcp_ii4?time=2024&c_orig=AT&unit=MIO_EUR",
+      "derived": true
+    },
+    "io_i_construction_imports": {
+      "label": "Import content · Construction",
+      "value": 25.417161239935343,
+      "unit": "percent",
+      "period": "2024",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/naio_10_fcp_ii4?time=2024&c_dest=AT&unit=MIO_EUR",
+      "source": "Eurostat FIGARO · naio_10_fcp_ii4",
+      "note": "2024 FIGARO. For €1 of demand, multiply the domestic Leontief inverse by domestic final demand. Weight resulting output by imported inputs, gross value added or compensation per unit of output. Include direct imports. Industry shocks use domestic output weights. Supply table https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/naio_10_fcp_ii4?time=2024&c_orig=AT&unit=MIO_EUR",
+      "derived": true
+    },
+    "io_i_construction_value": {
+      "label": "Domestic value added · Construction",
+      "value": 73.64513207475956,
+      "unit": "percent",
+      "period": "2024",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/naio_10_fcp_ii4?time=2024&c_dest=AT&unit=MIO_EUR",
+      "source": "Eurostat FIGARO · naio_10_fcp_ii4",
+      "note": "2024 FIGARO. For €1 of demand, multiply the domestic Leontief inverse by domestic final demand. Weight resulting output by imported inputs, gross value added or compensation per unit of output. Include direct imports. Industry shocks use domestic output weights. Supply table https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/naio_10_fcp_ii4?time=2024&c_orig=AT&unit=MIO_EUR",
+      "derived": true
+    },
+    "io_i_construction_labour": {
+      "label": "Employee compensation · Construction",
+      "value": 46.37231885877311,
+      "unit": "percent",
+      "period": "2024",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/naio_10_fcp_ii4?time=2024&c_dest=AT&unit=MIO_EUR",
+      "source": "Eurostat FIGARO · naio_10_fcp_ii4",
+      "note": "2024 FIGARO. For €1 of demand, multiply the domestic Leontief inverse by domestic final demand. Weight resulting output by imported inputs, gross value added or compensation per unit of output. Include direct imports. Industry shocks use domestic output weights. Supply table https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/naio_10_fcp_ii4?time=2024&c_orig=AT&unit=MIO_EUR",
+      "derived": true
+    },
+    "io_i_trade_imports": {
+      "label": "Import content · Trade, transport and hospitality",
+      "value": 18.85266955584644,
+      "unit": "percent",
+      "period": "2024",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/naio_10_fcp_ii4?time=2024&c_dest=AT&unit=MIO_EUR",
+      "source": "Eurostat FIGARO · naio_10_fcp_ii4",
+      "note": "2024 FIGARO. For €1 of demand, multiply the domestic Leontief inverse by domestic final demand. Weight resulting output by imported inputs, gross value added or compensation per unit of output. Include direct imports. Industry shocks use domestic output weights. Supply table https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/naio_10_fcp_ii4?time=2024&c_orig=AT&unit=MIO_EUR",
+      "derived": true
+    },
+    "io_i_trade_value": {
+      "label": "Domestic value added · Trade, transport and hospitality",
+      "value": 79.69436177816019,
+      "unit": "percent",
+      "period": "2024",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/naio_10_fcp_ii4?time=2024&c_dest=AT&unit=MIO_EUR",
+      "source": "Eurostat FIGARO · naio_10_fcp_ii4",
+      "note": "2024 FIGARO. For €1 of demand, multiply the domestic Leontief inverse by domestic final demand. Weight resulting output by imported inputs, gross value added or compensation per unit of output. Include direct imports. Industry shocks use domestic output weights. Supply table https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/naio_10_fcp_ii4?time=2024&c_orig=AT&unit=MIO_EUR",
+      "derived": true
+    },
+    "io_i_trade_labour": {
+      "label": "Employee compensation · Trade, transport and hospitality",
+      "value": 45.54125544281659,
+      "unit": "percent",
+      "period": "2024",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/naio_10_fcp_ii4?time=2024&c_dest=AT&unit=MIO_EUR",
+      "source": "Eurostat FIGARO · naio_10_fcp_ii4",
+      "note": "2024 FIGARO. For €1 of demand, multiply the domestic Leontief inverse by domestic final demand. Weight resulting output by imported inputs, gross value added or compensation per unit of output. Include direct imports. Industry shocks use domestic output weights. Supply table https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/naio_10_fcp_ii4?time=2024&c_orig=AT&unit=MIO_EUR",
+      "derived": true
+    },
+    "io_i_tech_imports": {
+      "label": "Import content · Information and communication",
+      "value": 25.5093539425769,
+      "unit": "percent",
+      "period": "2024",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/naio_10_fcp_ii4?time=2024&c_dest=AT&unit=MIO_EUR",
+      "source": "Eurostat FIGARO · naio_10_fcp_ii4",
+      "note": "2024 FIGARO. For €1 of demand, multiply the domestic Leontief inverse by domestic final demand. Weight resulting output by imported inputs, gross value added or compensation per unit of output. Include direct imports. Industry shocks use domestic output weights. Supply table https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/naio_10_fcp_ii4?time=2024&c_orig=AT&unit=MIO_EUR",
+      "derived": true
+    },
+    "io_i_tech_value": {
+      "label": "Domestic value added · Information and communication",
+      "value": 73.78473394241792,
+      "unit": "percent",
+      "period": "2024",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/naio_10_fcp_ii4?time=2024&c_dest=AT&unit=MIO_EUR",
+      "source": "Eurostat FIGARO · naio_10_fcp_ii4",
+      "note": "2024 FIGARO. For €1 of demand, multiply the domestic Leontief inverse by domestic final demand. Weight resulting output by imported inputs, gross value added or compensation per unit of output. Include direct imports. Industry shocks use domestic output weights. Supply table https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/naio_10_fcp_ii4?time=2024&c_orig=AT&unit=MIO_EUR",
+      "derived": true
+    },
+    "io_i_tech_labour": {
+      "label": "Employee compensation · Information and communication",
+      "value": 45.465290640082685,
+      "unit": "percent",
+      "period": "2024",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/naio_10_fcp_ii4?time=2024&c_dest=AT&unit=MIO_EUR",
+      "source": "Eurostat FIGARO · naio_10_fcp_ii4",
+      "note": "2024 FIGARO. For €1 of demand, multiply the domestic Leontief inverse by domestic final demand. Weight resulting output by imported inputs, gross value added or compensation per unit of output. Include direct imports. Industry shocks use domestic output weights. Supply table https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/naio_10_fcp_ii4?time=2024&c_orig=AT&unit=MIO_EUR",
+      "derived": true
+    },
+    "io_i_finance_imports": {
+      "label": "Import content · Finance and insurance",
+      "value": 10.873227848693169,
+      "unit": "percent",
+      "period": "2024",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/naio_10_fcp_ii4?time=2024&c_dest=AT&unit=MIO_EUR",
+      "source": "Eurostat FIGARO · naio_10_fcp_ii4",
+      "note": "2024 FIGARO. For €1 of demand, multiply the domestic Leontief inverse by domestic final demand. Weight resulting output by imported inputs, gross value added or compensation per unit of output. Include direct imports. Industry shocks use domestic output weights. Supply table https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/naio_10_fcp_ii4?time=2024&c_orig=AT&unit=MIO_EUR",
+      "derived": true
+    },
+    "io_i_finance_value": {
+      "label": "Domestic value added · Finance and insurance",
+      "value": 85.40712735117698,
+      "unit": "percent",
+      "period": "2024",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/naio_10_fcp_ii4?time=2024&c_dest=AT&unit=MIO_EUR",
+      "source": "Eurostat FIGARO · naio_10_fcp_ii4",
+      "note": "2024 FIGARO. For €1 of demand, multiply the domestic Leontief inverse by domestic final demand. Weight resulting output by imported inputs, gross value added or compensation per unit of output. Include direct imports. Industry shocks use domestic output weights. Supply table https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/naio_10_fcp_ii4?time=2024&c_orig=AT&unit=MIO_EUR",
+      "derived": true
+    },
+    "io_i_finance_labour": {
+      "label": "Employee compensation · Finance and insurance",
+      "value": 42.980305406765915,
+      "unit": "percent",
+      "period": "2024",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/naio_10_fcp_ii4?time=2024&c_dest=AT&unit=MIO_EUR",
+      "source": "Eurostat FIGARO · naio_10_fcp_ii4",
+      "note": "2024 FIGARO. For €1 of demand, multiply the domestic Leontief inverse by domestic final demand. Weight resulting output by imported inputs, gross value added or compensation per unit of output. Include direct imports. Industry shocks use domestic output weights. Supply table https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/naio_10_fcp_ii4?time=2024&c_orig=AT&unit=MIO_EUR",
+      "derived": true
+    },
+    "io_i_realestate_imports": {
+      "label": "Import content · Real estate",
+      "value": 6.7015355412118645,
+      "unit": "percent",
+      "period": "2024",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/naio_10_fcp_ii4?time=2024&c_dest=AT&unit=MIO_EUR",
+      "source": "Eurostat FIGARO · naio_10_fcp_ii4",
+      "note": "2024 FIGARO. For €1 of demand, multiply the domestic Leontief inverse by domestic final demand. Weight resulting output by imported inputs, gross value added or compensation per unit of output. Include direct imports. Industry shocks use domestic output weights. Supply table https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/naio_10_fcp_ii4?time=2024&c_orig=AT&unit=MIO_EUR",
+      "derived": true
+    },
+    "io_i_realestate_value": {
+      "label": "Domestic value added · Real estate",
+      "value": 91.66591036712029,
+      "unit": "percent",
+      "period": "2024",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/naio_10_fcp_ii4?time=2024&c_dest=AT&unit=MIO_EUR",
+      "source": "Eurostat FIGARO · naio_10_fcp_ii4",
+      "note": "2024 FIGARO. For €1 of demand, multiply the domestic Leontief inverse by domestic final demand. Weight resulting output by imported inputs, gross value added or compensation per unit of output. Include direct imports. Industry shocks use domestic output weights. Supply table https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/naio_10_fcp_ii4?time=2024&c_orig=AT&unit=MIO_EUR",
+      "derived": true
+    },
+    "io_i_realestate_labour": {
+      "label": "Employee compensation · Real estate",
+      "value": 16.823641817156563,
+      "unit": "percent",
+      "period": "2024",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/naio_10_fcp_ii4?time=2024&c_dest=AT&unit=MIO_EUR",
+      "source": "Eurostat FIGARO · naio_10_fcp_ii4",
+      "note": "2024 FIGARO. For €1 of demand, multiply the domestic Leontief inverse by domestic final demand. Weight resulting output by imported inputs, gross value added or compensation per unit of output. Include direct imports. Industry shocks use domestic output weights. Supply table https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/naio_10_fcp_ii4?time=2024&c_orig=AT&unit=MIO_EUR",
+      "derived": true
+    },
+    "io_i_business_imports": {
+      "label": "Import content · Professional and admin services",
+      "value": 17.773498898468,
+      "unit": "percent",
+      "period": "2024",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/naio_10_fcp_ii4?time=2024&c_dest=AT&unit=MIO_EUR",
+      "source": "Eurostat FIGARO · naio_10_fcp_ii4",
+      "note": "2024 FIGARO. For €1 of demand, multiply the domestic Leontief inverse by domestic final demand. Weight resulting output by imported inputs, gross value added or compensation per unit of output. Include direct imports. Industry shocks use domestic output weights. Supply table https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/naio_10_fcp_ii4?time=2024&c_orig=AT&unit=MIO_EUR",
+      "derived": true
+    },
+    "io_i_business_value": {
+      "label": "Domestic value added · Professional and admin services",
+      "value": 81.28596884046144,
+      "unit": "percent",
+      "period": "2024",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/naio_10_fcp_ii4?time=2024&c_dest=AT&unit=MIO_EUR",
+      "source": "Eurostat FIGARO · naio_10_fcp_ii4",
+      "note": "2024 FIGARO. For €1 of demand, multiply the domestic Leontief inverse by domestic final demand. Weight resulting output by imported inputs, gross value added or compensation per unit of output. Include direct imports. Industry shocks use domestic output weights. Supply table https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/naio_10_fcp_ii4?time=2024&c_orig=AT&unit=MIO_EUR",
+      "derived": true
+    },
+    "io_i_business_labour": {
+      "label": "Employee compensation · Professional and admin services",
+      "value": 47.90000269326086,
+      "unit": "percent",
+      "period": "2024",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/naio_10_fcp_ii4?time=2024&c_dest=AT&unit=MIO_EUR",
+      "source": "Eurostat FIGARO · naio_10_fcp_ii4",
+      "note": "2024 FIGARO. For €1 of demand, multiply the domestic Leontief inverse by domestic final demand. Weight resulting output by imported inputs, gross value added or compensation per unit of output. Include direct imports. Industry shocks use domestic output weights. Supply table https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/naio_10_fcp_ii4?time=2024&c_orig=AT&unit=MIO_EUR",
+      "derived": true
+    },
+    "io_i_public_imports": {
+      "label": "Import content · Public services, health and education",
+      "value": 9.356796698039098,
+      "unit": "percent",
+      "period": "2024",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/naio_10_fcp_ii4?time=2024&c_dest=AT&unit=MIO_EUR",
+      "source": "Eurostat FIGARO · naio_10_fcp_ii4",
+      "note": "2024 FIGARO. For €1 of demand, multiply the domestic Leontief inverse by domestic final demand. Weight resulting output by imported inputs, gross value added or compensation per unit of output. Include direct imports. Industry shocks use domestic output weights. Supply table https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/naio_10_fcp_ii4?time=2024&c_orig=AT&unit=MIO_EUR",
+      "derived": true
+    },
+    "io_i_public_value": {
+      "label": "Domestic value added · Public services, health and education",
+      "value": 86.93568200432534,
+      "unit": "percent",
+      "period": "2024",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/naio_10_fcp_ii4?time=2024&c_dest=AT&unit=MIO_EUR",
+      "source": "Eurostat FIGARO · naio_10_fcp_ii4",
+      "note": "2024 FIGARO. For €1 of demand, multiply the domestic Leontief inverse by domestic final demand. Weight resulting output by imported inputs, gross value added or compensation per unit of output. Include direct imports. Industry shocks use domestic output weights. Supply table https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/naio_10_fcp_ii4?time=2024&c_orig=AT&unit=MIO_EUR",
+      "derived": true
+    },
+    "io_i_public_labour": {
+      "label": "Employee compensation · Public services, health and education",
+      "value": 61.35115725857949,
+      "unit": "percent",
+      "period": "2024",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/naio_10_fcp_ii4?time=2024&c_dest=AT&unit=MIO_EUR",
+      "source": "Eurostat FIGARO · naio_10_fcp_ii4",
+      "note": "2024 FIGARO. For €1 of demand, multiply the domestic Leontief inverse by domestic final demand. Weight resulting output by imported inputs, gross value added or compensation per unit of output. Include direct imports. Industry shocks use domestic output weights. Supply table https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/naio_10_fcp_ii4?time=2024&c_orig=AT&unit=MIO_EUR",
+      "derived": true
+    },
+    "io_i_other_imports": {
+      "label": "Import content · Arts and other services",
+      "value": 12.997689590248424,
+      "unit": "percent",
+      "period": "2024",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/naio_10_fcp_ii4?time=2024&c_dest=AT&unit=MIO_EUR",
+      "source": "Eurostat FIGARO · naio_10_fcp_ii4",
+      "note": "2024 FIGARO. For €1 of demand, multiply the domestic Leontief inverse by domestic final demand. Weight resulting output by imported inputs, gross value added or compensation per unit of output. Include direct imports. Industry shocks use domestic output weights. Supply table https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/naio_10_fcp_ii4?time=2024&c_orig=AT&unit=MIO_EUR",
+      "derived": true
+    },
+    "io_i_other_value": {
+      "label": "Domestic value added · Arts and other services",
+      "value": 84.05564740095537,
+      "unit": "percent",
+      "period": "2024",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/naio_10_fcp_ii4?time=2024&c_dest=AT&unit=MIO_EUR",
+      "source": "Eurostat FIGARO · naio_10_fcp_ii4",
+      "note": "2024 FIGARO. For €1 of demand, multiply the domestic Leontief inverse by domestic final demand. Weight resulting output by imported inputs, gross value added or compensation per unit of output. Include direct imports. Industry shocks use domestic output weights. Supply table https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/naio_10_fcp_ii4?time=2024&c_orig=AT&unit=MIO_EUR",
+      "derived": true
+    },
+    "io_i_other_labour": {
+      "label": "Employee compensation · Arts and other services",
+      "value": 49.44652592451024,
+      "unit": "percent",
+      "period": "2024",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/naio_10_fcp_ii4?time=2024&c_dest=AT&unit=MIO_EUR",
+      "source": "Eurostat FIGARO · naio_10_fcp_ii4",
+      "note": "2024 FIGARO. For €1 of demand, multiply the domestic Leontief inverse by domestic final demand. Weight resulting output by imported inputs, gross value added or compensation per unit of output. Include direct imports. Industry shocks use domestic output weights. Supply table https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/naio_10_fcp_ii4?time=2024&c_orig=AT&unit=MIO_EUR",
+      "derived": true
+    },
+    "io_i_manufacturing_imports": {
+      "label": "Import content · Manufacturing",
+      "value": 48.32436833483026,
+      "unit": "percent",
+      "period": "2024",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/naio_10_fcp_ii4?time=2024&c_dest=AT&unit=MIO_EUR",
+      "source": "Eurostat FIGARO · naio_10_fcp_ii4",
+      "note": "2024 FIGARO. For €1 of demand, multiply the domestic Leontief inverse by domestic final demand. Weight resulting output by imported inputs, gross value added or compensation per unit of output. Include direct imports. Industry shocks use domestic output weights. Supply table https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/naio_10_fcp_ii4?time=2024&c_orig=AT&unit=MIO_EUR",
+      "derived": true
+    },
+    "io_i_manufacturing_value": {
+      "label": "Domestic value added · Manufacturing",
+      "value": 51.118128346526234,
+      "unit": "percent",
+      "period": "2024",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/naio_10_fcp_ii4?time=2024&c_dest=AT&unit=MIO_EUR",
+      "source": "Eurostat FIGARO · naio_10_fcp_ii4",
+      "note": "2024 FIGARO. For €1 of demand, multiply the domestic Leontief inverse by domestic final demand. Weight resulting output by imported inputs, gross value added or compensation per unit of output. Include direct imports. Industry shocks use domestic output weights. Supply table https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/naio_10_fcp_ii4?time=2024&c_orig=AT&unit=MIO_EUR",
+      "derived": true
+    },
+    "io_i_manufacturing_labour": {
+      "label": "Employee compensation · Manufacturing",
+      "value": 30.161297292820933,
+      "unit": "percent",
+      "period": "2024",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/naio_10_fcp_ii4?time=2024&c_dest=AT&unit=MIO_EUR",
+      "source": "Eurostat FIGARO · naio_10_fcp_ii4",
+      "note": "2024 FIGARO. For €1 of demand, multiply the domestic Leontief inverse by domestic final demand. Weight resulting output by imported inputs, gross value added or compensation per unit of output. Include direct imports. Industry shocks use domestic output weights. Supply table https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/naio_10_fcp_ii4?time=2024&c_orig=AT&unit=MIO_EUR",
+      "derived": true
+    },
+    "personal_tax": {
+      "label": "Individual income taxes including holding gains",
+      "value": 51.5167,
+      "unit": "LCU_bn",
+      "period": "2025",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10a_taxag?time=2025&unit=MIO_EUR&sector=S13",
+      "source": "Eurostat · gov_10a_taxag",
+      "note": "AT D51A_C1, million euros divided by 1,000.",
+      "derived": true,
+      "measure": "flow"
+    },
+    "profit_tax": {
+      "label": "Corporate income taxes including holding gains",
+      "value": 14.824200000000001,
+      "unit": "LCU_bn",
+      "period": "2025",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10a_taxag?time=2025&unit=MIO_EUR&sector=S13",
+      "source": "Eurostat · gov_10a_taxag",
+      "note": "AT D51B_C2, million euros divided by 1,000.",
+      "derived": true,
+      "measure": "flow"
+    },
+    "non_compensation": {
+      "label": "Value added less employee compensation",
+      "value": 200.85829999999999,
+      "unit": "LCU_bn",
+      "source": "Eurostat · nama_10_gdp",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_gdp?geo=AT&time=2025&unit=CP_MEUR",
+      "basis": "AT, 2025, B1G",
+      "period": "2025",
+      "tier": "estimate",
+      "measure": "flow",
+      "derived": true,
+      "note": "Total gross value added less employee compensation. Includes mixed income and production taxes. Used only as a proxy in the simulation."
+    },
+    "ai_construction": {
+      "label": "Enterprises using AI · Construction",
+      "value": 14.89,
+      "unit": "percent",
+      "period": "2025",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_eb_ain2?time=2025&indic_is=E_AI_TANY&size_emp=GE10&unit=PC_ENT",
+      "source": "Eurostat · isoc_eb_ain2",
+      "note": "AT · NACE F, enterprises with ten or more persons employed. This is an enterprise share, not an employment or value added share."
+    },
+    "ai_tech": {
+      "label": "Enterprises using AI · Information and communication",
+      "value": 79.93,
+      "unit": "percent",
+      "period": "2025",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_eb_ain2?time=2025&indic_is=E_AI_TANY&size_emp=GE10&unit=PC_ENT",
+      "source": "Eurostat · isoc_eb_ain2",
+      "note": "AT · NACE J, enterprises with ten or more persons employed. This is an enterprise share, not an employment or value added share."
     }
   },
   "caveats": [
