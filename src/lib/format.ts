@@ -70,7 +70,13 @@ export function formatFigure(fig: Figure, ds: Dataset, mode: FormatMode = 'defau
     case 'percent':
     case 'percent_gdp':
       if (Math.abs(value) < 1) return `${precise(value)}%`;
-      return `${value.toLocaleString('en-US', { maximumFractionDigits: 2 })}%`;
+      {
+        // one decimal like the rest of the site (26.4%); whole numbers stay whole (33%) and quarter points keep
+        // two decimals, as policy rates are set that way (4.25%)
+        const quarter = Math.abs(value * 4 - Math.round(value * 4)) < 1e-9 && Math.round(value * 100) % 10 !== 0;
+        const digits = Number.isInteger(value) ? 0 : quarter ? 2 : 1;
+        return `${value.toLocaleString('en-US', { minimumFractionDigits: digits, maximumFractionDigits: digits }).replace(/^-/, '−')}%`;
+      }
     case 'persons_thousands':
       return value >= 1000 ? `${group(value / 1000, 2)} million` : `${group(value)}k`;
     case 'persons_millions':
