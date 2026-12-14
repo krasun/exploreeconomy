@@ -4,69 +4,263 @@
     "unit": "USD",
     "definition": "GDP (current US$)",
     "vintage": "2026-11-11",
-    "url": "https://api.worldbank.org/v2/country/all/indicator/NY.GDP.MKTP.CD?date=2020:2025&format=json&per_page=2000"
+    "url": "https://api.worldbank.org/v2/country/all/indicator/NY.GDP.MKTP.CD?date=2020:2025&format=json&per_page=2000",
+    "group": "output"
   },
   "SP.POP.TOTL": {
     "title": "Population",
     "unit": "people",
     "definition": "Population, total",
     "vintage": "2026-11-11",
-    "url": "https://api.worldbank.org/v2/country/all/indicator/SP.POP.TOTL?date=2020:2025&format=json&per_page=2000"
+    "url": "https://api.worldbank.org/v2/country/all/indicator/SP.POP.TOTL?date=2020:2025&format=json&per_page=2000",
+    "group": "output"
   },
   "NY.GDP.PCAP.CD": {
     "title": "GDP per person",
     "unit": "USD/person",
     "definition": "GDP per capita (current US$)",
     "vintage": "2026-11-11",
-    "url": "https://api.worldbank.org/v2/country/all/indicator/NY.GDP.PCAP.CD?date=2020:2025&format=json&per_page=2000"
+    "url": "https://api.worldbank.org/v2/country/all/indicator/NY.GDP.PCAP.CD?date=2020:2025&format=json&per_page=2000",
+    "group": "output"
   },
   "NY.GDP.MKTP.KD.ZG": {
     "title": "Real GDP growth",
     "unit": "% change",
     "definition": "GDP growth (annual %)",
     "vintage": "2026-11-11",
-    "url": "https://api.worldbank.org/v2/country/all/indicator/NY.GDP.MKTP.KD.ZG?date=2020:2025&format=json&per_page=2000"
+    "url": "https://api.worldbank.org/v2/country/all/indicator/NY.GDP.MKTP.KD.ZG?date=2020:2025&format=json&per_page=2000",
+    "group": "output"
   },
   "SL.UEM.TOTL.ZS": {
     "title": "Unemployment",
     "unit": "% of labour force",
     "definition": "Unemployment, total (% of total labor force) (modeled ILO estimate)",
     "vintage": "2026-11-11",
-    "url": "https://api.worldbank.org/v2/country/all/indicator/SL.UEM.TOTL.ZS?date=2020:2025&format=json&per_page=2000"
+    "url": "https://api.worldbank.org/v2/country/all/indicator/SL.UEM.TOTL.ZS?date=2020:2025&format=json&per_page=2000",
+    "group": "living"
   },
   "NE.EXP.GNFS.ZS": {
     "title": "Exports",
     "unit": "% of GDP",
     "definition": "Exports of goods and services (% of GDP)",
     "vintage": "2026-11-11",
-    "url": "https://api.worldbank.org/v2/country/all/indicator/NE.EXP.GNFS.ZS?date=2020:2025&format=json&per_page=2000"
+    "url": "https://api.worldbank.org/v2/country/all/indicator/NE.EXP.GNFS.ZS?date=2020:2025&format=json&per_page=2000",
+    "group": "trade"
   },
   "NE.IMP.GNFS.ZS": {
     "title": "Imports",
     "unit": "% of GDP",
     "definition": "Imports of goods and services (% of GDP)",
     "vintage": "2026-11-11",
-    "url": "https://api.worldbank.org/v2/country/all/indicator/NE.IMP.GNFS.ZS?date=2020:2025&format=json&per_page=2000"
+    "url": "https://api.worldbank.org/v2/country/all/indicator/NE.IMP.GNFS.ZS?date=2020:2025&format=json&per_page=2000",
+    "group": "trade"
   },
   "NE.CON.PRVT.ZS": {
     "title": "Household and nonprofit consumption",
     "unit": "% of GDP",
     "definition": "Households and NPISHs final consumption expenditure (% of GDP)",
     "vintage": "2026-11-11",
-    "url": "https://api.worldbank.org/v2/country/all/indicator/NE.CON.PRVT.ZS?date=2020:2025&format=json&per_page=2000"
+    "url": "https://api.worldbank.org/v2/country/all/indicator/NE.CON.PRVT.ZS?date=2020:2025&format=json&per_page=2000",
+    "group": "living"
   },
   "NE.CON.GOVT.ZS": {
     "title": "Government consumption",
     "unit": "% of GDP",
     "definition": "General government final consumption expenditure (% of GDP)",
     "vintage": "2026-11-11",
-    "url": "https://api.worldbank.org/v2/country/all/indicator/NE.CON.GOVT.ZS?date=2020:2025&format=json&per_page=2000"
+    "url": "https://api.worldbank.org/v2/country/all/indicator/NE.CON.GOVT.ZS?date=2020:2025&format=json&per_page=2000",
+    "group": "output"
   },
   "NE.GDI.FTOT.ZS": {
     "title": "Gross fixed capital formation",
     "unit": "% of GDP",
     "definition": "Gross fixed capital formation (% of GDP)",
     "vintage": "2026-11-11",
-    "url": "https://api.worldbank.org/v2/country/all/indicator/NE.GDI.FTOT.ZS?date=2020:2025&format=json&per_page=2000"
+    "url": "https://api.worldbank.org/v2/country/all/indicator/NE.GDI.FTOT.ZS?date=2020:2025&format=json&per_page=2000",
+    "group": "output"
+  },
+  "NY.GNP.MKTP.CD": {
+    "title": "Gross national income",
+    "unit": "USD",
+    "group": "income",
+    "definition": "GNI (current US$)",
+    "vintage": "2026-11-11",
+    "url": "https://data.worldbank.org/indicator/NY.GNP.MKTP.CD"
+  },
+  "NY.GSR.NFCY.CD": {
+    "title": "Net primary income from abroad",
+    "unit": "USD",
+    "group": "income",
+    "definition": "Net primary income (Net income from abroad) (current US$)",
+    "vintage": "2026-11-11",
+    "url": "https://data.worldbank.org/indicator/NY.GSR.NFCY.CD"
+  },
+  "NY.GDP.PCAP.PP.CD": {
+    "title": "GDP per person at purchasing power parity",
+    "unit": "Intl $",
+    "group": "output",
+    "definition": "GDP per capita, PPP (current international $)",
+    "vintage": "2026-11-11",
+    "url": "https://data.worldbank.org/indicator/NY.GDP.PCAP.PP.CD"
+  },
+  "NY.GNP.PCAP.PP.CD": {
+    "title": "GNI per person at purchasing power parity",
+    "unit": "Intl $",
+    "group": "income",
+    "definition": "GNI per capita, PPP (current international $)",
+    "vintage": "2026-11-11",
+    "url": "https://data.worldbank.org/indicator/NY.GNP.PCAP.PP.CD"
+  },
+  "NY.ADJ.NNTY.PC.CD": {
+    "title": "Adjusted net income per person",
+    "unit": "USD/person",
+    "group": "income",
+    "definition": "Adjusted net national income per capita (current US$)",
+    "vintage": "2026-11-11",
+    "url": "https://data.worldbank.org/indicator/NY.ADJ.NNTY.PC.CD"
+  },
+  "SL.GDP.PCAP.EM.KD": {
+    "title": "Output per worker",
+    "unit": "2021 PPP $",
+    "group": "output",
+    "definition": "GDP per person employed (constant 2021 PPP $)",
+    "vintage": "2026-11-11",
+    "url": "https://data.worldbank.org/indicator/SL.GDP.PCAP.EM.KD"
+  },
+  "BX.GSR.NFSV.CD": {
+    "title": "Service exports",
+    "unit": "USD",
+    "group": "trade",
+    "definition": "Service exports (BoP, current US$)",
+    "vintage": "2026-11-11",
+    "url": "https://data.worldbank.org/indicator/BX.GSR.NFSV.CD"
+  },
+  "BM.GSR.NFSV.CD": {
+    "title": "Service imports",
+    "unit": "USD",
+    "group": "trade",
+    "definition": "Service imports (BoP, current US$)",
+    "vintage": "2026-11-11",
+    "url": "https://data.worldbank.org/indicator/BM.GSR.NFSV.CD"
+  },
+  "TX.VAL.FUEL.ZS.UN": {
+    "title": "Fuels",
+    "unit": "% of goods exports",
+    "group": "trade",
+    "definition": "Fuel exports (% of merchandise exports)",
+    "vintage": "2026-11-11",
+    "url": "https://data.worldbank.org/indicator/TX.VAL.FUEL.ZS.UN"
+  },
+  "TX.VAL.FOOD.ZS.UN": {
+    "title": "Food",
+    "unit": "% of goods exports",
+    "group": "trade",
+    "definition": "Food exports (% of merchandise exports)",
+    "vintage": "2026-11-11",
+    "url": "https://data.worldbank.org/indicator/TX.VAL.FOOD.ZS.UN"
+  },
+  "TX.VAL.MANF.ZS.UN": {
+    "title": "Manufactures",
+    "unit": "% of goods exports",
+    "group": "trade",
+    "definition": "Manufactures exports (% of merchandise exports)",
+    "vintage": "2026-11-11",
+    "url": "https://data.worldbank.org/indicator/TX.VAL.MANF.ZS.UN"
+  },
+  "TX.VAL.MMTL.ZS.UN": {
+    "title": "Ores and metals",
+    "unit": "% of goods exports",
+    "group": "trade",
+    "definition": "Ores and metals exports (% of merchandise exports)",
+    "vintage": "2026-11-11",
+    "url": "https://data.worldbank.org/indicator/TX.VAL.MMTL.ZS.UN"
+  },
+  "TX.VAL.AGRI.ZS.UN": {
+    "title": "Agricultural raw materials",
+    "unit": "% of goods exports",
+    "group": "trade",
+    "definition": "Agricultural raw materials exports (% of merchandise exports)",
+    "vintage": "2026-11-11",
+    "url": "https://data.worldbank.org/indicator/TX.VAL.AGRI.ZS.UN"
+  },
+  "BM.TRF.PWKR.CD.DT": {
+    "title": "Personal remittances paid",
+    "unit": "USD",
+    "group": "income",
+    "definition": "Personal remittances, paid (current US$)",
+    "vintage": "2026-11-11",
+    "url": "https://data.worldbank.org/indicator/BM.TRF.PWKR.CD.DT"
+  },
+  "BX.TRF.PWKR.CD.DT": {
+    "title": "Personal remittances received",
+    "unit": "USD",
+    "group": "income",
+    "definition": "Personal remittances, received (current US$)",
+    "vintage": "2026-11-11",
+    "url": "https://data.worldbank.org/indicator/BX.TRF.PWKR.CD.DT"
+  },
+  "gni": {
+    "title": "GNI per person",
+    "unit": "USD/person",
+    "group": "income",
+    "definition": "Derived from current-dollar GNI divided by population",
+    "vintage": "2026-11-11",
+    "url": "https://data.worldbank.org/indicator/NY.GNP.MKTP.CD"
+  },
+  "median": {
+    "title": "Median disposable income",
+    "unit": "PPS",
+    "group": "living",
+    "definition": "Eurostat · Annual equivalised disposable income, survey year",
+    "vintage": "2026-12-08",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/ilc_di03?age=TOTAL&sex=T&statinfo=MED_EI&unit=PPS"
+  },
+  "net": {
+    "title": "Net national income",
+    "unit": "€ million",
+    "group": "income",
+    "definition": "Eurostat · All sectors, after consumption of fixed capital",
+    "vintage": "2026-11-16",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nasa_10_nf_tr?na_item=B5N&unit=CP_MEUR&sector=S1&direct=RECV"
+  },
+  "disposable": {
+    "title": "Household disposable income",
+    "unit": "€ million",
+    "group": "living",
+    "definition": "Eurostat · Net disposable income including nonprofits serving households",
+    "vintage": "2026-11-16",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nasa_10_nf_tr?na_item=B6N&unit=CP_MEUR&sector=S14_S15&direct=RECV"
+  },
+  "aic": {
+    "title": "Actual individual consumption per person",
+    "unit": "EU = 100",
+    "group": "living",
+    "definition": "Eurostat · Volume index at purchasing power parity, EU27 = 100",
+    "vintage": "2026-07-09",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/prc_ppp_ind_1?ppp_cat18=A01&indic_ppp=VI_PPS_EU27_2020_HAB"
+  },
+  "earn_ses_pub2s": {
+    "title": "Median hourly earnings",
+    "unit": "PPS/hour",
+    "group": "living",
+    "definition": "Eurostat · Employees excluding apprentices, firms with at least ten employees",
+    "vintage": "2026-02-09",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/earn_ses_pub2s?sex=T"
+  },
+  "labour": {
+    "title": "Labour income share",
+    "unit": "% of GDP",
+    "group": "income",
+    "definition": "ILOSTAT modelled estimate · Labour income share",
+    "vintage": "2026-12-14",
+    "url": "https://rplumber.ilo.org/data/indicator/?id=SDG_1041_NOC_RT_A&format=.csv"
+  },
+  "hours": {
+    "title": "Output per hour worked",
+    "unit": "2021 PPP $",
+    "group": "output",
+    "definition": "ILOSTAT modelled estimate · Output per hour worked",
+    "vintage": "2026-12-14",
+    "url": "https://rplumber.ilo.org/data/indicator/?id=GDP_2HRW_NOC_NB_A&format=.csv"
   }
 }

@@ -92,9 +92,9 @@ test('all public routes are unique, indexable and on disk', () => {
   }
 });
 
-test('each edition has ten series and downloadable map data', () => {
+test('each edition has comparable series and downloadable map data', () => {
   const indicators = Object.keys(JSON.parse(read('src/data/indicators.json')));
-  assert.equal(indicators.length,10);
+  for (const key of ['gni','hours','labour','median','net','aic','disposable','earn_ses_pub2s']) assert.ok(indicators.includes(key));
   for (const country of countries) {
     const history = JSON.parse(read('src/data/history/'+country+'.json'));
     assert.deepEqual(Object.keys(history.years), ['2020','2021','2022','2023','2024','2025']);

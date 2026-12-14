@@ -1,0 +1,30 @@
+---
+import {annual,display,seriesURL} from '../lib/annual';
+const {slug,year,title}=Astro.props;
+const {iso,years}=annual(slug);
+const row=years[year];
+const gdp=row['NY.GDP.PCAP.CD'], gni=row.gni;
+const special:Record<string,string[]> = {
+  ireland:['Multinational intellectual property and aircraft leasing affect Ireland’s accounts. The CSO also publishes modified GNI (GNI*), which removes specific globalisation effects.','https://www.cso.ie/en/releasesandpublications/ep/p-ana/annualnationalaccounts2025/gniandde-globalisedresults/'],
+  luxembourg:['Cross-border commuters contribute to output but do not enter the resident population used to divide GDP.','https://ec.europa.eu/eurostat/statistics-explained/index.php?title=SDG_10_-_Reduced_inequalities'],
+  singapore:['Compare the two per-person measures published by SingStat. Net cross-border income includes investment returns and employee compensation.','https://www.singstat.gov.sg/find-data/get-latest-data'],
+  norway:['Statistics Norway publishes mainland GDP separately to help distinguish mainland activity from offshore petroleum and ocean transport.','https://www.ssb.no/en/nasjonalregnskap-og-konjunkturer/nasjonalregnskap/statistikk/nasjonalregnskap'],
+  switzerland:['Cross-border commuters work in Switzerland while living abroad. Their work contributes to output, while their earnings can flow abroad.','https://www.swissstats.bfs.admin.ch/data/webviewer/appId/ch.admin.bfs.swissstat/article/issue25032062506-01/package'],
+  'united-arab-emirates':['Expatriate workers can send earnings to families abroad. Personal transfers are separate from the primary income adjustment between GDP and GNI.','https://centralbank.ae/media/p2rpafum/cbuae-fsr-report_2025_en.pdf#page=26'],
+};
+const note=special[slug];
+---
+<section class="paper" id="income">
+  <h2>What GDP misses in {title}</h2>
+  {note && <p>{note[0]} <a href={note[1]}>Source ↗</a></p>}
+  {slug==='ireland' && <a href="/ireland/data#gni_star_per_capita">See Ireland’s GNI* per person</a>}
+  {gdp!=null && gni!=null && gdp>0 ? <>
+    {['NY.GDP.PCAP.CD','gni'].map((key,i)=><div>
+      <a href={seriesURL(iso,key,year)}>{i?'GNI':'GDP'} per person · {display(row[key],'USD/person')}</a>
+      <div class="bar" style={{width:100*row[key]!/Math.max(gdp,gni)+'%',background:i?'#6a49ad':'#096ac1'}}></div>
+    </div>)}
+    <p>In {year}, GNI per person was {Math.abs((gni/gdp-1)*100).toFixed(1)}% {gni<gdp?'below':'above'} GDP per person. The gap reflects net income across borders, including wages and investment returns. It cannot isolate multinational profits.</p>
+  </> : <p>There is no matching GDP and GNI pair in these series for {year}. No gap is estimated.</p>}
+  <p>GNI includes businesses and government. For a typical household, look for median disposable income after taxes and transfers. A dash means the source has no matching observation.</p>
+</section>
+<style>h2{margin-top:0!important}.bar{height:10px;border-radius:3px;margin:5px 0 12px}</style>

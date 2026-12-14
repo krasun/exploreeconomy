@@ -13,13 +13,19 @@ const defaults = ['germany','france'].map(slug=>options.find(c=>c.slug===slug)!)
   <main class="home guide">
     <nav><a href="/">← Economies</a><a href="/methodology">Methodology</a></nav>
     <h1>Compare economies</h1>
-    <p>Choose two countries and a common year. Follow any value to the World Bank series behind it.</p>
+    <p>Choose two countries and a common year. Follow any value to the source series behind it.</p>
     <form class="links">
       {defaults.map((country,i)=><label>{i?'Second country':'First country'}
         <select name={i?'right':'left'}>{options.map(c=><option value={c.slug} selected={c===country}>{c.title}</option>)}</select>
       </label>)}
       <label>Year<select name="year">{years.map(y=><option>{y}</option>)}</select></label>
+      <label>Perspective<select name="focus">
+        <option value="all">All indicators</option><option value="output">Economic output</option>
+        <option value="income">National income</option><option value="living">Living standards</option><option value="trade">Trade</option>
+      </select></label>
     </form>
+    <p>GDP measures production. GNI includes net primary income from abroad. Neither shows the income of a typical household. Use median disposable income where available.</p>
+    <p class="links" id="guides"></p>
     <div class="paper" aria-live="polite">
       <table>
         <thead><tr><th>Indicator</th>{defaults.map(c=><th><a data-name href={`/${c.slug}/history/${years[0]}`}>{c.title}</a></th>)}</tr></thead>
@@ -30,7 +36,7 @@ const defaults = ['germany','france'].map(slug=>options.find(c=>c.slug===slug)!)
       </table>
     </div>
     <p><a id="trade" href="/trade/germany#france">Explore 2025 goods trade between these countries →</a></p>
-    <p>Bars compare magnitudes within each row. Negative changes are red. A dash indicates missing data. GDP and GDP per person use current US dollars, without a cost-of-living adjustment. Unemployment uses modelled ILO estimates.</p>
+    <p>Bars compare magnitudes within each row. Negative changes are red. A dash indicates missing data. GDP and GDP per person use current US dollars, without a cost-of-living adjustment. PPS is Eurostat’s purchasing power standard. Survey years can refer to earlier earnings. Taiwan uses IMF national figures including estimates. Elsewhere unemployment uses ILO estimates.</p>
     <p>These annual series share a reporting framework. National map editions can differ in timing, definitions and revisions. Open either country heading for series definitions and release dates.</p>
     <script type="application/json" id="annual" is:inline set:html={JSON.stringify(options).replaceAll('<','\\u003c')} />
   </main>
@@ -47,9 +53,9 @@ const defaults = ['germany','france'].map(slug=>options.find(c=>c.slug===slug)!)
   import { display, metrics, seriesURL, type Annual } from '../lib/annual';
   const countries: (Annual & {slug:string;title:string})[] = JSON.parse(document.querySelector('#annual')!.textContent!);
   const fields = [...document.querySelectorAll('form select')];
-  const [left,right,year] = fields as HTMLSelectElement[];
+  const [left,right,year,focus] = fields as HTMLSelectElement[];
   const url = new URL(location.href);
-  for (const input of [left,right,year]) {
+  for (const input of [left,right,year,focus]) {
     const val = url.searchParams.get(input.name);
     if (val && [...input.options].some(o => o.value===val)) input.value = val;
   }
@@ -60,6 +66,12 @@ const defaults = ['germany','france'].map(slug=>options.find(c=>c.slug===slug)!)
     }
     const pair = [left,right].map(input=>countries.find(c=>c.slug===input.value)!);
     const y = year.value;
+    document.querySelector('#guides')!.replaceChildren(...pair.map(c=>{
+      const a=document.createElement('a');
+      a.href='/'+c.slug+'/history/'+y+'#income';
+      a.textContent='What GDP misses in '+c.title;
+      return a;
+    }));
     document.querySelector<HTMLAnchorElement>('#trade')!.href = '/trade/'+left.value+'#'+right.value;
     document.querySelectorAll<HTMLAnchorElement>('[data-name]').forEach((a,i)=>{
       a.textContent=pair[i].title;
@@ -67,6 +79,7 @@ const defaults = ['germany','france'].map(slug=>options.find(c=>c.slug===slug)!)
     });
     document.querySelectorAll('tbody tr').forEach((tr,i)=>{
       const [code,m]=metrics[i];
+      tr.toggleAttribute("hidden",focus.value!=="all" && focus.value!==m.group);
       const values=pair.map(c=>c.years[y][code]);
       const max=Math.max(...values.map(v=>Math.abs(v??0)));
       tr.querySelectorAll('td').forEach((td,j)=>{
@@ -77,7 +90,7 @@ const defaults = ['germany','france'].map(slug=>options.find(c=>c.slug===slug)!)
         bar.style.backgroundColor=v!=null && v<0?'var(--tone-red)':'';
       });
     });
-    for (const input of [left,right,year]) url.searchParams.set(input.name,input.value);
+    for (const input of [left,right,year,focus]) url.searchParams.set(input.name,input.value);
     history.replaceState(null,'',url);
   }
   document.querySelector('form')!.onchange=e=>update(e.target);

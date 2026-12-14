@@ -1,4 +1,5 @@
 ---
+import Income from '../../../components/Income.astro';
 import Base from '../../../layouts/Base.astro';
 import { canvases } from '../../../lib/load';
 import { annual, metrics, display, seriesURL } from '../../../lib/annual';
@@ -16,12 +17,13 @@ const path = '/'+slug+'/history/';
 const previous = years[String(Number(year)-1)];
 ---
 <Base bodyClass="page" title={`${title} economy in ${year} · Annual indicators`} canonical={path+year}
-  image={'/og/'+slug+'.png'} description={`GDP, population, growth, employment and trade in ${title} for ${year}, with World Bank series and previous-year comparisons.`}>
+  image={'/og/'+slug+'.png'} description={`GDP, population, growth, employment and trade in ${title} for ${year}, with source series and previous-year comparisons.`}>
   <main class="home guide">
     <nav><a href="/">Economies</a><a href={'/'+slug}>Current map</a><a href={'/'+slug+'/read'}>Read</a><a href={'/'+slug+'/data'}>Map data</a></nav>
     <h1>{title} · {year}</h1>
     <p>Annual indicators from the World Bank. The current map uses separate national sources and may differ in period, definitions and revisions.</p>
     <nav aria-label="Choose year">{Object.keys(years).map(y=><a href={path+y} aria-current={y===year?'page':undefined}>{y}</a>)}</nav>
+    <Income {slug} {year} {title}/>
     <div class="paper">
       <table>
         <thead><tr><th>Indicator</th>{previous && <th>{Number(year)-1}</th>}<th>{year}</th></tr></thead>
@@ -32,10 +34,10 @@ const previous = years[String(Number(year)-1)];
         </tr>)}</tbody>
       </table>
     </div>
-    <p>GDP and GDP per person use current US dollars. Growth uses real output. Unemployment is a modelled ILO estimate. A dash means no observation was available.</p>
+    <p>GDP and GDP per person use current US dollars. Growth uses real output. {iso==='TWN'?'Taiwan uses IMF World Economic Outlook (October 2026), including estimates, for GDP, population, growth and unemployment.':'Unemployment is a modelled ILO estimate.'} A dash means no observation was available.</p>
     <p class="links"><a href={`/compare?left=${slug}&year=${year}`}>Compare {title} with another country →</a><a href="/methodology">Methodology</a></p>
     <details><summary>Series definitions and vintages</summary>
-      {metrics.map(([code,m])=><p><a href={m.url}>{m.definition}</a><small>{code} · {m.vintage}</small></p>)}
+      {metrics.map(([code,m])=><p><a href={seriesURL(iso,code,year)}>{m.definition}</a><small>{code} · {iso==='TWN'?'Check IMF coverage':m.vintage}</small></p>)}
     </details>
   </main>
 </Base>

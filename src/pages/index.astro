@@ -16,6 +16,7 @@ const rows = canvases.map(({ canvas, caption, dataset }) => ({
   topic: canvas.tour?.title,
   gdp: annual(canvas.slug)?.years['2024']['NY.GDP.MKTP.CD'],
   population: annual(canvas.slug)?.years['2024']['SP.POP.TOTL'],
+  gni: annual(canvas.slug)?.years['2024'].gni,
   perCapita: annual(canvas.slug)?.years['2024']['NY.GDP.PCAP.CD'],
 }));
 const homeImage = '/og/home.png';
@@ -31,14 +32,14 @@ const metaDescription = `Interactive maps of how money moves through ${rows.leng
     </header>
 
     <nav class="discover" aria-label="Explore by topic">
-      <a href="/compare"><strong>Compare economies →</strong><span>Ten indicators · 2020–2025</span></a>
+      <a href="/compare"><strong>Compare economies →</strong><span>Income, output and trade · 2020–2025</span></a>
       <a href="/trade/germany#france"><strong>Follow goods across borders →</strong><span>Two sides of a trade relationship</span></a>
       <a href="/norway?view=tour#lens:tour"><strong>Where does Norway’s oil money go? →</strong><span>A three-stop map tour</span></a>
     </nav>
     <div class="list">
     <div class="list-bar">
       <input type="search" placeholder="Find a country or topic" aria-label="Find a country or topic" />
-      <select aria-label="Sort countries"><option value="name">A–Z</option><option value="gdp">GDP · 2024</option><option value="perCapita">GDP per person · 2024</option><option value="population">Population · 2024</option></select>
+      <select aria-label="Sort countries"><option value="name">A–Z</option><option value="gdp">GDP · 2024</option><option value="perCapita">GDP per person · 2024</option><option value="gni">GNI per person · 2024</option><option value="population">Population · 2024</option></select>
       <span class="list-label" id="cur-label">Map amounts</span>
       <div class="cur-switch" role="group" aria-labelledby="cur-label">
         <button type="button" data-currency="local" aria-pressed="true">National</button>
@@ -48,7 +49,7 @@ const metaDescription = `Interactive maps of how money moves through ${rows.leng
     <p class="sort-note" role="status"></p>
     <ul class="countries" role="list">
       {rows.map((c) => (
-        <li data-name={c.title} data-topic={c.topic} data-gdp={c.gdp} data-population={c.population} data-per-capita={c.perCapita}>
+        <li data-name={c.title} data-topic={c.topic + (c.slug==='united-arab-emirates'?' UAE':'')} data-gni={c.gni} data-gdp={c.gdp} data-population={c.population} data-per-capita={c.perCapita}>
           <a class="country" href={c.href}>
             <span class="country-name">{c.title}</span>
             <span class="sort-value"></span>
@@ -94,7 +95,7 @@ const metaDescription = `Interactive maps of how money moves through ${rows.leng
       list.append(li);
     }
     document.querySelector('.sort-note')!.textContent = (count ? count+' of '+items.length+' economies' : 'No matches. Try another country or topic.') +
-      (key==='name' ? '' : ' · Ranked by 2024 World Bank data. Map amounts use each edition’s own period.');
+      (key==='name' ? '' : ' · Ranked by 2024 data (World Bank or IMF). GDP is production per economy, GNI includes net foreign income. Neither measures household pay.');
   }
   search.oninput=refresh;
   sort.onchange=refresh;
