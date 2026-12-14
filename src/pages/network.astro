@@ -1,0 +1,107 @@
+---
+import Base from '../layouts/Base.astro';
+import {canvases} from '../lib/load';
+import {trade} from '../lib/trade';
+import {geoNaturalEarth1,geoPath} from 'd3-geo';
+import {feature} from 'topojson-client';
+import atlas from 'world-atlas/countries-110m.json';
+import '../styles/home.css';
+import '../styles/guide.css';
+const projection=geoNaturalEarth1().scale(176).translate([490,270]);
+const path=geoPath(projection);
+const world=feature(atlas as any,atlas.objects.countries as any) as any;
+const ids:Record<number,number>={251:250,579:578,757:756,842:840,699:356};
+const names=Object.fromEntries(canvases.map(({canvas:c})=>[c.slug,c.title]));
+const byId=Object.fromEntries(Object.entries(trade).map(([s,c])=>[c.code==null?158:ids[c.code]??c.code,s]));
+const points:Record<string,number[]>={malta:projection([14.4,35.9])!,singapore:projection([103.8,1.35])!};
+for(const shape of world.features) if(byId[+shape.id]) points[byId[+shape.id]]=path.centroid(shape);
+const rows=Object.fromEntries(Object.entries(trade).map(([s,r])=>[s,r.flows]));
+---
+<Base title="World trade network · Explore merchandise dependencies" canonical="/network" description="Map export destinations, import suppliers and direct exposure to a change in trade across 65 economies in 2025." bodyClass="page" image="/og/home.png">
+<main class="home guide">
+  <nav><a href="/">Economies</a><a href="/compare">Compare</a><a href="/methodology">Sources</a></nav>
+  <h1>Where goods cross borders</h1>
+  <p>Select an economy on the map or in the list. The lines show its ten largest recorded relationships in this selection, by value in 2025.</p>
+  <div class="links">
+    <label>Economy <select id="economy">{Object.entries(names).map(([s,title])=><option value={s} selected={s==='china'}>{title}</option>)}</select></label>
+    <label>Direction <select id="flow"><option value="X">Exports to</option><option value="M">Imports from</option></select></label>
+  </div>
+  <svg viewBox="0 0 980 540" aria-label="Trade network. The economy menu and table offer the same choices.">
+    {world.features.map((shape:any)=>{
+      const slug=byId[+shape.id];
+      return <path data-id={slug} d={path(shape)}>{slug && <title>{names[slug]}</title>}</path>;
+    })}
+    <g id="routes" pointer-events="none"></g>
+    {Object.entries(points).map(([s,[x,y]])=><circle data-id={s} cx={x} cy={y} r="4"><title>{names[s]}</title></circle>)}
+  </svg>
+  <nav><a id="open">Open economy</a><a id="links">Check both reports</a><a id="mix">Services and commodities</a></nav>
+  <div aria-live="polite"><h2 id="heading"></h2><p id="coverage"></p></div>
+  <div class="paper">
+    <label>Model a uniform reduction of <output id="pct">10%</output>
+      <input type="range" min="0" max="100" step="5" value="10" />
+    </label>
+    <p id="result"></p>
+    <small>Illustration only. Each observed value is multiplied by the selected percentage. No price response, substitution, indirect effects or change in GDP is assumed.</small>
+    <table><thead><tr><th>Partner</th><th>Goods</th><th>Share</th><th>Reduction</th></tr></thead><tbody></tbody></table>
+  </div>
+  <p>Concentration is the sum of squared percentage shares (HHI). One partner would score 10,000. Shares use only the reported partners listed here. Missing reporters, limited Taiwan coverage and omitted countries can inflate the index. Direct trade alone cannot establish dependence on a specific supplier or component.</p>
+  <small>Geography from <a href="https://github.com/topojson/world-atlas">World Atlas / Natural Earth</a>. Lines connect map positions, not shipping routes.</small>
+  <script type="application/json" id="network" is:inline set:html={JSON.stringify({names,rows,points}).replaceAll('<','\\u003c')}/>
+</main>
+</Base>
+<style>
+svg{width:100%;background:#eff6fc;border-radius:14px;margin:20px 0}
+path{fill:#dce5ea;stroke:white;stroke-width:.6}
+path[data-id]{fill:#9fc7d6;cursor:pointer}
+circle{fill:#155c80;cursor:pointer;stroke:white}
+[data-id]:hover,[data-id].active{fill:#d65c22}
+input{display:block;width:100%;accent-color:#006397}
+select{max-width:100%}
+.guide th:first-child{width:32%}
+</style>
+<script>
+import {exposure} from '../lib/network';
+import {money} from '../lib/format';
+const get=(id:string)=>document.getElementById(id)!;
+const {names,rows,points}=JSON.parse(get('network').textContent!);
+const country=get('economy') as HTMLSelectElement, flow=get('flow') as HTMLSelectElement;
+const slider=document.querySelector('input')!;
+const url=new URL(location.href);
+for(const el of [country,flow]) {
+  const v=url.searchParams.get(el.id);
+  if(v && [...el.options].some(o=>o.value===v)) el.value=v;
+}
+slider.value=url.searchParams.get('cut')??'10';
+const usd=(v:number)=>money(v/1e9,'$');
+function draw(){
+  const slug=country.value, cut=Number(slider.value)/100;
+  const {ranked,total,hhi,mirror}=exposure(rows,slug,flow.value as 'M'|'X');
+  const [x,y]=points[slug];
+  get('routes').replaceChildren(...ranked.slice(0,10).map(({id,value})=>{
+    const [a,b]=points[id];
+    const line=document.createElementNS('http://www.w3.org/2000/svg','path');
+    line.setAttribute('d',`M${x},${y} Q${(x+a)/2},${Math.max(8,Math.min(y,b)-60)} ${a},${b}`);
+    line.setAttribute('style',`fill:none;stroke:#2452af;opacity:.7;stroke-width:${1+6*Math.sqrt(value/(ranked[0].value||1))}`);
+    return line;
+  }));
+  document.querySelectorAll<SVGElement>('[data-id]').forEach(el=>el.classList.toggle('active',el.dataset.id===slug));
+  get('heading').textContent=names[slug]+' · '+(flow.value==='X'?'Exports':'Imports');
+  get('coverage').textContent=(mirror?'Partner reports only':'Reported by '+names[slug])+' · '+ranked.length+' observed partners · '+usd(total)+' · HHI '+(hhi?.toFixed(0)??'—');
+  get('pct').textContent=slider.value+'%';
+  get('result').textContent='Direct reduction across these partners · '+usd(total*cut);
+  for(const [id,href] of [['open','/'+slug],['links','/trade/'+slug],['mix','/'+slug+'/history/2024#trade']])get(id).setAttribute('href',href);
+  document.querySelector('tbody')!.replaceChildren(...ranked.map(({id,value})=>{
+    const tr=document.createElement('tr'),a=document.createElement('a');
+    a.textContent=names[id];a.href='/trade/'+slug+'#'+id;
+    tr.insertCell().append(a);
+    for(const v of [usd(value),total?(100*value/total).toFixed(1)+'%':'—',usd(value*cut)])tr.insertCell().textContent=v;
+    return tr;
+  }));
+  for(const el of [country,flow]) url.searchParams.set(el.id,el.value);
+  url.searchParams.set('cut',slider.value);
+  history.replaceState(null,'',url);
+}
+for(const el of [country,flow,slider])el.oninput=draw;
+document.querySelectorAll<SVGElement>('[data-id]').forEach(el=>el.onclick=()=>{country.value=el.dataset.id!;draw()});
+draw();
+</script>

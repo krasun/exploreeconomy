@@ -17,6 +17,7 @@ function lastmod(files: string[]): string | undefined {
 export const GET: APIRoute = ({ site }) => {
   const pages = [
     { path: '/', files: ['src/data', 'src/pages/index.astro'] },
+    { path: '/network', files: ['src/pages/network.astro','src/data/trade.json'] },
     { path: '/compare', files: ['src/pages/compare.astro', 'src/data/history'] },
     { path: '/methodology', files: ['src/pages/methodology.astro'] },
     ...canvases.map(({canvas:{slug}}) => ({ path: '/trade/'+slug, files: ['src/data/trade.json'] })),

@@ -21,7 +21,7 @@ if (!reported) partners.sort((a,b)=>a.name.localeCompare(b.name));
 <Base title={`${title} trade partners · Goods exports and imports in 2025`} canonical={'/trade/'+slug}
   bodyClass="page" image={'/og/'+slug+'.png'} description={`Explore merchandise trade between ${title} and ${partners.length} partners. Compare exports with the destination’s reported imports with available partner reports.`}>
   <main class="home guide">
-    <nav><a href="/">Economies</a><a href={'/'+slug+'?view=trade#lens:trade'}>Trade map</a><a href={'/compare?left='+slug}>Compare</a></nav>
+    <nav><a href="/">Economies</a><a href={'/network?economy='+slug}>World network</a><a href={'/'+slug+'?view=trade#lens:trade'}>Trade map</a><a href={'/compare?left='+slug}>Compare</a></nav>
     <h1>{title} · Goods trade</h1>
     <p>2025 · Current US dollars. {reported?'Ranked by the sum of available domestic reports.':'No domestic totals in this release. Open a partner to check its report.'} Unavailable means no observation, including cases where neither side has published data. Taiwan uses selected Ministry of Finance figures. Other records use UN Comtrade. Select a partner to see both countries’ records.</p>
     <p><strong class="out">Exports →</strong> &nbsp; <strong class="in">← Imports</strong> &nbsp; · &nbsp; Bar lengths use the same scale.</p>

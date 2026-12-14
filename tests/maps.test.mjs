@@ -44,7 +44,7 @@ test('directional trade shares and amounts differ in the UK business panel', () 
 
 test('every public page has a canonical URL and a sitemap entry', () => {
   const sitemap = read('dist/sitemap.xml');
-  assert.equal(sitemap.match(/<loc>/g).length, countries.length * 10 + 3);
+  assert.equal(sitemap.match(/<loc>/g).length, countries.length * 10 + 4);
   for (const slug of ['index', 'methodology', ...countries]) {
     const page = html(slug);
     const url = 'https://exploreeconomy.com/' + (slug === 'index' ? '' : slug);
@@ -136,4 +136,21 @@ test('trade records cover every other map with independent mirror values and sou
     }
   }
   assert.notEqual(data.france.flows.germany.X,data.germany.flows.france.M);
+});
+
+import { exposure } from '../src/lib/network.ts';
+test('network shares use one reporting basis and preserve zero', () => {
+  const d=JSON.parse(read('src/data/trade.json'));
+  const rows=Object.fromEntries(Object.entries(d).map(([s,r])=>[s,r.flows]));
+  const page=html('network');
+  for(const slug of countries){
+    assert.ok(page.includes('data-id="'+slug+'"'));
+    for(const flow of ['X','M']){
+      const {ranked,total,hhi,mirror}=exposure(rows,slug,flow);
+      assert.ok(total>0 && hhi>0 && hhi<=10000,slug);
+      for(const {id,value} of ranked)
+        assert.equal(value,mirror?rows[id][slug][flow==='X'?'M':'X']:rows[slug][id][flow]);
+    }
+  }
+  assert.equal(exposure({a:{b:{X:0,M:null}}},'a','X').mirror,false);
 });
