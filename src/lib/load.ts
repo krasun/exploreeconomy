@@ -317,7 +317,11 @@ function resolveLens(l: Lens, file: string, ds: Dataset, nodes: RenderNode[], ed
     if (fig.unit !== 'percent') throw new Error(`[canvas] ${where}: "${k}" must be a percent, got ${fig.unit}`);
     return fig.value / 100;
   };
-  const rate = ([a, b]: [string, string]) => bn(a) / bn(b);
+  const positive = (key: string, value: number) => {
+    if (value <= 0) throw new Error(`[canvas] ${where}: expected positive "${key}"`);
+    return value;
+  };
+  const rate = ([a, b]: [string, string]) => bn(a) / positive(b, bn(b));
   const checkNode = (id: string, what: string) => {
     if (!nodeIds.has(id) && !groupById.has(id)) throw new Error(`[canvas] ${where}: unknown node or group "${id}" in ${what}`);
   };
@@ -348,6 +352,17 @@ function resolveLens(l: Lens, file: string, ds: Dataset, nodes: RenderNode[], ed
   if (l.scenario) {
     const sc = l.scenario;
     for (const t of Object.values(sc.targets)) checkNode(t, 'scenario targets');
+    const sectors = sc.sectors.map((s) => {
+      checkNode(s.node, 'scenario sectors');
+      const va = positive(s.va, bn(s.va));
+      const exposure = percent(s.exposure);
+      const wages = bn(s.wagebill);
+      if (exposure < 0 || exposure > 1 || wages < 0) throw new Error(`[canvas] Invalid scenario input for ${s.node} in ${where}`);
+      return { node: s.node, va, exposure, wageShare: Math.min(1, wages / va), overlap: s.overlap };
+    });
+    const included = sectors.filter((s) => !s.overlap).reduce((sum, s) => sum + s.va, 0);
+    const coverage = included / positive('va_total', bn('va_total'));
+    if (coverage <= 0 || coverage > 1) throw new Error(`[canvas] Invalid coverage in ${where}`);
     scenario = {
       title: sc.title,
       label: sc.label,
@@ -356,15 +371,11 @@ function resolveLens(l: Lens, file: string, ds: Dataset, nodes: RenderNode[], ed
       payload: {
         max: sc.max,
         step: sc.step,
-        coverage: sc.sectors.filter((s) => !s.overlap).reduce((sum, s) => sum + bn(s.va), 0) / bn('va_total'),
-        sectors: sc.sectors.map((s) => {
-          checkNode(s.node, 'scenario sectors');
-          const va = bn(s.va);
-          return { node: s.node, va, exposure: percent(s.exposure), wageShare: Math.min(1, bn(s.wagebill) / va), overlap: s.overlap };
-        }),
+        coverage,
+        sectors,
         incomeTaxRate: rate(sc.incomeTaxRate),
         corporateTaxRate: rate(sc.corporateTaxRate),
-        importsPerVa: percent(sc.importContent) / percent(sc.domesticValueAdded),
+        importsPerVa: percent(sc.importContent) / positive(sc.domesticValueAdded, percent(sc.domesticValueAdded)),
         targets: sc.targets,
         currency: ds.currency,
         usdRate: ds.usdRate,
