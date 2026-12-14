@@ -1,6 +1,6 @@
 // Exercise the production output offline. Reuse the project's Playwright installation.
 import { createRequire } from 'node:module';
-import { readdirSync } from 'node:fs';
+import { readdirSync, readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import assert from 'node:assert/strict';
 const { chromium } = createRequire(new URL('./video/package.json', import.meta.url))('playwright');
@@ -29,7 +29,9 @@ try {
       }
       document.querySelector('[data-currency="usd"]')?.click();
       for (const id of ['tour','housing','trade']) {
-        document.querySelector(`[data-lens-toggle="${id}"]`).click();
+        const toggle = document.querySelector(`[data-lens-toggle="${id}"]`);
+        if (id==='housing' && !document.querySelector('[data-group="mortgages"]') && !toggle) continue;
+        toggle.click();
         if (!panel.querySelector('[data-focus]') || !document.querySelector('[data-lit]')) throw Error('Missing guide ' + id);
         if ([...document.querySelectorAll('[data-lens="ai"]')].some(el => el.getClientRects().length)) throw Error('AI visible outside AI view');
       }
@@ -73,7 +75,7 @@ try {
   await page.locator('details[open] a[href="/trade/united-states#canada"]').click();
   assert.equal(await page.locator('details[open]').getAttribute('id'), 'canada');
   await visit('/japan/history/2025');
-  assert.equal(await page.locator('tbody tr').count(), 10);
+  assert.equal(await page.locator('tbody tr').count(), Object.keys(JSON.parse(readFileSync('src/data/indicators.json','utf8'))).length);
   await visit('/methodology');
   assert.ok(await page.evaluate(() => document.body.scrollWidth <= innerWidth && !!document.querySelector('h1')));
   assert.deepEqual(errors, []);

@@ -14,15 +14,18 @@ const partners = canvases.map(c=>c.canvas).filter(c=>trade[slug].flows[c.slug]).
   const local=trade[slug].flows[c.slug], mirror=trade[c.slug].flows[slug];
   return { name:c.title, id:c.slug, local, mirror, total:(local.X??0)+(local.M??0) };
 }).sort((a,b)=>b.total-a.total);
-const peak = Math.max(...partners.map(p=>p.total));
+const peak = Math.max(1,...partners.map(p=>p.total));
+const reported=partners.some(p=>p.total>0);
+if (!reported) partners.sort((a,b)=>a.name.localeCompare(b.name));
 ---
 <Base title={`${title} trade partners · Goods exports and imports in 2025`} canonical={'/trade/'+slug}
-  bodyClass="page" image={'/og/'+slug+'.png'} description={`Explore merchandise trade between ${title} and ${partners.length} partners. Compare exports with the destination’s reported imports using UN Comtrade.`}>
+  bodyClass="page" image={'/og/'+slug+'.png'} description={`Explore merchandise trade between ${title} and ${partners.length} partners. Compare exports with the destination’s reported imports with available partner reports.`}>
   <main class="home guide">
     <nav><a href="/">Economies</a><a href={'/'+slug+'?view=trade#lens:trade'}>Trade map</a><a href={'/compare?left='+slug}>Compare</a></nav>
     <h1>{title} · Goods trade</h1>
-    <p>2025 · Current US dollars. Ranked by {title}’s combined exports and imports among the {partners.length} other economies on this site. Select a partner to see both countries’ records.</p>
+    <p>2025 · Current US dollars. {reported?'Ranked by the sum of available domestic reports.':'No domestic totals in this release. Open a partner to check its report.'} Unavailable means no observation, including cases where neither side has published data. Taiwan uses selected Ministry of Finance figures. Other records use UN Comtrade. Select a partner to see both countries’ records.</p>
     <p><strong class="out">Exports →</strong> &nbsp; <strong class="in">← Imports</strong> &nbsp; · &nbsp; Bar lengths use the same scale.</p>
+    <p><a href={`/${slug}/history/2024#trade`}>Service trade and export categories · 2024</a></p>
     <input type="search" aria-label="Find a trade partner" placeholder="Find a partner" />
     <p role="status" hidden>No matching partner.</p>
     <div class="paper">

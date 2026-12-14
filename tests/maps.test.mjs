@@ -121,7 +121,12 @@ test('trade records cover every other map with independent mirror values and sou
     for(const [partner,amounts] of Object.entries(flows)) {
       assert.ok(page.includes('/trade/'+partner+'#'+country));
       for (const flow of ['M','X']) {
-        assert.ok(Number.isFinite(amounts[flow]) && amounts[flow]>=0);
+        assert.ok(amounts[flow]===null || (Number.isFinite(amounts[flow]) && amounts[flow]>=0));
+        if(country==='taiwan'){
+          assert.equal(new URL(sources[flow]).hostname,'service.mof.gov.tw');
+          continue;
+        }
+        if(partner==='taiwan') assert.equal(amounts[flow],null);
         const q=new URL(sources[flow]).searchParams;
         assert.equal(q.get('reporterCode'),String(code));
         assert.equal(q.get('period'),'2025');

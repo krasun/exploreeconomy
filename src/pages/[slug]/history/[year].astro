@@ -21,13 +21,13 @@ const previous = years[String(Number(year)-1)];
   <main class="home guide">
     <nav><a href="/">Economies</a><a href={'/'+slug}>Current map</a><a href={'/'+slug+'/read'}>Read</a><a href={'/'+slug+'/data'}>Map data</a></nav>
     <h1>{title} · {year}</h1>
-    <p>Annual indicators from the World Bank. The current map uses separate national sources and may differ in period, definitions and revisions.</p>
+    <p>Annual series from the World Bank, ILOSTAT, Eurostat and IMF. The current map uses separate national sources and may differ in period, definitions and revisions.</p>
     <nav aria-label="Choose year">{Object.keys(years).map(y=><a href={path+y} aria-current={y===year?'page':undefined}>{y}</a>)}</nav>
     <Income {slug} {year} {title}/>
     <div class="paper">
       <table>
         <thead><tr><th>Indicator</th>{previous && <th>{Number(year)-1}</th>}<th>{year}</th></tr></thead>
-        <tbody>{metrics.map(([key,m])=><tr>
+        <tbody>{metrics.map(([key,m])=><tr id={key==='NE.EXP.GNFS.ZS'?'trade':key}>
           <th scope="row"><a href={seriesURL(iso,key,year)}>{m.title}</a><small>{m.unit}</small></th>
           {previous && <td>{display(previous[key],m.unit)}</td>}
           <td><strong>{display(years[year][key],m.unit)}</strong></td>

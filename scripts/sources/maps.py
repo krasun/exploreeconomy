@@ -1,0 +1,441 @@
+"""Regenerate the 2024 international editions after downloading the annual sources."""
+
+from refresh import (
+    base,
+    new,
+    D,
+    titles,
+    save,
+    slug,
+    data,
+    json,
+    Path,
+    subprocess,
+    dates,
+)
+import sys
+
+currencies = "AED EUR CNY INR BRL MXN IDR SAR TRY ZAR TWD ISK CZK RON HUF EUR EUR EUR EUR EUR BGN EUR EUR UAH VND THB MYR PHP ARS CLP COP PEN EGP MAD KES NGN PKR BDT CRC PAB".split()
+year = "2024"
+meta = json.load(open(base / "indicators"))["indicators"]
+for k in ["GGR_G01_GDP_PT", "G_X_G01_GDP_PT", "BCA", "PCPIPCH"]:
+    D[k] = json.load(open(base / k))["values"][k]
+
+
+def generate(i, n, t, cur):
+    s = slug(t)
+    f = {}
+    raw = {}
+
+    def put(key, k, label, unit="USD_bn", measure="flow", scale=1e9):
+        v = D[k].get(i, {}).get(year)
+        if v is None:
+            return
+        imf = k in meta and k not in titles
+        url = (
+            f"https://www.imf.org/external/datamapper/api/v1/{k}/{i}"
+            if imf
+            else f"https://data.worldbank.org/indicator/{k}?locations={i}&start={year}&end={year}"
+        )
+        src = "IMF · " + meta[k]["source"] if imf else "World Bank WDI · " + dates[k]
+        note = meta[k]["label"] if imf else titles[k]
+        raw[k] = dict(value=v, source=src, url=url, definition=note)
+        f[key] = dict(
+            label=label,
+            value=v / scale,
+            unit=unit,
+            period=year,
+            measure=measure,
+            url=url,
+            source=src,
+            note=note,
+        )
+
+    def pct(k, code, label):
+        put(k, code, label, "percent", "ratio", 1)
+
+    for k, code, label in [
+        ("gdp_nominal", "NY.GDP.MKTP.CD", "GDP"),
+        ("gni", "NY.GNP.MKTP.CD", "Gross national income"),
+        ("primary", "NY.GSR.NFCY.CD", "Net primary income from abroad"),
+        ("private_consumption", "NE.CON.PRVT.CD", "Households and nonprofits"),
+        ("government_consumption", "NE.CON.GOVT.CD", "Government consumption"),
+        ("investment", "NE.GDI.FTOT.CD", "Fixed capital formation"),
+        ("agriculture", "NV.AGR.TOTL.CD", "Agriculture, forestry and fishing"),
+        ("industry", "NV.IND.TOTL.CD", "Industry and construction"),
+        ("services", "NV.SRV.TOTL.CD", "Services"),
+        ("manufacturing", "NV.IND.MANF.CD", "Manufacturing"),
+        ("exports", "BX.GSR.GNFS.CD", "Exports of goods and services"),
+        ("imports", "BM.GSR.GNFS.CD", "Imports of goods and services"),
+        ("x_services", "BX.GSR.NFSV.CD", "Services sold abroad"),
+        ("m_services", "BM.GSR.NFSV.CD", "Services bought abroad"),
+        ("x_goods", "TX.VAL.MRCH.CD.WT", "Merchandise exports"),
+        ("m_goods", "TM.VAL.MRCH.CD.WT", "Merchandise imports"),
+        ("sent", "BM.TRF.PWKR.CD.DT", "Personal remittances sent"),
+        ("received", "BX.TRF.PWKR.CD.DT", "Personal remittances received"),
+        ("inward", "BX.KLT.DINV.CD.WD", "Direct investment inflows, net"),
+        ("outward", "BM.KLT.DINV.CD.WD", "Direct investment outflows, net"),
+    ]:
+        put(k, code, label, measure="balance" if k == "primary" else "flow")
+    for k, code, label in [
+        ("credit", "FD.AST.PRVT.GD.ZS", "Private credit by banks / GDP"),
+        ("money", "FM.LBL.BMNY.GD.ZS", "Broad money / GDP"),
+        ("inflation", "FP.CPI.TOTL.ZG", "Consumer price inflation"),
+        ("growth", "NY.GDP.MKTP.KD.ZG", "Real GDP growth"),
+        ("unemployment", "SL.UEM.TOTL.ZS", "Unemployment"),
+        ("fuel", "TX.VAL.FUEL.ZS.UN", "Fuel share of goods exports"),
+        ("food", "TX.VAL.FOOD.ZS.UN", "Food share of goods exports"),
+        ("manufactures", "TX.VAL.MANF.ZS.UN", "Manufactures share of goods exports"),
+        ("debt", "GGXWDG_NGDP", "Gross public debt / GDP"),
+        ("revenue", "GGR_G01_GDP_PT", "Government revenue / GDP"),
+        ("spending", "G_X_G01_GDP_PT", "Government spending / GDP"),
+    ]:
+        pct(k, code, label)
+    put("population", "SP.POP.TOTL", "Population", "persons_millions", "other", 1e6)
+    put("workers", "SL.TLF.TOTL.IN", "Labour force", "persons_millions", "other", 1e6)
+    put("current", "BCA", "Current account balance", "USD_bn", "balance", 1)
+    if i == "TWN":
+        rate = 32.1064
+        rateurl = "https://fred.stlouisfed.org/data/AEXTAUS"
+        basis = "Federal Reserve annual exchange rate for 2024"
+        put("gdp_nominal", "NGDPD", "GDP", "USD_bn", "flow", 1)
+        put("population", "LP", "Population", "persons_millions", "other", 1)
+        for k, c, l in [
+            ("growth", "NGDP_RPCH", "Real GDP growth"),
+            ("unemployment", "LUR", "Unemployment"),
+            ("inflation", "PCPIPCH", "Consumer price inflation"),
+        ]:
+            pct(k, c, l)
+        for k, v, l in [
+            ("x_goods", 475, "Merchandise exports"),
+            ("m_goods", 394.4, "Merchandise imports"),
+        ]:
+            f[k] = dict(
+                value=v,
+                label=l,
+                period=year,
+                unit="USD_bn",
+                measure="flow",
+                source="Taiwan Ministry of Finance · Annual External Trade Report 2024, p. 1",
+                url="https://service.mof.gov.tw/public/Data/statistic/bulletin/114/2024%E8%8B%B1%E6%96%87%E5%88%86%E6%9E%90.pdf#page=1",
+            )
+            raw[k] = f[k]
+    else:
+        local = D["NY.GDP.MKTP.CN"][i][year]
+        rate = local / D["NY.GDP.MKTP.CD"][i][year]
+        rateurl = "https://data.worldbank.org/indicator/NY.GDP.MKTP.CN?locations=" + i
+        basis = "World Bank 2024 GDP in local currency divided by GDP in US dollars, an implied conversion rate"
+        raw["NY.GDP.MKTP.CN"] = dict(value=local, url=rateurl)
+    for key, source, label in [
+        ("general_government_total_revenue", "revenue", "Government revenue"),
+        ("general_government_total_expenditure", "spending", "Government expenditure"),
+    ]:
+        put(key, "NGDPD", label, scale=1)
+        f[key].update(
+            value=f[key]["value"] * f[source]["value"] / 100,
+            derived=True,
+            tier="estimate",
+            note="IMF WEO GDP × Fiscal Monitor "
+            + source
+            + " as a share of GDP. "
+            + f[source]["url"],
+        )
+    bal = (
+        f["general_government_total_revenue"]["value"]
+        - f["general_government_total_expenditure"]["value"]
+    )
+    for key, v, l in [
+        ("government_net_lending", bal, "Net lending (+) or borrowing (−)"),
+        (
+            "general_government_surplus" if bal >= 0 else "general_government_deficit",
+            abs(bal),
+            "Surplus" if bal >= 0 else "Deficit",
+        ),
+    ]:
+        f[key] = dict(
+            f["general_government_total_revenue"],
+            value=v,
+            label=l,
+            measure="balance",
+            note="Derived government revenue less expenditure, shown as an absolute amount for surplus or deficit. Inputs use IMF fiscal ratios and IMF GDP.",
+        )
+    caveats = [
+        "2024 comparison edition. Fiscal values are estimates using IMF GDP and Fiscal Monitor ratios. IMF and World Bank revisions and accounting periods can differ. Fiscal years may differ from calendar years.",
+        "Bank credit is a position relative to GDP. Merchandise totals use trade statistics and cannot be added to balance-of-payments services to reconstruct total exports. Manufacturing is part of industry.",
+        "Missing observations are omitted. The accounts do not identify all counterparties, so no bilateral sector flows are inferred from national totals.",
+    ]
+    if i == "ARE":
+        caveats.append(
+            "World Bank and IMF GDP differ. The headline uses the World Bank series for consistency with other maps. No expenditure split was available in the selected WDI series."
+        )
+    if i == "TWN":
+        caveats.append(
+            "Taiwan uses IMF accounts and national customs data. The map has no domestic banking series or detailed industry breakdown."
+        )
+    save(
+        Path("research") / (s + "-data-2024.json"),
+        dict(country=t, iso=i, period=year, observations=raw, caveats=caveats),
+    )
+    save(
+        data / "datasets" / (s + "-2024.json"),
+        dict(
+            year=2024,
+            currency=dict(code=cur, name=cur, symbol=cur),
+            usdRate=rate,
+            usdRateSource=basis + " · " + rateurl,
+            usdRateBasis=basis,
+            figures=f,
+            caveats=caveats,
+        ),
+    )
+    nodes = []
+    edges = []
+    groups = []
+
+    def fmt(k):
+        return "{" + k + "}"
+
+    def sector(id, title, icon, x, y, keys, summary, tone):
+        stats = [dict(label=f[k]["label"], value=fmt(k)) for k in keys if k in f]
+        nodes.append(
+            dict(
+                id=id,
+                title=title,
+                icon=icon,
+                x=x,
+                y=y,
+                tone=tone,
+                summary=summary,
+                stats=stats,
+                **(dict(value=stats[0]["value"]) if stats else {}),
+            )
+        )
+
+    sector(
+        "government",
+        "Government",
+        "landmark",
+        700,
+        0,
+        [
+            "government_net_lending",
+            "general_government_total_revenue",
+            "general_government_total_expenditure",
+            "debt",
+        ],
+        "Estimated balance · revenue {revenue} and spending {spending} of IMF GDP",
+        "blue",
+    )
+    sector(
+        "households",
+        "Households",
+        "users",
+        0,
+        420,
+        [
+            "population",
+            "workers",
+            "unemployment",
+            "inflation",
+            "private_consumption",
+            "sent",
+            "received",
+        ],
+        "Residents · consumer prices changed by {inflation}",
+        "green",
+    )
+    sector(
+        "businesses",
+        "Domestic output",
+        "factory",
+        1400,
+        420,
+        ["gdp_nominal", "growth", "investment", "industry", "services", "agriculture"],
+        "Economy-wide GDP · real growth {growth}",
+        "violet",
+    )
+    sector(
+        "banks",
+        "Money and credit",
+        "vault",
+        700,
+        860,
+        ["credit", "money"],
+        "Bank credit to the private sector relative to GDP"
+        if "credit" in f
+        else "Bank lending is unavailable in this edition.",
+        "amber",
+    )
+    sector(
+        "rest-of-world",
+        "Rest of the world",
+        "globe",
+        1400,
+        860,
+        ["current", "exports", "imports", "primary", "inward", "outward"],
+        "Current account balance · merchandise exports {x_goods}",
+        "blue",
+    )
+
+    def group(id, title, side, tone, keys, anchor):
+        keys = [k for k in keys if k in f]
+        if not keys:
+            return
+        groups.append(
+            dict(
+                id=id,
+                title=title,
+                tone=tone,
+                layout=dict(side=side, cols=min(3, len(keys))),
+            )
+        )
+        for k in keys:
+            nodes.append(
+                dict(
+                    id="item-" + k.replace("_", "-"),
+                    title=f[k]["label"],
+                    summary=f[k]["note"].split(" http")[0]
+                    if "note" in f[k]
+                    else f[k]["source"],
+                    variant="item",
+                    group=id,
+                    tone=tone,
+                    value=fmt(k),
+                    body=[f[k]["label"] + " in 2024 · " + fmt(k)],
+                )
+            )
+        edges.append({"from": anchor, "to": id, "kind": "detail"})
+
+    group(
+        "budget",
+        "Public finances",
+        "top",
+        "blue",
+        [
+            "revenue",
+            "spending",
+            "debt",
+            "general_government_surplus",
+            "general_government_deficit",
+            "government_consumption",
+        ],
+        "government",
+    )
+    group(
+        "people",
+        "Residents and income",
+        "left",
+        "green",
+        [
+            "gni",
+            "primary",
+            "private_consumption",
+            "inflation",
+            "unemployment",
+            "workers",
+            "sent",
+            "received",
+        ],
+        "households",
+    )
+    group(
+        "production",
+        "Production and investment",
+        "right",
+        "violet",
+        [
+            "agriculture",
+            "industry",
+            "manufacturing",
+            "services",
+            "investment",
+            "growth",
+            "inward",
+            "outward",
+        ],
+        "businesses",
+    )
+    group(
+        "exports",
+        "Exports",
+        "bottom",
+        "blue",
+        ["x_goods", "x_services", "fuel", "food", "manufactures"],
+        "rest-of-world",
+    )
+    group(
+        "imports",
+        "Imports",
+        "bottom",
+        "amber",
+        ["m_goods", "m_services"],
+        "rest-of-world",
+    )
+    if "sent" in f and f["sent"]["value"] > 0:
+        edges.append(
+            dict(
+                id="remit",
+                to="rest-of-world:top@0.15",
+                value="sent",
+                label=["remittances {sent}"],
+                **{"from": "households:right@0.8"},
+            )
+        )
+    if "received" in f and f["received"]["value"] > 0:
+        if edges[-1].get("id") == "remit":
+            edges[-1].update(both=True, valueBack="received")
+            edges[-1]["label"].append("received {received}")
+        else:
+            edges.append(
+                {
+                    "from": "rest-of-world",
+                    "to": "households",
+                    "value": "received",
+                    "label": "remittances {received}",
+                }
+            )
+    choices = ["industry", "services", "agriculture"]
+    lead = max(choices, key=lambda k: f.get(k, {}).get("value", 0))
+    stop = "item-" + lead if lead in f else "businesses"
+    tour = dict(
+        title=t
+        + " · "
+        + (f[lead]["label"] if lead in f else "GDP")
+        + ", trade and residents",
+        nodes=[stop, "item-x-goods", "households"],
+    )
+    p = data / "canvases" / (s + ".json")
+    save(
+        p,
+        dict(
+            slug=s,
+            title=t,
+            dataset=s + "-2024",
+            caption="2024 · GDP {gdp_nominal}",
+            description=f"Explore {t} in 2024 through output, population, government finances and international trade.",
+            tour=tour,
+            nodes=nodes,
+            groups=groups,
+            edges=edges,
+            about=dict(
+                intro=[
+                    "A 2024 overview of "
+                    + t
+                    + ". Open each measure for the source and definition."
+                ],
+                sources=[
+                    dict(name=f[k]["source"], url=f[k]["url"])
+                    for k in ["gdp_nominal", "revenue", "x_goods"]
+                ],
+            ),
+        ),
+    )
+    subprocess.run(
+        [sys.executable, "scripts/layout_groups.py", str(p)],
+        check=True,
+        stdout=subprocess.DEVNULL,
+    )
+
+
+for item, cur in zip(new, currencies, strict=True):
+    generate(*item, cur)

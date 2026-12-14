@@ -1,98 +1,267 @@
-import json,subprocess,concurrent.futures as cf,pathlib,zipfile
+import json, subprocess, concurrent.futures as cf, pathlib, zipfile
 import os
-base=pathlib.Path(os.environ["ECONOMY_CACHE"])
-base.mkdir(exist_ok=True,parents=True)
-new=[s.split(' ',2) for s in pathlib.Path(__file__).with_name('countries.txt').read_text().splitlines()]
-wb='BM.GSR.GNFS.CD NY.GNP.MKTP.CN NY.ADJ.DKAP.CD NY.GSR.NFCY.CD BX.KLT.DINV.CD.WD BM.KLT.DINV.CD.WD NY.GDP.MKTP.KD.ZG SL.UEM.TOTL.ZS NE.EXP.GNFS.ZS NE.IMP.GNFS.ZS NE.CON.PRVT.ZS NE.CON.GOVT.ZS NE.GDI.FTOT.ZS NY.GNP.MKTP.CD NY.ADJ.NNTY.PC.CD NY.GDP.PCAP.PP.CD NY.GNP.PCAP.PP.CD NE.CON.PRVT.PP.CD SL.GDP.PCAP.EM.KD NY.GDP.MKTP.CN NE.EXP.GNFS.CD NE.IMP.GNFS.CD NE.CON.PRVT.CD NE.CON.GOVT.CD NE.GDI.FTOT.CD NV.AGR.TOTL.CD NV.IND.TOTL.CD NV.SRV.TOTL.CD NV.IND.MANF.CD BX.GSR.NFSV.CD BM.GSR.NFSV.CD BX.GSR.GNFS.CD FM.LBL.BMNY.GD.ZS FS.AST.PRVT.GD.ZS FD.AST.PRVT.GD.ZS FP.CPI.TOTL.ZG TX.VAL.FUEL.ZS.UN TX.VAL.MANF.ZS.UN TX.VAL.FOOD.ZS.UN TX.VAL.MMTL.ZS.UN TX.VAL.AGRI.ZS.UN TX.VAL.MRCH.CD.WT TM.VAL.MRCH.CD.WT SL.TLF.TOTL.IN BX.TRF.PWKR.CD.DT BM.TRF.PWKR.CD.DT NY.GDP.MKTP.CD NY.GDP.PCAP.CD SP.POP.TOTL'.split()
 
-eu={'median':('ilc_di03','age=TOTAL&sex=T&statinfo=MED_EI&unit=PPS'),'aic':('prc_ppp_ind_1','ppp_cat18=A01&indic_ppp=VI_PPS_EU27_2020_HAB'),'net':('nasa_10_nf_tr','na_item=B5N&unit=CP_MEUR&sector=S1&direct=RECV'),'disposable':('nasa_10_nf_tr','na_item=B6N&unit=CP_MEUR&sector=S14_S15&direct=RECV'),'earn_ses_pub2s':('earn_ses_pub2s','sex=T')}
-urls={k:'https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/'+t+'?'+p for k,(t,p) in eu.items()}
+base = pathlib.Path(os.environ["ECONOMY_CACHE"])
+base.mkdir(exist_ok=True, parents=True)
+new = [
+    s.split(" ", 2)
+    for s in pathlib.Path(__file__).with_name("countries.txt").read_text().splitlines()
+]
+wb = "BM.GSR.GNFS.CD NY.GNP.MKTP.CN NY.ADJ.DKAP.CD NY.GSR.NFCY.CD BX.KLT.DINV.CD.WD BM.KLT.DINV.CD.WD NY.GDP.MKTP.KD.ZG SL.UEM.TOTL.ZS NE.EXP.GNFS.ZS NE.IMP.GNFS.ZS NE.CON.PRVT.ZS NE.CON.GOVT.ZS NE.GDI.FTOT.ZS NY.GNP.MKTP.CD NY.ADJ.NNTY.PC.CD NY.GDP.PCAP.PP.CD NY.GNP.PCAP.PP.CD NE.CON.PRVT.PP.CD SL.GDP.PCAP.EM.KD NY.GDP.MKTP.CN NE.EXP.GNFS.CD NE.IMP.GNFS.CD NE.CON.PRVT.CD NE.CON.GOVT.CD NE.GDI.FTOT.CD NV.AGR.TOTL.CD NV.IND.TOTL.CD NV.SRV.TOTL.CD NV.IND.MANF.CD BX.GSR.NFSV.CD BM.GSR.NFSV.CD BX.GSR.GNFS.CD FM.LBL.BMNY.GD.ZS FS.AST.PRVT.GD.ZS FD.AST.PRVT.GD.ZS FP.CPI.TOTL.ZG TX.VAL.FUEL.ZS.UN TX.VAL.MANF.ZS.UN TX.VAL.FOOD.ZS.UN TX.VAL.MMTL.ZS.UN TX.VAL.AGRI.ZS.UN TX.VAL.MRCH.CD.WT TM.VAL.MRCH.CD.WT SL.TLF.TOTL.IN BX.TRF.PWKR.CD.DT BM.TRF.PWKR.CD.DT NY.GDP.MKTP.CD NY.GDP.PCAP.CD SP.POP.TOTL".split()
 
-jobs={k:f'https://api.worldbank.org/v2/en/indicator/{k}?downloadformat=csv' for k in wb}
+eu = {
+    "median": ("ilc_di03", "age=TOTAL&sex=T&statinfo=MED_EI&unit=PPS"),
+    "aic": ("prc_ppp_ind_1", "ppp_cat18=A01&indic_ppp=VI_PPS_EU27_2020_HAB"),
+    "net": ("nasa_10_nf_tr", "na_item=B5N&unit=CP_MEUR&sector=S1&direct=RECV"),
+    "disposable": (
+        "nasa_10_nf_tr",
+        "na_item=B6N&unit=CP_MEUR&sector=S14_S15&direct=RECV",
+    ),
+    "earn_ses_pub2s": ("earn_ses_pub2s", "sex=T"),
+}
+urls = {
+    k: "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/"
+    + t
+    + "?"
+    + p
+    for k, (t, p) in eu.items()
+}
+
+jobs = {
+    k: f"https://api.worldbank.org/v2/en/indicator/{k}?downloadformat=csv" for k in wb
+}
 jobs.update(urls)
-jobs['reporters']='https://comtradeapi.un.org/files/v1/app/reference/Reporters.json'
-for k,code in [('hours','GDP_2HRW_NOC_NB'),('labour','SDG_1041_NOC_RT')]:
- jobs[k]=f'https://rplumber.ilo.org/data/indicator/?id={code}_A&format=.csv'
-for k in ['GGXCNL_NGDP','GGXWDG_NGDP','NGDPD','NGDPDPC','LP','LUR','NGDP_RPCH','GGR_G01_GDP_PT','G_X_G01_GDP_PT','BCA','PCPIPCH','indicators']:
- jobs[k]='https://www.imf.org/external/datamapper/api/v1/'+k
-def fetch(k):
- p=base/k
- if p.exists():return
- tmp=p.with_suffix(p.suffix+'.part')
- subprocess.run(['curl','-fsSL','--retry','3','--max-time','90',jobs[k],'-o',str(tmp)],check=True)
- tmp.replace(p)
-with cf.ThreadPoolExecutor(3) as pool:list(pool.map(fetch,jobs))
-reporters=json.load(open(base/'reporters'))['results']
+jobs["reporters"] = "https://comtradeapi.un.org/files/v1/app/reference/Reporters.json"
+for k, code in [("hours", "GDP_2HRW_NOC_NB"), ("labour", "SDG_1041_NOC_RT")]:
+    jobs[k] = f"https://rplumber.ilo.org/data/indicator/?id={code}_A&format=.csv"
+for k in [
+    "GGXCNL_NGDP",
+    "GGXWDG_NGDP",
+    "NGDPD",
+    "NGDPDPC",
+    "LP",
+    "LUR",
+    "NGDP_RPCH",
+    "GGR_G01_GDP_PT",
+    "G_X_G01_GDP_PT",
+    "BCA",
+    "PCPIPCH",
+    "indicators",
+]:
+    jobs[k] = "https://www.imf.org/external/datamapper/api/v1/" + k
 
-import io,csv
-D={};titles={};dates={}
+
+def fetch(k):
+    p = base / k
+    if p.exists():
+        return
+    tmp = p.with_suffix(p.suffix + ".part")
+    subprocess.run(
+        ["curl", "-fsSL", "--retry", "3", "--max-time", "90", jobs[k], "-o", str(tmp)],
+        check=True,
+    )
+    tmp.replace(p)
+
+
+with cf.ThreadPoolExecutor(3) as pool:
+    list(pool.map(fetch, jobs))
+reporters = json.load(open(base / "reporters"))["results"]
+
+import io, csv
+
+D = {}
+titles = {}
+dates = {}
 for k in wb:
- z=zipfile.ZipFile(base/k)
- lines=list(csv.reader(io.TextIOWrapper(z.open(next(x for x in z.namelist() if x.startswith('API_'))),encoding='utf-8-sig')))
- dates[k]=lines[2][1];titles[k]=lines[5][2]
- D[k]={x[1]:{y:float(v) for y,v in zip(lines[4][4:],x[4:]) if v} for x in lines[5:] if x}
-for k in ['GGXCNL_NGDP','GGXWDG_NGDP','NGDPD','NGDPDPC','LP','LUR','NGDP_RPCH']:
- D[k]=json.load(open(base/k))['values'][k]
+    z = zipfile.ZipFile(base / k)
+    lines = list(
+        csv.reader(
+            io.TextIOWrapper(
+                z.open(next(x for x in z.namelist() if x.startswith("API_"))),
+                encoding="utf-8-sig",
+            )
+        )
+    )
+    dates[k] = lines[2][1]
+    titles[k] = lines[5][2]
+    D[k] = {
+        x[1]: {y: float(v) for y, v in zip(lines[4][4:], x[4:]) if v}
+        for x in lines[5:]
+        if x
+    }
+for k in ["GGXCNL_NGDP", "GGXWDG_NGDP", "NGDPD", "NGDPDPC", "LP", "LUR", "NGDP_RPCH"]:
+    D[k] = json.load(open(base / k))["values"][k]
 
 from datetime import date
 from pathlib import Path
 from functools import lru_cache
-data=Path("src/data")
-def save(p,o):
- p.parent.mkdir(exist_ok=True,parents=True)
- p.write_text(json.dumps(o,ensure_ascii=False,indent=2,allow_nan=False)+'\n')
-def slug(t):return t.lower().replace(' ','-')
-countries={x.stem:json.load(open(x))['iso'] for x in sorted((data/'history').glob('*.json'))}
-countries.update({slug(t):i for i,n,t in new})
-series=dict(list(json.load(open(data/'indicators.json')).items())[:10])
-for code,m in series.items():
- m['vintage']=dates[code]
-assert len(set(dates.values()))==1, 'World Bank release dates differ' 
-groups=['output','income','living','trade']
-def add(k,title,unit,g,definition,vintage,url):
- series[k]=dict(title=title,unit=unit,group=groups[g],definition=definition,vintage=vintage,url=url)
-for k,m in series.items():
- m['group']=groups[3 if k.startswith(('NE.EXP','NE.IMP')) else 2 if k.startswith(('SL.','NE.CON.PR')) else 0]
-for k,t,u,g in [
- ('NY.GNP.MKTP.CD','Gross national income','USD',1),('NY.GSR.NFCY.CD','Net primary income from abroad','USD',1),
- ('NY.GDP.PCAP.PP.CD','GDP per person at purchasing power parity','Intl $',0),
- ('NY.GNP.PCAP.PP.CD','GNI per person at purchasing power parity','Intl $',1),
- ('NY.ADJ.NNTY.PC.CD','Adjusted net income per person','USD/person',1),
- ('SL.GDP.PCAP.EM.KD','Output per worker','2021 PPP $',0),
- ('BX.GSR.NFSV.CD','Service exports','USD',3),('BM.GSR.NFSV.CD','Service imports','USD',3),
- ('TX.VAL.FUEL.ZS.UN','Fuels','% of goods exports',3),('TX.VAL.FOOD.ZS.UN','Food','% of goods exports',3),
- ('TX.VAL.MANF.ZS.UN','Manufactures','% of goods exports',3),('TX.VAL.MMTL.ZS.UN','Ores and metals','% of goods exports',3),
- ('TX.VAL.AGRI.ZS.UN','Agricultural raw materials','% of goods exports',3),
- ('BM.TRF.PWKR.CD.DT','Personal remittances paid','USD',1),('BX.TRF.PWKR.CD.DT','Personal remittances received','USD',1)]:
- add(k,t,u,g,titles[k],dates[k],f'https://data.worldbank.org/indicator/{k}')
-add('gni','GNI per person','USD/person',1,'Derived from current-dollar GNI divided by population',dates['NY.GNP.MKTP.CD'],series['NY.GNP.MKTP.CD']['url'])
-for k,t,u,g,d in [('median','Median disposable income','PPS',2,'Annual equivalised disposable income, survey year'),('net','Net national income','€ million',1,'All sectors, after consumption of fixed capital'),('disposable','Household disposable income','€ million',2,'Net disposable income including nonprofits serving households'),('aic','Actual individual consumption per person','EU = 100',2,'Volume index at purchasing power parity, EU27 = 100'),('earn_ses_pub2s','Median hourly earnings','PPS/hour',2,'Employees excluding apprentices, firms with at least ten employees')]:
- x=json.load(open(base/k))
- add(k,t,u,g,'Eurostat · '+d,x['updated'][:10],urls[k])
- assert x['id'][-2:]==['geo','time']
- D[k]={}
- for iso in countries.values():
-  cc=next((r['reporterCodeIsoAlpha2'] for r in reporters if r['reporterCodeIsoAlpha3']==iso),None)
-  cc={'GR':'EL','GB':'UK'}.get(cc,cc)
-  geo=x['dimension']['geo']['category']['index'].get(cc)
-  if geo==None:continue
-  index=x['dimension']['unit']['category']['index']['PPS'] if k=='earn_ses_pub2s' else 0
-  D[k][iso]={y:x['value'].get(str((index*x['size'][-2]+geo)*x['size'][-1]+j)) for y,j in x['dimension']['time']['category']['index'].items()}
-for k,t,u,g,code in [('labour','Labour income share','% of GDP',1,'SDG_1041_NOC_RT'),('hours','Output per hour worked','2021 PPP $',0,'GDP_2HRW_NOC_NB')]:
- add(k,t,u,g,'ILOSTAT modelled estimate · '+t,str(date.today()),f'https://rplumber.ilo.org/data/indicator/?id={code}_A&format=.csv')
- D[k]={}
- for row in csv.DictReader(open(base/k)):
-  if row['source'].startswith('XA:') and row['obs_value']:D[k].setdefault(row['ref_area'],{})[row['time']]=float(row['obs_value'])
-save(data/'indicators.json',series)
-imf={'NY.GDP.MKTP.CD':('NGDPD',1e9),'SP.POP.TOTL':('LP',1e6),'NY.GDP.PCAP.CD':('NGDPDPC',1),'NY.GDP.MKTP.KD.ZG':('NGDP_RPCH',1),'SL.UEM.TOTL.ZS':('LUR',1)}
-for s,i in countries.items():
- years={}
- for year in map(str,range(2020,2026)):
-  row={k:D.get(k,{}).get(i,{}).get(year) for k in series}
-  if i=='TWN':
-   for k,(code,scale) in imf.items():
-    v=D[code][i].get(year)
-    row[k]=None if v is None else v*scale
-  if row['NY.GNP.MKTP.CD']!=None and row['SP.POP.TOTL']:row['gni']=row['NY.GNP.MKTP.CD']/row['SP.POP.TOTL']
-  years[year]=row
- save(data/'history'/(s+'.json'),dict(iso=i,years=years))
+
+data = Path("src/data")
+
+
+def save(p, o):
+    p.parent.mkdir(exist_ok=True, parents=True)
+    p.write_text(json.dumps(o, ensure_ascii=False, indent=2, allow_nan=False) + "\n")
+
+
+def slug(t):
+    return t.lower().replace(" ", "-")
+
+
+countries = {
+    x.stem: json.load(open(x))["iso"] for x in sorted((data / "history").glob("*.json"))
+}
+countries.update({slug(t): i for i, n, t in new})
+series = dict(list(json.load(open(data / "indicators.json")).items())[:10])
+for code, m in series.items():
+    m["vintage"] = dates[code]
+assert len(set(dates.values())) == 1, "World Bank release dates differ"
+groups = ["output", "income", "living", "trade"]
+
+
+def add(k, title, unit, g, definition, vintage, url):
+    series[k] = dict(
+        title=title,
+        unit=unit,
+        group=groups[g],
+        definition=definition,
+        vintage=vintage,
+        url=url,
+    )
+
+
+for k, m in series.items():
+    m["group"] = groups[
+        3
+        if k.startswith(("NE.EXP", "NE.IMP"))
+        else 2
+        if k.startswith(("SL.", "NE.CON.PR"))
+        else 0
+    ]
+for k, t, u, g in [
+    ("NY.GNP.MKTP.CD", "Gross national income", "USD", 1),
+    ("NY.GSR.NFCY.CD", "Net primary income from abroad", "USD", 1),
+    ("NY.GDP.PCAP.PP.CD", "GDP per person at purchasing power parity", "Intl $", 0),
+    ("NY.GNP.PCAP.PP.CD", "GNI per person at purchasing power parity", "Intl $", 1),
+    ("NY.ADJ.NNTY.PC.CD", "Adjusted net income per person", "USD/person", 1),
+    ("SL.GDP.PCAP.EM.KD", "Output per worker", "2021 PPP $", 0),
+    ("BX.GSR.NFSV.CD", "Service exports", "USD", 3),
+    ("BM.GSR.NFSV.CD", "Service imports", "USD", 3),
+    ("TX.VAL.FUEL.ZS.UN", "Fuels", "% of goods exports", 3),
+    ("TX.VAL.FOOD.ZS.UN", "Food", "% of goods exports", 3),
+    ("TX.VAL.MANF.ZS.UN", "Manufactures", "% of goods exports", 3),
+    ("TX.VAL.MMTL.ZS.UN", "Ores and metals", "% of goods exports", 3),
+    ("TX.VAL.AGRI.ZS.UN", "Agricultural raw materials", "% of goods exports", 3),
+    ("BM.TRF.PWKR.CD.DT", "Personal remittances paid", "USD", 1),
+    ("BX.TRF.PWKR.CD.DT", "Personal remittances received", "USD", 1),
+]:
+    add(k, t, u, g, titles[k], dates[k], f"https://data.worldbank.org/indicator/{k}")
+add(
+    "gni",
+    "GNI per person",
+    "USD/person",
+    1,
+    "Derived from current-dollar GNI divided by population",
+    dates["NY.GNP.MKTP.CD"],
+    series["NY.GNP.MKTP.CD"]["url"],
+)
+for k, t, u, g, d in [
+    (
+        "median",
+        "Median disposable income",
+        "PPS",
+        2,
+        "Annual equivalised disposable income, survey year",
+    ),
+    (
+        "net",
+        "Net national income",
+        "€ million",
+        1,
+        "All sectors, after consumption of fixed capital",
+    ),
+    (
+        "disposable",
+        "Household disposable income",
+        "€ million",
+        2,
+        "Net disposable income including nonprofits serving households",
+    ),
+    (
+        "aic",
+        "Actual individual consumption per person",
+        "EU = 100",
+        2,
+        "Volume index at purchasing power parity, EU27 = 100",
+    ),
+    (
+        "earn_ses_pub2s",
+        "Median hourly earnings",
+        "PPS/hour",
+        2,
+        "Employees excluding apprentices, firms with at least ten employees",
+    ),
+]:
+    x = json.load(open(base / k))
+    add(k, t, u, g, "Eurostat · " + d, x["updated"][:10], urls[k])
+    assert x["id"][-2:] == ["geo", "time"]
+    D[k] = {}
+    for iso in countries.values():
+        cc = next(
+            (
+                r["reporterCodeIsoAlpha2"]
+                for r in reporters
+                if r["reporterCodeIsoAlpha3"] == iso
+            ),
+            None,
+        )
+        cc = {"GR": "EL", "GB": "UK"}.get(cc, cc)
+        geo = x["dimension"]["geo"]["category"]["index"].get(cc)
+        if geo == None:
+            continue
+        index = (
+            x["dimension"]["unit"]["category"]["index"]["PPS"]
+            if k == "earn_ses_pub2s"
+            else 0
+        )
+        D[k][iso] = {
+            y: x["value"].get(str((index * x["size"][-2] + geo) * x["size"][-1] + j))
+            for y, j in x["dimension"]["time"]["category"]["index"].items()
+        }
+for k, t, u, g, code in [
+    ("labour", "Labour income share", "% of GDP", 1, "SDG_1041_NOC_RT"),
+    ("hours", "Output per hour worked", "2021 PPP $", 0, "GDP_2HRW_NOC_NB"),
+]:
+    add(
+        k,
+        t,
+        u,
+        g,
+        "ILOSTAT modelled estimate · " + t,
+        str(date.today()),
+        f"https://rplumber.ilo.org/data/indicator/?id={code}_A&format=.csv",
+    )
+    D[k] = {}
+    for row in csv.DictReader(open(base / k)):
+        if row["source"].startswith("XA:") and row["obs_value"]:
+            D[k].setdefault(row["ref_area"], {})[row["time"]] = float(row["obs_value"])
+save(data / "indicators.json", series)
+imf = {
+    "NY.GDP.MKTP.CD": ("NGDPD", 1e9),
+    "SP.POP.TOTL": ("LP", 1e6),
+    "NY.GDP.PCAP.CD": ("NGDPDPC", 1),
+    "NY.GDP.MKTP.KD.ZG": ("NGDP_RPCH", 1),
+    "SL.UEM.TOTL.ZS": ("LUR", 1),
+}
+for s, i in countries.items():
+    years = {}
+    for year in map(str, range(2020, 2026)):
+        row = {k: D.get(k, {}).get(i, {}).get(year) for k in series}
+        if i == "TWN":
+            for k, (code, scale) in imf.items():
+                v = D[code][i].get(year)
+                row[k] = None if v is None else v * scale
+        if row["NY.GNP.MKTP.CD"] != None and row["SP.POP.TOTL"]:
+            row["gni"] = row["NY.GNP.MKTP.CD"] / row["SP.POP.TOTL"]
+        years[year] = row
+    save(data / "history" / (s + ".json"), dict(iso=i, years=years))
