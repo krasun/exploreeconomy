@@ -1,5 +1,6 @@
 ---
 import supply from '../../data/supply.json';
+import {balances,chapter,top,flows,download} from '../../lib/products';
 import Base from '../../layouts/Base.astro';
 import { canvases } from '../../lib/load';
 import { trade, source, dollars } from '../../lib/trade';
@@ -13,7 +14,8 @@ const slug = Astro.params.slug!;
 const { title } = Astro.props;
 const partners = canvases.map(c=>c.canvas).filter(c=>trade[slug].flows[c.slug]).map(c=>{
   const local=trade[slug].flows[c.slug], mirror=trade[c.slug].flows[slug];
-  return { name:c.title, id:c.slug, local, mirror, total:(local.X??0)+(local.M??0) };
+  const imf=balances[slug][c.slug], other=balances[c.slug][slug];
+  return { imf, other, name:c.title, id:c.slug, local, mirror, total:(local.X??0)+(local.M??0) };
 }).sort((a,b)=>b.total-a.total);
 const peak = Math.max(1,...partners.map(p=>p.total));
 const reported=partners.some(p=>p.total>0);
@@ -28,26 +30,39 @@ if (!reported) partners.sort((a,b)=>a.name.localeCompare(b.name));
     <p>2025 · Current US dollars. {reported?'Ranked by the sum of available domestic reports.':'No domestic totals in this release. Open a partner to check its report.'} Unavailable means no observation, including cases where neither side has published data. Taiwan uses selected Ministry of Finance figures. Other records use UN Comtrade. Select a partner to see both countries’ records.</p>
     <p><strong class="out">Exports →</strong> &nbsp; <strong class="in">← Imports</strong> &nbsp; · &nbsp; Bar lengths use the same scale.</p>
     <p><a href={`/${slug}/history/2024#trade`}>Service trade and export categories · 2024</a></p>
+    <p><a href="https://data.imf.org/en/datasets/IMF.STA:IMTS">IMF goods estimates</a> are shown separately, including observations based on partner data. <a href="https://data.imf.org/en/datasets/IMF.STA:DIP">IMF direct investment</a> is the inward position at year end, not annual spending.</p>
+    {flows[slug]&&<p>Largest product chapters use <a href={download}>CEPII BACI 2024 · HS22, January 2026 release (ZIP)</a>. They reconcile reports for the prior year. <a download href={'/'+slug+'/products.csv'}>Download all chapters (CSV)</a></p>}
     <input type="search" aria-label="Find a trade partner" placeholder="Find a partner" />
     <p role="status" hidden>No matching partner.</p>
     <div class="paper">
-      {partners.map(({id,name,local,mirror})=>
+      {partners.map(({id,name,local,mirror,imf,other})=>
         <details id={id}>
           <summary>
             <span class="partner">{name}</span>
             <span class="numbers"><span class="out">{dollars(local.X)} →</span><span class="in">← {dollars(local.M)}</span></span>
-            <span class="rail" aria-hidden="true"><i style={`width:${(local.X??0)/peak*100}%`}></i><i style={`width:${(local.M??0)/peak*100}%`}></i></span>
+            {local.X==null && local.M==null && (imf?.exports!=null||imf?.imports!=null)&&<small>IMF · {dollars(imf.exports??null)} → · ← {dollars(imf.imports??null)}</small>}
+            <span class="rail"  aria-hidden="true"><i style={`width:${(local.X??0)/peak*100}%`}></i><i style={`width:${(local.M??0)/peak*100}%`}></i></span>
           </summary>
           {[[slug,title,id,name,local.X,mirror.M],[id,name,slug,title,mirror.X,local.M]].map(([a,from,b,to,x,m])=>
             <section><h3>{from} → {to}</h3>
               <p><a href={source(String(a),String(b),'X')}>{from} exports {dollars(x as number|null)}</a><br/>
               <a href={source(String(b),String(a),'M')}>{to} imports {dollars(m as number|null)}</a></p>
+              {top(String(a),String(b)).length>0&&<>
+                <strong>Leading chapters · 2024</strong>
+                <ol>{top(String(a),String(b)).map(([code,v])=><li>{code} · {chapter(code)} · {dollars(v)}</li>)}</ol>
+              </>}
             </section>)}
+          {[[title,imf],[name,other]].map(([country,row]:any)=>row&&<section>
+            <h3>{country} · IMF</h3>
+            {(row.exports!=null||row.imports!=null)&&<p>2025 exports {dollars(row.exports??null)} · imports {dollars(row.imports??null)}</p>}
+            {row.position!=null&&<p>Inward direct investment from the partner · {dollars(row.position)} at end-2024</p>}
+          </section>)}
           <p class="links"><a href={`/trade/${id}#${slug}`}>See {name}’s partners</a>
           <a href={`/${id}?view=trade#lens:trade`}>Open {name}’s map</a>
           <a href={`/compare?left=${slug}&right=${id}&year=2025`}>Compare economies</a></p>
         </details>)}
     </div>
+    <p><a href={'/'+slug+'/history/2024#BM.TRF.PWKR.CD.DT'}>Personal remittances across all partners</a>. National remittance totals cannot be assigned to individual partners.</p>
     <h2>Why the values differ</h2>
     <p>UN Comtrade records each side separately. Freight, insurance, timing, re-exports and the way a partner is assigned can change what each side records. These figures cover goods crossing borders. They exclude services and can differ from the national accounts on the map.</p>
     <p><a href="https://comtradeplus.un.org/en/publication-notes">UN Comtrade publication notes</a> · <a href="/methodology">Methodology</a></p>
