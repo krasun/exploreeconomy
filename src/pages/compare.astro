@@ -29,6 +29,7 @@ const defaults = ['germany','france'].map(slug=>options.find(c=>c.slug===slug)!)
         </tr>)}</tbody>
       </table>
     </div>
+    <p><a id="trade" href="/trade/germany#france">Explore 2025 goods trade between these countries →</a></p>
     <p>Bars compare magnitudes within each row. Negative changes are red. A dash indicates missing data. GDP and GDP per person use current US dollars, without a cost-of-living adjustment. Unemployment uses modelled ILO estimates.</p>
     <p>These annual series share a reporting framework. National map editions can differ in timing, definitions and revisions. Open either country heading for series definitions and release dates.</p>
     <script type="application/json" id="annual" is:inline set:html={JSON.stringify(options).replaceAll('<','\\u003c')} />
@@ -59,6 +60,7 @@ const defaults = ['germany','france'].map(slug=>options.find(c=>c.slug===slug)!)
     }
     const pair = [left,right].map(input=>countries.find(c=>c.slug===input.value)!);
     const y = year.value;
+    document.querySelector<HTMLAnchorElement>('#trade')!.href = '/trade/'+left.value+'#'+right.value;
     document.querySelectorAll<HTMLAnchorElement>('[data-name]').forEach((a,i)=>{
       a.textContent=pair[i].title;
       a.href='/'+pair[i].slug+'/history/'+y;

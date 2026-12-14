@@ -1,0 +1,79 @@
+---
+import Base from '../../layouts/Base.astro';
+import { canvases } from '../../lib/load';
+import { trade, source, dollars } from '../../lib/trade';
+import '../../styles/home.css';
+import '../../styles/guide.css';
+
+export function getStaticPaths() {
+  return canvases.filter(c=>trade[c.canvas.slug]).map(({canvas:{slug,title}})=>({params:{slug},props:{title}}));
+}
+const slug = Astro.params.slug!;
+const { title } = Astro.props;
+const partners = canvases.map(c=>c.canvas).filter(c=>trade[slug].flows[c.slug]).map(c=>{
+  const local=trade[slug].flows[c.slug], mirror=trade[c.slug].flows[slug];
+  return { name:c.title, id:c.slug, local, mirror, total:(local.X??0)+(local.M??0) };
+}).sort((a,b)=>b.total-a.total);
+const peak = Math.max(...partners.map(p=>p.total));
+---
+<Base title={`${title} trade partners · Goods exports and imports in 2025`} canonical={'/trade/'+slug}
+  bodyClass="page" image={'/og/'+slug+'.png'} description={`Explore merchandise trade between ${title} and ${partners.length} partners. Compare exports with the destination’s reported imports using UN Comtrade.`}>
+  <main class="home guide">
+    <nav><a href="/">Economies</a><a href={'/'+slug+'?view=trade#lens:trade'}>Trade map</a><a href={'/compare?left='+slug}>Compare</a></nav>
+    <h1>{title} · Goods trade</h1>
+    <p>2025 · Current US dollars. Ranked by {title}’s combined exports and imports among the {partners.length} other economies on this site. Select a partner to see both countries’ records.</p>
+    <p><strong class="out">Exports →</strong> &nbsp; <strong class="in">← Imports</strong> &nbsp; · &nbsp; Bar lengths use the same scale.</p>
+    <input type="search" aria-label="Find a trade partner" placeholder="Find a partner" />
+    <p role="status" hidden>No matching partner.</p>
+    <div class="paper">
+      {partners.map(({id,name,local,mirror})=>
+        <details id={id}>
+          <summary>
+            <span class="numbers"><span class="out">{dollars(local.X)} →</span><span class="in">← {dollars(local.M)}</span></span>
+            {name}
+            <span class="rail" aria-hidden="true"><i style={`width:${(local.X??0)/peak*100}%`}></i><i style={`width:${(local.M??0)/peak*100}%`}></i></span>
+          </summary>
+          {[[slug,title,id,name,local.X,mirror.M],[id,name,slug,title,mirror.X,local.M]].map(([a,from,b,to,x,m])=>
+            <section><h3>{from} → {to}</h3>
+              <p><a href={source(String(a),String(b),'X')}>{from} exports {dollars(x as number|null)}</a><br/>
+              <a href={source(String(b),String(a),'M')}>{to} imports {dollars(m as number|null)}</a></p>
+            </section>)}
+          <p class="links"><a href={`/trade/${id}#${slug}`}>See {name}’s partners</a>
+          <a href={`/${id}?view=trade#lens:trade`}>Open {name}’s map</a>
+          <a href={`/compare?left=${slug}&right=${id}&year=2025`}>Compare economies</a></p>
+        </details>)}
+    </div>
+    <h2>Why the values differ</h2>
+    <p>UN Comtrade records each side separately. Freight, insurance, timing, re-exports and the way a partner is assigned can change what each side records. These figures cover goods crossing borders. They exclude services and can differ from the national accounts on the map.</p>
+    <p><a href="https://comtradeplus.un.org/en/publication-notes">UN Comtrade publication notes</a> · <a href="/methodology">Methodology</a></p>
+  </main>
+</Base>
+<style>
+  .numbers { float:right; display:flex; gap:18px; font:500 14px var(--mono); }
+  .out {color:#075bb8} .in {color:#7432b2}
+  .rail { display:flex; height:6px; margin:10px 0 5px; border-radius:3px; background:var(--hover); overflow:hidden; }
+  i { background:#1675db; } i + i { background:#9853cc; }
+  details { scroll-margin-top:20px; }
+  details[open] { padding:8px 12px; background:#f6f9ff; }
+  section { margin:18px 0; }
+  @media(max-width:540px){.numbers{float:none; font-size:13px; margin:5px 0}}
+</style>
+<script>
+  const entries = [...document.querySelectorAll('details')];
+  const search = document.querySelector('input')!;
+  const show = () => {
+    const target = entries.find(el=>el.id===location.hash.slice(1));
+    if (target) { target.open=true; target.scrollIntoView(); }
+  };
+  show();
+  window.addEventListener('hashchange',show);
+  for (const el of entries) el.addEventListener('toggle',()=>{
+    if (el.open) history.replaceState(null,'','#'+el.id);
+    else if (location.hash==='#'+el.id) history.replaceState(null,'',location.pathname);
+  });
+  search.oninput=()=>{
+    const q=search.value.toLowerCase().trim().replaceAll(' ','-');
+    for(const el of entries) el.hidden=!el.id.includes(q);
+    document.querySelector<HTMLElement>('[role=status]')!.hidden=entries.some(el=>!el.hidden);
+  };
+</script>

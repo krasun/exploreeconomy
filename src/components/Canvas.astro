@@ -81,6 +81,7 @@ const payload = Object.fromEntries(nodes.map((n) => [n.id, impactPayload(n)]));
         <div>
           {lenses.map(l => <button type="button" data-lens-toggle={l.id} aria-pressed="false"
             data-lens-frame={[...new Set(l.steps.flatMap(st => st.focus))].join(' ')}>{l.title}</button>)}
+          <a href={`/trade/${canvas.slug}`}>Goods by partner ↗</a>
           <a href={`/${canvas.slug}/read`}>Read the guide</a>
           <a href={`/${canvas.slug}/data`}>Search and download data</a>
           <a href={`/compare?left=${canvas.slug}`}>Compare countries</a>

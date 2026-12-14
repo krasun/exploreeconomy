@@ -30,6 +30,9 @@ const money = (bn: number) => dualMoney(bn, dataset);
         </div>
       )}
       <p class="lead"><T t={n.summaryText} /></p>
+      {(n.id === 'rest-of-world' || ['imports','exports','partners'].includes(n.group ?? '')) && (
+        <p class="credit"><a href={`/trade/${canvas.slug}`}>Explore goods by partner · 2025 →</a></p>
+      )}
       {lenses.map((l) => {
         const o = l.overlays[n.id];
         return o && (
@@ -130,6 +133,7 @@ const money = (bn: number) => dualMoney(bn, dataset);
         <button type="button" class="link" {...target(e.to)}>{nodeTitle[e.to]}</button>
       </h2>
       <p class="lead"><T t={flowText(e)} /></p>
+      {e.id === 'trade' && <p class="credit"><a href={`/trade/${canvas.slug}`}>Compare exports with partner imports →</a></p>}
       {e.note && <p><T t={e.note} /></p>}
       <Sources rows={rowsFor(e.refs)} />
     </template>
@@ -139,6 +143,7 @@ const money = (bn: number) => dualMoney(bn, dataset);
     <template data-tpl={`lens:${l.id}`}>
       <p class="eyebrow">{l.button}</p>
       <h2>{l.title}</h2>
+      {l.id === 'trade' && <p class="credit"><a href={`/trade/${canvas.slug}`}>Trace goods between countries →</a></p>}
       {l.intro.map((t, i) => <p class={i === 0 ? 'lead' : undefined}><T t={t} /></p>)}
       {l.post && <p class="credit">The story behind this view: <a href={l.post.url} target="_blank" rel="noopener">{l.post.title}</a></p>}
       <ol class="lens-steps">
