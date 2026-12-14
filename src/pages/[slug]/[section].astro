@@ -25,7 +25,6 @@ const text = (s:string) => toText(s);
   description={`${canvas.description} Search and download ${figures.length} figures with units, periods and source links.`}>
   <main class="home guide">
     <SiteNav current="guide" country={{slug: canvas.slug, title: canvas.title}} />
-    <Languages slug={canvas.slug} />
     <h1>{title}</h1>
     {dataPage ? <>
       <p>This page has moved to <a href={path+'/read#figures'}>the {canvas.title} guide</a>.</p>
@@ -69,7 +68,7 @@ const text = (s:string) => toText(s);
       </section>
       </section>
     </>}
-    <footer><a href="/methodology">Methodology and corrections</a></footer>
+    <footer><a href="/methodology">Methodology and corrections</a><Languages slug={canvas.slug} /></footer>
   </main>
 </Base>
 <script>
