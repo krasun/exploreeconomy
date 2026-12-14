@@ -1,0 +1,784 @@
+{
+  "country": "Belgium",
+  "tables": {
+    "nama_10_gdp": {
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_gdp?geo=BE&time=2025&unit=CP_MEUR",
+      "updated": "2026-12-09T23:00:00+0100",
+      "observations": {
+        "gdp_nominal": [
+          {
+            "na_item": "B1GQ"
+          },
+          640852.6,
+          "p"
+        ],
+        "va_total": [
+          {
+            "na_item": "B1G"
+          },
+          580272.3,
+          "p"
+        ],
+        "private_consumption": [
+          {
+            "na_item": "P31_S14"
+          },
+          324852.6,
+          "p"
+        ],
+        "exports_goods_services": [
+          {
+            "na_item": "P6"
+          },
+          487074.6,
+          "p"
+        ],
+        "imports_goods_services": [
+          {
+            "na_item": "P7"
+          },
+          490450.5,
+          "p"
+        ],
+        "government_consumption": [
+          {
+            "na_item": "P3_S13"
+          },
+          154231.8,
+          "p"
+        ],
+        "investment": [
+          {
+            "na_item": "P51G"
+          },
+          152936.1,
+          "p"
+        ],
+        "compensation": [
+          {
+            "na_item": "D1"
+          },
+          312424.3,
+          "p"
+        ],
+        "exports_goods": [
+          {
+            "na_item": "P61"
+          },
+          344902.2,
+          "p"
+        ],
+        "exports_services": [
+          {
+            "na_item": "P62"
+          },
+          142172.4,
+          "p"
+        ],
+        "imports_goods": [
+          {
+            "na_item": "P71"
+          },
+          339432.6,
+          "p"
+        ],
+        "imports_services": [
+          {
+            "na_item": "P72"
+          },
+          151017.9,
+          "p"
+        ]
+      }
+    },
+    "gov_10a_main": {
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10a_main?geo=BE&time=2025&unit=MIO_EUR&sector=S13",
+      "updated": "2026-10-21T11:00:00+0200",
+      "observations": {
+        "general_government_total_revenue": [
+          {
+            "na_item": "TR"
+          },
+          315402.6,
+          "p"
+        ],
+        "general_government_total_expenditure": [
+          {
+            "na_item": "TE"
+          },
+          348825.5,
+          "p"
+        ],
+        "government_net_lending": [
+          {
+            "na_item": "B9"
+          },
+          -33423.1,
+          "p"
+        ],
+        "gov_wages": [
+          {
+            "na_item": "D1PAY"
+          },
+          80561.0,
+          "p"
+        ],
+        "benefits": [
+          {
+            "na_item": "D62PAY"
+          },
+          113090.7,
+          "p"
+        ],
+        "purchases": [
+          {
+            "na_item": "P2"
+          },
+          27570.6,
+          "p"
+        ],
+        "interest": [
+          {
+            "na_item": "D41PAY"
+          },
+          14511.8,
+          "p"
+        ]
+      }
+    },
+    "gov_10dd_edpt1": {
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10dd_edpt1?geo=BE&time=2025&unit=MIO_EUR&sector=S13",
+      "updated": "2026-10-21T11:00:00+0200",
+      "observations": {
+        "gross_public_debt": [
+          {
+            "na_item": "GD"
+          },
+          692831.9,
+          null
+        ]
+      }
+    },
+    "pop": {
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_pe?geo=BE&time=2025&unit=THS_PER&na_item=POP_NC",
+      "updated": "2026-12-07T11:00:00+0100",
+      "observations": {
+        "population_mean": [
+          {},
+          11902.5,
+          "p"
+        ]
+      }
+    },
+    "nama_10_a10_e": {
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_a10_e?geo=BE&time=2025&unit=THS_PER&na_item=EMP_DC",
+      "updated": "2026-12-07T11:00:00+0100",
+      "observations": {
+        "emp_total": [
+          {
+            "nace_r2": "TOTAL"
+          },
+          5126.5,
+          "p"
+        ],
+        "emp_agriculture": [
+          {
+            "nace_r2": "A"
+          },
+          57.5,
+          "p"
+        ],
+        "emp_industry": [
+          {
+            "nace_r2": "B-E"
+          },
+          545.8,
+          "p"
+        ],
+        "emp_construction": [
+          {
+            "nace_r2": "F"
+          },
+          292.0,
+          "p"
+        ],
+        "emp_trade": [
+          {
+            "nace_r2": "G-I"
+          },
+          998.4,
+          "p"
+        ],
+        "emp_tech": [
+          {
+            "nace_r2": "J"
+          },
+          135.7,
+          "p"
+        ],
+        "emp_finance": [
+          {
+            "nace_r2": "K"
+          },
+          108.9,
+          "p"
+        ],
+        "emp_realestate": [
+          {
+            "nace_r2": "L"
+          },
+          29.3,
+          "p"
+        ],
+        "emp_business": [
+          {
+            "nace_r2": "M_N"
+          },
+          1208.0,
+          "p"
+        ],
+        "emp_public": [
+          {
+            "nace_r2": "O-Q"
+          },
+          1560.4,
+          "p"
+        ],
+        "emp_other": [
+          {
+            "nace_r2": "R-U"
+          },
+          190.7,
+          "p"
+        ],
+        "emp_manufacturing": [
+          {
+            "nace_r2": "C"
+          },
+          485.8,
+          "p"
+        ]
+      }
+    },
+    "nasa_10_f_bs": {
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nasa_10_f_bs?geo=BE&time=2025&unit=MIO_EUR&sector=S14_S15&finpos=LIAB&na_item=F4&co_nco=NCO",
+      "updated": "2026-11-27T11:00:00+0100",
+      "observations": {
+        "household_debt": [
+          {},
+          364755.4,
+          null
+        ]
+      }
+    },
+    "loans": {
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nasa_10_f_bs?geo=BE&time=2025&unit=MIO_EUR&sector=S11&finpos=LIAB&na_item=F4&co_nco=CO",
+      "updated": "2026-11-27T11:00:00+0100",
+      "observations": {
+        "business_debt": [
+          {},
+          523538.4,
+          null
+        ]
+      }
+    },
+    "hh": {
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nasa_10_nf_tr?geo=BE&time=2025&unit=CP_MEUR&sector=S14_S15",
+      "updated": "2026-11-16T23:00:00+0100",
+      "observations": {
+        "taxes": [
+          {
+            "direct": "PAID",
+            "na_item": "D5"
+          },
+          79213,
+          "p"
+        ],
+        "income": [
+          {
+            "direct": "PAID",
+            "na_item": "B6G"
+          },
+          380459,
+          "p"
+        ],
+        "saving": [
+          {
+            "direct": "PAID",
+            "na_item": "B8G"
+          },
+          51972,
+          "p"
+        ]
+      }
+    },
+    "gov_10a_exp": {
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10a_exp?geo=BE&time=2024&unit=MIO_EUR&sector=S13&na_item=TE",
+      "updated": "2026-10-21T23:00:00+0200",
+      "observations": {
+        "budget_total": [
+          {
+            "cofog99": "TOTAL"
+          },
+          335287.9,
+          "p"
+        ],
+        "budget_1": [
+          {
+            "cofog99": "GF01"
+          },
+          44305.6,
+          "p"
+        ],
+        "budget_2": [
+          {
+            "cofog99": "GF02"
+          },
+          7946.4,
+          "p"
+        ],
+        "budget_3": [
+          {
+            "cofog99": "GF03"
+          },
+          10647.7,
+          "p"
+        ],
+        "budget_4": [
+          {
+            "cofog99": "GF04"
+          },
+          39854.2,
+          "p"
+        ],
+        "budget_5": [
+          {
+            "cofog99": "GF05"
+          },
+          7176.1,
+          "p"
+        ],
+        "budget_6": [
+          {
+            "cofog99": "GF06"
+          },
+          2401.4,
+          "p"
+        ],
+        "budget_7": [
+          {
+            "cofog99": "GF07"
+          },
+          49579.9,
+          "p"
+        ],
+        "budget_8": [
+          {
+            "cofog99": "GF08"
+          },
+          7552.0,
+          "p"
+        ],
+        "budget_9": [
+          {
+            "cofog99": "GF09"
+          },
+          39283.6,
+          "p"
+        ],
+        "budget_10": [
+          {
+            "cofog99": "GF10"
+          },
+          126541.0,
+          "p"
+        ]
+      }
+    },
+    "nama_10_cp18": {
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_cp18?geo=BE&time=2025&unit=CP_MEUR",
+      "updated": "2026-12-09T23:00:00+0100",
+      "observations": {
+        "domestic_consumption": [
+          {
+            "coicop18": "TOTAL"
+          },
+          310819.2,
+          "p"
+        ],
+        "cons_1": [
+          {
+            "coicop18": "CP01"
+          },
+          34819.1,
+          "p"
+        ],
+        "cons_2": [
+          {
+            "coicop18": "CP02"
+          },
+          13319.5,
+          "p"
+        ],
+        "cons_3": [
+          {
+            "coicop18": "CP03"
+          },
+          13958.1,
+          "p"
+        ],
+        "cons_4": [
+          {
+            "coicop18": "CP04"
+          },
+          76571.1,
+          "p"
+        ],
+        "cons_5": [
+          {
+            "coicop18": "CP05"
+          },
+          15051.6,
+          "p"
+        ],
+        "cons_6": [
+          {
+            "coicop18": "CP06"
+          },
+          23441.5,
+          "p"
+        ],
+        "cons_7": [
+          {
+            "coicop18": "CP07"
+          },
+          32597.5,
+          "p"
+        ],
+        "cons_8": [
+          {
+            "coicop18": "CP08"
+          },
+          9750.6,
+          "p"
+        ],
+        "cons_9": [
+          {
+            "coicop18": "CP09"
+          },
+          22533.9,
+          "p"
+        ],
+        "cons_10": [
+          {
+            "coicop18": "CP10"
+          },
+          1138.2,
+          "p"
+        ],
+        "cons_11": [
+          {
+            "coicop18": "CP11"
+          },
+          20836.0,
+          "p"
+        ],
+        "cons_12": [
+          {
+            "coicop18": "CP12"
+          },
+          27436.9,
+          "p"
+        ],
+        "cons_13": [
+          {
+            "coicop18": "CP13"
+          },
+          19365.2,
+          "p"
+        ]
+      }
+    },
+    "nama_10_a10": {
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_a10?geo=BE&time=2025&unit=CP_MEUR&na_item=B1G",
+      "updated": "2026-12-09T23:00:00+0100",
+      "observations": {
+        "va_agriculture": [
+          {
+            "nace_r2": "A"
+          },
+          5240.3,
+          "p"
+        ],
+        "va_industry": [
+          {
+            "nace_r2": "B-E"
+          },
+          86319.9,
+          "p"
+        ],
+        "va_construction": [
+          {
+            "nace_r2": "F"
+          },
+          32559.6,
+          "p"
+        ],
+        "va_trade": [
+          {
+            "nace_r2": "G-I"
+          },
+          106479.8,
+          "p"
+        ],
+        "va_tech": [
+          {
+            "nace_r2": "J"
+          },
+          25134.5,
+          "p"
+        ],
+        "va_finance": [
+          {
+            "nace_r2": "K"
+          },
+          32948.4,
+          "p"
+        ],
+        "va_realestate": [
+          {
+            "nace_r2": "L"
+          },
+          58120.4,
+          "p"
+        ],
+        "va_business": [
+          {
+            "nace_r2": "M_N"
+          },
+          92472.9,
+          "p"
+        ],
+        "va_public": [
+          {
+            "nace_r2": "O-Q"
+          },
+          129661.9,
+          "p"
+        ],
+        "va_other": [
+          {
+            "nace_r2": "R-U"
+          },
+          11334.6,
+          "p"
+        ],
+        "manufacturing": [
+          {
+            "nace_r2": "C"
+          },
+          70532.0,
+          "p"
+        ]
+      }
+    },
+    "pay": {
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_a10?geo=BE&time=2025&unit=CP_MEUR&na_item=D11",
+      "updated": "2026-12-09T23:00:00+0100",
+      "observations": {
+        "pay_agriculture": [
+          {
+            "nace_r2": "A"
+          },
+          836.5,
+          "p"
+        ],
+        "pay_industry": [
+          {
+            "nace_r2": "B-E"
+          },
+          34723.6,
+          "p"
+        ],
+        "pay_construction": [
+          {
+            "nace_r2": "F"
+          },
+          12285.5,
+          "p"
+        ],
+        "pay_trade": [
+          {
+            "nace_r2": "G-I"
+          },
+          47754.9,
+          "p"
+        ],
+        "pay_tech": [
+          {
+            "nace_r2": "J"
+          },
+          10077.8,
+          "p"
+        ],
+        "pay_finance": [
+          {
+            "nace_r2": "K"
+          },
+          8851.9,
+          "p"
+        ],
+        "pay_realestate": [
+          {
+            "nace_r2": "L"
+          },
+          1236.9,
+          "p"
+        ],
+        "pay_business": [
+          {
+            "nace_r2": "M_N"
+          },
+          32089.7,
+          "p"
+        ],
+        "pay_public": [
+          {
+            "nace_r2": "O-Q"
+          },
+          79120.5,
+          "p"
+        ],
+        "pay_other": [
+          {
+            "nace_r2": "R-U"
+          },
+          6181.4,
+          "p"
+        ]
+      }
+    },
+    "staff": {
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_a10_e?geo=BE&time=2025&unit=THS_PER&na_item=SAL_DC",
+      "updated": "2026-12-07T11:00:00+0100",
+      "observations": {
+        "staff_agriculture": [
+          {
+            "nace_r2": "A"
+          },
+          28.8,
+          "p"
+        ],
+        "staff_industry": [
+          {
+            "nace_r2": "B-E"
+          },
+          526.2,
+          "p"
+        ],
+        "staff_construction": [
+          {
+            "nace_r2": "F"
+          },
+          218.9,
+          "p"
+        ],
+        "staff_trade": [
+          {
+            "nace_r2": "G-I"
+          },
+          911.0,
+          "p"
+        ],
+        "staff_tech": [
+          {
+            "nace_r2": "J"
+          },
+          123.2,
+          "p"
+        ],
+        "staff_finance": [
+          {
+            "nace_r2": "K"
+          },
+          106.5,
+          "p"
+        ],
+        "staff_realestate": [
+          {
+            "nace_r2": "L"
+          },
+          24.3,
+          "p"
+        ],
+        "staff_business": [
+          {
+            "nace_r2": "M_N"
+          },
+          661.3,
+          "p"
+        ],
+        "staff_public": [
+          {
+            "nace_r2": "O-Q"
+          },
+          1487.2,
+          "p"
+        ],
+        "staff_other": [
+          {
+            "nace_r2": "R-U"
+          },
+          129.6,
+          "p"
+        ]
+      }
+    },
+    "tenure": {
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/ilc_lvho02?geo=BE&time=2025",
+      "updated": "2026-10-20T23:00:00+0200",
+      "observations": {
+        "owners": [
+          {
+            "tenure": "OWN"
+          },
+          70.9,
+          null
+        ],
+        "mortgaged": [
+          {
+            "tenure": "OWN_L"
+          },
+          43.1,
+          null
+        ],
+        "renters": [
+          {
+            "tenure": "RENT"
+          },
+          29.1,
+          null
+        ]
+      }
+    },
+    "house": {
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/prc_hpi_a?geo=BE&time=2025",
+      "updated": "2026-10-01T11:00:00+0200",
+      "observations": {
+        "prices": [
+          {
+            "purchase": "TOTAL",
+            "unit": "RCH_A_AVG"
+          },
+          3.2,
+          null
+        ]
+      }
+    }
+  },
+  "limitations": [
+    "This edition covers national accounts, industries, household spending, loans and housing. It has no AI scenario, input-output multipliers or detailed mortgage flows.",
+    "Functional spending uses 2024. Industry totals include public production. Loan balances cover all lenders. Tax and purchase links show sector aggregates, without a bilateral counterparty breakdown."
+  ],
+  "exchangeRate": "ECB Data Portal, EXR.D.USD.EUR.SP00.A (annual EXR.A.USD.EUR.SP00.A = 1.1299831); https://data-api.ecb.europa.eu/service/data/EXR/D.USD.EUR.SP00.A?startPeriod=2025-01-01&endPeriod=2025-12-31&format=csvdata"
+}
