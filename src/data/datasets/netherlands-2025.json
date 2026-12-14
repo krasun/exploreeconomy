@@ -251,6 +251,17 @@
       "derived": false,
       "tier": "official"
     },
+    "fdi_into_country_spe": {
+      "label": "Direct investment into the Netherlands via special purpose entities (SPEs)",
+      "value": -12.705,
+      "unit": "LCU_bn",
+      "basis": "Inward FDI flows (directional principle), special purpose entities only, world total, 2025",
+      "source": "Eurostat bop_fdi6_flow, entity SPE, stk_flow NI, partner WRL_REST (DNB transmission)",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/bop_fdi6_flow?geo=NL&time=2025&currency=MIO_EUR&nace_r2=FDI&stk_flow=NI&fdi_item=DI__D__F&partner=WRL_REST",
+      "note": "EUR -12,705 m of a total of -71,841 m in the same table (directional principle; the asset/liability total used for fdi_into_country is -72,212 m). So mailbox companies (SPEs) were a minority of the 2025 withdrawal.",
+      "derived": false,
+      "tier": "official"
+    },
     "fdi_into_country_usd": {
       "label": "FDI into the Netherlands (USD)",
       "value": -81.6,
@@ -446,6 +457,28 @@
       "source": "DNB, 'Dekkingsgraad pensioensector toegenomen in 4e kwartaal' (27 Jan 2026)",
       "url": "https://www.dnb.nl/algemeen-nieuws/nieuws-2026/dekkingsgraad-pensioensector-toegenomen-in-4e-kwartaal/",
       "note": "Liabilities 1,251 bn; funding ratio 129.1% (non-transitioned funds). About 138% of GDP. Sector-account pension entitlements of S129: 1,325.2 bn.",
+      "derived": false,
+      "tier": "official"
+    },
+    "pension_fund_assets_2025q1": {
+      "label": "Pension fund investments, end of Q1 2025",
+      "value": 1771,
+      "unit": "LCU_bn",
+      "basis": "Assets managed by Dutch pension funds, end of March 2025 (DNB statistics)",
+      "source": "DNB statistical news 'Zwakkere dollar raakt pensioenfondsen meer dan daling beurskoersen' (17 Jun 2025)",
+      "url": "https://www.dnb.nl/algemeen-nieuws/statistiek/2025/zwakkere-dollar-raakt-pensioenfondsen-meer-dan-daling-beurskoersen/",
+      "note": "'Nederlandse pensioenfondsen beheerden aan het einde van het eerste kwartaal van 2025 een vermogen van € 1771 miljard.' Denominator for the non-euro share; a different date and basis from pension_fund_assets (end-2025).",
+      "derived": false,
+      "tier": "official"
+    },
+    "pension_fund_assets_non_euro_2025q1": {
+      "label": "Pension fund investments in currencies other than the euro, end of Q1 2025",
+      "value": 808,
+      "unit": "LCU_bn",
+      "basis": "Holdings of Dutch pension funds denominated in non-euro currencies, end of March 2025 (DNB statistics)",
+      "source": "DNB statistical news 'Zwakkere dollar raakt pensioenfondsen meer dan daling beurskoersen' (17 Jun 2025)",
+      "url": "https://www.dnb.nl/algemeen-nieuws/statistiek/2025/zwakkere-dollar-raakt-pensioenfondsen-meer-dan-daling-beurskoersen/",
+      "note": "'Bijna de helft hiervan, zo'n € 808 miljard, houden zij aan in andere munteenheden dan de euro.' Of which US dollars EUR 551bn. Euro-denominated holdings abroad (other euro-area countries) are not included, so this understates investment abroad.",
       "derived": false,
       "tier": "official"
     },
@@ -997,7 +1030,7 @@
       "url": "https://opendata.cbs.nl/ODataApi/odata/85773NED/TypedDataSet?$filter=Perioden%20eq%20'2025JJ00'",
       "note": "+15.6% vs 2024; near the 2017 record. Q4 2025 67,200 (quarterly record).",
       "derived": false,
-      "tier": "official"
+      "tier": "industry"
     },
     "home_avg_price_2025": {
       "label": "Average price of existing homes sold, 2025",
@@ -1020,6 +1053,17 @@
       "note": "'iets meer dan 27.000'. Investors sold 'ruim 65.000' rental homes (net -38k): landlords exiting after Wet betaalbare huur (July 2024) and box-3 changes.",
       "derived": false,
       "tier": "official"
+    },
+    "investor_home_sales_2025": {
+      "label": "Rental homes sold by investors, 2025",
+      "value": 65,
+      "unit": "count_thousands",
+      "basis": "Rental homes sold by investors in 2025 (Kadaster)",
+      "source": "Kadaster figures as reported by NOS (26 Feb 2026)",
+      "url": "https://nos.nl/l/2604048",
+      "note": "'Over heel 2025 verkochten investeerders ruim 65.000 huurwoningen.' Against 27,000 bought (investor_home_purchases_2025).",
+      "derived": false,
+      "tier": "industry"
     },
     "investor_share_purchases_2025": {
       "label": "Investor share of home purchases, 2025",
@@ -6880,7 +6924,7 @@
       "basis": "TWh used by Microsoft's Middenmeer campus in 2025 (RVO data), about 1% of Dutch consumption",
       "source": "NOS 'Eén Microsoft-datacenter gebruikt 1 procent van alle stroom in Nederland' (2026)",
       "url": "https://nos.nl/artikel/2622984-een-microsoft-datacenter-gebruikt-1-procent-van-alle-stroom-in-nederland",
-      "note": "Unit TWh. Google (Eemshaven, Middenmeer) does not publish NL consumption. Investment amounts by Microsoft/Google in NL are not published for 2025. Seen in search summary only.",
+      "note": "Unit TWh. Google (Eemshaven, Middenmeer) does not publish NL consumption. Investment amounts by Microsoft/Google in NL are not published for 2025. NOS (14 Jul 2026), citing RVO data: 'Het verbruikte vorig jaar 1,17 terawattuur (TWh) aan stroom.'",
       "derived": false,
       "tier": "industry"
     },

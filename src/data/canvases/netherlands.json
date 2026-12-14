@@ -15,7 +15,7 @@
       "h": 210,
       "summary": "The state, municipalities, provinces, water boards and social security funds. Collects taxes and premiums, pays benefits and buys care",
       "body": [
-        "In 2025 general government took in {general_government_total_revenue} and spent {general_government_total_expenditure}, a deficit of {general_government_deficit} ({general_government_deficit_pct_gdp} of GDP). Gross debt is {gross_public_debt}, only {gross_public_debt_pct_gdp} of GDP.",
+        "In 2025 general government took in {general_government_total_revenue} and spent {general_government_total_expenditure}, a deficit of {general_government_deficit} ({general_government_deficit_pct_gdp} of GDP). Gross debt is {gross_public_debt}, {gross_public_debt_pct_gdp} of GDP.",
         "Taxes and statutory premiums came to {total_tax_revenue}, {tax_burden_pct_gdp} of GDP. The largest taxes are wage tax (loonbelasting, {income_tax_on_wages}), VAT (BTW, {vat}) and corporate tax (vennootschapsbelasting, {corporate_tax}). Premiums are counted apart from taxes: {social_security_and_health_contributions} for the state pension and other national insurance, employee insurance against unemployment and disability, and the income-related health contribution.",
         "Basic health insurance (Zvw) is sold by private insurers but counts as government: the premiums are contributions, and the {split_health_in_kind_care} of care the insurers buy from hospitals, GPs and pharmacies is government spending. Occupational pension funds are not government; they are on the Banks, pension funds and markets card."
       ],
@@ -92,8 +92,8 @@
       "h": 220,
       "summary": "They earn, spend, pay taxes and premiums, save for pensions and borrow for homes",
       "body": [
-        "{population_mean} people live in the Netherlands and {employed_persons} work, {self_employed_persons} of them self-employed, many as zzp'ers (freelancers without staff). Part-time work is more common than anywhere else in the EU, so pay per job is low next to full-time pay.",
-        "Households spent {private_consumption}, {private_consumption%gdp_nominal} of GDP. They save a lot, {household_saving_rate} of disposable income, mostly through compulsory occupational pensions: their pension entitlements are worth {household_pension_entitlements}.",
+        "{population_mean} people live in the Netherlands and {employed_persons} work, {self_employed_persons} of them self-employed. Pay is counted per job, and many jobs are part-time, so pay per job is lower than full-time pay.",
+        "Households spent {private_consumption}, {private_consumption%gdp_nominal} of GDP. Their gross saving rate was {household_saving_rate} of disposable income, and their pension entitlements are worth {household_pension_entitlements}.",
         "They owe {household_debt}, {household_housing_debt} of it on mortgages, against a net worth of {household_net_worth} including pension entitlements."
       ],
       "stats": [
@@ -164,10 +164,10 @@
       "y": 420,
       "w": 470,
       "h": 220,
-      "summary": "From greenhouses and bakeries to Shell, ASML and the port of Rotterdam; plus the holding companies of global firms",
+      "summary": "Firms of every size, such as greenhouses, bakeries, Shell and ASML, plus the Dutch holding companies of foreign groups",
       "body": [
         "Businesses paid {compensation_of_employees_business_sector} to employees, including employers' social and pension premiums. Their operating surplus, which includes the income of the self-employed, was {gross_operating_surplus_and_mixed_income}.",
-        "Foreign-controlled firms made {foreign_controlled_va_share} of business value added in 2024. Many multinationals also keep holding and financing companies here, often called mailbox companies. They pass large sums of dividends and interest through the Netherlands with few staff, which swells the income and investment flows with the rest of the world.",
+        "Foreign-controlled firms made {foreign_controlled_va_share} of business value added in 2024. Income paid to foreign direct investors came to {fdi_income_payments} in 2025; it includes the holding and financing companies of multinationals (special purpose entities, often called mailbox companies).",
         "About {emp_temp_agencies} people work through temp agencies. They are counted in business services, not in the factories, warehouses and shops where they work."
       ],
       "stats": [
@@ -230,7 +230,7 @@
       "body": [
         "Interest rates are set in Frankfurt. The European Central Bank's deposit facility rate, which steers rates across the euro area, was {policy_rate_year_end} at the end of 2025. De Nederlandsche Bank (DNB) supervises Dutch banks and pension funds but does not set rates.",
         "Banks lent {bank_credit_nonfinancial_private} to Dutch households and firms: {household_mortgage_debt_banks} in mortgages and {business_bank_credit} to companies. New mortgages cost {mortgage_rate_new_dec_2025} in December 2025.",
-        "Most employees must save for retirement through an occupational pension fund. Pension funds and insurers received {pension_contributions_received} of contributions in 2025, counting employers' premiums and the return credited on members' entitlements, and paid {pension_benefits_paid} in pensions and benefits. Pension funds hold {pension_fund_assets}, much of it invested abroad, and with insurers they hold about {household_mortgage_debt_institutional} of Dutch mortgages.",
+        "Occupational pensions are run by pension funds and insurers, not government. They received {pension_contributions_received} of contributions in 2025, counting employers' premiums and the return credited on members' entitlements, and paid {pension_benefits_paid} in pensions and benefits. Pension funds hold {pension_fund_assets}; {pension_fund_assets_non_euro_2025q1%pension_fund_assets_2025q1} of their investments were in currencies other than the euro (March 2025). With insurers they hold about {household_mortgage_debt_institutional} of Dutch mortgages.",
         "The system is being rebuilt. Under the Future of Pensions Act (Wtp), funds move from promised benefits to personal pension pots: {wtp_funds_transitioned_2026} funds had switched by 1 January 2026, most of the rest switch in 2027 and all by 2028."
       ],
       "stats": [
@@ -272,10 +272,10 @@
       "h": 210,
       "summary": "Buys {exports_goods_services} of Dutch goods and services, {exports_goods_services%gdp_nominal} of GDP, and sells {imports_goods_services} to the Netherlands",
       "body": [
-        "The Netherlands is a gateway to Europe: Rotterdam, Schiphol and the distribution centres behind them move goods for the whole continent. Re-exports, goods imported and shipped on, were {exports_reexports}, {exports_reexports%exports_goods_services} of exports. They add little: about {cbs_domestic_va_share_reexports_2025} of each euro of re-exports stays as Dutch value added, against {cbs_domestic_va_share_domestic_goods_exports_2025} for Dutch-made goods and {cbs_domestic_va_share_services_exports_2025} for services (CBS).",
+        "Re-exports, goods imported and shipped on, were {exports_reexports}, {exports_reexports%exports_goods_services} of exports. They add little: about {cbs_domestic_va_share_reexports_2025} of each euro of re-exports stays as Dutch value added, against {cbs_domestic_va_share_domestic_goods_exports_2025} for Dutch-made goods and {cbs_domestic_va_share_services_exports_2025} for services (CBS).",
         "Goods trade is counted three ways. The national accounts, used for the flows on this map, put goods exports at {exports_goods}. Trade statistics show {exports_goods_customs_total}, because they include {exports_not_physically_nl} of goods that Dutch firms buy and sell abroad without them entering the country. Border-crossing statistics are used only for single products.",
-        "Gross income flows are swollen by mailbox companies: {primary_income_paid_abroad} of income was paid abroad and {primary_income_received_abroad} received, much of it passing straight through. Net, the Netherlands paid out {net_income_account_gdp} of GDP. Direct investment into the country was negative, {fdi_into_country}: foreign parents took money out, mostly by unwinding such structures.",
-        "The current-account surplus was {current_account_balance}. Germany ({exports_goods_share_germany}) and Belgium ({exports_goods_share_belgium}) buy the most Dutch goods; Germany ({imports_goods_share_germany}) and the US ({imports_goods_share_us}) sell the most to the Netherlands."
+        "Gross income flows are large: {primary_income_paid_abroad} of income was paid abroad and {primary_income_received_abroad} received, {fdi_income_payments} of the payments to foreign direct investors. Net, the Netherlands paid out {net_income_account_gdp} of GDP. Direct investment into the country was negative, {fdi_into_country}: foreign parents took money out. Special purpose entities (mailbox companies) account for only {fdi_into_country_spe} of that.",
+        "The current-account surplus was {current_account_balance}. Of goods exports, {exports_goods_share_germany} went to Germany and {exports_goods_share_belgium} to Belgium; of goods imports, {imports_goods_share_germany} came from Germany and {imports_goods_share_us} from the US."
       ],
       "stats": [
         {
@@ -379,7 +379,7 @@
       "summary": "Basic health insurance (Zvw): hospitals, GPs, medicines",
       "share": "budget_health/budget_total",
       "body": [
-        "Almost all of it, {split_health_in_kind_care}, is care that health insurers buy for their customers from hospitals, GPs, pharmacies and other providers. The national accounts book it as a benefit in kind to households; on this map it goes to the care providers, most of them private non-profits, in public services.",
+        "{split_health_in_kind_care%budget_health} of it, {split_health_in_kind_care}, is care that health insurers buy for their customers from hospitals, GPs, pharmacies and other providers. The national accounts book it as a benefit in kind to households; on this map it goes to the care providers, in public services.",
         "Households also pay {cons_health} out of their own pockets (see household spending)."
       ],
       "flowsOf": "budget_health",
@@ -412,7 +412,7 @@
       "summary": "Schools, universities, vocational colleges, student grants",
       "share": "budget_education/budget_total",
       "body": [
-        "Publicly funded schools, including the many run by religious and private foundations, count as government, so teachers' pay is the wage part ({split_education_wages})."
+        "Publicly funded schools, including those run by religious and private foundations, count as government, so teachers' pay is the wage part ({split_education_wages})."
       ],
       "flowsOf": "budget_education",
       "effects": [
@@ -535,11 +535,11 @@
       "x": 947,
       "y": -408,
       "value": "{budget_defense}",
-      "summary": "Armed forces, equipment, support for Ukraine",
+      "summary": "Armed forces, personnel and equipment",
       "share": "budget_defense/budget_total",
       "body": [
-        "National accounts put defence at {budget_defense}. NATO's wider definition, which adds items such as military pensions and support for Ukraine, gives {defense_expenditure}, {defense_pct_gdp_nato} of GDP by NATO's measure. At the 2025 NATO summit in The Hague, allies agreed to raise core defence spending much further by 2035.",
-        "{split_defense_other} is spending not split by type, which includes support for Ukraine."
+        "National accounts put defence at {budget_defense}. NATO's wider definition gives {defense_expenditure}, {defense_pct_gdp_nato} of GDP by NATO's measure.",
+        "{split_defense_other} is other spending, mostly current transfers and investment grants."
       ],
       "flowsOf": "budget_defense",
       "effects": [
@@ -645,8 +645,8 @@
       "summary": "Food, chemicals, refining and machinery, including ASML",
       "share": "va_manufacturing/va_total",
       "body": [
-        "Machinery added {va_mfg_machinery} with {emp_mfg_machinery} workers. It includes ASML, the only maker of the EUV machines that print the most advanced chips; ASML is classed as machinery, so it is not in the high-tech estimate.",
-        "Food and drink added {va_mfg_food}, pharmaceuticals {va_mfg_pharma}, chemicals {va_mfg_chemicals}, electronics {va_mfg_electronics} and Rotterdam's oil refineries {va_mfg_refining}. Foreign-controlled firms do {foreign_controlled_rnd_share_manufacturing} of manufacturing R&D (2024)."
+        "Machinery added {va_mfg_machinery} with {emp_mfg_machinery} workers. It includes ASML, which makes lithography machines for chip makers; ASML is classed as machinery, so it is not in the high-tech estimate.",
+        "Food and drink added {va_mfg_food}, pharmaceuticals {va_mfg_pharma}, chemicals {va_mfg_chemicals}, electronics {va_mfg_electronics} and oil refineries {va_mfg_refining}. Foreign-controlled firms do {foreign_controlled_rnd_share_manufacturing} of manufacturing R&D (2024)."
       ],
       "effects": [
         {
@@ -709,10 +709,10 @@
       "x": 2082,
       "y": 251,
       "value": "{va_wholesale_retail}",
-      "summary": "Wholesalers supply customers across Europe; shops serve Dutch customers",
+      "summary": "Wholesalers, distributors and shops",
       "share": "va_wholesale_retail/va_total",
       "body": [
-        "Wholesale added {va_wholesale} and retail {va_retail}. Much of wholesale is the re-export trade: goods arrive, are stored and repacked, and are sold on. What the Netherlands earns on it is the margin, part of the {exports_trade_transport_margins} of trade and transport margins on exports.",
+        "Wholesale added {va_wholesale} and retail {va_retail}. Re-exports, goods imported and sold on, were {exports_reexports}; what the Netherlands earns on them is the margin, part of the {exports_trade_transport_margins} of trade and transport margins on exports.",
         "Ripple effects are for wholesale trade."
       ],
       "effects": [
@@ -856,7 +856,7 @@
       "share": "va_public_services/va_total",
       "body": [
         "Public administration and defence added {va_public_admin_defence}, education {va_education} and health and social care {va_health_social}.",
-        "Most hospitals, care homes and many schools are private non-profits paid with public money: health insurers, the long-term care fund and municipalities buy their care, and the state funds the schools."
+        "Hospitals, care homes and schools are counted here whether they are run by government or by private non-profits paid with public money."
       ],
       "effects": [
         {
@@ -902,7 +902,7 @@
       "share": "va_real_estate/va_total",
       "body": [
         "Includes {va_ownership_dwellings} of imputed rent, what owner-occupiers would pay if they rented their own homes.",
-        "Housing associations, which own {social_housing_share} of all homes, borrow heavily: real estate firms owe banks {credit_real_estate_2026m03} (March 2026), {credit_real_estate_2026m03%credit_total_business_2026m03} of all bank credit to businesses."
+        "Housing associations own {social_housing_share} of all homes. Real estate firms, mainly housing associations, owe banks {credit_real_estate_2026m03} (March 2026), {credit_real_estate_2026m03%credit_total_business_2026m03} of all bank credit to businesses."
       ],
       "effects": [
         {
@@ -1083,7 +1083,7 @@
       "summary": "Software, IT services, telecoms, publishing, platforms",
       "share": "va_info_comm/va_total",
       "body": [
-        "IT services added {va_it_services}. Many of the larger firms are foreign-owned. The core of the high-tech estimate."
+        "IT services added {va_it_services}, {va_it_services%va_hightech} of the high-tech estimate."
       ],
       "effects": [
         {
@@ -1146,7 +1146,7 @@
       "x": 2082,
       "y": 691,
       "value": "{va_transport}",
-      "summary": "Port of Rotterdam, Schiphol, KLM, trucking and warehouses",
+      "summary": "Shipping, trucking, airlines, ports, airports and warehouses",
       "share": "va_transport/va_total",
       "body": [
         "Land transport and pipelines added {va_land_transport}, warehousing and port and airport services {va_warehousing_logistics}, air transport {va_air_transport} and shipping {va_water_transport}.",
@@ -1213,10 +1213,10 @@
       "x": 2730,
       "y": 691,
       "value": "{va_mining_energy}",
-      "summary": "Natural gas, now winding down, and power and gas supply",
+      "summary": "Natural gas extraction, and power and gas supply",
       "share": "va_mining_energy/va_total",
       "body": [
-        "Gas extraction added only {va_mining}. The Groningen field, once Europe's largest, stopped producing in 2023 after earthquakes caused by the extraction and was closed by law in 2024. Electricity and gas supply added {va_energy_supply}."
+        "Gas extraction added {va_mining}. Electricity and gas supply added {va_energy_supply}."
       ],
       "effects": [
         {
@@ -1303,10 +1303,10 @@
       "x": 2082,
       "y": 911,
       "value": "{va_accommodation_food}",
-      "summary": "Restaurants, cafés and hotels; many short part-time jobs",
+      "summary": "Restaurants, cafés and hotels",
       "share": "va_accommodation_food/va_total",
       "body": [
-        "Pay per job is the lowest of any industry, {wage_accommodation_food}, mostly because the jobs are short: many are part-time jobs held by students.",
+        "Pay per job is the lowest of any industry shown, {wage_accommodation_food}, against {wage_total} across all industries. It is pay per job, not per full-time equivalent.",
         "Foreign visitors spent {exports_tourism} in the Netherlands, a service export."
       ],
       "effects": [
@@ -1349,11 +1349,11 @@
       "x": 2406,
       "y": 911,
       "value": "{va_agriculture}",
-      "summary": "Greenhouses, dairy, flowers and bulbs, much of it for export",
+      "summary": "Greenhouses, dairy, flowers and bulbs",
       "share": "va_agriculture/va_total",
       "body": [
         "Farms exported {exp_agriculture} of their own produce and the food industry {exports_food_industry} more; flowers, plants and bulbs alone came to {exports_flowers_plants}.",
-        "Farming borrows heavily for its size: {credit_agriculture_2026m03} of bank credit (March 2026)."
+        "Farms owed banks {credit_agriculture_2026m03} (March 2026), against value added of {va_agriculture} in 2025."
       ],
       "effects": [
         {
@@ -1453,7 +1453,7 @@
       "summary": "Imported and shipped on; only about {cbs_domestic_va_share_reexports_2025} of each euro stays here",
       "share": "exports_reexports/exports_goods_services",
       "body": [
-        "Goods arrive through Rotterdam, Schiphol and the distribution centres behind them and leave for other countries, often after storage or repacking. They are valued at their import price, so the Netherlands earns mainly the margins: {exports_trade_transport_margins} of trade and transport margins on all exports.",
+        "Goods imported and sold on to other countries without significant processing. They are valued at their import price, so the Netherlands earns mainly the margins: {exports_trade_transport_margins} of trade and transport margins on all exports.",
         "Includes {exports_reexports_goods} of goods and some services. CBS's trade statistics count {exports_reexports_customs}."
       ],
       "w": 300,
@@ -1487,9 +1487,9 @@
       "x": 203,
       "y": 1570,
       "value": "{exports_chipmaking_machinery_hs8486}",
-      "summary": "Mostly ASML's lithography systems; {chipmaking_machines_exports_china} went to China",
+      "summary": "Including ASML's lithography systems; {chipmaking_machines_exports_china} went to China",
       "body": [
-        "Machines and parts for making semiconductors (border-crossing statistics), most of them ASML's. Export controls limit what may be sold to China."
+        "Machines and parts for making semiconductors (border-crossing statistics), including ASML's."
       ],
       "w": 300,
       "h": 196
@@ -1647,7 +1647,7 @@
       "summary": "Parts, materials and energy, incl. crude oil {imports_crude_oil}",
       "share": "imports_raw_materials/imports_goods",
       "body": [
-        "Includes crude oil for Rotterdam's refineries and gas: with Groningen closed, more gas comes from abroad, including {imports_lng} of LNG. Oil and gas are inside this figure, not on top of it."
+        "Includes crude oil and gas, among them {imports_lng} of LNG. Oil and gas are inside this figure, not on top of it."
       ],
       "w": 300,
       "h": 196
@@ -1692,9 +1692,9 @@
       "x": 1911,
       "y": 1570,
       "value": "{hightech_goods_imports}",
-      "summary": "Mostly passing through to other EU countries",
+      "summary": "Computers, servers and chips",
       "body": [
-        "Computers, servers and chips (border-crossing statistics). Most are imported by distribution hubs and re-exported, so this says little about Dutch demand."
+        "Computers, servers and chips (border-crossing statistics). The figure includes goods imported to be shipped on, so it is not a measure of Dutch demand."
       ],
       "w": 300,
       "h": 196
@@ -1763,7 +1763,7 @@
       "summary": "Patents, software and brands; {svc_exp_ip_charges} earned the other way",
       "share": "svc_imp_ip_charges/svc_imp_total_its",
       "body": [
-        "Much of it moves between parts of the same multinational, through Dutch licensing companies.",
+        "Charges for the use of patents, software and brands paid to foreign owners.",
         "Services by type come from CBS's trade-in-services statistics, which total more than the national accounts; they are used for shares only."
       ],
       "w": 300,
@@ -1800,7 +1800,7 @@
       "summary": "Rent and the rent owners would pay themselves",
       "share": "cons_housing/private_consumption",
       "body": [
-        "Owner-occupiers' imputed rent, what they would pay if they rented their own homes, is {cons_housing_imputed_rent}; rent actually paid is {cons_housing_rent_paid}, much of it to housing associations. Owners' mortgage interest is not consumption."
+        "Owner-occupiers' imputed rent, what they would pay if they rented their own homes, is {cons_housing_imputed_rent}; rent actually paid is {cons_housing_rent_paid}. Owners' mortgage interest is not consumption."
       ],
       "w": 300,
       "h": 196
@@ -1911,7 +1911,7 @@
       "x": -836,
       "y": 251,
       "value": "{cons_clothing_footwear}",
-      "summary": "Mostly imported",
+      "summary": "Clothes and shoes bought by households",
       "share": "cons_clothing_footwear/private_consumption",
       "w": 300,
       "h": 196
@@ -2070,7 +2070,7 @@
       "summary": "Own payments for childcare and elderly care",
       "share": "cons_social_work/private_consumption",
       "body": [
-        "Parents' own share of childcare costs and own contributions to home help and elderly care; most of the cost is paid by government."
+        "Parents' own share of childcare costs and own contributions to home help and elderly care. Government's share is in the budget."
       ],
       "w": 300,
       "h": 196
@@ -2169,7 +2169,7 @@
       "summary": "Pension savings lent straight to home buyers",
       "share": "household_mortgage_debt_institutional/household_housing_debt",
       "body": [
-        "Pension funds, insurers and investment funds hold mortgages directly, often through specialist lenders: households' pension money comes back to them as home loans."
+        "Pension funds, insurers and investment funds hold mortgages directly ({household_mortgage_debt_institutional}): households' pension money comes back to them as home loans."
       ],
       "w": 300,
       "h": 196
@@ -2237,7 +2237,7 @@
       "value": "{social_housing_share}",
       "summary": "of all homes are rented out by housing associations, at {social_housing_avg_rent_2025} on average",
       "body": [
-        "{social_housing_dwellings} homes. Housing associations (woningcorporaties) are private non-profits that borrow with a guarantee backed by the state; rents rose {rent_increase_2025} in July 2025."
+        "{social_housing_dwellings} homes. Housing associations (woningcorporaties) are private non-profits; rents rose {rent_increase_2025} in July 2025."
       ],
       "w": 300,
       "h": 196
@@ -2252,9 +2252,9 @@
       "x": -1256,
       "y": 2215,
       "value": "{investor_home_purchases_2025}",
-      "summary": "homes bought by investors, {investor_share_purchases_2025} of purchases; they sold far more",
+      "summary": "homes bought by investors, {investor_share_purchases_2025} of purchases; they sold {investor_home_sales_2025}",
       "body": [
-        "After rent controls were extended to mid-priced homes in July 2024 and the tax on rental wealth rose, private landlords became net sellers: they sold many more rental homes than they bought."
+        "Investors sold {investor_home_sales_2025} rental homes in 2025 and bought {investor_home_purchases_2025}, so they were net sellers (Kadaster figures, as reported by NOS)."
       ],
       "w": 300,
       "h": 196
@@ -2288,7 +2288,7 @@
       "value": "{max_ltv_rule}",
       "summary": "of a home's value is the most a buyer may borrow; income caps the rest",
       "body": [
-        "Loans up to {nhg_limit_2025} can carry the National Mortgage Guarantee (NHG), backed by the state, which lowers the interest rate. How much a household may borrow also depends on its income."
+        "Loans up to {nhg_limit_2025} can carry the National Mortgage Guarantee (NHG). How much a household may borrow also depends on its income, under the same regulation."
       ],
       "w": 300,
       "h": 196
@@ -2304,11 +2304,11 @@
       "x": 2082,
       "y": -330,
       "value": "{asml_net_sales_2025}",
-      "summary": "ASML's sales in 2025; every advanced AI chip is printed on its EUV machines",
+      "summary": "ASML's sales in 2025, including {asml_euv_systems_2025} EUV systems",
       "body": [
-        "AI chip demand reaches the Netherlands mainly through ASML in Veldhoven, the only maker of extreme-ultraviolet (EUV) lithography machines, which print the most advanced chips. It sold {asml_euv_systems_2025} EUV systems in 2025, and its sales reached {asml_net_sales_2025}. It is classed as machinery, so it is in manufacturing, not in the high-tech estimate.",
-        "Chip-making machines worth {chipmaking_machines_exports} were exported in 2025. Export controls cut China's part to {chipmaking_machines_exports_china}, less than in 2024; ASML booked {asml_china_sales_2025} of sales there.",
-        "ASML employs {asml_employees_nl} people in the Netherlands and paid {asml_income_tax_paid_nl} of Dutch corporate tax. It is {asml_share_hightech_market_cap} of the stock-market value of listed Dutch high-tech firms. Project Beethoven ({project_beethoven} over several years, part of it private and regional) invests in the region around it to keep it there.",
+        "ASML in Veldhoven makes extreme-ultraviolet (EUV) lithography machines, used to print the most advanced chips. It sold {asml_euv_systems_2025} EUV systems in 2025, and its sales reached {asml_net_sales_2025}. It is classed as machinery, so it is in manufacturing, not in the high-tech estimate.",
+        "Chip-making machines worth {chipmaking_machines_exports} were exported in 2025. China's part was {chipmaking_machines_exports_china}; ASML booked {asml_china_sales_2025} of sales there.",
+        "ASML employs {asml_employees_nl} people in the Netherlands and paid {asml_income_tax_paid_nl} of Dutch corporate tax. It is {asml_share_hightech_market_cap} of the stock-market value of listed Dutch high-tech firms. Project Beethoven ({project_beethoven} over several years, part of it private and regional) invests in the region around it.",
         "Company accounts, not national statistics."
       ],
       "stats": [
@@ -2351,9 +2351,9 @@
       "value": "{data_centers_electricity_share}",
       "summary": "of Dutch electricity went to data centres in 2025; foreign-controlled firms make {foreign_controlled_va_share} of business value added",
       "body": [
-        "US cloud firms run much of their European computing from Dutch data centres. Data centres used {data_centers_electricity_gwh} GWh in 2025, {data_centers_electricity_share} of the country's electricity; Microsoft's site in Middenmeer alone used about {microsoft_middenmeer_twh:raw} TWh. How much they invest is not published.",
-        "The profits mostly belong to owners abroad. Foreign-controlled firms made {foreign_controlled_va_share} of business value added in 2024, and {ai_investment_foreign_share} of the venture money for Dutch AI start-ups came from abroad.",
-        "Computers and chips worth {hightech_goods_imports} were imported in 2025, most of them for distribution across Europe rather than Dutch use. Net income paid abroad rose by {nonresident_income_increase} in 2025, for reasons not specific to AI."
+        "Data centres used {data_centers_electricity_gwh} GWh in 2025, {data_centers_electricity_share} of the country's electricity; Microsoft's site in Middenmeer alone used about {microsoft_middenmeer_twh:raw} TWh. How much they invest is not published.",
+        "Foreign-controlled firms made {foreign_controlled_va_share} of business value added in 2024, and {ai_investment_foreign_share} of the venture money for Dutch AI start-ups came from abroad.",
+        "Computers and chips worth {hightech_goods_imports} were imported in 2025, including goods shipped on to other countries. Net income paid abroad rose by {nonresident_income_increase} in 2025, across all industries."
       ],
       "stats": [
         {
@@ -2421,7 +2421,7 @@
         "government_purchases_from_businesses",
         "social_transfers_in_kind_purchased"
       ],
-      "note": "Purchases are goods and services used by government plus public investment ({government_investment}), imports included. Care for households is what basic health insurance (Zvw), long-term care (Wlz) and municipalities buy from hospitals, GPs, pharmacies, care homes and home-care firms. The national accounts book it as a benefit in kind to households, but the money goes to the providers, most of them private non-profits."
+      "note": "Purchases are goods and services used by government plus public investment ({government_investment}), imports included. Care for households is what basic health insurance (Zvw), long-term care (Wlz) and municipalities buy from hospitals, GPs, pharmacies, care homes and home-care firms. The national accounts book it as a benefit in kind to households, but the money goes to the providers."
     },
     {
       "id": "business-taxes",
@@ -2499,7 +2499,7 @@
       ],
       "value": "government_interest_payments_total",
       "valueBack": "general_government_deficit",
-      "note": "Interest on the public debt in 2025, and the deficit borrowed, mostly by selling Dutch state bonds (DSLs). Many of the bonds are held abroad; no split of the interest by creditor is published."
+      "note": "Interest on the public debt in 2025, and the deficit borrowed. Gross debt was {gross_public_debt}; no split of the interest by creditor is published."
     },
     {
       "id": "business-credit",
@@ -2543,7 +2543,7 @@
         "net income paid abroad",
         "{net_income_account_gdp} of GDP"
       ],
-      "note": "Net primary income paid abroad in 2025. Gross, {primary_income_paid_abroad} was paid abroad and {primary_income_received_abroad} received, {fdi_income_payments} of the payments to foreign direct investors. Most of it passes through mailbox companies, holding and financing firms of multinationals that receive income from abroad and pay it on, so the gross figures say little about profits leaving the real economy. The flow has no width on the map for that reason."
+      "note": "Net primary income paid abroad in 2025. Gross, {primary_income_paid_abroad} was paid abroad and {primary_income_received_abroad} received, {fdi_income_payments} of the payments to foreign direct investors. The gross figures include holding and financing firms of multinationals (special purpose entities) that receive income from abroad and pay it on, so the flow has no width on the map."
     },
     {
       "id": "fdi",
@@ -2555,7 +2555,7 @@
         "direct investment",
         "{fdi_into_country}: money taken out"
       ],
-      "note": "Direct investment into the Netherlands was negative in 2025: foreign parent companies withdrew more than they put in, mostly by winding down holding and financing structures. Dutch firms invested {country_fdi_abroad} abroad. These flows are dominated by such structures and say little about investment in Dutch plants and offices."
+      "note": "Direct investment into the Netherlands was negative in 2025: foreign parent companies withdrew more than they put in. Special purpose entities (mailbox companies) account for {fdi_into_country_spe} of it. Dutch firms invested {country_fdi_abroad} abroad."
     },
     {
       "id": "pensions-abroad",
@@ -2569,7 +2569,7 @@
       "label": [
         "pension savings invested abroad"
       ],
-      "note": "Pension funds hold {pension_fund_assets} of assets, much of it in foreign shares and bonds, so a large part of Dutch retirement income will come from abroad."
+      "note": "Pension funds hold {pension_fund_assets} of assets. In March 2025, {pension_fund_assets_non_euro_2025q1} of their investments ({pension_fund_assets_non_euro_2025q1%pension_fund_assets_2025q1}) were in currencies other than the euro."
     },
     {
       "id": "budget-detail",
@@ -3121,9 +3121,9 @@
       "kind": "detail",
       "reveal": true,
       "label": [
-        "pays for most public services"
+        "pays for public services"
       ],
-      "note": "Public administration, defence and publicly funded schools are government; hospitals and care providers are private non-profits paid through health insurance, the long-term care fund and municipalities."
+      "note": "Government buys care for households ({social_transfers_in_kind_purchased}) from hospitals and care providers, and employs public administration, defence and publicly funded schools."
     },
     {
       "id": "link-banks-finance",
@@ -3145,7 +3145,7 @@
       "label": [
         "of which transport investment {budget_transport_infrastructure}"
       ],
-      "note": "Investment in roads, rail and waterways, built mostly by construction firms."
+      "note": "Investment in roads, rail and waterways."
     },
     {
       "id": "link-infocomm-hightech",
@@ -3156,7 +3156,7 @@
       "label": [
         "core of high-tech"
       ],
-      "note": "IT services and telecoms are most of the high-tech estimate; pharmaceuticals, electronics and R&D make up the rest."
+      "note": "IT services alone are {va_it_services%va_hightech} of the high-tech estimate ({va_hightech}); telecoms, pharmaceuticals, electronics and R&D make up the rest."
     },
     {
       "id": "trade-link-i-manufacturing-x-asml",
@@ -3169,7 +3169,7 @@
       "label": [
         "chip machines {exports_chipmaking_machinery_hs8486}"
       ],
-      "note": "Exports of machines and parts for making semiconductors (border-crossing statistics), mostly ASML's lithography systems; some are re-exports of foreign tools."
+      "note": "Exports of machines and parts for making semiconductors (border-crossing statistics), including ASML's lithography systems and some re-exports of foreign tools."
     },
     {
       "id": "trade-link-i-manufacturing-x-chemicals",
@@ -3289,9 +3289,9 @@
       "kind": "detail",
       "reveal": true,
       "label": [
-        "mostly shipped on"
+        "includes goods shipped on"
       ],
-      "note": "Computers and chips are largely imported by distribution centres and sold on to other countries."
+      "note": "Imports of computers and chips ({hightech_goods_imports}) include goods brought in by distribution centres and sold on to other countries; no split is published."
     },
     {
       "id": "trade-link-businesses-m-inputs",
@@ -3507,9 +3507,9 @@
       "kind": "detail",
       "tone": "violet",
       "label": [
-        "mostly imported"
+        "part of consumer imports"
       ],
-      "note": "Most clothing and footwear is imported and sold through Dutch shops."
+      "note": "Imported goods bought by households as they are ({imports_consumer_goods}) include clothing and footwear. CBS does not publish what share of this spending is imported."
     },
     {
       "id": "sp-s-vehicles",
@@ -3520,9 +3520,9 @@
       "kind": "detail",
       "tone": "violet",
       "label": [
-        "imported cars"
+        "part of consumer imports"
       ],
-      "note": "The Netherlands makes few cars; almost all are imported and sold through Dutch dealers."
+      "note": "Imported goods bought by households as they are ({imports_consumer_goods}) include cars. CBS does not publish what share of this spending is imported."
     },
     {
       "id": "mg-banks-new",
@@ -3566,7 +3566,7 @@
       "label": [
         "borrow from banks"
       ],
-      "note": "Housing associations are counted in real estate, which owes banks {credit_real_estate_2026m03} (March 2026), much of it lent by public banks with a state-backed guarantee."
+      "note": "Housing associations are counted in real estate, which owes banks {credit_real_estate_2026m03} (March 2026)."
     },
     {
       "id": "mg-new-builders",
@@ -3577,7 +3577,7 @@
       "label": [
         "pays for homes"
       ],
-      "note": "Loan money pays for new homes (to builders and developers) and existing ones (to sellers)."
+      "note": "New mortgages of {new_mortgages_volume_2025} pay for new homes (to builders and developers) and existing ones (to sellers), and include remortgages; the split is not published."
     },
     {
       "id": "ai-chips",
@@ -3592,7 +3592,7 @@
         -190,
         -10
       ],
-      "note": "Chip makers around the world pay ASML and its suppliers for lithography machines and parts (border-crossing statistics, HS 8486)."
+      "note": "Exports of machines and parts for making chips (border-crossing statistics, HS 8486), including ASML's."
     },
     {
       "id": "ai-asml-tax",
@@ -3795,7 +3795,7 @@
   "about": {
     "intro": [
       "A map of how money moves through the Dutch economy: between households, businesses, government, banks and pension funds, and the rest of the world, and down into the budget, industries, trade, household spending and homes.",
-      "Figures are for 2025 and come from official open data, mostly CBS (Statistics Netherlands) through StatLine and Eurostat. Click any box or flow to see its sources."
+      "Figures are for 2025 unless labelled with another date, and come from official open data, mostly CBS (Statistics Netherlands) through StatLine and Eurostat, unless marked as industry data. Click any box or flow to see its sources."
     ],
     "sources": [
       {
@@ -3870,12 +3870,12 @@
       }
     ],
     "caveats": [
-      "The Netherlands is a trading hub. Re-exports, goods bought abroad and sold on, are about a third of exports, and only a small part of their value stays in the country. Goods trade is counted three ways (national accounts, trade statistics, border crossings); the big flows use the national accounts.",
-      "Multinationals' holding and financing companies (mailbox companies) pass huge sums of income and investment through the Netherlands. Gross income paid abroad and direct investment are therefore shown with care: the map uses net income, and inward investment was negative in 2025.",
+      "The Netherlands is a trading hub. Re-exports, goods bought abroad and sold on, are a large part of exports, and only a small part of their value stays in the country (see Rest of the world). Goods trade is counted three ways (national accounts, trade statistics, border crossings); the big flows use the national accounts.",
+      "Gross income and investment flows include multinationals' holding and financing companies (mailbox companies), so the map uses net income for the flow abroad. Inward investment was negative in 2025.",
       "Occupational pension funds are private, not government. Their premiums and pensions flow between households and the Banks, pension funds and markets card, and are outside the tax burden.",
       "Basic health insurance counts as government. The care it pays for is booked as a benefit in kind to households, but the map shows that money going to the care providers. Household health spending is out-of-pocket only.",
       "Interest rates are set by the European Central Bank for the whole euro area, not by DNB.",
-      "Pay is per job, and the Dutch work part time more than anyone else in the EU, so monthly pay looks low next to full-time pay. The many self-employed are counted as employed but not in wages.",
+      "Pay is per job, and many jobs are part-time, so monthly pay looks low next to full-time pay. The many self-employed are counted as employed but not in wages.",
       "Bank credit by industry is for March 2026, the nearest date available, and only for four industries. New mortgages include remortgages and loans from all lenders.",
       "Some numbers are calculated here from published ones, such as the high-tech sector (which leaves out ASML), ripple effects and AI exposure by industry. They are marked as derived or Estimate in the source list.",
       "Flows are gross amounts from different accounts and dates, so they do not add up to a balanced total."
@@ -4215,7 +4215,7 @@
             }
           ],
           "body": [
-            "Most exposed jobs here are teachers, doctors and nurses, whom AI is more likely to help than replace. Left out of the what-if totals: public services are measured by what they cost, so time AI saves here does not show up as GDP."
+            "Teachers and health professionals count as exposed, but the IMF framework rates them as likely helped rather than replaced. Left out of the what-if totals: public services are measured by what they cost, so time AI saves here does not show up as GDP."
           ]
         },
         "i-hightech": {
@@ -4314,8 +4314,8 @@
             "i-hightech"
           ],
           "body": [
-            "The biggest AI money reaching the Netherlands is not start-up funding but orders for chip-making machines: ASML's sales were {asml_net_sales_2025} in 2025, and {chipmaking_machines_exports} of such machines were exported.",
-            "Dutch tech start-ups raised {ai_capital_raised_2025}, and {ai_core_share_of_capital} of it went to AI companies; {ai_investment_foreign_share} of the AI money came from abroad. There were no tech stock-market listings in 2025, and early-stage venture capital is small, {vc_early_gdp_share} of GDP."
+            "Chip-making machines bring in far more money than AI start-up funding: ASML's sales were {asml_net_sales_2025} in 2025, and {chipmaking_machines_exports} of such machines were exported.",
+            "Dutch tech start-ups raised {ai_capital_raised_2025}, and {ai_core_share_of_capital} of it went to AI companies; {ai_investment_foreign_share} of the AI money came from abroad. Seed and early-stage venture capital is {vc_early_gdp_share} of GDP."
           ],
           "stats": [
             {
@@ -4381,8 +4381,8 @@
             "rest-of-world"
           ],
           "body": [
-            "Data centres, mostly run by US cloud firms, used {data_centers_electricity_share} of Dutch electricity in 2025. Their profits, like those of other foreign-controlled firms ({foreign_controlled_va_share} of business value added), mostly go to owners abroad.",
-            "Computers and chips worth {hightech_goods_imports} were imported, but most were shipped on to other countries. Gross income flows abroad are swollen by mailbox companies; net, the Netherlands paid out {net_income_account_gdp} of GDP."
+            "Data centres used {data_centers_electricity_share} of Dutch electricity in 2025. Foreign-controlled firms made {foreign_controlled_va_share} of business value added in 2024, and their profits belong to their owners abroad.",
+            "Computers and chips worth {hightech_goods_imports} were imported, including goods shipped on to other countries. Net, the Netherlands paid out {net_income_account_gdp} of GDP in income abroad."
           ],
           "stats": [
             {
@@ -4412,7 +4412,7 @@
           ],
           "body": [
             "By our estimate {ai_exposed_share_total} of workers, about {ai_exposed_persons_total} people, are in jobs highly exposed to AI. For most AI is more likely to help: {ai_helped_share_total} of all workers are likely helped and {ai_replace_share_total}, about {ai_replace_persons_total}, are exposed with a real risk of replacement.",
-            "Exposure is highest in finance ({ai_exposure_finance}) and information and communication ({ai_exposure_info_comm}), lowest in agriculture ({ai_exposure_agriculture}) and trade, hotels and restaurants ({ai_exposure_trade}). Public services ({ai_exposure_public_services}) are highly exposed but mostly teachers and care staff, whom AI is more likely to help."
+            "Exposure is highest in finance ({ai_exposure_finance}) and information and communication ({ai_exposure_info_comm}), lowest in agriculture ({ai_exposure_agriculture}) and trade, hotels and restaurants ({ai_exposure_trade}). Public services ({ai_exposure_public_services}) count as highly exposed because teachers and health professionals do, but the IMF framework rates them as likely helped."
           ],
           "stats": [
             {
