@@ -1,0 +1,1472 @@
+{
+  "area": "ai",
+  "country": "Estonia",
+  "year": 2025,
+  "figures": {
+    "ai_exposure_manufacturing": {
+      "label": "Jobs highly exposed to AI: manufacturing",
+      "value": 33.271,
+      "unit": "percent",
+      "basis": "Share of employed persons (15+, 2025) in ISCO 1-4",
+      "source": "Derived: Eurostat lfsa_eisn2 (EU-LFS 2025, NACE section x ISCO-08 major group, Estonia) and lfsa_egai2d (ISCO 2-digit), with the IMF exposure/complementarity occupation mapping",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_eisn2?geo=EE&time=2025&sex=T&unit=THS_PER&age=Y_GE15",
+      "note": "Own estimate, following the method used for the other countries on this site: highly exposed = ISCO 1-4 (managers, professionals, technicians, clerks), after the IMF framework (Pizzinelli et al. 2023, Cazzaniga et al. 2024). At risk (exposed, low complementarity) = clerks (ISCO 4) + business/administration and ICT professionals (ISCO 24+25: 61.6% of professionals outside health and teaching, national mix) + ICT technicians (ISCO 35: 6.4% of ISCO 3). Teaching professionals (ISCO 23) are placed in education and health professionals (ISCO 22) in health. Estonia's LFS sample is small and many industry x occupation cells are suppressed; each section's suppressed cells are filled by splitting the unexplained remainder in proportion to national occupation totals. No IMF/OECD/Eesti Pank paper publishes these shares for Estonia.",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_replace_manufacturing": {
+      "label": "Exposed and at risk of replacement: manufacturing",
+      "value": 11.873,
+      "unit": "percent",
+      "basis": "Share of all employed persons",
+      "source": "Derived: Eurostat lfsa_eisn2 (EU-LFS 2025, NACE section x ISCO-08 major group, Estonia) and lfsa_egai2d (ISCO 2-digit), with the IMF exposure/complementarity occupation mapping",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_eisn2?geo=EE&time=2025&sex=T&unit=THS_PER&age=Y_GE15",
+      "note": "Uses the national mix of professionals, so rough.",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_exposed_persons_manufacturing": {
+      "label": "Workers in AI-exposed jobs: manufacturing",
+      "value": 36.522,
+      "unit": "persons_thousands",
+      "basis": "",
+      "source": "Derived: ai_exposure x national-accounts employment",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_eisn2?geo=EE&time=2025&sex=T&unit=THS_PER&age=Y_GE15",
+      "note": "109.8k x 33.3%.",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_exposed_wagebill_manufacturing": {
+      "label": "Wages in AI-exposed jobs: manufacturing",
+      "value": 0.8205,
+      "unit": "LCU_bn",
+      "basis": "",
+      "source": "Derived: ai_exposure x wages and salaries (D11)",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_eisn2?geo=EE&time=2025&sex=T&unit=THS_PER&age=Y_GE15",
+      "note": "2.466 bn x 33.3%. Assumes exposed jobs earn the industry average; they mostly earn more.",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_exposure_construction": {
+      "label": "Jobs highly exposed to AI: construction",
+      "value": 22.522,
+      "unit": "percent",
+      "basis": "Share of employed persons (15+, 2025) in ISCO 1-4",
+      "source": "Derived: Eurostat lfsa_eisn2 (EU-LFS 2025, NACE section x ISCO-08 major group, Estonia) and lfsa_egai2d (ISCO 2-digit), with the IMF exposure/complementarity occupation mapping",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_eisn2?geo=EE&time=2025&sex=T&unit=THS_PER&age=Y_GE15",
+      "note": "LFS employed 58.1k. See ai_exposure_manufacturing for the method.",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_replace_construction": {
+      "label": "Exposed and at risk of replacement: construction",
+      "value": 2.4167,
+      "unit": "percent",
+      "basis": "Share of all employed persons",
+      "source": "Derived: Eurostat lfsa_eisn2 (EU-LFS 2025, NACE section x ISCO-08 major group, Estonia) and lfsa_egai2d (ISCO 2-digit), with the IMF exposure/complementarity occupation mapping",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_eisn2?geo=EE&time=2025&sex=T&unit=THS_PER&age=Y_GE15",
+      "note": "Uses the national mix of professionals, so rough.",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_exposed_persons_construction": {
+      "label": "Workers in AI-exposed jobs: construction",
+      "value": 11.54,
+      "unit": "persons_thousands",
+      "basis": "",
+      "source": "Derived: ai_exposure x national-accounts employment",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_eisn2?geo=EE&time=2025&sex=T&unit=THS_PER&age=Y_GE15",
+      "note": "51.2k x 22.5%.",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_exposed_wagebill_construction": {
+      "label": "Wages in AI-exposed jobs: construction",
+      "value": 0.2519,
+      "unit": "LCU_bn",
+      "basis": "",
+      "source": "Derived: ai_exposure x wages and salaries (D11)",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_eisn2?geo=EE&time=2025&sex=T&unit=THS_PER&age=Y_GE15",
+      "note": "1.118 bn x 22.5%. Assumes exposed jobs earn the industry average; they mostly earn more.",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_exposure_trade": {
+      "label": "Jobs highly exposed to AI: trade, hotels and restaurants",
+      "value": 33.224,
+      "unit": "percent",
+      "basis": "Share of employed persons (15+, 2025) in ISCO 1-4",
+      "source": "Derived: Eurostat lfsa_eisn2 (EU-LFS 2025, NACE section x ISCO-08 major group, Estonia) and lfsa_egai2d (ISCO 2-digit), with the IMF exposure/complementarity occupation mapping",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_eisn2?geo=EE&time=2025&sex=T&unit=THS_PER&age=Y_GE15",
+      "note": "LFS employed 124.1k. See ai_exposure_manufacturing for the method.",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_replace_trade": {
+      "label": "Exposed and at risk of replacement: trade, hotels and restaurants",
+      "value": 11.965,
+      "unit": "percent",
+      "basis": "Share of all employed persons",
+      "source": "Derived: Eurostat lfsa_eisn2 (EU-LFS 2025, NACE section x ISCO-08 major group, Estonia) and lfsa_egai2d (ISCO 2-digit), with the IMF exposure/complementarity occupation mapping",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_eisn2?geo=EE&time=2025&sex=T&unit=THS_PER&age=Y_GE15",
+      "note": "Uses the national mix of professionals, so rough.",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_exposed_persons_trade": {
+      "label": "Workers in AI-exposed jobs: trade, hotels and restaurants",
+      "value": 40.351,
+      "unit": "persons_thousands",
+      "basis": "",
+      "source": "Derived: ai_exposure x national-accounts employment",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_eisn2?geo=EE&time=2025&sex=T&unit=THS_PER&age=Y_GE15",
+      "note": "121.4k x 33.2%.",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_exposed_wagebill_trade": {
+      "label": "Wages in AI-exposed jobs: trade, hotels and restaurants",
+      "value": 0.7791,
+      "unit": "LCU_bn",
+      "basis": "",
+      "source": "Derived: ai_exposure x wages and salaries (D11)",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_eisn2?geo=EE&time=2025&sex=T&unit=THS_PER&age=Y_GE15",
+      "note": "2.345 bn x 33.2%. Assumes exposed jobs earn the industry average; they mostly earn more.",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_exposure_info_comm": {
+      "label": "Jobs highly exposed to AI: information and communication",
+      "value": 91.923,
+      "unit": "percent",
+      "basis": "Share of employed persons (15+, 2025) in ISCO 1-4",
+      "source": "Derived: Eurostat lfsa_eisn2 (EU-LFS 2025, NACE section x ISCO-08 major group, Estonia) and lfsa_egai2d (ISCO 2-digit), with the IMF exposure/complementarity occupation mapping",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_eisn2?geo=EE&time=2025&sex=T&unit=THS_PER&age=Y_GE15",
+      "note": "LFS employed 40.2k. See ai_exposure_manufacturing for the method.",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_replace_info_comm": {
+      "label": "Exposed and at risk of replacement: information and communication",
+      "value": 41.126,
+      "unit": "percent",
+      "basis": "Share of all employed persons",
+      "source": "Derived: Eurostat lfsa_eisn2 (EU-LFS 2025, NACE section x ISCO-08 major group, Estonia) and lfsa_egai2d (ISCO 2-digit), with the IMF exposure/complementarity occupation mapping",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_eisn2?geo=EE&time=2025&sex=T&unit=THS_PER&age=Y_GE15",
+      "note": "Uses the national mix of professionals, so rough.",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_exposed_persons_info_comm": {
+      "label": "Workers in AI-exposed jobs: information and communication",
+      "value": 34.434,
+      "unit": "persons_thousands",
+      "basis": "",
+      "source": "Derived: ai_exposure x national-accounts employment",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_eisn2?geo=EE&time=2025&sex=T&unit=THS_PER&age=Y_GE15",
+      "note": "37.5k x 91.9%.",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_exposed_wagebill_info_comm": {
+      "label": "Wages in AI-exposed jobs: information and communication",
+      "value": 1.3885,
+      "unit": "LCU_bn",
+      "basis": "",
+      "source": "Derived: ai_exposure x wages and salaries (D11)",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_eisn2?geo=EE&time=2025&sex=T&unit=THS_PER&age=Y_GE15",
+      "note": "1.510 bn x 91.9%. Assumes exposed jobs earn the industry average; they mostly earn more.",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_exposure_finance": {
+      "label": "Jobs highly exposed to AI: finance and insurance",
+      "value": 96.894,
+      "unit": "percent",
+      "basis": "Share of employed persons (15+, 2025) in ISCO 1-4",
+      "source": "Derived: Eurostat lfsa_eisn2 (EU-LFS 2025, NACE section x ISCO-08 major group, Estonia) and lfsa_egai2d (ISCO 2-digit), with the IMF exposure/complementarity occupation mapping",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_eisn2?geo=EE&time=2025&sex=T&unit=THS_PER&age=Y_GE15",
+      "note": "LFS employed 16.1k. See ai_exposure_manufacturing for the method.",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_replace_finance": {
+      "label": "Exposed and at risk of replacement: finance and insurance",
+      "value": 48.612,
+      "unit": "percent",
+      "basis": "Share of all employed persons",
+      "source": "Derived: Eurostat lfsa_eisn2 (EU-LFS 2025, NACE section x ISCO-08 major group, Estonia) and lfsa_egai2d (ISCO 2-digit), with the IMF exposure/complementarity occupation mapping",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_eisn2?geo=EE&time=2025&sex=T&unit=THS_PER&age=Y_GE15",
+      "note": "Uses the national mix of professionals, so rough.",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_exposed_persons_finance": {
+      "label": "Workers in AI-exposed jobs: finance and insurance",
+      "value": 16.375,
+      "unit": "persons_thousands",
+      "basis": "",
+      "source": "Derived: ai_exposure x national-accounts employment",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_eisn2?geo=EE&time=2025&sex=T&unit=THS_PER&age=Y_GE15",
+      "note": "16.9k x 96.9%.",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_exposed_wagebill_finance": {
+      "label": "Wages in AI-exposed jobs: finance and insurance",
+      "value": 0.5833,
+      "unit": "LCU_bn",
+      "basis": "",
+      "source": "Derived: ai_exposure x wages and salaries (D11)",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_eisn2?geo=EE&time=2025&sex=T&unit=THS_PER&age=Y_GE15",
+      "note": "0.602 bn x 96.9%. Assumes exposed jobs earn the industry average; they mostly earn more.",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_exposure_real_estate": {
+      "label": "Jobs highly exposed to AI: real estate",
+      "value": 58.511,
+      "unit": "percent",
+      "basis": "Share of employed persons (15+, 2025) in ISCO 1-4",
+      "source": "Derived: Eurostat lfsa_eisn2 (EU-LFS 2025, NACE section x ISCO-08 major group, Estonia) and lfsa_egai2d (ISCO 2-digit), with the IMF exposure/complementarity occupation mapping",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_eisn2?geo=EE&time=2025&sex=T&unit=THS_PER&age=Y_GE15",
+      "note": "LFS employed 12.9k. See ai_exposure_manufacturing for the method.",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_replace_real_estate": {
+      "label": "Exposed and at risk of replacement: real estate",
+      "value": 8.5993,
+      "unit": "percent",
+      "basis": "Share of all employed persons",
+      "source": "Derived: Eurostat lfsa_eisn2 (EU-LFS 2025, NACE section x ISCO-08 major group, Estonia) and lfsa_egai2d (ISCO 2-digit), with the IMF exposure/complementarity occupation mapping",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_eisn2?geo=EE&time=2025&sex=T&unit=THS_PER&age=Y_GE15",
+      "note": "Uses the national mix of professionals, so rough.",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_exposed_persons_real_estate": {
+      "label": "Workers in AI-exposed jobs: real estate",
+      "value": 7.0213,
+      "unit": "persons_thousands",
+      "basis": "",
+      "source": "Derived: ai_exposure x national-accounts employment",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_eisn2?geo=EE&time=2025&sex=T&unit=THS_PER&age=Y_GE15",
+      "note": "12.0k x 58.5%.",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_exposed_wagebill_real_estate": {
+      "label": "Wages in AI-exposed jobs: real estate",
+      "value": 0.1203,
+      "unit": "LCU_bn",
+      "basis": "",
+      "source": "Derived: ai_exposure x wages and salaries (D11)",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_eisn2?geo=EE&time=2025&sex=T&unit=THS_PER&age=Y_GE15",
+      "note": "0.206 bn x 58.5%. Assumes exposed jobs earn the industry average; they mostly earn more.",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_exposure_public_services": {
+      "label": "Jobs highly exposed to AI: public administration, education, health",
+      "value": 72.399,
+      "unit": "percent",
+      "basis": "Share of employed persons (15+, 2025) in ISCO 1-4",
+      "source": "Derived: Eurostat lfsa_eisn2 (EU-LFS 2025, NACE section x ISCO-08 major group, Estonia) and lfsa_egai2d (ISCO 2-digit), with the IMF exposure/complementarity occupation mapping",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_eisn2?geo=EE&time=2025&sex=T&unit=THS_PER&age=Y_GE15",
+      "note": "LFS employed 155.0k. See ai_exposure_manufacturing for the method.",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_replace_public_services": {
+      "label": "Exposed and at risk of replacement: public administration, education, health",
+      "value": 9.9344,
+      "unit": "percent",
+      "basis": "Share of all employed persons",
+      "source": "Derived: Eurostat lfsa_eisn2 (EU-LFS 2025, NACE section x ISCO-08 major group, Estonia) and lfsa_egai2d (ISCO 2-digit), with the IMF exposure/complementarity occupation mapping",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_eisn2?geo=EE&time=2025&sex=T&unit=THS_PER&age=Y_GE15",
+      "note": "Uses the national mix of professionals, so rough.",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_exposed_persons_public_services": {
+      "label": "Workers in AI-exposed jobs: public administration, education, health",
+      "value": 115.636,
+      "unit": "persons_thousands",
+      "basis": "",
+      "source": "Derived: ai_exposure x national-accounts employment",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_eisn2?geo=EE&time=2025&sex=T&unit=THS_PER&age=Y_GE15",
+      "note": "159.7k x 72.4%.",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_exposed_wagebill_public_services": {
+      "label": "Wages in AI-exposed jobs: public administration, education, health",
+      "value": 2.7979,
+      "unit": "LCU_bn",
+      "basis": "",
+      "source": "Derived: ai_exposure x wages and salaries (D11)",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_eisn2?geo=EE&time=2025&sex=T&unit=THS_PER&age=Y_GE15",
+      "note": "3.865 bn x 72.4%. Assumes exposed jobs earn the industry average; they mostly earn more.",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_exposure_agriculture": {
+      "label": "Jobs highly exposed to AI: agriculture and forestry",
+      "value": 20.038,
+      "unit": "percent",
+      "basis": "Share of employed persons (15+, 2025) in ISCO 1-4",
+      "source": "Derived: Eurostat lfsa_eisn2 (EU-LFS 2025, NACE section x ISCO-08 major group, Estonia) and lfsa_egai2d (ISCO 2-digit), with the IMF exposure/complementarity occupation mapping",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_eisn2?geo=EE&time=2025&sex=T&unit=THS_PER&age=Y_GE15",
+      "note": "LFS employed 19.7k. See ai_exposure_manufacturing for the method.",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_replace_agriculture": {
+      "label": "Exposed and at risk of replacement: agriculture and forestry",
+      "value": 5.7244,
+      "unit": "percent",
+      "basis": "Share of all employed persons",
+      "source": "Derived: Eurostat lfsa_eisn2 (EU-LFS 2025, NACE section x ISCO-08 major group, Estonia) and lfsa_egai2d (ISCO 2-digit), with the IMF exposure/complementarity occupation mapping",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_eisn2?geo=EE&time=2025&sex=T&unit=THS_PER&age=Y_GE15",
+      "note": "Uses the national mix of professionals, so rough.",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_exposed_persons_agriculture": {
+      "label": "Workers in AI-exposed jobs: agriculture and forestry",
+      "value": 3.9033,
+      "unit": "persons_thousands",
+      "basis": "",
+      "source": "Derived: ai_exposure x national-accounts employment",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_eisn2?geo=EE&time=2025&sex=T&unit=THS_PER&age=Y_GE15",
+      "note": "19.5k x 20.0%.",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_exposed_wagebill_agriculture": {
+      "label": "Wages in AI-exposed jobs: agriculture and forestry",
+      "value": 0.0599,
+      "unit": "LCU_bn",
+      "basis": "",
+      "source": "Derived: ai_exposure x wages and salaries (D11)",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_eisn2?geo=EE&time=2025&sex=T&unit=THS_PER&age=Y_GE15",
+      "note": "0.299 bn x 20.0%. Assumes exposed jobs earn the industry average; they mostly earn more.",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_exposure_business_services": {
+      "label": "Jobs highly exposed to AI: professional and business services",
+      "value": 65.765,
+      "unit": "percent",
+      "basis": "Share of employed persons (15+, 2025) in ISCO 1-4",
+      "source": "Derived: Eurostat lfsa_eisn2 (EU-LFS 2025, NACE section x ISCO-08 major group, Estonia) and lfsa_egai2d (ISCO 2-digit), with the IMF exposure/complementarity occupation mapping",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_eisn2?geo=EE&time=2025&sex=T&unit=THS_PER&age=Y_GE15",
+      "note": "LFS employed 61.3k. See ai_exposure_manufacturing for the method.",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_replace_business_services": {
+      "label": "Exposed and at risk of replacement: professional and business services",
+      "value": 28.88,
+      "unit": "percent",
+      "basis": "Share of all employed persons",
+      "source": "Derived: Eurostat lfsa_eisn2 (EU-LFS 2025, NACE section x ISCO-08 major group, Estonia) and lfsa_egai2d (ISCO 2-digit), with the IMF exposure/complementarity occupation mapping",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_eisn2?geo=EE&time=2025&sex=T&unit=THS_PER&age=Y_GE15",
+      "note": "Uses the national mix of professionals, so rough.",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_exposed_persons_business_services": {
+      "label": "Workers in AI-exposed jobs: professional and business services",
+      "value": 38.913,
+      "unit": "persons_thousands",
+      "basis": "",
+      "source": "Derived: ai_exposure x national-accounts employment",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_eisn2?geo=EE&time=2025&sex=T&unit=THS_PER&age=Y_GE15",
+      "note": "59.2k x 65.8%.",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_exposed_wagebill_business_services": {
+      "label": "Wages in AI-exposed jobs: professional and business services",
+      "value": 1.1244,
+      "unit": "LCU_bn",
+      "basis": "",
+      "source": "Derived: ai_exposure x wages and salaries (D11)",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_eisn2?geo=EE&time=2025&sex=T&unit=THS_PER&age=Y_GE15",
+      "note": "1.710 bn x 65.8%. Assumes exposed jobs earn the industry average; they mostly earn more.",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_exposure_transport": {
+      "label": "Jobs highly exposed to AI: transport and storage",
+      "value": 42.447,
+      "unit": "percent",
+      "basis": "Share of employed persons (15+, 2025) in ISCO 1-4",
+      "source": "Derived: Eurostat lfsa_eisn2 (EU-LFS 2025, NACE section x ISCO-08 major group, Estonia) and lfsa_egai2d (ISCO 2-digit), with the IMF exposure/complementarity occupation mapping",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_eisn2?geo=EE&time=2025&sex=T&unit=THS_PER&age=Y_GE15",
+      "note": "LFS employed 52.3k. See ai_exposure_manufacturing for the method.",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_replace_transport": {
+      "label": "Exposed and at risk of replacement: transport and storage",
+      "value": 28.773,
+      "unit": "percent",
+      "basis": "Share of all employed persons",
+      "source": "Derived: Eurostat lfsa_eisn2 (EU-LFS 2025, NACE section x ISCO-08 major group, Estonia) and lfsa_egai2d (ISCO 2-digit), with the IMF exposure/complementarity occupation mapping",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_eisn2?geo=EE&time=2025&sex=T&unit=THS_PER&age=Y_GE15",
+      "note": "Uses the national mix of professionals, so rough.",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_exposed_persons_transport": {
+      "label": "Workers in AI-exposed jobs: transport and storage",
+      "value": 20.451,
+      "unit": "persons_thousands",
+      "basis": "",
+      "source": "Derived: ai_exposure x national-accounts employment",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_eisn2?geo=EE&time=2025&sex=T&unit=THS_PER&age=Y_GE15",
+      "note": "48.2k x 42.4%.",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_exposed_wagebill_transport": {
+      "label": "Wages in AI-exposed jobs: transport and storage",
+      "value": 0.3822,
+      "unit": "LCU_bn",
+      "basis": "",
+      "source": "Derived: ai_exposure x wages and salaries (D11)",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_eisn2?geo=EE&time=2025&sex=T&unit=THS_PER&age=Y_GE15",
+      "note": "0.900 bn x 42.4%. Assumes exposed jobs earn the industry average; they mostly earn more.",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_exposure_other": {
+      "label": "Jobs highly exposed to AI: energy, water, arts and other services",
+      "value": 50.413,
+      "unit": "percent",
+      "basis": "Share of employed persons (15+, 2025) in ISCO 1-4",
+      "source": "Derived: Eurostat lfsa_eisn2 (EU-LFS 2025, NACE section x ISCO-08 major group, Estonia) and lfsa_egai2d (ISCO 2-digit), with the IMF exposure/complementarity occupation mapping",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_eisn2?geo=EE&time=2025&sex=T&unit=THS_PER&age=Y_GE15",
+      "note": "LFS employed 49.5k. See ai_exposure_manufacturing for the method.",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_replace_other": {
+      "label": "Exposed and at risk of replacement: energy, water, arts and other services",
+      "value": 22.298,
+      "unit": "percent",
+      "basis": "Share of all employed persons",
+      "source": "Derived: Eurostat lfsa_eisn2 (EU-LFS 2025, NACE section x ISCO-08 major group, Estonia) and lfsa_egai2d (ISCO 2-digit), with the IMF exposure/complementarity occupation mapping",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_eisn2?geo=EE&time=2025&sex=T&unit=THS_PER&age=Y_GE15",
+      "note": "Uses the national mix of professionals, so rough.",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_exposed_persons_other": {
+      "label": "Workers in AI-exposed jobs: energy, water, arts and other services",
+      "value": 21.668,
+      "unit": "persons_thousands",
+      "basis": "",
+      "source": "Derived: ai_exposure x national-accounts employment",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_eisn2?geo=EE&time=2025&sex=T&unit=THS_PER&age=Y_GE15",
+      "note": "43.0k x 50.4%.",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_exposed_wagebill_other": {
+      "label": "Wages in AI-exposed jobs: energy, water, arts and other services",
+      "value": 0.2971,
+      "unit": "LCU_bn",
+      "basis": "",
+      "source": "Derived: ai_exposure x wages and salaries (D11)",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_eisn2?geo=EE&time=2025&sex=T&unit=THS_PER&age=Y_GE15",
+      "note": "0.589 bn x 50.4%. Assumes exposed jobs earn the industry average; they mostly earn more.",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_exposed_share_total": {
+      "label": "Jobs highly exposed to AI",
+      "value": 50.782,
+      "unit": "percent",
+      "basis": "Share of employed persons (15+, 2025) in highly exposed occupations (ISCO 1-4)",
+      "source": "Derived: Eurostat lfsa_eisn2 (EU-LFS 2025, NACE section x ISCO-08 major group, Estonia) and lfsa_egai2d (ISCO 2-digit), with the IMF exposure/complementarity occupation mapping",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_eisn2?geo=EE&time=2025&sex=T&unit=THS_PER&age=Y_GE15",
+      "note": "Own estimate, following the method used for the other countries on this site: highly exposed = ISCO 1-4 (managers, professionals, technicians, clerks), after the IMF framework (Pizzinelli et al. 2023, Cazzaniga et al. 2024). At risk (exposed, low complementarity) = clerks (ISCO 4) + business/administration and ICT professionals (ISCO 24+25: 61.6% of professionals outside health and teaching, national mix) + ICT technicians (ISCO 35: 6.4% of ISCO 3). Teaching professionals (ISCO 23) are placed in education and health professionals (ISCO 22) in health. Estonia's LFS sample is small and many industry x occupation cells are suppressed; each section's suppressed cells are filled by splitting the unexplained remainder in proportion to national occupation totals. No IMF/OECD/Eesti Pank paper publishes these shares for Estonia. LFS employed with known industry: 696.8k. Cross-check: IMF puts advanced economies at about 60%.",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_replace_share_total": {
+      "label": "Exposed, at risk of replacement",
+      "value": 16.477,
+      "unit": "percent",
+      "basis": "High exposure, low complementarity",
+      "source": "Derived: Eurostat lfsa_eisn2 (EU-LFS 2025, NACE section x ISCO-08 major group, Estonia) and lfsa_egai2d (ISCO 2-digit), with the IMF exposure/complementarity occupation mapping",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_eisn2?geo=EE&time=2025&sex=T&unit=THS_PER&age=Y_GE15",
+      "note": "",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_helped_share_total": {
+      "label": "Exposed, likely helped by AI",
+      "value": 34.305,
+      "unit": "percent",
+      "basis": "High exposure, high complementarity",
+      "source": "Derived: Eurostat lfsa_eisn2 (EU-LFS 2025, NACE section x ISCO-08 major group, Estonia) and lfsa_egai2d (ISCO 2-digit), with the IMF exposure/complementarity occupation mapping",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_eisn2?geo=EE&time=2025&sex=T&unit=THS_PER&age=Y_GE15",
+      "note": "",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_low_share_total": {
+      "label": "Low exposure to AI",
+      "value": 49.218,
+      "unit": "percent",
+      "basis": "",
+      "source": "Derived: Eurostat lfsa_eisn2 (EU-LFS 2025, NACE section x ISCO-08 major group, Estonia) and lfsa_egai2d (ISCO 2-digit), with the IMF exposure/complementarity occupation mapping",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_eisn2?geo=EE&time=2025&sex=T&unit=THS_PER&age=Y_GE15",
+      "note": "",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_exposed_persons_total": {
+      "label": "Workers in AI-exposed jobs",
+      "value": 349.089,
+      "unit": "persons_thousands",
+      "basis": "",
+      "source": "Derived: ai_exposed_share_total x employed persons",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_eisn2?geo=EE&time=2025&sex=T&unit=THS_PER&age=Y_GE15",
+      "note": "687.42k x 50.8%.",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_replace_persons_total": {
+      "label": "Workers exposed and at risk of replacement",
+      "value": 113.267,
+      "unit": "persons_thousands",
+      "basis": "",
+      "source": "Derived",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_eisn2?geo=EE&time=2025&sex=T&unit=THS_PER&age=Y_GE15",
+      "note": "",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_helped_persons_total": {
+      "label": "Workers exposed and likely helped",
+      "value": 235.822,
+      "unit": "persons_thousands",
+      "basis": "",
+      "source": "Derived",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_eisn2?geo=EE&time=2025&sex=T&unit=THS_PER&age=Y_GE15",
+      "note": "",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_exposed_wagebill_total": {
+      "label": "Wages in AI-exposed jobs",
+      "value": 8.0663,
+      "unit": "LCU_bn",
+      "basis": "",
+      "source": "Derived: ai_exposed_share_total x wages and salaries (D11)",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_eisn2?geo=EE&time=2025&sex=T&unit=THS_PER&age=Y_GE15",
+      "note": "15.884 bn x 50.8%.",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_income_tax_exposed": {
+      "label": "Income tax on wages in AI-exposed jobs",
+      "value": 1.1805,
+      "unit": "LCU_bn",
+      "basis": "",
+      "source": "Derived: ai_exposed_wagebill_total x (personal income tax / compensation of employees)",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_eisn2?geo=EE&time=2025&sex=T&unit=THS_PER&age=Y_GE15",
+      "note": "Average rate 14.6%. Social tax (33% on top of pay) would add much more.",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_exposed_share_men": {
+      "label": "Men in highly exposed jobs",
+      "value": 43.675,
+      "unit": "percent",
+      "basis": "2025",
+      "source": "Derived: Eurostat lfsa_egai2d, ISCO 1-4 share by sex",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_egai2d?geo=EE&time=2025&unit=THS_PER&age=Y_GE15&sex=M&sex=F&isco08=TOTAL&isco08=OC1&isco08=OC2&isco08=OC3&isco08=OC4",
+      "note": "Women are far more often professionals (teachers, health and business professionals).",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_exposed_share_women": {
+      "label": "Women in highly exposed jobs",
+      "value": 60.456,
+      "unit": "percent",
+      "basis": "2025",
+      "source": "Derived: Eurostat lfsa_egai2d, ISCO 1-4 share by sex",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_egai2d?geo=EE&time=2025&unit=THS_PER&age=Y_GE15&sex=M&sex=F&isco08=TOTAL&isco08=OC1&isco08=OC2&isco08=OC3&isco08=OC4",
+      "note": "Women are far more often professionals (teachers, health and business professionals).",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_firms_using_2025": {
+      "label": "Firms using AI, 2025",
+      "value": 22.2,
+      "unit": "percent",
+      "basis": "Enterprises with 10+ persons employed",
+      "source": "Statistics Estonia IT149, enterprises (10+ persons employed) using at least one AI technology, 2025",
+      "url": "https://andmed.stat.ee/en/stat/majandus__infotehnoloogia__infotehnoloogia-ettevettes/IT149",
+      "note": "13.9% in 2024. Eurostat (isoc_eb_ai, excl. finance) gives 23.4%.",
+      "derived": false,
+      "tier": "official"
+    },
+    "ai_firms_using_manufacturing": {
+      "label": "Firms using AI, 2025 (manufacturing)",
+      "value": 21.2,
+      "unit": "percent",
+      "basis": "2025",
+      "source": "Statistics Estonia IT149, enterprises (10+ persons employed) using at least one AI technology, 2025",
+      "url": "https://andmed.stat.ee/en/stat/majandus__infotehnoloogia__infotehnoloogia-ettevettes/IT149",
+      "note": "",
+      "derived": false,
+      "tier": "official"
+    },
+    "ai_firms_using_construction": {
+      "label": "Firms using AI, 2025 (construction)",
+      "value": 16.4,
+      "unit": "percent",
+      "basis": "2025",
+      "source": "Statistics Estonia IT149, enterprises (10+ persons employed) using at least one AI technology, 2025",
+      "url": "https://andmed.stat.ee/en/stat/majandus__infotehnoloogia__infotehnoloogia-ettevettes/IT149",
+      "note": "",
+      "derived": false,
+      "tier": "official"
+    },
+    "ai_firms_using_wholesale_retail": {
+      "label": "Firms using AI, 2025 (wholesale and retail)",
+      "value": 17.4,
+      "unit": "percent",
+      "basis": "2025",
+      "source": "Statistics Estonia IT149, enterprises (10+ persons employed) using at least one AI technology, 2025",
+      "url": "https://andmed.stat.ee/en/stat/majandus__infotehnoloogia__infotehnoloogia-ettevettes/IT149",
+      "note": "",
+      "derived": false,
+      "tier": "official"
+    },
+    "ai_firms_using_information_communication": {
+      "label": "Firms using AI, 2025 (information and communication)",
+      "value": 56,
+      "unit": "percent",
+      "basis": "2025",
+      "source": "Statistics Estonia IT149, enterprises (10+ persons employed) using at least one AI technology, 2025",
+      "url": "https://andmed.stat.ee/en/stat/majandus__infotehnoloogia__infotehnoloogia-ettevettes/IT149",
+      "note": "",
+      "derived": false,
+      "tier": "official"
+    },
+    "ai_firms_using_financial_services": {
+      "label": "Firms using AI, 2025 (finance)",
+      "value": 57.7,
+      "unit": "percent",
+      "basis": "2025",
+      "source": "Statistics Estonia IT149, enterprises (10+ persons employed) using at least one AI technology, 2025",
+      "url": "https://andmed.stat.ee/en/stat/majandus__infotehnoloogia__infotehnoloogia-ettevettes/IT149",
+      "note": "",
+      "derived": false,
+      "tier": "official"
+    },
+    "ai_firms_using_hightech_services": {
+      "label": "Firms using AI, 2025 (ICT sector)",
+      "value": 54.7,
+      "unit": "percent",
+      "basis": "2025",
+      "source": "Statistics Estonia IT149, enterprises (10+ persons employed) using at least one AI technology, 2025",
+      "url": "https://andmed.stat.ee/en/stat/majandus__infotehnoloogia__infotehnoloogia-ettevettes/IT149",
+      "note": "",
+      "derived": false,
+      "tier": "official"
+    },
+    "ai_firms_using_professional": {
+      "label": "Firms using AI, 2025 (professional services)",
+      "value": 51,
+      "unit": "percent",
+      "basis": "2025",
+      "source": "Statistics Estonia IT149, enterprises (10+ persons employed) using at least one AI technology, 2025",
+      "url": "https://andmed.stat.ee/en/stat/majandus__infotehnoloogia__infotehnoloogia-ettevettes/IT149",
+      "note": "",
+      "derived": false,
+      "tier": "official"
+    },
+    "ai_firms_using_transport": {
+      "label": "Firms using AI, 2025 (transport)",
+      "value": 13.4,
+      "unit": "percent",
+      "basis": "2025",
+      "source": "Statistics Estonia IT149, enterprises (10+ persons employed) using at least one AI technology, 2025",
+      "url": "https://andmed.stat.ee/en/stat/majandus__infotehnoloogia__infotehnoloogia-ettevettes/IT149",
+      "note": "",
+      "derived": false,
+      "tier": "official"
+    },
+    "ai_firms_using_accommodation_food": {
+      "label": "Firms using AI, 2025 (hotels and restaurants)",
+      "value": 14.5,
+      "unit": "percent",
+      "basis": "2025",
+      "source": "Statistics Estonia IT149, enterprises (10+ persons employed) using at least one AI technology, 2025",
+      "url": "https://andmed.stat.ee/en/stat/majandus__infotehnoloogia__infotehnoloogia-ettevettes/IT149",
+      "note": "",
+      "derived": false,
+      "tier": "official"
+    },
+    "ai_firms_using_admin_support": {
+      "label": "Firms using AI, 2025 (administrative services)",
+      "value": 19.1,
+      "unit": "percent",
+      "basis": "2025",
+      "source": "Statistics Estonia IT149, enterprises (10+ persons employed) using at least one AI technology, 2025",
+      "url": "https://andmed.stat.ee/en/stat/majandus__infotehnoloogia__infotehnoloogia-ettevettes/IT149",
+      "note": "",
+      "derived": false,
+      "tier": "official"
+    },
+    "ai_firms_using_health_social": {
+      "label": "Firms using AI, 2025 (health and social care)",
+      "value": 22.3,
+      "unit": "percent",
+      "basis": "2025",
+      "source": "Statistics Estonia IT149, enterprises (10+ persons employed) using at least one AI technology, 2025",
+      "url": "https://andmed.stat.ee/en/stat/majandus__infotehnoloogia__infotehnoloogia-ettevettes/IT149",
+      "note": "",
+      "derived": false,
+      "tier": "official"
+    },
+    "ai_firms_using_energy_water": {
+      "label": "Firms using AI, 2025 (energy)",
+      "value": 24.7,
+      "unit": "percent",
+      "basis": "2025",
+      "source": "Statistics Estonia IT149, enterprises (10+ persons employed) using at least one AI technology, 2025",
+      "url": "https://andmed.stat.ee/en/stat/majandus__infotehnoloogia__infotehnoloogia-ettevettes/IT149",
+      "note": "",
+      "derived": false,
+      "tier": "official"
+    },
+    "ai_firms_using_education": {
+      "label": "Firms using AI, 2025 (education)",
+      "value": 46.1,
+      "unit": "percent",
+      "basis": "2025",
+      "source": "Statistics Estonia IT149, enterprises (10+ persons employed) using at least one AI technology, 2025",
+      "url": "https://andmed.stat.ee/en/stat/majandus__infotehnoloogia__infotehnoloogia-ettevettes/IT149",
+      "note": "",
+      "derived": false,
+      "tier": "official"
+    },
+    "ai_firms_using_agriculture": {
+      "label": "Firms using AI, 2025 (agriculture)",
+      "value": 1.5,
+      "unit": "percent",
+      "basis": "2025",
+      "source": "Statistics Estonia IT149, enterprises (10+ persons employed) using at least one AI technology, 2025",
+      "url": "https://andmed.stat.ee/en/stat/majandus__infotehnoloogia__infotehnoloogia-ettevettes/IT149",
+      "note": "",
+      "derived": false,
+      "tier": "official"
+    },
+    "ai_firms_using_real_estate": {
+      "label": "Firms using AI, 2025 (real estate)",
+      "value": 23.2,
+      "unit": "percent",
+      "basis": "2025",
+      "source": "Statistics Estonia IT149, enterprises (10+ persons employed) using at least one AI technology, 2025",
+      "url": "https://andmed.stat.ee/en/stat/majandus__infotehnoloogia__infotehnoloogia-ettevettes/IT149",
+      "note": "",
+      "derived": false,
+      "tier": "official"
+    },
+    "ai_firms_using_wood_paper": {
+      "label": "Firms using AI, 2025 (wood, paper and printing)",
+      "value": 21.4,
+      "unit": "percent",
+      "basis": "2025",
+      "source": "Statistics Estonia IT149, enterprises (10+ persons employed) using at least one AI technology, 2025",
+      "url": "https://andmed.stat.ee/en/stat/majandus__infotehnoloogia__infotehnoloogia-ettevettes/IT149",
+      "note": "",
+      "derived": false,
+      "tier": "official"
+    },
+    "ai_firms_using_electronics": {
+      "label": "Firms using AI, 2025 (electronics)",
+      "value": 46.2,
+      "unit": "percent",
+      "basis": "2025",
+      "source": "Statistics Estonia IT149, enterprises (10+ persons employed) using at least one AI technology, 2025",
+      "url": "https://andmed.stat.ee/en/stat/majandus__infotehnoloogia__infotehnoloogia-ettevettes/IT149",
+      "note": "",
+      "derived": false,
+      "tier": "official"
+    },
+    "ai_firms_using_eu_2025": {
+      "label": "Firms using AI, 2025, EU-27",
+      "value": 19.95,
+      "unit": "percent",
+      "basis": "2025",
+      "source": "Eurostat isoc_eb_ai, E_AI_TANY, GE10, excl. finance",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_eb_ai?geo=EE&geo=EU27_2020&indic_is=E_AI_TANY&unit=PC_ENT&size_emp=GE10&nace_r2=C10-S951_X_K&sinceTimePeriod=2024",
+      "note": "Estonia on the same basis 23.4%.",
+      "derived": false,
+      "tier": "official"
+    },
+    "ai_firms_using_ee_eurostat_2025": {
+      "label": "Firms using AI, 2025, Estonia (Eurostat basis)",
+      "value": 23.4,
+      "unit": "percent",
+      "basis": "2025",
+      "source": "Eurostat isoc_eb_ai",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_eb_ai?geo=EE&geo=EU27_2020&indic_is=E_AI_TANY&unit=PC_ENT&size_emp=GE10&nace_r2=C10-S951_X_K&sinceTimePeriod=2024",
+      "note": "",
+      "derived": false,
+      "tier": "official"
+    },
+    "ai_capital_raised_2025": {
+      "label": "Capital raised by Estonian startups, 2025",
+      "value": 0.3099,
+      "unit": "LCU_bn",
+      "basis": "Investment into the Estonian startup sector, 2025",
+      "source": "Startup Estonia (Ministry of Economic Affairs programme), release of 5 Feb 2026",
+      "url": "https://startupestonia.ee/estonian-government-launches-a-new-engine-of-economic-growth-with-e126-million/",
+      "note": "Crowdsourced deal data; excludes undisclosed deals. Tech.eu counts 386 m equity for 2025 with a different definition.",
+      "derived": false,
+      "tier": "industry"
+    },
+    "deeptech_share_of_capital": {
+      "label": "Share of startup investment going to deep tech",
+      "value": 52,
+      "unit": "percent",
+      "basis": "2025",
+      "source": "Startup Estonia, 5 Feb 2026",
+      "url": "https://startupestonia.ee/estonian-government-launches-a-new-engine-of-economic-growth-with-e126-million/",
+      "note": "Nearly 161 m EUR.",
+      "derived": false,
+      "tier": "industry"
+    },
+    "deeptech_capital_2025": {
+      "label": "Capital raised by deep-tech startups",
+      "value": 0.161,
+      "unit": "LCU_bn",
+      "basis": "2025",
+      "source": "Startup Estonia, 5 Feb 2026",
+      "url": "https://startupestonia.ee/estonian-government-launches-a-new-engine-of-economic-growth-with-e126-million/",
+      "note": "",
+      "derived": false,
+      "tier": "industry"
+    },
+    "startups_count": {
+      "label": "Companies in the Estonian startup sector",
+      "value": 1620,
+      "unit": "count",
+      "basis": "Early 2026",
+      "source": "Startup Estonia, 5 Feb 2026",
+      "url": "https://startupestonia.ee/estonian-government-launches-a-new-engine-of-economic-growth-with-e126-million/",
+      "note": "216 of them deep tech.",
+      "derived": false,
+      "tier": "industry"
+    },
+    "deeptech_labour_taxes_2025": {
+      "label": "Labour taxes paid by deep-tech startups",
+      "value": 0.068,
+      "unit": "LCU_bn",
+      "basis": "2025",
+      "source": "Startup Estonia, 5 Feb 2026",
+      "url": "https://startupestonia.ee/estonian-government-launches-a-new-engine-of-economic-growth-with-e126-million/",
+      "note": "+27% on 2024.",
+      "derived": false,
+      "tier": "industry"
+    },
+    "startup_employees_2025": {
+      "label": "People employed by Estonian startups (Q3 2025)",
+      "value": 15.023,
+      "unit": "persons_thousands",
+      "basis": "Employees, Q3 2025",
+      "source": "Startup Estonia, Q3 2025 sector report (Tax and Customs Board data)",
+      "url": "https://startupestonia.ee/the-third-quarter-of-2025-for-the-estonian-startup-sector-productivity-gains-tax-resilience-and-deeptech-momentum/",
+      "note": "Flat for four years while turnover grew; startups employ about 2% of workers.",
+      "derived": false,
+      "tier": "industry"
+    },
+    "startup_labour_taxes_ytd_q3_2025": {
+      "label": "Labour taxes paid by startups, Jan-Sep 2025",
+      "value": 0.31,
+      "unit": "LCU_bn",
+      "basis": "Year to date Q3 2025",
+      "source": "Startup Estonia, Q3 2025 sector report",
+      "url": "https://startupestonia.ee/the-third-quarter-of-2025-for-the-estonian-startup-sector-productivity-gains-tax-resilience-and-deeptech-momentum/",
+      "note": "State taxes in all 335.5 m. Full-year 2025 not yet found.",
+      "derived": false,
+      "tier": "industry"
+    },
+    "startup_turnover_q3_2025": {
+      "label": "Startup sector turnover, Q3 2025",
+      "value": 1.173,
+      "unit": "LCU_bn",
+      "basis": "One quarter",
+      "source": "Startup Estonia, Q3 2025 sector report",
+      "url": "https://startupestonia.ee/the-third-quarter-of-2025-for-the-estonian-startup-sector-productivity-gains-tax-resilience-and-deeptech-momentum/",
+      "note": "+15% year on year.",
+      "derived": false,
+      "tier": "industry"
+    },
+    "eresidency_revenue_2025": {
+      "label": "State revenue from e-residents and their companies",
+      "value": 0.1249,
+      "unit": "LCU_bn",
+      "basis": "2025",
+      "source": "e-Residency programme (Enterprise and Innovation Foundation, state agency), 2025 results",
+      "url": "https://www.e-resident.gov.ee/blog/posts/e-residents-generated-record-state-revenue-2025/",
+      "note": "Labour taxes 54.5 m, income tax in special cases (mainly dividends) 66 m, state fees 4.3 m.",
+      "derived": false,
+      "tier": "official"
+    },
+    "eresidency_companies_2025": {
+      "label": "Companies founded by e-residents, 2025",
+      "value": 5556,
+      "unit": "count",
+      "basis": "2025",
+      "source": "e-Residency programme, 2025 results",
+      "url": "https://www.e-resident.gov.ee/blog/posts/e-residents-generated-record-state-revenue-2025/",
+      "note": "+15% on 2024; about 45,000 since 2014.",
+      "derived": false,
+      "tier": "official"
+    },
+    "foreign_owned_emp_share_ai": {
+      "label": "Employees working for foreign-owned firms",
+      "value": 20.236,
+      "unit": "percent",
+      "basis": "2025",
+      "source": "Statistics Estonia PA105",
+      "url": "https://andmed.stat.ee/en/stat/majandus__palk-ja-toojeukulu__palk__aastastatistika/PA105",
+      "note": "",
+      "derived": true,
+      "tier": "official"
+    },
+    "ai_productivity_low": {
+      "label": "AI productivity boost, low estimate",
+      "value": 0.1,
+      "unit": "pp_per_year",
+      "basis": "Extra labour-productivity growth a year",
+      "source": "SER (Dutch Social and Economic Council), 'AI en werk' (2025), p.61, summarising international studies",
+      "url": "https://www.ser.nl/-/media/ser/downloads/adviezen/2025/ai-en-werk.pdf",
+      "note": "Not an Estonian estimate: no Estonian institution has published one.",
+      "derived": false,
+      "tier": "official"
+    },
+    "ai_productivity_high": {
+      "label": "AI productivity boost, high estimate",
+      "value": 2.5,
+      "unit": "pp_per_year",
+      "basis": "",
+      "source": "SER, 'AI en werk' (2025), p.61",
+      "url": "https://www.ser.nl/-/media/ser/downloads/adviezen/2025/ai-en-werk.pdf",
+      "note": "",
+      "derived": false,
+      "tier": "official"
+    },
+    "ai_productivity_oecd_low": {
+      "label": "AI productivity boost, OECD low",
+      "value": 0.25,
+      "unit": "pp_per_year",
+      "basis": "",
+      "source": "Inklaar, ESB (2 Jul 2026), citing OECD (Filippucci, Gal and Schief 2024)",
+      "url": "https://esb.nu/productiviteitswinst-door-ai-op-microniveau-levert-nog-geen-macrowonder-op/",
+      "note": "",
+      "derived": false,
+      "tier": "estimate"
+    },
+    "ai_productivity_oecd_high": {
+      "label": "AI productivity boost, OECD high",
+      "value": 0.6,
+      "unit": "pp_per_year",
+      "basis": "",
+      "source": "Inklaar, ESB (2026), citing OECD",
+      "url": "https://esb.nu/productiviteitswinst-door-ai-op-microniveau-levert-nog-geen-macrowonder-op/",
+      "note": "",
+      "derived": false,
+      "tier": "estimate"
+    }
+  },
+  "raw": {
+    "lfsa_eisn2_2025": {
+      "TOTAL|TOTAL": 698.8,
+      "TOTAL|OC1": 51.7,
+      "TOTAL|OC2": 170.7,
+      "TOTAL|OC3": 94.9,
+      "TOTAL|OC4": 46.7,
+      "TOTAL|OC5": 94.2,
+      "TOTAL|OC6": 8.0,
+      "TOTAL|OC7": 96.3,
+      "TOTAL|OC8": 69.1,
+      "TOTAL|OC9": 64.8,
+      "TOTAL|OC0": 2.4,
+      "A|TOTAL": 19.7,
+      "A|OC3": 2.2,
+      "A|OC6": 7.1,
+      "A|OC8": 4.9,
+      "A|OC9": 2.5,
+      "C|TOTAL": 107.6,
+      "C|OC1": 7.2,
+      "C|OC2": 11.0,
+      "C|OC3": 12.4,
+      "C|OC4": 5.2,
+      "C|OC7": 34.2,
+      "C|OC8": 28.4,
+      "C|OC9": 7.7,
+      "D|TOTAL": 7.6,
+      "D|OC7": 1.9,
+      "E|TOTAL": 3.7,
+      "F|TOTAL": 58.1,
+      "F|OC1": 5.9,
+      "F|OC3": 5.7,
+      "F|OC7": 37.5,
+      "F|OC8": 4.0,
+      "F|OC9": 2.8,
+      "G|TOTAL": 94.9,
+      "G|OC1": 9.8,
+      "G|OC2": 6.6,
+      "G|OC3": 11.7,
+      "G|OC4": 8.8,
+      "G|OC5": 34.5,
+      "G|OC7": 11.9,
+      "G|OC9": 9.7,
+      "H|TOTAL": 52.3,
+      "H|OC1": 2.5,
+      "H|OC2": 3.1,
+      "H|OC3": 3.7,
+      "H|OC4": 12.9,
+      "H|OC7": 2.3,
+      "H|OC8": 24.1,
+      "H|OC9": 2.6,
+      "I|TOTAL": 29.2,
+      "I|OC1": 1.9,
+      "I|OC5": 16.2,
+      "I|OC9": 7.3,
+      "J|TOTAL": 40.2,
+      "J|OC1": 5.3,
+      "J|OC2": 25.5,
+      "J|OC3": 5.7,
+      "K|TOTAL": 16.1,
+      "K|OC1": 2.1,
+      "K|OC2": 8.2,
+      "K|OC3": 2.7,
+      "K|OC4": 2.6,
+      "L|TOTAL": 12.9,
+      "L|OC3": 6.3,
+      "L|OC9": 4.1,
+      "M|TOTAL": 35.2,
+      "M|OC1": 2.3,
+      "M|OC2": 23.3,
+      "M|OC3": 7.4,
+      "N|TOTAL": 26.1,
+      "N|OC2": 2.0,
+      "N|OC3": 2.5,
+      "N|OC5": 4.9,
+      "N|OC7": 2.4,
+      "N|OC9": 9.7,
+      "O|TOTAL": 39.1,
+      "O|OC1": 2.3,
+      "O|OC2": 13.6,
+      "O|OC3": 10.0,
+      "O|OC5": 6.4,
+      "O|OC9": 2.1,
+      "O|OC0": 2.4,
+      "P|TOTAL": 66.2,
+      "P|OC1": 3.8,
+      "P|OC2": 43.0,
+      "P|OC3": 3.8,
+      "P|OC5": 8.7,
+      "P|OC9": 5.8,
+      "Q|TOTAL": 49.7,
+      "Q|OC1": 2.0,
+      "Q|OC2": 20.6,
+      "Q|OC3": 10.3,
+      "Q|OC4": 2.1,
+      "Q|OC5": 11.1,
+      "Q|OC9": 2.9,
+      "R|TOTAL": 18.4,
+      "R|OC2": 6.2,
+      "R|OC3": 4.6,
+      "R|OC4": 2.2,
+      "S|TOTAL": 19.8,
+      "S|OC2": 2.3,
+      "S|OC5": 7.0,
+      "S|OC9": 3.7
+    },
+    "lfsa_egai2d_2025": {
+      "TOTAL": 698.8,
+      "OC1": 51.7,
+      "OC12": 5.5,
+      "OC13": 31.9,
+      "OC14": 13.2,
+      "OC2": 170.7,
+      "OC21": 21.0,
+      "OC22": 21.0,
+      "OC23": 38.7,
+      "OC24": 41.3,
+      "OC25": 27.1,
+      "OC26": 21.5,
+      "OC3": 94.9,
+      "OC31": 20.7,
+      "OC32": 7.2,
+      "OC33": 47.4,
+      "OC34": 13.5,
+      "OC35": 6.1,
+      "OC4": 46.7,
+      "OC41": 2.9,
+      "OC42": 13.4,
+      "OC43": 24.6,
+      "OC44": 5.7,
+      "OC5": 94.2,
+      "OC51": 28.3,
+      "OC52": 38.8,
+      "OC53": 18.0,
+      "OC54": 9.0,
+      "OC6": 8.0,
+      "OC61": 6.3,
+      "OC7": 96.3,
+      "OC71": 35.7,
+      "OC72": 31.3,
+      "OC73": 2.3,
+      "OC74": 14.2,
+      "OC75": 12.8,
+      "OC8": 69.1,
+      "OC81": 19.2,
+      "OC82": 8.5,
+      "OC83": 41.3,
+      "OC9": 64.8,
+      "OC91": 18.4,
+      "OC92": 3.1,
+      "OC93": 17.2,
+      "OC94": 6.9,
+      "OC96": 19.2,
+      "OC0": 2.4
+    },
+    "lfs_imputation": {
+      "A": {
+        "total": 19.7,
+        "residual_imputed": 3.0,
+        "missing": [
+          "OC0",
+          "OC1",
+          "OC2",
+          "OC4",
+          "OC5",
+          "OC7"
+        ]
+      },
+      "C": {
+        "total": 107.6,
+        "residual_imputed": 1.5,
+        "missing": [
+          "OC0",
+          "OC5",
+          "OC6"
+        ]
+      },
+      "D": {
+        "total": 7.6,
+        "residual_imputed": 5.7,
+        "missing": [
+          "OC0",
+          "OC1",
+          "OC2",
+          "OC3",
+          "OC4",
+          "OC5",
+          "OC6",
+          "OC8",
+          "OC9"
+        ]
+      },
+      "E": {
+        "total": 3.7,
+        "residual_imputed": 3.7,
+        "missing": [
+          "OC0",
+          "OC1",
+          "OC2",
+          "OC3",
+          "OC4",
+          "OC5",
+          "OC6",
+          "OC7",
+          "OC8",
+          "OC9"
+        ]
+      },
+      "F": {
+        "total": 58.1,
+        "residual_imputed": 2.2,
+        "missing": [
+          "OC0",
+          "OC2",
+          "OC4",
+          "OC5",
+          "OC6"
+        ]
+      },
+      "G": {
+        "total": 94.9,
+        "residual_imputed": 1.9,
+        "missing": [
+          "OC0",
+          "OC6",
+          "OC8"
+        ]
+      },
+      "H": {
+        "total": 52.3,
+        "residual_imputed": 1.1,
+        "missing": [
+          "OC0",
+          "OC5",
+          "OC6"
+        ]
+      },
+      "I": {
+        "total": 29.2,
+        "residual_imputed": 3.8,
+        "missing": [
+          "OC0",
+          "OC2",
+          "OC3",
+          "OC4",
+          "OC6",
+          "OC7",
+          "OC8"
+        ]
+      },
+      "J": {
+        "total": 40.2,
+        "residual_imputed": 3.7,
+        "missing": [
+          "OC0",
+          "OC4",
+          "OC5",
+          "OC6",
+          "OC7",
+          "OC8",
+          "OC9"
+        ]
+      },
+      "K": {
+        "total": 16.1,
+        "residual_imputed": 0.5,
+        "missing": [
+          "OC0",
+          "OC5",
+          "OC6",
+          "OC7",
+          "OC8",
+          "OC9"
+        ]
+      },
+      "L": {
+        "total": 12.9,
+        "residual_imputed": 2.5,
+        "missing": [
+          "OC0",
+          "OC1",
+          "OC2",
+          "OC4",
+          "OC5",
+          "OC6",
+          "OC7",
+          "OC8"
+        ]
+      },
+      "M": {
+        "total": 35.2,
+        "residual_imputed": 2.2,
+        "missing": [
+          "OC0",
+          "OC4",
+          "OC5",
+          "OC6",
+          "OC7",
+          "OC8",
+          "OC9"
+        ]
+      },
+      "N": {
+        "total": 26.1,
+        "residual_imputed": 4.6,
+        "missing": [
+          "OC0",
+          "OC1",
+          "OC4",
+          "OC6",
+          "OC8"
+        ]
+      },
+      "O": {
+        "total": 39.1,
+        "residual_imputed": 2.3,
+        "missing": [
+          "OC4",
+          "OC6",
+          "OC7",
+          "OC8"
+        ]
+      },
+      "P": {
+        "total": 66.2,
+        "residual_imputed": 1.1,
+        "missing": [
+          "OC0",
+          "OC4",
+          "OC6",
+          "OC7",
+          "OC8"
+        ]
+      },
+      "Q": {
+        "total": 49.7,
+        "residual_imputed": 0.7,
+        "missing": [
+          "OC0",
+          "OC6",
+          "OC7",
+          "OC8"
+        ]
+      },
+      "R": {
+        "total": 18.4,
+        "residual_imputed": 5.4,
+        "missing": [
+          "OC0",
+          "OC1",
+          "OC5",
+          "OC6",
+          "OC7",
+          "OC8",
+          "OC9"
+        ]
+      },
+      "S": {
+        "total": 19.8,
+        "residual_imputed": 6.8,
+        "missing": [
+          "OC0",
+          "OC1",
+          "OC3",
+          "OC4",
+          "OC6",
+          "OC7",
+          "OC8"
+        ]
+      }
+    },
+    "rho_business_ict_share_of_other_professionals": 0.6162162162162164,
+    "ict_technicians_share_of_OC3": 0.06427818756585879,
+    "by_group": {
+      "manufacturing": {
+        "lfs_emp": 107.6,
+        "exposed": 33.3,
+        "replace": 11.9
+      },
+      "construction": {
+        "lfs_emp": 58.1,
+        "exposed": 22.5,
+        "replace": 2.4
+      },
+      "trade": {
+        "lfs_emp": 124.1,
+        "exposed": 33.2,
+        "replace": 12.0
+      },
+      "info_comm": {
+        "lfs_emp": 40.2,
+        "exposed": 91.9,
+        "replace": 41.1
+      },
+      "finance": {
+        "lfs_emp": 16.1,
+        "exposed": 96.9,
+        "replace": 48.6
+      },
+      "real_estate": {
+        "lfs_emp": 12.9,
+        "exposed": 58.5,
+        "replace": 8.6
+      },
+      "public_services": {
+        "lfs_emp": 155.0,
+        "exposed": 72.4,
+        "replace": 9.9
+      },
+      "agriculture": {
+        "lfs_emp": 19.7,
+        "exposed": 20.0,
+        "replace": 5.7
+      },
+      "business_services": {
+        "lfs_emp": 61.3,
+        "exposed": 65.8,
+        "replace": 28.9
+      },
+      "transport": {
+        "lfs_emp": 52.3,
+        "exposed": 42.4,
+        "replace": 28.8
+      },
+      "other": {
+        "lfs_emp": 49.5,
+        "exposed": 50.4,
+        "replace": 22.3
+      }
+    },
+    "IT149_2025": {
+      "TOTAL": 22.2,
+      "A": 1.5,
+      "B": 12.3,
+      "C": 21.2,
+      "C10_C11": 14.1,
+      "C13-C15": 9.4,
+      "C16-C18": 21.4,
+      "C19-C23": 28,
+      "C24_C25": 25.2,
+      "C26": 46.2,
+      "C27_C28": 25.4,
+      "C29_C30": 19.4,
+      "C31-C33": 17.8,
+      "D": 24.7,
+      "E": 10.8,
+      "F": 16.4,
+      "G": 17.4,
+      "H": 13.4,
+      "I": 14.5,
+      "ICT": 54.7,
+      "J": 56,
+      "K": 57.7,
+      "L": 23.2,
+      "M": 51,
+      "N": 19.1,
+      "P": 46.1,
+      "Q": 22.3,
+      "R": 24.1,
+      "S": 14.3
+    }
+  },
+  "caveats": [
+    "AI exposure by industry is our estimate from a small survey sample; treat industry shares as rough.",
+    "Startup and e-Residency figures come from the programmes themselves (based on Tax and Customs Board data), not from official statistics tables."
+  ],
+  "gaps": [
+    "No IMF/OECD/Eesti Pank estimate of AI exposure by industry for Estonia; own estimate with heavy imputation of suppressed LFS cells (mining B has no LFS row at all and is left out).",
+    "AI share of startup funding: Startup Estonia does not split out AI; deep-tech share (52%) shown instead.",
+    "Exits/IPOs 2025, AI talent density: not found from official sources.",
+    "Skype, Wise and Bolt figures (tax paid, staff in Estonia): company reports not pulled; mentioned in text only, without numbers.",
+    "Data-centre electricity use: not published for Estonia.",
+    "AI Leap (TI-Hüpe) school programme budget: not pulled.",
+    "Productivity range is from international studies (SER, OECD), not Estonian."
+  ]
+}
