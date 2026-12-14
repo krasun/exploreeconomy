@@ -4990,7 +4990,7 @@
       "basis": "Employee jobs in C21+C26+J61+J62-J63+M72, 2024",
       "source": "Eurostat nama_10_a64_e 'National accounts employment data by industry (up to NACE A*64)', domestic concept (INE transmission; update 2-Dec-2026)",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_a64_e?geo=ES&time=2024&unit=THS_PER&unit=THS_JOB",
-      "note": "",
+      "note": "Sum the industry or sector components of this measure in the cited table for the indicated grouping.",
       "derived": true,
       "tier": "estimate"
     },
@@ -10200,7 +10200,7 @@
       "basis": "Sum over industries of employment x at-risk share",
       "source": "Derived: nama_10_a64_e x ai_replace_<industry>",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_a64_e?geo=ES&time=2025&unit=THS_PER&na_item=EMP_DC",
-      "note": "",
+      "note": "Sum the employment counts in occupations classified as exposed and at risk of replacement.",
       "derived": true,
       "tier": "estimate"
     },
@@ -10211,7 +10211,7 @@
       "basis": "Sum over industries of employment x helped share",
       "source": "Derived: nama_10_a64_e x (ai_exposure - ai_replace)",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_a64_e?geo=ES&time=2025&unit=THS_PER&na_item=EMP_DC",
-      "note": "",
+      "note": "Estimated exposed workers less those at risk of replacement.",
       "derived": true,
       "tier": "estimate"
     },
@@ -10497,7 +10497,7 @@
       "basis": "Foreign investors share of Spanish VC, 2025",
       "source": "Derived: 100 - ai_investment_domestic_share",
       "url": "https://capital-riesgo.es/en/articles/spanish-startups-raise-3-1b-in-2025-the-biggest-leap-in-venture-capital-investment-since-2022/",
-      "note": "",
+      "note": "100 - ai_investment_domestic_share.",
       "derived": true,
       "tier": "industry"
     },

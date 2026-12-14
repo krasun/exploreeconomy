@@ -18,7 +18,7 @@ const tierOf = (r: SourceRow): keyof typeof TIER | undefined =>
             <span class="src-name">{r.name}{tierOf(r) && <span class={`tier tier-${tierOf(r)}`}>{TIER[tierOf(r)!]}</span>}</span>
             <span class="src-val"><T t={r.formatted} /></span>
           </div>
-          {r.basis && <div class="src-basis">{r.basis}{r.derived && ' · derived'}</div>}
+          {(r.basis || r.derived) && <div class="src-basis">{[r.basis, r.derived && 'Derived'].filter(Boolean).join(' · ')}</div>}
           {r.note && <div class="src-note">{r.note}</div>}
           <a href={r.url} target="_blank" rel="noopener noreferrer">{r.source} ↗</a>
         </li>

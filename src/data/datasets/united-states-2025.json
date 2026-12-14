@@ -682,7 +682,8 @@
    "source": "Derived: total_tax_revenue / gdp_nominal",
    "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#W054RC",
    "derived": true,
-   "tier": "official"
+   "tier": "official",
+   "note": "Divide the indicated amount by nominal GDP for the corresponding period and multiply by 100."
   },
   "household_direct_taxes_and_contributions": {
    "label": "Personal taxes and social contributions",
@@ -744,7 +745,8 @@
    "source": "Derived: general_government_deficit / gdp_nominal",
    "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#AD01RC",
    "derived": true,
-   "tier": "official"
+   "tier": "official",
+   "note": "Divide the indicated amount by nominal GDP for the corresponding period and multiply by 100."
   },
   "federal_net_borrowing_nipa": {
    "label": "Federal net borrowing (NIPA, calendar 2025)",
@@ -1016,7 +1018,8 @@
    "source": "Derived: defense_consumption_investment / gdp_nominal",
    "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#A824RC",
    "derived": true,
-   "tier": "official"
+   "tier": "official",
+   "note": "Divide the indicated amount by nominal GDP for the corresponding period and multiply by 100."
   },
   "defense_compensation": {
    "label": "Pay of the armed forces and defence civilians",
@@ -1376,7 +1379,8 @@
    "source": "Derived: gross_public_debt / gdp_nominal",
    "url": "https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v2/accounting/od/debt_to_penny?filter=record_date:eq:2025-12-31",
    "derived": true,
-   "tier": "official"
+   "tier": "official",
+   "note": "Divide the indicated amount by nominal GDP for the corresponding period and multiply by 100."
   },
   "treasury_avg_interest_rate": {
    "label": "Average interest rate on marketable Treasury debt",
@@ -1868,7 +1872,8 @@
    "source": "Derived: current_account_balance / gdp_nominal",
    "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#A124RC",
    "derived": true,
-   "tier": "official"
+   "tier": "official",
+   "note": "Divide the indicated amount by nominal GDP for the corresponding period and multiply by 100."
   },
   "primary_income_received_abroad": {
    "label": "Income received from abroad",
@@ -1909,7 +1914,8 @@
    "source": "Derived: net_primary_income / gdp_nominal",
    "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#B645RC",
    "derived": true,
-   "tier": "official"
+   "tier": "official",
+   "note": "Divide the indicated amount by nominal GDP for the corresponding period and multiply by 100."
   },
   "interest_paid_abroad": {
    "label": "Interest paid abroad",
@@ -2110,7 +2116,8 @@
    "source": "Census Bureau, U.S. trade in goods by country, all countries (Census basis, 2025 total)",
    "url": "https://www.census.gov/foreign-trade/balance/c0004.html",
    "derived": true,
-   "tier": "official"
+   "tier": "official",
+   "note": "Goods imports from this partner less goods exports to it."
   },
   "exports_goods_mexico": {
    "label": "Goods exports to Mexico",
@@ -2137,7 +2144,8 @@
    "source": "Census Bureau, U.S. trade in goods by country, Mexico (Census basis, 2025 total)",
    "url": "https://www.census.gov/foreign-trade/balance/c2010.html",
    "derived": true,
-   "tier": "official"
+   "tier": "official",
+   "note": "Goods imports from this partner less goods exports to it."
   },
   "imports_goods_share_mexico": {
    "label": "Share of goods imports from Mexico",
@@ -2146,7 +2154,8 @@
    "source": "Derived: Census country imports / total",
    "url": "https://www.census.gov/foreign-trade/balance/c2010.html",
    "derived": true,
-   "tier": "official"
+   "tier": "official",
+   "note": "Goods trade with this partner divided by total goods trade in the same direction, multiplied by 100."
   },
   "exports_goods_share_mexico": {
    "label": "Share of goods exports to Mexico",
@@ -2155,7 +2164,8 @@
    "source": "Derived: Census country exports / total",
    "url": "https://www.census.gov/foreign-trade/balance/c2010.html",
    "derived": true,
-   "tier": "official"
+   "tier": "official",
+   "note": "Goods trade with this partner divided by total goods trade in the same direction, multiplied by 100."
   },
   "exports_goods_canada": {
    "label": "Goods exports to Canada",
@@ -2182,7 +2192,8 @@
    "source": "Census Bureau, U.S. trade in goods by country, Canada (Census basis, 2025 total)",
    "url": "https://www.census.gov/foreign-trade/balance/c1220.html",
    "derived": true,
-   "tier": "official"
+   "tier": "official",
+   "note": "Goods imports from this partner less goods exports to it."
   },
   "imports_goods_share_canada": {
    "label": "Share of goods imports from Canada",
@@ -2191,7 +2202,8 @@
    "source": "Derived: Census country imports / total",
    "url": "https://www.census.gov/foreign-trade/balance/c1220.html",
    "derived": true,
-   "tier": "official"
+   "tier": "official",
+   "note": "Goods trade with this partner divided by total goods trade in the same direction, multiplied by 100."
   },
   "exports_goods_share_canada": {
    "label": "Share of goods exports to Canada",
@@ -2200,7 +2212,8 @@
    "source": "Derived: Census country exports / total",
    "url": "https://www.census.gov/foreign-trade/balance/c1220.html",
    "derived": true,
-   "tier": "official"
+   "tier": "official",
+   "note": "Goods trade with this partner divided by total goods trade in the same direction, multiplied by 100."
   },
   "exports_goods_china": {
    "label": "Goods exports to China",
@@ -2227,7 +2240,8 @@
    "source": "Census Bureau, U.S. trade in goods by country, China (Census basis, 2025 total)",
    "url": "https://www.census.gov/foreign-trade/balance/c5700.html",
    "derived": true,
-   "tier": "official"
+   "tier": "official",
+   "note": "Goods imports from this partner less goods exports to it."
   },
   "imports_goods_share_china": {
    "label": "Share of goods imports from China",
@@ -2236,7 +2250,8 @@
    "source": "Derived: Census country imports / total",
    "url": "https://www.census.gov/foreign-trade/balance/c5700.html",
    "derived": true,
-   "tier": "official"
+   "tier": "official",
+   "note": "Goods trade with this partner divided by total goods trade in the same direction, multiplied by 100."
   },
   "exports_goods_share_china": {
    "label": "Share of goods exports to China",
@@ -2245,7 +2260,8 @@
    "source": "Derived: Census country exports / total",
    "url": "https://www.census.gov/foreign-trade/balance/c5700.html",
    "derived": true,
-   "tier": "official"
+   "tier": "official",
+   "note": "Goods trade with this partner divided by total goods trade in the same direction, multiplied by 100."
   },
   "exports_goods_eu": {
    "label": "Goods exports to the European Union",
@@ -2272,7 +2288,8 @@
    "source": "Census Bureau, U.S. trade in goods by country, the European Union (Census basis, 2025 total)",
    "url": "https://www.census.gov/foreign-trade/balance/c0003.html",
    "derived": true,
-   "tier": "official"
+   "tier": "official",
+   "note": "Goods imports from this partner less goods exports to it."
   },
   "imports_goods_share_eu": {
    "label": "Share of goods imports from the European Union",
@@ -2281,7 +2298,8 @@
    "source": "Derived: Census country imports / total",
    "url": "https://www.census.gov/foreign-trade/balance/c0003.html",
    "derived": true,
-   "tier": "official"
+   "tier": "official",
+   "note": "Goods trade with this partner divided by total goods trade in the same direction, multiplied by 100."
   },
   "exports_goods_share_eu": {
    "label": "Share of goods exports to the European Union",
@@ -2290,7 +2308,8 @@
    "source": "Derived: Census country exports / total",
    "url": "https://www.census.gov/foreign-trade/balance/c0003.html",
    "derived": true,
-   "tier": "official"
+   "tier": "official",
+   "note": "Goods trade with this partner divided by total goods trade in the same direction, multiplied by 100."
   },
   "exports_goods_japan": {
    "label": "Goods exports to Japan",
@@ -2317,7 +2336,8 @@
    "source": "Census Bureau, U.S. trade in goods by country, Japan (Census basis, 2025 total)",
    "url": "https://www.census.gov/foreign-trade/balance/c5880.html",
    "derived": true,
-   "tier": "official"
+   "tier": "official",
+   "note": "Goods imports from this partner less goods exports to it."
   },
   "imports_goods_share_japan": {
    "label": "Share of goods imports from Japan",
@@ -2326,7 +2346,8 @@
    "source": "Derived: Census country imports / total",
    "url": "https://www.census.gov/foreign-trade/balance/c5880.html",
    "derived": true,
-   "tier": "official"
+   "tier": "official",
+   "note": "Goods trade with this partner divided by total goods trade in the same direction, multiplied by 100."
   },
   "exports_goods_share_japan": {
    "label": "Share of goods exports to Japan",
@@ -2335,7 +2356,8 @@
    "source": "Derived: Census country exports / total",
    "url": "https://www.census.gov/foreign-trade/balance/c5880.html",
    "derived": true,
-   "tier": "official"
+   "tier": "official",
+   "note": "Goods trade with this partner divided by total goods trade in the same direction, multiplied by 100."
   },
   "exports_goods_vietnam": {
    "label": "Goods exports to Vietnam",
@@ -2362,7 +2384,8 @@
    "source": "Census Bureau, U.S. trade in goods by country, Vietnam (Census basis, 2025 total)",
    "url": "https://www.census.gov/foreign-trade/balance/c5520.html",
    "derived": true,
-   "tier": "official"
+   "tier": "official",
+   "note": "Goods imports from this partner less goods exports to it."
   },
   "imports_goods_share_vietnam": {
    "label": "Share of goods imports from Vietnam",
@@ -2371,7 +2394,8 @@
    "source": "Derived: Census country imports / total",
    "url": "https://www.census.gov/foreign-trade/balance/c5520.html",
    "derived": true,
-   "tier": "official"
+   "tier": "official",
+   "note": "Goods trade with this partner divided by total goods trade in the same direction, multiplied by 100."
   },
   "exports_goods_share_vietnam": {
    "label": "Share of goods exports to Vietnam",
@@ -2380,7 +2404,8 @@
    "source": "Derived: Census country exports / total",
    "url": "https://www.census.gov/foreign-trade/balance/c5520.html",
    "derived": true,
-   "tier": "official"
+   "tier": "official",
+   "note": "Goods trade with this partner divided by total goods trade in the same direction, multiplied by 100."
   },
   "exports_goods_taiwan": {
    "label": "Goods exports to Taiwan",
@@ -2407,7 +2432,8 @@
    "source": "Census Bureau, U.S. trade in goods by country, Taiwan (Census basis, 2025 total)",
    "url": "https://www.census.gov/foreign-trade/balance/c5830.html",
    "derived": true,
-   "tier": "official"
+   "tier": "official",
+   "note": "Goods imports from this partner less goods exports to it."
   },
   "imports_goods_share_taiwan": {
    "label": "Share of goods imports from Taiwan",
@@ -2416,7 +2442,8 @@
    "source": "Derived: Census country imports / total",
    "url": "https://www.census.gov/foreign-trade/balance/c5830.html",
    "derived": true,
-   "tier": "official"
+   "tier": "official",
+   "note": "Goods trade with this partner divided by total goods trade in the same direction, multiplied by 100."
   },
   "exports_goods_share_taiwan": {
    "label": "Share of goods exports to Taiwan",
@@ -2425,7 +2452,8 @@
    "source": "Derived: Census country exports / total",
    "url": "https://www.census.gov/foreign-trade/balance/c5830.html",
    "derived": true,
-   "tier": "official"
+   "tier": "official",
+   "note": "Goods trade with this partner divided by total goods trade in the same direction, multiplied by 100."
   },
   "exports_goods_germany": {
    "label": "Goods exports to Germany",
@@ -2452,7 +2480,8 @@
    "source": "Census Bureau, U.S. trade in goods by country, Germany (Census basis, 2025 total)",
    "url": "https://www.census.gov/foreign-trade/balance/c4280.html",
    "derived": true,
-   "tier": "official"
+   "tier": "official",
+   "note": "Goods imports from this partner less goods exports to it."
   },
   "imports_goods_share_germany": {
    "label": "Share of goods imports from Germany",
@@ -2461,7 +2490,8 @@
    "source": "Derived: Census country imports / total",
    "url": "https://www.census.gov/foreign-trade/balance/c4280.html",
    "derived": true,
-   "tier": "official"
+   "tier": "official",
+   "note": "Goods trade with this partner divided by total goods trade in the same direction, multiplied by 100."
   },
   "exports_goods_share_germany": {
    "label": "Share of goods exports to Germany",
@@ -2470,7 +2500,8 @@
    "source": "Derived: Census country exports / total",
    "url": "https://www.census.gov/foreign-trade/balance/c4280.html",
    "derived": true,
-   "tier": "official"
+   "tier": "official",
+   "note": "Goods trade with this partner divided by total goods trade in the same direction, multiplied by 100."
   },
   "goods_deficit_china_2024": {
    "label": "Goods deficit with China, 2024",
@@ -3525,7 +3556,8 @@
    "source": "Derived: private_consumption / gdp_nominal",
    "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#DPCERC",
    "derived": true,
-   "tier": "official"
+   "tier": "official",
+   "note": "Divide the indicated amount by nominal GDP for the corresponding period and multiply by 100."
   },
   "va_total": {
    "label": "Value added, all industries (= GDP)",
@@ -3602,7 +3634,8 @@
    "source": "Derived: value added / GDP",
    "url": "https://apps.bea.gov/industry/Release/XLS/GDPxInd/ValueAdded.xlsx",
    "derived": true,
-   "tier": "official"
+   "tier": "official",
+   "note": "Industry value added divided by current-price GDP, multiplied by 100."
   },
   "va_mining_energy": {
    "label": "Mining, oil and gas, utilities",
@@ -3621,7 +3654,8 @@
    "source": "BEA NIPA (annual update of 24 Sep 2026), Table 6.2D lines 7, 11",
    "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#T60200D",
    "derived": true,
-   "tier": "official"
+   "tier": "official",
+   "note": "Sum the industry or sector components of this measure in the cited table for the indicated grouping."
   },
   "wagebill_mining_energy": {
    "label": "Wages and salaries: mining, oil and gas, utilities",
@@ -3650,7 +3684,8 @@
    "source": "BEA NIPA (annual update of 24 Sep 2026), Table 6.5D lines 7, 11",
    "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#T60500D",
    "derived": true,
-   "tier": "official"
+   "tier": "official",
+   "note": "Sum the cited industry lines in the NIPA table for this sector."
   },
   "wage_mining_energy": {
    "label": "Average pay per full-time job: mining, oil and gas, utilities",
@@ -3669,7 +3704,8 @@
    "source": "Derived: value added / GDP",
    "url": "https://apps.bea.gov/industry/Release/XLS/GDPxInd/ValueAdded.xlsx",
    "derived": true,
-   "tier": "official"
+   "tier": "official",
+   "note": "Industry value added divided by current-price GDP, multiplied by 100."
   },
   "va_construction": {
    "label": "Construction",
@@ -3736,7 +3772,8 @@
    "source": "Derived: value added / GDP",
    "url": "https://apps.bea.gov/industry/Release/XLS/GDPxInd/ValueAdded.xlsx",
    "derived": true,
-   "tier": "official"
+   "tier": "official",
+   "note": "Industry value added divided by current-price GDP, multiplied by 100."
   },
   "va_manufacturing": {
    "label": "Manufacturing",
@@ -3803,7 +3840,8 @@
    "source": "Derived: value added / GDP",
    "url": "https://apps.bea.gov/industry/Release/XLS/GDPxInd/ValueAdded.xlsx",
    "derived": true,
-   "tier": "official"
+   "tier": "official",
+   "note": "Industry value added divided by current-price GDP, multiplied by 100."
   },
   "va_wholesale_retail": {
    "label": "Wholesale and retail trade",
@@ -3822,7 +3860,8 @@
    "source": "BEA NIPA (annual update of 24 Sep 2026), Table 6.2D lines 35, 38",
    "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#T60200D",
    "derived": true,
-   "tier": "official"
+   "tier": "official",
+   "note": "Sum the industry or sector components of this measure in the cited table for the indicated grouping."
   },
   "wagebill_wholesale_retail": {
    "label": "Wages and salaries: wholesale and retail trade",
@@ -3851,7 +3890,8 @@
    "source": "BEA NIPA (annual update of 24 Sep 2026), Table 6.5D lines 35, 38",
    "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#T60500D",
    "derived": true,
-   "tier": "official"
+   "tier": "official",
+   "note": "Sum the cited industry lines in the NIPA table for this sector."
   },
   "wage_wholesale_retail": {
    "label": "Average pay per full-time job: wholesale and retail trade",
@@ -3870,7 +3910,8 @@
    "source": "Derived: value added / GDP",
    "url": "https://apps.bea.gov/industry/Release/XLS/GDPxInd/ValueAdded.xlsx",
    "derived": true,
-   "tier": "official"
+   "tier": "official",
+   "note": "Industry value added divided by current-price GDP, multiplied by 100."
   },
   "va_transport": {
    "label": "Transportation and warehousing",
@@ -3937,7 +3978,8 @@
    "source": "Derived: value added / GDP",
    "url": "https://apps.bea.gov/industry/Release/XLS/GDPxInd/ValueAdded.xlsx",
    "derived": true,
-   "tier": "official"
+   "tier": "official",
+   "note": "Industry value added divided by current-price GDP, multiplied by 100."
   },
   "va_info_comm": {
    "label": "Information (software, telecoms, internet, media)",
@@ -4004,7 +4046,8 @@
    "source": "Derived: value added / GDP",
    "url": "https://apps.bea.gov/industry/Release/XLS/GDPxInd/ValueAdded.xlsx",
    "derived": true,
-   "tier": "official"
+   "tier": "official",
+   "note": "Industry value added divided by current-price GDP, multiplied by 100."
   },
   "va_finance": {
    "label": "Finance and insurance",
@@ -4071,7 +4114,8 @@
    "source": "Derived: value added / GDP",
    "url": "https://apps.bea.gov/industry/Release/XLS/GDPxInd/ValueAdded.xlsx",
    "derived": true,
-   "tier": "official"
+   "tier": "official",
+   "note": "Industry value added divided by current-price GDP, multiplied by 100."
   },
   "va_real_estate": {
    "label": "Real estate, rental and leasing",
@@ -4138,7 +4182,8 @@
    "source": "Derived: value added / GDP",
    "url": "https://apps.bea.gov/industry/Release/XLS/GDPxInd/ValueAdded.xlsx",
    "derived": true,
-   "tier": "official"
+   "tier": "official",
+   "note": "Industry value added divided by current-price GDP, multiplied by 100."
   },
   "va_business_services": {
    "label": "Professional and business services",
@@ -4157,7 +4202,8 @@
    "source": "BEA NIPA (annual update of 24 Sep 2026), Table 6.2D lines 65, 69, 70",
    "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#T60200D",
    "derived": true,
-   "tier": "official"
+   "tier": "official",
+   "note": "Sum the industry or sector components of this measure in the cited table for the indicated grouping."
   },
   "wagebill_business_services": {
    "label": "Wages and salaries: professional and business services",
@@ -4186,7 +4232,8 @@
    "source": "BEA NIPA (annual update of 24 Sep 2026), Table 6.5D lines 65, 69, 70",
    "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#T60500D",
    "derived": true,
-   "tier": "official"
+   "tier": "official",
+   "note": "Sum the cited industry lines in the NIPA table for this sector."
   },
   "wage_business_services": {
    "label": "Average pay per full-time job: professional and business services",
@@ -4205,7 +4252,8 @@
    "source": "Derived: value added / GDP",
    "url": "https://apps.bea.gov/industry/Release/XLS/GDPxInd/ValueAdded.xlsx",
    "derived": true,
-   "tier": "official"
+   "tier": "official",
+   "note": "Industry value added divided by current-price GDP, multiplied by 100."
   },
   "va_health": {
    "label": "Health care and social assistance",
@@ -4272,7 +4320,8 @@
    "source": "Derived: value added / GDP",
    "url": "https://apps.bea.gov/industry/Release/XLS/GDPxInd/ValueAdded.xlsx",
    "derived": true,
-   "tier": "official"
+   "tier": "official",
+   "note": "Industry value added divided by current-price GDP, multiplied by 100."
   },
   "va_public_services": {
    "label": "Government and private education",
@@ -4291,7 +4340,8 @@
    "source": "BEA NIPA (annual update of 24 Sep 2026), Table 6.2D lines 86, 73",
    "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#T60200D",
    "derived": true,
-   "tier": "official"
+   "tier": "official",
+   "note": "Sum the industry or sector components of this measure in the cited table for the indicated grouping."
   },
   "wagebill_public_services": {
    "label": "Wages and salaries: government and private education",
@@ -4320,7 +4370,8 @@
    "source": "BEA NIPA (annual update of 24 Sep 2026), Table 6.5D lines 86, 73",
    "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#T60500D",
    "derived": true,
-   "tier": "official"
+   "tier": "official",
+   "note": "Sum the cited industry lines in the NIPA table for this sector."
   },
   "wage_public_services": {
    "label": "Average pay per full-time job: government and private education",
@@ -4339,7 +4390,8 @@
    "source": "Derived: value added / GDP",
    "url": "https://apps.bea.gov/industry/Release/XLS/GDPxInd/ValueAdded.xlsx",
    "derived": true,
-   "tier": "official"
+   "tier": "official",
+   "note": "Industry value added divided by current-price GDP, multiplied by 100."
   },
   "va_accommodation_food": {
    "label": "Accommodation and food services",
@@ -4406,7 +4458,8 @@
    "source": "Derived: value added / GDP",
    "url": "https://apps.bea.gov/industry/Release/XLS/GDPxInd/ValueAdded.xlsx",
    "derived": true,
-   "tier": "official"
+   "tier": "official",
+   "note": "Industry value added divided by current-price GDP, multiplied by 100."
   },
   "va_other": {
    "label": "Arts, recreation and other services",
@@ -4425,7 +4478,8 @@
    "source": "BEA NIPA (annual update of 24 Sep 2026), Table 6.2D lines 79, 85",
    "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#T60200D",
    "derived": true,
-   "tier": "official"
+   "tier": "official",
+   "note": "Sum the industry or sector components of this measure in the cited table for the indicated grouping."
   },
   "wagebill_other": {
    "label": "Wages and salaries: arts, recreation and other services",
@@ -4454,7 +4508,8 @@
    "source": "BEA NIPA (annual update of 24 Sep 2026), Table 6.5D lines 79, 85",
    "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#T60500D",
    "derived": true,
-   "tier": "official"
+   "tier": "official",
+   "note": "Sum the cited industry lines in the NIPA table for this sector."
   },
   "wage_other": {
    "label": "Average pay per full-time job: arts, recreation and other services",
@@ -4473,7 +4528,8 @@
    "source": "Derived: value added / GDP",
    "url": "https://apps.bea.gov/industry/Release/XLS/GDPxInd/ValueAdded.xlsx",
    "derived": true,
-   "tier": "official"
+   "tier": "official",
+   "note": "Industry value added divided by current-price GDP, multiplied by 100."
   },
   "wage_total": {
    "label": "Average pay per full-time job, all industries",
@@ -4482,7 +4538,8 @@
    "source": "Derived: NIPA Table 6.3D line 2 / Table 6.5D line 2 / 12",
    "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#T60600D",
    "derived": true,
-   "tier": "official"
+   "tier": "official",
+   "note": "NIPA Table 6.3D line 2 / Table 6.5D line 2 / 12."
   },
   "employees_total_nipa": {
    "label": "Employees, all domestic industries",
@@ -4520,7 +4577,8 @@
    "source": "BEA NIPA (annual update of 24 Sep 2026), Table 6.4D lines 88 (federal general government incl. military) and 93 (state and local general government)",
    "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#T60400D",
    "derived": true,
-   "tier": "official"
+   "tier": "official",
+   "note": "Federal general government employees plus state and local general government employees."
   },
   "military_personnel": {
    "label": "Military personnel",
@@ -4877,7 +4935,8 @@
    "source": "Derived: va_hightech / va_total",
    "url": "https://apps.bea.gov/industry/Release/XLS/GDPxInd/ValueAdded.xlsx",
    "derived": true,
-   "tier": "official"
+   "tier": "official",
+   "note": "va_hightech / va_total × 100."
   },
   "wagebill_hightech": {
    "label": "Wages and salaries: tech industries",
@@ -4896,7 +4955,8 @@
    "source": "Derived: NIPA Table 6.4D lines 20, 53, 55, 56, 67",
    "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#T60400D",
    "derived": true,
-   "tier": "estimate"
+   "tier": "estimate",
+   "note": "Sum the industry or sector components of this measure in the cited table for the indicated grouping."
   },
   "wage_hightech": {
    "label": "Average pay per full-time job: tech industries",
@@ -4905,7 +4965,8 @@
    "source": "Derived: tech wages / tech FTE (NIPA 6.3D, 6.5D) / 12",
    "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#T60600D",
    "derived": true,
-   "tier": "estimate"
+   "tier": "estimate",
+   "note": "tech wages / tech FTE (NIPA 6.3D, 6.5D) / 12."
   },
   "emp_computer_systems_design": {
    "label": "Employees: computer systems design",
@@ -5373,7 +5434,8 @@
    "source": "Derived: Fed Z.1 L.218 Fannie Mae + Freddie Mac + Ginnie Mae pools",
    "url": "https://www.federalreserve.gov/releases/z1/current/z1.pdf",
    "derived": true,
-   "tier": "official"
+   "tier": "official",
+   "note": "Fed Z.1 L.218 Fannie Mae + Freddie Mac + Ginnie Mae pools."
   },
   "agency_mortgage_share": {
    "label": "Share of mortgages backed by the agencies",
@@ -5382,7 +5444,8 @@
    "source": "Derived: agency-backed / all one-to-four-family mortgages",
    "url": "https://www.federalreserve.gov/releases/z1/current/z1.pdf",
    "derived": true,
-   "tier": "official"
+   "tier": "official",
+   "note": "agency-backed / all one-to-four-family mortgages × 100."
   },
   "mortgage_households_count_2025": {
    "label": "Outstanding first-lien mortgages",
@@ -6896,7 +6959,8 @@
    "source": "Derived: ai_exposure_manufacturing x emp_manufacturing",
    "url": "https://api.bls.gov/publicAPI/v2/timeseries/data/OEUN000000000000000000001?startyear=2025&endyear=2025",
    "derived": true,
-   "tier": "estimate"
+   "tier": "estimate",
+   "note": "Employment multiplied by the estimated exposed share for the indicated group."
   },
   "ai_exposure_trade": {
    "label": "Jobs highly exposed to AI: wholesale and retail trade",
@@ -6925,7 +6989,8 @@
    "source": "Derived: ai_exposure_trade x emp_wholesale_retail",
    "url": "https://api.bls.gov/publicAPI/v2/timeseries/data/OEUN000000000000000000001?startyear=2025&endyear=2025",
    "derived": true,
-   "tier": "estimate"
+   "tier": "estimate",
+   "note": "Employment multiplied by the estimated exposed share for the indicated group."
   },
   "ai_exposure_business_services": {
    "label": "Jobs highly exposed to AI: professional and business services",
@@ -6954,7 +7019,8 @@
    "source": "Derived: ai_exposure_business_services x emp_business_services",
    "url": "https://api.bls.gov/publicAPI/v2/timeseries/data/OEUN000000000000000000001?startyear=2025&endyear=2025",
    "derived": true,
-   "tier": "estimate"
+   "tier": "estimate",
+   "note": "Employment multiplied by the estimated exposed share for the indicated group."
   },
   "ai_exposure_health": {
    "label": "Jobs highly exposed to AI: health care",
@@ -6983,7 +7049,8 @@
    "source": "Derived: ai_exposure_health x emp_health",
    "url": "https://api.bls.gov/publicAPI/v2/timeseries/data/OEUN000000000000000000001?startyear=2025&endyear=2025",
    "derived": true,
-   "tier": "estimate"
+   "tier": "estimate",
+   "note": "Employment multiplied by the estimated exposed share for the indicated group."
   },
   "ai_exposure_public_services": {
    "label": "Jobs highly exposed to AI: government and education",
@@ -7012,7 +7079,8 @@
    "source": "Derived: ai_exposure_public_services x emp_public_services",
    "url": "https://api.bls.gov/publicAPI/v2/timeseries/data/OEUN000000000000000000001?startyear=2025&endyear=2025",
    "derived": true,
-   "tier": "estimate"
+   "tier": "estimate",
+   "note": "Employment multiplied by the estimated exposed share for the indicated group."
   },
   "ai_exposure_real_estate": {
    "label": "Jobs highly exposed to AI: real estate",
@@ -7041,7 +7109,8 @@
    "source": "Derived: ai_exposure_real_estate x emp_real_estate",
    "url": "https://api.bls.gov/publicAPI/v2/timeseries/data/OEUN000000000000000000001?startyear=2025&endyear=2025",
    "derived": true,
-   "tier": "estimate"
+   "tier": "estimate",
+   "note": "Employment multiplied by the estimated exposed share for the indicated group."
   },
   "ai_exposure_construction": {
    "label": "Jobs highly exposed to AI: construction",
@@ -7070,7 +7139,8 @@
    "source": "Derived: ai_exposure_construction x emp_construction",
    "url": "https://api.bls.gov/publicAPI/v2/timeseries/data/OEUN000000000000000000001?startyear=2025&endyear=2025",
    "derived": true,
-   "tier": "estimate"
+   "tier": "estimate",
+   "note": "Employment multiplied by the estimated exposed share for the indicated group."
   },
   "ai_exposure_finance": {
    "label": "Jobs highly exposed to AI: finance and insurance",
@@ -7099,7 +7169,8 @@
    "source": "Derived: ai_exposure_finance x emp_finance",
    "url": "https://api.bls.gov/publicAPI/v2/timeseries/data/OEUN000000000000000000001?startyear=2025&endyear=2025",
    "derived": true,
-   "tier": "estimate"
+   "tier": "estimate",
+   "note": "Employment multiplied by the estimated exposed share for the indicated group."
   },
   "ai_exposure_info_comm": {
    "label": "Jobs highly exposed to AI: information",
@@ -7128,7 +7199,8 @@
    "source": "Derived: ai_exposure_info_comm x emp_info_comm",
    "url": "https://api.bls.gov/publicAPI/v2/timeseries/data/OEUN000000000000000000001?startyear=2025&endyear=2025",
    "derived": true,
-   "tier": "estimate"
+   "tier": "estimate",
+   "note": "Employment multiplied by the estimated exposed share for the indicated group."
   },
   "ai_exposure_transport": {
    "label": "Jobs highly exposed to AI: transportation and warehousing",
@@ -7157,7 +7229,8 @@
    "source": "Derived: ai_exposure_transport x emp_transport",
    "url": "https://api.bls.gov/publicAPI/v2/timeseries/data/OEUN000000000000000000001?startyear=2025&endyear=2025",
    "derived": true,
-   "tier": "estimate"
+   "tier": "estimate",
+   "note": "Employment multiplied by the estimated exposed share for the indicated group."
   },
   "ai_exposure_mining_energy": {
    "label": "Jobs highly exposed to AI: utilities and energy",
@@ -7186,7 +7259,8 @@
    "source": "Derived: ai_exposure_mining_energy x emp_mining_energy",
    "url": "https://api.bls.gov/publicAPI/v2/timeseries/data/OEUN000000000000000000001?startyear=2025&endyear=2025",
    "derived": true,
-   "tier": "estimate"
+   "tier": "estimate",
+   "note": "Employment multiplied by the estimated exposed share for the indicated group."
   },
   "ai_exposure_other": {
    "label": "Jobs highly exposed to AI: repair and other services",
@@ -7215,7 +7289,8 @@
    "source": "Derived: ai_exposure_other x emp_other",
    "url": "https://api.bls.gov/publicAPI/v2/timeseries/data/OEUN000000000000000000001?startyear=2025&endyear=2025",
    "derived": true,
-   "tier": "estimate"
+   "tier": "estimate",
+   "note": "Employment multiplied by the estimated exposed share for the indicated group."
   },
   "ai_exposure_accommodation_food": {
    "label": "Jobs highly exposed to AI: restaurants and hotels",
@@ -7244,7 +7319,8 @@
    "source": "Derived: ai_exposure_accommodation_food x emp_accommodation_food",
    "url": "https://api.bls.gov/publicAPI/v2/timeseries/data/OEUN000000000000000000001?startyear=2025&endyear=2025",
    "derived": true,
-   "tier": "estimate"
+   "tier": "estimate",
+   "note": "Employment multiplied by the estimated exposed share for the indicated group."
   },
   "ai_exposure_agriculture": {
    "label": "Jobs highly exposed to AI: agriculture (support activities)",
@@ -7273,7 +7349,8 @@
    "source": "Derived: ai_exposure_agriculture x emp_agriculture",
    "url": "https://api.bls.gov/publicAPI/v2/timeseries/data/OEUN000000000000000000001?startyear=2025&endyear=2025",
    "derived": true,
-   "tier": "estimate"
+   "tier": "estimate",
+   "note": "Employment multiplied by the estimated exposed share for the indicated group."
   },
   "oews_total_employment": {
    "label": "Employment covered by OEWS, May 2025",
@@ -7391,7 +7468,8 @@
    "source": "Derived: BLS Occupational Employment and Wage Statistics (OEWS), May 2025, national industry-by-occupation employment (API series OEUN0000000<NAICS><SOC>01), with the IMF exposure framework",
    "url": "https://api.bls.gov/publicAPI/v2/timeseries/data/OEUN000000000000000000001?startyear=2025&endyear=2025",
    "derived": true,
-   "tier": "estimate"
+   "tier": "estimate",
+   "note": "Estimated workers at risk of replacement divided by employment, multiplied by 100."
   },
   "ai_helped_share_total": {
    "label": "Exposed and likely helped (all industries)",
@@ -7410,7 +7488,8 @@
    "source": "Derived: BLS Occupational Employment and Wage Statistics (OEWS), May 2025, national industry-by-occupation employment (API series OEUN0000000<NAICS><SOC>01), with the IMF exposure framework",
    "url": "https://api.bls.gov/publicAPI/v2/timeseries/data/OEUN000000000000000000001?startyear=2025&endyear=2025",
    "derived": true,
-   "tier": "estimate"
+   "tier": "estimate",
+   "note": "Employment multiplied by the estimated exposed share for the indicated group."
   },
   "ai_replace_persons_total": {
    "label": "Workers exposed and at risk of replacement",
@@ -7419,7 +7498,8 @@
    "source": "Derived: BLS Occupational Employment and Wage Statistics (OEWS), May 2025, national industry-by-occupation employment (API series OEUN0000000<NAICS><SOC>01), with the IMF exposure framework",
    "url": "https://api.bls.gov/publicAPI/v2/timeseries/data/OEUN000000000000000000001?startyear=2025&endyear=2025",
    "derived": true,
-   "tier": "estimate"
+   "tier": "estimate",
+   "note": "Sum the employment counts in occupations classified as exposed and at risk of replacement."
   },
   "ai_helped_persons_total": {
    "label": "Workers exposed and likely helped",
@@ -7428,7 +7508,8 @@
    "source": "Derived: BLS Occupational Employment and Wage Statistics (OEWS), May 2025, national industry-by-occupation employment (API series OEUN0000000<NAICS><SOC>01), with the IMF exposure framework",
    "url": "https://api.bls.gov/publicAPI/v2/timeseries/data/OEUN000000000000000000001?startyear=2025&endyear=2025",
    "derived": true,
-   "tier": "estimate"
+   "tier": "estimate",
+   "note": "Estimated exposed workers less those at risk of replacement."
   },
   "ai_exposed_wagebill_total": {
    "label": "Wages in AI-exposed jobs (approx.)",
@@ -7447,7 +7528,8 @@
    "source": "Derived: ai_exposed_wagebill_total x (income_tax_on_wages / compensation_of_employees_total)",
    "url": "https://api.bls.gov/publicAPI/v2/timeseries/data/OEUN000000000000000000001?startyear=2025&endyear=2025",
    "derived": true,
-   "tier": "estimate"
+   "tier": "estimate",
+   "note": "ai_exposed_wagebill_total x (income_tax_on_wages / compensation_of_employees_total)."
   },
   "ai_firms_using_2025": {
    "label": "Firms using AI in any business function, Dec 2025",
@@ -7704,7 +7786,8 @@
    "source": "BEA NIPA (annual update of 24 Sep 2026), Table 3.16 (current expenditures by function) and Table 3.17 (gross investment and capital transfers by function) (social benefits by function)",
    "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#T31700",
    "derived": true,
-   "tier": "official"
+   "tier": "official",
+   "note": "Sum social benefits to persons for this function in the cited NIPA tables."
   },
   "split_welfare_transfers_business": {
    "label": "Income security: subsidies and capital transfers",
@@ -7713,7 +7796,8 @@
    "source": "BEA NIPA (annual update of 24 Sep 2026), Table 3.16 (current expenditures by function) and Table 3.17 (gross investment and capital transfers by function)",
    "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#T31700",
    "derived": true,
-   "tier": "official"
+   "tier": "official",
+   "note": "Sum subsidies and capital transfers for this function in the cited NIPA tables."
   },
   "split_welfare_other": {
    "label": "Income security: depreciation and other",
@@ -7772,7 +7856,8 @@
    "source": "BEA NIPA (annual update of 24 Sep 2026), Table 3.16 (current expenditures by function) and Table 3.17 (gross investment and capital transfers by function) (social benefits by function)",
    "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#T31700",
    "derived": true,
-   "tier": "official"
+   "tier": "official",
+   "note": "Sum social benefits to persons for this function in the cited NIPA tables."
   },
   "split_health_transfers_business": {
    "label": "Health: subsidies and capital transfers",
@@ -7781,7 +7866,8 @@
    "source": "BEA NIPA (annual update of 24 Sep 2026), Table 3.16 (current expenditures by function) and Table 3.17 (gross investment and capital transfers by function)",
    "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#T31700",
    "derived": true,
-   "tier": "official"
+   "tier": "official",
+   "note": "Sum subsidies and capital transfers for this function in the cited NIPA tables."
   },
   "split_health_other": {
    "label": "Health: depreciation and other",
@@ -7830,7 +7916,8 @@
    "source": "BEA NIPA (annual update of 24 Sep 2026), Table 3.16 (current expenditures by function) and Table 3.17 (gross investment and capital transfers by function) (social benefits by function)",
    "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#T31700",
    "derived": true,
-   "tier": "official"
+   "tier": "official",
+   "note": "Sum social benefits to persons for this function in the cited NIPA tables."
   },
   "split_education_transfers_business": {
    "label": "Education: subsidies and capital transfers",
@@ -7839,7 +7926,8 @@
    "source": "BEA NIPA (annual update of 24 Sep 2026), Table 3.16 (current expenditures by function) and Table 3.17 (gross investment and capital transfers by function)",
    "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#T31700",
    "derived": true,
-   "tier": "official"
+   "tier": "official",
+   "note": "Sum subsidies and capital transfers for this function in the cited NIPA tables."
   },
   "split_education_other": {
    "label": "Education: depreciation and other",
@@ -7888,7 +7976,8 @@
    "source": "BEA NIPA (annual update of 24 Sep 2026), Table 3.16 (current expenditures by function) and Table 3.17 (gross investment and capital transfers by function) (social benefits by function)",
    "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#T31700",
    "derived": true,
-   "tier": "official"
+   "tier": "official",
+   "note": "Sum social benefits to persons for this function in the cited NIPA tables."
   },
   "split_public_order_transfers_business": {
    "label": "General government and public order: subsidies and capital transfers",
@@ -7897,7 +7986,8 @@
    "source": "BEA NIPA (annual update of 24 Sep 2026), Table 3.16 (current expenditures by function) and Table 3.17 (gross investment and capital transfers by function)",
    "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#T31700",
    "derived": true,
-   "tier": "official"
+   "tier": "official",
+   "note": "Sum subsidies and capital transfers for this function in the cited NIPA tables."
   },
   "split_public_order_other": {
    "label": "General government and public order: depreciation and other",
@@ -7946,7 +8036,8 @@
    "source": "BEA NIPA (annual update of 24 Sep 2026), Table 3.16 (current expenditures by function) and Table 3.17 (gross investment and capital transfers by function) (social benefits by function)",
    "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#T31700",
    "derived": true,
-   "tier": "official"
+   "tier": "official",
+   "note": "Sum social benefits to persons for this function in the cited NIPA tables."
   },
   "split_infrastructure_transfers_business": {
    "label": "Economic affairs and transport: subsidies and capital transfers",
@@ -7955,7 +8046,8 @@
    "source": "BEA NIPA (annual update of 24 Sep 2026), Table 3.16 (current expenditures by function) and Table 3.17 (gross investment and capital transfers by function)",
    "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#T31700",
    "derived": true,
-   "tier": "official"
+   "tier": "official",
+   "note": "Sum subsidies and capital transfers for this function in the cited NIPA tables."
   },
   "split_infrastructure_other": {
    "label": "Economic affairs and transport: depreciation and other",
@@ -8004,7 +8096,8 @@
    "source": "BEA NIPA (annual update of 24 Sep 2026), Table 3.16 (current expenditures by function) and Table 3.17 (gross investment and capital transfers by function) (social benefits by function)",
    "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#T31700",
    "derived": true,
-   "tier": "official"
+   "tier": "official",
+   "note": "Sum social benefits to persons for this function in the cited NIPA tables."
   },
   "split_other_transfers_business": {
    "label": "Housing, community, recreation and culture: subsidies and capital transfers",
@@ -8013,7 +8106,8 @@
    "source": "BEA NIPA (annual update of 24 Sep 2026), Table 3.16 (current expenditures by function) and Table 3.17 (gross investment and capital transfers by function)",
    "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#T31700",
    "derived": true,
-   "tier": "official"
+   "tier": "official",
+   "note": "Sum subsidies and capital transfers for this function in the cited NIPA tables."
   },
   "split_other_other": {
    "label": "Housing, community, recreation and culture: depreciation and other",
@@ -8051,7 +8145,8 @@
    "source": "Derived: NIPA Table 3.11.5 lines 9 - 27 - 28 (intermediate purchases net of own-account and sales) + line 29 (gross investment)",
    "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#W087RC",
    "derived": true,
-   "tier": "official"
+   "tier": "official",
+   "note": "NIPA Table 3.11.5 lines 9 - 27 - 28 (intermediate purchases net of own-account and sales) + line 29 (gross investment)."
   },
   "split_defense_transfers_business": {
    "label": "Defence: subsidies",
@@ -8060,7 +8155,8 @@
    "source": "BEA NIPA (annual update of 24 Sep 2026), Table 3.16 (current expenditures by function) and Table 3.17 (gross investment and capital transfers by function)",
    "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#T31700",
    "derived": true,
-   "tier": "official"
+   "tier": "official",
+   "note": "Sum subsidies and capital transfers for this function in the cited NIPA tables."
   },
   "split_defense_other": {
    "label": "Defence: depreciation and other",
@@ -8089,7 +8185,8 @@
    "source": "BEA NIPA (annual update of 24 Sep 2026), Table 3.16 (current expenditures by function) and Table 3.17 (gross investment and capital transfers by function), line 5",
    "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#G16005",
    "derived": true,
-   "tier": "official"
+   "tier": "official",
+   "note": "Aggregate interest paid across the government functions in the cited accounts, in billions."
   },
   "budget_total": {
    "label": "Government spending by function, total",

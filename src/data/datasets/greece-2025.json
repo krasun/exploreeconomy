@@ -335,7 +335,8 @@
       "source": "Derived: bop_c6_a x ECB EXR",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/bop_c6_a?geo=EL&time=2025&currency=MIO_EUR&partner=WRL_REST&sector10=S1&sectpart=S1&bop_item=CA&bop_item=G&bop_item=S&bop_item=IN1&bop_item=IN2&bop_item=D1&bop_item=D4P__D__F&bop_item=FA__D__F&bop_item=KA&bop_item=SC1&bop_item=SD",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Divide the local-currency amount by the reference period’s average local currency units per US dollar."
     },
     "current_account_pct_gdp": {
       "label": "Current account (% of GDP)",
@@ -344,7 +345,8 @@
       "source": "Derived: bop_c6_a / nama_10_gdp",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/bop_c6_a?geo=EL&time=2025&currency=MIO_EUR&partner=WRL_REST&sector10=S1&sectpart=S1&bop_item=CA&bop_item=G&bop_item=S&bop_item=IN1&bop_item=IN2&bop_item=D1&bop_item=D4P__D__F&bop_item=FA__D__F&bop_item=KA&bop_item=SC1&bop_item=SD",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Divide the indicated amount by nominal GDP for the corresponding period and multiply by 100."
     },
     "fdi_into_country": {
       "label": "Foreign direct investment into Greece",
@@ -363,7 +365,8 @@
       "source": "Derived: bop_c6_a x ECB EXR",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/bop_c6_a?geo=EL&time=2025&currency=MIO_EUR&partner=WRL_REST&sector10=S1&sectpart=S1&bop_item=CA&bop_item=G&bop_item=S&bop_item=IN1&bop_item=IN2&bop_item=D1&bop_item=D4P__D__F&bop_item=FA__D__F&bop_item=KA&bop_item=SC1&bop_item=SD",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Divide the local-currency amount by the reference period’s average local currency units per US dollar."
     },
     "country_fdi_abroad": {
       "label": "Greek direct investment abroad",
@@ -381,7 +384,8 @@
       "source": "Derived",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/bop_c6_a?geo=EL&time=2025&currency=MIO_EUR&partner=WRL_REST&sector10=S1&sectpart=S1&bop_item=CA&bop_item=G&bop_item=S&bop_item=IN1&bop_item=IN2&bop_item=D1&bop_item=D4P__D__F&bop_item=FA__D__F&bop_item=KA&bop_item=SC1&bop_item=SD",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Divide the local-currency amount by the reference period’s average local currency units per US dollar."
     },
     "primary_income_received_abroad": {
       "label": "Primary income received from abroad",
@@ -506,7 +510,8 @@
       "source": "Derived: ECB BSI",
       "url": "https://data-api.ecb.europa.eu/service/data/BSI/M.GR.N.A.A20.A.1.U6.2240.Z01.E?startPeriod=2024-12&endPeriod=2025-12&format=csvdata",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Percentage change = (closing level ÷ comparison level − 1) × 100."
     },
     "bank_credit_nonfinancial_private": {
       "label": "Bank credit to firms and households",
@@ -515,7 +520,8 @@
       "source": "Derived: ECB BSI NFC + household loans",
       "url": "https://data-api.ecb.europa.eu/service/data/BSI/M.GR.N.A.A20.A.1.U6.2240.Z01.E?startPeriod=2024-12&endPeriod=2025-12&format=csvdata",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Sum the component amounts for this grouping in the cited series. Bank credit to firms and households."
     },
     "mortgage_rate_new_dec_2025": {
       "label": "Bank rate on new mortgages (Dec 2025)",
@@ -533,7 +539,8 @@
       "source": "Derived: ECB MIR rates weighted by new business volumes",
       "url": "https://data-api.ecb.europa.eu/service/data/MIR/M.GR.B.A2C.A.R.A.2250.EUR.N?startPeriod=2025-01&endPeriod=2025-12&format=csvdata",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "ECB MIR rates weighted by new business volumes."
     },
     "new_mortgages": {
       "label": "New mortgages for home purchases",
@@ -552,7 +559,8 @@
       "source": "ECB MIR, new business volumes, house purchase, sum 2025",
       "url": "https://data-api.ecb.europa.eu/service/data/MIR/M.GR.B.A2C.A.B.A.2250.EUR.N?startPeriod=2025-01&endPeriod=2025-12&format=csvdata",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Sum the new lending observations in this category over the reference period."
     },
     "household_debt": {
       "label": "Household debt (all lenders)",
@@ -590,7 +598,8 @@
       "source": "Derived: nasa_10_f_bs assets - liabilities",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nasa_10_f_bs?geo=EL&time=2025&unit=MIO_EUR&co_nco=CO&finpos=LIAB&finpos=ASS&sector=S14_S15&sector=S11&na_item=F4&na_item=F3&na_item=F2&na_item=F5&na_item=F62&na_item=F63_F64_F65&na_item=F",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "nasa_10_f_bs assets - liabilities."
     },
     "household_deposits": {
       "label": "Household deposits and cash",
@@ -649,7 +658,8 @@
       "source": "Derived: ilc_lvho02 OWN_L / OWN",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/ilc_lvho02?geo=EL&time=2025&time=2024",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "ilc_lvho02 OWN_L / OWN × 100."
     },
     "owners_no_mortgage_share_2025": {
       "label": "People in an owned home without a mortgage",
@@ -696,7 +706,8 @@
       "source": "Derived: ilc_lvho02 RENT x population",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/ilc_lvho02?geo=EL&time=2025&time=2024",
       "derived": true,
-      "tier": "estimate"
+      "tier": "estimate",
+      "note": "ilc_lvho02 RENT x population."
     },
     "house_price_change_2025": {
       "label": "Apartment prices, change in 2025",
@@ -744,7 +755,8 @@
       "source": "Derived: gov_10a_main B9 / nama_10_gdp",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10a_main?geo=EL&time=2025&unit=MIO_EUR&sector=S13&na_item=TE&na_item=TR&na_item=B9&na_item=P3&na_item=P51G&na_item=D1PAY&na_item=P2&na_item=D41PAY&na_item=D62PAY&na_item=D632PAY&na_item=D3PAY&na_item=D7PAY&na_item=D9PAY&na_item=B8G&na_item=D74REC_S212&na_item=D9REC_S212&na_item=D76PAY&na_item=D92PAY",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Divide the indicated amount by nominal GDP for the corresponding period and multiply by 100."
     },
     "primary_surplus": {
       "label": "Primary surplus (before interest)",
@@ -763,7 +775,8 @@
       "source": "Derived: (B9 + D41PAY) / GDP",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10a_main?geo=EL&time=2025&unit=MIO_EUR&sector=S13&na_item=TE&na_item=TR&na_item=B9&na_item=P3&na_item=P51G&na_item=D1PAY&na_item=P2&na_item=D41PAY&na_item=D62PAY&na_item=D632PAY&na_item=D3PAY&na_item=D7PAY&na_item=D9PAY&na_item=B8G&na_item=D74REC_S212&na_item=D9REC_S212&na_item=D76PAY&na_item=D92PAY",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Divide the indicated amount by nominal GDP for the corresponding period and multiply by 100."
     },
     "general_government_net_saving": {
       "label": "General-government gross saving",
@@ -858,7 +871,8 @@
       "source": "Derived: gov_10a_main",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10a_main?geo=EL&time=2025&unit=MIO_EUR&sector=S13&na_item=TE&na_item=TR&na_item=B9&na_item=P3&na_item=P51G&na_item=D1PAY&na_item=P2&na_item=D41PAY&na_item=D62PAY&na_item=D632PAY&na_item=D3PAY&na_item=D7PAY&na_item=D9PAY&na_item=B8G&na_item=D74REC_S212&na_item=D9REC_S212&na_item=D76PAY&na_item=D92PAY",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Cash social benefits (D62) plus purchased benefits in kind (D632)."
     },
     "government_subsidies": {
       "label": "Subsidies paid",
@@ -962,7 +976,8 @@
       "source": "Derived: GD / population",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10dd_edpt1?geo=EL&time=2025&unit=MIO_EUR&unit=PC_GDP&sector=S13&na_item=GD&na_item=B9&na_item=GD_F4&na_item=GD_F3",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "GD / population."
     },
     "debt_central_government_pdma": {
       "label": "Central-government debt (PDMA, before consolidation)",
@@ -1107,7 +1122,8 @@
       "source": "Derived: PDMA bulletin p. 12",
       "url": "https://minfin.gov.gr/wp-content/uploads/2026/06/Annual_Debt_Bulletin_2025GR.pdf",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Sum the component amounts for this grouping in the cited series. Loans from official lenders (EFSF, ESM, IMF, GLF, EU)."
     },
     "vat": {
       "label": "VAT (FPA)",
@@ -1166,7 +1182,8 @@
       "source": "Eurostat gov_10a_taxag (ELSTAT tax aggregates, ESA 2010), S13_S212, D611 + D613",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10a_taxag?geo=EL&time=2025&unit=MIO_EUR&sector=S13_S212",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Sum actual employer and household social contributions in the tax accounts."
     },
     "contributions_employers": {
       "label": "Employers' social contributions",
@@ -1211,7 +1228,8 @@
       "source": "Derived: gov_10a_taxag / GDP",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10a_taxag?geo=EL&time=2025&unit=MIO_EUR&sector=S13_S212",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Divide the indicated amount by nominal GDP for the corresponding period and multiply by 100."
     },
     "indirect_tax_share": {
       "label": "Share of taxes on production and imports in all taxes",
@@ -1277,7 +1295,8 @@
       "source": "Eurostat gov_10a_exp (ELSTAT general government expenditure by function, COFOG), 2024",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10a_exp?geo=EL&time=2024&unit=MIO_EUR&sector=S13&na_item=TE&na_item=D1&na_item=P2&na_item=P5&na_item=P51G&na_item=D3&na_item=D4&na_item=D62&na_item=D632&na_item=D7&na_item=D9&na_item=D29_D5_D8&na_item=NP&cofog99=TOTAL&cofog99=GF01&cofog99=GF0107&cofog99=GF02&cofog99=GF03&cofog99=GF04&cofog99=GF05&cofog99=GF06&cofog99=GF07&cofog99=GF08&cofog99=GF09&cofog99=GF10",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Sum the indicated COFOG transactions for this function and convert millions of euros to billions. Defence: wages (D1, to households) (2024)."
     },
     "split_defense_purchases": {
       "label": "Defence: purchases from businesses (P2 + P51G) (2024)",
@@ -1286,7 +1305,8 @@
       "source": "Eurostat gov_10a_exp (ELSTAT general government expenditure by function, COFOG), 2024",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10a_exp?geo=EL&time=2024&unit=MIO_EUR&sector=S13&na_item=TE&na_item=D1&na_item=P2&na_item=P5&na_item=P51G&na_item=D3&na_item=D4&na_item=D62&na_item=D632&na_item=D7&na_item=D9&na_item=D29_D5_D8&na_item=NP&cofog99=TOTAL&cofog99=GF01&cofog99=GF0107&cofog99=GF02&cofog99=GF03&cofog99=GF04&cofog99=GF05&cofog99=GF06&cofog99=GF07&cofog99=GF08&cofog99=GF09&cofog99=GF10",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Sum the indicated COFOG transactions for this function and convert millions of euros to billions. Defence: purchases from businesses (P2 + P51G) (2024)."
     },
     "split_defense_transfers_households": {
       "label": "Defence: social benefits (D62 + D632) (2024)",
@@ -1295,7 +1315,8 @@
       "source": "Eurostat gov_10a_exp (ELSTAT general government expenditure by function, COFOG), 2024",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10a_exp?geo=EL&time=2024&unit=MIO_EUR&sector=S13&na_item=TE&na_item=D1&na_item=P2&na_item=P5&na_item=P51G&na_item=D3&na_item=D4&na_item=D62&na_item=D632&na_item=D7&na_item=D9&na_item=D29_D5_D8&na_item=NP&cofog99=TOTAL&cofog99=GF01&cofog99=GF0107&cofog99=GF02&cofog99=GF03&cofog99=GF04&cofog99=GF05&cofog99=GF06&cofog99=GF07&cofog99=GF08&cofog99=GF09&cofog99=GF10",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Sum the indicated COFOG transactions for this function and convert millions of euros to billions. Defence: social benefits (D62 + D632) (2024)."
     },
     "split_defense_transfers_business": {
       "label": "Defence: subsidies (D3) (2024)",
@@ -1304,7 +1325,8 @@
       "source": "Eurostat gov_10a_exp (ELSTAT general government expenditure by function, COFOG), 2024",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10a_exp?geo=EL&time=2024&unit=MIO_EUR&sector=S13&na_item=TE&na_item=D1&na_item=P2&na_item=P5&na_item=P51G&na_item=D3&na_item=D4&na_item=D62&na_item=D632&na_item=D7&na_item=D9&na_item=D29_D5_D8&na_item=NP&cofog99=TOTAL&cofog99=GF01&cofog99=GF0107&cofog99=GF02&cofog99=GF03&cofog99=GF04&cofog99=GF05&cofog99=GF06&cofog99=GF07&cofog99=GF08&cofog99=GF09&cofog99=GF10",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Sum the indicated COFOG transactions for this function and convert millions of euros to billions. Defence: subsidies (D3) (2024)."
     },
     "split_defense_other": {
       "label": "Defence: other (residual) (2024)",
@@ -1333,7 +1355,8 @@
       "source": "Eurostat gov_10a_exp (ELSTAT general government expenditure by function, COFOG), 2024",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10a_exp?geo=EL&time=2024&unit=MIO_EUR&sector=S13&na_item=TE&na_item=D1&na_item=P2&na_item=P5&na_item=P51G&na_item=D3&na_item=D4&na_item=D62&na_item=D632&na_item=D7&na_item=D9&na_item=D29_D5_D8&na_item=NP&cofog99=TOTAL&cofog99=GF01&cofog99=GF0107&cofog99=GF02&cofog99=GF03&cofog99=GF04&cofog99=GF05&cofog99=GF06&cofog99=GF07&cofog99=GF08&cofog99=GF09&cofog99=GF10",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Sum the indicated COFOG transactions for this function and convert millions of euros to billions. Education: wages (D1, to households) (2024)."
     },
     "split_education_purchases": {
       "label": "Education: purchases from businesses (P2 + P51G) (2024)",
@@ -1342,7 +1365,8 @@
       "source": "Eurostat gov_10a_exp (ELSTAT general government expenditure by function, COFOG), 2024",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10a_exp?geo=EL&time=2024&unit=MIO_EUR&sector=S13&na_item=TE&na_item=D1&na_item=P2&na_item=P5&na_item=P51G&na_item=D3&na_item=D4&na_item=D62&na_item=D632&na_item=D7&na_item=D9&na_item=D29_D5_D8&na_item=NP&cofog99=TOTAL&cofog99=GF01&cofog99=GF0107&cofog99=GF02&cofog99=GF03&cofog99=GF04&cofog99=GF05&cofog99=GF06&cofog99=GF07&cofog99=GF08&cofog99=GF09&cofog99=GF10",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Sum the indicated COFOG transactions for this function and convert millions of euros to billions. Education: purchases from businesses (P2 + P51G) (2024)."
     },
     "split_education_transfers_households": {
       "label": "Education: social benefits (D62 + D632) (2024)",
@@ -1351,7 +1375,8 @@
       "source": "Eurostat gov_10a_exp (ELSTAT general government expenditure by function, COFOG), 2024",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10a_exp?geo=EL&time=2024&unit=MIO_EUR&sector=S13&na_item=TE&na_item=D1&na_item=P2&na_item=P5&na_item=P51G&na_item=D3&na_item=D4&na_item=D62&na_item=D632&na_item=D7&na_item=D9&na_item=D29_D5_D8&na_item=NP&cofog99=TOTAL&cofog99=GF01&cofog99=GF0107&cofog99=GF02&cofog99=GF03&cofog99=GF04&cofog99=GF05&cofog99=GF06&cofog99=GF07&cofog99=GF08&cofog99=GF09&cofog99=GF10",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Sum the indicated COFOG transactions for this function and convert millions of euros to billions. Education: social benefits (D62 + D632) (2024)."
     },
     "split_education_transfers_business": {
       "label": "Education: subsidies (D3) (2024)",
@@ -1360,7 +1385,8 @@
       "source": "Eurostat gov_10a_exp (ELSTAT general government expenditure by function, COFOG), 2024",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10a_exp?geo=EL&time=2024&unit=MIO_EUR&sector=S13&na_item=TE&na_item=D1&na_item=P2&na_item=P5&na_item=P51G&na_item=D3&na_item=D4&na_item=D62&na_item=D632&na_item=D7&na_item=D9&na_item=D29_D5_D8&na_item=NP&cofog99=TOTAL&cofog99=GF01&cofog99=GF0107&cofog99=GF02&cofog99=GF03&cofog99=GF04&cofog99=GF05&cofog99=GF06&cofog99=GF07&cofog99=GF08&cofog99=GF09&cofog99=GF10",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Sum the indicated COFOG transactions for this function and convert millions of euros to billions. Education: subsidies (D3) (2024)."
     },
     "split_education_other": {
       "label": "Education: other (residual) (2024)",
@@ -1389,7 +1415,8 @@
       "source": "Eurostat gov_10a_exp (ELSTAT general government expenditure by function, COFOG), 2024",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10a_exp?geo=EL&time=2024&unit=MIO_EUR&sector=S13&na_item=TE&na_item=D1&na_item=P2&na_item=P5&na_item=P51G&na_item=D3&na_item=D4&na_item=D62&na_item=D632&na_item=D7&na_item=D9&na_item=D29_D5_D8&na_item=NP&cofog99=TOTAL&cofog99=GF01&cofog99=GF0107&cofog99=GF02&cofog99=GF03&cofog99=GF04&cofog99=GF05&cofog99=GF06&cofog99=GF07&cofog99=GF08&cofog99=GF09&cofog99=GF10",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Sum the indicated COFOG transactions for this function and convert millions of euros to billions. Health: wages (D1, to households) (2024)."
     },
     "split_health_purchases": {
       "label": "Health: purchases from businesses (P2 + P51G) (2024)",
@@ -1398,7 +1425,8 @@
       "source": "Eurostat gov_10a_exp (ELSTAT general government expenditure by function, COFOG), 2024",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10a_exp?geo=EL&time=2024&unit=MIO_EUR&sector=S13&na_item=TE&na_item=D1&na_item=P2&na_item=P5&na_item=P51G&na_item=D3&na_item=D4&na_item=D62&na_item=D632&na_item=D7&na_item=D9&na_item=D29_D5_D8&na_item=NP&cofog99=TOTAL&cofog99=GF01&cofog99=GF0107&cofog99=GF02&cofog99=GF03&cofog99=GF04&cofog99=GF05&cofog99=GF06&cofog99=GF07&cofog99=GF08&cofog99=GF09&cofog99=GF10",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Sum the indicated COFOG transactions for this function and convert millions of euros to billions. Health: purchases from businesses (P2 + P51G) (2024)."
     },
     "split_health_in_kind_care": {
       "label": "Health: care bought for patients from private providers (D62 + D632) (2024)",
@@ -1417,7 +1445,8 @@
       "source": "Eurostat gov_10a_exp (ELSTAT general government expenditure by function, COFOG), 2024",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10a_exp?geo=EL&time=2024&unit=MIO_EUR&sector=S13&na_item=TE&na_item=D1&na_item=P2&na_item=P5&na_item=P51G&na_item=D3&na_item=D4&na_item=D62&na_item=D632&na_item=D7&na_item=D9&na_item=D29_D5_D8&na_item=NP&cofog99=TOTAL&cofog99=GF01&cofog99=GF0107&cofog99=GF02&cofog99=GF03&cofog99=GF04&cofog99=GF05&cofog99=GF06&cofog99=GF07&cofog99=GF08&cofog99=GF09&cofog99=GF10",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Sum the indicated COFOG transactions for this function and convert millions of euros to billions. Health: subsidies (D3) (2024)."
     },
     "split_health_other": {
       "label": "Health: other (residual) (2024)",
@@ -1446,7 +1475,8 @@
       "source": "Eurostat gov_10a_exp (ELSTAT general government expenditure by function, COFOG), 2024",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10a_exp?geo=EL&time=2024&unit=MIO_EUR&sector=S13&na_item=TE&na_item=D1&na_item=P2&na_item=P5&na_item=P51G&na_item=D3&na_item=D4&na_item=D62&na_item=D632&na_item=D7&na_item=D9&na_item=D29_D5_D8&na_item=NP&cofog99=TOTAL&cofog99=GF01&cofog99=GF0107&cofog99=GF02&cofog99=GF03&cofog99=GF04&cofog99=GF05&cofog99=GF06&cofog99=GF07&cofog99=GF08&cofog99=GF09&cofog99=GF10",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Sum the indicated COFOG transactions for this function and convert millions of euros to billions. Social protection: wages (D1, to households) (2024)."
     },
     "split_welfare_purchases": {
       "label": "Social protection: purchases from businesses (P2 + P51G) (2024)",
@@ -1455,7 +1485,8 @@
       "source": "Eurostat gov_10a_exp (ELSTAT general government expenditure by function, COFOG), 2024",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10a_exp?geo=EL&time=2024&unit=MIO_EUR&sector=S13&na_item=TE&na_item=D1&na_item=P2&na_item=P5&na_item=P51G&na_item=D3&na_item=D4&na_item=D62&na_item=D632&na_item=D7&na_item=D9&na_item=D29_D5_D8&na_item=NP&cofog99=TOTAL&cofog99=GF01&cofog99=GF0107&cofog99=GF02&cofog99=GF03&cofog99=GF04&cofog99=GF05&cofog99=GF06&cofog99=GF07&cofog99=GF08&cofog99=GF09&cofog99=GF10",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Sum the indicated COFOG transactions for this function and convert millions of euros to billions. Social protection: purchases from businesses (P2 + P51G) (2024)."
     },
     "split_welfare_transfers_households": {
       "label": "Social protection: social benefits (D62 + D632) (2024)",
@@ -1464,7 +1495,8 @@
       "source": "Eurostat gov_10a_exp (ELSTAT general government expenditure by function, COFOG), 2024",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10a_exp?geo=EL&time=2024&unit=MIO_EUR&sector=S13&na_item=TE&na_item=D1&na_item=P2&na_item=P5&na_item=P51G&na_item=D3&na_item=D4&na_item=D62&na_item=D632&na_item=D7&na_item=D9&na_item=D29_D5_D8&na_item=NP&cofog99=TOTAL&cofog99=GF01&cofog99=GF0107&cofog99=GF02&cofog99=GF03&cofog99=GF04&cofog99=GF05&cofog99=GF06&cofog99=GF07&cofog99=GF08&cofog99=GF09&cofog99=GF10",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Sum the indicated COFOG transactions for this function and convert millions of euros to billions. Social protection: social benefits (D62 + D632) (2024)."
     },
     "split_welfare_transfers_business": {
       "label": "Social protection: subsidies (D3) (2024)",
@@ -1473,7 +1505,8 @@
       "source": "Eurostat gov_10a_exp (ELSTAT general government expenditure by function, COFOG), 2024",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10a_exp?geo=EL&time=2024&unit=MIO_EUR&sector=S13&na_item=TE&na_item=D1&na_item=P2&na_item=P5&na_item=P51G&na_item=D3&na_item=D4&na_item=D62&na_item=D632&na_item=D7&na_item=D9&na_item=D29_D5_D8&na_item=NP&cofog99=TOTAL&cofog99=GF01&cofog99=GF0107&cofog99=GF02&cofog99=GF03&cofog99=GF04&cofog99=GF05&cofog99=GF06&cofog99=GF07&cofog99=GF08&cofog99=GF09&cofog99=GF10",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Sum the indicated COFOG transactions for this function and convert millions of euros to billions. Social protection: subsidies (D3) (2024)."
     },
     "split_welfare_other": {
       "label": "Social protection: other (residual) (2024)",
@@ -1502,7 +1535,8 @@
       "source": "Eurostat gov_10a_exp (ELSTAT general government expenditure by function, COFOG), 2024",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10a_exp?geo=EL&time=2024&unit=MIO_EUR&sector=S13&na_item=TE&na_item=D1&na_item=P2&na_item=P5&na_item=P51G&na_item=D3&na_item=D4&na_item=D62&na_item=D632&na_item=D7&na_item=D9&na_item=D29_D5_D8&na_item=NP&cofog99=TOTAL&cofog99=GF01&cofog99=GF0107&cofog99=GF02&cofog99=GF03&cofog99=GF04&cofog99=GF05&cofog99=GF06&cofog99=GF07&cofog99=GF08&cofog99=GF09&cofog99=GF10",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Sum the indicated COFOG transactions for this function and convert millions of euros to billions. Economic affairs: wages (D1, to households) (2024)."
     },
     "split_infrastructure_purchases": {
       "label": "Economic affairs: purchases from businesses (P2 + P51G) (2024)",
@@ -1511,7 +1545,8 @@
       "source": "Eurostat gov_10a_exp (ELSTAT general government expenditure by function, COFOG), 2024",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10a_exp?geo=EL&time=2024&unit=MIO_EUR&sector=S13&na_item=TE&na_item=D1&na_item=P2&na_item=P5&na_item=P51G&na_item=D3&na_item=D4&na_item=D62&na_item=D632&na_item=D7&na_item=D9&na_item=D29_D5_D8&na_item=NP&cofog99=TOTAL&cofog99=GF01&cofog99=GF0107&cofog99=GF02&cofog99=GF03&cofog99=GF04&cofog99=GF05&cofog99=GF06&cofog99=GF07&cofog99=GF08&cofog99=GF09&cofog99=GF10",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Sum the indicated COFOG transactions for this function and convert millions of euros to billions. Economic affairs: purchases from businesses (P2 + P51G) (2024)."
     },
     "split_infrastructure_transfers_households": {
       "label": "Economic affairs: social benefits (D62 + D632) (2024)",
@@ -1520,7 +1555,8 @@
       "source": "Eurostat gov_10a_exp (ELSTAT general government expenditure by function, COFOG), 2024",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10a_exp?geo=EL&time=2024&unit=MIO_EUR&sector=S13&na_item=TE&na_item=D1&na_item=P2&na_item=P5&na_item=P51G&na_item=D3&na_item=D4&na_item=D62&na_item=D632&na_item=D7&na_item=D9&na_item=D29_D5_D8&na_item=NP&cofog99=TOTAL&cofog99=GF01&cofog99=GF0107&cofog99=GF02&cofog99=GF03&cofog99=GF04&cofog99=GF05&cofog99=GF06&cofog99=GF07&cofog99=GF08&cofog99=GF09&cofog99=GF10",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Sum the indicated COFOG transactions for this function and convert millions of euros to billions. Economic affairs: social benefits (D62 + D632) (2024)."
     },
     "split_infrastructure_transfers_business": {
       "label": "Economic affairs: subsidies (D3) (2024)",
@@ -1529,7 +1565,8 @@
       "source": "Eurostat gov_10a_exp (ELSTAT general government expenditure by function, COFOG), 2024",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10a_exp?geo=EL&time=2024&unit=MIO_EUR&sector=S13&na_item=TE&na_item=D1&na_item=P2&na_item=P5&na_item=P51G&na_item=D3&na_item=D4&na_item=D62&na_item=D632&na_item=D7&na_item=D9&na_item=D29_D5_D8&na_item=NP&cofog99=TOTAL&cofog99=GF01&cofog99=GF0107&cofog99=GF02&cofog99=GF03&cofog99=GF04&cofog99=GF05&cofog99=GF06&cofog99=GF07&cofog99=GF08&cofog99=GF09&cofog99=GF10",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Sum the indicated COFOG transactions for this function and convert millions of euros to billions. Economic affairs: subsidies (D3) (2024)."
     },
     "split_infrastructure_other": {
       "label": "Economic affairs: other (residual) (2024)",
@@ -1549,7 +1586,8 @@
       "source": "Eurostat gov_10a_exp (ELSTAT general government expenditure by function, COFOG), 2024",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10a_exp?geo=EL&time=2024&unit=MIO_EUR&sector=S13&na_item=TE&na_item=D1&na_item=P2&na_item=P5&na_item=P51G&na_item=D3&na_item=D4&na_item=D62&na_item=D632&na_item=D7&na_item=D9&na_item=D29_D5_D8&na_item=NP&cofog99=TOTAL&cofog99=GF01&cofog99=GF0107&cofog99=GF02&cofog99=GF03&cofog99=GF04&cofog99=GF05&cofog99=GF06&cofog99=GF07&cofog99=GF08&cofog99=GF09&cofog99=GF10",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "General-government expenditure, COFOG GF01+GF03-GF0107, 2024."
     },
     "split_public_order_wages": {
       "label": "General administration and public order: wages (D1, to households) (2024)",
@@ -1558,7 +1596,8 @@
       "source": "Eurostat gov_10a_exp (ELSTAT general government expenditure by function, COFOG), 2024",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10a_exp?geo=EL&time=2024&unit=MIO_EUR&sector=S13&na_item=TE&na_item=D1&na_item=P2&na_item=P5&na_item=P51G&na_item=D3&na_item=D4&na_item=D62&na_item=D632&na_item=D7&na_item=D9&na_item=D29_D5_D8&na_item=NP&cofog99=TOTAL&cofog99=GF01&cofog99=GF0107&cofog99=GF02&cofog99=GF03&cofog99=GF04&cofog99=GF05&cofog99=GF06&cofog99=GF07&cofog99=GF08&cofog99=GF09&cofog99=GF10",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Sum the indicated COFOG transactions for this function and convert millions of euros to billions. General administration and public order: wages (D1, to households) (2024)."
     },
     "split_public_order_purchases": {
       "label": "General administration and public order: purchases from businesses (P2 + P51G) (2024)",
@@ -1567,7 +1606,8 @@
       "source": "Eurostat gov_10a_exp (ELSTAT general government expenditure by function, COFOG), 2024",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10a_exp?geo=EL&time=2024&unit=MIO_EUR&sector=S13&na_item=TE&na_item=D1&na_item=P2&na_item=P5&na_item=P51G&na_item=D3&na_item=D4&na_item=D62&na_item=D632&na_item=D7&na_item=D9&na_item=D29_D5_D8&na_item=NP&cofog99=TOTAL&cofog99=GF01&cofog99=GF0107&cofog99=GF02&cofog99=GF03&cofog99=GF04&cofog99=GF05&cofog99=GF06&cofog99=GF07&cofog99=GF08&cofog99=GF09&cofog99=GF10",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Sum the indicated COFOG transactions for this function and convert millions of euros to billions. General administration and public order: purchases from businesses (P2 + P51G) (2024)."
     },
     "split_public_order_transfers_households": {
       "label": "General administration and public order: social benefits (D62 + D632) (2024)",
@@ -1576,7 +1616,8 @@
       "source": "Eurostat gov_10a_exp (ELSTAT general government expenditure by function, COFOG), 2024",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10a_exp?geo=EL&time=2024&unit=MIO_EUR&sector=S13&na_item=TE&na_item=D1&na_item=P2&na_item=P5&na_item=P51G&na_item=D3&na_item=D4&na_item=D62&na_item=D632&na_item=D7&na_item=D9&na_item=D29_D5_D8&na_item=NP&cofog99=TOTAL&cofog99=GF01&cofog99=GF0107&cofog99=GF02&cofog99=GF03&cofog99=GF04&cofog99=GF05&cofog99=GF06&cofog99=GF07&cofog99=GF08&cofog99=GF09&cofog99=GF10",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Sum the indicated COFOG transactions for this function and convert millions of euros to billions. General administration and public order: social benefits (D62 + D632) (2024)."
     },
     "split_public_order_transfers_business": {
       "label": "General administration and public order: subsidies (D3) (2024)",
@@ -1585,7 +1626,8 @@
       "source": "Eurostat gov_10a_exp (ELSTAT general government expenditure by function, COFOG), 2024",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10a_exp?geo=EL&time=2024&unit=MIO_EUR&sector=S13&na_item=TE&na_item=D1&na_item=P2&na_item=P5&na_item=P51G&na_item=D3&na_item=D4&na_item=D62&na_item=D632&na_item=D7&na_item=D9&na_item=D29_D5_D8&na_item=NP&cofog99=TOTAL&cofog99=GF01&cofog99=GF0107&cofog99=GF02&cofog99=GF03&cofog99=GF04&cofog99=GF05&cofog99=GF06&cofog99=GF07&cofog99=GF08&cofog99=GF09&cofog99=GF10",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Sum the indicated COFOG transactions for this function and convert millions of euros to billions. General administration and public order: subsidies (D3) (2024)."
     },
     "split_public_order_other": {
       "label": "General administration and public order: other (residual) (2024)",
@@ -1605,7 +1647,8 @@
       "source": "Eurostat gov_10a_exp (ELSTAT general government expenditure by function, COFOG), 2024",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10a_exp?geo=EL&time=2024&unit=MIO_EUR&sector=S13&na_item=TE&na_item=D1&na_item=P2&na_item=P5&na_item=P51G&na_item=D3&na_item=D4&na_item=D62&na_item=D632&na_item=D7&na_item=D9&na_item=D29_D5_D8&na_item=NP&cofog99=TOTAL&cofog99=GF01&cofog99=GF0107&cofog99=GF02&cofog99=GF03&cofog99=GF04&cofog99=GF05&cofog99=GF06&cofog99=GF07&cofog99=GF08&cofog99=GF09&cofog99=GF10",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "General-government expenditure, COFOG GF05+GF06+GF08, 2024."
     },
     "split_other_wages": {
       "label": "Environment, housing, culture: wages (D1, to households) (2024)",
@@ -1614,7 +1657,8 @@
       "source": "Eurostat gov_10a_exp (ELSTAT general government expenditure by function, COFOG), 2024",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10a_exp?geo=EL&time=2024&unit=MIO_EUR&sector=S13&na_item=TE&na_item=D1&na_item=P2&na_item=P5&na_item=P51G&na_item=D3&na_item=D4&na_item=D62&na_item=D632&na_item=D7&na_item=D9&na_item=D29_D5_D8&na_item=NP&cofog99=TOTAL&cofog99=GF01&cofog99=GF0107&cofog99=GF02&cofog99=GF03&cofog99=GF04&cofog99=GF05&cofog99=GF06&cofog99=GF07&cofog99=GF08&cofog99=GF09&cofog99=GF10",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Sum the indicated COFOG transactions for this function and convert millions of euros to billions. Environment, housing, culture: wages (D1, to households) (2024)."
     },
     "split_other_purchases": {
       "label": "Environment, housing, culture: purchases from businesses (P2 + P51G) (2024)",
@@ -1623,7 +1667,8 @@
       "source": "Eurostat gov_10a_exp (ELSTAT general government expenditure by function, COFOG), 2024",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10a_exp?geo=EL&time=2024&unit=MIO_EUR&sector=S13&na_item=TE&na_item=D1&na_item=P2&na_item=P5&na_item=P51G&na_item=D3&na_item=D4&na_item=D62&na_item=D632&na_item=D7&na_item=D9&na_item=D29_D5_D8&na_item=NP&cofog99=TOTAL&cofog99=GF01&cofog99=GF0107&cofog99=GF02&cofog99=GF03&cofog99=GF04&cofog99=GF05&cofog99=GF06&cofog99=GF07&cofog99=GF08&cofog99=GF09&cofog99=GF10",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Sum the indicated COFOG transactions for this function and convert millions of euros to billions. Environment, housing, culture: purchases from businesses (P2 + P51G) (2024)."
     },
     "split_other_transfers_households": {
       "label": "Environment, housing, culture: social benefits (D62 + D632) (2024)",
@@ -1632,7 +1677,8 @@
       "source": "Eurostat gov_10a_exp (ELSTAT general government expenditure by function, COFOG), 2024",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10a_exp?geo=EL&time=2024&unit=MIO_EUR&sector=S13&na_item=TE&na_item=D1&na_item=P2&na_item=P5&na_item=P51G&na_item=D3&na_item=D4&na_item=D62&na_item=D632&na_item=D7&na_item=D9&na_item=D29_D5_D8&na_item=NP&cofog99=TOTAL&cofog99=GF01&cofog99=GF0107&cofog99=GF02&cofog99=GF03&cofog99=GF04&cofog99=GF05&cofog99=GF06&cofog99=GF07&cofog99=GF08&cofog99=GF09&cofog99=GF10",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Sum the indicated COFOG transactions for this function and convert millions of euros to billions. Environment, housing, culture: social benefits (D62 + D632) (2024)."
     },
     "split_other_transfers_business": {
       "label": "Environment, housing, culture: subsidies (D3) (2024)",
@@ -1641,7 +1687,8 @@
       "source": "Eurostat gov_10a_exp (ELSTAT general government expenditure by function, COFOG), 2024",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10a_exp?geo=EL&time=2024&unit=MIO_EUR&sector=S13&na_item=TE&na_item=D1&na_item=P2&na_item=P5&na_item=P51G&na_item=D3&na_item=D4&na_item=D62&na_item=D632&na_item=D7&na_item=D9&na_item=D29_D5_D8&na_item=NP&cofog99=TOTAL&cofog99=GF01&cofog99=GF0107&cofog99=GF02&cofog99=GF03&cofog99=GF04&cofog99=GF05&cofog99=GF06&cofog99=GF07&cofog99=GF08&cofog99=GF09&cofog99=GF10",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Sum the indicated COFOG transactions for this function and convert millions of euros to billions. Environment, housing, culture: subsidies (D3) (2024)."
     },
     "split_other_other": {
       "label": "Environment, housing, culture: other (residual) (2024)",
@@ -1669,7 +1716,8 @@
       "source": "Eurostat gov_10a_exp (ELSTAT general government expenditure by function, COFOG), 2024, GF0107 D4",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10a_exp?geo=EL&time=2024&unit=MIO_EUR&sector=S13&na_item=TE&na_item=D1&na_item=P2&na_item=P5&na_item=P51G&na_item=D3&na_item=D4&na_item=D62&na_item=D632&na_item=D7&na_item=D9&na_item=D29_D5_D8&na_item=NP&cofog99=TOTAL&cofog99=GF01&cofog99=GF0107&cofog99=GF02&cofog99=GF03&cofog99=GF04&cofog99=GF05&cofog99=GF06&cofog99=GF07&cofog99=GF08&cofog99=GF09&cofog99=GF10",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Sum the indicated COFOG transactions for this function and convert millions of euros to billions. Public debt interest: interest to lenders (2024)."
     },
     "split_interest_purchases": {
       "label": "Public debt interest: fees and other (2024)",
@@ -1678,7 +1726,8 @@
       "source": "Eurostat gov_10a_exp (ELSTAT general government expenditure by function, COFOG), 2024",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10a_exp?geo=EL&time=2024&unit=MIO_EUR&sector=S13&na_item=TE&na_item=D1&na_item=P2&na_item=P5&na_item=P51G&na_item=D3&na_item=D4&na_item=D62&na_item=D632&na_item=D7&na_item=D9&na_item=D29_D5_D8&na_item=NP&cofog99=TOTAL&cofog99=GF01&cofog99=GF0107&cofog99=GF02&cofog99=GF03&cofog99=GF04&cofog99=GF05&cofog99=GF06&cofog99=GF07&cofog99=GF08&cofog99=GF09&cofog99=GF10",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Sum the indicated COFOG transactions for this function and convert millions of euros to billions. Public debt interest: fees and other (2024)."
     },
     "budget_total": {
       "label": "General-government expenditure, sum of functions (2024)",
@@ -1697,7 +1746,8 @@
       "source": "Eurostat gov_10a_exp (ELSTAT general government expenditure by function, COFOG), 2024",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10a_exp?geo=EL&time=2024&unit=MIO_EUR&sector=S13&na_item=TE&na_item=D1&na_item=P2&na_item=P5&na_item=P51G&na_item=D3&na_item=D4&na_item=D62&na_item=D632&na_item=D7&na_item=D9&na_item=D29_D5_D8&na_item=NP&cofog99=TOTAL&cofog99=GF01&cofog99=GF0107&cofog99=GF02&cofog99=GF03&cofog99=GF04&cofog99=GF05&cofog99=GF06&cofog99=GF07&cofog99=GF08&cofog99=GF09&cofog99=GF10",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Sum this spending category across government functions, counting each function once."
     },
     "split_total_purchases": {
       "label": "All functions: purchases (2024)",
@@ -1706,7 +1756,8 @@
       "source": "Eurostat gov_10a_exp (ELSTAT general government expenditure by function, COFOG), 2024",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10a_exp?geo=EL&time=2024&unit=MIO_EUR&sector=S13&na_item=TE&na_item=D1&na_item=P2&na_item=P5&na_item=P51G&na_item=D3&na_item=D4&na_item=D62&na_item=D632&na_item=D7&na_item=D9&na_item=D29_D5_D8&na_item=NP&cofog99=TOTAL&cofog99=GF01&cofog99=GF0107&cofog99=GF02&cofog99=GF03&cofog99=GF04&cofog99=GF05&cofog99=GF06&cofog99=GF07&cofog99=GF08&cofog99=GF09&cofog99=GF10",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Sum this spending category across government functions, counting each function once."
     },
     "split_total_transfers_households": {
       "label": "All functions: transfers households (2024)",
@@ -1715,7 +1766,8 @@
       "source": "Eurostat gov_10a_exp (ELSTAT general government expenditure by function, COFOG), 2024",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10a_exp?geo=EL&time=2024&unit=MIO_EUR&sector=S13&na_item=TE&na_item=D1&na_item=P2&na_item=P5&na_item=P51G&na_item=D3&na_item=D4&na_item=D62&na_item=D632&na_item=D7&na_item=D9&na_item=D29_D5_D8&na_item=NP&cofog99=TOTAL&cofog99=GF01&cofog99=GF0107&cofog99=GF02&cofog99=GF03&cofog99=GF04&cofog99=GF05&cofog99=GF06&cofog99=GF07&cofog99=GF08&cofog99=GF09&cofog99=GF10",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Sum this spending category across government functions, counting each function once."
     },
     "split_total_transfers_business": {
       "label": "All functions: transfers business (2024)",
@@ -1724,7 +1776,8 @@
       "source": "Eurostat gov_10a_exp (ELSTAT general government expenditure by function, COFOG), 2024",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10a_exp?geo=EL&time=2024&unit=MIO_EUR&sector=S13&na_item=TE&na_item=D1&na_item=P2&na_item=P5&na_item=P51G&na_item=D3&na_item=D4&na_item=D62&na_item=D632&na_item=D7&na_item=D9&na_item=D29_D5_D8&na_item=NP&cofog99=TOTAL&cofog99=GF01&cofog99=GF0107&cofog99=GF02&cofog99=GF03&cofog99=GF04&cofog99=GF05&cofog99=GF06&cofog99=GF07&cofog99=GF08&cofog99=GF09&cofog99=GF10",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Sum this spending category across government functions, counting each function once."
     },
     "split_total_other": {
       "label": "All functions: other (2024)",
@@ -1733,7 +1786,8 @@
       "source": "Eurostat gov_10a_exp (ELSTAT general government expenditure by function, COFOG), 2024",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10a_exp?geo=EL&time=2024&unit=MIO_EUR&sector=S13&na_item=TE&na_item=D1&na_item=P2&na_item=P5&na_item=P51G&na_item=D3&na_item=D4&na_item=D62&na_item=D632&na_item=D7&na_item=D9&na_item=D29_D5_D8&na_item=NP&cofog99=TOTAL&cofog99=GF01&cofog99=GF0107&cofog99=GF02&cofog99=GF03&cofog99=GF04&cofog99=GF05&cofog99=GF06&cofog99=GF07&cofog99=GF08&cofog99=GF09&cofog99=GF10",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Sum this spending category across government functions, counting each function once."
     },
     "split_total_interest": {
       "label": "All functions: interest (2024)",
@@ -1742,7 +1796,8 @@
       "source": "Eurostat gov_10a_exp (ELSTAT general government expenditure by function, COFOG), 2024",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10a_exp?geo=EL&time=2024&unit=MIO_EUR&sector=S13&na_item=TE&na_item=D1&na_item=P2&na_item=P5&na_item=P51G&na_item=D3&na_item=D4&na_item=D62&na_item=D632&na_item=D7&na_item=D9&na_item=D29_D5_D8&na_item=NP&cofog99=TOTAL&cofog99=GF01&cofog99=GF0107&cofog99=GF02&cofog99=GF03&cofog99=GF04&cofog99=GF05&cofog99=GF06&cofog99=GF07&cofog99=GF08&cofog99=GF09&cofog99=GF10",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Sum this spending category across government functions, counting each function once."
     },
     "budget_transport": {
       "label": "Of which: transport (COFOG 04.5) (2024)",
@@ -1886,7 +1941,8 @@
       "source": "Derived: gov_10a_exp GF1002+GF1003 / TOTAL",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10a_exp?geo=EL&time=2024&unit=MIO_EUR&sector=S13&na_item=TE",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "gov_10a_exp GF1002+GF1003 / TOTAL × 100."
     },
     "pensions_pct_gdp_2024": {
       "label": "Pensions (old age + survivors), % of GDP (2024)",
@@ -1895,7 +1951,8 @@
       "source": "Derived: gov_10a_exp / nama_10_gdp 2024",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10a_exp?geo=EL&time=2024&unit=MIO_EUR&sector=S13&na_item=TE",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Divide the indicated amount by nominal GDP for the corresponding period and multiply by 100."
     },
     "defense_pct_gdp_cofog": {
       "label": "Defence (COFOG 02) as % of GDP (2024)",
@@ -2104,7 +2161,8 @@
       "source": "Eurostat nama_10_a64_e (ELSTAT), EMP_DC / SAL_DC THS_PER",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_a64_e?geo=EL&time=2025&unit=THS_PER&na_item=EMP_DC&na_item=SAL_DC&na_item=SELF_DC",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Sum the industry or sector components of this measure in the cited table for the indicated grouping."
     },
     "wagebill_mining_energy": {
       "label": "Gross wage bill: Mining and energy supply (B+D)",
@@ -2512,7 +2570,8 @@
       "source": "Eurostat nama_10_a64_e (ELSTAT), EMP_DC / SAL_DC THS_PER",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_a64_e?geo=EL&time=2025&unit=THS_PER&na_item=EMP_DC&na_item=SAL_DC&na_item=SELF_DC",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Sum the industry or sector components of this measure in the cited table for the indicated grouping."
     },
     "wagebill_business_services": {
       "label": "Gross wage bill: Professional and business services (M+N)",
@@ -2563,7 +2622,8 @@
       "source": "Eurostat nama_10_a64_e (ELSTAT), EMP_DC / SAL_DC THS_PER",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_a64_e?geo=EL&time=2025&unit=THS_PER&na_item=EMP_DC&na_item=SAL_DC&na_item=SELF_DC",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Sum the industry or sector components of this measure in the cited table for the indicated grouping."
     },
     "wagebill_public_services": {
       "label": "Gross wage bill: Public administration, education, health (O+P+Q)",
@@ -2665,7 +2725,8 @@
       "source": "Eurostat nama_10_a64_e (ELSTAT), EMP_DC / SAL_DC THS_PER",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_a64_e?geo=EL&time=2025&unit=THS_PER&na_item=EMP_DC&na_item=SAL_DC&na_item=SELF_DC",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Sum the industry or sector components of this measure in the cited table for the indicated grouping."
     },
     "wagebill_other": {
       "label": "Gross wage bill: Other: water and waste, arts and recreation, other services, domestic work (E+R+S+T)",
@@ -3118,7 +3179,8 @@
       "source": "Derived from Eurostat nama_10_a64 and nama_10_a64_e",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_a64?geo=EL&time=2025&unit=CP_MEUR&na_item=B1G&na_item=D1&na_item=D11",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Annual wages and salaries divided by employee count and by 12, after converting to euros."
     },
     "wage_water_transport": {
       "label": "Average monthly wage per employee: water transport (H50)",
@@ -3137,7 +3199,8 @@
       "source": "Derived: nama_10_a64_e SELF_DC / EMP_DC",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_a64_e?geo=EL&time=2025&unit=THS_PER&na_item=EMP_DC&na_item=SAL_DC&na_item=SELF_DC",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "nama_10_a64_e SELF_DC / EMP_DC × 100."
     },
     "self_employed_share_professional": {
       "label": "Self-employed share: professional services",
@@ -3146,7 +3209,8 @@
       "source": "Derived: nama_10_a64_e SELF_DC / EMP_DC",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_a64_e?geo=EL&time=2025&unit=THS_PER&na_item=EMP_DC&na_item=SAL_DC&na_item=SELF_DC",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "nama_10_a64_e SELF_DC / EMP_DC × 100."
     },
     "self_employed_share_agriculture": {
       "label": "Self-employed share: agriculture",
@@ -3155,7 +3219,8 @@
       "source": "Derived: nama_10_a64_e SELF_DC / EMP_DC",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_a64_e?geo=EL&time=2025&unit=THS_PER&na_item=EMP_DC&na_item=SAL_DC&na_item=SELF_DC",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "nama_10_a64_e SELF_DC / EMP_DC × 100."
     },
     "self_employed_share_accommodation": {
       "label": "Self-employed share: hotels and restaurants",
@@ -3164,7 +3229,8 @@
       "source": "Derived: nama_10_a64_e SELF_DC / EMP_DC",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_a64_e?geo=EL&time=2025&unit=THS_PER&na_item=EMP_DC&na_item=SAL_DC&na_item=SELF_DC",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "nama_10_a64_e SELF_DC / EMP_DC × 100."
     },
     "va_trade": {
       "label": "Trade + hotels and restaurants (G+I)",
@@ -3173,7 +3239,8 @@
       "source": "Eurostat nama_10_a64 (ELSTAT national accounts by industry), B1G CP_MEUR",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_a64?geo=EL&time=2025&unit=CP_MEUR&na_item=B1G&na_item=D1&na_item=D11",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Sum the industry or sector components of this measure in the cited table for the indicated grouping."
     },
     "va_tourism_share_hotels": {
       "label": "Hotels and restaurants, share of GVA",
@@ -3203,7 +3270,8 @@
       "source": "Derived",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_a64?geo=EL&time=2025&unit=CP_MEUR&na_item=B1G&na_item=D1&na_item=D11",
       "derived": true,
-      "tier": "estimate"
+      "tier": "estimate",
+      "note": "High-tech value added divided by nominal GDP, multiplied by 100."
     },
     "employees_hightech": {
       "label": "High-tech employees",
@@ -3222,7 +3290,8 @@
       "source": "Derived from Eurostat nama_10_a64_e",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_a64_e?geo=EL&time=2025&unit=THS_PER&na_item=EMP_DC&na_item=SAL_DC&na_item=SELF_DC",
       "derived": true,
-      "tier": "estimate"
+      "tier": "estimate",
+      "note": "Sum the industry or sector components of this measure in the cited table for the indicated grouping."
     },
     "wagebill_hightech": {
       "label": "Gross wage bill, high-tech",
@@ -3231,7 +3300,8 @@
       "source": "Derived from Eurostat nama_10_a64 D11",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_a64?geo=EL&time=2025&unit=CP_MEUR&na_item=B1G&na_item=D1&na_item=D11",
       "derived": true,
-      "tier": "estimate"
+      "tier": "estimate",
+      "note": "Sum the industry or sector components of this measure in the cited table for the indicated grouping."
     },
     "wage_hightech": {
       "label": "Average monthly wage per employee, high-tech",
@@ -3240,7 +3310,8 @@
       "source": "Derived",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_a64?geo=EL&time=2025&unit=CP_MEUR&na_item=B1G&na_item=D1&na_item=D11",
       "derived": true,
-      "tier": "estimate"
+      "tier": "estimate",
+      "note": "Annual wages and salaries divided by employee count and by 12, after converting to euros."
     },
     "exports_goods_customs_total": {
       "label": "Goods exports, trade statistics",
@@ -3268,7 +3339,8 @@
       "source": "Derived: Comext imports - exports",
       "url": "https://ec.europa.eu/eurostat/api/comext/dissemination/statistics/1.0/data/DS-059341?reporter=GR&partner=WORLD&flow=1&indicators=VALUE_EUR&time=2025&freq=A&product=TOTAL&product=01&product=02&product=03&product=04&product=05&product=06&product=07&product=08&product=09&product=10&product=11&product=12&product=13&product=14&product=15&product=16&product=17&product=18&product=19&product=20&product=21&product=22&product=23&product=24&product=25&product=26&product=27&product=28&product=29&product=30&product=31&product=32&product=33&product=34&product=35&product=36&product=37&product=38&product=39&product=40&product=41&product=42&product=43&product=44&product=45&product=46&product=47&product=48&product=49&product=50&product=51&product=52&product=53&product=54&product=55&product=56&product=57&product=58&product=59&product=60&product=61&product=62&product=63&product=64&product=65&product=66&product=67&product=68&product=69&product=70&product=71&product=72&product=73&product=74&product=75&product=76&product=78&product=79&product=80&product=81&product=82&product=83&product=84&product=85&product=86&product=87&product=88&product=89&product=90&product=91&product=92&product=93&product=94&product=95&product=96&product=97&product=2709&product=2710&product=2711&product=1509&product=0406&product=8544&product=8901&product=7601&product=7606",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Comext imports - exports."
     },
     "exports_refined_petroleum": {
       "label": "Refined fuels (HS 27)",
@@ -3315,7 +3387,8 @@
       "source": "Eurostat Comext DS-059341 (Greece, HS, community concept), 2025",
       "url": "https://ec.europa.eu/eurostat/api/comext/dissemination/statistics/1.0/data/DS-059341?reporter=GR&partner=WORLD&flow=2&indicators=VALUE_EUR&time=2025&freq=A&product=TOTAL&product=01&product=02&product=03&product=04&product=05&product=06&product=07&product=08&product=09&product=10&product=11&product=12&product=13&product=14&product=15&product=16&product=17&product=18&product=19&product=20&product=21&product=22&product=23&product=24&product=25&product=26&product=27&product=28&product=29&product=30&product=31&product=32&product=33&product=34&product=35&product=36&product=37&product=38&product=39&product=40&product=41&product=42&product=43&product=44&product=45&product=46&product=47&product=48&product=49&product=50&product=51&product=52&product=53&product=54&product=55&product=56&product=57&product=58&product=59&product=60&product=61&product=62&product=63&product=64&product=65&product=66&product=67&product=68&product=69&product=70&product=71&product=72&product=73&product=74&product=75&product=76&product=78&product=79&product=80&product=81&product=82&product=83&product=84&product=85&product=86&product=87&product=88&product=89&product=90&product=91&product=92&product=93&product=94&product=95&product=96&product=97&product=2709&product=2710&product=2711&product=1509&product=0406&product=8544&product=8901&product=7601&product=7606",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Sum customs values for the indicated product grouping in the specified trade direction, then divide euros by one billion."
     },
     "exports_cheese": {
       "label": "Cheese incl. feta (HS 0406)",
@@ -3371,7 +3444,8 @@
       "source": "Eurostat Comext DS-059341 (Greece, HS, community concept), 2025",
       "url": "https://ec.europa.eu/eurostat/api/comext/dissemination/statistics/1.0/data/DS-059341?reporter=GR&partner=WORLD&flow=2&indicators=VALUE_EUR&time=2025&freq=A&product=TOTAL&product=01&product=02&product=03&product=04&product=05&product=06&product=07&product=08&product=09&product=10&product=11&product=12&product=13&product=14&product=15&product=16&product=17&product=18&product=19&product=20&product=21&product=22&product=23&product=24&product=25&product=26&product=27&product=28&product=29&product=30&product=31&product=32&product=33&product=34&product=35&product=36&product=37&product=38&product=39&product=40&product=41&product=42&product=43&product=44&product=45&product=46&product=47&product=48&product=49&product=50&product=51&product=52&product=53&product=54&product=55&product=56&product=57&product=58&product=59&product=60&product=61&product=62&product=63&product=64&product=65&product=66&product=67&product=68&product=69&product=70&product=71&product=72&product=73&product=74&product=75&product=76&product=78&product=79&product=80&product=81&product=82&product=83&product=84&product=85&product=86&product=87&product=88&product=89&product=90&product=91&product=92&product=93&product=94&product=95&product=96&product=97&product=2709&product=2710&product=2711&product=1509&product=0406&product=8544&product=8901&product=7601&product=7606",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Sum customs values for the indicated product grouping in the specified trade direction, then divide euros by one billion."
     },
     "exports_electrical": {
       "label": "Electrical machinery and cables (HS 85)",
@@ -3399,7 +3473,8 @@
       "source": "Eurostat Comext DS-059341 (Greece, HS, community concept), 2025",
       "url": "https://ec.europa.eu/eurostat/api/comext/dissemination/statistics/1.0/data/DS-059341?reporter=GR&partner=WORLD&flow=2&indicators=VALUE_EUR&time=2025&freq=A&product=TOTAL&product=01&product=02&product=03&product=04&product=05&product=06&product=07&product=08&product=09&product=10&product=11&product=12&product=13&product=14&product=15&product=16&product=17&product=18&product=19&product=20&product=21&product=22&product=23&product=24&product=25&product=26&product=27&product=28&product=29&product=30&product=31&product=32&product=33&product=34&product=35&product=36&product=37&product=38&product=39&product=40&product=41&product=42&product=43&product=44&product=45&product=46&product=47&product=48&product=49&product=50&product=51&product=52&product=53&product=54&product=55&product=56&product=57&product=58&product=59&product=60&product=61&product=62&product=63&product=64&product=65&product=66&product=67&product=68&product=69&product=70&product=71&product=72&product=73&product=74&product=75&product=76&product=78&product=79&product=80&product=81&product=82&product=83&product=84&product=85&product=86&product=87&product=88&product=89&product=90&product=91&product=92&product=93&product=94&product=95&product=96&product=97&product=2709&product=2710&product=2711&product=1509&product=0406&product=8544&product=8901&product=7601&product=7606",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Sum customs values for the indicated product grouping in the specified trade direction, then divide euros by one billion."
     },
     "exports_ships_aircraft": {
       "label": "Ships and aircraft (HS 88-89)",
@@ -3408,7 +3483,8 @@
       "source": "Eurostat Comext DS-059341 (Greece, HS, community concept), 2025",
       "url": "https://ec.europa.eu/eurostat/api/comext/dissemination/statistics/1.0/data/DS-059341?reporter=GR&partner=WORLD&flow=2&indicators=VALUE_EUR&time=2025&freq=A&product=TOTAL&product=01&product=02&product=03&product=04&product=05&product=06&product=07&product=08&product=09&product=10&product=11&product=12&product=13&product=14&product=15&product=16&product=17&product=18&product=19&product=20&product=21&product=22&product=23&product=24&product=25&product=26&product=27&product=28&product=29&product=30&product=31&product=32&product=33&product=34&product=35&product=36&product=37&product=38&product=39&product=40&product=41&product=42&product=43&product=44&product=45&product=46&product=47&product=48&product=49&product=50&product=51&product=52&product=53&product=54&product=55&product=56&product=57&product=58&product=59&product=60&product=61&product=62&product=63&product=64&product=65&product=66&product=67&product=68&product=69&product=70&product=71&product=72&product=73&product=74&product=75&product=76&product=78&product=79&product=80&product=81&product=82&product=83&product=84&product=85&product=86&product=87&product=88&product=89&product=90&product=91&product=92&product=93&product=94&product=95&product=96&product=97&product=2709&product=2710&product=2711&product=1509&product=0406&product=8544&product=8901&product=7601&product=7606",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Sum customs values for the indicated product grouping in the specified trade direction, then divide euros by one billion."
     },
     "imports_energy": {
       "label": "Energy: crude oil, gas, fuels (HS 27)",
@@ -3482,7 +3558,8 @@
       "source": "Eurostat Comext DS-059341 (Greece, HS, community concept), 2025",
       "url": "https://ec.europa.eu/eurostat/api/comext/dissemination/statistics/1.0/data/DS-059341?reporter=GR&partner=WORLD&flow=1&indicators=VALUE_EUR&time=2025&freq=A&product=TOTAL&product=01&product=02&product=03&product=04&product=05&product=06&product=07&product=08&product=09&product=10&product=11&product=12&product=13&product=14&product=15&product=16&product=17&product=18&product=19&product=20&product=21&product=22&product=23&product=24&product=25&product=26&product=27&product=28&product=29&product=30&product=31&product=32&product=33&product=34&product=35&product=36&product=37&product=38&product=39&product=40&product=41&product=42&product=43&product=44&product=45&product=46&product=47&product=48&product=49&product=50&product=51&product=52&product=53&product=54&product=55&product=56&product=57&product=58&product=59&product=60&product=61&product=62&product=63&product=64&product=65&product=66&product=67&product=68&product=69&product=70&product=71&product=72&product=73&product=74&product=75&product=76&product=78&product=79&product=80&product=81&product=82&product=83&product=84&product=85&product=86&product=87&product=88&product=89&product=90&product=91&product=92&product=93&product=94&product=95&product=96&product=97&product=2709&product=2710&product=2711&product=1509&product=0406&product=8544&product=8901&product=7601&product=7606",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Sum customs values for the indicated product grouping in the specified trade direction, then divide euros by one billion."
     },
     "imports_pharma": {
       "label": "Pharmaceuticals (HS 30)",
@@ -3500,7 +3577,8 @@
       "source": "Eurostat Comext DS-059341 (Greece, HS, community concept), 2025",
       "url": "https://ec.europa.eu/eurostat/api/comext/dissemination/statistics/1.0/data/DS-059341?reporter=GR&partner=WORLD&flow=1&indicators=VALUE_EUR&time=2025&freq=A&product=TOTAL&product=01&product=02&product=03&product=04&product=05&product=06&product=07&product=08&product=09&product=10&product=11&product=12&product=13&product=14&product=15&product=16&product=17&product=18&product=19&product=20&product=21&product=22&product=23&product=24&product=25&product=26&product=27&product=28&product=29&product=30&product=31&product=32&product=33&product=34&product=35&product=36&product=37&product=38&product=39&product=40&product=41&product=42&product=43&product=44&product=45&product=46&product=47&product=48&product=49&product=50&product=51&product=52&product=53&product=54&product=55&product=56&product=57&product=58&product=59&product=60&product=61&product=62&product=63&product=64&product=65&product=66&product=67&product=68&product=69&product=70&product=71&product=72&product=73&product=74&product=75&product=76&product=78&product=79&product=80&product=81&product=82&product=83&product=84&product=85&product=86&product=87&product=88&product=89&product=90&product=91&product=92&product=93&product=94&product=95&product=96&product=97&product=2709&product=2710&product=2711&product=1509&product=0406&product=8544&product=8901&product=7601&product=7606",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Sum customs values for the indicated product grouping in the specified trade direction, then divide euros by one billion."
     },
     "imports_food_agri": {
       "label": "Food and farm products (HS 1-24)",
@@ -3509,7 +3587,8 @@
       "source": "Eurostat Comext DS-059341 (Greece, HS, community concept), 2025",
       "url": "https://ec.europa.eu/eurostat/api/comext/dissemination/statistics/1.0/data/DS-059341?reporter=GR&partner=WORLD&flow=1&indicators=VALUE_EUR&time=2025&freq=A&product=TOTAL&product=01&product=02&product=03&product=04&product=05&product=06&product=07&product=08&product=09&product=10&product=11&product=12&product=13&product=14&product=15&product=16&product=17&product=18&product=19&product=20&product=21&product=22&product=23&product=24&product=25&product=26&product=27&product=28&product=29&product=30&product=31&product=32&product=33&product=34&product=35&product=36&product=37&product=38&product=39&product=40&product=41&product=42&product=43&product=44&product=45&product=46&product=47&product=48&product=49&product=50&product=51&product=52&product=53&product=54&product=55&product=56&product=57&product=58&product=59&product=60&product=61&product=62&product=63&product=64&product=65&product=66&product=67&product=68&product=69&product=70&product=71&product=72&product=73&product=74&product=75&product=76&product=78&product=79&product=80&product=81&product=82&product=83&product=84&product=85&product=86&product=87&product=88&product=89&product=90&product=91&product=92&product=93&product=94&product=95&product=96&product=97&product=2709&product=2710&product=2711&product=1509&product=0406&product=8544&product=8901&product=7601&product=7606",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Sum customs values for the indicated product grouping in the specified trade direction, then divide euros by one billion."
     },
     "imports_plastics": {
       "label": "Plastics (HS 39)",
@@ -3537,7 +3616,8 @@
       "source": "Eurostat Comext DS-059341 (Greece, HS, community concept), 2025",
       "url": "https://ec.europa.eu/eurostat/api/comext/dissemination/statistics/1.0/data/DS-059341?reporter=GR&partner=WORLD&flow=1&indicators=VALUE_EUR&time=2025&freq=A&product=TOTAL&product=01&product=02&product=03&product=04&product=05&product=06&product=07&product=08&product=09&product=10&product=11&product=12&product=13&product=14&product=15&product=16&product=17&product=18&product=19&product=20&product=21&product=22&product=23&product=24&product=25&product=26&product=27&product=28&product=29&product=30&product=31&product=32&product=33&product=34&product=35&product=36&product=37&product=38&product=39&product=40&product=41&product=42&product=43&product=44&product=45&product=46&product=47&product=48&product=49&product=50&product=51&product=52&product=53&product=54&product=55&product=56&product=57&product=58&product=59&product=60&product=61&product=62&product=63&product=64&product=65&product=66&product=67&product=68&product=69&product=70&product=71&product=72&product=73&product=74&product=75&product=76&product=78&product=79&product=80&product=81&product=82&product=83&product=84&product=85&product=86&product=87&product=88&product=89&product=90&product=91&product=92&product=93&product=94&product=95&product=96&product=97&product=2709&product=2710&product=2711&product=1509&product=0406&product=8544&product=8901&product=7601&product=7606",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Sum customs values for the indicated product grouping in the specified trade direction, then divide euros by one billion."
     },
     "exports_goods_share_eu": {
       "label": "Exports of goods: share with EU countries",
@@ -3546,7 +3626,8 @@
       "source": "Derived: Eurostat Comext DS-059341 (Greece, HS, community concept), 2025, sum of the 26 other EU members",
       "url": "https://ec.europa.eu/eurostat/api/comext/dissemination/statistics/1.0/data/DS-059341?reporter=GR&partner=WORLD&partner=AT&partner=HR&partner=CZ&partner=DK&partner=EE&partner=FI&partner=HU&partner=IE&partner=LV&partner=LT&partner=LU&partner=MT&partner=PL&partner=PT&partner=SK&partner=SI&partner=SE&partner=IT&partner=DE&partner=CY&partner=BG&partner=TR&partner=US&partner=CN&partner=NL&partner=FR&partner=ES&partner=RO&partner=IQ&partner=RU&partner=KZ&partner=SA&partner=EG&partner=LY&partner=GB&partner=MK&partner=AZ&partner=BE&partner=LB&partner=GI&partner=AE&partner=IN&partner=KR&flow=2&indicators=VALUE_EUR&time=2025&freq=A&product=TOTAL",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Goods trade with this partner divided by total goods trade in the same direction, multiplied by 100."
     },
     "exports_goods_share_italy": {
       "label": "Exports of goods: share with Italy",
@@ -3555,7 +3636,8 @@
       "source": "Derived: Eurostat Comext DS-059341 (Greece, HS, community concept), 2025",
       "url": "https://ec.europa.eu/eurostat/api/comext/dissemination/statistics/1.0/data/DS-059341?reporter=GR&partner=WORLD&partner=AT&partner=HR&partner=CZ&partner=DK&partner=EE&partner=FI&partner=HU&partner=IE&partner=LV&partner=LT&partner=LU&partner=MT&partner=PL&partner=PT&partner=SK&partner=SI&partner=SE&partner=IT&partner=DE&partner=CY&partner=BG&partner=TR&partner=US&partner=CN&partner=NL&partner=FR&partner=ES&partner=RO&partner=IQ&partner=RU&partner=KZ&partner=SA&partner=EG&partner=LY&partner=GB&partner=MK&partner=AZ&partner=BE&partner=LB&partner=GI&partner=AE&partner=IN&partner=KR&flow=2&indicators=VALUE_EUR&time=2025&freq=A&product=TOTAL",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Goods trade with this partner divided by total goods trade in the same direction, multiplied by 100."
     },
     "exports_goods_share_germany": {
       "label": "Exports of goods: share with Germany",
@@ -3564,7 +3646,8 @@
       "source": "Derived: Eurostat Comext DS-059341 (Greece, HS, community concept), 2025",
       "url": "https://ec.europa.eu/eurostat/api/comext/dissemination/statistics/1.0/data/DS-059341?reporter=GR&partner=WORLD&partner=AT&partner=HR&partner=CZ&partner=DK&partner=EE&partner=FI&partner=HU&partner=IE&partner=LV&partner=LT&partner=LU&partner=MT&partner=PL&partner=PT&partner=SK&partner=SI&partner=SE&partner=IT&partner=DE&partner=CY&partner=BG&partner=TR&partner=US&partner=CN&partner=NL&partner=FR&partner=ES&partner=RO&partner=IQ&partner=RU&partner=KZ&partner=SA&partner=EG&partner=LY&partner=GB&partner=MK&partner=AZ&partner=BE&partner=LB&partner=GI&partner=AE&partner=IN&partner=KR&flow=2&indicators=VALUE_EUR&time=2025&freq=A&product=TOTAL",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Goods trade with this partner divided by total goods trade in the same direction, multiplied by 100."
     },
     "exports_goods_share_cyprus": {
       "label": "Exports of goods: share with Cyprus",
@@ -3573,7 +3656,8 @@
       "source": "Derived: Eurostat Comext DS-059341 (Greece, HS, community concept), 2025",
       "url": "https://ec.europa.eu/eurostat/api/comext/dissemination/statistics/1.0/data/DS-059341?reporter=GR&partner=WORLD&partner=AT&partner=HR&partner=CZ&partner=DK&partner=EE&partner=FI&partner=HU&partner=IE&partner=LV&partner=LT&partner=LU&partner=MT&partner=PL&partner=PT&partner=SK&partner=SI&partner=SE&partner=IT&partner=DE&partner=CY&partner=BG&partner=TR&partner=US&partner=CN&partner=NL&partner=FR&partner=ES&partner=RO&partner=IQ&partner=RU&partner=KZ&partner=SA&partner=EG&partner=LY&partner=GB&partner=MK&partner=AZ&partner=BE&partner=LB&partner=GI&partner=AE&partner=IN&partner=KR&flow=2&indicators=VALUE_EUR&time=2025&freq=A&product=TOTAL",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Goods trade with this partner divided by total goods trade in the same direction, multiplied by 100."
     },
     "exports_goods_share_bulgaria": {
       "label": "Exports of goods: share with Bulgaria",
@@ -3582,7 +3666,8 @@
       "source": "Derived: Eurostat Comext DS-059341 (Greece, HS, community concept), 2025",
       "url": "https://ec.europa.eu/eurostat/api/comext/dissemination/statistics/1.0/data/DS-059341?reporter=GR&partner=WORLD&partner=AT&partner=HR&partner=CZ&partner=DK&partner=EE&partner=FI&partner=HU&partner=IE&partner=LV&partner=LT&partner=LU&partner=MT&partner=PL&partner=PT&partner=SK&partner=SI&partner=SE&partner=IT&partner=DE&partner=CY&partner=BG&partner=TR&partner=US&partner=CN&partner=NL&partner=FR&partner=ES&partner=RO&partner=IQ&partner=RU&partner=KZ&partner=SA&partner=EG&partner=LY&partner=GB&partner=MK&partner=AZ&partner=BE&partner=LB&partner=GI&partner=AE&partner=IN&partner=KR&flow=2&indicators=VALUE_EUR&time=2025&freq=A&product=TOTAL",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Goods trade with this partner divided by total goods trade in the same direction, multiplied by 100."
     },
     "exports_goods_share_turkey": {
       "label": "Exports of goods: share with Turkey",
@@ -3591,7 +3676,8 @@
       "source": "Derived: Eurostat Comext DS-059341 (Greece, HS, community concept), 2025",
       "url": "https://ec.europa.eu/eurostat/api/comext/dissemination/statistics/1.0/data/DS-059341?reporter=GR&partner=WORLD&partner=AT&partner=HR&partner=CZ&partner=DK&partner=EE&partner=FI&partner=HU&partner=IE&partner=LV&partner=LT&partner=LU&partner=MT&partner=PL&partner=PT&partner=SK&partner=SI&partner=SE&partner=IT&partner=DE&partner=CY&partner=BG&partner=TR&partner=US&partner=CN&partner=NL&partner=FR&partner=ES&partner=RO&partner=IQ&partner=RU&partner=KZ&partner=SA&partner=EG&partner=LY&partner=GB&partner=MK&partner=AZ&partner=BE&partner=LB&partner=GI&partner=AE&partner=IN&partner=KR&flow=2&indicators=VALUE_EUR&time=2025&freq=A&product=TOTAL",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Goods trade with this partner divided by total goods trade in the same direction, multiplied by 100."
     },
     "exports_goods_share_us": {
       "label": "Exports of goods: share with the US",
@@ -3600,7 +3686,8 @@
       "source": "Derived: Eurostat Comext DS-059341 (Greece, HS, community concept), 2025",
       "url": "https://ec.europa.eu/eurostat/api/comext/dissemination/statistics/1.0/data/DS-059341?reporter=GR&partner=WORLD&partner=AT&partner=HR&partner=CZ&partner=DK&partner=EE&partner=FI&partner=HU&partner=IE&partner=LV&partner=LT&partner=LU&partner=MT&partner=PL&partner=PT&partner=SK&partner=SI&partner=SE&partner=IT&partner=DE&partner=CY&partner=BG&partner=TR&partner=US&partner=CN&partner=NL&partner=FR&partner=ES&partner=RO&partner=IQ&partner=RU&partner=KZ&partner=SA&partner=EG&partner=LY&partner=GB&partner=MK&partner=AZ&partner=BE&partner=LB&partner=GI&partner=AE&partner=IN&partner=KR&flow=2&indicators=VALUE_EUR&time=2025&freq=A&product=TOTAL",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Goods trade with this partner divided by total goods trade in the same direction, multiplied by 100."
     },
     "exports_goods_share_china": {
       "label": "Exports of goods: share with China",
@@ -3609,7 +3696,8 @@
       "source": "Derived: Eurostat Comext DS-059341 (Greece, HS, community concept), 2025",
       "url": "https://ec.europa.eu/eurostat/api/comext/dissemination/statistics/1.0/data/DS-059341?reporter=GR&partner=WORLD&partner=AT&partner=HR&partner=CZ&partner=DK&partner=EE&partner=FI&partner=HU&partner=IE&partner=LV&partner=LT&partner=LU&partner=MT&partner=PL&partner=PT&partner=SK&partner=SI&partner=SE&partner=IT&partner=DE&partner=CY&partner=BG&partner=TR&partner=US&partner=CN&partner=NL&partner=FR&partner=ES&partner=RO&partner=IQ&partner=RU&partner=KZ&partner=SA&partner=EG&partner=LY&partner=GB&partner=MK&partner=AZ&partner=BE&partner=LB&partner=GI&partner=AE&partner=IN&partner=KR&flow=2&indicators=VALUE_EUR&time=2025&freq=A&product=TOTAL",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Goods trade with this partner divided by total goods trade in the same direction, multiplied by 100."
     },
     "exports_goods_share_netherlands": {
       "label": "Exports of goods: share with the Netherlands",
@@ -3618,7 +3706,8 @@
       "source": "Derived: Eurostat Comext DS-059341 (Greece, HS, community concept), 2025",
       "url": "https://ec.europa.eu/eurostat/api/comext/dissemination/statistics/1.0/data/DS-059341?reporter=GR&partner=WORLD&partner=AT&partner=HR&partner=CZ&partner=DK&partner=EE&partner=FI&partner=HU&partner=IE&partner=LV&partner=LT&partner=LU&partner=MT&partner=PL&partner=PT&partner=SK&partner=SI&partner=SE&partner=IT&partner=DE&partner=CY&partner=BG&partner=TR&partner=US&partner=CN&partner=NL&partner=FR&partner=ES&partner=RO&partner=IQ&partner=RU&partner=KZ&partner=SA&partner=EG&partner=LY&partner=GB&partner=MK&partner=AZ&partner=BE&partner=LB&partner=GI&partner=AE&partner=IN&partner=KR&flow=2&indicators=VALUE_EUR&time=2025&freq=A&product=TOTAL",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Goods trade with this partner divided by total goods trade in the same direction, multiplied by 100."
     },
     "exports_goods_share_iraq": {
       "label": "Exports of goods: share with Iraq",
@@ -3627,7 +3716,8 @@
       "source": "Derived: Eurostat Comext DS-059341 (Greece, HS, community concept), 2025",
       "url": "https://ec.europa.eu/eurostat/api/comext/dissemination/statistics/1.0/data/DS-059341?reporter=GR&partner=WORLD&partner=AT&partner=HR&partner=CZ&partner=DK&partner=EE&partner=FI&partner=HU&partner=IE&partner=LV&partner=LT&partner=LU&partner=MT&partner=PL&partner=PT&partner=SK&partner=SI&partner=SE&partner=IT&partner=DE&partner=CY&partner=BG&partner=TR&partner=US&partner=CN&partner=NL&partner=FR&partner=ES&partner=RO&partner=IQ&partner=RU&partner=KZ&partner=SA&partner=EG&partner=LY&partner=GB&partner=MK&partner=AZ&partner=BE&partner=LB&partner=GI&partner=AE&partner=IN&partner=KR&flow=2&indicators=VALUE_EUR&time=2025&freq=A&product=TOTAL",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Goods trade with this partner divided by total goods trade in the same direction, multiplied by 100."
     },
     "exports_goods_share_kazakhstan": {
       "label": "Exports of goods: share with Kazakhstan",
@@ -3636,7 +3726,8 @@
       "source": "Derived: Eurostat Comext DS-059341 (Greece, HS, community concept), 2025",
       "url": "https://ec.europa.eu/eurostat/api/comext/dissemination/statistics/1.0/data/DS-059341?reporter=GR&partner=WORLD&partner=AT&partner=HR&partner=CZ&partner=DK&partner=EE&partner=FI&partner=HU&partner=IE&partner=LV&partner=LT&partner=LU&partner=MT&partner=PL&partner=PT&partner=SK&partner=SI&partner=SE&partner=IT&partner=DE&partner=CY&partner=BG&partner=TR&partner=US&partner=CN&partner=NL&partner=FR&partner=ES&partner=RO&partner=IQ&partner=RU&partner=KZ&partner=SA&partner=EG&partner=LY&partner=GB&partner=MK&partner=AZ&partner=BE&partner=LB&partner=GI&partner=AE&partner=IN&partner=KR&flow=2&indicators=VALUE_EUR&time=2025&freq=A&product=TOTAL",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Goods trade with this partner divided by total goods trade in the same direction, multiplied by 100."
     },
     "exports_goods_share_saudi_arabia": {
       "label": "Exports of goods: share with Saudi Arabia",
@@ -3645,7 +3736,8 @@
       "source": "Derived: Eurostat Comext DS-059341 (Greece, HS, community concept), 2025",
       "url": "https://ec.europa.eu/eurostat/api/comext/dissemination/statistics/1.0/data/DS-059341?reporter=GR&partner=WORLD&partner=AT&partner=HR&partner=CZ&partner=DK&partner=EE&partner=FI&partner=HU&partner=IE&partner=LV&partner=LT&partner=LU&partner=MT&partner=PL&partner=PT&partner=SK&partner=SI&partner=SE&partner=IT&partner=DE&partner=CY&partner=BG&partner=TR&partner=US&partner=CN&partner=NL&partner=FR&partner=ES&partner=RO&partner=IQ&partner=RU&partner=KZ&partner=SA&partner=EG&partner=LY&partner=GB&partner=MK&partner=AZ&partner=BE&partner=LB&partner=GI&partner=AE&partner=IN&partner=KR&flow=2&indicators=VALUE_EUR&time=2025&freq=A&product=TOTAL",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Goods trade with this partner divided by total goods trade in the same direction, multiplied by 100."
     },
     "exports_goods_share_egypt": {
       "label": "Exports of goods: share with Egypt",
@@ -3654,7 +3746,8 @@
       "source": "Derived: Eurostat Comext DS-059341 (Greece, HS, community concept), 2025",
       "url": "https://ec.europa.eu/eurostat/api/comext/dissemination/statistics/1.0/data/DS-059341?reporter=GR&partner=WORLD&partner=AT&partner=HR&partner=CZ&partner=DK&partner=EE&partner=FI&partner=HU&partner=IE&partner=LV&partner=LT&partner=LU&partner=MT&partner=PL&partner=PT&partner=SK&partner=SI&partner=SE&partner=IT&partner=DE&partner=CY&partner=BG&partner=TR&partner=US&partner=CN&partner=NL&partner=FR&partner=ES&partner=RO&partner=IQ&partner=RU&partner=KZ&partner=SA&partner=EG&partner=LY&partner=GB&partner=MK&partner=AZ&partner=BE&partner=LB&partner=GI&partner=AE&partner=IN&partner=KR&flow=2&indicators=VALUE_EUR&time=2025&freq=A&product=TOTAL",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Goods trade with this partner divided by total goods trade in the same direction, multiplied by 100."
     },
     "exports_goods_share_libya": {
       "label": "Exports of goods: share with Libya",
@@ -3663,7 +3756,8 @@
       "source": "Derived: Eurostat Comext DS-059341 (Greece, HS, community concept), 2025",
       "url": "https://ec.europa.eu/eurostat/api/comext/dissemination/statistics/1.0/data/DS-059341?reporter=GR&partner=WORLD&partner=AT&partner=HR&partner=CZ&partner=DK&partner=EE&partner=FI&partner=HU&partner=IE&partner=LV&partner=LT&partner=LU&partner=MT&partner=PL&partner=PT&partner=SK&partner=SI&partner=SE&partner=IT&partner=DE&partner=CY&partner=BG&partner=TR&partner=US&partner=CN&partner=NL&partner=FR&partner=ES&partner=RO&partner=IQ&partner=RU&partner=KZ&partner=SA&partner=EG&partner=LY&partner=GB&partner=MK&partner=AZ&partner=BE&partner=LB&partner=GI&partner=AE&partner=IN&partner=KR&flow=2&indicators=VALUE_EUR&time=2025&freq=A&product=TOTAL",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Goods trade with this partner divided by total goods trade in the same direction, multiplied by 100."
     },
     "exports_goods_share_russia": {
       "label": "Exports of goods: share with Russia",
@@ -3672,7 +3766,8 @@
       "source": "Derived: Eurostat Comext DS-059341 (Greece, HS, community concept), 2025",
       "url": "https://ec.europa.eu/eurostat/api/comext/dissemination/statistics/1.0/data/DS-059341?reporter=GR&partner=WORLD&partner=AT&partner=HR&partner=CZ&partner=DK&partner=EE&partner=FI&partner=HU&partner=IE&partner=LV&partner=LT&partner=LU&partner=MT&partner=PL&partner=PT&partner=SK&partner=SI&partner=SE&partner=IT&partner=DE&partner=CY&partner=BG&partner=TR&partner=US&partner=CN&partner=NL&partner=FR&partner=ES&partner=RO&partner=IQ&partner=RU&partner=KZ&partner=SA&partner=EG&partner=LY&partner=GB&partner=MK&partner=AZ&partner=BE&partner=LB&partner=GI&partner=AE&partner=IN&partner=KR&flow=2&indicators=VALUE_EUR&time=2025&freq=A&product=TOTAL",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Goods trade with this partner divided by total goods trade in the same direction, multiplied by 100."
     },
     "imports_goods_share_eu": {
       "label": "Imports of goods: share with EU countries",
@@ -3681,7 +3776,8 @@
       "source": "Derived: Eurostat Comext DS-059341 (Greece, HS, community concept), 2025, sum of the 26 other EU members",
       "url": "https://ec.europa.eu/eurostat/api/comext/dissemination/statistics/1.0/data/DS-059341?reporter=GR&partner=WORLD&partner=AT&partner=HR&partner=CZ&partner=DK&partner=EE&partner=FI&partner=HU&partner=IE&partner=LV&partner=LT&partner=LU&partner=MT&partner=PL&partner=PT&partner=SK&partner=SI&partner=SE&partner=IT&partner=DE&partner=CY&partner=BG&partner=TR&partner=US&partner=CN&partner=NL&partner=FR&partner=ES&partner=RO&partner=IQ&partner=RU&partner=KZ&partner=SA&partner=EG&partner=LY&partner=GB&partner=MK&partner=AZ&partner=BE&partner=LB&partner=GI&partner=AE&partner=IN&partner=KR&flow=1&indicators=VALUE_EUR&time=2025&freq=A&product=TOTAL",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Goods trade with this partner divided by total goods trade in the same direction, multiplied by 100."
     },
     "imports_goods_share_italy": {
       "label": "Imports of goods: share with Italy",
@@ -3690,7 +3786,8 @@
       "source": "Derived: Eurostat Comext DS-059341 (Greece, HS, community concept), 2025",
       "url": "https://ec.europa.eu/eurostat/api/comext/dissemination/statistics/1.0/data/DS-059341?reporter=GR&partner=WORLD&partner=AT&partner=HR&partner=CZ&partner=DK&partner=EE&partner=FI&partner=HU&partner=IE&partner=LV&partner=LT&partner=LU&partner=MT&partner=PL&partner=PT&partner=SK&partner=SI&partner=SE&partner=IT&partner=DE&partner=CY&partner=BG&partner=TR&partner=US&partner=CN&partner=NL&partner=FR&partner=ES&partner=RO&partner=IQ&partner=RU&partner=KZ&partner=SA&partner=EG&partner=LY&partner=GB&partner=MK&partner=AZ&partner=BE&partner=LB&partner=GI&partner=AE&partner=IN&partner=KR&flow=1&indicators=VALUE_EUR&time=2025&freq=A&product=TOTAL",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Goods trade with this partner divided by total goods trade in the same direction, multiplied by 100."
     },
     "imports_goods_share_germany": {
       "label": "Imports of goods: share with Germany",
@@ -3699,7 +3796,8 @@
       "source": "Derived: Eurostat Comext DS-059341 (Greece, HS, community concept), 2025",
       "url": "https://ec.europa.eu/eurostat/api/comext/dissemination/statistics/1.0/data/DS-059341?reporter=GR&partner=WORLD&partner=AT&partner=HR&partner=CZ&partner=DK&partner=EE&partner=FI&partner=HU&partner=IE&partner=LV&partner=LT&partner=LU&partner=MT&partner=PL&partner=PT&partner=SK&partner=SI&partner=SE&partner=IT&partner=DE&partner=CY&partner=BG&partner=TR&partner=US&partner=CN&partner=NL&partner=FR&partner=ES&partner=RO&partner=IQ&partner=RU&partner=KZ&partner=SA&partner=EG&partner=LY&partner=GB&partner=MK&partner=AZ&partner=BE&partner=LB&partner=GI&partner=AE&partner=IN&partner=KR&flow=1&indicators=VALUE_EUR&time=2025&freq=A&product=TOTAL",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Goods trade with this partner divided by total goods trade in the same direction, multiplied by 100."
     },
     "imports_goods_share_cyprus": {
       "label": "Imports of goods: share with Cyprus",
@@ -3708,7 +3806,8 @@
       "source": "Derived: Eurostat Comext DS-059341 (Greece, HS, community concept), 2025",
       "url": "https://ec.europa.eu/eurostat/api/comext/dissemination/statistics/1.0/data/DS-059341?reporter=GR&partner=WORLD&partner=AT&partner=HR&partner=CZ&partner=DK&partner=EE&partner=FI&partner=HU&partner=IE&partner=LV&partner=LT&partner=LU&partner=MT&partner=PL&partner=PT&partner=SK&partner=SI&partner=SE&partner=IT&partner=DE&partner=CY&partner=BG&partner=TR&partner=US&partner=CN&partner=NL&partner=FR&partner=ES&partner=RO&partner=IQ&partner=RU&partner=KZ&partner=SA&partner=EG&partner=LY&partner=GB&partner=MK&partner=AZ&partner=BE&partner=LB&partner=GI&partner=AE&partner=IN&partner=KR&flow=1&indicators=VALUE_EUR&time=2025&freq=A&product=TOTAL",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Goods trade with this partner divided by total goods trade in the same direction, multiplied by 100."
     },
     "imports_goods_share_bulgaria": {
       "label": "Imports of goods: share with Bulgaria",
@@ -3717,7 +3816,8 @@
       "source": "Derived: Eurostat Comext DS-059341 (Greece, HS, community concept), 2025",
       "url": "https://ec.europa.eu/eurostat/api/comext/dissemination/statistics/1.0/data/DS-059341?reporter=GR&partner=WORLD&partner=AT&partner=HR&partner=CZ&partner=DK&partner=EE&partner=FI&partner=HU&partner=IE&partner=LV&partner=LT&partner=LU&partner=MT&partner=PL&partner=PT&partner=SK&partner=SI&partner=SE&partner=IT&partner=DE&partner=CY&partner=BG&partner=TR&partner=US&partner=CN&partner=NL&partner=FR&partner=ES&partner=RO&partner=IQ&partner=RU&partner=KZ&partner=SA&partner=EG&partner=LY&partner=GB&partner=MK&partner=AZ&partner=BE&partner=LB&partner=GI&partner=AE&partner=IN&partner=KR&flow=1&indicators=VALUE_EUR&time=2025&freq=A&product=TOTAL",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Goods trade with this partner divided by total goods trade in the same direction, multiplied by 100."
     },
     "imports_goods_share_turkey": {
       "label": "Imports of goods: share with Turkey",
@@ -3726,7 +3826,8 @@
       "source": "Derived: Eurostat Comext DS-059341 (Greece, HS, community concept), 2025",
       "url": "https://ec.europa.eu/eurostat/api/comext/dissemination/statistics/1.0/data/DS-059341?reporter=GR&partner=WORLD&partner=AT&partner=HR&partner=CZ&partner=DK&partner=EE&partner=FI&partner=HU&partner=IE&partner=LV&partner=LT&partner=LU&partner=MT&partner=PL&partner=PT&partner=SK&partner=SI&partner=SE&partner=IT&partner=DE&partner=CY&partner=BG&partner=TR&partner=US&partner=CN&partner=NL&partner=FR&partner=ES&partner=RO&partner=IQ&partner=RU&partner=KZ&partner=SA&partner=EG&partner=LY&partner=GB&partner=MK&partner=AZ&partner=BE&partner=LB&partner=GI&partner=AE&partner=IN&partner=KR&flow=1&indicators=VALUE_EUR&time=2025&freq=A&product=TOTAL",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Goods trade with this partner divided by total goods trade in the same direction, multiplied by 100."
     },
     "imports_goods_share_us": {
       "label": "Imports of goods: share with the US",
@@ -3735,7 +3836,8 @@
       "source": "Derived: Eurostat Comext DS-059341 (Greece, HS, community concept), 2025",
       "url": "https://ec.europa.eu/eurostat/api/comext/dissemination/statistics/1.0/data/DS-059341?reporter=GR&partner=WORLD&partner=AT&partner=HR&partner=CZ&partner=DK&partner=EE&partner=FI&partner=HU&partner=IE&partner=LV&partner=LT&partner=LU&partner=MT&partner=PL&partner=PT&partner=SK&partner=SI&partner=SE&partner=IT&partner=DE&partner=CY&partner=BG&partner=TR&partner=US&partner=CN&partner=NL&partner=FR&partner=ES&partner=RO&partner=IQ&partner=RU&partner=KZ&partner=SA&partner=EG&partner=LY&partner=GB&partner=MK&partner=AZ&partner=BE&partner=LB&partner=GI&partner=AE&partner=IN&partner=KR&flow=1&indicators=VALUE_EUR&time=2025&freq=A&product=TOTAL",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Goods trade with this partner divided by total goods trade in the same direction, multiplied by 100."
     },
     "imports_goods_share_china": {
       "label": "Imports of goods: share with China",
@@ -3744,7 +3846,8 @@
       "source": "Derived: Eurostat Comext DS-059341 (Greece, HS, community concept), 2025",
       "url": "https://ec.europa.eu/eurostat/api/comext/dissemination/statistics/1.0/data/DS-059341?reporter=GR&partner=WORLD&partner=AT&partner=HR&partner=CZ&partner=DK&partner=EE&partner=FI&partner=HU&partner=IE&partner=LV&partner=LT&partner=LU&partner=MT&partner=PL&partner=PT&partner=SK&partner=SI&partner=SE&partner=IT&partner=DE&partner=CY&partner=BG&partner=TR&partner=US&partner=CN&partner=NL&partner=FR&partner=ES&partner=RO&partner=IQ&partner=RU&partner=KZ&partner=SA&partner=EG&partner=LY&partner=GB&partner=MK&partner=AZ&partner=BE&partner=LB&partner=GI&partner=AE&partner=IN&partner=KR&flow=1&indicators=VALUE_EUR&time=2025&freq=A&product=TOTAL",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Goods trade with this partner divided by total goods trade in the same direction, multiplied by 100."
     },
     "imports_goods_share_netherlands": {
       "label": "Imports of goods: share with the Netherlands",
@@ -3753,7 +3856,8 @@
       "source": "Derived: Eurostat Comext DS-059341 (Greece, HS, community concept), 2025",
       "url": "https://ec.europa.eu/eurostat/api/comext/dissemination/statistics/1.0/data/DS-059341?reporter=GR&partner=WORLD&partner=AT&partner=HR&partner=CZ&partner=DK&partner=EE&partner=FI&partner=HU&partner=IE&partner=LV&partner=LT&partner=LU&partner=MT&partner=PL&partner=PT&partner=SK&partner=SI&partner=SE&partner=IT&partner=DE&partner=CY&partner=BG&partner=TR&partner=US&partner=CN&partner=NL&partner=FR&partner=ES&partner=RO&partner=IQ&partner=RU&partner=KZ&partner=SA&partner=EG&partner=LY&partner=GB&partner=MK&partner=AZ&partner=BE&partner=LB&partner=GI&partner=AE&partner=IN&partner=KR&flow=1&indicators=VALUE_EUR&time=2025&freq=A&product=TOTAL",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Goods trade with this partner divided by total goods trade in the same direction, multiplied by 100."
     },
     "imports_goods_share_iraq": {
       "label": "Imports of goods: share with Iraq",
@@ -3762,7 +3866,8 @@
       "source": "Derived: Eurostat Comext DS-059341 (Greece, HS, community concept), 2025",
       "url": "https://ec.europa.eu/eurostat/api/comext/dissemination/statistics/1.0/data/DS-059341?reporter=GR&partner=WORLD&partner=AT&partner=HR&partner=CZ&partner=DK&partner=EE&partner=FI&partner=HU&partner=IE&partner=LV&partner=LT&partner=LU&partner=MT&partner=PL&partner=PT&partner=SK&partner=SI&partner=SE&partner=IT&partner=DE&partner=CY&partner=BG&partner=TR&partner=US&partner=CN&partner=NL&partner=FR&partner=ES&partner=RO&partner=IQ&partner=RU&partner=KZ&partner=SA&partner=EG&partner=LY&partner=GB&partner=MK&partner=AZ&partner=BE&partner=LB&partner=GI&partner=AE&partner=IN&partner=KR&flow=1&indicators=VALUE_EUR&time=2025&freq=A&product=TOTAL",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Goods trade with this partner divided by total goods trade in the same direction, multiplied by 100."
     },
     "imports_goods_share_kazakhstan": {
       "label": "Imports of goods: share with Kazakhstan",
@@ -3771,7 +3876,8 @@
       "source": "Derived: Eurostat Comext DS-059341 (Greece, HS, community concept), 2025",
       "url": "https://ec.europa.eu/eurostat/api/comext/dissemination/statistics/1.0/data/DS-059341?reporter=GR&partner=WORLD&partner=AT&partner=HR&partner=CZ&partner=DK&partner=EE&partner=FI&partner=HU&partner=IE&partner=LV&partner=LT&partner=LU&partner=MT&partner=PL&partner=PT&partner=SK&partner=SI&partner=SE&partner=IT&partner=DE&partner=CY&partner=BG&partner=TR&partner=US&partner=CN&partner=NL&partner=FR&partner=ES&partner=RO&partner=IQ&partner=RU&partner=KZ&partner=SA&partner=EG&partner=LY&partner=GB&partner=MK&partner=AZ&partner=BE&partner=LB&partner=GI&partner=AE&partner=IN&partner=KR&flow=1&indicators=VALUE_EUR&time=2025&freq=A&product=TOTAL",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Goods trade with this partner divided by total goods trade in the same direction, multiplied by 100."
     },
     "imports_goods_share_saudi_arabia": {
       "label": "Imports of goods: share with Saudi Arabia",
@@ -3780,7 +3886,8 @@
       "source": "Derived: Eurostat Comext DS-059341 (Greece, HS, community concept), 2025",
       "url": "https://ec.europa.eu/eurostat/api/comext/dissemination/statistics/1.0/data/DS-059341?reporter=GR&partner=WORLD&partner=AT&partner=HR&partner=CZ&partner=DK&partner=EE&partner=FI&partner=HU&partner=IE&partner=LV&partner=LT&partner=LU&partner=MT&partner=PL&partner=PT&partner=SK&partner=SI&partner=SE&partner=IT&partner=DE&partner=CY&partner=BG&partner=TR&partner=US&partner=CN&partner=NL&partner=FR&partner=ES&partner=RO&partner=IQ&partner=RU&partner=KZ&partner=SA&partner=EG&partner=LY&partner=GB&partner=MK&partner=AZ&partner=BE&partner=LB&partner=GI&partner=AE&partner=IN&partner=KR&flow=1&indicators=VALUE_EUR&time=2025&freq=A&product=TOTAL",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Goods trade with this partner divided by total goods trade in the same direction, multiplied by 100."
     },
     "imports_goods_share_egypt": {
       "label": "Imports of goods: share with Egypt",
@@ -3789,7 +3896,8 @@
       "source": "Derived: Eurostat Comext DS-059341 (Greece, HS, community concept), 2025",
       "url": "https://ec.europa.eu/eurostat/api/comext/dissemination/statistics/1.0/data/DS-059341?reporter=GR&partner=WORLD&partner=AT&partner=HR&partner=CZ&partner=DK&partner=EE&partner=FI&partner=HU&partner=IE&partner=LV&partner=LT&partner=LU&partner=MT&partner=PL&partner=PT&partner=SK&partner=SI&partner=SE&partner=IT&partner=DE&partner=CY&partner=BG&partner=TR&partner=US&partner=CN&partner=NL&partner=FR&partner=ES&partner=RO&partner=IQ&partner=RU&partner=KZ&partner=SA&partner=EG&partner=LY&partner=GB&partner=MK&partner=AZ&partner=BE&partner=LB&partner=GI&partner=AE&partner=IN&partner=KR&flow=1&indicators=VALUE_EUR&time=2025&freq=A&product=TOTAL",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Goods trade with this partner divided by total goods trade in the same direction, multiplied by 100."
     },
     "imports_goods_share_libya": {
       "label": "Imports of goods: share with Libya",
@@ -3798,7 +3906,8 @@
       "source": "Derived: Eurostat Comext DS-059341 (Greece, HS, community concept), 2025",
       "url": "https://ec.europa.eu/eurostat/api/comext/dissemination/statistics/1.0/data/DS-059341?reporter=GR&partner=WORLD&partner=AT&partner=HR&partner=CZ&partner=DK&partner=EE&partner=FI&partner=HU&partner=IE&partner=LV&partner=LT&partner=LU&partner=MT&partner=PL&partner=PT&partner=SK&partner=SI&partner=SE&partner=IT&partner=DE&partner=CY&partner=BG&partner=TR&partner=US&partner=CN&partner=NL&partner=FR&partner=ES&partner=RO&partner=IQ&partner=RU&partner=KZ&partner=SA&partner=EG&partner=LY&partner=GB&partner=MK&partner=AZ&partner=BE&partner=LB&partner=GI&partner=AE&partner=IN&partner=KR&flow=1&indicators=VALUE_EUR&time=2025&freq=A&product=TOTAL",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Goods trade with this partner divided by total goods trade in the same direction, multiplied by 100."
     },
     "imports_goods_share_russia": {
       "label": "Imports of goods: share with Russia",
@@ -3807,7 +3916,8 @@
       "source": "Derived: Eurostat Comext DS-059341 (Greece, HS, community concept), 2025",
       "url": "https://ec.europa.eu/eurostat/api/comext/dissemination/statistics/1.0/data/DS-059341?reporter=GR&partner=WORLD&partner=AT&partner=HR&partner=CZ&partner=DK&partner=EE&partner=FI&partner=HU&partner=IE&partner=LV&partner=LT&partner=LU&partner=MT&partner=PL&partner=PT&partner=SK&partner=SI&partner=SE&partner=IT&partner=DE&partner=CY&partner=BG&partner=TR&partner=US&partner=CN&partner=NL&partner=FR&partner=ES&partner=RO&partner=IQ&partner=RU&partner=KZ&partner=SA&partner=EG&partner=LY&partner=GB&partner=MK&partner=AZ&partner=BE&partner=LB&partner=GI&partner=AE&partner=IN&partner=KR&flow=1&indicators=VALUE_EUR&time=2025&freq=A&product=TOTAL",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Goods trade with this partner divided by total goods trade in the same direction, multiplied by 100."
     },
     "svc_exp_transport": {
       "label": "Exports of services: transport",
@@ -4151,7 +4261,8 @@
       "source": "Derived: bop_c6_a SD / S",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/bop_c6_a?geo=EL&time=2025&currency=MIO_EUR&partner=WRL_REST&sector10=S1&sectpart=S1&bop_item=S&bop_item=SA&bop_item=SB&bop_item=SC&bop_item=SC1&bop_item=SC2&bop_item=SC3&bop_item=SD&bop_item=SE&bop_item=SF&bop_item=SG&bop_item=SH&bop_item=SI&bop_item=SJ&bop_item=SK&bop_item=SL&stk_flow=CRE&stk_flow=DEB",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "bop_c6_a SD / S × 100."
     },
     "tourism_receipts_pct_gdp": {
       "label": "Travel receipts, % of GDP",
@@ -4160,7 +4271,8 @@
       "source": "Derived: bop_c6_a SD / nama_10_gdp",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/bop_c6_a?geo=EL&time=2025&currency=MIO_EUR&partner=WRL_REST&sector10=S1&sectpart=S1&bop_item=S&bop_item=SA&bop_item=SB&bop_item=SC&bop_item=SC1&bop_item=SC2&bop_item=SC3&bop_item=SD&bop_item=SE&bop_item=SF&bop_item=SG&bop_item=SH&bop_item=SI&bop_item=SJ&bop_item=SK&bop_item=SL&stk_flow=CRE&stk_flow=DEB",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Divide the indicated amount by nominal GDP for the corresponding period and multiply by 100."
     },
     "tourist_nights_foreign_2025": {
       "label": "Nights spent by foreign tourists",
@@ -4188,7 +4300,8 @@
       "source": "Derived: tour_occ_ninat",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/tour_occ_ninat?geo=EL&time=2025&unit=NR&nace_r2=I551-I553&c_resid=FOR&c_resid=DOM&c_resid=TOTAL",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "100 × (foreign visitor nights / all tourist nights)."
     },
     "tourist_arrivals_foreign_2025": {
       "label": "Foreign guests in tourist accommodation",
@@ -4226,7 +4339,8 @@
       "source": "Eurostat nama_10_cp18 (ELSTAT household consumption by purpose, COICOP 2018), domestic concept, CP041+CP042+CP043",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_cp18?geo=EL&time=2025&unit=CP_MEUR",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Add actual rent, imputed rent and housing repairs."
     },
     "cons_housing_imputed_rent": {
       "label": "of which: imputed rent of owner-occupiers",
@@ -4253,7 +4367,8 @@
       "source": "Eurostat nama_10_cp18 (ELSTAT household consumption by purpose, COICOP 2018), domestic concept, CP044+CP045",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_cp18?geo=EL&time=2025&unit=CP_MEUR",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Add expenditure on energy, water and building services."
     },
     "cons_household_energy": {
       "label": "of which: electricity, gas and heating oil",
@@ -4393,7 +4508,8 @@
       "source": "Derived: nama_10_gdp P31_S14 - nama_10_cp18 TOTAL",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_gdp?geo=EL&time=2025&unit=CP_MEUR&na_item=P31_S14&na_item=P31_S15&na_item=P31_S14_S15",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "nama_10_gdp P31_S14 - nama_10_cp18 TOTAL."
     },
     "cons_npish": {
       "label": "Non-profit institutions serving households",
@@ -4420,7 +4536,8 @@
       "source": "Derived: (domestic - national consumption + residents abroad) / domestic",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_cp18?geo=EL&time=2025&unit=CP_MEUR",
       "derived": true,
-      "tier": "estimate"
+      "tier": "estimate",
+      "note": "(domestic - national consumption + residents abroad) / domestic × 100."
     },
     "io_import_content_private_consumption": {
       "label": "Import content of household consumption (direct + indirect), I-O 2024",
@@ -4439,7 +4556,8 @@
       "source": "Derived: Eurostat FIGARO 2024 inter-country input-output table (naio_10_fcp_ii4), Greek block, Leontief inverse",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/naio_10_fcp_ii4?c_dest=EL&time=2024&unit=MIO_EUR",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Net product taxes attributable to final demand divided by final demand, multiplied by 100."
     },
     "io_domestic_va_share_private_consumption": {
       "label": "Greek value added in household consumption, I-O 2024",
@@ -4448,7 +4566,8 @@
       "source": "Derived: Eurostat FIGARO 2024 inter-country input-output table (naio_10_fcp_ii4), Greek block, Leontief inverse",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/naio_10_fcp_ii4?c_dest=EL&time=2024&unit=MIO_EUR",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Sum domestic value added generated directly and upstream per unit of final demand and express as a percentage."
     },
     "io_compensation_share_private_consumption": {
       "label": "Wages per euro of household consumption, I-O 2024",
@@ -4457,7 +4576,8 @@
       "source": "Derived: Eurostat FIGARO 2024 inter-country input-output table (naio_10_fcp_ii4), Greek block, Leontief inverse",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/naio_10_fcp_ii4?c_dest=EL&time=2024&unit=MIO_EUR",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Sum employee compensation generated directly and upstream per unit of final demand and express as a percentage."
     },
     "io_jobs_per_million_private_consumption": {
       "label": "Jobs per EUR million of household consumption, I-O 2024",
@@ -4486,7 +4606,8 @@
       "source": "Derived: Eurostat FIGARO 2024 inter-country input-output table (naio_10_fcp_ii4), Greek block, Leontief inverse",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/naio_10_fcp_ii4?c_dest=EL&time=2024&unit=MIO_EUR",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Net product taxes attributable to final demand divided by final demand, multiplied by 100."
     },
     "io_domestic_va_share_government_consumption": {
       "label": "Greek value added in government consumption, I-O 2024",
@@ -4495,7 +4616,8 @@
       "source": "Derived: Eurostat FIGARO 2024 inter-country input-output table (naio_10_fcp_ii4), Greek block, Leontief inverse",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/naio_10_fcp_ii4?c_dest=EL&time=2024&unit=MIO_EUR",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Sum domestic value added generated directly and upstream per unit of final demand and express as a percentage."
     },
     "io_compensation_share_government_consumption": {
       "label": "Wages per euro of government consumption, I-O 2024",
@@ -4504,7 +4626,8 @@
       "source": "Derived: Eurostat FIGARO 2024 inter-country input-output table (naio_10_fcp_ii4), Greek block, Leontief inverse",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/naio_10_fcp_ii4?c_dest=EL&time=2024&unit=MIO_EUR",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Sum employee compensation generated directly and upstream per unit of final demand and express as a percentage."
     },
     "io_jobs_per_million_government_consumption": {
       "label": "Jobs per EUR million of government consumption, I-O 2024",
@@ -4533,7 +4656,8 @@
       "source": "Derived: Eurostat FIGARO 2024 inter-country input-output table (naio_10_fcp_ii4), Greek block, Leontief inverse",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/naio_10_fcp_ii4?c_dest=EL&time=2024&unit=MIO_EUR",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Net product taxes attributable to final demand divided by final demand, multiplied by 100."
     },
     "io_domestic_va_share_investment": {
       "label": "Greek value added in investment, I-O 2024",
@@ -4542,7 +4666,8 @@
       "source": "Derived: Eurostat FIGARO 2024 inter-country input-output table (naio_10_fcp_ii4), Greek block, Leontief inverse",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/naio_10_fcp_ii4?c_dest=EL&time=2024&unit=MIO_EUR",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Sum domestic value added generated directly and upstream per unit of final demand and express as a percentage."
     },
     "io_compensation_share_investment": {
       "label": "Wages per euro of investment, I-O 2024",
@@ -4551,7 +4676,8 @@
       "source": "Derived: Eurostat FIGARO 2024 inter-country input-output table (naio_10_fcp_ii4), Greek block, Leontief inverse",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/naio_10_fcp_ii4?c_dest=EL&time=2024&unit=MIO_EUR",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Sum employee compensation generated directly and upstream per unit of final demand and express as a percentage."
     },
     "io_jobs_per_million_investment": {
       "label": "Jobs per EUR million of investment, I-O 2024",
@@ -4580,7 +4706,8 @@
       "source": "Derived: Eurostat FIGARO 2024 inter-country input-output table (naio_10_fcp_ii4), Greek block, Leontief inverse",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/naio_10_fcp_ii4?c_dest=EL&time=2024&unit=MIO_EUR",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Net product taxes attributable to final demand divided by final demand, multiplied by 100."
     },
     "io_domestic_va_share_exports": {
       "label": "Greek value added in exports, I-O 2024",
@@ -4589,7 +4716,8 @@
       "source": "Derived: Eurostat FIGARO 2024 inter-country input-output table (naio_10_fcp_ii4), Greek block, Leontief inverse",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/naio_10_fcp_ii4?c_dest=EL&time=2024&unit=MIO_EUR",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Sum domestic value added generated directly and upstream per unit of final demand and express as a percentage."
     },
     "io_compensation_share_exports": {
       "label": "Wages per euro of exports, I-O 2024",
@@ -4598,7 +4726,8 @@
       "source": "Derived: Eurostat FIGARO 2024 inter-country input-output table (naio_10_fcp_ii4), Greek block, Leontief inverse",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/naio_10_fcp_ii4?c_dest=EL&time=2024&unit=MIO_EUR",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Sum employee compensation generated directly and upstream per unit of final demand and express as a percentage."
     },
     "io_jobs_per_million_exports": {
       "label": "Jobs per EUR million of exports, I-O 2024",
@@ -4617,7 +4746,8 @@
       "source": "Derived: Eurostat FIGARO 2024 inter-country input-output table (naio_10_fcp_ii4), Greek block, Leontief inverse",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/naio_10_fcp_ii4?c_dest=EL&time=2024&unit=MIO_EUR",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Sum direct and upstream imports per unit of final demand and express as a percentage."
     },
     "io_domestic_va_share_industry_manufacturing": {
       "label": "Manufacturing (C): Greek value added per euro of final demand, I-O 2024",
@@ -4626,7 +4756,8 @@
       "source": "Derived: Eurostat FIGARO 2024 inter-country input-output table (naio_10_fcp_ii4), Greek block, Leontief inverse",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/naio_10_fcp_ii4?c_dest=EL&time=2024&unit=MIO_EUR",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Sum domestic value added generated directly and upstream per unit of final demand and express as a percentage."
     },
     "io_compensation_share_industry_manufacturing": {
       "label": "Manufacturing (C): wages per euro of final demand, I-O 2024",
@@ -4635,7 +4766,8 @@
       "source": "Derived: Eurostat FIGARO 2024 inter-country input-output table (naio_10_fcp_ii4), Greek block, Leontief inverse",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/naio_10_fcp_ii4?c_dest=EL&time=2024&unit=MIO_EUR",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Sum employee compensation generated directly and upstream per unit of final demand and express as a percentage."
     },
     "io_jobs_per_million_industry_manufacturing": {
       "label": "Manufacturing (C): jobs per EUR million of final demand, I-O 2024",
@@ -4644,7 +4776,8 @@
       "source": "Derived: Eurostat FIGARO 2024 inter-country input-output table (naio_10_fcp_ii4), Greek block, Leontief inverse",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/naio_10_fcp_ii4?c_dest=EL&time=2024&unit=MIO_EUR",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Multiply direct and upstream output by industry employment per unit of output, sum jobs and scale to the final demand amount shown."
     },
     "io_output_multiplier_industry_manufacturing": {
       "label": "Manufacturing (C): Type I output multiplier, I-O 2024",
@@ -4653,7 +4786,8 @@
       "source": "Derived: Eurostat FIGARO 2024 inter-country input-output table (naio_10_fcp_ii4), Greek block, Leontief inverse",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/naio_10_fcp_ii4?c_dest=EL&time=2024&unit=MIO_EUR",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Sum direct and upstream domestic output per unit of final demand."
     },
     "io_import_content_industry_construction": {
       "label": "Construction (F): import content per euro of final demand, I-O 2024",
@@ -4662,7 +4796,8 @@
       "source": "Derived: Eurostat FIGARO 2024 inter-country input-output table (naio_10_fcp_ii4), Greek block, Leontief inverse",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/naio_10_fcp_ii4?c_dest=EL&time=2024&unit=MIO_EUR",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Sum direct and upstream imports per unit of final demand and express as a percentage."
     },
     "io_domestic_va_share_industry_construction": {
       "label": "Construction (F): Greek value added per euro of final demand, I-O 2024",
@@ -4671,7 +4806,8 @@
       "source": "Derived: Eurostat FIGARO 2024 inter-country input-output table (naio_10_fcp_ii4), Greek block, Leontief inverse",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/naio_10_fcp_ii4?c_dest=EL&time=2024&unit=MIO_EUR",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Sum domestic value added generated directly and upstream per unit of final demand and express as a percentage."
     },
     "io_compensation_share_industry_construction": {
       "label": "Construction (F): wages per euro of final demand, I-O 2024",
@@ -4680,7 +4816,8 @@
       "source": "Derived: Eurostat FIGARO 2024 inter-country input-output table (naio_10_fcp_ii4), Greek block, Leontief inverse",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/naio_10_fcp_ii4?c_dest=EL&time=2024&unit=MIO_EUR",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Sum employee compensation generated directly and upstream per unit of final demand and express as a percentage."
     },
     "io_jobs_per_million_industry_construction": {
       "label": "Construction (F): jobs per EUR million of final demand, I-O 2024",
@@ -4689,7 +4826,8 @@
       "source": "Derived: Eurostat FIGARO 2024 inter-country input-output table (naio_10_fcp_ii4), Greek block, Leontief inverse",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/naio_10_fcp_ii4?c_dest=EL&time=2024&unit=MIO_EUR",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Multiply direct and upstream output by industry employment per unit of output, sum jobs and scale to the final demand amount shown."
     },
     "io_output_multiplier_industry_construction": {
       "label": "Construction (F): Type I output multiplier, I-O 2024",
@@ -4698,7 +4836,8 @@
       "source": "Derived: Eurostat FIGARO 2024 inter-country input-output table (naio_10_fcp_ii4), Greek block, Leontief inverse",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/naio_10_fcp_ii4?c_dest=EL&time=2024&unit=MIO_EUR",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Sum direct and upstream domestic output per unit of final demand."
     },
     "io_import_content_industry_ict": {
       "label": "Information and communication (J): import content per euro of final demand, I-O 2024",
@@ -4707,7 +4846,8 @@
       "source": "Derived: Eurostat FIGARO 2024 inter-country input-output table (naio_10_fcp_ii4), Greek block, Leontief inverse",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/naio_10_fcp_ii4?c_dest=EL&time=2024&unit=MIO_EUR",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Sum direct and upstream imports per unit of final demand and express as a percentage."
     },
     "io_domestic_va_share_industry_ict": {
       "label": "Information and communication (J): Greek value added per euro of final demand, I-O 2024",
@@ -4716,7 +4856,8 @@
       "source": "Derived: Eurostat FIGARO 2024 inter-country input-output table (naio_10_fcp_ii4), Greek block, Leontief inverse",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/naio_10_fcp_ii4?c_dest=EL&time=2024&unit=MIO_EUR",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Sum domestic value added generated directly and upstream per unit of final demand and express as a percentage."
     },
     "io_compensation_share_industry_ict": {
       "label": "Information and communication (J): wages per euro of final demand, I-O 2024",
@@ -4725,7 +4866,8 @@
       "source": "Derived: Eurostat FIGARO 2024 inter-country input-output table (naio_10_fcp_ii4), Greek block, Leontief inverse",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/naio_10_fcp_ii4?c_dest=EL&time=2024&unit=MIO_EUR",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Sum employee compensation generated directly and upstream per unit of final demand and express as a percentage."
     },
     "io_jobs_per_million_industry_ict": {
       "label": "Information and communication (J): jobs per EUR million of final demand, I-O 2024",
@@ -4734,7 +4876,8 @@
       "source": "Derived: Eurostat FIGARO 2024 inter-country input-output table (naio_10_fcp_ii4), Greek block, Leontief inverse",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/naio_10_fcp_ii4?c_dest=EL&time=2024&unit=MIO_EUR",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Multiply direct and upstream output by industry employment per unit of output, sum jobs and scale to the final demand amount shown."
     },
     "io_output_multiplier_industry_ict": {
       "label": "Information and communication (J): Type I output multiplier, I-O 2024",
@@ -4743,7 +4886,8 @@
       "source": "Derived: Eurostat FIGARO 2024 inter-country input-output table (naio_10_fcp_ii4), Greek block, Leontief inverse",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/naio_10_fcp_ii4?c_dest=EL&time=2024&unit=MIO_EUR",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Sum direct and upstream domestic output per unit of final demand."
     },
     "io_import_content_industry_professional_scientific": {
       "label": "Professional, scientific and technical (M): import content per euro of final demand, I-O 2024",
@@ -4752,7 +4896,8 @@
       "source": "Derived: Eurostat FIGARO 2024 inter-country input-output table (naio_10_fcp_ii4), Greek block, Leontief inverse",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/naio_10_fcp_ii4?c_dest=EL&time=2024&unit=MIO_EUR",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Sum direct and upstream imports per unit of final demand and express as a percentage."
     },
     "io_domestic_va_share_industry_professional_scientific": {
       "label": "Professional, scientific and technical (M): Greek value added per euro of final demand, I-O 2024",
@@ -4761,7 +4906,8 @@
       "source": "Derived: Eurostat FIGARO 2024 inter-country input-output table (naio_10_fcp_ii4), Greek block, Leontief inverse",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/naio_10_fcp_ii4?c_dest=EL&time=2024&unit=MIO_EUR",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Sum domestic value added generated directly and upstream per unit of final demand and express as a percentage."
     },
     "io_compensation_share_industry_professional_scientific": {
       "label": "Professional, scientific and technical (M): wages per euro of final demand, I-O 2024",
@@ -4770,7 +4916,8 @@
       "source": "Derived: Eurostat FIGARO 2024 inter-country input-output table (naio_10_fcp_ii4), Greek block, Leontief inverse",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/naio_10_fcp_ii4?c_dest=EL&time=2024&unit=MIO_EUR",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Sum employee compensation generated directly and upstream per unit of final demand and express as a percentage."
     },
     "io_jobs_per_million_industry_professional_scientific": {
       "label": "Professional, scientific and technical (M): jobs per EUR million of final demand, I-O 2024",
@@ -4779,7 +4926,8 @@
       "source": "Derived: Eurostat FIGARO 2024 inter-country input-output table (naio_10_fcp_ii4), Greek block, Leontief inverse",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/naio_10_fcp_ii4?c_dest=EL&time=2024&unit=MIO_EUR",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Multiply direct and upstream output by industry employment per unit of output, sum jobs and scale to the final demand amount shown."
     },
     "io_output_multiplier_industry_professional_scientific": {
       "label": "Professional, scientific and technical (M): Type I output multiplier, I-O 2024",
@@ -4788,7 +4936,8 @@
       "source": "Derived: Eurostat FIGARO 2024 inter-country input-output table (naio_10_fcp_ii4), Greek block, Leontief inverse",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/naio_10_fcp_ii4?c_dest=EL&time=2024&unit=MIO_EUR",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Sum direct and upstream domestic output per unit of final demand."
     },
     "io_import_content_industry_wholesale": {
       "label": "Wholesale trade (G46): import content per euro of final demand, I-O 2024",
@@ -4797,7 +4946,8 @@
       "source": "Derived: Eurostat FIGARO 2024 inter-country input-output table (naio_10_fcp_ii4), Greek block, Leontief inverse",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/naio_10_fcp_ii4?c_dest=EL&time=2024&unit=MIO_EUR",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Sum direct and upstream imports per unit of final demand and express as a percentage."
     },
     "io_domestic_va_share_industry_wholesale": {
       "label": "Wholesale trade (G46): Greek value added per euro of final demand, I-O 2024",
@@ -4806,7 +4956,8 @@
       "source": "Derived: Eurostat FIGARO 2024 inter-country input-output table (naio_10_fcp_ii4), Greek block, Leontief inverse",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/naio_10_fcp_ii4?c_dest=EL&time=2024&unit=MIO_EUR",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Sum domestic value added generated directly and upstream per unit of final demand and express as a percentage."
     },
     "io_compensation_share_industry_wholesale": {
       "label": "Wholesale trade (G46): wages per euro of final demand, I-O 2024",
@@ -4815,7 +4966,8 @@
       "source": "Derived: Eurostat FIGARO 2024 inter-country input-output table (naio_10_fcp_ii4), Greek block, Leontief inverse",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/naio_10_fcp_ii4?c_dest=EL&time=2024&unit=MIO_EUR",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Sum employee compensation generated directly and upstream per unit of final demand and express as a percentage."
     },
     "io_jobs_per_million_industry_wholesale": {
       "label": "Wholesale trade (G46): jobs per EUR million of final demand, I-O 2024",
@@ -4824,7 +4976,8 @@
       "source": "Derived: Eurostat FIGARO 2024 inter-country input-output table (naio_10_fcp_ii4), Greek block, Leontief inverse",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/naio_10_fcp_ii4?c_dest=EL&time=2024&unit=MIO_EUR",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Multiply direct and upstream output by industry employment per unit of output, sum jobs and scale to the final demand amount shown."
     },
     "io_output_multiplier_industry_wholesale": {
       "label": "Wholesale trade (G46): Type I output multiplier, I-O 2024",
@@ -4833,7 +4986,8 @@
       "source": "Derived: Eurostat FIGARO 2024 inter-country input-output table (naio_10_fcp_ii4), Greek block, Leontief inverse",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/naio_10_fcp_ii4?c_dest=EL&time=2024&unit=MIO_EUR",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Sum direct and upstream domestic output per unit of final demand."
     },
     "io_import_content_industry_transport": {
       "label": "Transport and storage (H): import content per euro of final demand, I-O 2024",
@@ -4842,7 +4996,8 @@
       "source": "Derived: Eurostat FIGARO 2024 inter-country input-output table (naio_10_fcp_ii4), Greek block, Leontief inverse",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/naio_10_fcp_ii4?c_dest=EL&time=2024&unit=MIO_EUR",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Sum direct and upstream imports per unit of final demand and express as a percentage."
     },
     "io_domestic_va_share_industry_transport": {
       "label": "Transport and storage (H): Greek value added per euro of final demand, I-O 2024",
@@ -4851,7 +5006,8 @@
       "source": "Derived: Eurostat FIGARO 2024 inter-country input-output table (naio_10_fcp_ii4), Greek block, Leontief inverse",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/naio_10_fcp_ii4?c_dest=EL&time=2024&unit=MIO_EUR",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Sum domestic value added generated directly and upstream per unit of final demand and express as a percentage."
     },
     "io_compensation_share_industry_transport": {
       "label": "Transport and storage (H): wages per euro of final demand, I-O 2024",
@@ -4860,7 +5016,8 @@
       "source": "Derived: Eurostat FIGARO 2024 inter-country input-output table (naio_10_fcp_ii4), Greek block, Leontief inverse",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/naio_10_fcp_ii4?c_dest=EL&time=2024&unit=MIO_EUR",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Sum employee compensation generated directly and upstream per unit of final demand and express as a percentage."
     },
     "io_jobs_per_million_industry_transport": {
       "label": "Transport and storage (H): jobs per EUR million of final demand, I-O 2024",
@@ -4869,7 +5026,8 @@
       "source": "Derived: Eurostat FIGARO 2024 inter-country input-output table (naio_10_fcp_ii4), Greek block, Leontief inverse",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/naio_10_fcp_ii4?c_dest=EL&time=2024&unit=MIO_EUR",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Multiply direct and upstream output by industry employment per unit of output, sum jobs and scale to the final demand amount shown."
     },
     "io_output_multiplier_industry_transport": {
       "label": "Transport and storage (H): Type I output multiplier, I-O 2024",
@@ -4878,7 +5036,8 @@
       "source": "Derived: Eurostat FIGARO 2024 inter-country input-output table (naio_10_fcp_ii4), Greek block, Leontief inverse",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/naio_10_fcp_ii4?c_dest=EL&time=2024&unit=MIO_EUR",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Sum direct and upstream domestic output per unit of final demand."
     },
     "io_import_content_industry_finance": {
       "label": "Finance and insurance (K): import content per euro of final demand, I-O 2024",
@@ -4887,7 +5046,8 @@
       "source": "Derived: Eurostat FIGARO 2024 inter-country input-output table (naio_10_fcp_ii4), Greek block, Leontief inverse",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/naio_10_fcp_ii4?c_dest=EL&time=2024&unit=MIO_EUR",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Sum direct and upstream imports per unit of final demand and express as a percentage."
     },
     "io_domestic_va_share_industry_finance": {
       "label": "Finance and insurance (K): Greek value added per euro of final demand, I-O 2024",
@@ -4896,7 +5056,8 @@
       "source": "Derived: Eurostat FIGARO 2024 inter-country input-output table (naio_10_fcp_ii4), Greek block, Leontief inverse",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/naio_10_fcp_ii4?c_dest=EL&time=2024&unit=MIO_EUR",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Sum domestic value added generated directly and upstream per unit of final demand and express as a percentage."
     },
     "io_compensation_share_industry_finance": {
       "label": "Finance and insurance (K): wages per euro of final demand, I-O 2024",
@@ -4905,7 +5066,8 @@
       "source": "Derived: Eurostat FIGARO 2024 inter-country input-output table (naio_10_fcp_ii4), Greek block, Leontief inverse",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/naio_10_fcp_ii4?c_dest=EL&time=2024&unit=MIO_EUR",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Sum employee compensation generated directly and upstream per unit of final demand and express as a percentage."
     },
     "io_jobs_per_million_industry_finance": {
       "label": "Finance and insurance (K): jobs per EUR million of final demand, I-O 2024",
@@ -4914,7 +5076,8 @@
       "source": "Derived: Eurostat FIGARO 2024 inter-country input-output table (naio_10_fcp_ii4), Greek block, Leontief inverse",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/naio_10_fcp_ii4?c_dest=EL&time=2024&unit=MIO_EUR",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Multiply direct and upstream output by industry employment per unit of output, sum jobs and scale to the final demand amount shown."
     },
     "io_output_multiplier_industry_finance": {
       "label": "Finance and insurance (K): Type I output multiplier, I-O 2024",
@@ -4923,7 +5086,8 @@
       "source": "Derived: Eurostat FIGARO 2024 inter-country input-output table (naio_10_fcp_ii4), Greek block, Leontief inverse",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/naio_10_fcp_ii4?c_dest=EL&time=2024&unit=MIO_EUR",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Sum direct and upstream domestic output per unit of final demand."
     },
     "io_import_content_industry_accommodation_food": {
       "label": "Hotels and restaurants (I): import content per euro of final demand, I-O 2024",
@@ -4932,7 +5096,8 @@
       "source": "Derived: Eurostat FIGARO 2024 inter-country input-output table (naio_10_fcp_ii4), Greek block, Leontief inverse",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/naio_10_fcp_ii4?c_dest=EL&time=2024&unit=MIO_EUR",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Sum direct and upstream imports per unit of final demand and express as a percentage."
     },
     "io_domestic_va_share_industry_accommodation_food": {
       "label": "Hotels and restaurants (I): Greek value added per euro of final demand, I-O 2024",
@@ -4941,7 +5106,8 @@
       "source": "Derived: Eurostat FIGARO 2024 inter-country input-output table (naio_10_fcp_ii4), Greek block, Leontief inverse",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/naio_10_fcp_ii4?c_dest=EL&time=2024&unit=MIO_EUR",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Sum domestic value added generated directly and upstream per unit of final demand and express as a percentage."
     },
     "io_compensation_share_industry_accommodation_food": {
       "label": "Hotels and restaurants (I): wages per euro of final demand, I-O 2024",
@@ -4950,7 +5116,8 @@
       "source": "Derived: Eurostat FIGARO 2024 inter-country input-output table (naio_10_fcp_ii4), Greek block, Leontief inverse",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/naio_10_fcp_ii4?c_dest=EL&time=2024&unit=MIO_EUR",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Sum employee compensation generated directly and upstream per unit of final demand and express as a percentage."
     },
     "io_jobs_per_million_industry_accommodation_food": {
       "label": "Hotels and restaurants (I): jobs per EUR million of final demand, I-O 2024",
@@ -4959,7 +5126,8 @@
       "source": "Derived: Eurostat FIGARO 2024 inter-country input-output table (naio_10_fcp_ii4), Greek block, Leontief inverse",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/naio_10_fcp_ii4?c_dest=EL&time=2024&unit=MIO_EUR",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Multiply direct and upstream output by industry employment per unit of output, sum jobs and scale to the final demand amount shown."
     },
     "io_output_multiplier_industry_accommodation_food": {
       "label": "Hotels and restaurants (I): Type I output multiplier, I-O 2024",
@@ -4968,7 +5136,8 @@
       "source": "Derived: Eurostat FIGARO 2024 inter-country input-output table (naio_10_fcp_ii4), Greek block, Leontief inverse",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/naio_10_fcp_ii4?c_dest=EL&time=2024&unit=MIO_EUR",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Sum direct and upstream domestic output per unit of final demand."
     },
     "io_import_content_industry_water_transport": {
       "label": "Shipping (H50): import content per euro of final demand, I-O 2024",
@@ -4977,7 +5146,8 @@
       "source": "Derived: Eurostat FIGARO 2024 inter-country input-output table (naio_10_fcp_ii4), Greek block, Leontief inverse",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/naio_10_fcp_ii4?c_dest=EL&time=2024&unit=MIO_EUR",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Sum direct and upstream imports per unit of final demand and express as a percentage."
     },
     "io_domestic_va_share_industry_water_transport": {
       "label": "Shipping (H50): Greek value added per euro of final demand, I-O 2024",
@@ -4986,7 +5156,8 @@
       "source": "Derived: Eurostat FIGARO 2024 inter-country input-output table (naio_10_fcp_ii4), Greek block, Leontief inverse",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/naio_10_fcp_ii4?c_dest=EL&time=2024&unit=MIO_EUR",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Sum domestic value added generated directly and upstream per unit of final demand and express as a percentage."
     },
     "io_compensation_share_industry_water_transport": {
       "label": "Shipping (H50): wages per euro of final demand, I-O 2024",
@@ -4995,7 +5166,8 @@
       "source": "Derived: Eurostat FIGARO 2024 inter-country input-output table (naio_10_fcp_ii4), Greek block, Leontief inverse",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/naio_10_fcp_ii4?c_dest=EL&time=2024&unit=MIO_EUR",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Sum employee compensation generated directly and upstream per unit of final demand and express as a percentage."
     },
     "io_jobs_per_million_industry_water_transport": {
       "label": "Shipping (H50): jobs per EUR million of final demand, I-O 2024",
@@ -5004,7 +5176,8 @@
       "source": "Derived: Eurostat FIGARO 2024 inter-country input-output table (naio_10_fcp_ii4), Greek block, Leontief inverse",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/naio_10_fcp_ii4?c_dest=EL&time=2024&unit=MIO_EUR",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Multiply direct and upstream output by industry employment per unit of output, sum jobs and scale to the final demand amount shown."
     },
     "io_output_multiplier_industry_water_transport": {
       "label": "Shipping (H50): Type I output multiplier, I-O 2024",
@@ -5013,7 +5186,8 @@
       "source": "Derived: Eurostat FIGARO 2024 inter-country input-output table (naio_10_fcp_ii4), Greek block, Leontief inverse",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/naio_10_fcp_ii4?c_dest=EL&time=2024&unit=MIO_EUR",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Sum direct and upstream domestic output per unit of final demand."
     },
     "io_import_content_industry_refining": {
       "label": "Refining (C19): import content per euro of final demand, I-O 2024",
@@ -5022,7 +5196,8 @@
       "source": "Derived: Eurostat FIGARO 2024 inter-country input-output table (naio_10_fcp_ii4), Greek block, Leontief inverse",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/naio_10_fcp_ii4?c_dest=EL&time=2024&unit=MIO_EUR",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Sum direct and upstream imports per unit of final demand and express as a percentage."
     },
     "io_domestic_va_share_industry_refining": {
       "label": "Refining (C19): Greek value added per euro of final demand, I-O 2024",
@@ -5031,7 +5206,8 @@
       "source": "Derived: Eurostat FIGARO 2024 inter-country input-output table (naio_10_fcp_ii4), Greek block, Leontief inverse",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/naio_10_fcp_ii4?c_dest=EL&time=2024&unit=MIO_EUR",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Sum domestic value added generated directly and upstream per unit of final demand and express as a percentage."
     },
     "io_compensation_share_industry_refining": {
       "label": "Refining (C19): wages per euro of final demand, I-O 2024",
@@ -5040,7 +5216,8 @@
       "source": "Derived: Eurostat FIGARO 2024 inter-country input-output table (naio_10_fcp_ii4), Greek block, Leontief inverse",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/naio_10_fcp_ii4?c_dest=EL&time=2024&unit=MIO_EUR",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Sum employee compensation generated directly and upstream per unit of final demand and express as a percentage."
     },
     "io_jobs_per_million_industry_refining": {
       "label": "Refining (C19): jobs per EUR million of final demand, I-O 2024",
@@ -5049,7 +5226,8 @@
       "source": "Derived: Eurostat FIGARO 2024 inter-country input-output table (naio_10_fcp_ii4), Greek block, Leontief inverse",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/naio_10_fcp_ii4?c_dest=EL&time=2024&unit=MIO_EUR",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Multiply direct and upstream output by industry employment per unit of output, sum jobs and scale to the final demand amount shown."
     },
     "io_output_multiplier_industry_refining": {
       "label": "Refining (C19): Type I output multiplier, I-O 2024",
@@ -5058,7 +5236,8 @@
       "source": "Derived: Eurostat FIGARO 2024 inter-country input-output table (naio_10_fcp_ii4), Greek block, Leontief inverse",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/naio_10_fcp_ii4?c_dest=EL&time=2024&unit=MIO_EUR",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Sum direct and upstream domestic output per unit of final demand."
     },
     "io_import_content_industry_food_manufacturing": {
       "label": "Food and drink (C10-C12): import content per euro of final demand, I-O 2024",
@@ -5067,7 +5246,8 @@
       "source": "Derived: Eurostat FIGARO 2024 inter-country input-output table (naio_10_fcp_ii4), Greek block, Leontief inverse",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/naio_10_fcp_ii4?c_dest=EL&time=2024&unit=MIO_EUR",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Sum direct and upstream imports per unit of final demand and express as a percentage."
     },
     "io_domestic_va_share_industry_food_manufacturing": {
       "label": "Food and drink (C10-C12): Greek value added per euro of final demand, I-O 2024",
@@ -5076,7 +5256,8 @@
       "source": "Derived: Eurostat FIGARO 2024 inter-country input-output table (naio_10_fcp_ii4), Greek block, Leontief inverse",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/naio_10_fcp_ii4?c_dest=EL&time=2024&unit=MIO_EUR",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Sum domestic value added generated directly and upstream per unit of final demand and express as a percentage."
     },
     "io_compensation_share_industry_food_manufacturing": {
       "label": "Food and drink (C10-C12): wages per euro of final demand, I-O 2024",
@@ -5085,7 +5266,8 @@
       "source": "Derived: Eurostat FIGARO 2024 inter-country input-output table (naio_10_fcp_ii4), Greek block, Leontief inverse",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/naio_10_fcp_ii4?c_dest=EL&time=2024&unit=MIO_EUR",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Sum employee compensation generated directly and upstream per unit of final demand and express as a percentage."
     },
     "io_jobs_per_million_industry_food_manufacturing": {
       "label": "Food and drink (C10-C12): jobs per EUR million of final demand, I-O 2024",
@@ -5094,7 +5276,8 @@
       "source": "Derived: Eurostat FIGARO 2024 inter-country input-output table (naio_10_fcp_ii4), Greek block, Leontief inverse",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/naio_10_fcp_ii4?c_dest=EL&time=2024&unit=MIO_EUR",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Multiply direct and upstream output by industry employment per unit of output, sum jobs and scale to the final demand amount shown."
     },
     "io_output_multiplier_industry_food_manufacturing": {
       "label": "Food and drink (C10-C12): Type I output multiplier, I-O 2024",
@@ -5103,7 +5286,8 @@
       "source": "Derived: Eurostat FIGARO 2024 inter-country input-output table (naio_10_fcp_ii4), Greek block, Leontief inverse",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/naio_10_fcp_ii4?c_dest=EL&time=2024&unit=MIO_EUR",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Sum direct and upstream domestic output per unit of final demand."
     },
     "io_import_content_industry_agriculture": {
       "label": "Agriculture, forestry and fishing (A): import content per euro of final demand, I-O 2024",
@@ -5112,7 +5296,8 @@
       "source": "Derived: Eurostat FIGARO 2024 inter-country input-output table (naio_10_fcp_ii4), Greek block, Leontief inverse",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/naio_10_fcp_ii4?c_dest=EL&time=2024&unit=MIO_EUR",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Sum direct and upstream imports per unit of final demand and express as a percentage."
     },
     "io_domestic_va_share_industry_agriculture": {
       "label": "Agriculture, forestry and fishing (A): Greek value added per euro of final demand, I-O 2024",
@@ -5121,7 +5306,8 @@
       "source": "Derived: Eurostat FIGARO 2024 inter-country input-output table (naio_10_fcp_ii4), Greek block, Leontief inverse",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/naio_10_fcp_ii4?c_dest=EL&time=2024&unit=MIO_EUR",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Sum domestic value added generated directly and upstream per unit of final demand and express as a percentage."
     },
     "io_compensation_share_industry_agriculture": {
       "label": "Agriculture, forestry and fishing (A): wages per euro of final demand, I-O 2024",
@@ -5130,7 +5316,8 @@
       "source": "Derived: Eurostat FIGARO 2024 inter-country input-output table (naio_10_fcp_ii4), Greek block, Leontief inverse",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/naio_10_fcp_ii4?c_dest=EL&time=2024&unit=MIO_EUR",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Sum employee compensation generated directly and upstream per unit of final demand and express as a percentage."
     },
     "io_jobs_per_million_industry_agriculture": {
       "label": "Agriculture, forestry and fishing (A): jobs per EUR million of final demand, I-O 2024",
@@ -5139,7 +5326,8 @@
       "source": "Derived: Eurostat FIGARO 2024 inter-country input-output table (naio_10_fcp_ii4), Greek block, Leontief inverse",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/naio_10_fcp_ii4?c_dest=EL&time=2024&unit=MIO_EUR",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Multiply direct and upstream output by industry employment per unit of output, sum jobs and scale to the final demand amount shown."
     },
     "io_output_multiplier_industry_agriculture": {
       "label": "Agriculture, forestry and fishing (A): Type I output multiplier, I-O 2024",
@@ -5148,7 +5336,8 @@
       "source": "Derived: Eurostat FIGARO 2024 inter-country input-output table (naio_10_fcp_ii4), Greek block, Leontief inverse",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/naio_10_fcp_ii4?c_dest=EL&time=2024&unit=MIO_EUR",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Sum direct and upstream domestic output per unit of final demand."
     },
     "ai_exposure_manufacturing": {
       "label": "Jobs highly exposed to AI: manufacturing",
@@ -5547,7 +5736,8 @@
       "source": "Derived",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_eisn2?geo=EL&sex=T&unit=THS_PER&time=2025&age=Y_GE15",
       "derived": true,
-      "tier": "estimate"
+      "tier": "estimate",
+      "note": "Exposed share less the estimated share at risk of replacement."
     },
     "ai_low_share_total": {
       "label": "Low exposure to AI",
@@ -5556,7 +5746,8 @@
       "source": "Derived",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_eisn2?geo=EL&sex=T&unit=THS_PER&time=2025&age=Y_GE15",
       "derived": true,
-      "tier": "estimate"
+      "tier": "estimate",
+      "note": "100% less the estimated highly exposed share."
     },
     "ai_exposed_persons_total": {
       "label": "Workers in AI-exposed jobs",
@@ -5565,7 +5756,8 @@
       "source": "Derived: sum over industries",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_eisn2?geo=EL&sex=T&unit=THS_PER&time=2025&age=Y_GE15",
       "derived": true,
-      "tier": "estimate"
+      "tier": "estimate",
+      "note": "Employment multiplied by the estimated exposed share for the indicated group."
     },
     "ai_replace_persons_total": {
       "label": "Workers exposed and at risk of replacement",
@@ -5574,7 +5766,8 @@
       "source": "Derived",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_eisn2?geo=EL&sex=T&unit=THS_PER&time=2025&age=Y_GE15",
       "derived": true,
-      "tier": "estimate"
+      "tier": "estimate",
+      "note": "Sum the employment counts in occupations classified as exposed and at risk of replacement."
     },
     "ai_helped_persons_total": {
       "label": "Workers exposed and likely helped",
@@ -5583,7 +5776,8 @@
       "source": "Derived",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_eisn2?geo=EL&sex=T&unit=THS_PER&time=2025&age=Y_GE15",
       "derived": true,
-      "tier": "estimate"
+      "tier": "estimate",
+      "note": "Estimated exposed workers less those at risk of replacement."
     },
     "ai_exposed_wagebill_total": {
       "label": "Wages in AI-exposed jobs",
@@ -5592,7 +5786,8 @@
       "source": "Derived",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_eisn2?geo=EL&sex=T&unit=THS_PER&time=2025&age=Y_GE15",
       "derived": true,
-      "tier": "estimate"
+      "tier": "estimate",
+      "note": "Sum estimated exposed wage bills across industries."
     },
     "ai_income_tax_exposed": {
       "label": "Income tax on wages in AI-exposed jobs",
@@ -6008,7 +6203,8 @@
       "source": "Derived: GRNET (50% national funds)",
       "url": "https://grnet.gr/en/?p=18708",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Multiply the project budget by the national funding share of 50%."
     },
     "ai_supercomputer_daedalus": {
       "label": "Daedalus supercomputer",
@@ -6047,7 +6243,8 @@
       "source": "Derived",
       "url": "https://www.naftemporiki.gr/english/2045131/732-million-euros-invested-in-90-greek-startups/",
       "derived": true,
-      "tier": "industry"
+      "tier": "industry",
+      "note": "Divide the indicated amount by nominal GDP for the corresponding period and multiply by 100."
     },
     "compensation_of_employees_business_sector": {
       "label": "Wages paid by the business sector",
@@ -6066,7 +6263,8 @@
       "source": "Derived: nasa_10_f_bs / nama_10_gdp",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nasa_10_f_bs?geo=EL&time=2025&unit=MIO_EUR&co_nco=CO&finpos=LIAB&finpos=ASS&sector=S14_S15&sector=S11&na_item=F4&na_item=F3&na_item=F2&na_item=F5&na_item=F62&na_item=F63_F64_F65&na_item=F",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Divide the indicated amount by nominal GDP for the corresponding period and multiply by 100."
     },
     "mortgage_debt_pct_gdp": {
       "label": "Bank mortgage debt (% of GDP)",
@@ -6075,7 +6273,8 @@
       "source": "Derived: ECB BSI / nama_10_gdp",
       "url": "https://data-api.ecb.europa.eu/service/data/BSI/M.GR.N.A.A22.A.1.U6.2250.Z01.E?startPeriod=2024-12&endPeriod=2025-12&format=csvdata",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Divide the indicated amount by nominal GDP for the corresponding period and multiply by 100."
     },
     "tourism_plus_shipping_receipts": {
       "label": "Travel and sea-transport receipts together",
@@ -6104,7 +6303,8 @@
       "source": "Derived: nasa_10_nf_tr S14_S15 B2A3G / S1",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nasa_10_nf_tr?geo=EL&time=2025&unit=CP_MEUR&na_item=D1&na_item=B8G&na_item=B6G&na_item=D8&na_item=D61&na_item=D62&na_item=D5&na_item=D4&na_item=B2A3G&sector=S13&sector=S11&sector=S12&sector=S14_S15&sector=S1&direct=PAID&direct=RECV",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "nasa_10_nf_tr S14_S15 B2A3G / S1 × 100."
     },
     "italy_debt_pct_gdp_2025": {
       "label": "Italy: government debt (% of GDP)",

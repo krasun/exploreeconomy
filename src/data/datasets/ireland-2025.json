@@ -298,7 +298,8 @@
       "source": "Derived from CSO NA018",
       "url": "https://ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/NA018/JSON-stat/2.0/en",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Same as mne_gva_share (key for the AI lens)."
     },
     "household_disposable_income": {
       "label": "Household gross disposable income",
@@ -406,7 +407,8 @@
       "source": "Derived",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/bop_c6_a?geo=IE&time=2025&currency=MIO_NAC&partner=WRL_REST&sector10=S1&sectpart=S1&bop_item=CA",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Divide the local-currency amount by the reference period’s average local currency units per US dollar."
     },
     "modified_current_account": {
       "label": "Modified current-account surplus (CA*)",
@@ -438,7 +440,8 @@
       "source": "Derived",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/bop_c6_a?geo=IE&time=2025&currency=MIO_NAC&partner=WRL_REST&sector10=S1&sectpart=S1&bop_item=FA__D__F",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Divide the local-currency amount by the reference period’s average local currency units per US dollar."
     },
     "country_fdi_abroad": {
       "label": "Irish direct investment abroad",
@@ -459,7 +462,8 @@
       "source": "Derived",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/bop_c6_a?geo=IE&time=2025&currency=MIO_NAC&partner=WRL_REST&sector10=S1&sectpart=S1&bop_item=FA__D__F",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Divide the local-currency amount by the reference period’s average local currency units per US dollar."
     },
     "primary_income_received_abroad": {
       "label": "Primary income received from abroad",
@@ -554,7 +558,8 @@
       "source": "Derived from Eurostat bop_c6_a and nama_10_gdp",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/bop_c6_a?geo=IE&time=2025&currency=MIO_NAC&partner=WRL_REST&sector10=S1&sectpart=S1&bop_item=IN1",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Divide the indicated amount by nominal GDP for the corresponding period and multiply by 100."
     },
     "trade_balance_goods_services": {
       "label": "Trade surplus, goods and services",
@@ -845,7 +850,8 @@
       "source": "Derived from Eurostat ilc_lvho02",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/ilc_lvho02?geo=IE&time=2025&rskpovth=TOTAL&hhcomp=TOTAL",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "OWN_L / OWN, EU-SILC 2025."
     },
     "mortgage_households_count_2025": {
       "label": "Owner-occupier mortgage accounts",
@@ -1059,7 +1065,8 @@
       "source": "Derived from CSO HPA02",
       "url": "https://ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/HPA02/JSON-stat/2.0/en",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Non-household / all market purchases."
     },
     "home_price_growth_2025": {
       "label": "Home price growth, 2025",
@@ -1198,7 +1205,8 @@
       "source": "Derived from Eurostat gov_10a_main and CSO NA001",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10a_main?geo=IE&time=2025&unit=MIO_NAC&sector=S13&na_item=B9",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Net lending / GNI*, 2025."
     },
     "gross_public_debt": {
       "label": "Gross public debt (EU definition)",
@@ -1230,7 +1238,8 @@
       "source": "Derived from Eurostat gov_10dd_edpt1 and CSO NA001",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10dd_edpt1?geo=IE&time=2025&unit=MIO_NAC&unit=PC_GDP&sector=S13&na_item=GD&na_item=B9",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Gross debt / GNI*, end-2025."
     },
     "general_government_net_saving": {
       "label": "General-government net saving",
@@ -1388,7 +1397,8 @@
       "source": "Derived from Eurostat gov_10a_main, P2 + P51G",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10a_main?geo=IE&time=2025&unit=MIO_NAC&sector=S13&na_item=P2&na_item=P51G",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Intermediate consumption + gross fixed capital formation, general government, 2025."
     },
     "vat": {
       "label": "VAT",
@@ -1505,7 +1515,8 @@
       "source": "CSO PxStat ITXS01",
       "url": "https://ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/ITXS01/JSON-stat/2.0/en",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Motor tax (business + households) + Vehicle Registration Tax, 2025."
     },
     "capital_gains_tax": {
       "label": "Capital gains tax",
@@ -1515,7 +1526,8 @@
       "source": "CSO PxStat ITXS01",
       "url": "https://ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/ITXS01/JSON-stat/2.0/en",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "CGT, households + corporates, 2025."
     },
     "inheritance_gift_tax": {
       "label": "Capital acquisitions tax (inheritance and gifts)",
@@ -1579,7 +1591,8 @@
       "source": "Derived from Eurostat gov_10a_taxag and CSO NA001",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10a_taxag?geo=IE&time=2025&unit=MIO_NAC&sector=S13_S212&na_item=D2_D5_D91_D61_M_D611V_D612_M_M_D613V_D614_M_D995",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Taxes and compulsory social contributions / GNI*, 2025."
     },
     "total_taxes_excl_contributions": {
       "label": "Total taxes (excl. social contributions)",
@@ -2383,7 +2396,8 @@
       "source": "Derived from Eurostat gov_10a_exp, 2024",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10a_exp?geo=IE&time=2024&unit=MIO_NAC&sector=S13&cofog99=GF01&cofog99=GF03",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Aggregate the indicated expenditure transaction within the named government function and express in billions."
     },
     "split_public_order_purchases": {
       "label": "Administration and public order: purchases and investment (2024)",
@@ -2393,7 +2407,8 @@
       "source": "Derived from Eurostat gov_10a_exp, 2024",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10a_exp?geo=IE&time=2024&unit=MIO_NAC&sector=S13&cofog99=GF01&cofog99=GF03&cofog99=GF0107",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "P2 + P5 + NP, excl. debt-transaction P2."
     },
     "split_public_order_transfers_business": {
       "label": "Administration and public order: subsidies (2024)",
@@ -2403,7 +2418,8 @@
       "source": "Derived from Eurostat gov_10a_exp, 2024",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10a_exp?geo=IE&time=2024&unit=MIO_NAC&sector=S13&cofog99=GF01&cofog99=GF03",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Aggregate the indicated expenditure transaction within the named government function and express in billions."
     },
     "split_public_order_other": {
       "label": "Administration and public order: other transfers (2024)",
@@ -2413,7 +2429,8 @@
       "source": "Derived from Eurostat gov_10a_exp, 2024",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10a_exp?geo=IE&time=2024&unit=MIO_NAC&sector=S13&cofog99=GF01&cofog99=GF03",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Total spending on the function less the separately identified components."
     },
     "budget_interest": {
       "label": "Public debt interest (2024)",
@@ -2434,7 +2451,8 @@
       "source": "Derived from Eurostat gov_10a_exp, 2024",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10a_exp?geo=IE&time=2024&unit=MIO_NAC&sector=S13&cofog99=GF0107",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Aggregate the indicated expenditure transaction within the named government function and express in billions."
     },
     "split_interest_interest": {
       "label": "Public debt interest: interest to bondholders (2024)",
@@ -2444,7 +2462,8 @@
       "source": "Derived from Eurostat gov_10a_exp, 2024",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10a_exp?geo=IE&time=2024&unit=MIO_NAC&sector=S13&cofog99=GF0107",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "GF0107 TE minus P2."
     },
     "budget_total": {
       "label": "General government expenditure, sum of functions (2024)",
@@ -2465,7 +2484,8 @@
       "source": "Derived from Eurostat gov_10a_exp, 2024",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10a_exp?geo=IE&time=2024&unit=MIO_NAC&sector=S13&cofog99=TOTAL",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Sum this spending category across government functions, counting each function once."
     },
     "split_total_purchases": {
       "label": "All functions: purchases (2024)",
@@ -2475,7 +2495,8 @@
       "source": "Derived from Eurostat gov_10a_exp, 2024",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10a_exp?geo=IE&time=2024&unit=MIO_NAC&sector=S13&cofog99=TOTAL",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Sum this spending category across government functions, counting each function once."
     },
     "split_total_transfers_households": {
       "label": "All functions: transfers households (2024)",
@@ -2485,7 +2506,8 @@
       "source": "Derived from Eurostat gov_10a_exp, 2024",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10a_exp?geo=IE&time=2024&unit=MIO_NAC&sector=S13&cofog99=TOTAL",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Sum this spending category across government functions, counting each function once."
     },
     "split_total_transfers_business": {
       "label": "All functions: transfers business (2024)",
@@ -2495,7 +2517,8 @@
       "source": "Derived from Eurostat gov_10a_exp, 2024",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10a_exp?geo=IE&time=2024&unit=MIO_NAC&sector=S13&cofog99=TOTAL",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Sum this spending category across government functions, counting each function once."
     },
     "split_total_other": {
       "label": "All functions: other (2024)",
@@ -2505,7 +2528,8 @@
       "source": "Derived from Eurostat gov_10a_exp, 2024",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10a_exp?geo=IE&time=2024&unit=MIO_NAC&sector=S13&cofog99=TOTAL",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Sum this spending category across government functions, counting each function once."
     },
     "split_total_interest": {
       "label": "All functions: interest (2024)",
@@ -2515,7 +2539,8 @@
       "source": "Derived from Eurostat gov_10a_exp, 2024",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10a_exp?geo=IE&time=2024&unit=MIO_NAC&sector=S13&cofog99=GF0107",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Sum this spending category across government functions, counting each function once."
     },
     "budget_transport": {
       "label": "Of which: transport (COFOG 04.5), 2024",
@@ -2606,7 +2631,8 @@
       "source": "Derived from Eurostat gov_10a_exp and nama_10_gdp",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10a_exp?geo=IE&time=2024&unit=MIO_NAC&sector=S13&cofog99=GF02",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Divide the indicated amount by nominal GDP for the corresponding period and multiply by 100."
     },
     "social_protection_total_2025": {
       "label": "Social protection spending (ESSPROS), 2025",
@@ -2790,7 +2816,8 @@
       "source": "Derived from Eurostat nama_10_a64 and nama_10_a64_e",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_a64?geo=IE&time=2025&unit=CP_MEUR&na_item=B1G&nace_r2=C",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "GVA / persons employed, 2025."
     },
     "mortgage_years_pay_manufacturing": {
       "label": "Years of average pay to buy the average home: Manufacturing (C)",
@@ -2833,7 +2860,8 @@
       "source": "Eurostat nama_10_a64_e, SAL_DC",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_a64_e?geo=IE&time=2025&unit=THS_PER&na_item=EMP_DC&na_item=SAL_DC&nace_r2=B&nace_r2=D",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Sum the industry or sector components of this measure in the cited table for the indicated grouping."
     },
     "wage_mining_energy": {
       "label": "Average monthly gross wage per employee: Mining and energy supply (B+D)",
@@ -2865,7 +2893,8 @@
       "source": "Derived from Eurostat nama_10_a64 and nama_10_a64_e",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_a64?geo=IE&time=2025&unit=CP_MEUR&na_item=B1G&nace_r2=B&nace_r2=D",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "GVA / persons employed, 2025."
     },
     "mortgage_years_pay_mining_energy": {
       "label": "Years of average pay to buy the average home: Mining and energy supply (B+D)",
@@ -2940,7 +2969,8 @@
       "source": "Derived from Eurostat nama_10_a64 and nama_10_a64_e",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_a64?geo=IE&time=2025&unit=CP_MEUR&na_item=B1G&nace_r2=F",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "GVA / persons employed, 2025."
     },
     "mortgage_years_pay_construction": {
       "label": "Years of average pay to buy the average home: Construction (F)",
@@ -3015,7 +3045,8 @@
       "source": "Derived from Eurostat nama_10_a64 and nama_10_a64_e",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_a64?geo=IE&time=2025&unit=CP_MEUR&na_item=B1G&nace_r2=G",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "GVA / persons employed, 2025."
     },
     "mortgage_years_pay_wholesale_retail": {
       "label": "Years of average pay to buy the average home: Wholesale and retail trade (G)",
@@ -3090,7 +3121,8 @@
       "source": "Derived from Eurostat nama_10_a64 and nama_10_a64_e",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_a64?geo=IE&time=2025&unit=CP_MEUR&na_item=B1G&nace_r2=H",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "GVA / persons employed, 2025."
     },
     "mortgage_years_pay_transport": {
       "label": "Years of average pay to buy the average home: Transport and storage (H)",
@@ -3165,7 +3197,8 @@
       "source": "Derived from Eurostat nama_10_a64 and nama_10_a64_e",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_a64?geo=IE&time=2025&unit=CP_MEUR&na_item=B1G&nace_r2=I",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "GVA / persons employed, 2025."
     },
     "mortgage_years_pay_accommodation_food": {
       "label": "Years of average pay to buy the average home: Hotels and restaurants (I)",
@@ -3240,7 +3273,8 @@
       "source": "Derived from Eurostat nama_10_a64 and nama_10_a64_e",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_a64?geo=IE&time=2025&unit=CP_MEUR&na_item=B1G&nace_r2=J",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "GVA / persons employed, 2025."
     },
     "mortgage_years_pay_info_comm": {
       "label": "Years of average pay to buy the average home: Information and communication (J)",
@@ -3315,7 +3349,8 @@
       "source": "Derived from Eurostat nama_10_a64 and nama_10_a64_e",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_a64?geo=IE&time=2025&unit=CP_MEUR&na_item=B1G&nace_r2=K",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "GVA / persons employed, 2025."
     },
     "mortgage_years_pay_finance": {
       "label": "Years of average pay to buy the average home: Finance and insurance (K)",
@@ -3390,7 +3425,8 @@
       "source": "Derived from Eurostat nama_10_a64 and nama_10_a64_e",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_a64?geo=IE&time=2025&unit=CP_MEUR&na_item=B1G&nace_r2=L",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "GVA / persons employed, 2025."
     },
     "mortgage_years_pay_real_estate": {
       "label": "Years of average pay to buy the average home: Real estate (L), incl. imputed rent of owner-occupiers",
@@ -3433,7 +3469,8 @@
       "source": "Eurostat nama_10_a64_e, SAL_DC",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_a64_e?geo=IE&time=2025&unit=THS_PER&na_item=EMP_DC&na_item=SAL_DC&nace_r2=M&nace_r2=N",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Sum the industry or sector components of this measure in the cited table for the indicated grouping."
     },
     "wage_business_services": {
       "label": "Average monthly gross wage per employee: Professional and business services (M+N)",
@@ -3465,7 +3502,8 @@
       "source": "Derived from Eurostat nama_10_a64 and nama_10_a64_e",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_a64?geo=IE&time=2025&unit=CP_MEUR&na_item=B1G&nace_r2=M&nace_r2=N",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "GVA / persons employed, 2025."
     },
     "mortgage_years_pay_business_services": {
       "label": "Years of average pay to buy the average home: Professional and business services (M+N)",
@@ -3508,7 +3546,8 @@
       "source": "Eurostat nama_10_a64_e, SAL_DC",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_a64_e?geo=IE&time=2025&unit=THS_PER&na_item=EMP_DC&na_item=SAL_DC&nace_r2=O&nace_r2=P&nace_r2=Q",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Sum the industry or sector components of this measure in the cited table for the indicated grouping."
     },
     "wage_public_services": {
       "label": "Average monthly gross wage per employee: Public administration and defence, education, health and social work (O+P+Q)",
@@ -3540,7 +3579,8 @@
       "source": "Derived from Eurostat nama_10_a64 and nama_10_a64_e",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_a64?geo=IE&time=2025&unit=CP_MEUR&na_item=B1G&nace_r2=O&nace_r2=P&nace_r2=Q",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "GVA / persons employed, 2025."
     },
     "mortgage_years_pay_public_services": {
       "label": "Years of average pay to buy the average home: Public administration and defence, education, health and social work (O+P+Q)",
@@ -3615,7 +3655,8 @@
       "source": "Derived from Eurostat nama_10_a64 and nama_10_a64_e",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_a64?geo=IE&time=2025&unit=CP_MEUR&na_item=B1G&nace_r2=A",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "GVA / persons employed, 2025."
     },
     "mortgage_years_pay_agriculture": {
       "label": "Years of average pay to buy the average home: Agriculture, forestry and fishing (A)",
@@ -3658,7 +3699,8 @@
       "source": "Eurostat nama_10_a64_e, SAL_DC",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_a64_e?geo=IE&time=2025&unit=THS_PER&na_item=EMP_DC&na_item=SAL_DC&nace_r2=E&nace_r2=R&nace_r2=S&nace_r2=T",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Sum the industry or sector components of this measure in the cited table for the indicated grouping."
     },
     "wage_other": {
       "label": "Average monthly gross wage per employee: Other: water and waste (E), arts and recreation (R), other services (S), households as employers (T)",
@@ -3690,7 +3732,8 @@
       "source": "Derived from Eurostat nama_10_a64 and nama_10_a64_e",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_a64?geo=IE&time=2025&unit=CP_MEUR&na_item=B1G&nace_r2=E&nace_r2=R&nace_r2=S&nace_r2=T",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "GVA / persons employed, 2025."
     },
     "mortgage_years_pay_other": {
       "label": "Years of average pay to buy the average home: Other: water and waste (E), arts and recreation (R), other services (S), households as employers (T)",
@@ -3732,7 +3775,8 @@
       "source": "Eurostat nama_10_a64",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_a64?geo=IE&time=2025&unit=CP_MEUR&na_item=B1G&nace_r2=G&nace_r2=I",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Sum the industry or sector components of this measure in the cited table for the indicated grouping."
     },
     "va_manufacturing_mining": {
       "label": "Manufacturing + mining (B+C)",
@@ -3742,7 +3786,8 @@
       "source": "Eurostat nama_10_a64",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_a64?geo=IE&time=2025&unit=CP_MEUR&na_item=B1G&nace_r2=B&nace_r2=C",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Sum the industry or sector components of this measure in the cited table for the indicated grouping."
     },
     "va_mfg_food": {
       "label": "Food, drinks and tobacco (C10-C12): Kerry, dairy co-ops, Guinness, Jameson",
@@ -3994,7 +4039,8 @@
       "source": "Derived from Eurostat",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_a64?geo=IE&time=2025&unit=CP_MEUR&na_item=B1G&nace_r2=J",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "GVA / persons employed, J, 2025."
     },
     "emp_mfg_pharma": {
       "label": "Employed persons: pharmaceuticals (C21)",
@@ -4180,7 +4226,8 @@
       "source": "Eurostat nama_10_a64_e",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_a64_e?geo=IE&time=2025&unit=THS_PER&na_item=EMP_DC&na_item=SAL_DC&nace_r2=C21&nace_r2=C26&nace_r2=J61&nace_r2=J62_J63&nace_r2=M72",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Sum the industry or sector components of this measure in the cited table for the indicated grouping."
     },
     "empjobs_hightech": {
       "label": "High-tech employees (persons)",
@@ -4190,7 +4237,8 @@
       "source": "Eurostat nama_10_a64_e",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_a64_e?geo=IE&time=2025&unit=THS_PER&na_item=EMP_DC&na_item=SAL_DC&nace_r2=C21&nace_r2=C26&nace_r2=J61&nace_r2=J62_J63&nace_r2=M72",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Sum the industry or sector components of this measure in the cited table for the indicated grouping."
     },
     "va_hightech": {
       "label": "Value added of multinational-dominated sectors",
@@ -4211,7 +4259,8 @@
       "source": "Derived from CSO NA018 and Eurostat nama_10_gdp",
       "url": "https://ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/NA018/JSON-stat/2.0/en",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "MNE-dominated GVA / GDP, 2025."
     },
     "emp_total": {
       "label": "Employed persons, all industries",
@@ -4857,7 +4906,8 @@
       "source": "CSO PxStat TSA06",
       "url": "https://ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/TSA06/JSON-stat/2.0/en",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "SITC 75 + 76 + 77, imports 2025."
     },
     "imports_raw_materials": {
       "label": "Imports of materials for production",
@@ -5086,7 +5136,8 @@
       "source": "Derived from CSO TSA09",
       "url": "https://ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/TSA09/JSON-stat/2.0/en",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Goods trade with this partner divided by total goods trade in the same direction, multiplied by 100."
     },
     "imports_goods_share_uk": {
       "label": "Share of goods imports from the United Kingdom",
@@ -5107,7 +5158,8 @@
       "source": "Derived from CSO TSA09",
       "url": "https://ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/TSA09/JSON-stat/2.0/en",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Goods trade with this partner divided by total goods trade in the same direction, multiplied by 100."
     },
     "imports_goods_share_eu": {
       "label": "Share of goods imports from the EU-27",
@@ -5117,7 +5169,8 @@
       "source": "Derived from CSO TSA09",
       "url": "https://ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/TSA09/JSON-stat/2.0/en",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Goods trade with this partner divided by total goods trade in the same direction, multiplied by 100."
     },
     "exports_to_us": {
       "label": "Goods exports to the USA",
@@ -5465,7 +5518,8 @@
       "source": "Eurostat bop_c6_a",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/bop_c6_a?geo=IE&time=2025&currency=MIO_NAC&partner=WRL_REST&sector10=S1&sectpart=S1&bop_item=SG&bop_item=SF",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "SG + SF credit, 2025."
     },
     "exp_transport": {
       "label": "Services exports: transport",
@@ -6912,7 +6966,8 @@
       "source": "Eurostat FIGARO inter-country input-output table, industry by industry, 2024 (naio_10_fcp_ii4), Ireland as user and as supplier; employment Eurostat nama_10_a64_e 2024",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/naio_10_fcp_ii4?time=2024&c_orig=IE&unit=MIO_EUR",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Sum the industry’s export deliveries to foreign users in the input-output table."
     },
     "io_exports_share_ict": {
       "label": "Information and communication (J) in Irish exports (I-O 2024)",
@@ -6922,7 +6977,8 @@
       "source": "Eurostat FIGARO inter-country input-output table, industry by industry, 2024 (naio_10_fcp_ii4), Ireland as user and as supplier; employment Eurostat nama_10_a64_e 2024",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/naio_10_fcp_ii4?time=2024&c_orig=IE&unit=MIO_EUR",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Sum the industry’s export deliveries to foreign users in the input-output table."
     },
     "io_exports_share_leasing": {
       "label": "Rental and leasing (N77) in Irish exports (I-O 2024)",
@@ -6932,7 +6988,8 @@
       "source": "Eurostat FIGARO inter-country input-output table, industry by industry, 2024 (naio_10_fcp_ii4), Ireland as user and as supplier; employment Eurostat nama_10_a64_e 2024",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/naio_10_fcp_ii4?time=2024&c_orig=IE&unit=MIO_EUR",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Sum the industry’s export deliveries to foreign users in the input-output table."
     },
     "ai_exposed_share_total": {
       "label": "Jobs highly exposed to AI",
@@ -6986,7 +7043,8 @@
       "source": "Derived: Eurostat lfsa_eisn2",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_eisn2?geo=IE&time=2025&sex=M&unit=THS_PER&age=Y_GE15&nace_r2=TOTAL",
       "derived": true,
-      "tier": "estimate"
+      "tier": "estimate",
+      "note": "Workers in occupations classified as exposed divided by employment in the indicated group, multiplied by 100."
     },
     "ai_exposed_share_women": {
       "label": "Women in highly exposed jobs",
@@ -6996,7 +7054,8 @@
       "source": "Derived: Eurostat lfsa_eisn2",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_eisn2?geo=IE&time=2025&sex=F&unit=THS_PER&age=Y_GE15&nace_r2=TOTAL",
       "derived": true,
-      "tier": "estimate"
+      "tier": "estimate",
+      "note": "Workers in occupations classified as exposed divided by employment in the indicated group, multiplied by 100."
     },
     "ai_exposure_manufacturing": {
       "label": "Jobs highly exposed to AI: manufacturing",
@@ -7358,7 +7417,8 @@
       "source": "Derived",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_eisn2?geo=IE&time=2025&sex=T&unit=THS_PER&age=Y_GE15",
       "derived": true,
-      "tier": "estimate"
+      "tier": "estimate",
+      "note": "Employment multiplied by the estimated exposed share for the indicated group."
     },
     "ai_replace_persons_total": {
       "label": "Workers exposed and at risk of replacement",
@@ -7368,7 +7428,8 @@
       "source": "Derived",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_eisn2?geo=IE&time=2025&sex=T&unit=THS_PER&age=Y_GE15",
       "derived": true,
-      "tier": "estimate"
+      "tier": "estimate",
+      "note": "Sum the employment counts in occupations classified as exposed and at risk of replacement."
     },
     "ai_helped_persons_total": {
       "label": "Workers exposed and likely helped",
@@ -7378,7 +7439,8 @@
       "source": "Derived",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_eisn2?geo=IE&time=2025&sex=T&unit=THS_PER&age=Y_GE15",
       "derived": true,
-      "tier": "estimate"
+      "tier": "estimate",
+      "note": "Estimated exposed workers less those at risk of replacement."
     },
     "ai_income_tax_exposed": {
       "label": "Income tax on wages in AI-exposed jobs",

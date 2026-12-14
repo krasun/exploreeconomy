@@ -22,7 +22,7 @@ export const figureSchema = z.object({
   measure: z.enum(['stock', 'flow', 'balance', 'ratio', 'other']).optional(),
   /** How far to trust it: official statistics (default), industry data (IVC, company filings, press) or our own estimate. */
   tier: z.enum(['official', 'industry', 'estimate']).optional(),
-});
+}).refine((f) => !f.derived || !!f.note?.trim(), 'Document the calculation of every derived figure');
 
 export const datasetSchema = z.object({
   year: z.number().int(),

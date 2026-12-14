@@ -545,7 +545,8 @@
       "source": "Derived",
       "url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=en&db=BP01&code=BPBP6JYNCB&startDate=202401&endDate=202412",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Divide the indicated amount by nominal GDP for the corresponding period and multiply by 100."
     },
     "current_account_balance_usd": {
       "label": "Current-account surplus, US dollars",
@@ -555,7 +556,8 @@
       "source": "Derived",
       "url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=en&db=BP01&code=BPBP6JYNCB&startDate=202401&endDate=202412",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Divide the local-currency amount by the reference period’s average local currency units per US dollar."
     },
     "goods_balance_bop": {
       "label": "Goods trade balance",
@@ -606,7 +608,8 @@
       "source": "Derived",
       "url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=en&db=BP01&code=BPBP6JYNPIN&startDate=202401&endDate=202412",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Divide the indicated amount by nominal GDP for the corresponding period and multiply by 100."
     },
     "primary_income_received_abroad": {
       "label": "Income received from abroad",
@@ -873,7 +876,8 @@
       "source": "Derived from Bank of Japan, Flow of Funds Accounts (資金循環統計), stocks, end of 2024 (Q4 2024)",
       "url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=en&db=FF&code=FOF_FFAS110A311&startDate=202404&endDate=202404",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "jgb_held_boj / jgb_outstanding."
     },
     "jgb_held_banks": {
       "label": "Held by domestically licensed banks",
@@ -995,7 +999,8 @@
       "source": "Derived",
       "url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=en&db=FF&code=FOF_FFAS430A100&startDate=202404&endDate=202404",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "household_cash_deposits / household_financial_assets."
     },
     "household_currency": {
       "label": "Cash held by households",
@@ -1470,7 +1475,8 @@
       "url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=en&db=LA01&code=DLLILKG40_DLLI5DS2TWS&startDate=202404&endDate=202404",
       "derived": true,
       "tier": "official",
-      "measure": "stock"
+      "measure": "stock",
+      "note": "Sum the component amounts for this grouping in the cited series. Outstanding, end-December 2024."
     },
     "general_government_total_expenditure": {
       "label": "Government spending",
@@ -1587,7 +1593,8 @@
       "source": "Derived",
       "url": "https://www.esri.cao.go.jp/jp/sna/data/data_list/kakuhou/files/2024/tables/2024si3_jp.xlsx",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Divide the indicated amount by nominal GDP for the corresponding period and multiply by 100."
     },
     "gdp_nominal_for_fiscal_ratios": {
       "label": "GDP for fiscal ratios",
@@ -1741,7 +1748,8 @@
       "source": "Derived",
       "url": "https://www.esri.cao.go.jp/jp/sna/data/data_list/kakuhou/files/2024/tables/2024i4_jp.xlsx",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "D62 + D632, calendar 2024."
     },
     "government_subsidies": {
       "label": "Subsidies",
@@ -1762,7 +1770,8 @@
       "source": "Derived from Cabinet Office ESRI, Annual Report on National Accounts for 2024 (2024年度国民経済計算年次推計, released Dec 2025), table i4",
       "url": "https://www.esri.cao.go.jp/jp/sna/data/data_list/kakuhou/files/2024/tables/2024i4_jp.xlsx",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Subtract transfers between government units from gross other current transfers."
     },
     "government_capital_transfers": {
       "label": "Capital transfers paid",
@@ -1916,7 +1925,8 @@
       "source": "Derived",
       "url": "https://www.esri.cao.go.jp/jp/sna/data/data_list/kakuhou/files/2024/tables/2024i4_jp.xlsx",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Taxes on production and imports + current taxes + capital taxes, calendar 2024."
     },
     "total_tax_and_contributions": {
       "label": "Taxes and social contributions",
@@ -1926,7 +1936,8 @@
       "source": "Derived",
       "url": "https://www.esri.cao.go.jp/jp/sna/data/data_list/kakuhou/files/2024/tables/2024i4_jp.xlsx",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Tax receipts plus social contributions."
     },
     "tax_burden_pct_gdp": {
       "label": "Tax burden",
@@ -2579,7 +2590,8 @@
       "source": "Cabinet Office ESRI, Annual Report on National Accounts for 2024 (2024年度国民経済計算年次推計, released Dec 2025), table s7 (COFOG expenditure by function and transaction) and s8 (COFOG final consumption by cost component), FY2024 sheet 令和６",
       "url": "https://www.esri.cao.go.jp/jp/sna/data/data_list/kakuhou/files/2024/tables/2024s7_jp.xlsx",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Aggregate the indicated expenditure transaction within the named government function and express in billions."
     },
     "budget_total": {
       "label": "Government spending by function (FY2024)",
@@ -2911,7 +2923,8 @@
       "source": "Derived",
       "url": "https://www.esri.cao.go.jp/jp/sna/data/data_list/kakuhou/files/2024/tables/2024s7_jp.xlsx",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "(budget_welfare + budget_health) / budget_total, FY2024."
     },
     "defense_pct_gdp_cofog": {
       "label": "Defence spending, % of GDP",
@@ -3049,7 +3062,8 @@
       "source": "Cabinet Office ESRI, Annual Report on National Accounts for 2024 (2024年度国民経済計算年次推計, released Dec 2025), table s2n (output, value added and factor income by economic activity), calendar 2024 sheet 令和６",
       "url": "https://www.esri.cao.go.jp/jp/sna/data/data_list/kakuhou/files/2024/tables/2024s2n_jp.xlsx",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Sum the industry or sector components of this measure in the cited table for the indicated grouping."
     },
     "wage_mining_energy": {
       "label": "Average monthly pay: Mining, energy, water and waste",
@@ -3681,7 +3695,8 @@
       "source": "Cabinet Office ESRI, Annual Report on National Accounts for 2024 (2024年度国民経済計算年次推計, released Dec 2025), table s2n (output, value added and factor income by economic activity), calendar 2024 sheet 令和６",
       "url": "https://www.esri.cao.go.jp/jp/sna/data/data_list/kakuhou/files/2024/tables/2024s2n_jp.xlsx",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Sum the industry or sector components of this measure in the cited table for the indicated grouping."
     },
     "wage_public_services": {
       "label": "Average monthly pay: Public administration, education, health and care",
@@ -3819,7 +3834,8 @@
       "source": "Derived",
       "url": "https://jhfcms.s3.ap-northeast-1.amazonaws.com/files/a/public/jhf/400374391.pdf",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Reference home price divided by twelve times the corresponding monthly pay, in the same currency."
     },
     "emp_total": {
       "label": "Employed persons, all industries",
@@ -3860,7 +3876,8 @@
       "source": "Statistics Bureau of Japan, Labour Force Survey (労働力調査) basic tabulation, 2024 annual average",
       "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000001082690&fileKind=0",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Sum the industry or sector components of this measure in the cited table for the indicated grouping."
     },
     "va_mfg_food": {
       "label": "Value added: Food and drink",
@@ -4001,7 +4018,8 @@
       "source": "Derived from Cabinet Office ESRI, Annual Report on National Accounts for 2024 (2024年度国民経済計算年次推計, released Dec 2025), table s3",
       "url": "https://www.esri.cao.go.jp/jp/sna/data/data_list/kakuhou/files/2024/tables/2024s3_jp.xlsx",
       "derived": true,
-      "tier": "estimate"
+      "tier": "estimate",
+      "note": "Sum the industry or sector components of this measure in the cited table for the indicated grouping."
     },
     "wagebill_hightech": {
       "label": "Tech sector pay bill",
@@ -4011,7 +4029,8 @@
       "source": "Derived from Cabinet Office ESRI, Annual Report on National Accounts for 2024 (2024年度国民経済計算年次推計, released Dec 2025), table s2n (output, value added and factor income by economic activity), calendar 2024 sheet 令和６",
       "url": "https://www.esri.cao.go.jp/jp/sna/data/data_list/kakuhou/files/2024/tables/2024s2n_jp.xlsx",
       "derived": true,
-      "tier": "estimate"
+      "tier": "estimate",
+      "note": "Sum the industry or sector components of this measure in the cited table for the indicated grouping."
     },
     "wage_hightech": {
       "label": "Average monthly pay, tech sector",
@@ -4032,7 +4051,8 @@
       "source": "Derived",
       "url": "https://www.esri.cao.go.jp/jp/sna/data/data_list/kakuhou/files/2024/tables/2024s2n_jp.xlsx",
       "derived": true,
-      "tier": "estimate"
+      "tier": "estimate",
+      "note": "va_hightech / va_total."
     },
     "mortgage_years_pay_hightech": {
       "label": "Years of pay for a new flat: tech",
@@ -4042,7 +4062,8 @@
       "source": "Derived",
       "url": "https://jhfcms.s3.ap-northeast-1.amazonaws.com/files/a/public/jhf/400374391.pdf",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Reference home price divided by twelve times the corresponding monthly pay, in the same currency."
     },
     "labour_shortage_firms_share": {
       "label": "Firms short of staff",
@@ -4156,7 +4177,8 @@
       "source": "Derived",
       "url": "https://www.esri.cao.go.jp/jp/sna/data/data_list/kakuhou/files/2024/tables/2024fcm1n_jp.xlsx",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Divide the indicated amount by nominal GDP for the corresponding period and multiply by 100."
     },
     "exports_goods_customs_total": {
       "label": "Goods exports (customs)",
@@ -4186,7 +4208,8 @@
       "source": "Ministry of Finance, Trade Statistics, Value of exports and imports 2024 (calendar year), released 30 Jan 2025 (exports detailed, imports provisional)",
       "url": "https://www.customs.go.jp/toukei/shinbun/trade-st_e/2024/2024_115e.pdf",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Exports less imports for the indicated category and trading partner."
     },
     "exports_motor_vehicles": {
       "label": "Cars, buses and trucks",
@@ -5309,7 +5332,8 @@
       "source": "Derived",
       "url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=en&db=BP01&code=BPBP6JYNSC2&startDate=202401&endDate=202412",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Travel credit - debit, 2024."
     },
     "inbound_visitors_2024": {
       "label": "Foreign visitors",
@@ -5341,7 +5365,8 @@
       "source": "Derived",
       "url": "https://www.mlit.go.jp/kankocho/content/001856419.pdf",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "inbound_spending_jta / inbound_visitors_2024."
     },
     "cons_less_nonresidents": {
       "label": "Foreign visitors' spending in Japan (national accounts)",
@@ -5522,7 +5547,8 @@
       "source": "Derived",
       "url": "https://www.esri.cao.go.jp/jp/sna/data/data_list/kakuhou/files/2024/tables/2024s12n_jp.xlsx",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Sum the component amounts for this grouping in the cited series. Food, drink and tobacco."
     },
     "cons_housing_actual": {
       "label": "Rent, utilities and repairs",
@@ -5532,7 +5558,8 @@
       "source": "Derived",
       "url": "https://www.esri.cao.go.jp/jp/sna/data/data_list/kakuhou/files/2024/tables/2024s12n_jp.xlsx",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Housing consumption less imputed rents."
     },
     "cons_npish": {
       "label": "Spending by non-profits serving households",
@@ -5939,7 +5966,8 @@
       "source": "MIC (Ministry of Internal Affairs and Communications) 2020 Input-Output Tables for Japan, calculation sheet 1 (37 sectors, producer prices; re-estimated 11 Jul 2025)",
       "url": "https://www.soumu.go.jp/main_content/000954326.xlsx",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Sum employee compensation generated directly and upstream per unit of final demand and express as a percentage."
     },
     "io_net_taxes_share_private_consumption": {
       "label": "Net indirect taxes per yen of household spending",
@@ -5949,7 +5977,8 @@
       "source": "MIC (Ministry of Internal Affairs and Communications) 2020 Input-Output Tables for Japan, calculation sheet 1 (37 sectors, producer prices; re-estimated 11 Jul 2025)",
       "url": "https://www.soumu.go.jp/main_content/000954326.xlsx",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Net product taxes attributable to final demand divided by final demand, multiplied by 100."
     },
     "io_jobs_per_100m_private_consumption": {
       "label": "Jobs per ¥100m of household spending",
@@ -5970,7 +5999,8 @@
       "source": "MIC (Ministry of Internal Affairs and Communications) 2020 Input-Output Tables for Japan, calculation sheet 1 (37 sectors, producer prices; re-estimated 11 Jul 2025)",
       "url": "https://www.soumu.go.jp/main_content/000954326.xlsx",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Sum direct and upstream domestic output per unit of final demand."
     },
     "io_import_content_government_consumption": {
       "label": "Import content of government consumption",
@@ -6002,7 +6032,8 @@
       "source": "MIC (Ministry of Internal Affairs and Communications) 2020 Input-Output Tables for Japan, calculation sheet 1 (37 sectors, producer prices; re-estimated 11 Jul 2025)",
       "url": "https://www.soumu.go.jp/main_content/000954326.xlsx",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Sum employee compensation generated directly and upstream per unit of final demand and express as a percentage."
     },
     "io_net_taxes_share_government_consumption": {
       "label": "Net indirect taxes per yen of government consumption",
@@ -6012,7 +6043,8 @@
       "source": "MIC (Ministry of Internal Affairs and Communications) 2020 Input-Output Tables for Japan, calculation sheet 1 (37 sectors, producer prices; re-estimated 11 Jul 2025)",
       "url": "https://www.soumu.go.jp/main_content/000954326.xlsx",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Net product taxes attributable to final demand divided by final demand, multiplied by 100."
     },
     "io_jobs_per_100m_government_consumption": {
       "label": "Jobs per ¥100m of government consumption",
@@ -6033,7 +6065,8 @@
       "source": "MIC (Ministry of Internal Affairs and Communications) 2020 Input-Output Tables for Japan, calculation sheet 1 (37 sectors, producer prices; re-estimated 11 Jul 2025)",
       "url": "https://www.soumu.go.jp/main_content/000954326.xlsx",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Sum direct and upstream domestic output per unit of final demand."
     },
     "io_import_content_investment": {
       "label": "Import content of investment (public + private)",
@@ -6043,7 +6076,8 @@
       "source": "MIC (Ministry of Internal Affairs and Communications) 2020 Input-Output Tables for Japan, calculation sheet 1 (37 sectors, producer prices; re-estimated 11 Jul 2025)",
       "url": "https://www.soumu.go.jp/main_content/000954326.xlsx",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Sum direct and upstream imports per unit of final demand and express as a percentage."
     },
     "io_domestic_va_share_investment": {
       "label": "Japanese value added per yen of investment (public + private)",
@@ -6053,7 +6087,8 @@
       "source": "MIC (Ministry of Internal Affairs and Communications) 2020 Input-Output Tables for Japan, calculation sheet 1 (37 sectors, producer prices; re-estimated 11 Jul 2025)",
       "url": "https://www.soumu.go.jp/main_content/000954326.xlsx",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Sum domestic value added generated directly and upstream per unit of final demand and express as a percentage."
     },
     "io_compensation_share_investment": {
       "label": "Wages per yen of investment (public + private)",
@@ -6063,7 +6098,8 @@
       "source": "MIC (Ministry of Internal Affairs and Communications) 2020 Input-Output Tables for Japan, calculation sheet 1 (37 sectors, producer prices; re-estimated 11 Jul 2025)",
       "url": "https://www.soumu.go.jp/main_content/000954326.xlsx",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Sum employee compensation generated directly and upstream per unit of final demand and express as a percentage."
     },
     "io_net_taxes_share_investment": {
       "label": "Net indirect taxes per yen of investment (public + private)",
@@ -6073,7 +6109,8 @@
       "source": "MIC (Ministry of Internal Affairs and Communications) 2020 Input-Output Tables for Japan, calculation sheet 1 (37 sectors, producer prices; re-estimated 11 Jul 2025)",
       "url": "https://www.soumu.go.jp/main_content/000954326.xlsx",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Net product taxes attributable to final demand divided by final demand, multiplied by 100."
     },
     "io_jobs_per_100m_investment": {
       "label": "Jobs per ¥100m of investment (public + private)",
@@ -6094,7 +6131,8 @@
       "source": "MIC (Ministry of Internal Affairs and Communications) 2020 Input-Output Tables for Japan, calculation sheet 1 (37 sectors, producer prices; re-estimated 11 Jul 2025)",
       "url": "https://www.soumu.go.jp/main_content/000954326.xlsx",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Sum direct and upstream domestic output per unit of final demand."
     },
     "io_import_content_public_investment": {
       "label": "Import content of public investment",
@@ -6126,7 +6164,8 @@
       "source": "MIC (Ministry of Internal Affairs and Communications) 2020 Input-Output Tables for Japan, calculation sheet 1 (37 sectors, producer prices; re-estimated 11 Jul 2025)",
       "url": "https://www.soumu.go.jp/main_content/000954326.xlsx",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Sum employee compensation generated directly and upstream per unit of final demand and express as a percentage."
     },
     "io_net_taxes_share_public_investment": {
       "label": "Net indirect taxes per yen of public investment",
@@ -6136,7 +6175,8 @@
       "source": "MIC (Ministry of Internal Affairs and Communications) 2020 Input-Output Tables for Japan, calculation sheet 1 (37 sectors, producer prices; re-estimated 11 Jul 2025)",
       "url": "https://www.soumu.go.jp/main_content/000954326.xlsx",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Net product taxes attributable to final demand divided by final demand, multiplied by 100."
     },
     "io_jobs_per_100m_public_investment": {
       "label": "Jobs per ¥100m of public investment",
@@ -6157,7 +6197,8 @@
       "source": "MIC (Ministry of Internal Affairs and Communications) 2020 Input-Output Tables for Japan, calculation sheet 1 (37 sectors, producer prices; re-estimated 11 Jul 2025)",
       "url": "https://www.soumu.go.jp/main_content/000954326.xlsx",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Sum direct and upstream domestic output per unit of final demand."
     },
     "io_import_content_exports": {
       "label": "Import content of exports",
@@ -6189,7 +6230,8 @@
       "source": "MIC (Ministry of Internal Affairs and Communications) 2020 Input-Output Tables for Japan, calculation sheet 1 (37 sectors, producer prices; re-estimated 11 Jul 2025)",
       "url": "https://www.soumu.go.jp/main_content/000954326.xlsx",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Sum employee compensation generated directly and upstream per unit of final demand and express as a percentage."
     },
     "io_net_taxes_share_exports": {
       "label": "Net indirect taxes per yen of exports",
@@ -6199,7 +6241,8 @@
       "source": "MIC (Ministry of Internal Affairs and Communications) 2020 Input-Output Tables for Japan, calculation sheet 1 (37 sectors, producer prices; re-estimated 11 Jul 2025)",
       "url": "https://www.soumu.go.jp/main_content/000954326.xlsx",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Net product taxes attributable to final demand divided by final demand, multiplied by 100."
     },
     "io_jobs_per_100m_exports": {
       "label": "Jobs per ¥100m of exports",
@@ -6220,7 +6263,8 @@
       "source": "MIC (Ministry of Internal Affairs and Communications) 2020 Input-Output Tables for Japan, calculation sheet 1 (37 sectors, producer prices; re-estimated 11 Jul 2025)",
       "url": "https://www.soumu.go.jp/main_content/000954326.xlsx",
       "derived": true,
-      "tier": "official"
+      "tier": "official",
+      "note": "Sum direct and upstream domestic output per unit of final demand."
     },
     "io_import_content_industry_manufacturing": {
       "label": "Import content: manufacturing",
@@ -6912,7 +6956,8 @@
       "source": "Derived from Statistics Bureau of Japan, Labour Force Survey (労働力調査) basic tabulation, 2024 annual average",
       "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040243363&fileKind=0",
       "derived": true,
-      "tier": "estimate"
+      "tier": "estimate",
+      "note": "Employment multiplied by the estimated exposed share for the indicated group."
     },
     "ai_exposed_wagebill_manufacturing": {
       "label": "Pay in AI-exposed jobs: manufacturing",
@@ -6955,7 +7000,8 @@
       "source": "Derived from Statistics Bureau of Japan, Labour Force Survey (労働力調査) basic tabulation, 2024 annual average",
       "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040243363&fileKind=0",
       "derived": true,
-      "tier": "estimate"
+      "tier": "estimate",
+      "note": "Employment multiplied by the estimated exposed share for the indicated group."
     },
     "ai_exposed_wagebill_construction": {
       "label": "Pay in AI-exposed jobs: construction",
@@ -6998,7 +7044,8 @@
       "source": "Derived from Statistics Bureau of Japan, Labour Force Survey (労働力調査) basic tabulation, 2024 annual average",
       "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040243363&fileKind=0",
       "derived": true,
-      "tier": "estimate"
+      "tier": "estimate",
+      "note": "Employment multiplied by the estimated exposed share for the indicated group."
     },
     "ai_exposed_wagebill_trade": {
       "label": "Pay in AI-exposed jobs: trade",
@@ -7041,7 +7088,8 @@
       "source": "Derived from Statistics Bureau of Japan, Labour Force Survey (労働力調査) basic tabulation, 2024 annual average",
       "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040243363&fileKind=0",
       "derived": true,
-      "tier": "estimate"
+      "tier": "estimate",
+      "note": "Employment multiplied by the estimated exposed share for the indicated group."
     },
     "ai_exposed_wagebill_accommodation_food": {
       "label": "Pay in AI-exposed jobs: accommodation food",
@@ -7084,7 +7132,8 @@
       "source": "Derived from Statistics Bureau of Japan, Labour Force Survey (労働力調査) basic tabulation, 2024 annual average",
       "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040243363&fileKind=0",
       "derived": true,
-      "tier": "estimate"
+      "tier": "estimate",
+      "note": "Employment multiplied by the estimated exposed share for the indicated group."
     },
     "ai_exposed_wagebill_info_comm": {
       "label": "Pay in AI-exposed jobs: info comm",
@@ -7127,7 +7176,8 @@
       "source": "Derived from Statistics Bureau of Japan, Labour Force Survey (労働力調査) basic tabulation, 2024 annual average",
       "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040243363&fileKind=0",
       "derived": true,
-      "tier": "estimate"
+      "tier": "estimate",
+      "note": "Employment multiplied by the estimated exposed share for the indicated group."
     },
     "ai_exposed_wagebill_finance": {
       "label": "Pay in AI-exposed jobs: finance",
@@ -7170,7 +7220,8 @@
       "source": "Derived from Statistics Bureau of Japan, Labour Force Survey (労働力調査) basic tabulation, 2024 annual average",
       "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040243363&fileKind=0",
       "derived": true,
-      "tier": "estimate"
+      "tier": "estimate",
+      "note": "Employment multiplied by the estimated exposed share for the indicated group."
     },
     "ai_exposed_wagebill_real_estate": {
       "label": "Pay in AI-exposed jobs: real estate",
@@ -7213,7 +7264,8 @@
       "source": "Derived from Statistics Bureau of Japan, Labour Force Survey (労働力調査) basic tabulation, 2024 annual average",
       "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040243363&fileKind=0",
       "derived": true,
-      "tier": "estimate"
+      "tier": "estimate",
+      "note": "Employment multiplied by the estimated exposed share for the indicated group."
     },
     "ai_exposed_wagebill_business_services": {
       "label": "Pay in AI-exposed jobs: business services",
@@ -7256,7 +7308,8 @@
       "source": "Derived from Statistics Bureau of Japan, Labour Force Survey (労働力調査) basic tabulation, 2024 annual average",
       "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040243363&fileKind=0",
       "derived": true,
-      "tier": "estimate"
+      "tier": "estimate",
+      "note": "Employment multiplied by the estimated exposed share for the indicated group."
     },
     "ai_exposed_wagebill_transport": {
       "label": "Pay in AI-exposed jobs: transport",
@@ -7299,7 +7352,8 @@
       "source": "Derived from Statistics Bureau of Japan, Labour Force Survey (労働力調査) basic tabulation, 2024 annual average",
       "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040243363&fileKind=0",
       "derived": true,
-      "tier": "estimate"
+      "tier": "estimate",
+      "note": "Employment multiplied by the estimated exposed share for the indicated group."
     },
     "ai_exposed_wagebill_mining_energy": {
       "label": "Pay in AI-exposed jobs: mining energy",
@@ -7342,7 +7396,8 @@
       "source": "Derived from Statistics Bureau of Japan, Labour Force Survey (労働力調査) basic tabulation, 2024 annual average",
       "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040243363&fileKind=0",
       "derived": true,
-      "tier": "estimate"
+      "tier": "estimate",
+      "note": "Employment multiplied by the estimated exposed share for the indicated group."
     },
     "ai_exposed_wagebill_public_services": {
       "label": "Pay in AI-exposed jobs: public services",
@@ -7385,7 +7440,8 @@
       "source": "Derived from Statistics Bureau of Japan, Labour Force Survey (労働力調査) basic tabulation, 2024 annual average",
       "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040243363&fileKind=0",
       "derived": true,
-      "tier": "estimate"
+      "tier": "estimate",
+      "note": "Employment multiplied by the estimated exposed share for the indicated group."
     },
     "ai_exposed_wagebill_other": {
       "label": "Pay in AI-exposed jobs: other",
@@ -7428,7 +7484,8 @@
       "source": "Derived from Statistics Bureau of Japan, Labour Force Survey (労働力調査) basic tabulation, 2024 annual average",
       "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040243363&fileKind=0",
       "derived": true,
-      "tier": "estimate"
+      "tier": "estimate",
+      "note": "Employment multiplied by the estimated exposed share for the indicated group."
     },
     "ai_exposed_wagebill_agriculture": {
       "label": "Pay in AI-exposed jobs: agriculture",
@@ -7482,7 +7539,8 @@
       "source": "Derived",
       "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040243363&fileKind=0",
       "derived": true,
-      "tier": "estimate"
+      "tier": "estimate",
+      "note": "100% less the estimated highly exposed share."
     },
     "ai_exposed_persons_total": {
       "label": "Workers in AI-exposed jobs",
@@ -7492,7 +7550,8 @@
       "source": "Derived from Statistics Bureau of Japan, Labour Force Survey (労働力調査) basic tabulation, 2024 annual average",
       "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040243363&fileKind=0",
       "derived": true,
-      "tier": "estimate"
+      "tier": "estimate",
+      "note": "Employment multiplied by the estimated exposed share for the indicated group."
     },
     "ai_replace_persons_total": {
       "label": "Workers exposed and at risk of replacement",
@@ -7534,7 +7593,8 @@
       "source": "Derived",
       "url": "https://www.esri.cao.go.jp/jp/sna/data/data_list/kakuhou/files/2024/tables/2024s2n_jp.xlsx",
       "derived": true,
-      "tier": "estimate"
+      "tier": "estimate",
+      "note": "Sum estimated exposed wage bills across industries."
     },
     "ai_income_tax_exposed": {
       "label": "Income tax on pay in AI-exposed jobs",
