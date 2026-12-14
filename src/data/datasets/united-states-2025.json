@@ -642,7 +642,7 @@
    "basis": "Customs and other import duties (G1151), 2025",
    "source": "BEA NIPA (annual update of 24 Sep 2026), Table 3.5 (Taxes on Production and Imports), line 15 'Customs and other import duties (G1151)', series B235RC",
    "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#B235RC",
-   "note": "NIPA basis, calendar 2025: 268.7 bn, up from 82.8 bn in 2024 after the 2025 tariffs.",
+   "note": "NIPA basis, calendar 2025: 268.7 bn (83.6 bn in 2024).",
    "derived": false,
    "tier": "official"
   },
@@ -1730,7 +1730,7 @@
    "unit": "LCU_bn",
    "source": "U.S. Treasury Office of Tax Analysis, Tax Expenditures FY2027, Table 1, fiscal year 2025, line 61 Deductibility of mortgage interest on owner-occupied homes",
    "url": "https://home.treasury.gov/system/files/131/Tax-Expenditures-FY2027.xlsx",
-   "note": "Small since the 2017 tax law doubled the standard deduction, so few households itemise.",
+   "note": "Revenue forgone in fiscal year 2025.",
    "derived": false,
    "tier": "official"
   },
@@ -3000,7 +3000,7 @@
    "unit": "LCU_bn",
    "source": "BEA NIPA (annual update of 24 Sep 2026), Table 4.2.5B line 118, 2024",
    "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#B852RC",
-   "note": "Computer imports jumped in 2025 as AI servers were imported for data centres.",
+   "note": "2024: 217.4 bn dollars, current prices (361.6 bn in 2025).",
    "derived": false,
    "tier": "official"
   },
@@ -5488,7 +5488,7 @@
    "unit": "percent",
    "source": "FHFA, National Mortgage Database aggregate statistics, outstanding mortgages, national, 2025Q4",
    "url": "https://www.fhfa.gov/data/national-mortgage-database-aggregate-statistics",
-   "note": "AVE_MTMLTV: owners have large equity after the price rise.",
+   "note": "AVE_MTMLTV: loan balance over current estimated home value, end-2025.",
    "derived": false,
    "tier": "official"
   },
@@ -7579,7 +7579,7 @@
    "basis": "Computers and peripheral equipment, 2025",
    "source": "BEA NIPA (annual update of 24 Sep 2026), Table 5.5.5 (Private Fixed Investment in Equipment by Type), line 4 'Computers and peripheral equipment', series B935RC",
    "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#B935RC",
-   "note": "Up from 179.8 bn in 2024, as firms bought AI servers.",
+   "note": "2025: 280.2 bn dollars, current prices (179.8 bn in 2024).",
    "derived": false,
    "tier": "official"
   },
@@ -8349,6 +8349,47 @@
    "source": "BEA NIPA (annual update of 24 Sep 2026), Table 3.16 (Government Current Expenditures by Function), line 112 'Income security', series G16112",
    "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#G16112",
    "note": "2025: 261.0 bn dollars, current prices.",
+   "derived": false,
+   "tier": "official"
+  },
+  "computer_equipment_investment_2024": {
+   "label": "Investment in computers and peripherals, 2024",
+   "value": 179.776,
+   "unit": "LCU_bn",
+   "basis": "Computers and peripheral equipment, 2024",
+   "source": "BEA NIPA (annual update of 24 Sep 2026), Table 5.5.5 (Private Fixed Investment in Equipment by Type), line 4 'Computers and peripheral equipment', series B935RC",
+   "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#B935RC",
+   "note": "2024: 179.8 bn dollars, current prices.",
+   "derived": false,
+   "tier": "official"
+  },
+  "policy_rate_cuts_2025": {
+   "label": "Federal funds rate cuts in 2025",
+   "value": 3,
+   "unit": "count",
+   "source": "Federal Reserve, Open Market Operations: FOMC's target federal funds rate or range, 2025 (cuts of 25 bp each on 18 September, 30 October and 11 December 2025, to 3.50-3.75%)",
+   "url": "https://www.federalreserve.gov/monetarypolicy/openmarket.htm",
+   "note": "Three 25-basis-point decreases in 2025 (effective dates).",
+   "derived": false,
+   "tier": "official"
+  },
+  "treasury_holdings_china_2024": {
+   "label": "Treasuries held in China (mainland), end-2024",
+   "value": 759.0,
+   "unit": "LCU_bn",
+   "source": "U.S. Treasury, TIC Major Foreign Holders of Treasury Securities, December 2024 column",
+   "url": "https://ticdata.treasury.gov/resource-center/data-chart-center/tic/Documents/mfhhis01.txt",
+   "note": "Holdings by country of custodian, end-December 2024.",
+   "derived": false,
+   "tier": "official"
+  },
+  "treasury_holdings_china_2021": {
+   "label": "Treasuries held in China (mainland), end-2021",
+   "value": 1040.3,
+   "unit": "LCU_bn",
+   "source": "U.S. Treasury, TIC Major Foreign Holders of Treasury Securities, December 2021 column",
+   "url": "https://ticdata.treasury.gov/resource-center/data-chart-center/tic/Documents/mfhhis01.txt",
+   "note": "Holdings by country of custodian, end-December 2021 (867.1 bn end-2022, 816.3 bn end-2023).",
    "derived": false,
    "tier": "official"
   }

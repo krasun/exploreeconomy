@@ -15,9 +15,9 @@
       "h": 210,
       "summary": "Washington, the 50 states and local governments. Federal money pays for pensions and health care; states and cities run schools, police and roads",
       "body": [
-        "All US governments together took in {general_government_total_revenue} in 2025 and spent {general_government_total_expenditure}, borrowing {general_government_deficit} ({general_government_deficit_pct_gdp} of GDP) on the national-accounts basis. In the federal fiscal year to September 2025 Washington ran a deficit of {federal_deficit_fy2025}, about {federal_deficit_fy2025_pct_gdp} of GDP, in a year without recession or war.",
-        "Most federal money goes to people, not to services: Social Security ({social_security_benefits}), Medicare ({medicare_benefits}) and Medicaid ({medicaid_benefits}) are the three biggest programmes. Interest on the debt came to {federal_interest_payments}, more than the {defense_consumption_investment} spent on defence; in the fiscal year, net interest ({mts_fy_net_interest}) also exceeded defence outlays ({mts_fy_defense}).",
-        "Taxes and social contributions were {total_tax_revenue}, {tax_burden_pct_gdp} of GDP, low for a rich country. The income tax is the backbone ({income_tax_on_wages} federal, state and local); payroll taxes for Social Security and Medicare bring in {social_security_and_health_contributions}. There is no national VAT: states and cities levy sales taxes ({sales_taxes}) and property taxes ({property_taxes}).",
+        "All US governments together took in {general_government_total_revenue} in 2025 and spent {general_government_total_expenditure}, borrowing {general_government_deficit} ({general_government_deficit_pct_gdp} of GDP) on the national-accounts basis. In the federal fiscal year to September 2025 Washington ran a deficit of {federal_deficit_fy2025}, about {federal_deficit_fy2025_pct_gdp} of GDP.",
+        "Most federal money goes to people, not to services: Social Security ({social_security_benefits}), Medicare ({medicare_benefits}) and Medicaid ({medicaid_benefits}) are the largest programmes. Interest on the debt came to {federal_interest_payments}, more than the {defense_consumption_investment} spent on defence; in the fiscal year, net interest ({mts_fy_net_interest}) also exceeded defence outlays ({mts_fy_defense}).",
+        "Taxes and social contributions were {total_tax_revenue}, {tax_burden_pct_gdp} of GDP. Income taxes bring in the most ({income_tax_on_wages} federal, state and local); payroll taxes for Social Security and Medicare bring in {social_security_and_health_contributions}. States and cities levy sales taxes ({sales_taxes}) and property taxes ({property_taxes}).",
         "Federal debt held by the public reached {federal_debt_held_by_public} at the end of 2025, {federal_debt_held_by_public_pct_gdp} of GDP; {debt_held_by_foreigners} of Treasuries are held abroad."
       ],
       "stats": [
@@ -99,7 +99,7 @@
       "y": 420,
       "w": 470,
       "h": 220,
-      "summary": "They earn, spend about two-thirds of GDP, pay income and payroll taxes, and borrow for homes, cars and college",
+      "summary": "They earn, spend {pce_share_gdp} of GDP, pay income and payroll taxes, and borrow for homes, cars and college",
       "body": [
         "{population_mean} people live in the United States in {households_total} households; {employed_persons} have a job and {self_employed_persons} work for themselves. Unemployment averaged {unemployment_rate} in 2025.",
         "Consumer spending was {private_consumption}, {pce_share_gdp} of GDP. It counts health care paid by Medicare, Medicaid and employer insurance and the rent homeowners would pay themselves ({cons_housing_imputed_rent}), so households paid directly for less. They saved {household_saving_rate} of disposable income.",
@@ -174,11 +174,11 @@
       "y": 420,
       "w": 470,
       "h": 220,
-      "summary": "From family farms and diners to Apple, Nvidia and Walmart; private firms produce most of GDP",
+      "summary": "Private firms, from family farms and diners to giants such as Apple, Nvidia and Walmart",
       "body": [
         "Private businesses paid {compensation_of_employees_business_sector} to employees, including about {employer_group_health_contributions} of employer health-insurance premiums. Their gross operating surplus, which also counts the self-employed and homeowners' imputed rent, was {gross_operating_surplus_and_mixed_income}; corporate profits were {corporate_profits}, and corporations paid out {net_dividends} in dividends.",
-        "Business investment was {private_nonresidential_investment}. Software and R&D ({ipp_investment}) now outweigh buildings ({structures_investment}), and spending on computers ({computer_equipment_investment}) and data centres ({data_center_investment}) jumped as tech firms built out AI.",
-        "Companies borrow mostly in the bond market rather than from banks: non-financial businesses owe {business_debt}, of which {corporate_bonds} in corporate bonds and {business_bank_credit} in bank loans."
+        "Business investment was {private_nonresidential_investment}. Software and R&D ({ipp_investment}) now outweigh buildings ({structures_investment}), and spending on computers rose to {computer_equipment_investment} from {computer_equipment_investment_2024} in 2024 and on data centres to {data_center_investment} from {data_center_investment_2024}.",
+        "Non-financial businesses owe {business_debt}, of which {corporate_bonds} in corporate bonds, far more than the {business_bank_credit} of bank loans."
       ],
       "stats": [
         {
@@ -240,12 +240,12 @@
       "y": 860,
       "w": 470,
       "h": 210,
-      "summary": "The Federal Reserve sets rates for the world currency; banks, Fannie Mae, Freddie Mac and bond markets fund homes and firms",
+      "summary": "The Federal Reserve sets interest rates; banks, Fannie Mae, Freddie Mac and bond markets fund homes and firms",
       "body": [
-        "The Federal Reserve cut its target range three times in 2025, to {policy_rate_lower_year_end}–{policy_rate_year_end} in December. It owns {fed_holdings_treasuries} of Treasuries and {fed_holdings_mbs} of mortgage-backed securities, bought to hold down long-term rates.",
-        "Banks and credit unions hold {bank_credit_nonfinancial_private} of loans. Most mortgages are not kept by banks: they are sold to Fannie Mae and Freddie Mac, two government-controlled companies under federal conservatorship since 2008, or insured by the government and pooled by Ginnie Mae. Together these agencies back {household_mortgage_debt_institutional} of mortgages; banks and credit unions hold {household_mortgage_debt_banks}.",
+        "The Federal Reserve cut its target range {policy_rate_cuts_2025} times in 2025, to {policy_rate_lower_year_end}–{policy_rate_year_end} in December. It owns {fed_holdings_treasuries} of Treasuries and {fed_holdings_mbs} of mortgage-backed securities.",
+        "Banks and credit unions hold {bank_credit_nonfinancial_private} of loans. Most mortgages are not kept by banks: Fannie Mae and Freddie Mac, two government-sponsored companies, and Ginnie Mae, which pools government-insured loans, back {household_mortgage_debt_institutional} of mortgages; banks and credit unions hold {household_mortgage_debt_banks}.",
         "Retirement saving runs through employers and markets: employers paid {employer_pension_contributions} into pension and 401(k) plans in 2025, and plans paid out {pension_benefits_paid}. Households hold {household_pension_entitlements} of pension entitlements and {household_equities_total} of shares.",
-        "The dollar's role shows in the accounts: foreigners hold {rest_of_world_us_assets} of US financial assets, including {debt_held_by_foreigners} of Treasuries and {foreign_holdings_us_equities} of US shares. The US owes the world {net_international_investment_position} net, yet pays out about as much income as it receives."
+        "Foreigners hold {rest_of_world_us_assets} of US financial assets, including {debt_held_by_foreigners} of Treasuries and {foreign_holdings_us_equities} of US shares. The US owes the world {net_international_investment_position} net, yet pays out about as much income as it receives."
       ],
       "stats": [
         {
@@ -286,10 +286,10 @@
       "h": 210,
       "summary": "Buys {exports_goods_services} of US goods and services and sells {imports_goods_services}; a deficit in goods, a surplus in services",
       "body": [
-        "The US imports far more goods than it exports: the goods deficit was {goods_trade_deficit} in 2025. In services it runs a surplus of {services_trade_surplus}, from licences, finance, software and foreign students and tourists. The current account was {current_account_balance} ({current_account_pct_gdp} of GDP).",
-        "Mexico ({imports_goods_share_mexico} of goods imports) overtook China as the biggest supplier; Canada ({imports_goods_share_canada}) and the EU ({imports_goods_share_eu}) follow. After the 2025 tariffs imports from China fell to {imports_goods_china}, from {imports_goods_china_2024} in 2024, while Vietnam and Taiwan sold more.",
-        "The deficits are financed by selling assets to foreigners. Japan ({treasury_holdings_japan}), the UK ({treasury_holdings_uk}) and China ({treasury_holdings_china}) hold the most Treasuries. Foreign firms' direct investment in the US reached {fdi_position_inward}, led by Japan.",
-        "Because the dollar is the world's reserve currency, foreigners accept low returns on US Treasuries and deposits while US firms earn more abroad: income received ({primary_income_received_abroad}) matched income paid ({primary_income_paid_abroad})."
+        "The US imports far more goods than it exports: the goods deficit was {goods_trade_deficit} in 2025. In services it runs a surplus of {services_trade_surplus}; it sells finance ({exp_financial_services}), licences ({svc_exp_ip_charges}) and services to visitors and students ({exports_tourism}). The current account was {current_account_balance} ({current_account_pct_gdp} of GDP).",
+        "Of US goods imports, {imports_goods_share_mexico} came from Mexico, {imports_goods_share_canada} from Canada, {imports_goods_share_china} from China and {imports_goods_share_eu} from the EU as a whole. Imports from China fell to {imports_goods_china}, from {imports_goods_china_2024} in 2024.",
+        "Japan ({treasury_holdings_japan}), the UK ({treasury_holdings_uk}) and China ({treasury_holdings_china}) hold the most Treasuries. Foreign firms' direct investment in the US reached {fdi_position_inward}, of which {fdi_position_japan} by Japanese firms.",
+        "Although the US owes the world more than it owns abroad, income received ({primary_income_received_abroad}) about matched income paid ({primary_income_paid_abroad}): US firms earn {fdi_income_receipts} abroad, foreign firms {fdi_income_payments} in the US."
       ],
       "stats": [
         {
@@ -361,7 +361,7 @@
       "share": "budget_welfare/budget_total",
       "body": [
         "Retirement, mostly Social Security, took {budget_old_age}, paid to {social_security_beneficiaries} beneficiaries at an average {social_security_avg_benefit}. Disability {budget_sickness_disability}, welfare and social services {budget_welfare_social_services}, unemployment {budget_unemployment}.",
-        "Social Security is pay-as-you-go: today's payroll taxes pay today's pensions, and its trust fund holds Treasury bonds. Refundable tax credits ({refundable_tax_credits}) and SNAP food aid ({snap_benefits}) support low-income working families.",
+        "Refundable tax credits ({refundable_tax_credits}) and SNAP food aid ({snap_benefits}) support low-income working families.",
         "Pensions for government workers and private 401(k) plans are paid by pension funds, not counted here."
       ],
       "w": 300,
@@ -396,7 +396,7 @@
       "body": [
         "The biggest item. Medicare paid {medicare_benefits} of care for {medicare_enrollees} older and disabled people; Medicaid, run by states with federal money, paid {medicaid_benefits} for {medicaid_chip_enrollees} enrollees. In all {split_health_in_kind_care} went to hospitals, doctors, nursing homes, drug makers and the private insurers that run Medicare Advantage plans ({medicare_advantage_enrollees} members).",
         "Federal grants to states, mostly for Medicaid, totalled {federal_grants_to_state_local}; they are netted out here so the money is counted once.",
-        "Most working-age Americans are covered through their employer instead; that is private spending, encouraged by a {tax_exclusion_employer_health} tax break."
+        "{employer_coverage_share} of Americans are covered through an employer instead; that is private spending, untaxed at a cost of {tax_exclusion_employer_health} in tax not collected."
       ],
       "w": 300,
       "h": 196,
@@ -428,7 +428,7 @@
       "y": -1068,
       "share": "budget_education/budget_total",
       "body": [
-        "Schools are run by local school districts and paid largely from local property taxes and state aid: elementary and secondary schools cost {budget_schools}, public colleges and student aid {budget_higher_education}. State and local governments employ {emp_state_local_education} people in education."
+        "Elementary and secondary schools cost {budget_schools}, public colleges and student aid {budget_higher_education}. State and local governments employ {emp_state_local_education} people in education."
       ],
       "w": 300,
       "h": 196,
@@ -460,7 +460,7 @@
       "y": -848,
       "share": "budget_public_order/budget_total",
       "body": [
-        "Police cost {budget_police}, prisons {budget_prisons}, courts {budget_courts} and fire protection {budget_fire}, nearly all of it state and local. Interest on the debt is shown on its own."
+        "Police cost {budget_police}, prisons {budget_prisons}, courts {budget_courts} and fire protection {budget_fire}. Interest on the debt is shown on its own."
       ],
       "w": 300,
       "h": 196,
@@ -492,7 +492,7 @@
       "y": -848,
       "share": "budget_infrastructure/budget_total",
       "body": [
-        "Transportation, mostly highways built and run by states, took {budget_transport} in current spending; state and local governments spent {state_local_highway_spending} on highways including construction. Farm programmes cost {budget_agriculture} and NASA {budget_space}."
+        "Transportation took {budget_transport} in current spending; state and local governments spent {state_local_highway_spending} on highways including construction. Farm programmes cost {budget_agriculture} and NASA {budget_space}."
       ],
       "w": 300,
       "h": 196,
@@ -556,8 +556,8 @@
       "y": -848,
       "share": "budget_defense/budget_total",
       "body": [
-        "National-accounts defence spending was {defense_consumption_investment}, {defense_pct_gdp} of GDP: pay for {military_personnel} service members and defence civilians ({split_defense_wages}), weapons, fuel and services bought from contractors, and military R&D ({defense_rd_investment}). In the federal budget, national defence outlays were {mts_fy_defense} in FY2025.",
-        "{split_defense_other} is depreciation of weapons and bases, a cost but not a payment."
+        "National-accounts defence spending was {defense_consumption_investment}, {defense_pct_gdp} of GDP: pay of {military_personnel} service members and of defence civilians ({split_defense_wages}), weapons, fuel and services bought from contractors, and military R&D ({defense_rd_investment}). In the federal budget, national defence outlays were {mts_fy_defense} in FY2025.",
+        "{split_defense_other} is mostly depreciation of weapons and bases, a cost but not a payment."
       ],
       "w": 300,
       "h": 196,
@@ -589,7 +589,7 @@
       "y": -1068,
       "share": "budget_interest/budget_total",
       "body": [
-        "Interest rose with the debt and with higher rates: the federal government paid {federal_interest_payments} in 2025, against {defense_consumption_investment} for defence. The average rate on marketable Treasury debt was {treasury_avg_interest_rate} at the end of 2025. {government_interest_to_nonresidents} went to foreign holders.",
+        "The federal government paid {federal_interest_payments} in 2025, against {defense_consumption_investment} for defence. The average rate on marketable Treasury debt was {treasury_avg_interest_rate} at the end of 2025. {government_interest_to_nonresidents} went to foreign holders.",
         "In the budget, net interest outlays were {mts_fy_net_interest} in FY2025, up from {mts_fy2024_net_interest} a year earlier."
       ],
       "w": 300,
@@ -643,7 +643,7 @@
       "x": 623,
       "y": -628,
       "body": [
-        "Deficits this large usually come with recessions or wars. In 2025 the economy was growing, yet the federal deficit was {federal_deficit_fy2025}: spending on pensions, health and interest outpaces taxes. On the national-accounts basis all governments borrowed {general_government_deficit}."
+        "The federal deficit was {federal_deficit_fy2025} in FY2025 while unemployment averaged {unemployment_rate}. On the national-accounts basis all governments borrowed {general_government_deficit}."
       ],
       "w": 300,
       "h": 196
@@ -656,7 +656,7 @@
       "icon": "building-2",
       "title": "States and local governments",
       "value": "{state_local_total_expenditures}",
-      "summary": "spent by states, counties, cities and school districts; most must balance their budgets",
+      "summary": "spent by states, counties, cities and school districts",
       "stats": [
         {
           "label": "Spending",
@@ -675,8 +675,8 @@
       "x": 947,
       "y": -628,
       "body": [
-        "States and localities spent {state_local_total_expenditures} and took in {state_local_total_receipts}, including {federal_grants_to_state_local} of federal grants. They pay {state_local_compensation} to teachers, police and other staff and do most public investment.",
-        "Their money comes from income taxes ({state_local_personal_income_tax}), sales taxes ({sales_taxes}) and property taxes ({property_taxes}). Unlike Washington, most states have balanced-budget rules, so they borrow mainly for buildings and roads; their debt is {state_local_debt}."
+        "States and localities spent {state_local_total_expenditures} and took in {state_local_total_receipts}, including {federal_grants_to_state_local} of federal grants. They pay {state_local_compensation} to teachers, police and other staff.",
+        "Their money comes from income taxes ({state_local_personal_income_tax}), sales taxes ({sales_taxes}) and property taxes ({property_taxes}). Their debt is {state_local_debt}."
       ],
       "w": 300,
       "h": 196
@@ -711,7 +711,7 @@
       "y": -408,
       "share": "debt_held_by_foreigners/federal_debt_held_by_public",
       "body": [
-        "Foreign central banks and governments hold {debt_held_by_foreign_official}; the rest is private investors. Treasuries are the main reserve asset of the world's central banks, which keeps US borrowing costs lower than they would otherwise be. Interest paid to foreign holders by all US governments was {government_interest_to_nonresidents}."
+        "Foreign central banks and governments hold {debt_held_by_foreign_official}; the rest is private investors. Interest paid to foreign holders by all US governments was {government_interest_to_nonresidents}."
       ],
       "w": 300,
       "h": 196
@@ -728,7 +728,7 @@
       "x": 623,
       "y": -408,
       "body": [
-        "China's holdings have been falling for years, to {treasury_holdings_china} at the end of 2025. Holdings recorded in the UK, Belgium ({treasury_holdings_belgium}) and the Cayman Islands ({treasury_holdings_cayman}) largely reflect custodians and funds acting for investors elsewhere."
+        "China's holdings fell from {treasury_holdings_china_2021} at the end of 2021 and {treasury_holdings_china_2024} at the end of 2024 to {treasury_holdings_china} at the end of 2025. Treasury records holdings by the country of the custodian, so Belgium ({treasury_holdings_belgium}) and the Cayman Islands ({treasury_holdings_cayman}) also appear among the largest."
       ],
       "w": 300,
       "h": 196
@@ -745,7 +745,7 @@
       "x": 947,
       "y": -408,
       "body": [
-        "The Fed bought Treasuries and mortgage securities to support the economy in 2020-21 and has been shrinking its holdings since 2022. It also holds {fed_holdings_mbs} of mortgage-backed securities."
+        "It also holds {fed_holdings_mbs} of mortgage-backed securities."
       ],
       "w": 300,
       "h": 196
@@ -762,7 +762,7 @@
       "x": 1271,
       "y": -408,
       "body": [
-        "As cheap debt issued in 2020-21 matures, it is refinanced at higher rates, so interest costs keep rising even without new borrowing. Net interest outlays rose from {mts_fy2024_net_interest} in FY2024 to {mts_fy_net_interest} in FY2025."
+        "Net interest outlays rose from {mts_fy2024_net_interest} in FY2024 to {mts_fy_net_interest} in FY2025."
       ],
       "w": 300,
       "h": 196
@@ -800,7 +800,7 @@
       "share": "va_hightech/va_total",
       "body": [
         "BEA's ICT-producing industries: computer and electronic products, software publishing, telecoms, data processing and hosting, internet publishing and search, and computer systems design. They cut across manufacturing, information and business services and are not added to the total.",
-        "About {employees_hightech} employees earn on average {wage_hightech} per full-time job, more than twice the all-industry average of {wage_total}. Here sit Apple, Microsoft, Alphabet, Amazon Web Services, Meta and Nvidia, whose AI build-out drove much of 2025's business investment."
+        "About {employees_hightech} employees earn on average {wage_hightech} per full-time job, more than twice the all-industry average of {wage_total}. It includes firms such as Apple, Microsoft, Alphabet, Meta and Nvidia."
       ],
       "w": 300,
       "h": 196,
@@ -828,12 +828,12 @@
       "icon": "stethoscope",
       "title": "Health care",
       "value": "{va_health}",
-      "summary": "Hospitals, doctors, nursing homes and social assistance; the largest employer",
+      "summary": "Hospitals, doctors, nursing homes and social assistance",
       "x": 2406,
       "y": 471,
       "share": "va_health/va_total",
       "body": [
-        "Doctors' offices and outpatient care added {va_ambulatory_care}, hospitals {va_hospitals}. Most hospitals are private non-profits; they are paid by employer insurers, Medicare, Medicaid and patients.",
+        "Doctors' offices and outpatient care added {va_ambulatory_care}, hospitals {va_hospitals}. They are paid by employer insurers, Medicare, Medicaid and patients.",
         "Hospitals alone employ {emp_hospitals} people. Health spending of every kind made up {cons_health} of consumer spending."
       ],
       "w": 300,
@@ -1013,12 +1013,12 @@
       "icon": "store",
       "title": "Wholesale and retail trade",
       "value": "{va_wholesale_retail}",
-      "summary": "Wholesalers, supermarkets, car dealers, Amazon and Walmart",
+      "summary": "Wholesalers, supermarkets, car dealers and retailers such as Amazon and Walmart",
       "x": 2406,
       "y": 251,
       "share": "va_wholesale_retail/va_total",
       "body": [
-        "Wholesale added {va_wholesale} and retail {va_retail}; retail employs {emp_retail} people. Their value added is the margin on what they sell, much of it imported goods."
+        "Wholesale added {va_wholesale} and retail {va_retail}; retail employs {emp_retail} people. Their value added is the margin on what they sell."
       ],
       "w": 300,
       "h": 196,
@@ -1088,7 +1088,7 @@
       "share": "va_manufacturing/va_total",
       "body": [
         "Chemicals including pharmaceuticals added {va_mfg_chemicals}, food and drink {va_mfg_food}, computers and electronics {va_mfg_computers_electronics}, aircraft and other transport equipment {va_mfg_aerospace_other_transport}, cars and parts {va_mfg_vehicles}, machinery {va_mfg_machinery} and refining {va_mfg_petroleum}.",
-        "Factories employ {emp_manufacturing} people, under a tenth of jobs. The 2025 tariffs were meant to bring production home; they also raised the cost of imported parts and materials."
+        "Factories employ {emp_manufacturing} people, under a tenth of the {employed_persons} in work."
       ],
       "w": 300,
       "h": 196,
@@ -1295,7 +1295,7 @@
       "y": 691,
       "share": "va_construction/va_total",
       "body": [
-        "Residential investment was {residential_investment}; building data centres took {data_center_investment} in 2025, up from {data_center_investment_2024}. Many construction workers are self-employed and not in the employee count."
+        "Residential investment was {residential_investment}; building data centres took {data_center_investment} in 2025, up from {data_center_investment_2024}. The self-employed are not in the employee count."
       ],
       "w": 300,
       "h": 196,
@@ -1502,7 +1502,7 @@
       "y": 911,
       "share": "va_mining_energy/va_total",
       "body": [
-        "Oil and gas extraction added {va_oil_gas}: the US is the world's largest oil and gas producer and a net energy exporter. Utilities added {va_utilities}; investment in power plants and grids was {electric_power_investment}, pushed up by demand from data centres."
+        "Oil and gas extraction added {va_oil_gas}. Utilities added {va_utilities}; investment in power plants and grids was {electric_power_investment}."
       ],
       "w": 300,
       "h": 196,
@@ -1571,7 +1571,7 @@
       "y": 691,
       "share": "va_accommodation_food/va_total",
       "body": [
-        "Restaurants and bars added {va_food_services} and employ {emp_restaurants} people, many part-time and paid partly in tips, so pay per full-time job is the lowest of any industry."
+        "Restaurants and bars added {va_food_services} and employ {emp_restaurants} people. Pay per full-time job is the lowest of any industry on this map."
       ],
       "w": 300,
       "h": 196,
@@ -1640,7 +1640,7 @@
       "y": 911,
       "share": "va_other/va_total",
       "body": [
-        "Many of these businesses are small and run by their owners, who are not counted as employees."
+        "Owners who work in their own businesses are self-employed and not counted as employees."
       ],
       "w": 300,
       "h": 196,
@@ -1685,7 +1685,7 @@
       "y": 911,
       "share": "va_agriculture/va_total",
       "body": [
-        "Farms are a small part of GDP but a large exporter: agricultural exports were {exports_agricultural_goods}. Most farm work is done by owners and family members, who are not counted as employees."
+        "Agricultural exports were {exports_agricultural_goods}. Farm owners and family members who work on farms are not counted as employees."
       ],
       "w": 300,
       "h": 196,
@@ -1785,7 +1785,7 @@
       "icon": "fuel",
       "title": "Oil, gas and fuels",
       "value": "{exports_petroleum}",
-      "summary": "Crude oil, refined products and LNG from the shale boom",
+      "summary": "Crude oil, refined products and LNG",
       "x": 321,
       "y": 1350,
       "share": "exports_petroleum/exports_goods",
@@ -1801,7 +1801,7 @@
       "icon": "plane",
       "title": "Aircraft and engines",
       "value": "{exports_civilian_aircraft}",
-      "summary": "Boeing jets, GE and Pratt & Whitney engines and parts",
+      "summary": "Civilian jets, engines and parts",
       "x": 645,
       "y": 1350,
       "share": "exports_civilian_aircraft/exports_goods",
@@ -1865,7 +1865,7 @@
       "icon": "car",
       "title": "Cars and parts",
       "value": "{exports_autos}",
-      "summary": "Mostly to Canada and Mexico within North American supply chains",
+      "summary": "Vehicles, engines and parts",
       "x": 645,
       "y": 1570,
       "share": "exports_autos/exports_goods",
@@ -1886,7 +1886,7 @@
       "y": 1790,
       "share": "svc_exp_ip_charges/exports_services",
       "body": [
-        "Foreigners pay to use US software, films, brands and patents. Much of it is paid to US multinationals' affiliates, so where the profit is booked can shape the number."
+        "Foreigners pay to use US software, films, brands and patents."
       ],
       "w": 300,
       "h": 196
@@ -1995,12 +1995,12 @@
       "icon": "server",
       "title": "Computers and servers",
       "value": "{hightech_goods_imports}",
-      "summary": "up from {imports_computers_2024} in 2024, mostly servers for AI data centres",
+      "summary": "up from {imports_computers_2024} in 2024",
       "x": 2029,
       "y": 1350,
       "share": "hightech_goods_imports/imports_goods",
       "body": [
-        "Imports of computers jumped in 2025 as data centres were filled with AI servers, much of them assembled in Mexico and Taiwan. Semiconductors ({imports_semiconductors}) and telecom equipment including phones ({imports_telecom_equipment}) came on top."
+        "Computer imports rose from {imports_computers_2024} in 2024 to {hightech_goods_imports} in 2025. Semiconductors ({imports_semiconductors}) and telecom equipment including phones ({imports_telecom_equipment}) came on top."
       ],
       "w": 300,
       "h": 196
@@ -2031,12 +2031,12 @@
       "icon": "car",
       "title": "Cars and parts",
       "value": "{imports_autos}",
-      "summary": "From Mexico, Japan, Canada, Korea and Germany",
+      "summary": "Finished vehicles, engines and parts",
       "x": 1381,
       "y": 1570,
       "share": "imports_autos/imports_goods",
       "body": [
-        "Finished vehicles {imports_cars}. Cars and parts cross the Mexican and Canadian borders several times during production."
+        "Finished vehicles {imports_cars}; the rest is engines and parts."
       ],
       "w": 300,
       "h": 196
@@ -2049,7 +2049,7 @@
       "icon": "pill",
       "title": "Medicines",
       "value": "{imports_pharma}",
-      "summary": "Mostly from Ireland, Switzerland and other European plants of drug companies",
+      "summary": "Medicines, vaccines and vitamins",
       "x": 1705,
       "y": 1570,
       "share": "imports_pharma/imports_goods",
@@ -2070,7 +2070,7 @@
       "y": 1570,
       "share": "imports_raw_materials/imports_goods",
       "body": [
-        "Includes oil and refined products ({imports_crude_oil}); the US imports heavy crude, mostly from Canada, while exporting light shale oil."
+        "Includes oil and refined products ({imports_crude_oil}), against {exports_petroleum} of petroleum exports."
       ],
       "w": 300,
       "h": 196
@@ -2083,7 +2083,7 @@
       "icon": "shopping-basket",
       "title": "Food and drink",
       "value": "{imports_food_agri}",
-      "summary": "Fruit and vegetables from Mexico, wine, coffee, seafood",
+      "summary": "Fruit and vegetables, wine, coffee, seafood",
       "x": 1057,
       "y": 1790,
       "share": "imports_food_agri/imports_goods",
@@ -2115,7 +2115,7 @@
       "icon": "shield-check",
       "title": "Insurance and finance",
       "value": "{svc_imp_insurance}",
-      "summary": "Reinsurance from Bermuda and Europe; financial services {svc_imp_financial}",
+      "summary": "Insurance and reinsurance; financial services {svc_imp_financial}",
       "x": 1705,
       "y": 1790,
       "share": "svc_imp_insurance/imports_services",
@@ -2169,8 +2169,8 @@
       "x": 2441,
       "y": 1350,
       "body": [
-        "In 2025 the US raised tariffs on nearly all imports: a 10% baseline on most countries from April, higher 'reciprocal' rates for many, and sector tariffs on steel, aluminium, cars and parts. Customs receipts rose from {customs_duties_monthly_jan_2025} in January to {customs_duties_monthly_oct_2025} in October.",
-        "Importers pay the duty to the government when goods arrive; who finally bears it, foreign sellers, US firms or consumers through higher prices, depends on how prices adjust. Treasury collected {customs_duties_cal2025_mts} in calendar 2025 and {mts_fy_customs_duties} in FY2025, against {mts_fy2024_customs_duties} in FY2024."
+        "Customs receipts rose from {customs_duties_monthly_jan_2025} in January to {customs_duties_monthly_oct_2025} in October.",
+        "Importers pay the duty to the government when goods arrive. Treasury collected {customs_duties_cal2025_mts} in calendar 2025 and {mts_fy_customs_duties} in FY2025, against {mts_fy2024_customs_duties} in FY2024."
       ],
       "w": 300,
       "h": 196
@@ -2200,12 +2200,12 @@
       "icon": "map",
       "title": "Mexico",
       "value": "{goods_deficit_mexico}",
-      "summary": "deficit; the largest supplier of US goods",
+      "summary": "deficit",
       "x": 3089,
       "y": 1350,
       "share": "imports_goods_mexico/imports_goods_customs_total",
       "body": [
-        "Cars and parts, computers and servers, fruit and vegetables. Much of the trade is inside North American supply chains, and goods meeting the USMCA rules were largely spared the 2025 tariffs."
+        "The US bought {imports_goods_mexico} of goods from Mexico and sold it {exports_goods_mexico}."
       ],
       "w": 300,
       "h": 196,
@@ -2236,12 +2236,12 @@
       "icon": "trees",
       "title": "Canada",
       "value": "{goods_deficit_canada}",
-      "summary": "deficit, mostly oil and gas; the largest buyer of US goods",
+      "summary": "deficit",
       "x": 2441,
       "y": 1570,
       "share": "imports_goods_canada/imports_goods_customs_total",
       "body": [
-        "The US buys Canadian crude oil, gas, electricity, cars and lumber; Canada buys US machinery, cars and food. Without energy the trade is roughly balanced."
+        "The US bought {imports_goods_canada} of goods from Canada and sold it {exports_goods_canada}."
       ],
       "w": 300,
       "h": 196,
@@ -2272,12 +2272,12 @@
       "icon": "factory",
       "title": "China",
       "value": "{goods_deficit_china}",
-      "summary": "deficit, down from {goods_deficit_china_2024} in 2024 as tariffs cut imports",
+      "summary": "deficit, down from {goods_deficit_china_2024} in 2024",
       "x": 2765,
       "y": 1570,
       "share": "imports_goods_china/imports_goods_customs_total",
       "body": [
-        "Imports from China fell from {imports_goods_china_2024} in 2024 to {imports_goods_china} in 2025 under tariffs that reached triple digits in April 2025 before a truce. Part of the trade moved to Vietnam and other countries, some of it with Chinese parts."
+        "Imports from China fell from {imports_goods_china_2024} in 2024 to {imports_goods_china} in 2025."
       ],
       "w": 300,
       "h": 196,
@@ -2308,7 +2308,7 @@
       "icon": "globe",
       "title": "European Union",
       "value": "{goods_deficit_eu}",
-      "summary": "deficit; medicines, cars and machinery from Ireland, Germany and Italy",
+      "summary": "deficit with the European Union; with Germany alone {goods_deficit_germany}",
       "x": 3089,
       "y": 1570,
       "share": "imports_goods_eu/imports_goods_customs_total",
@@ -2342,7 +2342,7 @@
       "icon": "shirt",
       "title": "Vietnam",
       "value": "{goods_deficit_vietnam}",
-      "summary": "deficit; electronics, furniture and clothes, much of it relocated from China",
+      "summary": "deficit; the US sells Vietnam {exports_goods_vietnam} of goods",
       "x": 2441,
       "y": 1790,
       "share": "imports_goods_vietnam/imports_goods_customs_total",
@@ -2376,7 +2376,7 @@
       "icon": "microchip",
       "title": "Taiwan",
       "value": "{goods_deficit_taiwan}",
-      "summary": "deficit; chips and AI servers",
+      "summary": "deficit",
       "x": 2765,
       "y": 1790,
       "share": "imports_goods_taiwan/imports_goods_customs_total",
@@ -2410,7 +2410,7 @@
       "icon": "car",
       "title": "Japan",
       "value": "{goods_deficit_japan}",
-      "summary": "deficit; cars, machinery and parts",
+      "summary": "deficit",
       "x": 3089,
       "y": 1790,
       "share": "imports_goods_japan/imports_goods_customs_total",
@@ -2444,12 +2444,12 @@
       "icon": "stethoscope",
       "title": "Health care (all payers)",
       "value": "{cons_health}",
-      "summary": "Hospitals, doctors, drugs; paid mostly by insurers, Medicare and Medicaid",
+      "summary": "Hospitals, doctors, drugs, whoever pays",
       "x": -1160,
       "y": -189,
       "share": "cons_health/private_consumption",
       "body": [
-        "The largest category, because the national accounts count health care bought on households' behalf: by Medicare and Medicaid ({split_health_in_kind_care}) and by employer and private insurance. Hospitals and nursing homes {cons_hospitals}, doctors, dentists and outpatient care {cons_outpatient}, medicines {cons_pharma}. What households pay out of their own pockets is much smaller."
+        "The largest category: the national accounts count health care bought on households' behalf, by Medicare and Medicaid ({split_health_in_kind_care}) and by employer and private insurance. Hospitals and nursing homes {cons_hospitals}, doctors, dentists and outpatient care {cons_outpatient}, medicines {cons_pharma}."
       ],
       "w": 300,
       "h": 196
@@ -2610,7 +2610,7 @@
       "icon": "shirt",
       "title": "Clothing and shoes",
       "value": "{cons_clothing_footwear}",
-      "summary": "Mostly imported",
+      "summary": "Clothes, shoes and their repair",
       "x": -836,
       "y": 471,
       "share": "cons_clothing_footwear/private_consumption",
@@ -2762,7 +2762,7 @@
       "x": -1435,
       "y": 1555,
       "body": [
-        "About {mortgage_households_share_2025} of owners have a mortgage (approximate); the rest own outright, many of them older households."
+        "About {mortgage_households_share_2025} of owners have a mortgage (approximate); the rest own outright."
       ],
       "w": 300,
       "h": 196
@@ -2779,7 +2779,7 @@
       "x": -1111,
       "y": 1555,
       "body": [
-        "The average mortgage has a loan-to-value of only {mortgage_avg_mtm_ltv} at today's prices: house prices have risen so much that most owners hold large equity."
+        "The average mortgage has a loan-to-value of {mortgage_avg_mtm_ltv} at current home values."
       ],
       "w": 300,
       "h": 196
@@ -2814,7 +2814,7 @@
       "y": 1775,
       "share": "mortgages_gse_total/mortgages_all_one_to_four",
       "body": [
-        "Fannie Mae ({mortgages_fannie_mae}) and Freddie Mac ({mortgages_freddie_mac}) buy mortgages from lenders, guarantee them and sell them as bonds to investors worldwide. They have been in federal conservatorship since 2008. Because investors trust the guarantee, US borrowers can get 30-year fixed rates that banks alone would not offer. They back {mortgage_share_enterprise} of outstanding loans."
+        "Fannie Mae ({mortgages_fannie_mae}) and Freddie Mac ({mortgages_freddie_mac}) buy mortgages from lenders, guarantee them and sell them as bonds to investors. They back {mortgage_share_enterprise} of outstanding loans."
       ],
       "w": 300,
       "h": 196
@@ -2832,7 +2832,7 @@
       "y": 1775,
       "share": "mortgages_ginnie_pools/mortgages_all_one_to_four",
       "body": [
-        "Loans insured by the Federal Housing Administration, the Department of Veterans Affairs and USDA, used mostly by first-time and lower-income buyers; {mortgage_share_government} of outstanding loans."
+        "Loans insured by the Federal Housing Administration, the Department of Veterans Affairs and USDA; {mortgage_share_government} of outstanding loans."
       ],
       "w": 300,
       "h": 196
@@ -2845,12 +2845,12 @@
       "icon": "vault",
       "title": "Held by banks and credit unions",
       "value": "{household_mortgage_debt_banks}",
-      "summary": "of mortgages kept on bank balance sheets, many of them jumbo or adjustable loans",
+      "summary": "of mortgages kept on bank and credit-union balance sheets",
       "x": -787,
       "y": 1775,
       "share": "household_mortgage_debt_banks/mortgages_all_one_to_four",
       "body": [
-        "Credit unions hold {mortgages_credit_unions} of it. Private-label securities, without a government guarantee, are only {mortgages_private_label} since the 2008 crisis."
+        "Credit unions hold {mortgages_credit_unions} of it. Private-label securities, without a government guarantee, hold {mortgages_private_label}."
       ],
       "w": 300,
       "h": 196
@@ -2867,7 +2867,7 @@
       "x": -1435,
       "y": 1995,
       "body": [
-        "{new_mortgage_purchase_share} were for buying a home and the rest refinanced; {new_mortgage_first_time_buyer_share} went to first-time buyers. Borrowers put down about {new_mortgage_avg_ltv} loan-to-value and spend {new_mortgage_avg_dti} of income on debt payments."
+        "{new_mortgage_purchase_share} were for buying a home and the rest refinanced; {new_mortgage_first_time_buyer_share} went to first-time buyers. The average loan was {new_mortgage_avg_ltv} of the home's value, and borrowers' debt payments took {new_mortgage_avg_dti} of their income."
       ],
       "w": 300,
       "h": 196
@@ -2884,7 +2884,7 @@
       "x": -1111,
       "y": 1995,
       "body": [
-        "A US speciality: the rate is fixed for the whole loan and borrowers can repay early without penalty, so when rates fall they refinance, and when rates rise they keep their old loan. {new_mortgage_30yr_share} of 2025's new loans were 30-year fixed."
+        "The rate is fixed for the whole loan. {new_mortgage_30yr_share} of 2025's new loans were 30-year fixed."
       ],
       "w": 300,
       "h": 196
@@ -2901,7 +2901,7 @@
       "x": -787,
       "y": 1995,
       "body": [
-        "Owners who moved would swap a cheap old mortgage for an expensive new one, so many stay put. {mortgage_share_rate_below_3} pay less than 3%, while {mortgage_share_rate_6_plus} now pay 6% or more. The average rate on all outstanding mortgages is {mortgage_avg_rate_outstanding}. Fewer homes come up for sale, which keeps prices high even with high rates."
+        "An owner who moved would swap a cheap old mortgage for a new one at {mortgage_rate_new_2025}. {mortgage_share_rate_below_3} pay less than 3%, while {mortgage_share_rate_6_plus} now pay 6% or more. The average rate on all outstanding mortgages is {mortgage_avg_rate_outstanding}."
       ],
       "w": 300,
       "h": 196
@@ -2933,7 +2933,7 @@
       "x": -1111,
       "y": 2215,
       "body": [
-        "The gap between old and new payments is the lock-in effect in dollars."
+        "The gap between old and new payments shows what moving would cost in monthly payments."
       ],
       "w": 300,
       "h": 196
@@ -2946,11 +2946,11 @@
       "icon": "percent",
       "title": "Mortgage interest deduction",
       "value": "{mortgage_interest_deduction_cost_2025}",
-      "summary": "tax not collected in FY2025; small since 2018, because few households itemise",
+      "summary": "tax not collected in FY2025",
       "x": -787,
       "y": 2215,
       "body": [
-        "Homeowners who itemise can deduct mortgage interest and, up to a cap, property taxes ({tax_deduction_property_tax_homes}). The much larger housing subsidy is the federal backing of Fannie Mae, Freddie Mac and FHA."
+        "Homeowners who itemise can deduct mortgage interest and, up to a cap, property taxes ({tax_deduction_property_tax_homes})."
       ],
       "w": 300,
       "h": 196
@@ -2966,9 +2966,9 @@
       "x": 2400,
       "y": -330,
       "value": "{capex_big_tech_2025}",
-      "summary": "capital spending by Alphabet, Amazon and Meta in 2025, mostly on data centres and chips",
+      "summary": "capital spending by Alphabet, Amazon and Meta in 2025",
       "body": [
-        "Alphabet ({capex_alphabet_2025}), Amazon ({capex_amazon_2025}) and Meta ({capex_meta_2025}) spent more on buildings and equipment in 2025 than ever, mostly for AI (Microsoft, whose year ends in June, is not included). Company figures, worldwide.",
+        "Alphabet ({capex_alphabet_2025}), Amazon ({capex_amazon_2025}) and Meta ({capex_meta_2025}) spent this much on buildings and equipment in 2025 (Microsoft, whose year ends in June, is not included). Company figures, worldwide.",
         "In the national accounts the boom shows as {computer_equipment_investment} of investment in computers (up from {info_processing_equipment_investment_2024} for all information-processing equipment in 2024 to {info_processing_equipment_investment} in 2025) and {data_center_investment} of data-centre construction. Software investment was {software_investment} and R&D {rd_investment}.",
         "Venture investors put {ai_core_capital_2025} into AI start-ups, {ai_core_share_of_capital} of all US venture money (industry data)."
       ],
@@ -3006,8 +3006,8 @@
       "value": "{hightech_goods_imports}",
       "summary": "of computers and servers imported in 2025; data centres used {data_centers_electricity_share} of US electricity in 2023",
       "body": [
-        "The chips are designed in the US but most are made in Taiwan and assembled into servers in Taiwan and Mexico, so much of the AI spending leaves as imports: computers {hightech_goods_imports}, semiconductors {imports_semiconductors}.",
-        "Data centres used {data_centers_electricity_share} of US electricity in 2023 (latest official estimate) and the share is rising; utilities are investing {electric_power_investment} a year in power plants and grids."
+        "Imports in 2025: computers {hightech_goods_imports}, semiconductors {imports_semiconductors}; Taiwan supplied {imports_goods_share_taiwan} of all goods imports.",
+        "Data centres used {data_centers_electricity_share} of US electricity in 2023 (latest official estimate); utilities are investing {electric_power_investment} a year in power plants and grids."
       ],
       "stats": [
         {
@@ -3088,7 +3088,7 @@
         "corporate_tax",
         "taxes_on_production_and_imports"
       ],
-      "note": "Taxes on production and imports: sales taxes ({sales_taxes}), property taxes ({property_taxes}), excise duties ({excise_duties}) and customs duties ({customs_duties}). Businesses hand them over, but customers, owners and foreign suppliers bear them in part."
+      "note": "Taxes on production and imports: sales taxes ({sales_taxes}), property taxes ({property_taxes}), excise duties ({excise_duties}) and customs duties ({customs_duties}). Businesses hand them over to the government."
     },
     {
       "id": "spending",
@@ -3168,7 +3168,7 @@
         "bank loans {business_bank_credit};",
         "bonds {corporate_bonds}"
       ],
-      "note": "Stocks at the end of 2025, not yearly flows. US companies raise most of their debt in the bond market rather than from banks."
+      "note": "Stocks at the end of 2025, not yearly flows. Of non-financial business debt ({business_debt}), bonds are the larger part."
     },
     {
       "id": "trade",
@@ -3196,7 +3196,7 @@
         "income paid {primary_income_paid_abroad};",
         "received {primary_income_received_abroad}"
       ],
-      "note": "Interest, dividends and profits paid to foreign owners and received from abroad, 2025. Net {net_income_account_gdp} of GDP: US multinationals earn more abroad ({fdi_income_receipts}) than foreign firms earn in the US ({fdi_income_payments}), offsetting the interest on Treasuries held abroad."
+      "note": "Interest, dividends and profits paid to foreign owners and received from abroad, 2025. Net {net_income_account_gdp} of GDP: US multinationals earn more abroad ({fdi_income_receipts}) than foreign firms earn in the US ({fdi_income_payments})."
     },
     {
       "id": "foreign-debt",
@@ -3730,7 +3730,7 @@
       "label": [
         "core of tech"
       ],
-      "note": "Software, data processing, internet search and telecoms are most of the ICT-producing industries; chips, computers and IT services make up the rest."
+      "note": "BEA's ICT-producing industries combine software, data processing, internet search and telecoms from the information industry with computer and electronics manufacturing and computer systems design."
     },
     {
       "id": "link-economic-construction",
@@ -3741,7 +3741,7 @@
       "label": [
         "highways {state_local_highway_spending}"
       ],
-      "note": "State and local spending on highways including construction, much of it built by contractors."
+      "note": "State and local spending on highways including construction."
     },
     {
       "id": "trade-link-i-manufacturing-x-aircraft",
@@ -3878,9 +3878,9 @@
       "kind": "detail",
       "reveal": true,
       "label": [
-        "servers for data centres"
+        "imported computers"
       ],
-      "note": "Imported servers and computers go largely into data centres of cloud and AI firms."
+      "note": "Computers and parts imported in 2025: {hightech_goods_imports}. US business investment in computers was {computer_equipment_investment}."
     },
     {
       "id": "trade-link-businesses-m-inputs",
@@ -3926,9 +3926,9 @@
       "kind": "detail",
       "reveal": true,
       "label": [
-        "trade rerouted"
+        "other suppliers"
       ],
-      "note": "As tariffs on China rose, imports from Vietnam ({imports_goods_vietnam}) and Taiwan ({imports_goods_taiwan}) grew."
+      "note": "Goods imports in 2025: China {imports_goods_china}, down from {imports_goods_china_2024}; Vietnam {imports_goods_vietnam}; Taiwan {imports_goods_taiwan}."
     },
     {
       "id": "sp-s-health",
@@ -4144,9 +4144,9 @@
       "kind": "detail",
       "tone": "violet",
       "label": [
-        "mostly imported"
+        "imports {imports_apparel}"
       ],
-      "note": "Most clothing and shoes sold in the US are imported ({imports_apparel} including household textiles)."
+      "note": "Imports of clothing, shoes and household textiles were {imports_apparel} at import prices; households spent {cons_clothing_footwear} on clothing and footwear at retail prices."
     },
     {
       "id": "mg-banks-new",
@@ -4168,7 +4168,7 @@
       "label": [
         "buy and guarantee loans"
       ],
-      "note": "Lenders sell most new loans to Fannie Mae and Freddie Mac or pool FHA and VA loans in Ginnie Mae securities, then lend again."
+      "note": "Lenders sell loans to Fannie Mae and Freddie Mac or pool FHA and VA loans in Ginnie Mae securities, then lend again."
     },
     {
       "id": "mg-gov-fannie",
@@ -4177,9 +4177,9 @@
       "kind": "detail",
       "reveal": true,
       "label": [
-        "conservator since 2008"
+        "conservator"
       ],
-      "note": "The Treasury backs Fannie Mae and Freddie Mac and owns senior preferred shares in them; FHFA runs them as conservator."
+      "note": "The Federal Housing Finance Agency (FHFA) runs Fannie Mae and Freddie Mac as conservator."
     },
     {
       "id": "mg-gov-relief",
@@ -4210,7 +4210,7 @@
       "kind": "detail",
       "reveal": true,
       "label": [
-        "fixed rates lock owners in"
+        "fixed old rates"
       ]
     },
     {
@@ -4264,7 +4264,7 @@
         "servers and chips"
       ],
       "kind": "detail",
-      "note": "Most AI hardware is made abroad, so much of the investment leaves the US as imports."
+      "note": "Computers and parts imported in 2025: {hightech_goods_imports}; semiconductors {imports_semiconductors}."
     },
     {
       "id": "ai-imports",
@@ -4551,7 +4551,7 @@
       "Government means federal, state and local together, on the national-accounts basis for calendar 2025. The federal budget year runs October to September; FY2025 figures from the Treasury are labelled.",
       "The budget's split into pay and purchases is our estimate: the national accounts do not publish pay by function.",
       "Value added in the US accounts includes taxes on production, so industries add up to GDP. Industry employment counts employees only.",
-      "Ripple effects are our calculation from BEA's 2023 input-output tables, the latest available, applied to 2025. The US imports little relative to its size, so most spending stays in the country.",
+      "Ripple effects are our calculation from BEA's 2023 input-output tables, the latest available, applied to 2025. By that calculation most household spending stays in the country; each sector card shows the share that leaks abroad as imports.",
       "AI exposure by industry is our estimate from occupation data, and venture capital and company investment are industry data, not official statistics.",
       "The dollar is the local currency, so the two currency views show the same amounts."
     ]
@@ -4603,7 +4603,7 @@
             "i-construction"
           ],
           "body": [
-            "The biggest AI money in 2025 was not start-up funding but the investment of the largest tech firms: Alphabet, Amazon and Meta alone spent {capex_big_tech_2025}. In the national accounts, investment in computers rose to {computer_equipment_investment} and data-centre construction to {data_center_investment}.",
+            "The investment of the largest tech firms exceeded AI start-up funding: Alphabet, Amazon and Meta alone spent {capex_big_tech_2025}. In the national accounts, investment in computers rose to {computer_equipment_investment} and data-centre construction to {data_center_investment}.",
             "Venture investors put {ai_core_capital_2025} into AI start-ups, {ai_core_share_of_capital} of all US venture money (industry data)."
           ],
           "stats": [
@@ -4638,7 +4638,7 @@
           ],
           "body": [
             "The tech industries added {va_hightech}, {va_hightech_share_pct} of GDP; their {employees_hightech} employees earn on average {wage_hightech} per full-time job, against {wage_total} across the economy.",
-            "Use is spreading slowly: {ai_firms_using_2025} of firms used AI in some business function in December 2025 (Census survey); about {ai_firms_using_production_2025} used it to produce goods or services under the older question.",
+            "{ai_firms_using_2025} of firms used AI in some business function in December 2025 (Census survey); about {ai_firms_using_production_2025} used it to produce goods or services under the older question.",
             "Wages come back as income and payroll taxes, profits as corporate tax ({corporate_tax} in all)."
           ],
           "stats": [
@@ -4665,7 +4665,7 @@
             "rest-of-world"
           ],
           "body": [
-            "Much of the hardware is made abroad: computer imports reached {hightech_goods_imports} in 2025, from {imports_computers_2024} in 2024, and semiconductor imports were {imports_semiconductors}. Taiwan ({imports_goods_taiwan} of goods) and Mexico supply most AI servers.",
+            "Computer imports reached {hightech_goods_imports} in 2025, from {imports_computers_2024} in 2024, and semiconductor imports were {imports_semiconductors}. Taiwan sold the US {imports_goods_taiwan} of goods and Mexico {imports_goods_mexico}.",
             "Data centres used {data_centers_electricity_share} of US electricity in 2023, and utilities invest {electric_power_investment} a year in power plants and grids."
           ],
           "stats": [
@@ -4692,7 +4692,7 @@
           ],
           "body": [
             "By our estimate {ai_exposed_share_total} of jobs, about {ai_exposed_persons_total}, are highly exposed to AI: {ai_helped_share_total} of all jobs are likely helped and {ai_replace_share_total}, about {ai_replace_persons_total}, are exposed with a real risk of replacement, mostly office, administrative, business and computer jobs.",
-            "Exposure is highest in finance ({ai_exposure_finance}) and information ({ai_exposure_info_comm}), lowest in restaurants ({ai_exposure_accommodation_food}) and transport ({ai_exposure_transport}). Health care ({ai_exposure_health}) and government and education ({ai_exposure_public_services}) are highly exposed, but mostly doctors, nurses and teachers, whom AI is more likely to help."
+            "Exposure is highest in finance ({ai_exposure_finance}) and information ({ai_exposure_info_comm}), lowest in restaurants ({ai_exposure_accommodation_food}) and transport ({ai_exposure_transport}). Health care ({ai_exposure_health}) and government and education ({ai_exposure_public_services}) are highly exposed, but only {ai_replace_health} and {ai_replace_public_services} of their jobs are at risk of replacement; the rest are professionals such as doctors, nurses and teachers, counted as likely helped."
           ],
           "stats": [
             {
