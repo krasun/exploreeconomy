@@ -16,9 +16,9 @@
       "summary": "Ministries and statutory boards. Collects taxes and returns on the reserves, pays for services, and saves a surplus",
       "body": [
         "In FY2025 (April 2025 to March 2026) the government took in {general_government_total_revenue} and spent {general_government_total_expenditure}, leaving an overall surplus of {overall_fiscal_position}, about {overall_fiscal_position%gdp_nominal} of GDP.",
-        "Taxes are low for a rich country, {tax_burden_pct_gdp} of GDP, with no capital gains tax and no social-security tax. Corporate tax is the largest tax ({corporate_tax}), ahead of GST ({vat}) and personal income tax ({income_tax_on_wages}).",
-        "The next-largest source of money is not a tax: the Net Investment Returns Contribution, {nirc}, up to half of the expected long-term real returns on the reserves managed by GIC, MAS and Temasek. The size of the reserves is not published.",
-        "Gross government debt is {gross_public_debt} ({gross_public_debt_pct_gdp} of GDP), but it does not pay for spending. It is issued to give CPF savings a safe home ({government_debt_cpf_ssgs} in special securities), to supply the bond market and for MAS. By law the money raised is invested, not spent, and the government has no net debt. Only {government_debt_singa} of infrastructure bonds pays for projects."
+        "Taxes came to {tax_burden_pct_gdp} of GDP. Corporate tax brought in {corporate_tax}, GST {vat} and personal income tax {income_tax_on_wages}.",
+        "Returns on the reserves managed by GIC, MAS and Temasek also go to the budget: the Net Investment Returns Contribution was {nirc}, more than GST. The size of the reserves is not published.",
+        "Gross government debt is {gross_public_debt} ({gross_public_debt_pct_gdp} of GDP), of which {government_debt_cpf_ssgs} is special securities held by the CPF Board. Only {government_debt_singa} is SINGA infrastructure bonds, the debt issued to pay for projects."
       ],
       "stats": [
         {
@@ -42,7 +42,7 @@
           "value": "{nirc}"
         },
         {
-          "label": "Gross debt (invested, not spent)",
+          "label": "Gross debt",
           "value": "{gross_public_debt_pct_gdp} of GDP"
         }
       ],
@@ -88,9 +88,9 @@
       "h": 220,
       "summary": "They earn, spend, save into CPF, borrow for homes and pay taxes",
       "body": [
-        "{population_mean} people live in Singapore: {population_resident} residents ({population_citizens} citizens and {population_pr} permanent residents) and {population_nonresident} non-residents, most of them foreign workers and their families. Household surveys, such as home ownership, cover residents only.",
-        "Households spent {private_consumption} on goods and services, only {private_consumption%gdp_nominal} of GDP: much of what Singapore produces is trade and the profits of foreign-owned firms.",
-        "They save a lot: {personal_saving_rate} of disposable income, counting compulsory CPF contributions. CPF balances stand at {cpf_balances}. Household debt is {household_debt}, of which {household_housing_debt} is for homes, against a net worth of {household_net_worth}."
+        "{population_mean} people live in Singapore: {population_resident} residents ({population_citizens} citizens and {population_pr} permanent residents) and {population_nonresident} non-residents, {nonresident_share_work_permit} of them on Work Permits. Household surveys, such as home ownership, cover residents only.",
+        "Households spent {private_consumption} on goods and services, {private_consumption%gdp_nominal} of GDP.",
+        "Their personal saving rate was {personal_saving_rate} of disposable income, counting compulsory CPF contributions. CPF balances stand at {cpf_balances}. Household debt is {household_debt}, of which {household_housing_debt} is for homes, against a net worth of {household_net_worth}."
       ],
       "stats": [
         {
@@ -160,10 +160,10 @@
       "y": 420,
       "w": 470,
       "h": 220,
-      "summary": "From hawker stalls to chip fabs, refineries and commodity traders. Foreign-owned firms make about half of business value added",
+      "summary": "Firms such as hawker stalls, chip fabs, refineries and commodity traders. Foreign-owned firms make {foreign_affiliates_va_share} of business value added (2024)",
       "body": [
-        "Businesses paid {compensation_of_employees_business_sector} in wages, including employers' CPF contributions. Their gross operating surplus, what is left after wages and taxes on production, was {gross_operating_surplus_and_mixed_income}; wages are only {compensation_share_of_gva_pct} of value added, because chip plants, refineries and trading and holding companies earn a lot with few workers.",
-        "Foreign-owned firms produce {foreign_affiliates_va_share} of business value added (2024), and much of their profit goes to owners abroad: {primary_income_payments} of income was paid out of Singapore in 2025.",
+        "Businesses paid {compensation_of_employees_business_sector} in wages, including employers' CPF contributions. Their gross operating surplus, what is left after wages and taxes on production, was {gross_operating_surplus_and_mixed_income}; wages are {compensation_share_of_gva_pct} of value added.",
+        "Foreign-owned firms produce {foreign_affiliates_va_share} of business value added (2024). {primary_income_payments} of primary income was paid out of Singapore in 2025.",
         "They rely on {foreign_workforce_total} foreign workers: {foreign_workforce_ep} professionals on Employment Passes, {foreign_workforce_spass} mid-skilled workers on S Passes and {foreign_workforce_work_permit} on Work Permits, of whom {foreign_workforce_mdw} are domestic workers employed by households. Employers paid {foreign_worker_levy} in foreign worker levies in FY2025."
       ],
       "stats": [
@@ -224,10 +224,10 @@
       "h": 210,
       "summary": "Banks lend, the CPF Board holds members' compulsory savings, and GIC, MAS and Temasek invest the nation's reserves",
       "body": [
-        "Singapore has no policy interest rate. MAS steers the Singapore dollar against a basket of currencies (the S$NEER band) and lets interest rates follow world rates. The 3-month SORA, the money-market benchmark, was {policy_rate_year_end} at the end of 2025, against an average of {sora_3m_avg_2025} over the year.",
-        "Banks had lent {bank_credit_total_residents} to residents by the end of the year: {business_bank_credit} to businesses and {bank_consumer_loans} to consumers, most of it {bank_housing_loans} of housing loans. Real estate and construction firms owe {housing_credit_construction_real_estate}.",
-        "CPF is compulsory saving, not a tax. Workers and employers paid {cpf_contributions} into members' own accounts in 2025. The CPF Board invests it in special government securities and credited {cpf_interest_credited} of interest; members withdrew {cpf_withdrawals}, {cpf_withdrawals_housing_2025} of it for housing. Balances stand at {cpf_balances}.",
-        "The reserves are invested mostly abroad. Their size is not published; part of their returns comes back to the budget as the NIRC ({nirc})."
+        "MAS conducts monetary policy through the exchange rate (the S$NEER band), not a policy interest rate. The 3-month SORA, the money-market benchmark, was {policy_rate_year_end} at the end of 2025, against an average of {sora_3m_avg_2025} over the year.",
+        "Banks had lent {bank_credit_total_residents} to residents by the end of the year: {business_bank_credit} to businesses and {bank_consumer_loans} to consumers, {bank_housing_loans} of it housing loans. Real estate and construction firms owe {housing_credit_construction_real_estate}.",
+        "CPF is compulsory saving, not a tax. Workers and employers paid {cpf_contributions} into members' own accounts in 2025. The CPF Board holds {government_debt_cpf_ssgs} of special government securities and credited {cpf_interest_credited} of interest; members withdrew {cpf_withdrawals}, {cpf_withdrawals_housing_2025} of it for housing. Balances stand at {cpf_balances}.",
+        "The size of the reserves is not published; part of their returns comes back to the budget as the NIRC ({nirc})."
       ],
       "stats": [
         {
@@ -267,9 +267,9 @@
       "h": 210,
       "summary": "Buys {exports_goods_services} of goods and services from Singapore, {exports_goods_services%gdp_nominal} of GDP, and sells it {imports_goods_services}",
       "body": [
-        "Singapore is a trading hub: {exports_reexports%exports_goods_customs_total} of its merchandise exports are re-exports, goods that pass through for a thin margin. Of every dollar of exports, about {io_import_content_exports} is imported content.",
-        "The largest flow to the world is income, not goods: {primary_income_payments} was paid abroad in 2025, mostly profits of foreign-owned firms, against {primary_income_receipts} received. The income account balance was {net_income_account_gdp} of GDP, so gross national income ({gni_nominal}) is well below GDP.",
-        "The current-account surplus was {current_account_balance}. Direct investment into Singapore was {fdi_into_country}, and Singapore firms invested {fdi_abroad} abroad. The largest goods markets are Hong Kong ({exports_goods_share_hong_kong}), China ({exports_goods_share_china}), Malaysia ({exports_goods_share_malaysia}) and the US ({exports_goods_share_us}); Taiwan ({imports_goods_share_taiwan}) and China ({imports_goods_share_china}) sell the most to Singapore.",
+        "{exports_reexports%exports_goods_customs_total} of merchandise exports are re-exports, goods imported and shipped on. Of every dollar of exports, about {io_import_content_exports} is imported content.",
+        "{primary_income_payments} of primary income was paid abroad in 2025, against {primary_income_receipts} received; in 2024 foreign direct investors earned {fdi_income_2024} in Singapore. The income account balance was {net_income_account_gdp} of GDP, so gross national income ({gni_nominal}) is below GDP ({gdp_nominal}).",
+        "The current-account surplus was {current_account_balance}. Direct investment into Singapore was {fdi_into_country}, and Singapore firms invested {fdi_abroad} abroad. Of merchandise exports, {exports_goods_share_hong_kong} went to Hong Kong, {exports_goods_share_china} to China, {exports_goods_share_malaysia} to Malaysia and {exports_goods_share_us} to the US; of imports, {imports_goods_share_taiwan} came from Taiwan and {imports_goods_share_china} from China.",
         "Transfers abroad, including foreign workers' remittances home, were {secondary_income_payments}."
       ],
       "stats": [
@@ -337,7 +337,7 @@
       "share": "budget_infrastructure/budget_total",
       "body": [
         "Transport alone cost {budget_ministry_mot}, of which {budget_transport_infrastructure} was development spending on rail and roads. The rest goes to the Ministry of Trade and Industry and its agencies, the Ministry of Manpower's workforce programmes, and IMDA and the Cyber Security Agency.",
-        "Grants of {split_infrastructure_transfers_business} go mostly to statutory boards such as the Land Transport Authority and the Economic Development Board, which then hire contractors or pay incentives."
+        "Grants of {split_infrastructure_transfers_business} go to statutory boards, such as the Land Transport Authority and the Economic Development Board, and other organisations."
       ],
       "flowsOf": "budget_infrastructure",
       "effects": [
@@ -383,7 +383,7 @@
       "summary": "Public hospitals and polyclinics, subsidies, help with premiums",
       "share": "budget_health/budget_total",
       "body": [
-        "Most of it, {split_health_transfers_business}, is paid as grants to the public healthcare clusters and other providers, which employ the doctors and nurses."
+        "{split_health_transfers_business%budget_health} of it, {split_health_transfers_business}, is paid as grants to the public healthcare clusters and other providers, which employ the doctors and nurses."
       ],
       "flowsOf": "budget_health",
       "effects": [
@@ -410,7 +410,7 @@
       "summary": "HDB housing grants, environment and water, community and youth",
       "share": "budget_other/budget_total",
       "body": [
-        "National Development, mostly housing grants through HDB, cost {budget_ministry_mnd}; Sustainability and the Environment {budget_ministry_mse}; Culture, Community and Youth {budget_ministry_mccy}."
+        "National Development cost {budget_ministry_mnd}; Sustainability and the Environment {budget_ministry_mse}; Culture, Community and Youth {budget_ministry_mccy}."
       ],
       "flowsOf": "budget_other",
       "effects": [
@@ -491,8 +491,7 @@
       "summary": "Workfare, Silver Support, ComCare and family schemes",
       "share": "budget_welfare/budget_total",
       "body": [
-        "Social and Family Development plus the Ministry of Manpower's payouts to low-wage and older workers. Special transfers such as the SG60 vouchers ({sg60_vouchers}) and GST Vouchers ({gst_voucher_fund_spending}) are paid outside this total.",
-        "Much of Singapore's social safety net runs through CPF accounts, which members fund themselves, rather than through the budget."
+        "Social and Family Development plus the Ministry of Manpower's payouts to low-wage and older workers. Special transfers such as the SG60 vouchers ({sg60_vouchers}) and GST Vouchers ({gst_voucher_fund_spending}) are paid outside this total."
       ],
       "flowsOf": "budget_welfare",
       "effects": [
@@ -589,11 +588,11 @@
       "x": 2406,
       "y": 31,
       "value": "{va_wholesale_retail}",
-      "summary": "Wholesale is a fifth of value added: commodity traders book global deals here with few workers",
+      "summary": "Wholesale alone is {va_wholesale%va_total} of value added",
       "share": "va_wholesale_retail/va_total",
       "body": [
-        "Wholesale trade alone added {va_wholesale}, against {va_retail} for retail. Much of it is merchanting: oil, metal and farm-commodity traders and electronics distributors that buy and sell goods abroad and book the margin in Singapore.",
-        "It pays the largest share of company income tax, {tax_wholesale_retail_ya2025}."
+        "Wholesale trade alone added {va_wholesale}, against {va_retail} for retail.",
+        "It pays the largest share of company income tax of any industry, {tax_wholesale_retail_ya2025} (finance {tax_finance_ya2025})."
       ],
       "effects": [
         {
@@ -664,11 +663,11 @@
       "x": 2730,
       "y": 31,
       "value": "{va_manufacturing}",
-      "summary": "Chips, precision engineering, pharma, petrochemicals; capital-heavy and mostly foreign-owned",
+      "summary": "Chips, precision engineering, pharma, petrochemicals",
       "share": "va_manufacturing/va_total",
       "body": [
-        "Electronics, mostly semiconductors, added {va_mfg_electronics}; precision engineering {va_mfg_precision_engineering}, biomedical {va_mfg_biomedical}, chemicals {va_mfg_chemicals} and transport engineering (ships, rigs, aircraft parts) {va_mfg_transport_engineering}. Semiconductors alone are about {semiconductors_gdp_share} of GDP.",
-        "Only {io_domestic_va_share_industry_manufacturing} of each dollar of manufactured output stays in Singapore as value added; the rest is imported parts and materials."
+        "Electronics added {va_mfg_electronics}; precision engineering {va_mfg_precision_engineering}, biomedical {va_mfg_biomedical}, chemicals {va_mfg_chemicals} and transport engineering (ships, rigs, aircraft parts) {va_mfg_transport_engineering}. Semiconductors alone are about {semiconductors_gdp_share} of GDP.",
+        "Only {io_domestic_va_share_industry_manufacturing} of each dollar of manufactured output stays in Singapore as value added; {io_import_content_industry_manufacturing} is imported content."
       ],
       "effects": [
         {
@@ -746,7 +745,7 @@
       "summary": "Banks, wealth managers, insurers, fund managers and holding companies",
       "share": "va_finance/va_total",
       "body": [
-        "Finance pays {tax_finance_ya2025} of company income tax and the highest pay per worker, {comp_per_worker_finance} on average."
+        "Finance pays {tax_finance_ya2025} of company income tax and the highest pay per worker of any industry shown, {comp_per_worker_finance} on average (estimate)."
       ],
       "effects": [
         {
@@ -873,7 +872,7 @@
       "summary": "Public administration and defence, education, health and social services",
       "share": "va_public_services/va_total",
       "body": [
-        "Mostly paid for by the government, which employs {general_government_employees} people in ministries and statutory boards; public hospitals and universities are funded by grants.",
+        "The government employs {general_government_employees} people in ministries and statutory boards; it gave {split_health_transfers_business} of health grants and {split_education_transfers_business} of education grants to public hospitals, universities and other providers.",
         "Total employment here is not published apart from arts and other services: together with the 'Other industries' card it is {emp_public_services_and_other}, including {emp_nonresident_mdw} domestic workers."
       ],
       "effects": [
@@ -1046,7 +1045,7 @@
       "summary": "Regional headquarters, legal, accounting, consulting, advertising, R&D",
       "share": "va_professional/va_total",
       "body": [
-        "Regional headquarters of multinationals sell management services to affiliates abroad ({exp_business_management} of exports), and advertising and market research earned {exp_advertising} abroad.",
+        "Business management services earned {exp_business_management} abroad, and advertising and market research earned {exp_advertising} abroad.",
         "Bank credit is shown for professional, administrative and support services together."
       ],
       "effects": [
@@ -1118,10 +1117,10 @@
       "x": 2082,
       "y": 691,
       "value": "{va_construction}",
-      "summary": "HDB flats, MRT lines, condos, industrial plants; mostly foreign workers",
+      "summary": "HDB flats, MRT lines, condos, industrial plants",
       "share": "va_construction/va_total",
       "body": [
-        "Most construction workers are foreigners on Work Permits: about {emp_nonresident_construction} of {emp_construction} (estimate). They earn far less than residents: compensation per worker averages {comp_per_worker_construction}, against a resident median of {wage_construction}."
+        "About {emp_nonresident_construction} of the {emp_construction} construction workers are foreigners (estimate). Compensation per worker, foreign workers included, averages {comp_per_worker_construction}, against a resident median of {wage_construction}."
       ],
       "effects": [
         {
@@ -1376,7 +1375,7 @@
       "summary": "Goods passing through; made here: {exports_domestic}",
       "share": "exports_reexports/exports_goods_customs_total",
       "body": [
-        "Re-exports are imported and shipped on with little processing, so only a thin margin stays in Singapore. Domestic exports, made or processed here, were {exports_domestic}: {exports_nodx} non-oil and {exports_domestic_oil} oil."
+        "Re-exports are imported and shipped on with little processing. Domestic exports, made or processed here, were {exports_domestic}: {exports_nodx} non-oil and {exports_domestic_oil} oil."
       ],
       "w": 300,
       "h": 196
@@ -1391,7 +1390,7 @@
       "x": 851,
       "y": 1350,
       "value": "{exports_electronics_chips}",
-      "summary": "Chips {exports_integrated_circuits}; mostly re-exported",
+      "summary": "Chips {exports_integrated_circuits}; {exports_domestic_electronics} made here",
       "share": "exports_electronics_chips/exports_goods_customs_total",
       "body": [
         "Of {exports_electronics_chips} of electronics exports, {exports_domestic_electronics} were made in Singapore; the rest were re-exports ({electronics_reexports})."
@@ -1442,7 +1441,7 @@
       "x": 527,
       "y": 1570,
       "value": "{exports_chemicals_pharma}",
-      "summary": "Petrochemicals from Jurong Island, medicines",
+      "summary": "Petrochemicals, medicines",
       "share": "exports_chemicals_pharma/exports_goods_customs_total",
       "w": 300,
       "h": 196
@@ -1472,10 +1471,10 @@
       "x": 203,
       "y": 1790,
       "value": "{exp_advertising}",
-      "summary": "Booked here by multinationals' regional centres",
+      "summary": "{exp_advertising%exports_services} of services exports",
       "share": "exp_advertising/exports_services",
       "body": [
-        "Unusually large for a country this size: global firms sell advertising across Asia from regional centres in Singapore."
+        "Advertising and market research services sold to non-residents (balance of payments, by type of service)."
       ],
       "w": 300,
       "h": 196
@@ -1505,7 +1504,7 @@
       "x": 851,
       "y": 1790,
       "value": "{exp_business_management}",
-      "summary": "Management services sold to affiliates abroad",
+      "summary": "Business management services sold abroad",
       "share": "exp_business_management/exports_services",
       "w": 300,
       "h": 196
@@ -1568,7 +1567,7 @@
       "x": 1911,
       "y": 1350,
       "value": "{imports_electronics}",
-      "summary": "Semiconductors {imports_semiconductors}; much is re-exported",
+      "summary": "Semiconductors {imports_semiconductors}; electronics re-exports {electronics_reexports}",
       "share": "imports_electronics/imports_goods_customs_total",
       "w": 300,
       "h": 196
@@ -1583,7 +1582,7 @@
       "x": 2235,
       "y": 1350,
       "value": "{imports_fuel}",
-      "summary": "Crude and products for refineries and ships; gas {imports_gas} more",
+      "summary": "Crude oil and oil products; gas {imports_gas} more",
       "share": "imports_fuel/imports_goods_customs_total",
       "w": 300,
       "h": 196
@@ -1643,7 +1642,7 @@
       "x": 2559,
       "y": 1790,
       "value": "{imports_food_bev}",
-      "summary": "Most food is imported",
+      "summary": "Food, beverages and tobacco",
       "share": "imports_food_bev/imports_goods_customs_total",
       "w": 300,
       "h": 196
@@ -1880,7 +1879,7 @@
       "x": -836,
       "y": 801,
       "value": "{cons_clothing_footwear}",
-      "summary": "Mostly imported",
+      "summary": "Clothes and shoes bought by households",
       "share": "cons_clothing_footwear/private_consumption",
       "w": 300,
       "h": 196
@@ -1910,9 +1909,9 @@
       "x": -932,
       "y": 1225,
       "value": "{owner_households_share_2025}",
-      "summary": "of resident households own their home (2025), most on a 99-year HDB lease",
+      "summary": "of resident households own their home (2025); {households_in_hdb_share_2025} live in HDB flats",
       "body": [
-        "{resident_households_2025} resident households. Non-residents, most of them foreign workers, are not in these surveys; many live in dormitories, rented rooms or their employer's home."
+        "{resident_households_2025} resident households. Non-residents are not in these surveys."
       ],
       "w": 300,
       "h": 196
@@ -1929,7 +1928,7 @@
       "value": "{households_in_hdb_share_2025}",
       "summary": "of resident households live in public flats built and sold by HDB",
       "body": [
-        "HDB is developer, seller and lender: it builds flats, sells them on 99-year leases ({hdb_flats_sold_2025} flats sold in 2025; {hdb_new_flat_bookings_fy2025} new flats booked in FY2025) and lends to buyers. It is funded by government grants and loans."
+        "HDB is developer, seller and lender: it builds flats, sells them on 99-year leases ({hdb_flats_sold_2025} flats sold in 2025; {hdb_new_flat_bookings_fy2025} new flats booked in FY2025) and lends to buyers ({household_housing_debt_hdb} outstanding)."
       ],
       "w": 300,
       "h": 196
@@ -1946,7 +1945,7 @@
       "value": "{hdb_resale_avg_price_2025}",
       "summary": "average resale price; {hdb_resale_transactions_2025} resales, prices up {hdb_resale_price_index_change_2025} in 2025",
       "body": [
-        "An average resale flat costs {mortgage_years_pay_total} of a median resident's pay; new flats from HDB are much cheaper. Private home prices rose {private_property_price_index_change_2025}."
+        "An average resale flat costs {mortgage_years_pay_total} of a median resident's pay. Private home prices rose {private_property_price_index_change_2025}."
       ],
       "w": 300,
       "h": 196
@@ -1963,7 +1962,7 @@
       "value": "{cpf_withdrawals_housing_2025}",
       "summary": "taken from CPF accounts in 2025 for down payments and monthly instalments",
       "body": [
-        "Most mortgage payments come out of CPF Ordinary Accounts rather than take-home pay, so household spending surveys show little of the cost. Singapore publishes no count of households with a mortgage."
+        "Singapore publishes no count of households with a mortgage."
       ],
       "w": 300,
       "h": 196
@@ -2076,9 +2075,9 @@
       "share": "ai_core_capital_2025/ai_capital_raised_2025",
       "summary": "Raised by Singapore start-ups in 2025; {ai_core_share_of_capital} went to AI",
       "body": [
-        "Singapore-based start-ups raised {ai_capital_raised_2025} of venture money in 2025, and AI companies about {ai_core_capital_2025} of it. Much of it pays for teams across the region. There were few exits, and Singapore has no capital gains tax, so there is no exit-tax story here.",
-        "The bigger money is cloud and data centres: AWS plans to invest {aws_investment_sg} in Singapore by 2028 and Microsoft {microsoft_investment_sg} by 2029. These are multi-year company pledges, not 2025 spending.",
-        "Nvidia billed {nvidia_revenue_billed_singapore_fy2025} of revenue to Singapore in its year to January 2025. That is where customers are billed, not where the chips go: shipments to Singapore are a small fraction, and the sum does not appear in Singapore's trade data.",
+        "Singapore-based start-ups raised {ai_capital_raised_2025} of venture money in 2025, and AI companies about {ai_core_capital_2025} of it.",
+        "Cloud firms have announced larger sums: AWS plans to invest {aws_investment_sg} in Singapore by 2028 and Microsoft {microsoft_investment_sg} by 2029. These are multi-year company pledges, not 2025 spending.",
+        "Nvidia billed {nvidia_revenue_billed_singapore_fy2025} of revenue to Singapore in its year to January 2025. That is where customers are billed: Nvidia says its products are almost always shipped elsewhere.",
         "The government has pledged more than {ai_national_program_budget} over five years for its National AI Strategy, {ai_compute_gov} for compute and {ai_rnd_plan_2025_2030} for AI research in 2025–2030."
       ],
       "stats": [
@@ -2115,11 +2114,11 @@
       "x": 2406,
       "y": -330,
       "value": "{hightech_goods_imports}",
-      "summary": "Electronics imported in 2025, most of it shipped on; {primary_income_payments} of income paid abroad",
+      "summary": "Electronics imported in 2025; {electronics_reexports} re-exported; {primary_income_payments} of income paid abroad",
       "body": [
-        "AI runs on chips and servers made abroad. Singapore imported {hightech_goods_imports} of electronics in 2025, {ic_imports} of it chips, but re-exported {electronics_reexports}: the trading hub, not hardware installed here. Data centres already use about {data_centers_electricity_share} of the country's electricity.",
-        "Singapore also makes chips: semiconductors are about {semiconductors_gdp_share} of GDP, mostly in foreign-owned plants. Foreign investors earned {fdi_income_semiconductors_2024} from Singapore's semiconductor firms in 2024.",
-        "Foreign-owned firms produce {foreign_affiliates_va_share} of business value added, so much of any AI gain in profits goes to owners abroad. The income account balance was already {net_income_account_gdp} of GDP in 2025."
+        "Singapore imported {hightech_goods_imports} of electronics in 2025, {ic_imports} of it chips, and re-exported {electronics_reexports}. Data centres use about {data_centers_electricity_share} of the country's electricity (government figure given in 2024).",
+        "Singapore also makes chips: semiconductors are about {semiconductors_gdp_share} of GDP. Foreign investors earned {fdi_income_semiconductors_2024} from Singapore's semiconductor firms in 2024.",
+        "Foreign-owned firms produce {foreign_affiliates_va_share} of business value added (2024), and their profits belong to their owners abroad. The income account balance was {net_income_account_gdp} of GDP in 2025."
       ],
       "stats": [
         {
@@ -2159,7 +2158,7 @@
         "social_transfers_to_households",
         "compensation_of_employees_general_government"
       ],
-      "note": "Transfers are our estimate for FY2025: cash schemes such as Workfare and Silver Support, special transfers such as the SG60 and CDC vouchers, and GST Vouchers. Most help reaches households in kind, through subsidised hospitals, schools and HDB flats, or as top-ups to CPF accounts, and is not counted here. Public workers' pay is general-government compensation of employees in 2025."
+      "note": "Transfers are our estimate for FY2025: cash schemes such as Workfare and Silver Support, special transfers such as the SG60 and CDC vouchers, and GST Vouchers. Help given in kind, through subsidised hospitals, schools and HDB flats, or as top-ups to CPF accounts, is not counted here. Public workers' pay is general-government compensation of employees in 2025."
     },
     {
       "id": "household-taxes",
@@ -2221,7 +2220,7 @@
         "profits and rent"
       ],
       "value": "compensation_of_employees_business_sector",
-      "note": "Compensation of employees paid by businesses in 2025, including employers' CPF contributions and the pay of foreign workers, part of which is sent home. Profits, interest and rent also reach households, but most operating surplus stays with companies or goes to their owners abroad."
+      "note": "Compensation of employees paid by businesses in 2025, including employers' CPF contributions and the pay of foreign workers. Profits, interest and rent also reach households; no split of the operating surplus by recipient is published."
     },
     {
       "id": "nirc",
@@ -2233,7 +2232,7 @@
         "NIRC {nirc}"
       ],
       "value": "nirc",
-      "note": "FY2025. Up to half of the expected long-term real returns on the reserves managed by GIC, MAS and Temasek is credited to the budget each year. The reserves are invested mostly abroad, so this is ultimately income earned in the rest of the world."
+      "note": "FY2025. A share of the expected long-term real returns on the reserves managed by GIC, MAS and Temasek is credited to the budget each year."
     },
     {
       "id": "public-debt",
@@ -2248,7 +2247,7 @@
         "overall_fiscal_position",
         "government_interest_payments_domestic"
       ],
-      "note": "The FY2025 overall surplus is added to the reserves. Interest on government securities is paid by the Government Securities Fund out of investment income, not by the budget: mostly to the CPF Board, which pays the interest credited to members, and to MAS. The budget itself paid only {budget_interest} of interest, on SINGA infrastructure bonds."
+      "note": "The FY2025 overall surplus is added to the reserves. Interest on government securities is paid by the Government Securities Fund out of investment income, not by the budget. The CPF Board holds {government_debt_cpf_ssgs} of the debt as special securities. The budget itself paid only {budget_interest} of interest, on SINGA infrastructure bonds."
     },
     {
       "id": "cpf",
@@ -2319,7 +2318,7 @@
         "{primary_income_payments}"
       ],
       "value": "primary_income_payments",
-      "note": "Primary income paid to non-residents in 2025: mostly dividends and retained profits of foreign-owned firms, plus interest and the pay of cross-border workers. Singapore residents, including the reserves, received {primary_income_receipts}. The 2025 split by industry is not yet published; in 2024 foreign direct investors earned {fdi_income_2024} in Singapore."
+      "note": "Primary income paid to non-residents in 2025: dividends and retained profits of foreign-owned firms, interest and the pay of cross-border workers. Singapore residents, including the reserves, received {primary_income_receipts}. The 2025 split by industry is not yet published; in 2024 foreign direct investors earned {fdi_income_2024} in Singapore."
     },
     {
       "id": "fdi",
@@ -2457,7 +2456,7 @@
         "grants to care providers {split_welfare_transfers_business}"
       ],
       "labelAt": 0.3,
-      "note": "FY2025 revised estimates by ministry and type of spending (MOF object classes), grouped by function; an estimate. Grants go to government-owned statutory boards, public hospitals, universities and charities, not to private firms."
+      "note": "FY2025 revised estimates by ministry and type of spending (MOF object classes), grouped by function; an estimate. Grants are MOF's grants, subventions and capital injections to statutory boards, public hospitals, universities and other organisations."
     },
     {
       "id": "b-defense-to-businesses",
@@ -2514,7 +2513,7 @@
         "grants to universities {split_education_transfers_business}"
       ],
       "labelAt": 0.3,
-      "note": "FY2025 revised estimates by ministry and type of spending (MOF object classes), grouped by function; an estimate. Grants go to government-owned statutory boards, public hospitals, universities and charities, not to private firms."
+      "note": "FY2025 revised estimates by ministry and type of spending (MOF object classes), grouped by function; an estimate. Grants are MOF's grants, subventions and capital injections to statutory boards, public hospitals, universities and other organisations."
     },
     {
       "id": "b-health-to-households",
@@ -2557,7 +2556,7 @@
         "grants to hospitals {split_health_transfers_business}"
       ],
       "labelAt": 0.3,
-      "note": "FY2025 revised estimates by ministry and type of spending (MOF object classes), grouped by function; an estimate. Grants go to government-owned statutory boards, public hospitals, universities and charities, not to private firms."
+      "note": "FY2025 revised estimates by ministry and type of spending (MOF object classes), grouped by function; an estimate. Grants are MOF's grants, subventions and capital injections to statutory boards, public hospitals, universities and other organisations."
     },
     {
       "id": "b-economic-to-households",
@@ -2655,7 +2654,7 @@
         "grants to HDB and other boards {split_other_transfers_business}"
       ],
       "labelAt": 0.3,
-      "note": "FY2025 revised estimates by ministry and type of spending (MOF object classes), grouped by function; an estimate. Grants go to government-owned statutory boards, public hospitals, universities and charities, not to private firms."
+      "note": "FY2025 revised estimates by ministry and type of spending (MOF object classes), grouped by function; an estimate. Grants are MOF's grants, subventions and capital injections to statutory boards, public hospitals, universities and other organisations."
     },
     {
       "id": "b-interest-to-banks",
@@ -2973,9 +2972,9 @@
       "kind": "detail",
       "reveal": true,
       "label": [
-        "runs most public services"
+        "public-service workers"
       ],
-      "note": "Public administration, education and health are mostly produced or paid for by the government and its statutory boards, which employ {general_government_employees} people."
+      "note": "The government and its statutory boards employ {general_government_employees} people in public administration, education, health and other services."
     },
     {
       "id": "link-banks-finance",
@@ -2997,7 +2996,7 @@
       "label": [
         "of which rail and roads {budget_transport_infrastructure}"
       ],
-      "note": "Part of transport spending: development spending on MRT lines and roads, built mostly by construction firms."
+      "note": "Part of transport spending: development spending on MRT lines and roads."
     },
     {
       "id": "link-infocomm-hightech",
@@ -3008,7 +3007,7 @@
       "label": [
         "core of the digital economy"
       ],
-      "note": "The information and communications industry ({va_ict_sector}) is a third of the digital economy; the rest is digital work in other industries."
+      "note": "The information and communications industry ({va_ict_sector}) is {va_ict_sector%va_hightech} of the digital economy; the rest is digital work in other industries."
     },
     {
       "id": "trade-link-i-manufacturing-x-electronics",
@@ -3128,7 +3127,7 @@
       "label": [
         "advertising {exp_advertising}"
       ],
-      "note": "Exports are classified by type of service, not by the industry of the firm selling it; much of this is sold by regional centres of global internet and media firms."
+      "note": "Exports are classified by type of service, not by the industry of the firm selling it, so the match to this industry is approximate."
     },
     {
       "id": "link-wholesale-reexports",
@@ -3150,7 +3149,7 @@
       "label": [
         "chips in, chips out"
       ],
-      "note": "Singapore imported {imports_electronics} of electronics and re-exported {electronics_reexports}: most of it is the trading hub at work, not equipment installed here."
+      "note": "Singapore imported {imports_electronics} of electronics and re-exported {electronics_reexports}."
     },
     {
       "id": "trade-link-businesses-m-fuel",
@@ -3163,7 +3162,7 @@
       "label": [
         "oil {imports_fuel}"
       ],
-      "note": "Crude oil and products bought by refineries, traders and bunker suppliers; much leaves again as refined fuel and ship fuel."
+      "note": "Crude oil and oil products (customs basis). Oil domestic exports, refined fuel and bunkers, were {exports_domestic_oil}."
     },
     {
       "id": "trade-link-businesses-m-machinery",
@@ -3330,7 +3329,10 @@
       "showFor": "from",
       "kind": "detail",
       "tone": "violet",
-      "label": []
+      "label": [
+        "part of imports"
+      ],
+      "note": "Imported instruments and consumer goods, including clothing and footwear, came to {imports_misc_manufactures} (customs basis). SingStat does not publish what share of household clothing spending is imported."
     },
     {
       "id": "sp-s-food-imports",
@@ -3340,7 +3342,10 @@
       "showFor": "from",
       "kind": "detail",
       "tone": "violet",
-      "label": []
+      "label": [
+        "part of imports"
+      ],
+      "note": "Imports of food, beverages and tobacco came to {imports_food_bev} (customs basis). SingStat does not publish what share of household food spending is imported."
     },
     {
       "id": "mg-banks-new",
@@ -3384,7 +3389,7 @@
       "label": [
         "pays for homes"
       ],
-      "note": "Loan money pays for new homes (to developers) and existing ones (to sellers)."
+      "note": "New bank housing loans of {new_mortgages_volume_2025} and CPF withdrawals pay for new homes (to developers) and existing ones (to sellers); the split is not published."
     },
     {
       "id": "mg-builders-banks",
@@ -3395,7 +3400,7 @@
       "label": [
         "{housing_credit_construction_real_estate} of bank credit"
       ],
-      "note": "Real-estate developers are the banks' largest business borrowers, so the same housing market drives both household and business credit."
+      "note": "Real property and land development firms owe banks {credit_real_estate}, more than any other industry shown, and construction firms {credit_construction}."
     },
     {
       "id": "mg-realestate-builders",
@@ -3457,7 +3462,7 @@
         0
       ],
       "label": "chips, cloud, profits abroad",
-      "note": "Imported chips and servers and the profits of foreign-owned firms leave the economy. Electronics imports were {hightech_goods_imports} in 2025, mostly re-exported; income paid abroad was {primary_income_payments}."
+      "note": "Imported chips and servers and the profits of foreign-owned firms leave the economy. Electronics imports were {hightech_goods_imports} in 2025 and electronics re-exports {electronics_reexports}; income paid abroad was {primary_income_payments}."
     }
   ],
   "groups": [
@@ -3614,7 +3619,7 @@
   "about": {
     "intro": [
       "A map of how money moves through Singapore's economy: between households, businesses, government, banks and the rest of the world, and down into the budget, industries, trade, household spending and homes.",
-      "Figures are for 2025 and come from official open data; the government budget is for FY2025 (April 2025 to March 2026). Click any box or flow to see its sources."
+      "Figures are for 2025 unless labelled with another year and come from official open data unless marked as industry data; the government budget is for FY2025 (April 2025 to March 2026). Click any box or flow to see its sources."
     ],
     "sources": [
       {
@@ -3675,11 +3680,11 @@
     ],
     "caveats": [
       "Singapore has no policy interest rate: MAS manages the exchange rate instead. The rate shown is the 3-month SORA, a money-market rate.",
-      "The government ran a surplus, and its large gross debt is not borrowing to spend: it is issued to invest CPF savings and supply the bond market, and the money is invested. Interest on it is paid outside the budget.",
+      "The government ran a surplus. Most of its gross debt is special securities held by the CPF Board; only the SINGA bonds pay for projects (see Government).",
       "CPF contributions are compulsory saving into each member's own account, not a tax, so tax as a share of GDP is not comparable with countries that have social-security taxes.",
       "The budget is the central government's for FY2025 (April 2025 to March 2026). Spending by ministry and type uses revised estimates, the latest detail; statutory boards' own spending, the CPF Board and the reserves are outside it.",
-      "Exports are larger than GDP because Singapore is a trading hub: most goods exports are re-exports, and goods trade is counted two ways (national accounts with merchanting for the big flows, customs for products and partners).",
-      "About a third of the people in Singapore are non-residents. They are in GDP, wages and employment, but not in household surveys such as home ownership, resident wage medians or AI exposure.",
+      "Exports are larger than GDP, and most merchandise exports are re-exports. Goods trade is counted two ways (national accounts with merchanting for the big flows, customs for products and partners).",
+      "Non-residents (see Households) are in GDP, wages and employment, but not in household surveys such as home ownership, resident wage medians or AI exposure.",
       "Some numbers are calculated here from published ones, such as transfers to households, government purchases, jobs per dollar and AI exposure by industry. They are marked as derived or Estimate in the source list.",
       "Flows are gross amounts from different accounts and years (calendar 2025, FY2025, 2024 where newer is not published), so they do not add up to a balanced total."
     ]
@@ -3746,7 +3751,7 @@
             }
           ],
           "body": [
-            "Covers residents only; foreign workers on the factory floor are mostly in less exposed jobs."
+            "Covers residents only; foreign workers are not in the exposure figures."
           ]
         },
         "i-construction": {
@@ -3770,7 +3775,7 @@
             }
           ],
           "body": [
-            "Covers residents only. Most construction workers are foreigners on Work Permits in manual jobs with low exposure, so the share of all jobs exposed is lower than shown."
+            "Covers residents only. About {emp_nonresident_construction} of the {emp_construction} construction workers are foreigners (estimate) and are not in the exposure figures."
           ]
         },
         "i-wholesale": {
@@ -3985,7 +3990,7 @@
         "i-other": {
           "stats": [],
           "body": [
-            "No exposure estimate matches this group (utilities, arts, casinos, personal and domestic services), so it is left out of the what-if. Most migrant domestic workers, counted here, are in jobs with low exposure."
+            "No exposure estimate matches this group (utilities, arts, casinos, personal and domestic services), so it is left out of the what-if."
           ]
         },
         "households": {
@@ -3994,7 +3999,7 @@
           "body": [
             "The IMF finds {ai_exposed_share_total} of employed residents in jobs highly exposed to AI. They split almost evenly: {ai_helped_share_total} of all workers are likely to be helped by AI, {ai_replace_share_total} are exposed with a real risk of replacement.",
             "Women are more exposed than men ({ai_exposed_share_women} against {ai_exposed_share_men}) and more often at risk ({ai_replace_share_women} against {ai_replace_share_men}).",
-            "Non-resident workers are not in these figures; most Work Permit holders do manual jobs with low exposure."
+            "Non-resident workers are not in these figures."
           ],
           "stats": [
             {
@@ -4024,7 +4029,7 @@
           "barText": "More than {ai_national_program_budget} pledged for AI over five years",
           "body": [
             "The National AI Strategy 2.0 has more than {ai_national_program_budget} over five years from 2024, {ai_compute_gov} more goes to AI compute and {ai_rnd_plan_2025_2030} to AI research in 2025–2030; the Enterprise Compute Initiative adds {enterprise_compute_initiative}. The wider Research, Innovation and Enterprise 2030 plan is {rie2030_budget}.",
-            "Firms may deduct 400% of up to {ai_eis_deduction_cap} a year of qualifying AI spending. With low tax rates and no capital gains tax, extra AI profits bring the state less than in high-tax countries."
+            "Firms may deduct 400% of up to {ai_eis_deduction_cap} a year of qualifying AI spending."
           ],
           "stats": [
             {
@@ -4057,7 +4062,7 @@
           ],
           "body": [
             "Singapore start-ups raised {ai_capital_raised_2025} in 2025, and {ai_core_share_of_capital} of it went to AI companies. The larger sums are cloud and data-centre pledges: {aws_investment_sg} from AWS by 2028 and {microsoft_investment_sg} from Microsoft by 2029.",
-            "Nvidia's 'Singapore' revenue, {nvidia_revenue_billed_singapore_fy2025} in its year to January 2025, is where its customers are billed, not where the chips are used, and it is not in Singapore's data."
+            "Nvidia's 'Singapore' revenue, {nvidia_revenue_billed_singapore_fy2025} in its year to January 2025, is where its customers are billed; Nvidia says its products are almost always shipped elsewhere."
           ],
           "stats": [
             {
@@ -4092,7 +4097,7 @@
           "body": [
             "The digital economy, IMDA's measure of digital work across all industries, added {va_hightech}, {va_hightech_share_pct} of GDP. {employees_hightech} tech professionals earn a median {wage_hightech}, against {wage_total} for all full-time residents.",
             "{ai_firms_using_2025} of firms used AI in 2025 ({ai_firms_using_information_communication} in information and communications, {ai_firms_using_nonsme_2025} of larger firms). A separate survey of firms with 10 or more staff found {ai_firms_using_2026} using it in early 2026.",
-            "Wages come back as income tax and profits as corporate tax, both at low rates; there is no capital gains tax on start-up exits."
+            "Wages come back as income tax ({income_tax_on_wages}) and profits as corporate tax ({corporate_tax})."
           ],
           "stats": [
             {
@@ -4122,8 +4127,8 @@
             "rest-of-world"
           ],
           "body": [
-            "Most AI hardware that enters Singapore leaves again: {hightech_goods_imports} of electronics came in during 2025 and {electronics_reexports} was re-exported. Data centres use about {data_centers_electricity_share} of the country's electricity.",
-            "Foreign-owned firms produce {foreign_affiliates_va_share} of business value added, and {primary_income_payments} of income was paid abroad in 2025, so a large part of any AI profit belongs to owners elsewhere."
+            "{hightech_goods_imports} of electronics came in during 2025 and {electronics_reexports} was re-exported. Data centres use about {data_centers_electricity_share} of the country's electricity (government figure given in 2024).",
+            "Foreign-owned firms produce {foreign_affiliates_va_share} of business value added, and {primary_income_payments} of income was paid abroad in 2025."
           ],
           "stats": [
             {
@@ -4154,7 +4159,7 @@
           "body": [
             "{ai_exposed_share_total} of employed residents work in jobs highly exposed to AI, about {ai_exposed_persons_total} people. For about half of them AI is more likely to help: {ai_helped_share_total} of all workers are likely helped and {ai_replace_share_total}, about {ai_replace_persons_total}, are exposed with a real risk of replacement. There is no split of that risk by industry.",
             "By our estimate exposure is highest in finance ({ai_exposure_finance}), information and communications ({ai_exposure_info_comm}) and professional services ({ai_exposure_professional}), lowest in transport ({ai_exposure_transport}) and hotels and food ({ai_exposure_accommodation_food}).",
-            "So far few firms cut jobs because of AI: {ai_firms_reduced_headcount} of AI-using firms reduced headcount."
+            "{ai_firms_reduced_headcount} of AI-using firms reduced headcount (MOM survey)."
           ],
           "stats": [
             {
@@ -4262,7 +4267,7 @@
         "Exposure: the IMF's 2024 Selected Issues paper on AI and Singapore's labour market, {ai_exposed_share_total} of employed residents in highly exposed jobs, using the 2022 Labour Force Survey. By industry it is our estimate: each industry's occupation mix in the June 2025 Labour Force Survey with the IMF's occupation mapping, calibrated to the IMF total. Residents only.",
         "Exposed workers: June 2025 employed residents × the exposure share. The IMF's split between likely helped and at risk is economy-wide only.",
         "Funding: EY-Parthenon for Enterprise Singapore, Singapore Venture Funding Landscape 2025 (industry data). Cloud pledges are company announcements; Nvidia's billing figures come from its filings.",
-        "What-if: extra value added = gain × exposed share × the industry's 2025 value added. The wage part follows each industry's compensation of employees ÷ value added; the rest is profit. Taxes use average rates (personal income tax ÷ compensation of employees; corporate tax ÷ operating surplus), which are low in Singapore. Extra imports use the import content of the information and communications industry (SingStat input-output table, 2023).",
+        "What-if: extra value added = gain × exposed share × the industry's 2025 value added. The wage part follows each industry's compensation of employees ÷ value added; the rest is profit. Taxes use average rates (personal income tax ÷ compensation of employees; corporate tax ÷ operating surplus). Extra imports use the import content of the information and communications industry (SingStat input-output table, 2023).",
         "Figures marked Estimate are derived here; Industry data comes from non-official sources. Everything else is official."
       ]
     }
