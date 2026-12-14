@@ -1,0 +1,45 @@
+---
+import Base from '../../layouts/Base.astro';
+import Languages from '../../components/Languages.astro';
+import {langs,keys,translations} from '../../lib/languages';
+import {canvases} from '../../lib/load';
+import {annual,seriesURL} from '../../lib/annual';
+import regions from '../../data/regions.json';
+import '../../styles/home.css';
+import '../../styles/guide.css';
+export function getStaticPaths(){
+  return langs.flatMap(lang=>[undefined,...canvases.map(d=>d.canvas.slug)].map(country=>({params:{lang,country}})));
+}
+const {lang,country}=Astro.params as {lang:keyof typeof translations,country?:string};
+const [language,directory,headline,intro,note,link,...labels]=translations[lang];
+const names=new Intl.DisplayNames(lang,{type:'region'});
+const title=(s:string)=>names.of(regions[annual(s).iso as keyof typeof regions]);
+const profile=country?annual(country):null;
+const heading=country?title(country)+' · '+headline:directory;
+const fmt=(value:number|null,key:string)=>{
+  if(value==null)return '—';
+  if(key==='SP.POP.TOTL')return Math.round(value).toLocaleString(lang);
+  if(key==='gni'||key.endsWith('.CD'))return value.toLocaleString(lang,{style:'currency',currency:'USD',maximumFractionDigits:0,notation:value>1e6?'compact':'standard'});
+  return (value/100).toLocaleString(lang,{style:'percent',maximumFractionDigits:2});
+};
+const years=profile?Object.keys(profile.years).reverse():[];
+---
+<Base canonical={"/"+lang+(country?"/"+country:"")} lang={lang} title={heading+' · Explore Economy'} bodyClass="page" description={heading+' · '+intro} image={country?'/og/'+country+'.png':'/og/home.png'} alternate={country??''}>
+<main class="home guide">
+<nav><a href={'/'+lang}>{directory}</a><a href={country?'/'+country:'/'} lang="en">English</a></nav>
+<h1>{heading}</h1>
+<p>{intro}</p>
+{profile && country ? <>
+<a href={'/'+country}>{link} →</a>
+<p>{note}</p>
+{years.map(y=><details class="paper" open={y==='2024'} id={y}>
+  <summary>{Number(y).toLocaleString(lang,{useGrouping:false})}</summary>
+  <dl>{keys.map((key,i)=><div>
+    <dt>{labels[i]}</dt><dd><a href={seriesURL(profile.iso,key,y)}><bdi>{fmt(profile.years[y][key],key)}</bdi></a></dd>
+  </div>)}</dl>
+</details>)}
+</> : <ul>{canvases.map(d=>d.canvas.slug).sort((a,b)=>title(a)!.localeCompare(title(b)!,lang)).map(s=><li><a href={'/'+lang+'/'+s}>{title(s)}</a></li>)}</ul>}
+<Languages slug={country}/>
+</main>
+</Base>
+<style>ul{columns:3;list-style:none;padding:0}li{padding:6px}dl>div{display:flex;gap:8px;justify-content:space-between;border-top:1px solid var(--border);padding:10px 0}dd{margin:0;text-align:end;min-width:32%}@media(max-width:640px){ul{columns:2}}</style>

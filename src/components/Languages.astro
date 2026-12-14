@@ -1,0 +1,8 @@
+---
+import {langs,translations} from '../lib/languages';
+const {slug=''}=Astro.props;
+---
+<nav class="languages" aria-label="Languages">
+{langs.map(lang=><a lang={lang} hreflang={lang} href={'/'+lang+(slug?'/'+slug:'')}>{translations[lang][0]}</a>)}
+</nav>
+<style>.languages{display:flex;gap:8px 16px;flex-wrap:wrap;font-size:14px;margin:12px 0 22px}.languages a{color:#0957a5;text-decoration:underline;text-underline-offset:3px}</style>

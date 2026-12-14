@@ -1,5 +1,6 @@
 ---
 /** Home: a list of countries, each row linking to its map. */
+import Languages from '../components/Languages.astro';
 import Base from '../layouts/Base.astro';
 import { canvases } from '../lib/load';
 import { toHtml } from '../lib/format';
@@ -31,6 +32,7 @@ const metaDescription = `Interactive maps of how money moves through ${rows.leng
       <p>{description}</p>
     </header>
 
+    <Languages />
     <nav class="discover" aria-label="Explore by topic">
       <a href="/compare"><strong>Compare economies →</strong><span>Income, output and trade · 2020–2025</span></a>
       <a href="/network"><strong>Follow goods across borders →</strong><span>World map · suppliers and trade shocks</span></a>

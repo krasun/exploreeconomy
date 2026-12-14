@@ -1,5 +1,6 @@
 import type { APIRoute } from 'astro';
 import { execFileSync } from 'node:child_process';
+import { langs } from '../lib/languages';
 import { annual } from '../lib/annual';
 import { canvases } from '../lib/load';
 
@@ -16,6 +17,9 @@ function lastmod(files: string[]): string | undefined {
 /** Every page: the home page and each country, with the date its data last changed. */
 export const GET: APIRoute = ({ site }) => {
   const pages = [
+    ...langs.flatMap(lang=>['',...canvases.map(c=>'/'+c.canvas.slug)].map(s=>({
+      path:'/'+lang+s,files:['src/lib/languages.ts','src/pages/[lang]','src/data/history'],
+    }))),
     { path: '/', files: ['src/data', 'src/pages/index.astro'] },
     { path: '/network', files: ['src/pages/network.astro','src/data/trade.json'] },
     { path: '/compare', files: ['src/pages/compare.astro', 'src/data/history'] },

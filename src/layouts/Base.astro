@@ -6,7 +6,10 @@ import '../styles/game.css';
 
 import { SITE_NAME } from '../lib/seo';
 
+import {langs} from '../lib/languages';
 interface Props {
+  lang?: string;
+  alternate?: string;
   title: string;
   description?: string;
   /** Canonical path, e.g. "/israel"; defaults to this page's path. */
@@ -20,7 +23,7 @@ interface Props {
   /** Keep the page out of search results (the 404 page). */
   noindex?: boolean;
 }
-const { title, description = '', canonical, image, jsonLd, bodyClass, noindex } = Astro.props;
+const { lang='en', alternate, title, description = '', canonical, image, jsonLd, bodyClass, noindex } = Astro.props;
 const url = new URL(canonical ?? Astro.url.pathname, Astro.site).href;
 const imageUrl = image ? new URL(image, Astro.site).href : undefined;
 const ld = [
@@ -29,13 +32,14 @@ const ld = [
 ];
 ---
 <!doctype html>
-<html lang="en">
+<html lang={lang} dir={lang==="ar"||lang==="he"?"rtl":"ltr"}>
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content" />
     <meta name="color-scheme" content="light" />
     <!-- status bar / browser chrome match the light header -->
     <meta name="theme-color" content="#fafafa" />
+    {alternate!==undefined && langs.map(code=><link rel="alternate" hreflang={code} href={new URL('/'+code+(alternate?'/'+alternate:''),Astro.site).href}/>)}
     <title>{title}</title>
     <meta name="description" content={description} />
     {noindex ? <meta name="robots" content="noindex" /> : <link rel="canonical" href={url} />}

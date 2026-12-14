@@ -44,7 +44,7 @@ test('directional trade shares and amounts differ in the UK business panel', () 
 
 test('every public page has a canonical URL and a sitemap entry', () => {
   const sitemap = read('dist/sitemap.xml');
-  assert.equal(sitemap.match(/<loc>/g).length, countries.length * 10 + 4);
+  assert.equal(sitemap.match(/<loc>/g).length, countries.length * 10 + 4 + 8*(countries.length+1));
   for (const slug of ['index', 'methodology', ...countries]) {
     const page = html(slug);
     const url = 'https://exploreeconomy.com/' + (slug === 'index' ? '' : slug);
@@ -153,4 +153,17 @@ test('network shares use one reporting basis and preserve zero', () => {
     }
   }
   assert.equal(exposure({a:{b:{X:0,M:null}}},'a','X').mirror,false);
+});
+
+test('each regional directory and localized profile has a language and direction',()=>{
+  for (const lang of ['ar','he','de','es','fr','pt','zh','ja']){
+    const dir=['ar','he'].includes(lang)?'rtl':'ltr';
+    for(const slug of ['',...countries.map(s=>'/'+s)]){
+      const page=html(lang+slug);
+      assert.ok(page.includes('lang="'+lang+'" dir="'+dir+'"'));
+      assert.equal(page.match(/rel="alternate"/g)?.length,8);
+      if(slug) assert.equal(page.match(/<dt>/g)?.length,72);
+      assert.doesNotMatch(page,/\bundefined\b|\bNaN\b/);
+    }
+  }
 });
