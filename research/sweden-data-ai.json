@@ -1,0 +1,1055 @@
+{
+ "area": "ai",
+ "figures": {
+  "ai_exposed_share_total": {
+   "label": "Jobs highly exposed to AI",
+   "value": 63.0,
+   "unit": "percent",
+   "basis": "Share of employed persons (15+, 2025) in highly AI-exposed occupations (ISCO 1-4)",
+   "source": "Derived: Eurostat lfsa_eisn2 (EU-LFS 2025, NACE section x ISCO-08 major group, Sweden) and lfsa_egai2d (ISCO 2-digit), with the IMF exposure/complementarity occupation mapping",
+   "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_eisn2?geo=SE&unit=THS_PER&age=Y_GE15&sex=T&time=2025",
+   "note": "Own estimate from Eurostat EU-LFS 2025 for Sweden (employed persons 15+, NACE section x ISCO-08 major group, lfsa_eisn2, updated 10-Dec-2026), using the IMF exposure/complementarity framework (Felten et al. AIOE + Pizzinelli et al. 2023) as applied in IMF SIP/2026/061 for Israel and in the Netherlands file: highly exposed = ISCO 1-4 (managers, professionals, technicians/associate professionals, clerical). At risk (high exposure, low complementarity) = clerical (ISCO 4) + business & administration and ICT professionals (ISCO 24+25 = 408.5k+296.8k = 61.0% of the 1,156.6k professionals outside health (ISCO 22, 278.9k) and teaching (ISCO 23, 339.4k), national 2-digit mix, lfsa_egai2d) + ICT technicians (ISCO 35 = 64.8k = 6.7% of ISCO 3's 968.3k). Health professionals are all placed in Q and teaching professionals in P. Likely helped = exposed minus at risk. Sales workers (ISCO 52) are left in low exposure because LFS does not split ISCO 5 by industry. Statistics Sweden suppresses small LFS cells (roughly under 3-4k); they are counted as 0 (29k of 5,307k in the industry table, mostly in low-exposure groups); 'no response' (NRP, 18.0k) excluded. Total over NACE A-U = 5,307.2k employed with known industry. Exposed 3344.5k of 5,307.2k. Cross-check from the national row (incl. suppressed cells): ISCO 1-4 = 3,375.7k of 5,320.3k = 63.4%. IMF: advanced economies ~60% (Cazzaniga et al. 2024); Netherlands 64.9% (same method); Israel 67.2% (IMF).",
+   "derived": true,
+   "tier": "estimate"
+  },
+  "ai_helped_share_total": {
+   "label": "Exposed, likely helped by AI",
+   "value": 43.2,
+   "unit": "percent",
+   "basis": "High exposure, high complementarity, share of employed persons 2025",
+   "source": "Derived: Eurostat lfsa_eisn2 (EU-LFS 2025, NACE section x ISCO-08 major group, Sweden) and lfsa_egai2d (ISCO 2-digit), with the IMF exposure/complementarity occupation mapping",
+   "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_egai2d?geo=SE&unit=THS_PER&age=Y_GE15&sex=T&time=2025",
+   "note": "ai_exposed_share_total minus ai_replace_share_total. Dominated by teaching, health, science/engineering and legal/social professionals, managers, and technicians other than ICT.",
+   "derived": true,
+   "tier": "estimate"
+  },
+  "ai_replace_share_total": {
+   "label": "Exposed, at risk of replacement",
+   "value": 19.8,
+   "unit": "percent",
+   "basis": "High exposure, low complementarity, share of employed persons 2025",
+   "source": "Derived: Eurostat lfsa_eisn2 (EU-LFS 2025, NACE section x ISCO-08 major group, Sweden) and lfsa_egai2d (ISCO 2-digit), with the IMF exposure/complementarity occupation mapping",
+   "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_egai2d?geo=SE&unit=THS_PER&age=Y_GE15&sex=T&time=2025",
+   "note": "Industry sum. Nationally from the 2-digit table: clerical 295.7k + business/admin professionals 408.5k + ICT professionals 296.8k + ICT technicians 64.8k = 1,065.8k = 20.0% of 5,320.3k. Sweden has few clerks (5.5% of jobs vs 8.2% in NL), so its at-risk share is lower than NL (23.7%) and Israel (23.1%, IMF).",
+   "derived": true,
+   "tier": "estimate"
+  },
+  "ai_low_share_total": {
+   "label": "Jobs with low AI exposure",
+   "value": 37.0,
+   "unit": "percent",
+   "basis": "Share of employed persons 2025 outside ISCO 1-4",
+   "source": "Derived: Eurostat lfsa_eisn2 (EU-LFS 2025, NACE section x ISCO-08 major group, Sweden) and lfsa_egai2d (ISCO 2-digit), with the IMF exposure/complementarity occupation mapping",
+   "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_eisn2?geo=SE&unit=THS_PER&age=Y_GE15&sex=T&time=2025",
+   "note": "100 - ai_exposed_share_total. Service & sales (867.1k), farm (80.6k), craft (452.1k), machine operators (292.8k), elementary (229.4k), armed forces (22.7k).",
+   "derived": true,
+   "tier": "estimate"
+  },
+  "ai_exposed_share_men": {
+   "label": "Men in AI-exposed jobs",
+   "value": 57.9,
+   "unit": "percent",
+   "basis": "Share of employed men (15+, 2025) in ISCO 1-4",
+   "source": "Derived: Eurostat lfsa_eisn2 (EU-LFS 2025, NACE section x ISCO-08 major group, Sweden) and lfsa_egai2d (ISCO 2-digit), with the IMF exposure/complementarity occupation mapping",
+   "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_eisn2?geo=SE&unit=THS_PER&age=Y_GE15&sex=M&sex=F&nace_r2=TOTAL&time=2025",
+   "note": "(187.1+776.7+534.1+116.8)/(2,793.2-5.5 no response) = 1,614.7/2,787.7 = 57.9%. Helped/at-risk split by sex not computed (2-digit by sex not used).",
+   "derived": true,
+   "tier": "estimate"
+  },
+  "ai_exposed_share_women": {
+   "label": "Women in AI-exposed jobs",
+   "value": 69.5,
+   "unit": "percent",
+   "basis": "Share of employed women (15+, 2025) in ISCO 1-4",
+   "source": "Derived: Eurostat lfsa_eisn2 (EU-LFS 2025, NACE section x ISCO-08 major group, Sweden) and lfsa_egai2d (ISCO 2-digit), with the IMF exposure/complementarity occupation mapping",
+   "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_eisn2?geo=SE&unit=THS_PER&age=Y_GE15&sex=M&sex=F&nace_r2=TOTAL&time=2025",
+   "note": "(149.7+998.2+434.2+178.9)/(2,535.7-3.1 no response, derived as 8.6 total - 5.5 men) = 1,761.0/2,532.6 = 69.5%. Women are more often professionals (998k vs 777k men, mostly teaching and health) and clerks (179k vs 117k).",
+   "derived": true,
+   "tier": "estimate"
+  },
+  "ai_exposure_manufacturing": {
+   "label": "Jobs highly exposed to AI: manufacturing",
+   "value": 54.0,
+   "unit": "percent",
+   "basis": "Share of all employed in NACE C in ISCO 1-4, EU-LFS 2025",
+   "source": "Derived: Eurostat lfsa_eisn2 (EU-LFS 2025, NACE section x ISCO-08 major group, Sweden) and lfsa_egai2d (ISCO 2-digit), with the IMF exposure/complementarity occupation mapping",
+   "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_eisn2?geo=SE&unit=THS_PER&age=Y_GE15&sex=T&time=2025",
+   "note": "LFS employed 499.9k. Clerical alone 6.6%. See ai_exposed_share_total for the rule.",
+   "derived": true,
+   "tier": "estimate"
+  },
+  "ai_replace_manufacturing": {
+   "label": "Exposed and at risk of replacement: manufacturing",
+   "value": 18.6,
+   "unit": "percent",
+   "basis": "High exposure, low complementarity, share of all employed in NACE C, EU-LFS 2025",
+   "source": "Derived: Eurostat lfsa_eisn2 (EU-LFS 2025, NACE section x ISCO-08 major group, Sweden) and lfsa_egai2d (ISCO 2-digit), with the IMF exposure/complementarity occupation mapping",
+   "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_egai2d?geo=SE&unit=THS_PER&age=Y_GE15&sex=T&time=2025",
+   "note": "Clerical + 61.0% of professionals (national share of ISCO 24+25 outside health/teaching) + 6.7% of technicians (ISCO 35). The national mix is a strong assumption for single industries. Likely helped: 35.4%.",
+   "derived": true,
+   "tier": "estimate"
+  },
+  "ai_exposed_persons_manufacturing": {
+   "label": "Workers in AI-exposed jobs: manufacturing",
+   "value": 304.8,
+   "unit": "persons_thousands",
+   "basis": "National-accounts employed persons in NACE C x LFS exposure share, 2025",
+   "source": "Derived: Eurostat nama_10_a64_e (employed persons, domestic concept, 2025) x ai_exposure_manufacturing",
+   "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_a64_e?geo=SE&na_item=EMP_DC&unit=THS_PER&time=2025",
+   "note": "565k (C) x 54.0%. Exposure share from LFS applied to national-accounts persons. LFS counts 499.9k in the same industries.",
+   "derived": true,
+   "tier": "estimate"
+  },
+  "ai_exposure_construction": {
+   "label": "Jobs highly exposed to AI: construction",
+   "value": 31.4,
+   "unit": "percent",
+   "basis": "Share of all employed in NACE F in ISCO 1-4, EU-LFS 2025",
+   "source": "Derived: Eurostat lfsa_eisn2 (EU-LFS 2025, NACE section x ISCO-08 major group, Sweden) and lfsa_egai2d (ISCO 2-digit), with the IMF exposure/complementarity occupation mapping",
+   "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_eisn2?geo=SE&unit=THS_PER&age=Y_GE15&sex=T&time=2025",
+   "note": "LFS employed 339.8k. Clerical alone 4.1%. See ai_exposed_share_total for the rule.",
+   "derived": true,
+   "tier": "estimate"
+  },
+  "ai_replace_construction": {
+   "label": "Exposed and at risk of replacement: construction",
+   "value": 7.9,
+   "unit": "percent",
+   "basis": "High exposure, low complementarity, share of all employed in NACE F, EU-LFS 2025",
+   "source": "Derived: Eurostat lfsa_eisn2 (EU-LFS 2025, NACE section x ISCO-08 major group, Sweden) and lfsa_egai2d (ISCO 2-digit), with the IMF exposure/complementarity occupation mapping",
+   "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_egai2d?geo=SE&unit=THS_PER&age=Y_GE15&sex=T&time=2025",
+   "note": "Clerical + 61.0% of professionals (national share of ISCO 24+25 outside health/teaching) + 6.7% of technicians (ISCO 35). The national mix is a strong assumption for single industries. Likely helped: 23.5%.",
+   "derived": true,
+   "tier": "estimate"
+  },
+  "ai_exposed_persons_construction": {
+   "label": "Workers in AI-exposed jobs: construction",
+   "value": 116.7,
+   "unit": "persons_thousands",
+   "basis": "National-accounts employed persons in NACE F x LFS exposure share, 2025",
+   "source": "Derived: Eurostat nama_10_a64_e (employed persons, domestic concept, 2025) x ai_exposure_construction",
+   "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_a64_e?geo=SE&na_item=EMP_DC&unit=THS_PER&time=2025",
+   "note": "372k (F) x 31.4%. Exposure share from LFS applied to national-accounts persons. LFS counts 339.8k in the same industries.",
+   "derived": true,
+   "tier": "estimate"
+  },
+  "ai_exposure_trade": {
+   "label": "Jobs highly exposed to AI: trade, hotels and restaurants",
+   "value": 42.8,
+   "unit": "percent",
+   "basis": "Share of all employed in NACE G+I in ISCO 1-4, EU-LFS 2025",
+   "source": "Derived: Eurostat lfsa_eisn2 (EU-LFS 2025, NACE section x ISCO-08 major group, Sweden) and lfsa_egai2d (ISCO 2-digit), with the IMF exposure/complementarity occupation mapping",
+   "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_eisn2?geo=SE&unit=THS_PER&age=Y_GE15&sex=T&time=2025",
+   "note": "LFS employed 687.3k. Clerical alone 7.1%. See ai_exposed_share_total for the rule. Excludes sales workers (ISCO 52), so trade is understated.",
+   "derived": true,
+   "tier": "estimate"
+  },
+  "ai_replace_trade": {
+   "label": "Exposed and at risk of replacement: trade, hotels and restaurants",
+   "value": 14.2,
+   "unit": "percent",
+   "basis": "High exposure, low complementarity, share of all employed in NACE G+I, EU-LFS 2025",
+   "source": "Derived: Eurostat lfsa_eisn2 (EU-LFS 2025, NACE section x ISCO-08 major group, Sweden) and lfsa_egai2d (ISCO 2-digit), with the IMF exposure/complementarity occupation mapping",
+   "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_egai2d?geo=SE&unit=THS_PER&age=Y_GE15&sex=T&time=2025",
+   "note": "Clerical + 61.0% of professionals (national share of ISCO 24+25 outside health/teaching) + 6.7% of technicians (ISCO 35). The national mix is a strong assumption for single industries. Likely helped: 28.6%.",
+   "derived": true,
+   "tier": "estimate"
+  },
+  "ai_exposed_persons_trade": {
+   "label": "Workers in AI-exposed jobs: trade, hotels and restaurants",
+   "value": 354.1,
+   "unit": "persons_thousands",
+   "basis": "National-accounts employed persons in NACE G+I x LFS exposure share, 2025",
+   "source": "Derived: Eurostat nama_10_a64_e (employed persons, domestic concept, 2025) x ai_exposure_trade",
+   "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_a64_e?geo=SE&na_item=EMP_DC&unit=THS_PER&time=2025",
+   "note": "828k (G+I) x 42.8%. Exposure share from LFS applied to national-accounts persons. LFS counts 687.3k in the same industries.",
+   "derived": true,
+   "tier": "estimate"
+  },
+  "ai_exposure_info_comm": {
+   "label": "Jobs highly exposed to AI: information & communication",
+   "value": 98.2,
+   "unit": "percent",
+   "basis": "Share of all employed in NACE J in ISCO 1-4, EU-LFS 2025",
+   "source": "Derived: Eurostat lfsa_eisn2 (EU-LFS 2025, NACE section x ISCO-08 major group, Sweden) and lfsa_egai2d (ISCO 2-digit), with the IMF exposure/complementarity occupation mapping",
+   "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_eisn2?geo=SE&unit=THS_PER&age=Y_GE15&sex=T&time=2025",
+   "note": "LFS employed 303.0k. Clerical alone 2.4%. See ai_exposed_share_total for the rule. ICT professionals are a much larger share of J than the national mix, so J at-risk is likely understated.",
+   "derived": true,
+   "tier": "estimate"
+  },
+  "ai_replace_info_comm": {
+   "label": "Exposed and at risk of replacement: information & communication",
+   "value": 48.7,
+   "unit": "percent",
+   "basis": "High exposure, low complementarity, share of all employed in NACE J, EU-LFS 2025",
+   "source": "Derived: Eurostat lfsa_eisn2 (EU-LFS 2025, NACE section x ISCO-08 major group, Sweden) and lfsa_egai2d (ISCO 2-digit), with the IMF exposure/complementarity occupation mapping",
+   "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_egai2d?geo=SE&unit=THS_PER&age=Y_GE15&sex=T&time=2025",
+   "note": "Clerical + 61.0% of professionals (national share of ISCO 24+25 outside health/teaching) + 6.7% of technicians (ISCO 35). The national mix is a strong assumption for single industries. Likely helped: 49.5%.",
+   "derived": true,
+   "tier": "estimate"
+  },
+  "ai_exposed_persons_info_comm": {
+   "label": "Workers in AI-exposed jobs: information & communication",
+   "value": 238.5,
+   "unit": "persons_thousands",
+   "basis": "National-accounts employed persons in NACE J x LFS exposure share, 2025",
+   "source": "Derived: Eurostat nama_10_a64_e (employed persons, domestic concept, 2025) x ai_exposure_info_comm",
+   "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_a64_e?geo=SE&na_item=EMP_DC&unit=THS_PER&time=2025",
+   "note": "243k (J) x 98.2%. Exposure share from LFS applied to national-accounts persons. LFS counts 303.0k in the same industries. National accounts put J at 243k vs 303k in LFS (classification of units differs), so this uses the lower count.",
+   "derived": true,
+   "tier": "estimate"
+  },
+  "ai_exposure_finance": {
+   "label": "Jobs highly exposed to AI: finance & insurance",
+   "value": 98.5,
+   "unit": "percent",
+   "basis": "Share of all employed in NACE K in ISCO 1-4, EU-LFS 2025",
+   "source": "Derived: Eurostat lfsa_eisn2 (EU-LFS 2025, NACE section x ISCO-08 major group, Sweden) and lfsa_egai2d (ISCO 2-digit), with the IMF exposure/complementarity occupation mapping",
+   "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_eisn2?geo=SE&unit=THS_PER&age=Y_GE15&sex=T&time=2025",
+   "note": "LFS employed 118.4k. Clerical alone 4.8%. See ai_exposed_share_total for the rule.",
+   "derived": true,
+   "tier": "estimate"
+  },
+  "ai_replace_finance": {
+   "label": "Exposed and at risk of replacement: finance & insurance",
+   "value": 31.5,
+   "unit": "percent",
+   "basis": "High exposure, low complementarity, share of all employed in NACE K, EU-LFS 2025",
+   "source": "Derived: Eurostat lfsa_eisn2 (EU-LFS 2025, NACE section x ISCO-08 major group, Sweden) and lfsa_egai2d (ISCO 2-digit), with the IMF exposure/complementarity occupation mapping",
+   "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_egai2d?geo=SE&unit=THS_PER&age=Y_GE15&sex=T&time=2025",
+   "note": "Clerical + 61.0% of professionals (national share of ISCO 24+25 outside health/teaching) + 6.7% of technicians (ISCO 35). The national mix is a strong assumption for single industries. Likely helped: 67.0%.",
+   "derived": true,
+   "tier": "estimate"
+  },
+  "ai_exposed_persons_finance": {
+   "label": "Workers in AI-exposed jobs: finance & insurance",
+   "value": 112.3,
+   "unit": "persons_thousands",
+   "basis": "National-accounts employed persons in NACE K x LFS exposure share, 2025",
+   "source": "Derived: Eurostat nama_10_a64_e (employed persons, domestic concept, 2025) x ai_exposure_finance",
+   "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_a64_e?geo=SE&na_item=EMP_DC&unit=THS_PER&time=2025",
+   "note": "114k (K) x 98.5%. Exposure share from LFS applied to national-accounts persons. LFS counts 118.4k in the same industries.",
+   "derived": true,
+   "tier": "estimate"
+  },
+  "ai_exposure_real_estate": {
+   "label": "Jobs highly exposed to AI: real estate",
+   "value": 67.4,
+   "unit": "percent",
+   "basis": "Share of all employed in NACE L in ISCO 1-4, EU-LFS 2025",
+   "source": "Derived: Eurostat lfsa_eisn2 (EU-LFS 2025, NACE section x ISCO-08 major group, Sweden) and lfsa_egai2d (ISCO 2-digit), with the IMF exposure/complementarity occupation mapping",
+   "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_eisn2?geo=SE&unit=THS_PER&age=Y_GE15&sex=T&time=2025",
+   "note": "LFS employed 92.7k. Clerical alone 9.3%. See ai_exposed_share_total for the rule.",
+   "derived": true,
+   "tier": "estimate"
+  },
+  "ai_replace_real_estate": {
+   "label": "Exposed and at risk of replacement: real estate",
+   "value": 18.0,
+   "unit": "percent",
+   "basis": "High exposure, low complementarity, share of all employed in NACE L, EU-LFS 2025",
+   "source": "Derived: Eurostat lfsa_eisn2 (EU-LFS 2025, NACE section x ISCO-08 major group, Sweden) and lfsa_egai2d (ISCO 2-digit), with the IMF exposure/complementarity occupation mapping",
+   "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_egai2d?geo=SE&unit=THS_PER&age=Y_GE15&sex=T&time=2025",
+   "note": "Clerical + 61.0% of professionals (national share of ISCO 24+25 outside health/teaching) + 6.7% of technicians (ISCO 35). The national mix is a strong assumption for single industries. Likely helped: 49.5%.",
+   "derived": true,
+   "tier": "estimate"
+  },
+  "ai_exposed_persons_real_estate": {
+   "label": "Workers in AI-exposed jobs: real estate",
+   "value": 60.7,
+   "unit": "persons_thousands",
+   "basis": "National-accounts employed persons in NACE L x LFS exposure share, 2025",
+   "source": "Derived: Eurostat nama_10_a64_e (employed persons, domestic concept, 2025) x ai_exposure_real_estate",
+   "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_a64_e?geo=SE&na_item=EMP_DC&unit=THS_PER&time=2025",
+   "note": "90k (L) x 67.4%. Exposure share from LFS applied to national-accounts persons. LFS counts 92.7k in the same industries.",
+   "derived": true,
+   "tier": "estimate"
+  },
+  "ai_exposure_public_services": {
+   "label": "Jobs highly exposed to AI: public administration, education & health",
+   "value": 69.2,
+   "unit": "percent",
+   "basis": "Share of all employed in NACE O+P+Q in ISCO 1-4, EU-LFS 2025",
+   "source": "Derived: Eurostat lfsa_eisn2 (EU-LFS 2025, NACE section x ISCO-08 major group, Sweden) and lfsa_egai2d (ISCO 2-digit), with the IMF exposure/complementarity occupation mapping",
+   "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_eisn2?geo=SE&unit=THS_PER&age=Y_GE15&sex=T&time=2025",
+   "note": "LFS employed 1797.6k. Clerical alone 2.4%. See ai_exposed_share_total for the rule. Teaching (339.4k) and health (278.9k) professionals are counted as helped.",
+   "derived": true,
+   "tier": "estimate"
+  },
+  "ai_replace_public_services": {
+   "label": "Exposed and at risk of replacement: public administration, education & health",
+   "value": 12.4,
+   "unit": "percent",
+   "basis": "High exposure, low complementarity, share of all employed in NACE O+P+Q, EU-LFS 2025",
+   "source": "Derived: Eurostat lfsa_eisn2 (EU-LFS 2025, NACE section x ISCO-08 major group, Sweden) and lfsa_egai2d (ISCO 2-digit), with the IMF exposure/complementarity occupation mapping",
+   "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_egai2d?geo=SE&unit=THS_PER&age=Y_GE15&sex=T&time=2025",
+   "note": "Clerical + 61.0% of professionals (national share of ISCO 24+25 outside health/teaching) + 6.7% of technicians (ISCO 35). The national mix is a strong assumption for single industries. Likely helped: 56.8%.",
+   "derived": true,
+   "tier": "estimate"
+  },
+  "ai_exposed_persons_public_services": {
+   "label": "Workers in AI-exposed jobs: public administration, education & health",
+   "value": 1231.5,
+   "unit": "persons_thousands",
+   "basis": "National-accounts employed persons in NACE O+P+Q x LFS exposure share, 2025",
+   "source": "Derived: Eurostat nama_10_a64_e (employed persons, domestic concept, 2025) x ai_exposure_public_services",
+   "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_a64_e?geo=SE&na_item=EMP_DC&unit=THS_PER&time=2025",
+   "note": "1779k (O+P+Q) x 69.2%. Exposure share from LFS applied to national-accounts persons. LFS counts 1797.6k in the same industries.",
+   "derived": true,
+   "tier": "estimate"
+  },
+  "ai_exposure_agriculture": {
+   "label": "Jobs highly exposed to AI: agriculture, forestry & fishing",
+   "value": 11.9,
+   "unit": "percent",
+   "basis": "Share of all employed in NACE A in ISCO 1-4, EU-LFS 2025",
+   "source": "Derived: Eurostat lfsa_eisn2 (EU-LFS 2025, NACE section x ISCO-08 major group, Sweden) and lfsa_egai2d (ISCO 2-digit), with the IMF exposure/complementarity occupation mapping",
+   "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_eisn2?geo=SE&unit=THS_PER&age=Y_GE15&sex=T&time=2025",
+   "note": "LFS employed 88.6k. Clerical alone 0.0%. See ai_exposed_share_total for the rule. Clerical and several cells suppressed by SCB (7.8k of 88.6k unpublished), so understated.",
+   "derived": true,
+   "tier": "estimate"
+  },
+  "ai_replace_agriculture": {
+   "label": "Exposed and at risk of replacement: agriculture, forestry & fishing",
+   "value": 4.0,
+   "unit": "percent",
+   "basis": "High exposure, low complementarity, share of all employed in NACE A, EU-LFS 2025",
+   "source": "Derived: Eurostat lfsa_eisn2 (EU-LFS 2025, NACE section x ISCO-08 major group, Sweden) and lfsa_egai2d (ISCO 2-digit), with the IMF exposure/complementarity occupation mapping",
+   "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_egai2d?geo=SE&unit=THS_PER&age=Y_GE15&sex=T&time=2025",
+   "note": "Clerical + 61.0% of professionals (national share of ISCO 24+25 outside health/teaching) + 6.7% of technicians (ISCO 35). The national mix is a strong assumption for single industries. Likely helped: 7.9%.",
+   "derived": true,
+   "tier": "estimate"
+  },
+  "ai_exposed_persons_agriculture": {
+   "label": "Workers in AI-exposed jobs: agriculture, forestry & fishing",
+   "value": 16.5,
+   "unit": "persons_thousands",
+   "basis": "National-accounts employed persons in NACE A x LFS exposure share, 2025",
+   "source": "Derived: Eurostat nama_10_a64_e (employed persons, domestic concept, 2025) x ai_exposure_agriculture",
+   "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_a64_e?geo=SE&na_item=EMP_DC&unit=THS_PER&time=2025",
+   "note": "139k (A) x 11.9%. Exposure share from LFS applied to national-accounts persons. LFS counts 88.6k in the same industries.",
+   "derived": true,
+   "tier": "estimate"
+  },
+  "ai_exposure_other": {
+   "label": "Jobs highly exposed to AI: other industries",
+   "value": 68.3,
+   "unit": "percent",
+   "basis": "Share of all employed in NACE B, D, E, H, M, N, R-U in ISCO 1-4, EU-LFS 2025",
+   "source": "Derived: Eurostat lfsa_eisn2 (EU-LFS 2025, NACE section x ISCO-08 major group, Sweden) and lfsa_egai2d (ISCO 2-digit), with the IMF exposure/complementarity occupation mapping",
+   "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_eisn2?geo=SE&unit=THS_PER&age=Y_GE15&sex=T&time=2025",
+   "note": "LFS employed 1379.9k. Clerical alone 9.2%. See ai_exposed_share_total for the rule. Combines transport H (exposed 37.4%), professional M and admin N (80.0%), mining/energy/water B-E (49.2%) and R-U (66.8%).",
+   "derived": true,
+   "tier": "estimate"
+  },
+  "ai_replace_other": {
+   "label": "Exposed and at risk of replacement: other industries",
+   "value": 29.4,
+   "unit": "percent",
+   "basis": "High exposure, low complementarity, share of all employed in NACE B, D, E, H, M, N, R-U, EU-LFS 2025",
+   "source": "Derived: Eurostat lfsa_eisn2 (EU-LFS 2025, NACE section x ISCO-08 major group, Sweden) and lfsa_egai2d (ISCO 2-digit), with the IMF exposure/complementarity occupation mapping",
+   "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_egai2d?geo=SE&unit=THS_PER&age=Y_GE15&sex=T&time=2025",
+   "note": "Clerical + 61.0% of professionals (national share of ISCO 24+25 outside health/teaching) + 6.7% of technicians (ISCO 35). The national mix is a strong assumption for single industries. Likely helped: 38.9%.",
+   "derived": true,
+   "tier": "estimate"
+  },
+  "ai_exposed_persons_other": {
+   "label": "Workers in AI-exposed jobs: other industries",
+   "value": 889.0,
+   "unit": "persons_thousands",
+   "basis": "National-accounts employed persons in NACE B, D, E, H, M, N, R-U x LFS exposure share, 2025",
+   "source": "Derived: Eurostat nama_10_a64_e (employed persons, domestic concept, 2025) x ai_exposure_other",
+   "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_a64_e?geo=SE&na_item=EMP_DC&unit=THS_PER&time=2025",
+   "note": "1301k (B+D+E+H+M+N+R+S+T) x 68.3%. Exposure share from LFS applied to national-accounts persons. LFS counts 1379.9k in the same industries.",
+   "derived": true,
+   "tier": "estimate"
+  },
+  "ai_exposed_persons_total": {
+   "label": "Workers in AI-exposed jobs",
+   "value": 3324.1,
+   "unit": "persons_thousands",
+   "basis": "Sum of industry estimates (national-accounts persons 2025, 5,432k)",
+   "source": "Derived: sum of ai_exposed_persons_<industry>",
+   "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_a64_e?geo=SE&na_item=EMP_DC&unit=THS_PER&time=2025",
+   "note": "= 61.2% of 5,432k employed persons (nama_10_a64_e, EMP_DC).",
+   "derived": true,
+   "tier": "estimate"
+  },
+  "ai_replace_persons_total": {
+   "label": "Workers in exposed jobs at risk of replacement",
+   "value": 1031.5,
+   "unit": "persons_thousands",
+   "basis": "Sum over industries of national-accounts persons x ai_replace_<industry>",
+   "source": "Derived: nama_10_a64_e x ai_replace_<industry>",
+   "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_a64_e?geo=SE&na_item=EMP_DC&unit=THS_PER&time=2025",
+   "note": "= 19.0% of 5,432k employed persons.",
+   "derived": true,
+   "tier": "estimate"
+  },
+  "ai_helped_persons_total": {
+   "label": "Workers in exposed jobs likely helped by AI",
+   "value": 2292.6,
+   "unit": "persons_thousands",
+   "basis": "ai_exposed_persons_total - ai_replace_persons_total",
+   "source": "Derived",
+   "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_a64_e?geo=SE&na_item=EMP_DC&unit=THS_PER&time=2025",
+   "note": "3324.1 - 1031.5.",
+   "derived": true,
+   "tier": "estimate"
+  },
+  "ki_ai_exposed_top_quarter_share": {
+   "label": "Most AI-exposed quarter of the economy (Tillväxtanalys/KI)",
+   "value": 25,
+   "unit": "percent",
+   "basis": "Share of employment in the most AI-exposed quartile (definition, not an estimate)",
+   "source": "Konjunkturinstitutet, Lönebildningsrapporten 2026, fördjupning \"Effekter av generativ AI i de nordiska länderna\", p.65 (PDF p.66), citing Nordström-Skans & Romin (2026), Tillväxtanalys Rapport 2026:17",
+   "url": "https://www.konj.se/media/eiqmkwl5/lonebildningsrapporten-2026.pdf",
+   "note": "Text: 'den fjärdedel av ekonomin som är mest AI-exponerad består av högutbildad personal i storstäder i tjänstesektorn'. The 25% is a quartile cut, not a measured share; kept for the profile (highly educated, big-city service workers). KI's conclusion: generative AI has not caused a larger structural change for the economy as a whole; employment growth has fallen for 22-25-year-olds in more exposed occupations (Lodefalk et al. 2026, Swedish register data), while older workers' employment rose. No Swedish official body publishes a single 'share of workers exposed' figure comparable to the IMF measure.",
+   "derived": false,
+   "tier": "official"
+  },
+  "ai_firms_using_2025": {
+   "label": "Firms using AI, 2025",
+   "value": 35.04,
+   "unit": "percent",
+   "basis": "Share of enterprises with 10+ employed persons using at least one AI technology, 2025 (all activities except agriculture, mining and finance)",
+   "source": "Eurostat isoc_eb_ai (E_AI_TANY, GE10, C10-S951_X_K), from SCB ICT usage in enterprises survey",
+   "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_eb_ai?geo=SE&geo=EU27_2020&indic_is=E_AI_TANY&unit=PC_ENT&nace_r2=C10-S951_X_K&sinceTimePeriod=2024",
+   "note": "2024: 25.09%. By size: 10-49 30.74%, 50-249 49.6%, 250+ 71.87%. SCB (NV0116M/AiTeknikerTypN) rounds to 35%. Firms with 0-9 employees: 17.12%. Sweden is among the top EU countries (EU 19.95%).",
+   "derived": false,
+   "tier": "official"
+  },
+  "ai_firms_using_eu_2025": {
+   "label": "Firms using AI, EU-27, 2025",
+   "value": 19.95,
+   "unit": "percent",
+   "basis": "EU-27 share of enterprises (10+) using at least one AI technology, 2025",
+   "source": "Eurostat isoc_eb_ai (E_AI_TANY, GE10)",
+   "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_eb_ai?geo=SE&geo=EU27_2020&indic_is=E_AI_TANY&unit=PC_ENT&nace_r2=C10-S951_X_K&sinceTimePeriod=2024",
+   "note": "2024: 13.48%. Large firms (250+): 55.03%.",
+   "derived": false,
+   "tier": "official"
+  },
+  "ai_firms_using_genai_text_2025": {
+   "label": "Firms using generative AI for text, 2025",
+   "value": 19.73,
+   "unit": "percent",
+   "basis": "Share of enterprises (10+) using AI that generates written or spoken language (E_AI_TNLG), 2025",
+   "source": "Eurostat isoc_eb_ai (E_AI_TNLG, GE10)",
+   "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_eb_ai?geo=SE&geo=EU27_2020&indic_is=E_AI_TNLG&unit=PC_ENT&size_emp=GE10&nace_r2=C10-S951_X_K&time=2025",
+   "note": "EU-27: 8.76%. SCB (natural language generation) 20%.",
+   "derived": false,
+   "tier": "official"
+  },
+  "ai_firms_using_manufacturing": {
+   "label": "Firms using AI: manufacturing, 2025",
+   "value": 32.86,
+   "unit": "percent",
+   "basis": "Share of enterprises (10+) in NACE C using at least one AI technology, 2025",
+   "source": "Eurostat isoc_eb_ain2 (E_AI_TANY, GE10)",
+   "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_eb_ain2?geo=SE&indic_is=E_AI_TANY&unit=PC_ENT&size_emp=GE10&time=2025",
+   "note": "Pharma/chemicals higher (C20 48.1%), computers and electronics C26 50.0%; food C10-C12 21.4%.",
+   "derived": false,
+   "tier": "official"
+  },
+  "ai_firms_using_construction": {
+   "label": "Firms using AI: construction, 2025",
+   "value": 14.9,
+   "unit": "percent",
+   "basis": "Share of enterprises (10+) in NACE F using at least one AI technology, 2025",
+   "source": "Eurostat isoc_eb_ain2 (E_AI_TANY, GE10)",
+   "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_eb_ain2?geo=SE&indic_is=E_AI_TANY&unit=PC_ENT&size_emp=GE10&time=2025",
+   "note": "",
+   "derived": false,
+   "tier": "official"
+  },
+  "ai_firms_using_wholesale_retail": {
+   "label": "Firms using AI: wholesale & retail, 2025",
+   "value": 33.13,
+   "unit": "percent",
+   "basis": "Share of enterprises (10+) in NACE G using at least one AI technology, 2025",
+   "source": "Eurostat isoc_eb_ain2 (E_AI_TANY, GE10)",
+   "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_eb_ain2?geo=SE&indic_is=E_AI_TANY&unit=PC_ENT&size_emp=GE10&time=2025",
+   "note": "Wholesale G46 46.9%, retail G47 23.6%.",
+   "derived": false,
+   "tier": "official"
+  },
+  "ai_firms_using_information_communication": {
+   "label": "Firms using AI: information & communication, 2025",
+   "value": 87.87,
+   "unit": "percent",
+   "basis": "Share of enterprises (10+) in NACE J using at least one AI technology, 2025",
+   "source": "Eurostat isoc_eb_ain2 (E_AI_TANY, GE10)",
+   "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_eb_ain2?geo=SE&indic_is=E_AI_TANY&unit=PC_ENT&size_emp=GE10&time=2025",
+   "note": "Computer programming and consultancy J62-J63 89.6%. ICT sector total 85.37%.",
+   "derived": false,
+   "tier": "official"
+  },
+  "ai_firms_using_professional": {
+   "label": "Firms using AI: professional, scientific & technical, 2025",
+   "value": 64.88,
+   "unit": "percent",
+   "basis": "Share of enterprises (10+) in NACE M using at least one AI technology, 2025",
+   "source": "Eurostat isoc_eb_ain2 (E_AI_TANY, GE10)",
+   "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_eb_ain2?geo=SE&indic_is=E_AI_TANY&unit=PC_ENT&size_emp=GE10&time=2025",
+   "note": "Scientific R&D M72 68.5%.",
+   "derived": false,
+   "tier": "official"
+  },
+  "ai_firms_using_transport": {
+   "label": "Firms using AI: transport & storage, 2025",
+   "value": 12.17,
+   "unit": "percent",
+   "basis": "Share of enterprises (10+) in NACE H using at least one AI technology, 2025",
+   "source": "Eurostat isoc_eb_ain2 (E_AI_TANY, GE10)",
+   "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_eb_ain2?geo=SE&indic_is=E_AI_TANY&unit=PC_ENT&size_emp=GE10&time=2025",
+   "note": "Lowest of all industries.",
+   "derived": false,
+   "tier": "official"
+  },
+  "ai_firms_using_accommodation_food": {
+   "label": "Firms using AI: accommodation & food, 2025",
+   "value": 23.74,
+   "unit": "percent",
+   "basis": "Share of enterprises (10+) in NACE I using at least one AI technology, 2025",
+   "source": "Eurostat isoc_eb_ain2 (E_AI_TANY, GE10)",
+   "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_eb_ain2?geo=SE&indic_is=E_AI_TANY&unit=PC_ENT&size_emp=GE10&time=2025",
+   "note": "Accommodation I55 40.7%.",
+   "derived": false,
+   "tier": "official"
+  },
+  "ai_firms_using_admin_support": {
+   "label": "Firms using AI: administrative & support services, 2025",
+   "value": 31.61,
+   "unit": "percent",
+   "basis": "Share of enterprises (10+) in NACE N using at least one AI technology, 2025",
+   "source": "Eurostat isoc_eb_ain2 (E_AI_TANY, GE10)",
+   "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_eb_ain2?geo=SE&indic_is=E_AI_TANY&unit=PC_ENT&size_emp=GE10&time=2025",
+   "note": "",
+   "derived": false,
+   "tier": "official"
+  },
+  "ai_firms_using_energy_water": {
+   "label": "Firms using AI: electricity, gas & water, 2025",
+   "value": 44.01,
+   "unit": "percent",
+   "basis": "Share of enterprises (10+) in NACE D_E using at least one AI technology, 2025",
+   "source": "Eurostat isoc_eb_ain2 (E_AI_TANY, GE10)",
+   "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_eb_ain2?geo=SE&indic_is=E_AI_TANY&unit=PC_ENT&size_emp=GE10&time=2025",
+   "note": "Electricity D35 53.4%; water/waste E 36.2%.",
+   "derived": false,
+   "tier": "official"
+  },
+  "ai_firms_using_real_estate": {
+   "label": "Firms using AI: real estate, 2025",
+   "value": 56.44,
+   "unit": "percent",
+   "basis": "Share of enterprises (10+) in NACE L using at least one AI technology, 2025",
+   "source": "Eurostat isoc_eb_ain2 (E_AI_TANY, GE10)",
+   "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_eb_ain2?geo=SE&indic_is=E_AI_TANY&unit=PC_ENT&size_emp=GE10&time=2025",
+   "note": "",
+   "derived": false,
+   "tier": "official"
+  },
+  "ai_firms_using_ict_sector": {
+   "label": "Firms using AI: ICT sector, 2025",
+   "value": 85.37,
+   "unit": "percent",
+   "basis": "Share of ICT-sector enterprises (10+) using AI, 2025",
+   "source": "Eurostat isoc_eb_ain2 (E_AI_TANY, GE10, ICT)",
+   "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_eb_ain2?geo=SE&indic_is=E_AI_TANY&unit=PC_ENT&size_emp=GE10&time=2025",
+   "note": "Closest Swedish analogue to NL ai_firms_using_hightech_services.",
+   "derived": false,
+   "tier": "official"
+  },
+  "ai_firms_using_2026": {
+   "label": "Firms using AI, 2026",
+   "value": 49,
+   "unit": "percent",
+   "basis": "Share of enterprises (10+) using at least one AI technology, 2026 (SCB, SNI 2025)",
+   "source": "SCB, IT-användning i företag 2026, table NV0116M/AiTeknikerTypSNI2025 (published 10-Dec-2026)",
+   "url": "https://api.scb.se/OV0104/v1/doris/sv/ssd/NV/NV0116/NV0116M/AiTeknikerTypSNI2025",
+   "note": "Up from 35% in 2025. New industry classification (SNI 2025 = NACE Rev. 2.1) and wider coverage, so not fully comparable. 10-49: 44%, 50-249: 65%, 250+: 85%; ICT sector 91%; finance 77%; construction 36%; transport 25%; manufacturing 46%.",
+   "derived": false,
+   "tier": "official"
+  },
+  "ai_firms_using_financial_services_2026": {
+   "label": "Firms using AI: finance & insurance, 2026",
+   "value": 77,
+   "unit": "percent",
+   "basis": "Share of enterprises (10+) in finance & insurance (SNI 2025 section L = 64-66) using AI, 2026",
+   "source": "SCB NV0116M/AiTeknikerTypSNI2025",
+   "url": "https://api.scb.se/OV0104/v1/doris/sv/ssd/NV/NV0116/NV0116M/AiTeknikerTypSNI2025",
+   "note": "Eurostat 2025 does not cover finance; SCB 2026 does. Note SNI 2025 letters differ from NACE Rev. 2 (finance is L, real estate M).",
+   "derived": false,
+   "tier": "official"
+  },
+  "klarna_ipo_raise": {
+   "label": "Klarna NYSE IPO, total raised",
+   "value": 1.372,
+   "unit": "USD_bn",
+   "basis": "34,311,274 ordinary shares at $40.00, NYSE (KLAR), September 2025",
+   "source": "Klarna Group plc final prospectus (Form 424B4), filed 10-Sep-2025, cover page",
+   "url": "https://www.sec.gov/Archives/edgar/data/2003292/000200329225000052/klarnagroupplc424b4.htm",
+   "note": "= 34.311m x $40 (derived). Klarna itself sold only 5,000,000 shares ($200m gross, ~$169m net); 29.3m shares were sold by existing shareholders. Underwriters had an option for 5.15m more. Klarna redomiciled from Sweden to the UK in May 2024 but runs from Stockholm (largest office, 189,714 sq ft).",
+   "derived": true,
+   "tier": "industry"
+  },
+  "klarna_ipo_valuation": {
+   "label": "Klarna valuation at IPO price",
+   "value": 15.09,
+   "unit": "USD_bn",
+   "basis": "Ordinary shares outstanding after the offering x $40 IPO price",
+   "source": "Klarna Group plc 424B4 (Dilution section: 342,943,771 existing + 34,311,274 new-investor shares)",
+   "url": "https://www.sec.gov/Archives/edgar/data/2003292/000200329225000052/klarnagroupplc424b4.htm",
+   "note": "377.3m shares x $40 = $15.09bn (derived, basic shares, excludes options/RSUs).",
+   "derived": true,
+   "tier": "industry"
+  },
+  "klarna_employees_2025": {
+   "label": "Klarna full-time employees (June 2025)",
+   "value": 3.098,
+   "unit": "persons_thousands",
+   "basis": "Full-time employees, 30-Jun-2025",
+   "source": "Klarna 424B4, Employees section",
+   "url": "https://www.sec.gov/Archives/edgar/data/2003292/000200329225000052/klarnagroupplc424b4.htm",
+   "note": "Down from 3,422 (Dec 2024), 4,352 (2023), 5,527 (2022). Prospectus: 'The reduction ... resulted from our strategic decision to reduce our overall headcount and drive operational efficiency by leveraging AI'. 96% of employees used generative AI daily (Aug 2024). About half of positions are engineering/data science.",
+   "derived": false,
+   "tier": "industry"
+  },
+  "klarna_revenue_2024": {
+   "label": "Klarna revenue 2024",
+   "value": 2.811,
+   "unit": "USD_bn",
+   "basis": "Total revenue, year 2024",
+   "source": "Klarna 424B4, summary consolidated financial data",
+   "url": "https://www.sec.gov/Archives/edgar/data/2003292/000200329225000052/klarnagroupplc424b4.htm",
+   "note": "H1 2025: $1.524bn (+15%). 2023: $2.276bn.",
+   "derived": false,
+   "tier": "industry"
+  },
+  "lovable_series_a_2025": {
+   "label": "Lovable Series A (July 2025)",
+   "value": 0.2,
+   "unit": "USD_bn",
+   "basis": "Equity raised, 17-Jul-2025",
+   "source": "Lovable blog, \"Lovable Raises $200M, Valued at $1.8B, Just Eight Months After Launch\"",
+   "url": "https://lovable.dev/blog/200m-series-a-fundraise",
+   "note": "Text: '$200M at a $1.8B valuation from Accel, with participation from 20VC, byFounders, Creandum, Hummingbird, Visionaries Club'. Stockholm-based AI app builder ('vibe coding'). Also $15m pre-Series A (Feb 2025).",
+   "derived": false,
+   "tier": "industry"
+  },
+  "lovable_valuation_jul_2025": {
+   "label": "Lovable valuation (July 2025)",
+   "value": 1.8,
+   "unit": "USD_bn",
+   "basis": "Post-money valuation at Series A",
+   "source": "Lovable blog (Series A)",
+   "url": "https://lovable.dev/blog/200m-series-a-fundraise",
+   "note": "",
+   "derived": false,
+   "tier": "industry"
+  },
+  "lovable_series_b_2025": {
+   "label": "Lovable Series B (December 2025)",
+   "value": 0.33,
+   "unit": "USD_bn",
+   "basis": "Equity raised, 18-Dec-2025",
+   "source": "Lovable blog, \"Lovable raises $330M to power the age of the builder\"",
+   "url": "https://lovable.dev/blog/series-b",
+   "note": "Led by CapitalG and Menlo Ventures (Anthology fund); with NVentures (Nvidia), Salesforce Ventures, Databricks Ventures, Khosla, DST Global, EQT Growth; returning Accel, Creandum.",
+   "derived": false,
+   "tier": "industry"
+  },
+  "lovable_valuation_dec_2025": {
+   "label": "Lovable valuation (December 2025)",
+   "value": 6.6,
+   "unit": "USD_bn",
+   "basis": "Valuation at Series B",
+   "source": "Lovable blog (Series B)",
+   "url": "https://lovable.dev/blog/series-b",
+   "note": "Text: 'raised $330 million in Series B funding at a $6.6 billion valuation'. 3.7x in five months.",
+   "derived": false,
+   "tier": "industry"
+  },
+  "lovable_capital_raised_2025": {
+   "label": "Capital raised by Lovable in 2025",
+   "value": 0.545,
+   "unit": "USD_bn",
+   "basis": "Sum of 2025 rounds: $15m + $200m + $330m",
+   "source": "Lovable blog posts (Feb, Jul, Dec 2025)",
+   "url": "https://lovable.dev/blog",
+   "note": "0.015 + 0.2 + 0.33 = 0.545 (derived). Sources: https://lovable.dev/blog/fundraise-series-a-announcement, https://lovable.dev/blog/200m-series-a-fundraise, https://lovable.dev/blog/series-b",
+   "derived": true,
+   "tier": "industry"
+  },
+  "lovable_arr_jul_2025": {
+   "label": "Lovable annual recurring revenue (July 2025)",
+   "value": 0.1,
+   "unit": "USD_bn",
+   "basis": "ARR reported 23-Jul-2025",
+   "source": "Lovable blog, \"$100M ARR & Lovable Agent\"",
+   "url": "https://lovable.dev/blog/agent",
+   "note": "$10m ARR in January 2025 (two months after launch): https://lovable.dev/blog/2025-01-29-zero-to-10m-arr-in-2-months. Later ARR figures (press) not verified here.",
+   "derived": false,
+   "tier": "industry"
+  },
+  "spotify_revenue_2025": {
+   "label": "Spotify revenue 2025",
+   "value": 190.21,
+   "unit": "LCU_bn",
+   "basis": "Group revenue 2025, EUR 17,186m converted at the Riksbank 2025 average EUR/SEK 11.0677",
+   "source": "Spotify Technology S.A., Form 20-F 2025 (filed 10-Feb-2026), consolidated statement of operations p.F-4; Riksbank SEKEURPMI",
+   "url": "https://www.sec.gov/Archives/edgar/data/1639920/000162828026006874/ck0001639920-20251231.htm",
+   "note": "EUR 17.186bn x 11.0677 = SEK 190.2bn (derived) = USD 19.37bn at 9.8191 SEK/USD. 2024: EUR 15.673bn. Operating income EUR 2.198bn; net income EUR 2.212bn. Revenue booked mostly abroad (US EUR 6.47bn); the parent is in Luxembourg, the operating company Spotify AB in Stockholm. Royalties paid to rights holders are in cost of revenue (EUR 11.69bn).",
+   "derived": true,
+   "tier": "industry"
+  },
+  "spotify_employees_sweden": {
+   "label": "Spotify employees in Sweden (2025 average)",
+   "value": 1.271,
+   "unit": "persons_thousands",
+   "basis": "Average employees located in Sweden, 2025",
+   "source": "Spotify 20-F 2025, Item 6.D Employees",
+   "url": "https://www.sec.gov/Archives/edgar/data/1639920/000162828026006874/ck0001639920-20251231.htm",
+   "note": "Of 7,287 average full-time employees (17%). 2024: 1,397; 2023: 1,706. US 3,466.",
+   "derived": false,
+   "tier": "industry"
+  },
+  "data_centers_electricity_gwh_2024": {
+   "label": "Data centres electricity use, 2024",
+   "value": 2640.1,
+   "unit": "count",
+   "basis": "GWh used by data centres (NACE J63.11), 2024",
+   "source": "Eurostat isoc_env_ict_nrg (Data centres electricity consumption)",
+   "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_env_ict_nrg?geo=SE",
+   "note": "Unit is GWh (no GWh unit in schema; shown as count). 2023: 2,199.5; 2022: 3,000.0 (rounded). 2025 not yet published.",
+   "derived": false,
+   "tier": "official"
+  },
+  "data_centers_electricity_share_2024": {
+   "label": "Data centres share of electricity use, 2024",
+   "value": 2.1,
+   "unit": "percent",
+   "basis": "Data-centre electricity / final electricity consumption, 2024",
+   "source": "Derived: Eurostat isoc_env_ict_nrg / nrg_cb_e (FC, E7000)",
+   "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nrg_cb_e?geo=SE&siec=E7000&nrg_bal=FC&time=2024",
+   "note": "2,640.1 / 124,677.6 GWh = 2.12%. Final electricity consumption 2025: 122,706 GWh; gross production 2025: 170,460 GWh (Sweden is a large net exporter of power). NL: 5.0%.",
+   "derived": true,
+   "tier": "official"
+  },
+  "ai_national_program_budget": {
+   "label": "Government AI and digitalisation reforms, 2026",
+   "value": 0.54,
+   "unit": "LCU_bn",
+   "basis": "Budget bill for 2026, reform table line \"AI och digitalisering\", SEK bn in 2026",
+   "source": "Prop. 2025/26:1 Budgetpropositionen för 2026, Finansplanen, Tabell 1.1 Reformtabell, p.13",
+   "url": "https://data.riksdagen.se/fil/10E730B2-82CD-48C8-B5B8-350CB2AF78C4",
+   "note": "2027: 0.57bn; 2028: 0.59bn. Includes an 'AI-verkstad' for public administration (SEK 100m each via Skatteverket and Försäkringskassan, p.145/148), co-funding of the Swedish AI factory supercomputers via Vetenskapsrådet and Vinnova, and a data steward at SCB (p.27). AI-kommissionen (SOU 2025:12, Nov 2024) had proposed much more; its figures not verified here.",
+   "derived": false,
+   "tier": "official"
+  },
+  "ai_factory_sweden_gov": {
+   "label": "Swedish AI factory: state co-funding via Vetenskapsrådet",
+   "value": 0.08,
+   "unit": "LCU_bn",
+   "basis": "SEK 80m a year 2026-2028, budget bill line \"Medfinansiering av den svenska AI-fabriken\" (UO16, anslag 3:1)",
+   "source": "Prop. 2025/26:1, Finansplanen, p.149",
+   "url": "https://data.riksdagen.se/fil/10E730B2-82CD-48C8-B5B8-350CB2AF78C4",
+   "note": "Sweden AI Factory (EuroHPC; hosted by NAISS with RISE; hubs in Stockholm and Linköping). Services since April 2025; a dedicated AI-optimised supercomputer (Mimer successor) is being installed in Linköping, online 2027 (https://www.eurohpc-ju.europa.eu/ai-factories/sweden_en). Vinnova co-funding for firms' compute use is a separate line. Total project budget (EU + national) not found.",
+   "derived": false,
+   "tier": "official"
+  },
+  "hightech_goods_imports": {
+   "label": "Imports of computers, telecom and electronic parts",
+   "value": 185.52,
+   "unit": "LCU_bn",
+   "basis": "Goods imports SITC 75 (office machines and computers) + 76 (telecom and sound equipment) + 776 (semiconductors, valves), 2025, adjusted for non-response",
+   "source": "SCB, Foreign trade of goods, table HA0201D/ImpExpSITCTotAr (Imports of goods by SITC, year)",
+   "url": "https://api.scb.se/OV0104/v1/doris/en/ssd/HA/HA0201/HA0201D/ImpExpSITCTotAr",
+   "note": "75: 71.555bn (of which computers 752: 62.653bn) + 76: 100.336bn (telecom 764: 86.158bn) + 776: 13.625bn = 185.52bn (2024: 187.50bn). Exports of the same groups 2025: 28.19 + 73.47 + 7.97 = 109.63bn (Ericsson). Total goods imports 1,988.6bn. POST query: VarugruppSITCrev3 in [75,76,776], Tid 2025.",
+   "derived": true,
+   "tier": "official"
+  },
+  "primary_income_payments": {
+   "label": "Primary income paid abroad",
+   "value": 693.91,
+   "unit": "LCU_bn",
+   "basis": "Primary income debit (IN1), balance of payments, 2025",
+   "source": "Eurostat bop_c6_a (BPM6), Sweden, IN1, DEB",
+   "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/bop_c6_a?geo=SE&partner=WRL_REST&currency=MIO_NAC&sector10=S1&sectpart=S1&bop_item=IN1&bop_item=D4P__D__F&sinceTimePeriod=2024",
+   "note": "2024: 733.97bn. Receipts 1,015.07bn, so Sweden is a net receiver (+321.16bn). Includes compensation of employees paid 32.88bn.",
+   "derived": false,
+   "tier": "official"
+  },
+  "fdi_income_payments": {
+   "label": "Direct-investment income paid to foreign owners",
+   "value": 330.73,
+   "unit": "LCU_bn",
+   "basis": "Direct investment income debit (D4P__D__F), 2025",
+   "source": "Eurostat bop_c6_a (BPM6), Sweden, D4P__D__F, DEB",
+   "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/bop_c6_a?geo=SE&partner=WRL_REST&currency=MIO_NAC&sector10=S1&sectpart=S1&bop_item=IN1&bop_item=D4P__D__F&sinceTimePeriod=2024",
+   "note": "2024: 344.39bn. Receipts 592.18bn: Swedish multinationals earn far more abroad than foreign owners earn in Sweden (net +261.45bn).",
+   "derived": false,
+   "tier": "official"
+  },
+  "net_income_account_gdp": {
+   "label": "Net primary income paid abroad, % of GDP",
+   "value": -4.8,
+   "unit": "percent",
+   "basis": "-(IN1 balance) / GDP 2025; positive = net payment abroad (Israel key convention)",
+   "source": "Derived: Eurostat bop_c6_a IN1 BAL / nama_10_gdp B1GQ",
+   "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/bop_c6_a?geo=SE&partner=WRL_REST&currency=MIO_NAC&sector10=S1&sectpart=S1&bop_item=IN1&bop_item=D4P__D__F&sinceTimePeriod=2024",
+   "note": "-321,164m / 6,650,753m = -4.8% (2024: net receipt 308.3bn). Negative: Sweden receives more income from abroad than it pays, unlike Israel. GDP: https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_gdp?geo=SE&na_item=B1GQ&unit=CP_MNAC&time=2025",
+   "derived": true,
+   "tier": "official"
+  },
+  "nonresident_income_increase": {
+   "label": "Change in net primary income from abroad",
+   "value": 12.85,
+   "unit": "LCU_bn",
+   "basis": "Net primary income 2025 minus 2024 (receipt, + = more net income received)",
+   "source": "Derived: Eurostat bop_c6_a IN1 BAL",
+   "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/bop_c6_a?geo=SE&partner=WRL_REST&currency=MIO_NAC&sector10=S1&sectpart=S1&bop_item=IN1&bop_item=D4P__D__F&sinceTimePeriod=2024",
+   "note": "321.164 - 308.319 = +12.85bn. Not AI-specific. Sign opposite to the Israel key (here a rising net receipt).",
+   "derived": true,
+   "tier": "official"
+  },
+  "foreign_controlled_va_share_2024": {
+   "label": "Value added by foreign-controlled firms, 2024",
+   "value": 27.2,
+   "unit": "percent",
+   "basis": "Foreign-controlled share of value added, business economy (NACE B-S excl. O, S94), 2024",
+   "source": "Derived: Eurostat fats_activ (inward FATS), WORLD minus DOM (domestic control)",
+   "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/fats_activ?geo=SE&time=2024&nace_r2=B-S_X_O_S94&c_ctrl=WORLD&c_ctrl=DOM&c_ctrl=US&indic_sbs=AV_MEUR&indic_sbs=EMP_NR&indic_sbs=ENT_NR",
+   "note": "(372,079 - 270,696) / 372,079 EUR m = 101,383 / 372,079 = 27.2%. From 8,378 firms (1.0% of 873,882). EU-controlled 50,293m, non-EU 51,090m; US-controlled 19,634m (5.3%). By industry: info & comm 42.3% (US alone 18.1%), manufacturing 47.0%, trade 30.1%, finance 17.1%, professional 22.5%. 2025 not yet published.",
+   "derived": true,
+   "tier": "official"
+  },
+  "foreign_controlled_emp_share_2024": {
+   "label": "Employment in foreign-controlled firms, 2024",
+   "value": 20.5,
+   "unit": "percent",
+   "basis": "Foreign-controlled share of persons employed, business economy, 2024",
+   "source": "Derived: Eurostat fats_activ (inward FATS)",
+   "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/fats_activ?geo=SE&time=2024&nace_r2=B-S_X_O_S94&c_ctrl=WORLD&c_ctrl=DOM&c_ctrl=US&indic_sbs=AV_MEUR&indic_sbs=EMP_NR&indic_sbs=ENT_NR",
+   "note": "(4,067,690 - 3,234,685) / 4,067,690 = 833,005 / 4,067,690 = 20.5%. US-controlled 106,858 (2.6%). Manufacturing 37.9%, info & comm 28.6%, trade 24.6%.",
+   "derived": true,
+   "tier": "official"
+  },
+  "ict_services_imports": {
+   "label": "Imports of telecom, computer and information services",
+   "value": 225.6,
+   "unit": "LCU_bn",
+   "basis": "BoP services debit SI, 2025, EUR 20,384m x 11.0677",
+   "source": "Derived: Eurostat bop_its6_det (SI, DEB) and Riksbank EUR/SEK 2025 average",
+   "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/bop_its6_det?geo=SE&partner=WRL_REST&time=2025",
+   "note": "Exports 24,066m EUR (266.4bn SEK); net +3.68bn EUR. Imports rose 22.6% from 16,625m in 2024 (cloud and software). Computer-services detail (SI2) not yet published for 2025.",
+   "derived": true,
+   "tier": "official"
+  },
+  "ip_charges_imports": {
+   "label": "Charges for use of intellectual property paid abroad",
+   "value": 223.0,
+   "unit": "LCU_bn",
+   "basis": "BoP services debit SH (licences, royalties), 2025, EUR 20,151m x 11.0677",
+   "source": "Derived: Eurostat bop_its6_det (SH, DEB) and Riksbank EUR/SEK 2025 average",
+   "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/bop_its6_det?geo=SE&partner=WRL_REST&time=2025",
+   "note": "Up 22.6% from 16,442m EUR (2024). Receipts 10,579m EUR (117.1bn SEK), so net payment abroad 9.57bn EUR (2024: 6.05bn). Spotify royalties to foreign labels are largely in purchases by Spotify entities abroad, not all here.",
+   "derived": true,
+   "tier": "official"
+  },
+  "ai_productivity_low": {
+   "label": "AI productivity boost, studies low end",
+   "value": 0.1,
+   "unit": "pp_per_year",
+   "basis": "Range of studies of generative AI on annual labour-productivity growth over the next ten years, as summarised by KI",
+   "source": "Konjunkturinstitutet, Konjunkturläget mars 2025, fördjupning \"Generativ AI som teknikskifte\", p.63 (PDF p.64)",
+   "url": "https://www.konj.se/media/y54ig02v/konjunkturlaget-mars-2025.pdf",
+   "note": "Text: 'en årlig ytterligare tillväxt i arbetsproduktivitet på mellan 0,1 och 3,4 procentenheter'. Acemoglu (2024): 0.53-0.66 pp TFP in total over ten years (well under 0.1 pp a year); Aghion & Bunel (2024): 0.68 pp TFP a year.",
+   "derived": false,
+   "tier": "official"
+  },
+  "ai_productivity_high": {
+   "label": "AI productivity boost, studies high end",
+   "value": 3.4,
+   "unit": "pp_per_year",
+   "basis": "See ai_productivity_low",
+   "source": "Konjunkturinstitutet, Konjunkturläget mars 2025, p.63",
+   "url": "https://www.konj.se/media/y54ig02v/konjunkturlaget-mars-2025.pdf",
+   "note": "See ai_productivity_low.",
+   "derived": false,
+   "tier": "official"
+  },
+  "ai_productivity_oecd_low": {
+   "label": "AI productivity boost, OECD low",
+   "value": 0.4,
+   "unit": "pp_per_year",
+   "basis": "OECD (2024) assessment of generative AI on labour productivity, per year, as cited by KI",
+   "source": "Konjunkturinstitutet, Konjunkturläget mars 2025, p.63, citing Filippucci, Gal & Schief (2024), OECD AI Papers No. 29",
+   "url": "https://www.konj.se/media/y54ig02v/konjunkturlaget-mars-2025.pdf",
+   "note": "Text: 'OECD (2024) bedömer sammantaget en effekt av generativ AI på arbetsproduktivitet på mellan 0,4-0,9 procentenheter per år'. Conflict: the NL file uses 0.25-0.6 pp, which is the same OECD paper's TFP range; this is the labour-productivity range. OECD page blocks automated fetch, so taken from KI.",
+   "derived": false,
+   "tier": "estimate"
+  },
+  "ai_productivity_oecd_high": {
+   "label": "AI productivity boost, OECD high",
+   "value": 0.9,
+   "unit": "pp_per_year",
+   "basis": "See ai_productivity_oecd_low",
+   "source": "Konjunkturinstitutet, Konjunkturläget mars 2025, p.63",
+   "url": "https://www.konj.se/media/y54ig02v/konjunkturlaget-mars-2025.pdf",
+   "note": "See ai_productivity_oecd_low.",
+   "derived": false,
+   "tier": "estimate"
+  },
+  "ki_ai_productivity_scenario": {
+   "label": "AI productivity assumed in KI scenarios",
+   "value": 0.65,
+   "unit": "pp_per_year",
+   "basis": "Extra growth in output per hour assumed in KI alternative scenarios, per year over a decade",
+   "source": "Konjunkturinstitutet, Konjunkturläget mars 2025, \"Alternativscenarier: Högre produktivitet genom AI\", p.50",
+   "url": "https://www.konj.se/media/y54ig02v/konjunkturlaget-mars-2025.pdf",
+   "note": "Text: 'I båda alternativscenarierna nedan antas att AI höjer produktionen per arbetad timme med 0,65 procent per år över ett decennium'; 'en illustration ... och inte som en prognos'. Two cases: AI complements labour vs replaces labour (SELMA model). Context: KI's potential business-sector labour productivity growth 1.6%/yr (Lönebildningsrapporten 2024).",
+   "derived": false,
+   "tier": "official"
+  }
+ },
+ "notes": [
+  "AI exposure by industry for Sweden is our estimate (no IMF/OECD/KI/Riksbank paper publishes industry exposure shares for Sweden). Method identical to research/netherlands-data-ai.json: IMF framework applied to Eurostat EU-LFS 2025 (lfsa_eisn2 NACE x ISCO 1-digit, lfsa_egai2d ISCO 2-digit, both updated 10-Dec-2026).",
+  "Statistics Sweden suppresses small LFS cells; they are counted as 0, which slightly understates exposure in small industries (agriculture, mining/energy). National-row cross-check: 63.4% exposed, 20.0% at risk vs 63.0% / 19.8% from the industry sums.",
+  "Persons figures apply LFS shares to national-accounts employed persons (nama_10_a64_e). NA and LFS industry counts differ (J: 243k NA vs 303k LFS; O+P+Q 1,779k vs 1,798k; A 139k vs 89k).",
+  "Sweden has few clerks (5.5% of employment), so its at-risk share (19.8%) is below NL (23.7%) and Israel (23.1%) even though total exposure is similar (63.0% vs 64.9% NL). Women are far more exposed than men (69.5% vs 57.9%).",
+  "Breakdowns for the canvas (LFS 2025, exposed / at risk / helped %): wholesale_retail 49.6/16.6/33.1; accommodation_food 21.0/6.7/14.3; transport 37.4/21.8/15.6; business_services (M+N) 80.0/34.5/45.5; mining_energy (B,D,E) 49.2/11.3/37.9; other_services (R-U) 66.8/26.1/40.8.",
+  "Official Swedish studies: KI (Lönebildningsrapporten 2026) and Tillväxtanalys (Nordström-Skans & Romin 2026, Rapport 2026:17) find no aggregate employment effect of generative AI yet, but weaker employment and wage growth for young/newly graduated workers in AI-exposed occupations. No official headline share of exposed workers was found.",
+  "Sweden is a net receiver of primary income (+4.8% of GDP), so net_income_account_gdp is negative under the Israel sign convention. The leakage story for Sweden is rather in imports of IP licences (EUR 20.2bn, +23%) and ICT services (EUR 20.4bn, +23%) and in foreign control (27% of business value added, 42% in info & comm).",
+  "Firms using AI: Eurostat 2025 = 35.0% (EU 20.0%); SCB 2026 = 49% but on SNI 2025 (NACE Rev. 2.1) with finance included; partly a definition break.",
+  "Venture data (Dealroom/Atomico/SVCA total capital raised by Swedish startups and AI share, unicorn count) and data-centre investment amounts (Brookfield Strängnäs, Microsoft) could not be verified: web search was unavailable in this session and the direct pages tried returned 404. Keys ai_capital_raised_2025, ai_core_share_of_capital, ai_core_capital_2025 are NOT filled.",
+  "Exchange rates (Riksbank SWEA API, 2025 averages of daily fixings): EUR/SEK 11.0677 (SEKEURPMI, 249 obs), USD/SEK 9.8191 (SEKUSDPMI). https://api.riksbank.se/swea/v1/Observations/SEKEURPMI/2025-01-01/2025-12-31"
+ ],
+ "industry_breakdowns": {
+  "ai_exposure_by_group_lfs_2025": {
+   "manufacturing": {
+    "lfs_emp": 499.9,
+    "exposed": 54.0,
+    "replace": 18.6,
+    "helped": 35.4,
+    "clerical": 6.6
+   },
+   "construction": {
+    "lfs_emp": 339.8,
+    "exposed": 31.4,
+    "replace": 7.9,
+    "helped": 23.5,
+    "clerical": 4.1
+   },
+   "trade": {
+    "lfs_emp": 687.3,
+    "exposed": 42.8,
+    "replace": 14.2,
+    "helped": 28.6,
+    "clerical": 7.1
+   },
+   "info_comm": {
+    "lfs_emp": 303.0,
+    "exposed": 98.2,
+    "replace": 48.7,
+    "helped": 49.5,
+    "clerical": 2.4
+   },
+   "finance": {
+    "lfs_emp": 118.4,
+    "exposed": 98.5,
+    "replace": 31.5,
+    "helped": 67.0,
+    "clerical": 4.8
+   },
+   "real_estate": {
+    "lfs_emp": 92.7,
+    "exposed": 67.4,
+    "replace": 18.0,
+    "helped": 49.5,
+    "clerical": 9.3
+   },
+   "public_services": {
+    "lfs_emp": 1797.6,
+    "exposed": 69.2,
+    "replace": 12.4,
+    "helped": 56.8,
+    "clerical": 2.4
+   },
+   "agriculture": {
+    "lfs_emp": 88.6,
+    "exposed": 11.9,
+    "replace": 4.0,
+    "helped": 7.9,
+    "clerical": 0.0
+   },
+   "other": {
+    "lfs_emp": 1379.9,
+    "exposed": 68.3,
+    "replace": 29.4,
+    "helped": 38.9,
+    "clerical": 9.2
+   },
+   "wholesale_retail": {
+    "lfs_emp": 522.5,
+    "exposed": 49.6,
+    "replace": 16.6,
+    "helped": 33.1,
+    "clerical": 7.3
+   },
+   "accommodation_food": {
+    "lfs_emp": 164.8,
+    "exposed": 21.0,
+    "replace": 6.7,
+    "helped": 14.3,
+    "clerical": 6.4
+   },
+   "transport": {
+    "lfs_emp": 246.5,
+    "exposed": 37.4,
+    "replace": 21.8,
+    "helped": 15.6,
+    "clerical": 18.3
+   },
+   "business_services": {
+    "lfs_emp": 807.4,
+    "exposed": 80.0,
+    "replace": 34.5,
+    "helped": 45.5,
+    "clerical": 8.0
+   },
+   "mining_energy": {
+    "lfs_emp": 73.0,
+    "exposed": 49.2,
+    "replace": 11.3,
+    "helped": 37.9,
+    "clerical": 0.0
+   },
+   "other_services": {
+    "lfs_emp": 253.0,
+    "exposed": 66.8,
+    "replace": 26.1,
+    "helped": 40.8,
+    "clerical": 6.6
+   },
+   "total": {
+    "lfs_emp": 5307.2,
+    "exposed": 63.0,
+    "replace": 19.8,
+    "helped": 43.2,
+    "clerical": 5.4
+   }
+  }
+ },
+ "gaps": [
+  "ai_capital_raised_2025, ai_core_share_of_capital, ai_core_capital_2025, ai_investment_foreign_share: not found (no web search).",
+  "Swedish unicorn count: not found.",
+  "Data-centre investment amounts 2025 (Brookfield Strängnäs, Microsoft): not verified.",
+  "AI-kommissionen (SOU 2025:12) budget recommendation: not verified.",
+  "Data-centre electricity 2025 and share: Eurostat only to 2024.",
+  "Foreign-controlled shares: 2024 (latest Eurostat fats_activ).",
+  "ai_exposed_wagebill_<ind>: not computed (by request)."
+ ]
+}

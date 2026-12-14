@@ -1,0 +1,4616 @@
+{
+  "slug": "sweden",
+  "title": "Sweden",
+  "description": "Sectors of the Swedish economy and the money flowing between them, from official 2025 data.",
+  "dataset": "sweden-2025",
+  "caption": "2025 · GDP {gdp_nominal}",
+  "nodes": [
+    {
+      "id": "government",
+      "title": "Government",
+      "icon": "landmark",
+      "x": 700,
+      "y": 0,
+      "w": 470,
+      "h": 210,
+      "summary": "The state, 290 municipalities, 21 regions and the public pension system. Taxes high, debt low, and most of the work done locally",
+      "body": [
+        "In 2025 general government took in {general_government_total_revenue} and spent {general_government_total_expenditure}, a deficit of {general_government_deficit} ({general_government_deficit_pct_gdp} of GDP). Gross debt is only {gross_public_debt_pct_gdp} of GDP, at the 35% anchor of the fiscal framework, which also asks for a surplus over the business cycle.",
+        "Taxes and compulsory contributions came to {total_tax_revenue}, {tax_burden_pct_gdp} of GDP. The biggest are income tax ({income_tax_on_wages}), the employers' payroll tax (arbetsgivaravgifter, {payroll_tax}) and VAT (moms, {vat}).",
+        "Most public services are local. Municipalities (kommuner) run schools, pre-schools and elderly care; regions (regioner) run health care and public transport. Together they pay {compensation_of_employees_local_government} of wages, {local_government_share_of_public_wages} of all public pay, funded mainly by their own flat income tax, on average {average_municipal_tax_rate_2025} of earnings, and state grants ({local_gov_general_grants_total} of general grants and equalisation). Municipalities employ {employees_municipalities} people and regions {employees_regions}, against {employees_central_government} for the state.",
+        "The income pension is public too: contributions go to the AP buffer funds, which ran a surplus of {pension_system_surplus}."
+      ],
+      "stats": [
+        {
+          "label": "Spending",
+          "value": "{general_government_total_expenditure}"
+        },
+        {
+          "label": "Revenue",
+          "value": "{general_government_total_revenue}"
+        },
+        {
+          "label": "Deficit",
+          "value": "{general_government_deficit}"
+        },
+        {
+          "label": "Tax burden",
+          "value": "{tax_burden_pct_gdp} of GDP"
+        },
+        {
+          "label": "Gross debt",
+          "value": "{gross_public_debt_pct_gdp} of GDP"
+        },
+        {
+          "label": "Local income tax",
+          "value": "{local_income_tax_revenue}"
+        },
+        {
+          "label": "Defence, NATO definition",
+          "value": "{defense_expenditure}"
+        },
+        {
+          "label": "Central government debt",
+          "value": "{central_gov_debt_end2025}"
+        }
+      ],
+      "effects": [
+        {
+          "label": "Leaks abroad as imports",
+          "value": "{io_import_content_government_consumption}"
+        },
+        {
+          "label": "Stays as Swedish value added",
+          "value": "{io_domestic_va_share_government_consumption}"
+        },
+        {
+          "label": "Ends up as wages",
+          "value": "{io_compensation_share_government_consumption}"
+        },
+        {
+          "label": "Jobs supported",
+          "value": "{io_jobs_per_million_government_consumption}",
+          "note": "head counts, 2023 prices"
+        },
+        {
+          "label": "kr 1 more government consumption → GDP",
+          "value": "{multiplier_government_consumption_ki}",
+          "note": "Konjunkturinstitutet model result"
+        },
+        {
+          "label": "kr 1 more transfers → GDP",
+          "value": "{multiplier_transfers_households_ki}",
+          "note": "Konjunkturinstitutet model result"
+        },
+        {
+          "label": "kr 1 less tax on labour income → GDP",
+          "value": "{multiplier_labour_income_tax_ki}",
+          "note": "Konjunkturinstitutet model result"
+        }
+      ],
+      "effectsNote": "Per krona of government consumption. Ratios from the 2023 input-output table (Eurostat, product by product; the latest for Sweden), including supply chains. Jobs are head counts, part-timers and the self-employed included, at 2023 prices. Multipliers are results from Konjunkturinstitutet's SELMA model (first-year GDP effect), not measured effects.",
+      "people": "{general_government_employees} people work for government"
+    },
+    {
+      "id": "households",
+      "title": "Households",
+      "icon": "users",
+      "x": 0,
+      "y": 420,
+      "w": 470,
+      "h": 220,
+      "summary": "They earn, spend, pay some of the world's highest taxes, save for pensions and carry large mortgages",
+      "body": [
+        "{population_mean} people live in Sweden and {employed_persons} of them work, {self_employed_persons} self-employed. Employment is high for both women and men.",
+        "Households spent {private_consumption}, {private_consumption%gdp_nominal} of GDP, and saved {household_saving_rate} of disposable income, much of it compulsory pension saving.",
+        "They owe {household_debt}, {household_debt_to_income} of disposable income, one of the highest ratios in Europe; {household_housing_debt} of it is mortgages, most at variable rates. Against that they hold {household_net_worth} of net worth, including {household_pension_entitlements} of funded pension entitlements."
+      ],
+      "stats": [
+        {
+          "label": "Population",
+          "value": "{population_mean}"
+        },
+        {
+          "label": "Employed",
+          "value": "{employed_persons}"
+        },
+        {
+          "label": "Consumption",
+          "value": "{private_consumption}"
+        },
+        {
+          "label": "GDP per person",
+          "value": "{gdp_per_capita}"
+        },
+        {
+          "label": "Saving rate",
+          "value": "{household_saving_rate}"
+        },
+        {
+          "label": "Household debt",
+          "value": "{household_debt}"
+        },
+        {
+          "label": "Debt to disposable income",
+          "value": "{household_debt_to_income}"
+        },
+        {
+          "label": "Net worth",
+          "value": "{household_net_worth}"
+        }
+      ],
+      "effects": [
+        {
+          "label": "Leaks abroad as imports",
+          "value": "{io_import_content_private_consumption}"
+        },
+        {
+          "label": "Stays as Swedish value added",
+          "value": "{io_domestic_va_share_private_consumption}"
+        },
+        {
+          "label": "Ends up as wages",
+          "value": "{io_compensation_share_private_consumption}"
+        },
+        {
+          "label": "Jobs supported",
+          "value": "{io_jobs_per_million_private_consumption}",
+          "note": "head counts, 2023 prices"
+        },
+        {
+          "label": "their spending → imports",
+          "value": "{private_consumption*io_import_content_private_consumption}"
+        }
+      ],
+      "effectsNote": "Per krona households spend. Ratios from the 2023 input-output table (Eurostat, product by product; the latest for Sweden), including supply chains. Jobs are head counts, part-timers and the self-employed included, at 2023 prices. Taxes on imported products count as taxes here, not imports.",
+      "people": "{employed_persons} employed of {population_mean} people"
+    },
+    {
+      "id": "businesses",
+      "title": "Businesses",
+      "icon": "factory",
+      "x": 1400,
+      "y": 420,
+      "w": 470,
+      "h": 220,
+      "summary": "From forests and iron-ore mines to Volvo, Ericsson, Atlas Copco and Spotify",
+      "body": [
+        "Businesses paid {compensation_of_employees_business_sector} to employees, including the employer payroll tax. Their operating surplus, which includes the income of the self-employed and owner-occupiers' imputed rent, was {gross_operating_surplus_and_mixed_income}.",
+        "Sweden has an unusual number of large multinationals for its size, and they own more abroad than foreigners own here: income from abroad exceeds income paid out. Foreign-controlled firms still make {foreign_controlled_va_share_2024} of business value added (2024).",
+        "Companies owe {business_debt} (loans and bonds, without loans inside groups). Real-estate firms and housing co-operatives take {credit_real_estate_share_2025} of all bank lending to companies."
+      ],
+      "stats": [
+        {
+          "label": "Pay to employees",
+          "value": "{compensation_of_employees_business_sector}"
+        },
+        {
+          "label": "Operating surplus",
+          "value": "{gross_operating_surplus_and_mixed_income}"
+        },
+        {
+          "label": "Exports",
+          "value": "{exports_goods_services}"
+        },
+        {
+          "label": "Bank credit",
+          "value": "{business_bank_credit}"
+        },
+        {
+          "label": "Debt (loans and bonds)",
+          "value": "{business_debt}"
+        },
+        {
+          "label": "Corporate tax",
+          "value": "{corporate_tax}"
+        }
+      ],
+      "effects": [
+        {
+          "label": "Leaks abroad as imports",
+          "value": "{io_import_content_investment}"
+        },
+        {
+          "label": "Stays as Swedish value added",
+          "value": "{io_domestic_va_share_investment}"
+        },
+        {
+          "label": "Ends up as wages",
+          "value": "{io_compensation_share_investment}"
+        },
+        {
+          "label": "Jobs supported",
+          "value": "{io_jobs_per_million_investment}",
+          "note": "head counts, 2023 prices"
+        }
+      ],
+      "effectsNote": "Per krona of investment. Ratios from the 2023 input-output table (Eurostat, product by product; the latest for Sweden), including supply chains. Jobs are head counts, part-timers and the self-employed included, at 2023 prices.",
+      "people": "{employed_persons_domestic} at work in all industries"
+    },
+    {
+      "id": "banks",
+      "title": "Banks, pensions and markets",
+      "icon": "vault",
+      "x": 700,
+      "y": 860,
+      "w": 470,
+      "h": 210,
+      "summary": "The Riksbank sets rates; banks lend for homes and firms; pension funds invest workers' savings",
+      "body": [
+        "Sweden has its own currency and central bank. The Riksbank cut its policy rate four times in 2025, to {policy_rate_year_end}. Because {mortgage_variable_rate_share_stock_dec_2025} of mortgage debt is on variable rates, its decisions reach household budgets within months.",
+        "Banks and mortgage institutions lent {bank_credit_nonfinancial_private} to households and firms, {household_housing_debt} of it as home loans. New mortgages cost {mortgage_rate_new_dec_2025} in December 2025.",
+        "Pensions have three layers. The public income pension is pay-as-you-go with the AP buffer funds ({ap_buffer_funds_assets}); in the premium pension every worker invests 2.5% of pay in funds they choose, {premium_pension_assets} in all, much of it in the state default fund AP7 Såfa ({ap7_safa_assets}). On top, occupational pensions agreed by unions and employers are run by insurers such as Alecta ({alecta_assets})."
+      ],
+      "stats": [
+        {
+          "label": "Riksbank policy rate, end-2025",
+          "value": "{policy_rate_year_end}"
+        },
+        {
+          "label": "Bank credit to households and firms",
+          "value": "{bank_credit_nonfinancial_private}"
+        },
+        {
+          "label": "Mortgage debt",
+          "value": "{household_housing_debt}"
+        },
+        {
+          "label": "New mortgages",
+          "value": "{new_mortgages}"
+        },
+        {
+          "label": "AP buffer funds",
+          "value": "{ap_buffer_funds_assets}"
+        },
+        {
+          "label": "Premium pension funds",
+          "value": "{premium_pension_assets}"
+        }
+      ],
+      "people": "{premium_pension_savers_count} people save in the premium pension"
+    },
+    {
+      "id": "rest-of-world",
+      "title": "Rest of the world",
+      "icon": "globe",
+      "tone": "violet",
+      "x": 1400,
+      "y": 860,
+      "w": 470,
+      "h": 210,
+      "summary": "Buys {exports_goods_services} of Swedish goods and services, {exports_goods_services%gdp_nominal} of GDP, and sells {imports_goods_services} to Sweden",
+      "body": [
+        "Sweden lives from trade. Vehicles, machinery, telecom equipment, medicines, forest products and steel lead goods exports; services, from IT and engineering to music streaming and games, are more than a third of the total.",
+        "The current-account surplus was {current_account_balance}, {current_account_balance_pct_gdp} of GDP. Swedish multinationals earn more abroad than foreign owners earn here: {primary_income_received_abroad} of income came in and {primary_income_paid_abroad} went out.",
+        "Norway ({exports_goods_share_norway}), Germany ({exports_goods_share_germany}) and the US ({exports_goods_share_us}) are the top buyers of Swedish goods, and {exports_goods_share_eu} goes to the EU. Germany ({imports_goods_share_germany}) and Norway ({imports_goods_share_norway}) sell the most to Sweden."
+      ],
+      "stats": [
+        {
+          "label": "Exports",
+          "value": "{exports_goods_services}"
+        },
+        {
+          "label": "Imports",
+          "value": "{imports_goods_services}"
+        },
+        {
+          "label": "Current account",
+          "value": "{current_account_balance}"
+        },
+        {
+          "label": "Net income from abroad",
+          "value": "{net_primary_income}"
+        },
+        {
+          "label": "FDI into Sweden",
+          "value": "{fdi_into_country}"
+        },
+        {
+          "label": "Swedish FDI abroad",
+          "value": "{country_fdi_abroad}"
+        }
+      ],
+      "effects": [
+        {
+          "label": "Leaks abroad as imports",
+          "value": "{io_import_content_exports}"
+        },
+        {
+          "label": "Stays as Swedish value added",
+          "value": "{io_domestic_va_share_exports}"
+        },
+        {
+          "label": "Ends up as wages",
+          "value": "{io_compensation_share_exports}"
+        },
+        {
+          "label": "Jobs supported",
+          "value": "{io_jobs_per_million_exports}",
+          "note": "head counts, 2023 prices"
+        },
+        {
+          "label": "exports → imports used to make them",
+          "value": "{exports_goods_services*io_import_content_exports}"
+        }
+      ],
+      "effectsNote": "Per krona of exports. Ratios from the 2023 input-output table (Eurostat, product by product; the latest for Sweden), including supply chains. Jobs are head counts, part-timers and the self-employed included, at 2023 prices."
+    },
+    {
+      "id": "b-welfare",
+      "variant": "item",
+      "group": "budget",
+      "tone": "blue",
+      "icon": "hand-heart",
+      "title": "Social protection",
+      "x": 299,
+      "y": -628,
+      "value": "{budget_welfare}",
+      "summary": "Pensions, elderly care, sickness and parental benefits, child allowance",
+      "share": "budget_welfare/budget_total",
+      "body": [
+        "Old age took {budget_old_age} in 2024: {budget_old_age_pensions} in pensions and {budget_old_age_care_wages} in wages for municipal elderly-care staff, the home help and care homes that municipalities run. Sickness and disability took {budget_sickness_disability}, families and children {budget_family_children}.",
+        "In 2025 Försäkringskassan paid {benefit_sickness} of sickness benefit to {recipients_sickness} people, {benefit_parental} of parental benefit and {benefit_child_allowance} of child allowance; the AP funds paid {benefit_pensions_ap_funds_total} of income and supplementary pensions to {recipients_income_pension} pensioners.",
+        "{split_welfare_in_kind_care} of care was bought from private providers, paid for by municipalities and given to people in kind.",
+        "Occupational pensions are paid by insurers, not by government, and are not in this total."
+      ],
+      "flowsOf": "budget_welfare",
+      "effects": [
+        {
+          "label": "wages spent by households → imports",
+          "value": "{split_welfare_wages*io_import_content_private_consumption}",
+          "note": "if all spent"
+        },
+        {
+          "label": "kr 1 more transfers → GDP",
+          "value": "{multiplier_transfers_households_ki}",
+          "note": "Konjunkturinstitutet model result"
+        }
+      ],
+      "effectsNote": "Split by type of spending: Eurostat COFOG, 2024 (the latest year). Multipliers are results from Konjunkturinstitutet's SELMA model (first-year GDP effect), not measured effects.",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "b-health",
+      "variant": "item",
+      "group": "budget",
+      "tone": "blue",
+      "icon": "heart-pulse",
+      "title": "Health",
+      "x": 623,
+      "y": -628,
+      "value": "{budget_health}",
+      "summary": "Hospitals and health centres, run by the 21 regions",
+      "share": "budget_health/budget_total",
+      "body": [
+        "Health care is run and largely staffed by the regions, so most of the money is wages: {split_health_wages}. Regions also pay private health centres and specialists, {split_health_in_kind_care} in all, under the same rules as their own clinics.",
+        "In 2025 the regions spent {regions_health_care_cost} on health care. In 2024 hospitals took {budget_hospitals}, outpatient care {budget_outpatient}. Households paid {cons_health} out of their own pockets in 2025, capped by the high-cost protection (högkostnadsskydd)."
+      ],
+      "flowsOf": "budget_health",
+      "effects": [
+        {
+          "label": "wages spent by households → imports",
+          "value": "{split_health_wages*io_import_content_private_consumption}",
+          "note": "if all spent"
+        },
+        {
+          "label": "kr 1 more government consumption → GDP",
+          "value": "{multiplier_government_consumption_ki}",
+          "note": "Konjunkturinstitutet model result"
+        }
+      ],
+      "effectsNote": "Split by type of spending: Eurostat COFOG, 2024 (the latest year). Multipliers are results from Konjunkturinstitutet's SELMA model (first-year GDP effect), not measured effects.",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "b-education",
+      "variant": "item",
+      "group": "budget",
+      "tone": "blue",
+      "icon": "graduation-cap",
+      "title": "Education",
+      "x": 947,
+      "y": -628,
+      "value": "{budget_education}",
+      "summary": "Pre-schools and schools run by municipalities, universities by the state",
+      "share": "budget_education/budget_total",
+      "body": [
+        "Pre-school and compulsory school cost {budget_preprimary_primary}, universities {budget_tertiary}. Since the 1992 school-voucher reform, about a sixth of pupils attend independent schools (friskolor), many run by listed companies; municipalities paid them {split_education_in_kind_care}.",
+        "Higher education is free, and students borrow from the state (CSN) to live: household student loans are {household_student_loans_gov}."
+      ],
+      "flowsOf": "budget_education",
+      "effects": [
+        {
+          "label": "wages spent by households → imports",
+          "value": "{split_education_wages*io_import_content_private_consumption}",
+          "note": "if all spent"
+        }
+      ],
+      "effectsNote": "Split by type of spending: Eurostat COFOG, 2024 (the latest year).",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "b-admin",
+      "variant": "item",
+      "group": "budget",
+      "tone": "blue",
+      "icon": "scale",
+      "title": "Administration and public order",
+      "x": 1271,
+      "y": -628,
+      "value": "{budget_public_order}",
+      "summary": "Police, courts, prisons, tax agency, foreign aid, councils",
+      "share": "budget_public_order/budget_total",
+      "body": [
+        "The police alone cost {budget_police}. Sweden is among the largest aid donors relative to its size. Official statistics also put interest on the public debt under general services; here it is shown on its own."
+      ],
+      "flowsOf": "budget_public_order",
+      "effects": [
+        {
+          "label": "wages spent by households → imports",
+          "value": "{split_public_order_wages*io_import_content_private_consumption}",
+          "note": "if all spent"
+        },
+        {
+          "label": "kr 1 more government consumption → GDP",
+          "value": "{multiplier_government_consumption_ki}",
+          "note": "Konjunkturinstitutet model result"
+        }
+      ],
+      "effectsNote": "Split by type of spending: Eurostat COFOG, 2024 (the latest year). Multipliers are results from Konjunkturinstitutet's SELMA model (first-year GDP effect), not measured effects.",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "b-economic",
+      "variant": "item",
+      "group": "budget",
+      "tone": "blue",
+      "icon": "train-front",
+      "title": "Economy and transport",
+      "x": 299,
+      "y": -408,
+      "value": "{budget_infrastructure}",
+      "summary": "Roads, rail, regional public transport, labour-market programmes",
+      "share": "budget_infrastructure/budget_total",
+      "body": [
+        "Transport took {budget_transport}: national roads and rail through Trafikverket and regional buses and trains through the regions. The rest is business support, energy, farming and labour-market programmes run by Arbetsförmedlingen."
+      ],
+      "flowsOf": "budget_infrastructure",
+      "effects": [
+        {
+          "label": "wages spent by households → imports",
+          "value": "{split_infrastructure_wages*io_import_content_private_consumption}",
+          "note": "if all spent"
+        },
+        {
+          "label": "kr 1 more government consumption → GDP",
+          "value": "{multiplier_government_consumption_ki}",
+          "note": "Konjunkturinstitutet model result"
+        }
+      ],
+      "effectsNote": "Split by type of spending: Eurostat COFOG, 2024 (the latest year). Multipliers are results from Konjunkturinstitutet's SELMA model (first-year GDP effect), not measured effects.",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "b-other",
+      "variant": "item",
+      "group": "budget",
+      "tone": "blue",
+      "icon": "trees",
+      "title": "Environment, housing, culture",
+      "x": 623,
+      "y": -408,
+      "value": "{budget_other}",
+      "summary": "Waste and water, housing and planning, culture and sport",
+      "share": "budget_other/budget_total",
+      "body": [
+        "Mostly municipal: water and waste, planning, libraries, sports halls and culture."
+      ],
+      "flowsOf": "budget_other",
+      "effects": [
+        {
+          "label": "wages spent by households → imports",
+          "value": "{split_other_wages*io_import_content_private_consumption}",
+          "note": "if all spent"
+        }
+      ],
+      "effectsNote": "Split by type of spending: Eurostat COFOG, 2024 (the latest year).",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "b-defense",
+      "variant": "item",
+      "group": "budget",
+      "tone": "blue",
+      "icon": "shield",
+      "title": "Defence",
+      "x": 947,
+      "y": -408,
+      "value": "{budget_defense}",
+      "summary": "Armed forces, conscription, equipment, aid to Ukraine",
+      "share": "budget_defense/budget_total",
+      "body": [
+        "Sweden joined NATO in March 2024 and is rebuilding the defence it cut after the Cold War, with conscription brought back and civil defence (totalförsvar) restored. National accounts put defence at {budget_defense} in 2024; NATO's definition gives {defense_expenditure} for 2025, {defense_pct_gdp_nato} of GDP. The goal is 3.5% of GDP by 2030, partly paid for with up to {defence_loan_ceiling_2026_2034} of borrowing over 2026-2034.",
+        "The armed forces have {military_personnel} military personnel (NATO count). Foreign military aid, mostly to Ukraine, was {budget_ukraine_military_aid_2024} in 2024; Sweden had given about {ukraine_military_support_cumulative} in all by February 2026."
+      ],
+      "flowsOf": "budget_defense",
+      "effects": [
+        {
+          "label": "wages spent by households → imports",
+          "value": "{split_defense_wages*io_import_content_private_consumption}",
+          "note": "if all spent"
+        },
+        {
+          "label": "kr 1 more defence spending (temporary) → GDP",
+          "value": "{multiplier_defense_temporary_ki}",
+          "note": "Konjunkturinstitutet estimate"
+        }
+      ],
+      "effectsNote": "Split by type of spending: Eurostat COFOG, 2024 (the latest year). Multipliers are results from Konjunkturinstitutet's SELMA model (first-year GDP effect), not measured effects.",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "b-interest",
+      "variant": "item",
+      "group": "budget",
+      "tone": "blue",
+      "icon": "percent",
+      "title": "Interest",
+      "x": 1271,
+      "y": -408,
+      "value": "{budget_interest}",
+      "summary": "On Swedish government bonds; low because debt is low",
+      "share": "budget_interest/budget_total",
+      "body": [
+        "Paid to bondholders at home and abroad. Interest is under 1% of GDP: debt is low, and the AP funds and the state also earn interest."
+      ],
+      "flowsOf": "budget_interest",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "i-hightech",
+      "variant": "item",
+      "group": "industries",
+      "tone": "amber",
+      "icon": "cpu",
+      "title": "Tech",
+      "x": 2082,
+      "y": 31,
+      "value": "{va_hightech_2024}",
+      "summary": "IT services, telecoms and electronics; {va_hightech_share_pct_2024} of value added (2024)",
+      "share": "va_hightech_2024/va_total",
+      "body": [
+        "Sweden has no official tech series. This estimate adds IT services, telecoms and electronics from the 2024 national accounts. Pharmaceuticals and research labs, which count as high-tech elsewhere, are kept confidential for Sweden and are left out. It cuts across the other cards and is not added to the total.",
+        "Stockholm is one of Europe's busiest start-up cities: Spotify, Klarna, Skype, King and Mojang (Minecraft) started here, and Lovable is one of the fastest-growing AI companies anywhere.",
+        "{employees_hightech_2024} employees earned on average {wage_hightech_2024} a month in 2024, against {wage_total_2024} across all industries."
+      ],
+      "effects": [
+        {
+          "label": "Closest proxy: IT services import content",
+          "value": "{io_import_content_industry_it_services}"
+        },
+        {
+          "label": "Closest proxy: IT services Swedish value added",
+          "value": "{io_domestic_va_share_industry_it_services}"
+        },
+        {
+          "label": "Years of pay for an average house",
+          "value": "{mortgage_years_pay_hightech}",
+          "note": "2024 pay"
+        }
+      ],
+      "effectsNote": "Tech is not separate in the input-output table; IT services (J62-63) are shown, per krona of final demand, 2023 table (Eurostat), including supply chains. Home: average 2025 price of a house ÷ a year of 2024 average pay here.",
+      "people": "{employees_hightech_2024} employees · {wage_hightech_2024}",
+      "stats": [
+        {
+          "label": "Employees, 2024",
+          "value": "{employees_hightech_2024}"
+        },
+        {
+          "label": "Average monthly pay, 2024",
+          "value": "{wage_hightech_2024}"
+        },
+        {
+          "label": "Wage bill, 2024",
+          "value": "{wagebill_hightech_2024}"
+        },
+        {
+          "label": "Share of value added",
+          "value": "{va_hightech_share_pct_2024}"
+        }
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "i-public",
+      "variant": "item",
+      "group": "industries",
+      "tone": "green",
+      "icon": "graduation-cap",
+      "title": "Public services",
+      "x": 2406,
+      "y": 31,
+      "value": "{va_public_services}",
+      "summary": "Schools, health care, elderly care, public administration and defence",
+      "share": "va_public_services/va_total",
+      "body": [
+        "The biggest employer by far. Social care, which includes elderly care, disability support and pre-schools, added {va_social_care_2024} in 2024, health care {va_health_2024} and education {va_education_2024}.",
+        "Most of it is run by municipalities and regions, but private firms and co-operatives run a large share of pre-schools, schools, health centres and care homes, paid with public money."
+      ],
+      "effects": [
+        {
+          "label": "Import content",
+          "value": "{io_import_content_industry_health_social}"
+        },
+        {
+          "label": "Swedish value added",
+          "value": "{io_domestic_va_share_industry_health_social}"
+        },
+        {
+          "label": "Wages",
+          "value": "{io_compensation_share_industry_health_social}"
+        },
+        {
+          "label": "Jobs supported",
+          "value": "{io_jobs_per_million_industry_health_social}",
+          "note": "head counts, 2023 prices"
+        },
+        {
+          "label": "Output multiplier",
+          "value": "{io_output_multiplier_industry_health_social}"
+        },
+        {
+          "label": "Years of pay for an average house",
+          "value": "{mortgage_years_pay_public_services}",
+          "note": "pay per employee"
+        }
+      ],
+      "effectsNote": "Per krona of final demand for this industry's output. 2023 input-output table (Eurostat), including supply chains; jobs are head counts at 2023 prices. Home: average 2025 price of a house ÷ a year of average pay per employee here.",
+      "people": "{emp_public_services} employed · {wage_public_services}",
+      "stats": [
+        {
+          "label": "Employed (incl. self-employed)",
+          "value": "{emp_public_services}"
+        },
+        {
+          "label": "Employees",
+          "value": "{empjobs_public_services}"
+        },
+        {
+          "label": "Average monthly pay per employee",
+          "value": "{wage_public_services}"
+        },
+        {
+          "label": "Wages and salaries",
+          "value": "{wagebill_public_services}"
+        }
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "i-business",
+      "variant": "item",
+      "group": "industries",
+      "tone": "green",
+      "icon": "briefcase",
+      "title": "Business services",
+      "x": 2082,
+      "y": 251,
+      "value": "{va_business_services}",
+      "summary": "Engineering, consulting, R&D, legal, staffing, cleaning and security",
+      "share": "va_business_services/va_total",
+      "body": [
+        "Professional, scientific and technical services, including engineering consultancies and the research labs of industrial groups, plus administrative and support services such as staffing agencies ({va_temp_agencies_2024} in 2024), cleaning and security."
+      ],
+      "effects": [
+        {
+          "label": "Import content",
+          "value": "{io_import_content_industry_professional_scientific}"
+        },
+        {
+          "label": "Swedish value added",
+          "value": "{io_domestic_va_share_industry_professional_scientific}"
+        },
+        {
+          "label": "Wages",
+          "value": "{io_compensation_share_industry_professional_scientific}"
+        },
+        {
+          "label": "Jobs supported",
+          "value": "{io_jobs_per_million_industry_professional_scientific}",
+          "note": "head counts, 2023 prices"
+        },
+        {
+          "label": "Output multiplier",
+          "value": "{io_output_multiplier_industry_professional_scientific}"
+        },
+        {
+          "label": "Years of pay for an average house",
+          "value": "{mortgage_years_pay_business_services}",
+          "note": "pay per employee"
+        }
+      ],
+      "effectsNote": "Per krona of final demand for this industry's output. 2023 input-output table (Eurostat), including supply chains; jobs are head counts at 2023 prices. Home: average 2025 price of a house ÷ a year of average pay per employee here.",
+      "people": "{emp_business_services} employed · {wage_business_services}",
+      "stats": [
+        {
+          "label": "Employed (incl. self-employed)",
+          "value": "{emp_business_services}"
+        },
+        {
+          "label": "Employees",
+          "value": "{empjobs_business_services}"
+        },
+        {
+          "label": "Average monthly pay per employee",
+          "value": "{wage_business_services}"
+        },
+        {
+          "label": "Wages and salaries",
+          "value": "{wagebill_business_services}"
+        }
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "i-manufacturing",
+      "variant": "item",
+      "group": "industries",
+      "tone": "green",
+      "icon": "factory",
+      "title": "Manufacturing",
+      "x": 2730,
+      "y": 31,
+      "value": "{va_manufacturing}",
+      "summary": "Vehicles, machinery, steel, paper, medicines and defence equipment",
+      "share": "va_manufacturing/va_total",
+      "body": [
+        "Vehicles lead: Volvo Cars, the Volvo Group and Scania added {va_mfg_vehicles_2024} in 2024. Machinery (Atlas Copco, Sandvik, SKF, Alfa Laval) added {va_mfg_machinery_2024}, chemicals and pharmaceuticals (AstraZeneca) about {va_mfg_chem_pharma_2024}, aircraft and other transport equipment, including Saab's Gripen, {va_mfg_other_transport_2024}.",
+        "The forest industry turns trees into pulp, paper and timber: paper added {va_mfg_paper_2024} and wood products {va_mfg_wood_2024}. Steel (SSAB) and other basic metals added {va_mfg_basic_metals_2024}."
+      ],
+      "effects": [
+        {
+          "label": "Import content",
+          "value": "{io_import_content_industry_manufacturing}"
+        },
+        {
+          "label": "Swedish value added",
+          "value": "{io_domestic_va_share_industry_manufacturing}"
+        },
+        {
+          "label": "Wages",
+          "value": "{io_compensation_share_industry_manufacturing}"
+        },
+        {
+          "label": "Jobs supported",
+          "value": "{io_jobs_per_million_industry_manufacturing}",
+          "note": "head counts, 2023 prices"
+        },
+        {
+          "label": "Output multiplier",
+          "value": "{io_output_multiplier_industry_manufacturing}"
+        },
+        {
+          "label": "Years of pay for an average house",
+          "value": "{mortgage_years_pay_manufacturing}",
+          "note": "pay per employee"
+        }
+      ],
+      "effectsNote": "Per krona of final demand for this industry's output. 2023 input-output table (Eurostat), including supply chains; jobs are head counts at 2023 prices. Home: average 2025 price of a house ÷ a year of average pay per employee here.",
+      "people": "{emp_manufacturing} employed · {wage_manufacturing}",
+      "stats": [
+        {
+          "label": "Employed (incl. self-employed)",
+          "value": "{emp_manufacturing}"
+        },
+        {
+          "label": "Employees",
+          "value": "{empjobs_manufacturing}"
+        },
+        {
+          "label": "Average monthly pay per employee",
+          "value": "{wage_manufacturing}"
+        },
+        {
+          "label": "Wages and salaries",
+          "value": "{wagebill_manufacturing}"
+        }
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "i-wholesale",
+      "variant": "item",
+      "group": "industries",
+      "tone": "green",
+      "icon": "store",
+      "title": "Wholesale and retail",
+      "x": 2406,
+      "y": 251,
+      "value": "{va_wholesale_retail}",
+      "summary": "Shops, wholesalers, car dealers; IKEA and H&M started here",
+      "share": "va_wholesale_retail/va_total",
+      "body": [
+        "Wholesale added {va_wholesale_2024} and retail {va_retail_2024} in 2024. Alcohol stronger than 3.5% is sold only by the state monopoly Systembolaget."
+      ],
+      "effects": [
+        {
+          "label": "Import content",
+          "value": "{io_import_content_industry_trade}"
+        },
+        {
+          "label": "Swedish value added",
+          "value": "{io_domestic_va_share_industry_trade}"
+        },
+        {
+          "label": "Wages",
+          "value": "{io_compensation_share_industry_trade}"
+        },
+        {
+          "label": "Jobs supported",
+          "value": "{io_jobs_per_million_industry_trade}",
+          "note": "head counts, 2023 prices"
+        },
+        {
+          "label": "Output multiplier",
+          "value": "{io_output_multiplier_industry_trade}"
+        },
+        {
+          "label": "Years of pay for an average house",
+          "value": "{mortgage_years_pay_wholesale_retail}",
+          "note": "pay per employee"
+        }
+      ],
+      "effectsNote": "Per krona of final demand for this industry's output. 2023 input-output table (Eurostat), including supply chains; jobs are head counts at 2023 prices. Home: average 2025 price of a house ÷ a year of average pay per employee here.",
+      "people": "{emp_wholesale_retail} employed · {wage_wholesale_retail}",
+      "stats": [
+        {
+          "label": "Employed (incl. self-employed)",
+          "value": "{emp_wholesale_retail}"
+        },
+        {
+          "label": "Employees",
+          "value": "{empjobs_wholesale_retail}"
+        },
+        {
+          "label": "Average monthly pay per employee",
+          "value": "{wage_wholesale_retail}"
+        },
+        {
+          "label": "Wages and salaries",
+          "value": "{wagebill_wholesale_retail}"
+        }
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "i-realestate",
+      "variant": "item",
+      "group": "industries",
+      "tone": "green",
+      "icon": "building",
+      "title": "Real estate",
+      "x": 2730,
+      "y": 251,
+      "value": "{va_real_estate}",
+      "summary": "Landlords, property companies, and the rent owners would pay themselves",
+      "share": "va_real_estate/va_total",
+      "body": [
+        "{va_ownership_dwellings_2024} of it (2024) is the imputed rent of owner-occupiers, an estimate of what they would pay if they rented their own homes; no money changes hands.",
+        "Listed property companies, municipal housing companies and housing co-operatives borrow heavily: real estate takes {credit_real_estate_share_2025} of all bank lending to companies."
+      ],
+      "effects": [
+        {
+          "label": "Import content",
+          "value": "{io_import_content_industry_real_estate}"
+        },
+        {
+          "label": "Swedish value added",
+          "value": "{io_domestic_va_share_industry_real_estate}"
+        },
+        {
+          "label": "Wages",
+          "value": "{io_compensation_share_industry_real_estate}"
+        },
+        {
+          "label": "Jobs supported",
+          "value": "{io_jobs_per_million_industry_real_estate}",
+          "note": "head counts, 2023 prices"
+        },
+        {
+          "label": "Output multiplier",
+          "value": "{io_output_multiplier_industry_real_estate}"
+        },
+        {
+          "label": "Years of pay for an average house",
+          "value": "{mortgage_years_pay_real_estate}",
+          "note": "pay per employee"
+        }
+      ],
+      "effectsNote": "Per krona of final demand for this industry's output. 2023 input-output table (Eurostat), including supply chains; jobs are head counts at 2023 prices. Home: average 2025 price of a house ÷ a year of average pay per employee here.",
+      "people": "{emp_real_estate} employed · {wage_real_estate}",
+      "stats": [
+        {
+          "label": "Employed (incl. self-employed)",
+          "value": "{emp_real_estate}"
+        },
+        {
+          "label": "Employees",
+          "value": "{empjobs_real_estate}"
+        },
+        {
+          "label": "Average monthly pay per employee",
+          "value": "{wage_real_estate}"
+        },
+        {
+          "label": "Wages and salaries",
+          "value": "{wagebill_real_estate}"
+        }
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "i-infocomm",
+      "variant": "item",
+      "group": "industries",
+      "tone": "green",
+      "icon": "network",
+      "title": "Information and communication",
+      "x": 2082,
+      "y": 471,
+      "value": "{va_info_comm}",
+      "summary": "Software, IT services, telecoms, games, media",
+      "share": "va_info_comm/va_total",
+      "body": [
+        "IT services added {va_it_services_2024} and telecoms {va_telecom_2024} in 2024; publishing, which includes software and games, {va_publishing_2024}. Sweden is a big games exporter (Minecraft's Mojang, King, Paradox, Embracer)."
+      ],
+      "effects": [
+        {
+          "label": "Import content",
+          "value": "{io_import_content_industry_ict}"
+        },
+        {
+          "label": "Swedish value added",
+          "value": "{io_domestic_va_share_industry_ict}"
+        },
+        {
+          "label": "Wages",
+          "value": "{io_compensation_share_industry_ict}"
+        },
+        {
+          "label": "Jobs supported",
+          "value": "{io_jobs_per_million_industry_ict}",
+          "note": "head counts, 2023 prices"
+        },
+        {
+          "label": "Output multiplier",
+          "value": "{io_output_multiplier_industry_ict}"
+        },
+        {
+          "label": "Years of pay for an average house",
+          "value": "{mortgage_years_pay_info_comm}",
+          "note": "pay per employee"
+        }
+      ],
+      "effectsNote": "Per krona of final demand for this industry's output. 2023 input-output table (Eurostat), including supply chains; jobs are head counts at 2023 prices. Home: average 2025 price of a house ÷ a year of average pay per employee here.",
+      "people": "{emp_info_comm} employed · {wage_info_comm}",
+      "stats": [
+        {
+          "label": "Employed (incl. self-employed)",
+          "value": "{emp_info_comm}"
+        },
+        {
+          "label": "Employees",
+          "value": "{empjobs_info_comm}"
+        },
+        {
+          "label": "Average monthly pay per employee",
+          "value": "{wage_info_comm}"
+        },
+        {
+          "label": "Wages and salaries",
+          "value": "{wagebill_info_comm}"
+        }
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "i-construction",
+      "variant": "item",
+      "group": "industries",
+      "tone": "green",
+      "icon": "hard-hat",
+      "title": "Construction",
+      "x": 2406,
+      "y": 471,
+      "value": "{va_construction}",
+      "summary": "Homes, offices, roads, rail and the new battery and steel plants",
+      "share": "va_construction/va_total",
+      "body": [
+        "Housing construction fell sharply after rates rose in 2022: {dwellings_started_2025} new dwellings were started in 2025."
+      ],
+      "effects": [
+        {
+          "label": "Import content",
+          "value": "{io_import_content_industry_construction}"
+        },
+        {
+          "label": "Swedish value added",
+          "value": "{io_domestic_va_share_industry_construction}"
+        },
+        {
+          "label": "Wages",
+          "value": "{io_compensation_share_industry_construction}"
+        },
+        {
+          "label": "Jobs supported",
+          "value": "{io_jobs_per_million_industry_construction}",
+          "note": "head counts, 2023 prices"
+        },
+        {
+          "label": "Output multiplier",
+          "value": "{io_output_multiplier_industry_construction}"
+        },
+        {
+          "label": "Years of pay for an average house",
+          "value": "{mortgage_years_pay_construction}",
+          "note": "pay per employee"
+        }
+      ],
+      "effectsNote": "Per krona of final demand for this industry's output. 2023 input-output table (Eurostat), including supply chains; jobs are head counts at 2023 prices. Home: average 2025 price of a house ÷ a year of average pay per employee here.",
+      "people": "{emp_construction} employed · {wage_construction}",
+      "stats": [
+        {
+          "label": "Employed (incl. self-employed)",
+          "value": "{emp_construction}"
+        },
+        {
+          "label": "Employees",
+          "value": "{empjobs_construction}"
+        },
+        {
+          "label": "Average monthly pay per employee",
+          "value": "{wage_construction}"
+        },
+        {
+          "label": "Wages and salaries",
+          "value": "{wagebill_construction}"
+        }
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "i-transport",
+      "variant": "item",
+      "group": "industries",
+      "tone": "green",
+      "icon": "truck",
+      "title": "Transport and logistics",
+      "x": 2730,
+      "y": 471,
+      "value": "{va_transport}",
+      "summary": "Trucking, rail, ports, airlines, post and couriers",
+      "share": "va_transport/va_total",
+      "effects": [
+        {
+          "label": "Import content",
+          "value": "{io_import_content_industry_transport}"
+        },
+        {
+          "label": "Swedish value added",
+          "value": "{io_domestic_va_share_industry_transport}"
+        },
+        {
+          "label": "Wages",
+          "value": "{io_compensation_share_industry_transport}"
+        },
+        {
+          "label": "Jobs supported",
+          "value": "{io_jobs_per_million_industry_transport}",
+          "note": "head counts, 2023 prices"
+        },
+        {
+          "label": "Output multiplier",
+          "value": "{io_output_multiplier_industry_transport}"
+        },
+        {
+          "label": "Years of pay for an average house",
+          "value": "{mortgage_years_pay_transport}",
+          "note": "pay per employee"
+        }
+      ],
+      "effectsNote": "Per krona of final demand for this industry's output. 2023 input-output table (Eurostat), including supply chains; jobs are head counts at 2023 prices. Home: average 2025 price of a house ÷ a year of average pay per employee here.",
+      "people": "{emp_transport} employed · {wage_transport}",
+      "stats": [
+        {
+          "label": "Employed (incl. self-employed)",
+          "value": "{emp_transport}"
+        },
+        {
+          "label": "Employees",
+          "value": "{empjobs_transport}"
+        },
+        {
+          "label": "Average monthly pay per employee",
+          "value": "{wage_transport}"
+        },
+        {
+          "label": "Wages and salaries",
+          "value": "{wagebill_transport}"
+        }
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "i-finance",
+      "variant": "item",
+      "group": "industries",
+      "tone": "green",
+      "icon": "landmark",
+      "title": "Finance and insurance",
+      "x": 2082,
+      "y": 691,
+      "value": "{va_finance}",
+      "summary": "Four big banks, mortgage institutions, pension insurers, Klarna",
+      "share": "va_finance/va_total",
+      "body": [
+        "Banking is dominated by Handelsbanken, SEB, Swedbank and Nordea. Pension insurers such as Alecta and AMF manage occupational pensions; the AP funds are public, in government."
+      ],
+      "effects": [
+        {
+          "label": "Import content",
+          "value": "{io_import_content_industry_finance}"
+        },
+        {
+          "label": "Swedish value added",
+          "value": "{io_domestic_va_share_industry_finance}"
+        },
+        {
+          "label": "Wages",
+          "value": "{io_compensation_share_industry_finance}"
+        },
+        {
+          "label": "Jobs supported",
+          "value": "{io_jobs_per_million_industry_finance}",
+          "note": "head counts, 2023 prices"
+        },
+        {
+          "label": "Output multiplier",
+          "value": "{io_output_multiplier_industry_finance}"
+        },
+        {
+          "label": "Years of pay for an average house",
+          "value": "{mortgage_years_pay_finance}",
+          "note": "pay per employee"
+        }
+      ],
+      "effectsNote": "Per krona of final demand for this industry's output. 2023 input-output table (Eurostat), including supply chains; jobs are head counts at 2023 prices. Home: average 2025 price of a house ÷ a year of average pay per employee here.",
+      "people": "{emp_finance} employed · {wage_finance}",
+      "stats": [
+        {
+          "label": "Employed (incl. self-employed)",
+          "value": "{emp_finance}"
+        },
+        {
+          "label": "Employees",
+          "value": "{empjobs_finance}"
+        },
+        {
+          "label": "Average monthly pay per employee",
+          "value": "{wage_finance}"
+        },
+        {
+          "label": "Wages and salaries",
+          "value": "{wagebill_finance}"
+        }
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "i-other",
+      "variant": "item",
+      "group": "industries",
+      "tone": "green",
+      "icon": "layers",
+      "title": "Other industries",
+      "x": 2406,
+      "y": 691,
+      "value": "{va_other}",
+      "summary": "Water and waste, culture, sport, hairdressers, associations",
+      "share": "va_other/va_total",
+      "effects": [
+        {
+          "label": "Years of pay for an average house",
+          "value": "{mortgage_years_pay_other}",
+          "note": "pay per employee"
+        }
+      ],
+      "effectsNote": "No input-output ratio for this mix of industries. Home: average 2025 price of a house ÷ a year of average pay per employee here.",
+      "people": "{emp_other} employed · {wage_other}",
+      "stats": [
+        {
+          "label": "Employed (incl. self-employed)",
+          "value": "{emp_other}"
+        },
+        {
+          "label": "Employees",
+          "value": "{empjobs_other}"
+        },
+        {
+          "label": "Average monthly pay per employee",
+          "value": "{wage_other}"
+        },
+        {
+          "label": "Wages and salaries",
+          "value": "{wagebill_other}"
+        }
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "i-mining",
+      "variant": "item",
+      "group": "industries",
+      "tone": "green",
+      "icon": "flame",
+      "title": "Mining and energy",
+      "x": 2730,
+      "y": 691,
+      "value": "{va_mining_energy}",
+      "summary": "Iron ore and metals from the north; hydro, nuclear and wind power",
+      "share": "va_mining_energy/va_total",
+      "body": [
+        "Electricity and heat added {va_energy_supply_2024} in 2024 and mining {va_mining_2024}. LKAB in Kiruna mines most of the EU's iron ore; Boliden mines copper, zinc and gold. Power comes mostly from hydro, nuclear and wind, and Sweden exports electricity."
+      ],
+      "effects": [
+        {
+          "label": "Import content",
+          "value": "{io_import_content_industry_energy}"
+        },
+        {
+          "label": "Swedish value added",
+          "value": "{io_domestic_va_share_industry_energy}"
+        },
+        {
+          "label": "Wages",
+          "value": "{io_compensation_share_industry_energy}"
+        },
+        {
+          "label": "Jobs supported",
+          "value": "{io_jobs_per_million_industry_energy}",
+          "note": "head counts, 2023 prices"
+        },
+        {
+          "label": "Output multiplier",
+          "value": "{io_output_multiplier_industry_energy}"
+        },
+        {
+          "label": "Years of pay for an average house",
+          "value": "{mortgage_years_pay_mining_energy}",
+          "note": "pay per employee"
+        }
+      ],
+      "effectsNote": "Per krona of final demand for this industry's output. 2023 input-output table (Eurostat), including supply chains; jobs are head counts at 2023 prices. Home: average 2025 price of a house ÷ a year of average pay per employee here.",
+      "people": "{emp_mining_energy} employed · {wage_mining_energy}",
+      "stats": [
+        {
+          "label": "Employed (incl. self-employed)",
+          "value": "{emp_mining_energy}"
+        },
+        {
+          "label": "Employees",
+          "value": "{empjobs_mining_energy}"
+        },
+        {
+          "label": "Average monthly pay per employee",
+          "value": "{wage_mining_energy}"
+        },
+        {
+          "label": "Wages and salaries",
+          "value": "{wagebill_mining_energy}"
+        }
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "i-accommodation",
+      "variant": "item",
+      "group": "industries",
+      "tone": "green",
+      "icon": "utensils-crossed",
+      "title": "Hotels and restaurants",
+      "x": 2082,
+      "y": 911,
+      "value": "{va_accommodation_food}",
+      "summary": "Restaurants, cafés, hotels",
+      "share": "va_accommodation_food/va_total",
+      "effects": [
+        {
+          "label": "Import content",
+          "value": "{io_import_content_industry_accommodation_food}"
+        },
+        {
+          "label": "Swedish value added",
+          "value": "{io_domestic_va_share_industry_accommodation_food}"
+        },
+        {
+          "label": "Wages",
+          "value": "{io_compensation_share_industry_accommodation_food}"
+        },
+        {
+          "label": "Jobs supported",
+          "value": "{io_jobs_per_million_industry_accommodation_food}",
+          "note": "head counts, 2023 prices"
+        },
+        {
+          "label": "Output multiplier",
+          "value": "{io_output_multiplier_industry_accommodation_food}"
+        },
+        {
+          "label": "Years of pay for an average house",
+          "value": "{mortgage_years_pay_accommodation_food}",
+          "note": "pay per employee"
+        }
+      ],
+      "effectsNote": "Per krona of final demand for this industry's output. 2023 input-output table (Eurostat), including supply chains; jobs are head counts at 2023 prices. Home: average 2025 price of a house ÷ a year of average pay per employee here.",
+      "people": "{emp_accommodation_food} employed · {wage_accommodation_food}",
+      "stats": [
+        {
+          "label": "Employed (incl. self-employed)",
+          "value": "{emp_accommodation_food}"
+        },
+        {
+          "label": "Employees",
+          "value": "{empjobs_accommodation_food}"
+        },
+        {
+          "label": "Average monthly pay per employee",
+          "value": "{wage_accommodation_food}"
+        },
+        {
+          "label": "Wages and salaries",
+          "value": "{wagebill_accommodation_food}"
+        }
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "i-agriculture",
+      "variant": "item",
+      "group": "industries",
+      "tone": "green",
+      "icon": "wheat",
+      "title": "Agriculture and forestry",
+      "x": 2406,
+      "y": 911,
+      "value": "{va_agriculture}",
+      "summary": "Forests cover most of the country; farms, fishing",
+      "share": "va_agriculture/va_total",
+      "body": [
+        "Forestry added {va_forestry_2024} in 2024, nearly as much as farming ({va_agriculture_crops_2024}). Most forest is owned by about 300,000 private owners and by companies such as SCA, Holmen and the state-owned Sveaskog; it feeds the sawmills, pulp and paper mills."
+      ],
+      "effects": [
+        {
+          "label": "Import content",
+          "value": "{io_import_content_industry_agriculture_forestry}"
+        },
+        {
+          "label": "Swedish value added",
+          "value": "{io_domestic_va_share_industry_agriculture_forestry}"
+        },
+        {
+          "label": "Wages",
+          "value": "{io_compensation_share_industry_agriculture_forestry}"
+        },
+        {
+          "label": "Jobs supported",
+          "value": "{io_jobs_per_million_industry_agriculture_forestry}",
+          "note": "head counts, 2023 prices"
+        },
+        {
+          "label": "Output multiplier",
+          "value": "{io_output_multiplier_industry_agriculture_forestry}"
+        },
+        {
+          "label": "Years of pay for an average house",
+          "value": "{mortgage_years_pay_agriculture}",
+          "note": "pay per employee"
+        }
+      ],
+      "effectsNote": "Per krona of final demand for this industry's output. 2023 input-output table (Eurostat), including supply chains; jobs are head counts at 2023 prices. Home: average 2025 price of a house ÷ a year of average pay per employee here.",
+      "people": "{emp_agriculture} employed · {wage_agriculture}",
+      "stats": [
+        {
+          "label": "Employed (incl. self-employed)",
+          "value": "{emp_agriculture}"
+        },
+        {
+          "label": "Employees",
+          "value": "{empjobs_agriculture}"
+        },
+        {
+          "label": "Average monthly pay per employee",
+          "value": "{wage_agriculture}"
+        },
+        {
+          "label": "Wages and salaries",
+          "value": "{wagebill_agriculture}"
+        }
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "x-goods",
+      "variant": "item",
+      "group": "exports",
+      "tone": "violet",
+      "icon": "package",
+      "title": "Goods",
+      "x": 203,
+      "y": 1350,
+      "value": "{exports_goods}",
+      "summary": "National accounts; trade statistics count {exports_goods_customs_total}",
+      "share": "exports_goods/exports_goods_services",
+      "body": [
+        "Machinery and transport equipment are {exports_machinery_transport%exports_goods_customs_total} of goods exports in the trade statistics. The cards below use the trade statistics."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "x-vehicles",
+      "variant": "item",
+      "group": "exports",
+      "tone": "violet",
+      "icon": "truck",
+      "title": "Cars, trucks and parts",
+      "x": 527,
+      "y": 1350,
+      "value": "{exports_road_vehicles}",
+      "summary": "Volvo Cars, Volvo trucks, Scania",
+      "share": "exports_road_vehicles/exports_goods_customs_total",
+      "body": [
+        "Passenger cars {exports_cars}, trucks and special vehicles {exports_trucks}, the rest parts. Volvo Cars is owned by China's Geely; the Volvo Group and Scania (Traton, part of Volkswagen) make trucks and buses."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "x-machinery",
+      "variant": "item",
+      "group": "exports",
+      "tone": "violet",
+      "icon": "cog",
+      "title": "Machinery",
+      "x": 851,
+      "y": 1350,
+      "value": "{exports_machinery}",
+      "summary": "Compressors, mining and machine tools, bearings, engines",
+      "share": "exports_machinery/exports_goods_customs_total",
+      "body": [
+        "Atlas Copco, Sandvik, Epiroc, SKF, Alfa Laval and ABB's Swedish plants. Electrical machinery adds {exports_electrical}."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "x-telecom",
+      "variant": "item",
+      "group": "exports",
+      "tone": "violet",
+      "icon": "radio-tower",
+      "title": "Telecom equipment",
+      "x": 1175,
+      "y": 1350,
+      "value": "{exports_telecom_equipment}",
+      "summary": "Ericsson's mobile-network gear",
+      "share": "exports_telecom_equipment/exports_goods_customs_total",
+      "body": [
+        "Ericsson builds much of the world's 4G and 5G networks; much of its value is in design and software, which appears as services and licence income rather than goods."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "x-pharma",
+      "variant": "item",
+      "group": "exports",
+      "tone": "violet",
+      "icon": "pill",
+      "title": "Medicines",
+      "x": 203,
+      "y": 1570,
+      "value": "{exports_pharma}",
+      "summary": "AstraZeneca's plants in Södertälje and Gothenburg",
+      "share": "exports_pharma/exports_goods_customs_total",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "x-forest",
+      "variant": "item",
+      "group": "exports",
+      "tone": "violet",
+      "icon": "trees",
+      "title": "Forest products",
+      "x": 527,
+      "y": 1570,
+      "value": "{exports_forest_products}",
+      "summary": "Paper {exports_paper}, pulp {exports_pulp}, timber and wood {exports_wood}",
+      "share": "exports_forest_products/exports_goods_customs_total",
+      "body": [
+        "Sweden is one of the world's largest exporters of pulp, paper and sawn timber."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "x-metals",
+      "variant": "item",
+      "group": "exports",
+      "tone": "violet",
+      "icon": "mountain",
+      "title": "Steel, ores and metals",
+      "x": 851,
+      "y": 1570,
+      "value": "{exports_iron_steel}",
+      "summary": "Iron and steel; plus ores {exports_metal_ores} and other metals {exports_nonferrous}",
+      "share": "exports_iron_steel/exports_goods_customs_total",
+      "body": [
+        "LKAB exports iron ore ({exports_iron_ore}), mostly as pellets; SSAB and others export steel; Boliden exports copper, zinc and gold."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "x-energy",
+      "variant": "item",
+      "group": "exports",
+      "tone": "violet",
+      "icon": "zap",
+      "title": "Fuels and electricity",
+      "x": 1175,
+      "y": 1570,
+      "value": "{exports_fuels}",
+      "summary": "Refined petroleum {exports_refined_petroleum}, electricity {exports_electricity}",
+      "share": "exports_fuels/exports_goods_customs_total",
+      "body": [
+        "Preem's refineries in Lysekil and Gothenburg turn imported crude oil into diesel and petrol for export; surplus hydro, nuclear and wind power is sold to neighbours."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "x-services",
+      "variant": "item",
+      "group": "exports",
+      "tone": "violet",
+      "icon": "cloud",
+      "title": "Services",
+      "x": 203,
+      "y": 1790,
+      "value": "{exports_services}",
+      "summary": "IT, engineering and R&D, licences, transport, music and games",
+      "share": "exports_services/exports_goods_services",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "x-ict",
+      "variant": "item",
+      "group": "exports",
+      "tone": "violet",
+      "icon": "network",
+      "title": "IT and telecom services",
+      "x": 527,
+      "y": 1790,
+      "value": "{svc_exp_ict}",
+      "summary": "Software, IT consulting, telecom services",
+      "share": "svc_exp_ict/svc_exp_total_its",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "x-business",
+      "variant": "item",
+      "group": "exports",
+      "tone": "violet",
+      "icon": "briefcase",
+      "title": "Business services",
+      "x": 851,
+      "y": 1790,
+      "value": "{svc_exp_business}",
+      "summary": "R&D, engineering, consulting, trade services",
+      "share": "svc_exp_business/svc_exp_total_its",
+      "body": [
+        "Much of it is sold by Swedish groups' head offices and research centres to their own units abroad."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "x-ip",
+      "variant": "item",
+      "group": "exports",
+      "tone": "violet",
+      "icon": "key-round",
+      "title": "Licences and royalties",
+      "x": 1175,
+      "y": 1790,
+      "value": "{svc_exp_ip_charges}",
+      "summary": "Patents, software and brand licences",
+      "share": "svc_exp_ip_charges/svc_exp_total_its",
+      "body": [
+        "Ericsson's mobile patents are a large part. Sweden still pays out more for licences ({svc_imp_ip_charges}) than it receives."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "x-culture",
+      "variant": "item",
+      "group": "exports",
+      "tone": "violet",
+      "icon": "music",
+      "title": "Music, games and media",
+      "x": 203,
+      "y": 2010,
+      "value": "{svc_exp_personal_cultural}",
+      "summary": "Personal, cultural and recreational services",
+      "share": "svc_exp_personal_cultural/svc_exp_total_its",
+      "body": [
+        "Includes audiovisual services such as streaming and games. Spotify had {spotify_revenue_2025} of revenue in 2025 (company accounts), most of it from listeners abroad. Sweden sells almost four times as much of these services as it buys."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "x-tourism",
+      "variant": "item",
+      "group": "exports",
+      "tone": "violet",
+      "icon": "plane",
+      "title": "Tourism",
+      "x": 527,
+      "y": 2010,
+      "value": "{exports_tourism}",
+      "summary": "Spending by foreign visitors in Sweden",
+      "body": [
+        "Swedes spend more abroad ({svc_imp_travel}) than visitors spend in Sweden."
+      ],
+      "w": 300,
+      "h": 196,
+      "share": "exports_tourism/svc_exp_total_its"
+    },
+    {
+      "id": "m-goods",
+      "variant": "item",
+      "group": "imports",
+      "tone": "violet",
+      "icon": "package",
+      "title": "Goods",
+      "x": 1587,
+      "y": 1350,
+      "value": "{imports_goods}",
+      "summary": "National accounts; trade statistics count {imports_goods_customs_total}",
+      "share": "imports_goods/imports_goods_services",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "m-vehicles",
+      "variant": "item",
+      "group": "imports",
+      "tone": "violet",
+      "icon": "car",
+      "title": "Cars and vehicle parts",
+      "x": 1911,
+      "y": 1350,
+      "value": "{imports_road_vehicles}",
+      "summary": "Cars {imports_cars}, plus parts for Swedish assembly lines",
+      "share": "imports_road_vehicles/imports_goods_customs_total",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "m-electronics",
+      "variant": "item",
+      "group": "imports",
+      "tone": "violet",
+      "icon": "cpu",
+      "title": "Computers, phones and chips",
+      "x": 2235,
+      "y": 1350,
+      "value": "{hightech_goods_imports}",
+      "summary": "Almost all computers, phones and chips are imported",
+      "share": "hightech_goods_imports/imports_goods_customs_total",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "m-machinery",
+      "variant": "item",
+      "group": "imports",
+      "tone": "violet",
+      "icon": "cog",
+      "title": "Machinery and electrical goods",
+      "x": 2559,
+      "y": 1350,
+      "value": "{imports_machinery}",
+      "summary": "Industrial machinery; electrical goods {imports_electrical}",
+      "share": "imports_machinery/imports_goods_customs_total",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "m-fuel",
+      "variant": "item",
+      "group": "imports",
+      "tone": "violet",
+      "icon": "fuel",
+      "title": "Oil and fuels",
+      "x": 1587,
+      "y": 1570,
+      "value": "{imports_fuel}",
+      "summary": "Crude oil {imports_crude_oil} for the refineries, plus diesel and petrol",
+      "share": "imports_fuel/imports_goods_customs_total",
+      "body": [
+        "Sweden has no oil or gas of its own; most crude comes from Norway."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "m-food",
+      "variant": "item",
+      "group": "imports",
+      "tone": "violet",
+      "icon": "shopping-basket",
+      "title": "Food and drink",
+      "x": 1911,
+      "y": 1570,
+      "value": "{imports_food_agri}",
+      "summary": "Fruit, vegetables, coffee, meat, wine",
+      "share": "imports_food_agri/imports_goods_customs_total",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "m-chemicals",
+      "variant": "item",
+      "group": "imports",
+      "tone": "violet",
+      "icon": "flask-conical",
+      "title": "Chemicals and medicines",
+      "x": 2235,
+      "y": 1570,
+      "value": "{imports_chemicals_sitc5}",
+      "summary": "Incl. medicines {imports_pharma}",
+      "share": "imports_chemicals_sitc5/imports_goods_customs_total",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "m-consumer",
+      "variant": "item",
+      "group": "imports",
+      "tone": "violet",
+      "icon": "shirt",
+      "title": "Clothing and other manufactures",
+      "x": 2559,
+      "y": 1570,
+      "value": "{imports_misc_manufactures}",
+      "summary": "Clothing {imports_clothing}, furniture, toys, instruments",
+      "share": "imports_misc_manufactures/imports_goods_customs_total",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "m-services",
+      "variant": "item",
+      "group": "imports",
+      "tone": "violet",
+      "icon": "cloud",
+      "title": "Services",
+      "x": 1587,
+      "y": 1790,
+      "value": "{imports_services}",
+      "summary": "More than Sweden sells: licences, business services, travel",
+      "share": "imports_services/imports_goods_services",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "m-business",
+      "variant": "item",
+      "group": "imports",
+      "tone": "violet",
+      "icon": "building-2",
+      "title": "Business services",
+      "x": 1911,
+      "y": 1790,
+      "value": "{svc_imp_business}",
+      "summary": "R&D, consulting, head-office services",
+      "share": "svc_imp_business/svc_imp_total_its",
+      "body": [
+        "Often bought by foreign-owned firms in Sweden from their parents abroad."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "m-ip",
+      "variant": "item",
+      "group": "imports",
+      "tone": "violet",
+      "icon": "key-round",
+      "title": "Licences and royalties",
+      "x": 2235,
+      "y": 1790,
+      "value": "{svc_imp_ip_charges}",
+      "summary": "Software, patents, brands",
+      "share": "svc_imp_ip_charges/svc_imp_total_its",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "m-ict",
+      "variant": "item",
+      "group": "imports",
+      "tone": "violet",
+      "icon": "server",
+      "title": "IT services and cloud",
+      "x": 2559,
+      "y": 1790,
+      "value": "{svc_imp_ict}",
+      "summary": "Cloud, software and IT services from abroad",
+      "share": "svc_imp_ict/svc_imp_total_its",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "m-travel",
+      "variant": "item",
+      "group": "imports",
+      "tone": "violet",
+      "icon": "luggage",
+      "title": "Travel abroad",
+      "x": 1587,
+      "y": 2010,
+      "value": "{svc_imp_travel}",
+      "summary": "Swedes' spending on trips abroad",
+      "share": "svc_imp_travel/svc_imp_total_its",
+      "body": [
+        "Package holidays to the Mediterranean and Thailand and weekend trips to Copenhagen and Oslo."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-housing",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "house",
+      "title": "Housing and energy",
+      "x": -1160,
+      "y": 31,
+      "value": "{cons_housing}",
+      "summary": "Rent, the rent owners would pay themselves, electricity and heating",
+      "share": "cons_housing/private_consumption",
+      "body": [
+        "In 2024, owner-occupiers' imputed rent, including for tenant-owned flats, was {cons_housing_imputed_rent_2024}, rent paid by tenants {cons_housing_rent_paid_2024}, and electricity and district heating {cons_household_energy_2024}. Mortgage interest is not consumption."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-food",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "shopping-basket",
+      "title": "Food and drink",
+      "x": -836,
+      "y": 31,
+      "value": "{cons_food_bev}",
+      "summary": "Groceries and non-alcoholic drinks",
+      "share": "cons_food_bev/private_consumption",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-transport",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "car",
+      "title": "Transport",
+      "x": -512,
+      "y": 31,
+      "value": "{cons_transport}",
+      "summary": "Buying and running cars, public transport, flights",
+      "share": "cons_transport/private_consumption",
+      "body": [
+        "In 2024: buying vehicles {cons_vehicles_2024}, running them {cons_vehicle_running_2024}, public transport, taxis and flights {cons_transport_services_2024}."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-recreation",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "ticket",
+      "title": "Recreation and culture",
+      "x": -1160,
+      "y": 251,
+      "value": "{cons_recreation}",
+      "summary": "Sport, culture, pets, gardens, package holidays",
+      "share": "cons_recreation/private_consumption",
+      "body": [
+        "Package holidays alone were {cons_package_holidays_2024} in 2024."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-restaurants",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "utensils-crossed",
+      "title": "Restaurants and hotels",
+      "x": -836,
+      "y": 251,
+      "value": "{cons_restaurants_hotels}",
+      "summary": "Eating out, cafés, hotels",
+      "share": "cons_restaurants_hotels/private_consumption",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-personal",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "sparkles",
+      "title": "Personal care and other",
+      "x": -512,
+      "y": 251,
+      "value": "{cons_personal_care}",
+      "summary": "Hairdressers, toiletries, childcare and elderly-care fees, other services",
+      "share": "cons_personal_care/private_consumption",
+      "body": [
+        "Fees for pre-school and elderly care are capped and low, so social protection was only {cons_social_protection_2024} in 2024."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-finance",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "shield-check",
+      "title": "Insurance and finance",
+      "x": -1160,
+      "y": 471,
+      "value": "{cons_finance_insurance}",
+      "summary": "Insurance premiums and bank charges",
+      "share": "cons_finance_insurance/private_consumption",
+      "body": [
+        "Insurance {cons_insurance_2024} and financial services {cons_financial_services_2024} in 2024; most bank charges are hidden in interest margins."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-furniture",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "sofa",
+      "title": "Home furnishings",
+      "x": -836,
+      "y": 471,
+      "value": "{cons_furniture}",
+      "summary": "Furniture, appliances, tools, cleaning",
+      "share": "cons_furniture/private_consumption",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-communications",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "smartphone",
+      "title": "Phones, internet, streaming",
+      "x": -512,
+      "y": 471,
+      "value": "{cons_communications}",
+      "summary": "Devices, subscriptions and software",
+      "share": "cons_communications/private_consumption",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-abroad",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "luggage",
+      "title": "Spending abroad",
+      "x": -1160,
+      "y": 691,
+      "value": "{cons_abroad}",
+      "summary": "Swedish residents' spending on trips abroad",
+      "share": "cons_abroad/private_consumption",
+      "body": [
+        "Spending by foreign visitors in Sweden ({cons_less_nonresidents}) is taken off the total, since it is counted as exports."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-clothing",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "shirt",
+      "title": "Clothing and footwear",
+      "x": -836,
+      "y": 691,
+      "value": "{cons_clothing_footwear}",
+      "summary": "Mostly imported, sold by H&M and others",
+      "share": "cons_clothing_footwear/private_consumption",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-health",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "stethoscope",
+      "title": "Health, out of pocket",
+      "x": -512,
+      "y": 691,
+      "value": "{cons_health}",
+      "summary": "Medicines, dental care, patient fees",
+      "share": "cons_health/private_consumption",
+      "body": [
+        "Patient fees and medicine costs are capped each year; dental care for adults is largely paid by patients."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-alcohol",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "wine",
+      "title": "Alcohol and tobacco",
+      "x": -1160,
+      "y": 911,
+      "value": "{cons_alcohol_tobacco}",
+      "summary": "Bought mostly at Systembolaget, the state retail monopoly",
+      "share": "cons_alcohol_tobacco/private_consumption",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-education",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "book-open",
+      "title": "Education",
+      "x": -836,
+      "y": 911,
+      "value": "{cons_education}",
+      "summary": "Courses and private tuition; schools and universities are free",
+      "share": "cons_education/private_consumption",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "h-owners",
+      "variant": "item",
+      "group": "mortgages",
+      "tone": "amber",
+      "icon": "key-round",
+      "title": "Homeowners",
+      "x": -1256,
+      "y": 1335,
+      "value": "{households_owner_occupied_house_share_2025}",
+      "summary": "of households own a house; {households_tenant_owned_share_2025} own a tenant-owned flat",
+      "body": [
+        "In all {owner_households_share_2025} of households own their home: {households_owner_occupied_count_2025} in houses (äganderätt) and {households_tenant_owned_count_2025} in tenant-owned flats (end-2025, SCB registers)."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "h-brf",
+      "variant": "item",
+      "group": "mortgages",
+      "tone": "amber",
+      "icon": "building",
+      "title": "Tenant-owned flats",
+      "x": -932,
+      "y": 1335,
+      "value": "{households_tenant_owned_count_2025}",
+      "summary": "households own a bostadsrätt: a share in a co-operative that owns the building",
+      "body": [
+        "Buyers of a bostadsrätt buy the right to live in a flat and a share of the co-operative (bostadsrättsförening). They borrow privately for it, and the co-operative also borrows: such co-operatives owe banks {credit_tenant_owner_associations_2025}, counted as business debt but paid for through members' monthly fees.",
+        "{brf_sales_2025} flats were sold in 2025, on average for {brf_avg_price_2025}."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "h-rental",
+      "variant": "item",
+      "group": "mortgages",
+      "tone": "amber",
+      "icon": "building-2",
+      "title": "Renters and public housing",
+      "x": -608,
+      "y": 1335,
+      "value": "{households_rental_share_2025}",
+      "summary": "of households rent; municipal housing companies own {social_housing_dwellings} homes",
+      "body": [
+        "Municipal housing companies (allmännyttan) own {social_housing_share} of all dwellings, open to everyone, not only to low earners. Rents are negotiated with the tenants' union rather than set by the market: they rose {rent_increase_2025} in 2025, to {avg_rent_per_dwelling_2025} on average. Queues for rental flats in the big cities run to years."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "h-debt",
+      "variant": "item",
+      "group": "mortgages",
+      "tone": "amber",
+      "icon": "banknote",
+      "title": "Mortgage debt",
+      "x": -1256,
+      "y": 1555,
+      "value": "{household_housing_debt}",
+      "summary": "owed at the end of 2025, {household_housing_debt%gdp_nominal} of GDP",
+      "body": [
+        "Mortgage debt is {household_mortgage_debt_to_income} of household disposable income. Loans are made by banks and their mortgage institutions and funded largely with covered bonds."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "h-variable",
+      "variant": "item",
+      "group": "mortgages",
+      "tone": "amber",
+      "icon": "percent",
+      "title": "Variable rates",
+      "x": -932,
+      "y": 1555,
+      "value": "{mortgage_variable_rate_share_stock_dec_2025}",
+      "summary": "of mortgage debt has a rate fixed for three months or less",
+      "body": [
+        "So Riksbank decisions pass through to households fast. New mortgages cost {mortgage_rate_new_dec_2025} in December 2025, down from {mortgage_rate_new_jan_2025} in January as the policy rate fell."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "h-new",
+      "variant": "item",
+      "group": "mortgages",
+      "tone": "amber",
+      "icon": "file-signature",
+      "title": "New mortgages",
+      "x": -608,
+      "y": 1555,
+      "value": "{new_mortgages_volume_2025}",
+      "summary": "lent in 2025; the median new loan for a purchase was {new_mortgage_median_purchase_2025}",
+      "body": [
+        "New borrowers took on mortgages averaging {new_mortgage_debt_to_income_2025} of their gross income and {new_mortgage_ltv_purchase_2025} of the home's value for a purchase (Finansinspektionen sample)."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "h-rules",
+      "variant": "item",
+      "group": "mortgages",
+      "tone": "amber",
+      "icon": "gauge",
+      "title": "Borrowing rules",
+      "x": -1256,
+      "y": 1775,
+      "value": "{max_ltv_rule}",
+      "summary": "of a home's value was the most a buyer could borrow in 2025",
+      "body": [
+        "The amortisation requirement made borrowers repay {amortisation_rate_ltv_above_70} of the loan a year above 70% loan-to-value, 1% above 50%, and an extra {amortisation_extra_dti_above_450} if debt exceeded 4.5 times income. From 1 April 2026 the cap rose to {max_ltv_rule_from_apr_2026} and the extra income-based requirement was dropped. {new_mortgage_amortising_share_2025} of new borrowers amortise."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "h-prices",
+      "variant": "item",
+      "group": "mortgages",
+      "tone": "amber",
+      "icon": "tag",
+      "title": "Home prices",
+      "x": -608,
+      "y": 1775,
+      "value": "{home_avg_price_2025}",
+      "summary": "average price of a house sold in 2025; {home_sales_2025} were sold",
+      "body": [
+        "A tenant-owned flat cost {brf_avg_price_2025} on average. Prices fell after 2022 when rates rose and have been flat since."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "h-relief",
+      "variant": "item",
+      "group": "mortgages",
+      "tone": "amber",
+      "icon": "percent",
+      "title": "Interest deduction",
+      "x": -1256,
+      "y": 1995,
+      "value": "{interest_deduction_capital_deficit_2024}",
+      "summary": "of tax relief on interest, 2024; {interest_deduction_people_2024} people claimed it",
+      "body": [
+        "30% of interest paid, on mortgages and other loans, is deducted from tax (21% above SEK 100,000 a year). Owners also pay no tax on the rent they save by owning ({imputed_rent_untaxed_2025} of tax not collected in 2025), and the municipal property fee is capped."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "h-build",
+      "variant": "item",
+      "group": "mortgages",
+      "tone": "amber",
+      "icon": "hard-hat",
+      "title": "New homes",
+      "x": -932,
+      "y": 1995,
+      "value": "{dwellings_completed_2025}",
+      "summary": "dwellings completed in 2025; {dwellings_started_2025} started",
+      "body": [
+        "{dwellings_completed_rental_2025} of the completed homes were rental flats."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "h-costs",
+      "variant": "item",
+      "group": "mortgages",
+      "tone": "amber",
+      "icon": "wallet",
+      "title": "Payments to income",
+      "x": -932,
+      "y": 1775,
+      "value": "{new_mortgage_payment_to_income_median_2025}",
+      "summary": "of disposable income goes to interest and repayments for the median new home buyer",
+      "body": [
+        "Interest alone takes {new_mortgage_interest_to_income_median_2025} (Finansinspektionen, 2025 new borrowers)."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "h-coop-debt",
+      "variant": "item",
+      "group": "mortgages",
+      "tone": "amber",
+      "icon": "landmark",
+      "title": "Bank credit to property",
+      "x": -608,
+      "y": 1995,
+      "value": "{credit_real_estate_2025}",
+      "summary": "lent to property companies and co-operatives, December 2025",
+      "body": [
+        "Rental housing companies owe {credit_real_estate_housing_2025}, office and commercial property {credit_real_estate_offices_2025} and housing co-operatives {credit_tenant_owner_associations_2025}."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "ai-scaleups",
+      "lens": "ai",
+      "variant": "item",
+      "tone": "blue",
+      "icon": "rocket",
+      "title": "Stockholm's tech scale-ups",
+      "eyebrow": "AI impact · money in",
+      "x": 2082,
+      "y": -330,
+      "value": "{lovable_valuation_dec_2025}",
+      "summary": "Lovable's valuation in December 2025, after raising {lovable_capital_raised_2025} in the year",
+      "body": [
+        "AI money reaches Sweden mainly through start-ups and the investors behind them. Lovable, which builds apps from plain-language prompts, reached {lovable_arr_jul_2025} of annual recurring revenue within eight months of launch and raised {lovable_capital_raised_2025} in 2025, much of it from US investors.",
+        "Klarna listed on the New York Stock Exchange in September 2025, raising {klarna_ipo_raise} at a valuation of {klarna_ipo_valuation}; it says AI let it shrink its staff to {klarna_employees_2025}. Spotify, the other Stockholm giant, had {spotify_revenue_2025} of revenue and about {spotify_employees_sweden} staff in Sweden.",
+        "Company accounts and filings, not national statistics."
+      ],
+      "stats": [
+        {
+          "label": "Lovable raised, 2025",
+          "value": "{lovable_capital_raised_2025}"
+        },
+        {
+          "label": "Lovable valuation, Dec 2025",
+          "value": "{lovable_valuation_dec_2025}"
+        },
+        {
+          "label": "Klarna IPO raise",
+          "value": "{klarna_ipo_raise}"
+        },
+        {
+          "label": "Klarna valuation at IPO",
+          "value": "{klarna_ipo_valuation}"
+        },
+        {
+          "label": "Spotify revenue",
+          "value": "{spotify_revenue_2025}"
+        }
+      ]
+    },
+    {
+      "id": "ai-datacentres",
+      "lens": "ai",
+      "variant": "item",
+      "tone": "violet",
+      "icon": "server",
+      "title": "Cloud, licences and profits abroad",
+      "eyebrow": "AI impact · money out",
+      "x": 2406,
+      "y": -330,
+      "value": "{ict_services_imports}",
+      "summary": "of IT and cloud services bought abroad in 2025, plus {ip_charges_imports} of licence fees",
+      "body": [
+        "AI tools mostly arrive as services from US cloud and software firms. Sweden imported {ict_services_imports} of IT services and paid {ip_charges_imports} for licences and royalties in 2025, both about a quarter more than in 2024.",
+        "Cheap, clean power from the north has drawn data centres: they used {data_centers_electricity_share_2024} of Sweden's electricity in 2024. Their profits mostly go to owners abroad; foreign-controlled firms made {foreign_controlled_va_share_2024} of business value added.",
+        "Computers, phones and chips worth {hightech_goods_imports} were imported in 2025."
+      ],
+      "stats": [
+        {
+          "label": "IT services imported",
+          "value": "{ict_services_imports}"
+        },
+        {
+          "label": "Licence fees paid abroad",
+          "value": "{ip_charges_imports}"
+        },
+        {
+          "label": "Data centres' share of electricity",
+          "value": "{data_centers_electricity_share_2024}",
+          "note": "2024"
+        },
+        {
+          "label": "Foreign-controlled share of value added",
+          "value": "{foreign_controlled_va_share_2024}",
+          "note": "2024"
+        },
+        {
+          "label": "Computer, phone and chip imports",
+          "value": "{hightech_goods_imports}"
+        }
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "id": "benefits",
+      "from": "government:left@0.25",
+      "to": "households:top@0.3",
+      "labelAt": 0.3,
+      "label": [
+        "benefits {social_transfers_to_households};",
+        "public pay {compensation_of_employees_general_government}"
+      ],
+      "value": [
+        "social_transfers_to_households",
+        "compensation_of_employees_general_government"
+      ],
+      "note": "Cash benefits in 2025: income, guarantee and premium pensions, sickness and activity compensation, parental benefit, child allowance, unemployment insurance, housing allowance and social assistance. Public pay is general-government compensation of employees, including the payroll tax: teachers, nurses, care workers, police and soldiers, most of them employed by municipalities and regions."
+    },
+    {
+      "id": "household-taxes",
+      "from": "households:top@0.75",
+      "to": "government:left@0.75",
+      "labelAt": 0.3,
+      "label": [
+        "income tax and pension",
+        "contributions {household_direct_taxes_and_contributions}"
+      ],
+      "value": "household_direct_taxes_and_contributions",
+      "note": "Income tax on wages, pensions, benefits and capital ({income_tax_on_wages}): mostly the flat municipal and regional tax of about a third of income, plus state tax on high earners. Plus old-age pension contributions ({social_security_and_health_contributions}) into the income pension. The employers' payroll tax is on the businesses flow."
+    },
+    {
+      "id": "purchases",
+      "from": "government:right@0.25",
+      "to": "businesses:top@0.7",
+      "labelAt": 0.7,
+      "label": [
+        "buys {government_purchases_from_businesses};",
+        "schools and care bought {social_transfers_in_kind_purchased}"
+      ],
+      "value": [
+        "government_purchases_from_businesses",
+        "social_transfers_in_kind_purchased"
+      ],
+      "note": "Purchases are goods and services used by government plus public investment ({government_investment}), imports included. Schools and care bought are what municipalities and regions pay independent schools, private pre-schools, health centres and care homes for services given free to people; the national accounts book it as a benefit in kind to households, but the money goes to the providers."
+    },
+    {
+      "id": "business-taxes",
+      "from": "businesses:top@0.25",
+      "to": "government:right@0.75",
+      "labelAt": 0.7,
+      "label": [
+        "payroll tax {payroll_tax};",
+        "VAT {vat}; corporate tax {corporate_tax}"
+      ],
+      "value": [
+        "payroll_tax",
+        "vat",
+        "corporate_tax"
+      ],
+      "note": "Employers pay 31.42% on top of gross pay, booked mostly as a payroll tax (arbetsgivaravgifter); public employers pay it too. Businesses hand over VAT, but their customers pay it. Corporate tax is 20.6%. Excise duties on energy, alcohol and tobacco brought another {excise_duties}."
+    },
+    {
+      "id": "spending",
+      "from": "households:right@0.25",
+      "to": "businesses:left@0.25",
+      "labelAt": 0.32,
+      "label": [
+        "spending",
+        "{private_consumption}"
+      ],
+      "value": "private_consumption"
+    },
+    {
+      "id": "wages",
+      "from": "businesses:left@0.75",
+      "to": "households:right@0.75",
+      "labelAt": 0.32,
+      "label": [
+        "pay {compensation_of_employees_business_sector};",
+        "profits and rent"
+      ],
+      "value": "compensation_of_employees_business_sector",
+      "note": "Compensation of employees paid by businesses in 2025, including the payroll tax. The self-employed earn profits, not wages: their income is in the operating surplus ({gross_operating_surplus_and_mixed_income}), along with company profits, interest and rent."
+    },
+    {
+      "id": "pensions",
+      "from": "households:bottom@0.75",
+      "to": "banks:left@0.3",
+      "both": true,
+      "labelAt": 0.45,
+      "label": [
+        "pension saving {pension_contributions_received};",
+        "public pensions {pension_benefits_paid}"
+      ],
+      "value": "pension_contributions_received",
+      "valueBack": "pension_benefits_paid",
+      "note": "The public pension system collected {pension_contributions_received} in 2025: {income_pension_contributions_2025} for the income pension, held by the AP buffer funds, and {premium_pension_contributions_2025} for the premium pension, which savers invest in funds. It paid {pension_benefits_paid} in income, supplementary and premium pensions. In the national accounts the income pension is part of government; it is drawn here because it works like a pension fund. Occupational pensions add more: insurers and pension funds paid {occupational_pensions_paid_by_insurers}."
+    },
+    {
+      "id": "loans",
+      "from": "banks:left@0.75",
+      "to": "households:bottom@0.3",
+      "labelAt": 0.55,
+      "label": [
+        "new mortgages",
+        "{new_mortgages}"
+      ],
+      "value": "new_mortgages",
+      "note": "New mortgage lending by banks and mortgage institutions in 2025 (SCB financial market statistics), including refinancing with a new lender. Households owed {household_housing_debt} on mortgages at the end of 2025."
+    },
+    {
+      "id": "public-debt",
+      "from": "government:bottom@0.7",
+      "to": "banks:top@0.7",
+      "both": true,
+      "labelAt": 0.75,
+      "label": [
+        "interest {government_interest_payments_total};",
+        "borrows {general_government_deficit}"
+      ],
+      "value": "government_interest_payments_total",
+      "valueBack": "general_government_deficit",
+      "note": "Interest on the public debt in 2025, and the deficit borrowed, mostly through the Debt Office (Riksgälden) selling government bonds and bills. Debt is low, so interest costs are under 1% of GDP."
+    },
+    {
+      "id": "business-credit",
+      "from": "banks:right@0.2",
+      "to": "businesses:bottom@0.25",
+      "both": true,
+      "labelAt": 0.4,
+      "labelOffset": [
+        10,
+        -46
+      ],
+      "label": [
+        "bank credit {business_bank_credit};",
+        "bonds, shares, interest"
+      ],
+      "note": "Bank and mortgage-institution loans to non-financial companies at the end of 2025, a stock rather than a yearly flow. Companies owe {business_debt} in all, {business_debt_securities} of it in bonds and notes, which Swedish property companies use a lot."
+    },
+    {
+      "id": "trade",
+      "from": "businesses:bottom@0.7",
+      "to": "rest-of-world:top@0.7",
+      "both": true,
+      "tone": "violet",
+      "labelAt": 0.5,
+      "label": [
+        "exports {exports_goods_services};",
+        "imports {imports_goods_services}"
+      ],
+      "value": "imports_goods_services",
+      "valueBack": "exports_goods_services",
+      "note": "Money flows the opposite way to goods: the world pays Swedish firms for exports, and Swedish buyers pay foreign sellers for imports. National-accounts basis. About {io_direct_import_share_exports} of exports are imports passed straight through."
+    },
+    {
+      "id": "income-abroad",
+      "from": "businesses:right@0.85",
+      "to": "rest-of-world:right@0.3",
+      "tone": "violet",
+      "bend": 150,
+      "labelAt": 0.5,
+      "label": [
+        "net income from abroad",
+        "{net_primary_income}"
+      ],
+      "note": "Net primary income in 2025: {primary_income_received_abroad} received, mostly profits of Swedish multinationals' foreign subsidiaries ({fdi_income_received}) and returns on pension and fund savings invested abroad, against {primary_income_paid_abroad} paid, {fdi_income_payments} of it to foreign owners of firms in Sweden. Sweden earns more than it pays. The flow has no width on the map because the gross amounts are much larger than the net."
+    },
+    {
+      "id": "fdi",
+      "from": "rest-of-world:left@0.5",
+      "to": "banks:right@0.6",
+      "tone": "violet",
+      "labelAt": 0.5,
+      "label": [
+        "direct investment",
+        "{fdi_into_country} in; {country_fdi_abroad} out"
+      ],
+      "note": "Direct investment into Sweden in 2025 (new equity, reinvested profits and loans from foreign parents), and Swedish firms' direct investment abroad."
+    },
+    {
+      "id": "pensions-abroad",
+      "from": "banks:bottom@0.5",
+      "to": "rest-of-world:bottom@0.5",
+      "tone": "violet",
+      "bend": 420,
+      "kind": "detail",
+      "reveal": true,
+      "labelAt": 0.5,
+      "label": [
+        "pension savings invested abroad"
+      ],
+      "note": "The AP buffer funds ({ap_buffer_funds_assets}) and premium-pension funds ({premium_pension_assets}) hold much of their money in foreign shares and bonds, so part of Swedish retirement income will come from abroad."
+    },
+    {
+      "id": "budget-detail",
+      "from": "government:top",
+      "to": "budget:bottom",
+      "kind": "detail",
+      "label": "spends {budget_total} (2024)",
+      "note": "General-government spending in 2024 by function (COFOG), the latest year published. Interest on the public debt is shown on its own."
+    },
+    {
+      "id": "industries-detail",
+      "from": "businesses:right",
+      "to": "industries:left",
+      "kind": "detail",
+      "label": [
+        "value added",
+        "{va_total}"
+      ],
+      "note": "Gross value added at basic prices, 2025. Adding taxes on products less subsidies gives GDP ({gdp_nominal})."
+    },
+    {
+      "id": "exports-detail",
+      "from": "rest-of-world:bottom@0.3",
+      "to": "exports:top@0.75",
+      "kind": "detail",
+      "label": [
+        "buys from Sweden",
+        "{exports_goods_services}"
+      ]
+    },
+    {
+      "id": "imports-detail",
+      "from": "rest-of-world:bottom@0.7",
+      "to": "imports:top@0.25",
+      "kind": "detail",
+      "label": [
+        "sells to Sweden",
+        "{imports_goods_services}"
+      ]
+    },
+    {
+      "id": "cr-detail",
+      "from": "banks:right@0.85",
+      "to": "industries:bottom@0.3",
+      "kind": "detail",
+      "labelAt": 0.82,
+      "label": [
+        "credit to firms {credit_total_business_2025}, Dec 2025"
+      ],
+      "note": "Bank lending to companies by industry at the end of December 2025 (SCB credit register KRITA), shown when you select an industry. It is a stock, not a yearly flow."
+    },
+    {
+      "id": "mg-hh",
+      "from": "households:bottom@0.12",
+      "to": "mortgages:right@0.12",
+      "kind": "detail",
+      "label": [
+        "homes and mortgages"
+      ]
+    },
+    {
+      "id": "mg-hh-spend",
+      "from": "households:left@0.5",
+      "to": "spending:right@0.45",
+      "kind": "detail",
+      "label": [
+        "spends {private_consumption}"
+      ]
+    },
+    {
+      "id": "b-welfare-to-households",
+      "from": "b-welfare:bottom@0.25",
+      "to": "households:top@0.5",
+      "reveal": true,
+      "value": [
+        "split_welfare_wages",
+        "split_welfare_transfers_households"
+      ],
+      "label": [
+        "wages {split_welfare_wages}",
+        "benefits {split_welfare_transfers_households}"
+      ],
+      "note": "To households: wages of public employees and cash benefits. COFOG 2024."
+    },
+    {
+      "id": "b-welfare-to-businesses",
+      "from": "b-welfare:bottom@0.6",
+      "to": "businesses:top@0.45",
+      "reveal": true,
+      "value": [
+        "split_welfare_purchases",
+        "split_welfare_transfers_business"
+      ],
+      "label": [
+        "purchases {split_welfare_purchases}",
+        "subsidies {split_welfare_transfers_business}"
+      ],
+      "note": "To businesses: purchases of goods and services and investment (imports included), and subsidies. COFOG 2024."
+    },
+    {
+      "id": "b-health-to-households",
+      "from": "b-health:bottom@0.25",
+      "to": "households:top@0.5",
+      "reveal": true,
+      "value": "split_health_wages",
+      "label": [
+        "wages {split_health_wages}"
+      ],
+      "note": "To households: wages of public employees and cash benefits. COFOG 2024."
+    },
+    {
+      "id": "b-health-to-businesses",
+      "from": "b-health:bottom@0.6",
+      "to": "businesses:top@0.45",
+      "reveal": true,
+      "value": [
+        "split_health_purchases",
+        "split_health_transfers_business"
+      ],
+      "label": [
+        "purchases {split_health_purchases}",
+        "subsidies {split_health_transfers_business}"
+      ],
+      "note": "To businesses: purchases of goods and services and investment (imports included), and subsidies. COFOG 2024."
+    },
+    {
+      "id": "b-education-to-households",
+      "from": "b-education:bottom@0.25",
+      "to": "households:top@0.5",
+      "reveal": true,
+      "value": "split_education_wages",
+      "label": [
+        "wages {split_education_wages}"
+      ],
+      "note": "To households: wages of public employees and cash benefits. COFOG 2024."
+    },
+    {
+      "id": "b-education-to-businesses",
+      "from": "b-education:bottom@0.6",
+      "to": "businesses:top@0.45",
+      "reveal": true,
+      "value": [
+        "split_education_purchases",
+        "split_education_transfers_business"
+      ],
+      "label": [
+        "purchases {split_education_purchases}",
+        "subsidies {split_education_transfers_business}"
+      ],
+      "note": "To businesses: purchases of goods and services and investment (imports included), and subsidies. COFOG 2024."
+    },
+    {
+      "id": "b-admin-to-households",
+      "from": "b-admin:bottom@0.25",
+      "to": "households:top@0.5",
+      "reveal": true,
+      "value": "split_public_order_wages",
+      "label": [
+        "wages {split_public_order_wages}"
+      ],
+      "note": "To households: wages of public employees and cash benefits. COFOG 2024."
+    },
+    {
+      "id": "b-admin-to-businesses",
+      "from": "b-admin:bottom@0.6",
+      "to": "businesses:top@0.45",
+      "reveal": true,
+      "value": [
+        "split_public_order_purchases",
+        "split_public_order_transfers_business"
+      ],
+      "label": [
+        "purchases {split_public_order_purchases}",
+        "subsidies {split_public_order_transfers_business}"
+      ],
+      "note": "To businesses: purchases of goods and services and investment (imports included), and subsidies. COFOG 2024."
+    },
+    {
+      "id": "b-economic-to-households",
+      "from": "b-economic:bottom@0.25",
+      "to": "households:top@0.5",
+      "reveal": true,
+      "value": "split_infrastructure_wages",
+      "label": [
+        "wages {split_infrastructure_wages}"
+      ],
+      "note": "To households: wages of public employees and cash benefits. COFOG 2024."
+    },
+    {
+      "id": "b-economic-to-businesses",
+      "from": "b-economic:bottom@0.6",
+      "to": "businesses:top@0.45",
+      "reveal": true,
+      "value": [
+        "split_infrastructure_purchases",
+        "split_infrastructure_transfers_business"
+      ],
+      "label": [
+        "purchases {split_infrastructure_purchases}",
+        "subsidies {split_infrastructure_transfers_business}"
+      ],
+      "note": "To businesses: purchases of goods and services and investment (imports included), and subsidies. COFOG 2024."
+    },
+    {
+      "id": "b-other-to-households",
+      "from": "b-other:bottom@0.25",
+      "to": "households:top@0.5",
+      "reveal": true,
+      "value": "split_other_wages",
+      "label": [
+        "wages {split_other_wages}"
+      ],
+      "note": "To households: wages of public employees and cash benefits. COFOG 2024."
+    },
+    {
+      "id": "b-other-to-businesses",
+      "from": "b-other:bottom@0.6",
+      "to": "businesses:top@0.45",
+      "reveal": true,
+      "value": [
+        "split_other_purchases",
+        "split_other_transfers_business"
+      ],
+      "label": [
+        "purchases {split_other_purchases}",
+        "subsidies {split_other_transfers_business}"
+      ],
+      "note": "To businesses: purchases of goods and services and investment (imports included), and subsidies. COFOG 2024."
+    },
+    {
+      "id": "b-defense-to-households",
+      "from": "b-defense:bottom@0.25",
+      "to": "households:top@0.5",
+      "reveal": true,
+      "value": "split_defense_wages",
+      "label": [
+        "wages {split_defense_wages}"
+      ],
+      "note": "To households: wages of public employees and cash benefits. COFOG 2024."
+    },
+    {
+      "id": "b-defense-to-businesses",
+      "from": "b-defense:bottom@0.6",
+      "to": "businesses:top@0.45",
+      "reveal": true,
+      "value": [
+        "split_defense_purchases",
+        "split_defense_transfers_business"
+      ],
+      "label": [
+        "purchases {split_defense_purchases}",
+        "subsidies {split_defense_transfers_business}"
+      ],
+      "note": "To businesses: purchases of goods and services and investment (imports included), and subsidies. COFOG 2024."
+    },
+    {
+      "id": "b-welfare-care",
+      "from": "b-welfare:bottom@0.85",
+      "to": "i-public",
+      "reveal": true,
+      "kind": "detail",
+      "label": [
+        "care bought {split_welfare_in_kind_care}"
+      ],
+      "note": "Inside the benefits flow to households: elderly care, disability support and personal assistance bought from private providers by municipalities (and assistance compensation from Försäkringskassan), 2024."
+    },
+    {
+      "id": "b-health-care",
+      "from": "b-health:bottom@0.85",
+      "to": "i-public",
+      "reveal": true,
+      "value": "split_health_in_kind_care",
+      "label": [
+        "care bought {split_health_in_kind_care}"
+      ],
+      "note": "Private health centres, specialists and dental care paid by the regions and the state dental subsidy, 2024."
+    },
+    {
+      "id": "b-education-schools",
+      "from": "b-education:bottom@0.85",
+      "to": "i-public",
+      "reveal": true,
+      "value": "split_education_in_kind_care",
+      "label": [
+        "independent schools {split_education_in_kind_care}"
+      ],
+      "note": "School vouchers (skolpeng) paid by municipalities to independent schools and private pre-schools, 2024."
+    },
+    {
+      "id": "b-interest-to-banks",
+      "from": "b-interest:bottom@0.45",
+      "to": "banks:top@0.5",
+      "reveal": true,
+      "value": "split_interest_interest",
+      "label": [
+        "interest {split_interest_interest}"
+      ],
+      "note": "Interest on government debt, 2024."
+    },
+    {
+      "id": "wb-i-hightech",
+      "from": "i-hightech",
+      "to": "households",
+      "reveal": true,
+      "showFor": "from",
+      "value": "wagebill_hightech_2024",
+      "label": [
+        "wages {wagebill_hightech_2024} (2024)",
+        "{employees_hightech_2024} employees"
+      ],
+      "note": "Wages and salaries in IT services, telecoms and electronics, 2024 (national accounts), before tax and without the payroll tax."
+    },
+    {
+      "id": "wb-i-manufacturing",
+      "from": "i-manufacturing",
+      "to": "households",
+      "reveal": true,
+      "showFor": "from",
+      "value": "wagebill_manufacturing",
+      "label": [
+        "wages {wagebill_manufacturing}",
+        "{empjobs_manufacturing} employees"
+      ],
+      "note": "Wages and salaries in this industry, 2025 (national accounts): gross pay before tax, without the employer payroll tax. The self-employed are not included."
+    },
+    {
+      "id": "cr-i-manufacturing",
+      "from": "banks",
+      "to": "i-manufacturing",
+      "reveal": true,
+      "showFor": "to",
+      "kind": "detail",
+      "tone": "gray",
+      "label": [
+        "bank credit {credit_industry_2025}, Dec 2025"
+      ],
+      "note": "Bank and mortgage-institution loans outstanding to companies in manufacturing and other industry at the end of December 2025 (SCB KRITA); a stock, not a yearly flow."
+    },
+    {
+      "id": "wb-i-wholesale",
+      "from": "i-wholesale",
+      "to": "households",
+      "reveal": true,
+      "showFor": "from",
+      "value": "wagebill_wholesale_retail",
+      "label": [
+        "wages {wagebill_wholesale_retail}",
+        "{empjobs_wholesale_retail} employees"
+      ],
+      "note": "Wages and salaries in this industry, 2025 (national accounts): gross pay before tax, without the employer payroll tax. The self-employed are not included."
+    },
+    {
+      "id": "cr-i-wholesale",
+      "from": "banks",
+      "to": "i-wholesale",
+      "reveal": true,
+      "showFor": "to",
+      "kind": "detail",
+      "tone": "gray",
+      "label": [
+        "bank credit {credit_wholesale_retail_2025}, Dec 2025"
+      ],
+      "note": "Bank and mortgage-institution loans outstanding to companies in wholesale and retail at the end of December 2025 (SCB KRITA); a stock, not a yearly flow."
+    },
+    {
+      "id": "wb-i-business",
+      "from": "i-business",
+      "to": "households",
+      "reveal": true,
+      "showFor": "from",
+      "value": "wagebill_business_services",
+      "label": [
+        "wages {wagebill_business_services}",
+        "{empjobs_business_services} employees"
+      ],
+      "note": "Wages and salaries in this industry, 2025 (national accounts): gross pay before tax, without the employer payroll tax. The self-employed are not included."
+    },
+    {
+      "id": "wb-i-public",
+      "from": "i-public",
+      "to": "households",
+      "reveal": true,
+      "showFor": "from",
+      "value": "wagebill_public_services",
+      "label": [
+        "wages {wagebill_public_services}",
+        "{empjobs_public_services} employees"
+      ],
+      "note": "Wages and salaries in this industry, 2025 (national accounts): gross pay before tax, without the employer payroll tax. The self-employed are not included."
+    },
+    {
+      "id": "wb-i-realestate",
+      "from": "i-realestate",
+      "to": "households",
+      "reveal": true,
+      "showFor": "from",
+      "value": "wagebill_real_estate",
+      "label": [
+        "wages {wagebill_real_estate}",
+        "{empjobs_real_estate} employees"
+      ],
+      "note": "Wages and salaries in this industry, 2025 (national accounts): gross pay before tax, without the employer payroll tax. The self-employed are not included."
+    },
+    {
+      "id": "cr-i-realestate",
+      "from": "banks",
+      "to": "i-realestate",
+      "reveal": true,
+      "showFor": "to",
+      "kind": "detail",
+      "tone": "gray",
+      "label": [
+        "bank credit {credit_real_estate_2025}, Dec 2025"
+      ],
+      "note": "Bank and mortgage-institution loans outstanding to companies in real estate, incl. housing co-operatives at the end of December 2025 (SCB KRITA); a stock, not a yearly flow."
+    },
+    {
+      "id": "wb-i-construction",
+      "from": "i-construction",
+      "to": "households",
+      "reveal": true,
+      "showFor": "from",
+      "value": "wagebill_construction",
+      "label": [
+        "wages {wagebill_construction}",
+        "{empjobs_construction} employees"
+      ],
+      "note": "Wages and salaries in this industry, 2025 (national accounts): gross pay before tax, without the employer payroll tax. The self-employed are not included."
+    },
+    {
+      "id": "cr-i-construction",
+      "from": "banks",
+      "to": "i-construction",
+      "reveal": true,
+      "showFor": "to",
+      "kind": "detail",
+      "tone": "gray",
+      "label": [
+        "bank credit {credit_construction_2025}, Dec 2025"
+      ],
+      "note": "Bank and mortgage-institution loans outstanding to companies in construction at the end of December 2025 (SCB KRITA); a stock, not a yearly flow."
+    },
+    {
+      "id": "wb-i-finance",
+      "from": "i-finance",
+      "to": "households",
+      "reveal": true,
+      "showFor": "from",
+      "value": "wagebill_finance",
+      "label": [
+        "wages {wagebill_finance}",
+        "{empjobs_finance} employees"
+      ],
+      "note": "Wages and salaries in this industry, 2025 (national accounts): gross pay before tax, without the employer payroll tax. The self-employed are not included."
+    },
+    {
+      "id": "wb-i-infocomm",
+      "from": "i-infocomm",
+      "to": "households",
+      "reveal": true,
+      "showFor": "from",
+      "value": "wagebill_info_comm",
+      "label": [
+        "wages {wagebill_info_comm}",
+        "{empjobs_info_comm} employees"
+      ],
+      "note": "Wages and salaries in this industry, 2025 (national accounts): gross pay before tax, without the employer payroll tax. The self-employed are not included."
+    },
+    {
+      "id": "cr-i-infocomm",
+      "from": "banks",
+      "to": "i-infocomm",
+      "reveal": true,
+      "showFor": "to",
+      "kind": "detail",
+      "tone": "gray",
+      "label": [
+        "bank credit {credit_ict_2025}, Dec 2025"
+      ],
+      "note": "Bank and mortgage-institution loans outstanding to companies in information and communication at the end of December 2025 (SCB KRITA); a stock, not a yearly flow."
+    },
+    {
+      "id": "wb-i-transport",
+      "from": "i-transport",
+      "to": "households",
+      "reveal": true,
+      "showFor": "from",
+      "value": "wagebill_transport",
+      "label": [
+        "wages {wagebill_transport}",
+        "{empjobs_transport} employees"
+      ],
+      "note": "Wages and salaries in this industry, 2025 (national accounts): gross pay before tax, without the employer payroll tax. The self-employed are not included."
+    },
+    {
+      "id": "cr-i-transport",
+      "from": "banks",
+      "to": "i-transport",
+      "reveal": true,
+      "showFor": "to",
+      "kind": "detail",
+      "tone": "gray",
+      "label": [
+        "bank credit {credit_transport_2025}, Dec 2025"
+      ],
+      "note": "Bank and mortgage-institution loans outstanding to companies in transport at the end of December 2025 (SCB KRITA); a stock, not a yearly flow."
+    },
+    {
+      "id": "wb-i-mining",
+      "from": "i-mining",
+      "to": "households",
+      "reveal": true,
+      "showFor": "from",
+      "value": "wagebill_mining_energy",
+      "label": [
+        "wages {wagebill_mining_energy}",
+        "{empjobs_mining_energy} employees"
+      ],
+      "note": "Wages and salaries in this industry, 2025 (national accounts): gross pay before tax, without the employer payroll tax. The self-employed are not included."
+    },
+    {
+      "id": "cr-i-mining",
+      "from": "banks",
+      "to": "i-mining",
+      "reveal": true,
+      "showFor": "to",
+      "kind": "detail",
+      "tone": "gray",
+      "label": [
+        "bank credit {credit_energy_water_2025}, Dec 2025"
+      ],
+      "note": "Bank and mortgage-institution loans outstanding to companies in energy and water at the end of December 2025 (SCB KRITA); a stock, not a yearly flow."
+    },
+    {
+      "id": "wb-i-other",
+      "from": "i-other",
+      "to": "households",
+      "reveal": true,
+      "showFor": "from",
+      "value": "wagebill_other",
+      "label": [
+        "wages {wagebill_other}",
+        "{empjobs_other} employees"
+      ],
+      "note": "Wages and salaries in this industry, 2025 (national accounts): gross pay before tax, without the employer payroll tax. The self-employed are not included."
+    },
+    {
+      "id": "wb-i-accommodation",
+      "from": "i-accommodation",
+      "to": "households",
+      "reveal": true,
+      "showFor": "from",
+      "value": "wagebill_accommodation_food",
+      "label": [
+        "wages {wagebill_accommodation_food}",
+        "{empjobs_accommodation_food} employees"
+      ],
+      "note": "Wages and salaries in this industry, 2025 (national accounts): gross pay before tax, without the employer payroll tax. The self-employed are not included."
+    },
+    {
+      "id": "cr-i-accommodation",
+      "from": "banks",
+      "to": "i-accommodation",
+      "reveal": true,
+      "showFor": "to",
+      "kind": "detail",
+      "tone": "gray",
+      "label": [
+        "bank credit {credit_accommodation_leisure_2025}, Dec 2025"
+      ],
+      "note": "Bank and mortgage-institution loans outstanding to companies in hotels, travel and leisure at the end of December 2025 (SCB KRITA); a stock, not a yearly flow."
+    },
+    {
+      "id": "wb-i-agriculture",
+      "from": "i-agriculture",
+      "to": "households",
+      "reveal": true,
+      "showFor": "from",
+      "value": "wagebill_agriculture",
+      "label": [
+        "wages {wagebill_agriculture}",
+        "{empjobs_agriculture} employees"
+      ],
+      "note": "Wages and salaries in this industry, 2025 (national accounts): gross pay before tax, without the employer payroll tax. The self-employed are not included."
+    },
+    {
+      "id": "link-gov-public",
+      "from": "government",
+      "to": "i-public",
+      "kind": "detail",
+      "reveal": true,
+      "label": [
+        "pays for most public services"
+      ],
+      "note": "Municipalities, regions and the state run most schools, hospitals and care homes and pay private providers for the rest, so almost all of this industry is paid for with taxes."
+    },
+    {
+      "id": "link-banks-finance",
+      "from": "banks",
+      "to": "i-finance",
+      "kind": "detail",
+      "reveal": true,
+      "label": [
+        "the same firms"
+      ],
+      "note": "Banks, mortgage institutions and insurers are the finance industry."
+    },
+    {
+      "id": "link-economic-construction",
+      "from": "b-economic:bottom@0.8",
+      "to": "i-construction",
+      "kind": "detail",
+      "reveal": true,
+      "label": [
+        "roads and rail"
+      ],
+      "note": "Trafikverket buys road and rail construction from builders."
+    },
+    {
+      "id": "link-infocomm-hightech",
+      "from": "i-infocomm",
+      "to": "i-hightech",
+      "kind": "detail",
+      "reveal": true,
+      "label": [
+        "overlaps"
+      ],
+      "note": "IT services and telecoms are in both cards."
+    },
+    {
+      "id": "trade-link-i-manufacturing-x-vehicles",
+      "from": "i-manufacturing",
+      "to": "x-vehicles",
+      "reveal": true,
+      "tone": "violet",
+      "labelAt": 0.86,
+      "value": "exports_road_vehicles",
+      "label": [
+        "cars, trucks and parts {exports_road_vehicles}"
+      ],
+      "note": "Exports of this product (trade statistics for goods, balance of payments for services), 2025. Products are not matched exactly to the industries that make them."
+    },
+    {
+      "id": "trade-link-i-manufacturing-x-machinery",
+      "from": "i-manufacturing",
+      "to": "x-machinery",
+      "reveal": true,
+      "tone": "violet",
+      "labelAt": 0.86,
+      "value": "exports_machinery",
+      "label": [
+        "machinery {exports_machinery}"
+      ],
+      "note": "Exports of this product (trade statistics for goods, balance of payments for services), 2025. Products are not matched exactly to the industries that make them."
+    },
+    {
+      "id": "trade-link-i-manufacturing-x-telecom",
+      "from": "i-manufacturing",
+      "to": "x-telecom",
+      "reveal": true,
+      "tone": "violet",
+      "labelAt": 0.86,
+      "value": "exports_telecom_equipment",
+      "label": [
+        "telecom equipment {exports_telecom_equipment}"
+      ],
+      "note": "Exports of this product (trade statistics for goods, balance of payments for services), 2025. Products are not matched exactly to the industries that make them."
+    },
+    {
+      "id": "trade-link-i-manufacturing-x-pharma",
+      "from": "i-manufacturing",
+      "to": "x-pharma",
+      "reveal": true,
+      "tone": "violet",
+      "labelAt": 0.86,
+      "value": "exports_pharma",
+      "label": [
+        "medicines {exports_pharma}"
+      ],
+      "note": "Exports of this product (trade statistics for goods, balance of payments for services), 2025. Products are not matched exactly to the industries that make them."
+    },
+    {
+      "id": "trade-link-i-manufacturing-x-forest",
+      "from": "i-manufacturing",
+      "to": "x-forest",
+      "reveal": true,
+      "tone": "violet",
+      "labelAt": 0.86,
+      "value": "exports_forest_products",
+      "label": [
+        "forest products {exports_forest_products}"
+      ],
+      "note": "Exports of this product (trade statistics for goods, balance of payments for services), 2025. Products are not matched exactly to the industries that make them."
+    },
+    {
+      "id": "trade-link-i-mining-x-energy",
+      "from": "i-mining",
+      "to": "x-energy",
+      "reveal": true,
+      "tone": "violet",
+      "labelAt": 0.86,
+      "value": "exports_fuels",
+      "label": [
+        "fuels and electricity {exports_fuels}"
+      ],
+      "note": "Exports of this product (trade statistics for goods, balance of payments for services), 2025. Products are not matched exactly to the industries that make them."
+    },
+    {
+      "id": "trade-link-i-infocomm-x-ict",
+      "from": "i-infocomm",
+      "to": "x-ict",
+      "reveal": true,
+      "tone": "violet",
+      "labelAt": 0.86,
+      "value": "svc_exp_ict",
+      "label": [
+        "IT and telecom services {svc_exp_ict}"
+      ],
+      "note": "Exports of this product (trade statistics for goods, balance of payments for services), 2025. Products are not matched exactly to the industries that make them."
+    },
+    {
+      "id": "trade-link-i-business-x-business",
+      "from": "i-business",
+      "to": "x-business",
+      "reveal": true,
+      "tone": "violet",
+      "labelAt": 0.86,
+      "value": "svc_exp_business",
+      "label": [
+        "business services {svc_exp_business}"
+      ],
+      "note": "Exports of this product (trade statistics for goods, balance of payments for services), 2025. Products are not matched exactly to the industries that make them."
+    },
+    {
+      "id": "trade-link-i-infocomm-x-culture",
+      "from": "i-infocomm",
+      "to": "x-culture",
+      "reveal": true,
+      "tone": "violet",
+      "labelAt": 0.86,
+      "value": "svc_exp_personal_cultural",
+      "label": [
+        "music, games and media {svc_exp_personal_cultural}"
+      ],
+      "note": "Exports of this product (trade statistics for goods, balance of payments for services), 2025. Products are not matched exactly to the industries that make them."
+    },
+    {
+      "id": "trade-link-i-manufacturing-x-metals",
+      "from": "i-manufacturing",
+      "to": "x-metals",
+      "reveal": true,
+      "tone": "violet",
+      "labelAt": 0.86,
+      "value": "exports_iron_steel",
+      "label": [
+        "steel {exports_iron_steel}"
+      ],
+      "note": "Iron and steel exports (trade statistics), 2025."
+    },
+    {
+      "id": "link-mining-metals",
+      "from": "i-mining",
+      "to": "x-metals",
+      "kind": "detail",
+      "reveal": true,
+      "label": [
+        "iron ore {exports_iron_ore}"
+      ],
+      "note": "LKAB's iron ore from Kiruna and Malmberget, 2025."
+    },
+    {
+      "id": "link-agriculture-forest",
+      "from": "i-agriculture",
+      "to": "x-forest",
+      "kind": "detail",
+      "reveal": true,
+      "label": [
+        "timber from the forests"
+      ],
+      "note": "Forestry supplies the sawmills and pulp mills."
+    },
+    {
+      "id": "link-accommodation-tourism",
+      "from": "i-accommodation",
+      "to": "x-tourism",
+      "kind": "detail",
+      "reveal": true,
+      "label": [
+        "hotels and restaurants"
+      ],
+      "note": "Foreign visitors spend in hotels, restaurants and shops."
+    },
+    {
+      "id": "link-fuel-refining",
+      "from": "m-fuel",
+      "to": "x-energy",
+      "kind": "detail",
+      "reveal": true,
+      "label": [
+        "crude oil refined and exported"
+      ],
+      "note": "Imported crude oil is refined at Lysekil and Gothenburg and much of it is exported as diesel and petrol."
+    },
+    {
+      "id": "trade-link-households-m-travel",
+      "from": "s-abroad",
+      "to": "m-travel",
+      "kind": "detail",
+      "reveal": true,
+      "label": [
+        "the same money"
+      ],
+      "note": "Spending abroad by residents is recorded as imports of travel services."
+    },
+    {
+      "id": "link-vehicles-parts",
+      "from": "m-vehicles",
+      "to": "x-vehicles",
+      "kind": "detail",
+      "reveal": true,
+      "label": [
+        "parts for assembly"
+      ],
+      "note": "Swedish car and truck plants import many parts."
+    },
+    {
+      "id": "sp-s-housing",
+      "from": "s-housing",
+      "to": "i-realestate",
+      "reveal": true,
+      "showFor": "from",
+      "value": "cons_housing",
+      "label": [
+        "{cons_housing}"
+      ],
+      "note": "Household spending on this product goes mainly to this industry. Spending is classified by product, so the match to industries is approximate."
+    },
+    {
+      "id": "sp-s-food",
+      "from": "s-food",
+      "to": "i-wholesale",
+      "reveal": true,
+      "showFor": "from",
+      "value": "cons_food_bev",
+      "label": [
+        "{cons_food_bev}"
+      ],
+      "note": "Household spending on this product goes mainly to this industry. Spending is classified by product, so the match to industries is approximate."
+    },
+    {
+      "id": "sp-s-restaurants",
+      "from": "s-restaurants",
+      "to": "i-accommodation",
+      "reveal": true,
+      "showFor": "from",
+      "value": "cons_restaurants_hotels",
+      "label": [
+        "{cons_restaurants_hotels}"
+      ],
+      "note": "Household spending on this product goes mainly to this industry. Spending is classified by product, so the match to industries is approximate."
+    },
+    {
+      "id": "sp-s-finance",
+      "from": "s-finance",
+      "to": "i-finance",
+      "reveal": true,
+      "showFor": "from",
+      "value": "cons_finance_insurance",
+      "label": [
+        "{cons_finance_insurance}"
+      ],
+      "note": "Household spending on this product goes mainly to this industry. Spending is classified by product, so the match to industries is approximate."
+    },
+    {
+      "id": "sp-s-recreation",
+      "from": "s-recreation",
+      "to": "i-other",
+      "reveal": true,
+      "showFor": "from",
+      "value": "cons_recreation",
+      "label": [
+        "{cons_recreation}"
+      ],
+      "note": "Household spending on this product goes mainly to this industry. Spending is classified by product, so the match to industries is approximate."
+    },
+    {
+      "id": "sp-s-health",
+      "from": "s-health",
+      "to": "i-public",
+      "reveal": true,
+      "showFor": "from",
+      "value": "cons_health",
+      "label": [
+        "{cons_health}"
+      ],
+      "note": "Household spending on this product goes mainly to this industry. Spending is classified by product, so the match to industries is approximate."
+    },
+    {
+      "id": "sp-s-furniture",
+      "from": "s-furniture",
+      "to": "i-wholesale",
+      "reveal": true,
+      "showFor": "from",
+      "value": "cons_furniture",
+      "label": [
+        "{cons_furniture}"
+      ],
+      "note": "Household spending on this product goes mainly to this industry. Spending is classified by product, so the match to industries is approximate."
+    },
+    {
+      "id": "sp-s-transport",
+      "from": "s-transport",
+      "to": "i-wholesale",
+      "reveal": true,
+      "showFor": "from",
+      "value": "cons_transport",
+      "label": [
+        "{cons_transport}"
+      ],
+      "note": "Household spending on this product goes mainly to this industry. Spending is classified by product, so the match to industries is approximate."
+    },
+    {
+      "id": "sp-s-personal",
+      "from": "s-personal",
+      "to": "i-other",
+      "reveal": true,
+      "showFor": "from",
+      "value": "cons_personal_care",
+      "label": [
+        "{cons_personal_care}"
+      ],
+      "note": "Household spending on this product goes mainly to this industry. Spending is classified by product, so the match to industries is approximate."
+    },
+    {
+      "id": "sp-s-communications",
+      "from": "s-communications",
+      "to": "i-infocomm",
+      "reveal": true,
+      "showFor": "from",
+      "value": "cons_communications",
+      "label": [
+        "{cons_communications}"
+      ],
+      "note": "Household spending on this product goes mainly to this industry. Spending is classified by product, so the match to industries is approximate."
+    },
+    {
+      "id": "sp-s-education",
+      "from": "s-education",
+      "to": "i-public",
+      "reveal": true,
+      "showFor": "from",
+      "value": "cons_education",
+      "label": [
+        "{cons_education}"
+      ],
+      "note": "Household spending on this product goes mainly to this industry. Spending is classified by product, so the match to industries is approximate."
+    },
+    {
+      "id": "sp-s-alcohol",
+      "from": "s-alcohol",
+      "to": "i-wholesale",
+      "reveal": true,
+      "showFor": "from",
+      "value": "cons_alcohol_tobacco",
+      "label": [
+        "{cons_alcohol_tobacco}"
+      ],
+      "note": "Household spending on this product goes mainly to this industry. Spending is classified by product, so the match to industries is approximate."
+    },
+    {
+      "id": "sp-s-abroad",
+      "from": "s-abroad",
+      "to": "rest-of-world",
+      "reveal": true,
+      "showFor": "from",
+      "tone": "violet",
+      "value": "cons_abroad",
+      "label": [
+        "{cons_abroad}"
+      ],
+      "note": "Spent abroad by Swedish residents."
+    },
+    {
+      "id": "sp-s-clothing",
+      "from": "s-clothing",
+      "to": "m-consumer",
+      "reveal": true,
+      "showFor": "from",
+      "kind": "detail",
+      "tone": "violet",
+      "label": [
+        "mostly imported"
+      ],
+      "note": "Most clothing and footwear is imported and sold through Swedish shops."
+    },
+    {
+      "id": "mg-banks-new",
+      "from": "banks",
+      "to": "h-new",
+      "reveal": true,
+      "value": "new_mortgages_volume_2025",
+      "label": [
+        "lends {new_mortgages_volume_2025}"
+      ],
+      "note": "New mortgage lending in 2025 (SCB)."
+    },
+    {
+      "id": "mg-gov-relief",
+      "from": "government",
+      "to": "h-relief",
+      "kind": "detail",
+      "reveal": true,
+      "label": [
+        "tax relief {interest_deduction_capital_deficit_2024} (2024)"
+      ],
+      "note": "Tax not collected rather than a payment: the tax reduction for interest costs in 2024, on all loans, not only mortgages."
+    },
+    {
+      "id": "mg-brf-banks",
+      "from": "banks",
+      "to": "h-brf",
+      "kind": "detail",
+      "reveal": true,
+      "label": [
+        "co-operatives owe {credit_tenant_owner_associations_2025}"
+      ],
+      "note": "Bank loans to housing co-operatives, December 2025."
+    },
+    {
+      "id": "mg-rental-realestate",
+      "from": "h-rental",
+      "to": "i-realestate",
+      "kind": "detail",
+      "reveal": true,
+      "label": [
+        "rent to landlords"
+      ],
+      "note": "Rent goes to municipal housing companies and private landlords in real estate."
+    },
+    {
+      "id": "mg-build-construction",
+      "from": "h-build",
+      "to": "i-construction",
+      "kind": "detail",
+      "reveal": true,
+      "label": [
+        "built by"
+      ],
+      "note": "New homes are built by the construction industry."
+    },
+    {
+      "id": "mg-variable-banks",
+      "from": "banks",
+      "to": "h-variable",
+      "kind": "detail",
+      "reveal": true,
+      "label": [
+        "policy rate {policy_rate_year_end}"
+      ],
+      "note": "The Riksbank's policy rate passes through to variable mortgage rates within weeks."
+    },
+    {
+      "id": "ai-vc",
+      "from": "rest-of-world:right@0.7",
+      "to": "i-hightech:left@0.6",
+      "lens": "ai",
+      "tone": "blue",
+      "labelAt": 0.5,
+      "bend": 260,
+      "label": [
+        "Lovable raised {lovable_capital_raised_2025}"
+      ],
+      "value": "lovable_capital_raised_2025",
+      "note": "Venture money raised by Lovable in 2025, mostly from investors abroad (company announcements, industry data). Total Swedish start-up funding for 2025 is not in official statistics."
+    },
+    {
+      "id": "ai-scaleups-link",
+      "from": "ai-scaleups:bottom@0.5",
+      "to": "i-hightech:top@0.5",
+      "lens": "ai",
+      "tone": "blue",
+      "kind": "detail",
+      "label": [
+        "Lovable, Klarna, Spotify"
+      ],
+      "note": "Company figures, not official statistics."
+    },
+    {
+      "id": "ai-leak",
+      "from": "i-hightech:top@0.95",
+      "to": "ai-datacentres:bottom@0.15",
+      "lens": "ai",
+      "tone": "violet",
+      "labelAt": 0.7,
+      "labelOffset": [
+        120,
+        0
+      ],
+      "label": "cloud, licences, profits abroad",
+      "note": "Cloud and software services, licences and the profits of foreign-owned firms leave the economy: {ict_services_imports} of IT services and {ip_charges_imports} of licence fees in 2025."
+    }
+  ],
+  "groups": [
+    {
+      "id": "budget",
+      "title": "Budget",
+      "subtitle": "Where government money goes · 2024",
+      "tone": "blue",
+      "x": 267,
+      "y": -728,
+      "w": 1336,
+      "h": 548,
+      "layout": {
+        "side": "top",
+        "cols": 4,
+        "order": [
+          "b-welfare",
+          "b-health",
+          "b-education",
+          "b-admin",
+          "b-economic",
+          "b-other",
+          "b-defense",
+          "b-interest"
+        ]
+      }
+    },
+    {
+      "id": "industries",
+      "title": "Industries",
+      "subtitle": "Value added by industry · 2025",
+      "tone": "green",
+      "x": 2050,
+      "y": -69,
+      "w": 1012,
+      "h": 1208,
+      "layout": {
+        "side": "right",
+        "cols": 3,
+        "order": [
+          "i-hightech",
+          "i-public",
+          "i-manufacturing",
+          "i-business",
+          "i-wholesale",
+          "i-realestate",
+          "i-infocomm",
+          "i-construction",
+          "i-transport",
+          "i-finance",
+          "i-other",
+          "i-mining",
+          "i-accommodation",
+          "i-agriculture"
+        ]
+      }
+    },
+    {
+      "id": "exports",
+      "title": "Exports",
+      "subtitle": "What Sweden sells abroad · 2025",
+      "tone": "violet",
+      "x": 171,
+      "y": 1250,
+      "w": 1336,
+      "h": 988,
+      "layout": {
+        "side": "bottom",
+        "cols": 4,
+        "order": [
+          "x-goods",
+          "x-vehicles",
+          "x-machinery",
+          "x-telecom",
+          "x-pharma",
+          "x-forest",
+          "x-metals",
+          "x-energy",
+          "x-services",
+          "x-ict",
+          "x-business",
+          "x-ip",
+          "x-culture",
+          "x-tourism"
+        ]
+      }
+    },
+    {
+      "id": "imports",
+      "title": "Imports",
+      "subtitle": "What Sweden buys abroad · 2025",
+      "tone": "violet",
+      "x": 1555,
+      "y": 1250,
+      "w": 1336,
+      "h": 988,
+      "layout": {
+        "side": "bottom",
+        "cols": 4,
+        "order": [
+          "m-goods",
+          "m-vehicles",
+          "m-electronics",
+          "m-machinery",
+          "m-fuel",
+          "m-food",
+          "m-chemicals",
+          "m-consumer",
+          "m-services",
+          "m-business",
+          "m-ip",
+          "m-ict",
+          "m-travel"
+        ]
+      }
+    },
+    {
+      "id": "spending",
+      "title": "Household spending",
+      "subtitle": "What households buy · 2025",
+      "tone": "blue",
+      "x": -1192,
+      "y": -69,
+      "w": 1012,
+      "h": 1208,
+      "layout": {
+        "side": "left",
+        "cols": 3
+      }
+    },
+    {
+      "id": "mortgages",
+      "title": "Homes and mortgages",
+      "subtitle": "Who owns, who rents, who lends · 2025 unless marked",
+      "tone": "amber",
+      "x": -1288,
+      "y": 1235,
+      "w": 1012,
+      "h": 988,
+      "layout": {
+        "side": "left",
+        "cols": 3,
+        "order": [
+          "h-owners",
+          "h-brf",
+          "h-rental",
+          "h-debt",
+          "h-variable",
+          "h-new",
+          "h-rules",
+          "h-costs",
+          "h-prices",
+          "h-relief",
+          "h-build",
+          "h-coop-debt"
+        ]
+      }
+    }
+  ],
+  "about": {
+    "intro": [
+      "A map of how money moves through the Swedish economy: between households, businesses, government, banks and pension funds, and the rest of the world, and down into the budget, industries, trade, household spending and homes.",
+      "Figures are for 2025 unless marked and come from official open data, mostly SCB (Statistics Sweden) through its Statistikdatabasen and Eurostat, and the Riksbank. Click any box or flow to see its sources."
+    ],
+    "sources": [
+      {
+        "name": "Eurostat · GDP and main components (nama_10_gdp), Sweden",
+        "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_gdp?geo=SE&time=2025&unit=CP_MNAC",
+        "what": "GDP, consumption, exports and imports, as sent by SCB"
+      },
+      {
+        "name": "Eurostat · National accounts by industry (nama_10_a64), Sweden",
+        "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_a64?geo=SE&unit=CP_MNAC&na_item=B1G&na_item=D11&na_item=D1&time=2025",
+        "what": "Value added, employment and wages by industry"
+      },
+      {
+        "name": "Eurostat · Government finance (gov_10a_main, gov_10a_taxag)",
+        "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10a_taxag?geo=SE&time=2025&unit=MIO_NAC&sector=S13_S212",
+        "what": "Revenue, spending, deficit, taxes by type, central and local government"
+      },
+      {
+        "name": "Eurostat · Government spending by function (gov_10a_exp), 2024",
+        "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10a_exp?geo=SE&unit=MIO_NAC&sector=S13&time=2024",
+        "what": "Budget by function, split into wages, purchases, benefits and subsidies"
+      },
+      {
+        "name": "Eurostat · Input-output table 2023, Sweden (naio_10_cp1700)",
+        "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/naio_10_cp1700?geo=SE&unit=MIO_NAC&stk_flow=DOM&time=2023",
+        "what": "Ripple effects: import content, value added, wages, jobs"
+      },
+      {
+        "name": "Eurostat · Balance of payments (bop_c6_a), Sweden",
+        "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/bop_c6_a?geo=SE&time=2025&currency=MIO_NAC&partner=WRL_REST&sector10=S1&sectpart=S1",
+        "what": "Current account, services by type, income, direct investment"
+      },
+      {
+        "name": "SCB · Foreign trade in goods by SITC and partner",
+        "url": "https://api.scb.se/OV0104/v1/doris/en/ssd/HA/HA0201/HA0201D/ImpExpSITCTotAr",
+        "what": "Exports and imports by product and country"
+      },
+      {
+        "name": "SCB · Household consumption by purpose (COICOP), quarterly",
+        "url": "https://api.scb.se/OV0104/v1/doris/en/ssd/NR/NR0103/NR0103A/NR0103ENS2010T02KvN",
+        "what": "Household spending, 2025"
+      },
+      {
+        "name": "SCB · Financial market statistics and KRITA credit register",
+        "url": "https://api.scb.se/OV0104/v1/doris/en/ssd/FM/",
+        "what": "Household and business debt, new mortgages, lending by industry, interest rates"
+      },
+      {
+        "name": "SCB · Households' housing and dwelling stock",
+        "url": "https://api.scb.se/OV0104/v1/doris/en/ssd/BO/",
+        "what": "Tenure, tenant-owned flats, public housing, prices, rents, construction"
+      },
+      {
+        "name": "Sveriges Riksbank · SWEA API",
+        "url": "https://api.riksbank.se/swea/v1/Observations/SEKUSDPMI/2025-01-01/2025-12-31",
+        "what": "Exchange rate and policy rate"
+      },
+      {
+        "name": "Finansinspektionen · Den svenska bolånemarknaden 2026",
+        "url": "https://www.fi.se/sv/publicerat/rapporter/bolanerapporten/",
+        "what": "New mortgages: loan-to-value, debt-to-income, amortisation"
+      },
+      {
+        "name": "Pensionsmyndigheten · Orange Report 2025",
+        "url": "https://www.pensionsmyndigheten.se/statistik/publikationer/orange-rapport-2025",
+        "what": "Income and premium pension: contributions, payments, AP funds"
+      },
+      {
+        "name": "Eurostat · AI use in enterprises (isoc_eb_ai) and LFS (lfsa_eisn2)",
+        "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_eb_ai?geo=SE&time=2025",
+        "what": "AI lens: firms using AI and jobs by occupation"
+      }
+    ],
+    "caveats": [
+      "Spending by function (the budget group) is for 2024, the latest year published; everything else on the main map is 2025 unless marked.",
+      "Most of what Swedish employers pay on top of wages (arbetsgivaravgifter) is classified as a payroll tax, not a social contribution. It is shown on the flow from businesses to government; the old-age pension part is a contribution, on the households flow.",
+      "The income pension is part of government in the national accounts, and its AP buffer funds' surplus counts toward the government balance. The map draws pension saving between households and the pensions card because it works like a fund. Occupational pensions are private.",
+      "Municipalities and regions pay private schools, health centres and care homes for services given free to people. The national accounts book this as a benefit in kind to households; on the map it goes to the providers in public services.",
+      "Tenant-owned flats (bostadsrätter) are owned through co-operatives whose own bank loans count as business debt, so household housing debt understates what owners of flats owe in all.",
+      "Pay is wages and salaries per employee, part-timers included, before tax and without the payroll tax. The tech sector, ripple effects and AI exposure are calculated here from published figures and marked as derived or Estimate.",
+      "Bank credit by industry is for December 2025 (SCB KRITA). The interest deduction is for 2024, the latest year assessed.",
+      "Flows are gross amounts from different accounts and dates, so they do not add up to a balanced total."
+    ]
+  },
+  "lenses": [
+    {
+      "id": "ai",
+      "button": "AI impact",
+      "buttonShort": "AI",
+      "icon": "trending-up-down",
+      "title": "AI in the Swedish economy",
+      "intro": [
+        "Where AI money comes in, where it spreads, where it leaks abroad, and whose jobs it reaches.",
+        "The cards and flows that carry the story stay lit, and the two cards marked AI exist only here. Industry cards show the share of jobs highly exposed to AI."
+      ],
+      "highlight": {
+        "nodes": [
+          "rest-of-world",
+          "businesses",
+          "households",
+          "government",
+          "banks",
+          "industries",
+          "x-ict",
+          "x-culture",
+          "m-electronics",
+          "m-ict",
+          "m-ip"
+        ],
+        "edges": [
+          "fdi",
+          "trade",
+          "income-abroad",
+          "wages",
+          "household-taxes",
+          "business-taxes",
+          "industries-detail",
+          "exports-detail",
+          "imports-detail",
+          "wb-i-hightech",
+          "wb-i-infocomm",
+          "link-infocomm-hightech",
+          "trade-link-i-infocomm-x-ict",
+          "trade-link-i-infocomm-x-culture"
+        ]
+      },
+      "overlays": {
+        "i-manufacturing": {
+          "bar": "ai_exposure_manufacturing",
+          "barText": "{ai_exposure_manufacturing} of jobs highly exposed",
+          "stats": [
+            {
+              "label": "Workers in highly exposed jobs",
+              "value": "{ai_exposed_persons_manufacturing}",
+              "note": "estimate"
+            },
+            {
+              "label": "Exposed and at risk of replacement",
+              "value": "{ai_replace_manufacturing}",
+              "note": "share of all jobs, estimate"
+            },
+            {
+              "label": "Firms using AI, 2025",
+              "value": "{ai_firms_using_manufacturing}",
+              "note": "Eurostat"
+            }
+          ],
+          "body": []
+        },
+        "i-construction": {
+          "bar": "ai_exposure_construction",
+          "barText": "{ai_exposure_construction} of jobs highly exposed",
+          "stats": [
+            {
+              "label": "Workers in highly exposed jobs",
+              "value": "{ai_exposed_persons_construction}",
+              "note": "estimate"
+            },
+            {
+              "label": "Exposed and at risk of replacement",
+              "value": "{ai_replace_construction}",
+              "note": "share of all jobs, estimate"
+            },
+            {
+              "label": "Firms using AI, 2025",
+              "value": "{ai_firms_using_construction}",
+              "note": "Eurostat"
+            }
+          ],
+          "body": []
+        },
+        "i-wholesale": {
+          "bar": "ai_exposure_trade",
+          "barText": "{ai_exposure_trade} of jobs highly exposed (shared estimate)",
+          "stats": [
+            {
+              "label": "Workers in highly exposed jobs",
+              "value": "{ai_exposed_persons_trade}",
+              "note": "one estimate for trade, hotels and restaurants together"
+            },
+            {
+              "label": "Exposed and at risk of replacement",
+              "value": "{ai_replace_trade}",
+              "note": "share of all jobs, estimate"
+            },
+            {
+              "label": "Firms using AI, 2025",
+              "value": "{ai_firms_using_wholesale_retail}",
+              "note": "Eurostat"
+            }
+          ],
+          "body": [
+            "There is no separate estimate for this industry: the bar shows one estimate for trade, hotels and restaurants together."
+          ]
+        },
+        "i-accommodation": {
+          "bar": "ai_exposure_trade",
+          "barText": "{ai_exposure_trade} of jobs highly exposed (shared estimate)",
+          "stats": [
+            {
+              "label": "Workers in highly exposed jobs",
+              "value": "{ai_exposed_persons_trade}",
+              "note": "one estimate for trade, hotels and restaurants together"
+            },
+            {
+              "label": "Exposed and at risk of replacement",
+              "value": "{ai_replace_trade}",
+              "note": "share of all jobs, estimate"
+            },
+            {
+              "label": "Firms using AI, 2025",
+              "value": "{ai_firms_using_accommodation_food}",
+              "note": "Eurostat"
+            }
+          ],
+          "body": [
+            "There is no separate estimate for this industry: the bar shows one estimate for trade, hotels and restaurants together."
+          ]
+        },
+        "i-infocomm": {
+          "bar": "ai_exposure_info_comm",
+          "barText": "{ai_exposure_info_comm} of jobs highly exposed",
+          "stats": [
+            {
+              "label": "Workers in highly exposed jobs",
+              "value": "{ai_exposed_persons_info_comm}",
+              "note": "estimate"
+            },
+            {
+              "label": "Exposed and at risk of replacement",
+              "value": "{ai_replace_info_comm}",
+              "note": "share of all jobs, estimate"
+            },
+            {
+              "label": "Firms using AI, 2025",
+              "value": "{ai_firms_using_information_communication}",
+              "note": "Eurostat"
+            }
+          ],
+          "body": []
+        },
+        "i-finance": {
+          "bar": "ai_exposure_finance",
+          "barText": "{ai_exposure_finance} of jobs highly exposed",
+          "stats": [
+            {
+              "label": "Workers in highly exposed jobs",
+              "value": "{ai_exposed_persons_finance}",
+              "note": "estimate"
+            },
+            {
+              "label": "Exposed and at risk of replacement",
+              "value": "{ai_replace_finance}",
+              "note": "share of all jobs, estimate"
+            },
+            {
+              "label": "Firms using AI, 2026",
+              "value": "{ai_firms_using_financial_services_2026}",
+              "note": "SCB, new classification"
+            }
+          ],
+          "body": [
+            "Klarna says AI let it cut its staff by almost half between 2022 and 2025."
+          ]
+        },
+        "i-business": {
+          "bar": "ai_exposure_other",
+          "barText": "{ai_exposure_other} of jobs highly exposed (shared estimate)",
+          "stats": [
+            {
+              "label": "Workers in highly exposed jobs",
+              "value": "{ai_exposed_persons_other}",
+              "note": "one estimate for transport, business services, energy, water and other services together"
+            },
+            {
+              "label": "Exposed and at risk of replacement",
+              "value": "{ai_replace_other}",
+              "note": "share of all jobs, estimate"
+            },
+            {
+              "label": "Firms using AI, 2025",
+              "value": "{ai_firms_using_professional}",
+              "note": "Eurostat"
+            },
+            {
+              "label": "Firms using AI, 2025: support services",
+              "value": "{ai_firms_using_admin_support}",
+              "note": "Eurostat"
+            }
+          ],
+          "body": [
+            "There is no separate estimate for this industry: the bar shows one estimate for transport, business services, energy, water and other services together."
+          ]
+        },
+        "i-transport": {
+          "bar": "ai_exposure_other",
+          "barText": "{ai_exposure_other} of jobs highly exposed (shared estimate)",
+          "stats": [
+            {
+              "label": "Workers in highly exposed jobs",
+              "value": "{ai_exposed_persons_other}",
+              "note": "one estimate for transport, business services, energy, water and other services together"
+            },
+            {
+              "label": "Exposed and at risk of replacement",
+              "value": "{ai_replace_other}",
+              "note": "share of all jobs, estimate"
+            },
+            {
+              "label": "Firms using AI, 2025",
+              "value": "{ai_firms_using_transport}",
+              "note": "Eurostat"
+            }
+          ],
+          "body": [
+            "There is no separate estimate for this industry: the bar shows one estimate for transport, business services, energy, water and other services together."
+          ]
+        },
+        "i-mining": {
+          "bar": "ai_exposure_other",
+          "barText": "{ai_exposure_other} of jobs highly exposed (shared estimate)",
+          "stats": [
+            {
+              "label": "Workers in highly exposed jobs",
+              "value": "{ai_exposed_persons_other}",
+              "note": "one estimate for transport, business services, energy, water and other services together"
+            },
+            {
+              "label": "Exposed and at risk of replacement",
+              "value": "{ai_replace_other}",
+              "note": "share of all jobs, estimate"
+            },
+            {
+              "label": "Firms using AI, 2025",
+              "value": "{ai_firms_using_energy_water}",
+              "note": "Eurostat"
+            }
+          ],
+          "body": [
+            "There is no separate estimate for this industry: the bar shows one estimate for transport, business services, energy, water and other services together."
+          ]
+        },
+        "i-other": {
+          "bar": "ai_exposure_other",
+          "barText": "{ai_exposure_other} of jobs highly exposed (shared estimate)",
+          "stats": [
+            {
+              "label": "Workers in highly exposed jobs",
+              "value": "{ai_exposed_persons_other}",
+              "note": "one estimate for transport, business services, energy, water and other services together"
+            },
+            {
+              "label": "Exposed and at risk of replacement",
+              "value": "{ai_replace_other}",
+              "note": "share of all jobs, estimate"
+            }
+          ],
+          "body": [
+            "There is no separate estimate for this industry: the bar shows one estimate for transport, business services, energy, water and other services together."
+          ]
+        },
+        "i-agriculture": {
+          "bar": "ai_exposure_agriculture",
+          "barText": "{ai_exposure_agriculture} of jobs highly exposed",
+          "stats": [
+            {
+              "label": "Workers in highly exposed jobs",
+              "value": "{ai_exposed_persons_agriculture}",
+              "note": "estimate"
+            },
+            {
+              "label": "Exposed and at risk of replacement",
+              "value": "{ai_replace_agriculture}",
+              "note": "share of all jobs, estimate"
+            }
+          ],
+          "body": []
+        },
+        "i-realestate": {
+          "bar": "ai_exposure_real_estate",
+          "barText": "{ai_exposure_real_estate} of jobs highly exposed",
+          "stats": [
+            {
+              "label": "Workers in highly exposed jobs",
+              "value": "{ai_exposed_persons_real_estate}",
+              "note": "estimate"
+            },
+            {
+              "label": "Exposed and at risk of replacement",
+              "value": "{ai_replace_real_estate}",
+              "note": "share of all jobs, estimate"
+            },
+            {
+              "label": "Firms using AI, 2025",
+              "value": "{ai_firms_using_real_estate}",
+              "note": "Eurostat"
+            }
+          ],
+          "body": [
+            "Left out of the what-if totals: most of its value added is owners' imputed rent, which AI does not change."
+          ]
+        },
+        "i-public": {
+          "bar": "ai_exposure_public_services",
+          "barText": "{ai_exposure_public_services} of jobs highly exposed",
+          "stats": [
+            {
+              "label": "Workers in highly exposed jobs",
+              "value": "{ai_exposed_persons_public_services}",
+              "note": "estimate"
+            },
+            {
+              "label": "Exposed and at risk of replacement",
+              "value": "{ai_replace_public_services}",
+              "note": "share of all jobs, estimate"
+            }
+          ],
+          "body": [
+            "Most exposed jobs here are teachers, doctors and nurses, whom AI is more likely to help than replace. Left out of the what-if totals: public services are measured by what they cost, so time AI saves here does not show up as GDP."
+          ]
+        },
+        "i-hightech": {
+          "barText": "{employees_hightech_2024} employees · {wage_hightech_2024} a month (2024)",
+          "stats": [
+            {
+              "label": "Lovable raised, 2025",
+              "value": "{lovable_capital_raised_2025}",
+              "note": "industry data"
+            },
+            {
+              "label": "ICT firms using AI, 2025",
+              "value": "{ai_firms_using_ict_sector}",
+              "note": "Eurostat"
+            }
+          ],
+          "body": [
+            "There is no exposure estimate for tech as such; information and communication, its core, is {ai_exposure_info_comm} exposed. It overlaps the other industries and is left out of the what-if totals."
+          ]
+        },
+        "households": {
+          "bar": "ai_exposed_share_total",
+          "barText": "{ai_exposed_persons_total} workers in AI-exposed jobs · {ai_exposed_share_total}",
+          "body": [
+            "By our estimate, following the IMF's method, {ai_exposed_share_total} of workers are in jobs highly exposed to AI, more than in most countries because so many Swedes work in professional and technical jobs. For most AI is more likely to help: {ai_helped_share_total} of all workers are likely helped and {ai_replace_share_total} are exposed with a real risk of replacement. Clerical jobs, the most at risk, are already few.",
+            "Women are more exposed than men ({ai_exposed_share_women} against {ai_exposed_share_men}), because more of them work as teachers, nurses and administrators. Konjunkturinstitutet finds no effect on overall employment yet, but young graduates in AI-exposed occupations have done worse since 2023."
+          ],
+          "stats": [
+            {
+              "label": "Workers in exposed jobs",
+              "value": "{ai_exposed_persons_total}",
+              "note": "estimate"
+            },
+            {
+              "label": "Likely helped",
+              "value": "{ai_helped_persons_total}",
+              "note": "estimate"
+            },
+            {
+              "label": "At risk of replacement",
+              "value": "{ai_replace_persons_total}",
+              "note": "estimate"
+            },
+            {
+              "label": "Wages in exposed jobs",
+              "value": "{ai_exposed_wagebill_total}",
+              "note": "estimate"
+            }
+          ]
+        },
+        "government": {
+          "barText": "AI and digitalisation: {ai_national_program_budget} in the 2026 budget",
+          "body": [
+            "The 2026 budget bill put {ai_national_program_budget} into AI and digitalisation reforms, following the AI Commission's 2024 report. The state co-funds Sweden's EU AI factory in Linköping with {ai_factory_sweden_gov} a year.",
+            "Workers in AI-exposed jobs pay about {ai_income_tax_exposed} of income tax (estimate), so changes in their pay matter for the budget, above all for municipalities, which live on income tax."
+          ],
+          "stats": [
+            {
+              "label": "AI and digitalisation, 2026 budget",
+              "value": "{ai_national_program_budget}"
+            },
+            {
+              "label": "AI factory, state share",
+              "value": "{ai_factory_sweden_gov}",
+              "note": "a year"
+            },
+            {
+              "label": "Income tax from exposed jobs",
+              "value": "{ai_income_tax_exposed}",
+              "note": "estimate"
+            }
+          ]
+        }
+      },
+      "steps": [
+        {
+          "id": "in",
+          "title": "Money in: start-ups and listings",
+          "focus": [
+            "ai-scaleups",
+            "i-hightech",
+            "i-infocomm"
+          ],
+          "body": [
+            "AI money reaches Sweden mainly through its start-ups. Lovable, a Stockholm company that writes software from plain-language prompts, raised {lovable_capital_raised_2025} in 2025 and was valued at {lovable_valuation_dec_2025} by December.",
+            "Klarna's New York listing raised {klarna_ipo_raise}. Official statistics do not track venture funding, so the total for Swedish AI start-ups is not shown."
+          ],
+          "stats": [
+            {
+              "label": "Lovable raised",
+              "value": "{lovable_capital_raised_2025}",
+              "note": "industry data"
+            },
+            {
+              "label": "Lovable valuation, Dec 2025",
+              "value": "{lovable_valuation_dec_2025}",
+              "note": "industry data"
+            },
+            {
+              "label": "Klarna IPO raise",
+              "value": "{klarna_ipo_raise}",
+              "note": "SEC filing"
+            },
+            {
+              "label": "IT services exports",
+              "value": "{svc_exp_ict}"
+            }
+          ]
+        },
+        {
+          "id": "spread",
+          "title": "Spreads: wages, taxes and AI use",
+          "focus": [
+            "i-hightech",
+            "i-infocomm",
+            "households",
+            "government"
+          ],
+          "body": [
+            "Tech industries added {va_hightech_2024} in 2024 by our estimate; their {employees_hightech_2024} employees earned on average {wage_hightech_2024} a month, against {wage_total_2024} across the economy.",
+            "{ai_firms_using_2025} of Swedish firms used AI in 2025, one of the highest shares in the EU (EU {ai_firms_using_eu_2025}), and {ai_firms_using_information_communication} in information and communication. SCB found {ai_firms_using_2026} in 2026, with a new industry classification.",
+            "Wages come back as municipal income tax and payroll tax, profits as corporate tax."
+          ],
+          "stats": [
+            {
+              "label": "Tech value added, 2024",
+              "value": "{va_hightech_2024}",
+              "note": "estimate"
+            },
+            {
+              "label": "Firms using AI, 2025",
+              "value": "{ai_firms_using_2025}"
+            },
+            {
+              "label": "EU average",
+              "value": "{ai_firms_using_eu_2025}"
+            },
+            {
+              "label": "Firms using AI, 2026",
+              "value": "{ai_firms_using_2026}",
+              "note": "SCB"
+            }
+          ]
+        },
+        {
+          "id": "leak",
+          "title": "Leaks: cloud, licences and owners abroad",
+          "focus": [
+            "ai-datacentres",
+            "m-ict",
+            "m-ip",
+            "rest-of-world"
+          ],
+          "body": [
+            "AI arrives mostly as a service. Sweden bought {ict_services_imports} of IT services and paid {ip_charges_imports} of licence fees abroad in 2025, both up about a quarter. Computers, phones and chips worth {hightech_goods_imports} were imported.",
+            "Data centres, drawn by cheap clean power, used {data_centers_electricity_share_2024} of electricity in 2024. Foreign-controlled firms make {foreign_controlled_va_share_2024} of business value added, and their profits go abroad; but Swedish multinationals earn more abroad, so net income still flows in."
+          ],
+          "stats": [
+            {
+              "label": "IT services imported",
+              "value": "{ict_services_imports}"
+            },
+            {
+              "label": "Licence fees paid",
+              "value": "{ip_charges_imports}"
+            },
+            {
+              "label": "Computer and chip imports",
+              "value": "{hightech_goods_imports}"
+            },
+            {
+              "label": "Foreign-controlled share of value added",
+              "value": "{foreign_controlled_va_share_2024}",
+              "note": "2024"
+            }
+          ]
+        },
+        {
+          "id": "jobs",
+          "title": "Jobs: who is exposed",
+          "focus": [
+            "industries"
+          ],
+          "body": [
+            "By our estimate {ai_exposed_share_total} of workers, about {ai_exposed_persons_total} people, are in jobs highly exposed to AI. For most AI is more likely to help: {ai_helped_share_total} of all workers are likely helped and {ai_replace_share_total}, about {ai_replace_persons_total}, are exposed with a real risk of replacement.",
+            "Exposure is highest in finance ({ai_exposure_finance}) and information and communication ({ai_exposure_info_comm}), lowest in agriculture and forestry ({ai_exposure_agriculture}) and construction ({ai_exposure_construction}). Public services ({ai_exposure_public_services}) are highly exposed but mostly teachers and care staff, whom AI is more likely to help."
+          ],
+          "stats": [
+            {
+              "label": "Workers in exposed jobs",
+              "value": "{ai_exposed_persons_total}",
+              "note": "estimate"
+            },
+            {
+              "label": "Likely helped",
+              "value": "{ai_helped_persons_total}",
+              "note": "estimate"
+            },
+            {
+              "label": "At risk of replacement",
+              "value": "{ai_replace_persons_total}",
+              "note": "estimate"
+            },
+            {
+              "label": "Firms using AI",
+              "value": "{ai_firms_using_2025}"
+            }
+          ]
+        }
+      ],
+      "scenario": {
+        "title": "What if AI pays off",
+        "label": "Output gain in AI-exposed jobs",
+        "max": 5,
+        "step": 0.25,
+        "body": [
+          "Suppose AI lets people in exposed jobs produce more in the same hours. For comparison, studies reviewed by Konjunkturinstitutet put AI's boost to productivity growth between {ai_productivity_low} and {ai_productivity_high}; it cites the OECD at {ai_productivity_oecd_low} to {ai_productivity_oecd_high}, and its own scenarios assume {ki_ai_productivity_scenario}. None of these is a forecast for 2025."
+        ],
+        "sectors": [
+          {
+            "node": "i-manufacturing",
+            "va": "va_manufacturing",
+            "exposure": "ai_exposure_manufacturing",
+            "wagebill": "wagebill_manufacturing"
+          },
+          {
+            "node": "i-construction",
+            "va": "va_construction",
+            "exposure": "ai_exposure_construction",
+            "wagebill": "wagebill_construction"
+          },
+          {
+            "node": "i-wholesale",
+            "va": "va_wholesale_retail",
+            "exposure": "ai_exposure_trade",
+            "wagebill": "wagebill_wholesale_retail"
+          },
+          {
+            "node": "i-accommodation",
+            "va": "va_accommodation_food",
+            "exposure": "ai_exposure_trade",
+            "wagebill": "wagebill_accommodation_food"
+          },
+          {
+            "node": "i-infocomm",
+            "va": "va_info_comm",
+            "exposure": "ai_exposure_info_comm",
+            "wagebill": "wagebill_info_comm"
+          },
+          {
+            "node": "i-finance",
+            "va": "va_finance",
+            "exposure": "ai_exposure_finance",
+            "wagebill": "wagebill_finance"
+          },
+          {
+            "node": "i-business",
+            "va": "va_business_services",
+            "exposure": "ai_exposure_other",
+            "wagebill": "wagebill_business_services"
+          },
+          {
+            "node": "i-transport",
+            "va": "va_transport",
+            "exposure": "ai_exposure_other",
+            "wagebill": "wagebill_transport"
+          },
+          {
+            "node": "i-mining",
+            "va": "va_mining_energy",
+            "exposure": "ai_exposure_other",
+            "wagebill": "wagebill_mining_energy"
+          },
+          {
+            "node": "i-other",
+            "va": "va_other",
+            "exposure": "ai_exposure_other",
+            "wagebill": "wagebill_other"
+          },
+          {
+            "node": "i-agriculture",
+            "va": "va_agriculture",
+            "exposure": "ai_exposure_agriculture",
+            "wagebill": "wagebill_agriculture"
+          }
+        ],
+        "incomeTaxRate": [
+          "income_tax_on_wages",
+          "compensation_of_employees_total"
+        ],
+        "corporateTaxRate": [
+          "corporate_tax",
+          "gross_operating_surplus_and_mixed_income"
+        ],
+        "importContent": "io_import_content_industry_it_services",
+        "domesticValueAdded": "io_domestic_va_share_industry_it_services",
+        "targets": {
+          "wages": "households",
+          "tax": "government",
+          "profits": "businesses",
+          "imports": "ai-datacentres"
+        },
+        "note": "A scenario, not a forecast: one year, first round only. It leaves out job losses, prices and who captures the gain. Several industries share one exposure estimate (trade with hotels and restaurants; transport, business services, energy and other services together). The wage part uses wages and salaries without the payroll tax, and the operating surplus includes the self-employed. Real estate, public services and tech are left out of the totals (see their cards)."
+      },
+      "method": [
+        "Exposure: our estimate. No Swedish agency publishes AI exposure by industry, so we apply the IMF's occupation framework (managers, professionals, technicians and clerks are highly exposed; clerks, business and ICT professionals and ICT technicians are at risk of replacement) to Eurostat's 2025 Labour Force Survey for Sweden by industry and occupation: {ai_exposed_share_total} of workers in all. Small survey cells are suppressed and counted as zero.",
+        "Exposure measures what AI could technically do, not what it will do to jobs.",
+        "Firms using AI: Eurostat's ICT survey of enterprises (10+ employees) for 2025; SCB's 2026 survey uses a new industry classification.",
+        "Start-ups: company announcements and filings (Lovable, Klarna's SEC prospectus, Spotify's annual report), marked Industry data. Data-centre electricity: Eurostat energy balances.",
+        "What-if: extra value added = gain × exposed share × the industry's 2025 value added. The wage part follows each industry's wages and salaries ÷ value added; the rest is profit. Taxes use average rates (income tax ÷ compensation of employees; corporate tax ÷ operating surplus). Extra imports use the import content of IT services (input-output table 2023).",
+        "Figures marked Estimate are derived here; Industry data comes from non-official sources. Everything else is official."
+      ]
+    }
+  ]
+}
