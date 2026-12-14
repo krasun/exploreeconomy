@@ -3,7 +3,7 @@
 import Icon from './Icon.astro';
 import Sources from './Sources.astro';
 import T from './T.astro';
-import type { RenderCanvas, RenderEdge, RenderNode, SourceRow } from '../lib/load';
+import type { RenderCanvas, RenderEdge, SourceRow } from '../lib/load';
 import { pct, dualMoney, sym } from '../lib/format';
 
 interface Props { data: RenderCanvas }
@@ -16,7 +16,6 @@ const sourceByKey = new Map(sources.map((s) => [s.key, s]));
 const rowsFor = (keys: string[]): SourceRow[] => [...new Set(keys)].map((k) => sourceByKey.get(k)!).filter(Boolean);
 const flowText = (e: RenderEdge) => e.lines.join(' ');
 const money = (bn: number) => dualMoney(bn, dataset);
-const shareMap = (n: RenderNode) => new Map([...n.impact.out, ...n.impact.in].map((f) => [`${f.edge}:${f.other}`, f]));
 ---
   {nodes.map((n) => (
     <template data-tpl={`node:${n.id}`}>
@@ -71,7 +70,6 @@ const shareMap = (n: RenderNode) => new Map([...n.impact.out, ...n.impact.in].ma
         </section>
       )}
       {(() => {
-        const shares = shareMap(n);
         const reveal = edges.filter((e) => e.reveal && (e.from === n.id || e.to === n.id));
         const sections: [string, RenderEdge[], 'from' | 'to', number][] = [
           ['Money in', [...n.incoming, ...reveal.filter((e) => e.to === n.id)], 'from', n.impact.totalIn],
@@ -83,13 +81,14 @@ const shareMap = (n: RenderNode) => new Map([...n.impact.out, ...n.impact.in].ma
             <ul class="flows">
               {list.map((e) => {
                 const other = e.from === n.id ? e.to : e.from;
-                const f = shares.get(`${e.id}:${other}`);
+                const flows = dir === 'from' ? n.impact.in : n.impact.out;
+                const f = flows.find((flow) => flow.edge === e.id && flow.other === other);
                 // for money out: how much the receiver relies on it (replaces a separate "who depends" list)
                 const dep = dir === 'to' ? n.impact.dependsOn.find((d) => d.node === other) : undefined;
                 return (
                   <li data-lens-part={e.lens}><button type="button" class="link" data-select={`edge:${e.id}`}>
-                    <span class="flow-peer">{dir} {nodeTitle[other]}{dep && ` · ${pct(dep.share)} of their inflows`}</span>
-                    <span class="flow-val"><T t={flowText(e) || nodeTitle[other]} /></span>
+                    <span class="flow-peer">{dir} {nodeTitle[other]}{dep && ` · ${pct(dep.share)} of their mapped inflows`}</span>
+                    <span class="flow-val"><T t={e.both && f ? money(f.amount) : flowText(e) || nodeTitle[other]} /></span>
                     {f && f.share < 0.995 && (
                       <span class={`share tone-${e.tone}`}>
                         <span class="share-bar"><span style={`width:${(f.share * 100).toFixed(1)}%`} /></span>

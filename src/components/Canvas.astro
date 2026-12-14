@@ -51,9 +51,9 @@ function impactPayload(n: RenderNode) {
     text: v.parts.length === 0 ? '' : v.parts.length === 1 ? v.parts[0].replace(/ (out|in)$/, '') : v.parts.join(' · '),
   }]));
   const nodesOut: Record<string, string> = {};
-  for (const d of impact.dependsOn) nodesOut[d.node] = `${pct(d.share)} of its inflows come from here`;
+  for (const d of impact.dependsOn) nodesOut[d.node] = `${pct(d.share)} of its mapped inflows come from here`;
   for (const d of impact.feeds) {
-    const t = `${pct(d.share)} of its outflows go here`;
+    const t = `${pct(d.share)} of its mapped outflows go here`;
     nodesOut[d.node] = nodesOut[d.node] ? `${nodesOut[d.node].replace(' come from here', ' from here')} · ${t.replace(' go here', ' here')}` : t;
   }
   return { edges: edgesFinal, nodes: nodesOut };
