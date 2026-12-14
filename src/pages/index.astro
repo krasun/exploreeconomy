@@ -104,7 +104,7 @@ const metaDescription = `Interactive maps of how money moves through ${rows.leng
   refresh();
   // local / USD switch, remembered per browser under the same key as the map pages
   const KEY = 'canvas-currency';
-  const buttons = document.querySelectorAll<HTMLButtonElement>('[data-currency]');
+  const buttons = document.querySelectorAll<HTMLButtonElement>('button[data-currency]');
   function set(cur: string, save: boolean) {
     document.documentElement.dataset.currency = cur;
     buttons.forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.currency === cur)));

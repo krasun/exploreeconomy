@@ -26,6 +26,7 @@ export function initCanvas(root: HTMLElement) {
   // layer for edge pointers (created up front: the first selection may need it during init)
   const pointerLayer = document.createElement('div');
   pointerLayer.className = 'pointers';
+  pointerLayer.setAttribute('role', 'group');
   pointerLayer.setAttribute('aria-label', 'Off-screen connections');
   root.append(pointerLayer);
   // phones: the panel opens as a peek; expanding or folding it changes the free area, so re-place the pointers
