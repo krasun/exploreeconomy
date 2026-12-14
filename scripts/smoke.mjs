@@ -50,7 +50,31 @@ try {
     console.log(slug, count, 'cards');
   }
   await page.setViewportSize({ width: 375, height: 720 });
-  await page.goto('https://exploreeconomy.test/methodology');
+  const visit = async path => {
+    await page.goto('https://exploreeconomy.test' + path);
+    assert.ok(await page.evaluate(() => document.body.scrollWidth <= innerWidth), path);
+  };
+  await visit('/');
+  await page.locator('input').fill('oil fund');
+  assert.equal(await page.locator('.country:visible').count(), 1);
+  await page.locator('.row-links:visible a:first-child').click();
+  await page.locator('[data-panel-body] [data-focus]').first().waitFor();
+  await visit('/finland');
+  await page.locator('.explore-menu summary').click();
+  await page.locator('.explore-menu a[href="/finland/data"]').click();
+  await page.locator('#search').fill('gdp_nominal');
+  assert.equal(await page.locator('details:visible').count(), 1);
+  await visit('/compare?left=canada&right=united-states&year=2024');
+  assert.deepEqual(await page.locator('[data-name]').allTextContents(), ['Canada','United States']);
+  await page.locator('select[name=year]').selectOption('2025');
+  assert.equal(new URL(page.url()).searchParams.get('year'), '2025');
+  await page.locator('#trade').click();
+  assert.equal(await page.locator('details[open]').getAttribute('id'), 'united-states');
+  await page.locator('details[open] a[href="/trade/united-states#canada"]').click();
+  assert.equal(await page.locator('details[open]').getAttribute('id'), 'canada');
+  await visit('/japan/history/2025');
+  assert.equal(await page.locator('tbody tr').count(), 10);
+  await visit('/methodology');
   assert.ok(await page.evaluate(() => document.body.scrollWidth <= innerWidth && !!document.querySelector('h1')));
   assert.deepEqual(errors, []);
 } finally {

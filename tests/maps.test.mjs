@@ -77,3 +77,58 @@ for (const slug of countries) test(slug + ' map output and scenario', () => {
   }
   assert.ok(page.includes('Outstanding balances'));
 });
+
+test('all public routes are unique, indexable and on disk', () => {
+  const paths = [...read('dist/sitemap.xml').matchAll(/<loc>([^<]+)<\/loc>/g)].map(m=>m[1]);
+  assert.equal(new Set(paths).size, paths.length);
+  for (const url of paths) {
+    const page = html(new URL(url).pathname.slice(1) || 'index');
+    assert.ok(page.includes('rel="canonical" href="' + url + '"'), url);
+    assert.ok(!page.includes('content="noindex"'), url);
+    for (const m of page.matchAll(/href="(\/[^"?#]*)[^"]*"/g)) {
+      const target=m[1].slice(1) || 'index';
+      assert.ok(existsSync('dist/'+target+(target.includes('.')?'':'.html')), url+' → '+target);
+    }
+  }
+});
+
+test('each edition has ten series and downloadable map data', () => {
+  const indicators = Object.keys(JSON.parse(read('src/data/indicators.json')));
+  assert.equal(indicators.length,10);
+  for (const country of countries) {
+    const history = JSON.parse(read('src/data/history/'+country+'.json'));
+    assert.deepEqual(Object.keys(history.years), ['2020','2021','2022','2023','2024','2025']);
+    for (const row of Object.values(history.years)) {
+      assert.deepEqual(Object.keys(row), indicators);
+      assert.ok(Object.values(row).every(v=>v===null || Number.isFinite(v)));
+    }
+    const exported = JSON.parse(read('dist/'+country+'/figures.json'));
+    const canvas = JSON.parse(read('src/data/canvases/'+country+'.json'));
+    const source = JSON.parse(read('src/data/datasets/'+canvas.dataset+'.json'));
+    assert.deepEqual(Object.keys(exported.figures), Object.keys(source.figures));
+    assert.equal(read('dist/'+country+'/figures.csv').split('\r\n').length, Object.keys(source.figures).length+1);
+  }
+});
+
+test('trade records cover every other map with independent mirror values and source queries', () => {
+  const data = JSON.parse(read('src/data/trade.json'));
+  assert.deepEqual(Object.keys(data).sort(), [...countries].sort());
+  for (const country of countries) {
+    const {code,flows,sources}=data[country];
+    assert.equal(Object.keys(flows).length,countries.length-1);
+    assert.ok(!(country in flows));
+    const page = html('trade/'+country);
+    for(const [partner,amounts] of Object.entries(flows)) {
+      assert.ok(page.includes('/trade/'+partner+'#'+country));
+      for (const flow of ['M','X']) {
+        assert.ok(Number.isFinite(amounts[flow]) && amounts[flow]>=0);
+        const q=new URL(sources[flow]).searchParams;
+        assert.equal(q.get('reporterCode'),String(code));
+        assert.equal(q.get('period'),'2025');
+        assert.equal(q.get('cmdCode'),'TOTAL');
+        assert.ok(q.get('flowCode')?.split(',').includes(flow) ?? true);
+      }
+    }
+  }
+  assert.notEqual(data.france.flows.germany.X,data.germany.flows.france.M);
+});
