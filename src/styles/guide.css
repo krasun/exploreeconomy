@@ -16,3 +16,8 @@
 .guide footer { margin-top:48px; }
 .guide [hidden],.countries [hidden] { display:none; }
 @media(max-width:540px){.guide .paper{padding:14px}.guide .fig{float:none; display:block; margin:0}}
+.guide table { width:100%; border-collapse:collapse; table-layout:fixed; }
+.guide th,.guide td { text-align:right; padding:14px 0 14px 8px; border-bottom:1px solid var(--border); font-variant-numeric:tabular-nums; }
+.guide th:first-child { text-align:left; width:42%; padding-left:0; }
+.guide th small { font:12px var(--sans); font-weight:400; }
+@media(max-width:520px){.guide table{font-size:12px}.guide th:first-child{width:36%}.guide th,.guide td{padding-left:3px}}

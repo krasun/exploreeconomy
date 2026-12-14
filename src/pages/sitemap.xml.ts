@@ -1,5 +1,6 @@
 import type { APIRoute } from 'astro';
 import { execFileSync } from 'node:child_process';
+import { annual } from '../lib/annual';
 import { canvases } from '../lib/load';
 
 /** Date of the last commit touching these files (YYYY-MM-DD), or undefined outside a git checkout. */
@@ -17,6 +18,9 @@ export const GET: APIRoute = ({ site }) => {
   const pages = [
     { path: '/', files: ['src/data', 'src/pages/index.astro'] },
     { path: '/methodology', files: ['src/pages/methodology.astro'] },
+    ...canvases.flatMap(({canvas:{slug}}) => Object.keys(annual(slug)?.years ?? {}).map(year => ({
+      path: `/${slug}/history/${year}`, files: [`src/data/history/${slug}.json`, 'src/data/indicators.json'],
+    }))),
     ...canvases.flatMap((c) => ['', '/read', '/data'].map(section => ({
       path: `/${c.canvas.slug}${section}`,
       files: [`src/data/canvases/${c.canvas.slug}.json`, `src/data/datasets/${c.canvas.dataset}.json`],

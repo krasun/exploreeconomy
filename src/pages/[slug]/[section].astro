@@ -1,4 +1,5 @@
 ---
+import { annual } from '../../lib/annual';
 import Base from '../../layouts/Base.astro';
 import { canvases, type RenderCanvas } from '../../lib/load';
 import { formatFigure, toText } from '../../lib/format';
@@ -14,6 +15,7 @@ const { canvas, dataset, nodes, groups, lenses } = Astro.props.data as RenderCan
 const path = '/' + canvas.slug;
 const dataPage = Astro.params.section === 'data';
 const title = canvas.title + ' · ' + (dataset.referencePeriod?.label ?? dataset.year);
+const latest = Object.keys(annual(canvas.slug)?.years ?? {}).at(-1);
 const figures = Object.entries(dataset.figures);
 const text = (s:string) => toText(s);
 ---
@@ -21,7 +23,7 @@ const text = (s:string) => toText(s);
   canonical={path + '/' + Astro.params.section} image={'/og/'+canvas.slug+'.png'}
   description={dataPage ? `Search and download ${figures.length} figures for ${canvas.title} with units, observation periods and source links.` : canvas.description}>
   <main class="home guide">
-    <nav><a href="/">Economies</a><a href={path}>Map</a><a href={path+'/read'} aria-current={!dataPage?'page':undefined}>Read</a><a href={path+'/data'} aria-current={dataPage?'page':undefined}>Data</a></nav>
+    <nav><a href="/">Economies</a><a href={path}>Map</a><a href={path+'/read'} aria-current={!dataPage?'page':undefined}>Read</a><a href={path+'/data'} aria-current={dataPage?'page':undefined}>Data</a>{latest && <a href={path+'/history/'+latest}>History</a>}</nav>
     <h1>{title}</h1>
     {dataPage ? <>
       <p>Search by figure, unit, period or source. Values use {dataset.currency.code} unless the unit specifies another currency. Downloads include all figures.</p>
