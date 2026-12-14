@@ -65,16 +65,20 @@ const payload = Object.fromEntries(nodes.map((n) => [n.id, impactPayload(n)]));
   <header class="hud-top">
     <div class="title-block">
       <nav class="crumbs" aria-label="Breadcrumb">
-        <a class="crumb" href="/">Explore Economies</a>
+        <a class="crumb" href="/" aria-label="Explore Economies"><Icon name="house" size={16} /><span>Explore Economies</span></a>
         <span class="crumb-sep" aria-hidden="true">/</span>
         <h1>{canvas.title}</h1>
       </nav>
       {caption && <p class="caption"><T t={caption} /></p>}
     </div>
     {groups.length > 0 && (
-      <nav class="jump" aria-label="Jump to">
-        <button type="button" data-jump="all">Overview</button>
-        {groups.map((g) => <button type="button" data-jump={g.id}>{g.title}</button>)}
+      <nav class="jump-bar" aria-label="Jump to">
+        <button type="button" data-scroll="-1" aria-label="Scroll to earlier sections" hidden><Icon name="chevron-left" size={16}/></button>
+        <div class="jump">
+          <button type="button" data-jump="all">Overview</button>
+          {groups.map((g) => <button type="button" data-jump={g.id}>{g.title}</button>)}
+        </div>
+        <button type="button" data-scroll="1" aria-label="Scroll to later sections" hidden><Icon name="chevron-right" size={16}/></button>
       </nav>
     )}
     <div class="hud-actions">

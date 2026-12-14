@@ -87,6 +87,29 @@ export function initCanvas(root: HTMLElement) {
   const groupBoxes = [...root.querySelectorAll<HTMLElement>('[data-group][data-box]')].map((el) => ({
     id: el.dataset.group!, box: JSON.parse(el.dataset.box!) as Box,
   }));
+  const jump = root.querySelector<HTMLElement>('.jump');
+  if (jump) {
+    const bar = jump.parentElement!;
+    const arrows = [...bar.querySelectorAll<HTMLButtonElement>('[data-scroll]')];
+    const syncArrows = () => {
+      const remaining = jump.scrollWidth - jump.clientWidth - jump.scrollLeft;
+      arrows[0].disabled = jump.scrollLeft <= 1;
+      arrows[1].disabled = remaining <= 1;
+    };
+    // Measure the full strip, including space currently occupied by the arrows.
+    const observer = new ResizeObserver(() => {
+      const overflow = jump.scrollWidth > bar.clientWidth + 1;
+      for (const arrow of arrows) arrow.hidden = !overflow;
+      syncArrows();
+    });
+    observer.observe(bar);
+    for (const button of jump.children) observer.observe(button);
+    jump.addEventListener('scroll', syncArrows, { passive: true });
+    for (const arrow of arrows) arrow.addEventListener('click', () => {
+      jump.scrollBy({ left: Number(arrow.dataset.scroll) * jump.clientWidth * .8,
+        behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+    });
+  }
   let navTarget: string | null = null; // set while a jump animates
   let navFrame = 0;
   function currentPlace(): string {

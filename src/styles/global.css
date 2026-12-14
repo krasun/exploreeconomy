@@ -270,9 +270,9 @@ marker.tone-gray .arrowhead { fill: var(--tone-gray); }
   left: 0;
   right: 0;
   z-index: 5;
-  /* title left · navigation centred · currency right */
+  /* Reserve room for both ends before sizing the scrolling section list. */
   display: grid;
-  grid-template-columns: 1fr auto 1fr;
+  grid-template-columns: auto minmax(0, 1fr) auto;
   align-items: center;
   gap: 16px;
   padding: 14px 20px;
@@ -308,7 +308,17 @@ marker.tone-gray .arrowhead { fill: var(--tone-gray); }
   background: var(--chip);
 }
 
+.crumb .icon { display: none; }
+.jump-bar { min-width: 0; display: flex; justify-content: center; gap: 4px; }
+.jump-bar > button {
+  flex: none; width: 30px; padding: 0; border: 0; border-radius: 8px;
+  color: var(--ink-soft); background: var(--hover); cursor: pointer;
+}
+.jump-bar > button:disabled { opacity: .4; cursor: default; }
+.jump-bar > button .icon { display: block; margin: auto; }
 .jump {
+  position: relative;
+  min-width: 0;
   display: flex;
   overscroll-behavior-x: contain; /* sideways nav scroll on phones never drags the page */
   scroll-padding-inline: 12px;
@@ -320,7 +330,14 @@ marker.tone-gray .arrowhead { fill: var(--tone-gray); }
   max-width: 100%;
   scrollbar-width: none;
 }
+.jump-bar:has([data-scroll="-1"]:enabled) .jump { --fade-start: 22px; }
+.jump-bar:has([data-scroll="1"]:enabled) .jump { --fade-end: 22px; }
+.jump-bar .jump {
+  mask-image: linear-gradient(to right, transparent, black var(--fade-start, 0px),
+    black calc(100% - var(--fade-end, 0px)), transparent);
+}
 .jump button {
+  flex: none;
   height: 26px;
   padding: 0 10px;
   border: 0;
@@ -557,7 +574,7 @@ marker.tone-gray .arrowhead { fill: var(--tone-gray); }
   cursor: pointer;
   transition: color 0.15s, background 0.15s;
 }
-.title-block { justify-self: start; }
+.title-block { justify-self: start; max-width: 100%; }
 
 /* currency: floating, bottom right (mirrors the zoom controls) */
 .cur-float {
@@ -572,8 +589,9 @@ marker.tone-gray .arrowhead { fill: var(--tone-gray); }
 .cur-float button[aria-pressed='true'] { background: var(--hover); box-shadow: none; }
 
 @media (max-width: 980px) {
-  .hud-top { grid-template-columns: 1fr auto; }
-  .jump { grid-column: 1 / -1; grid-row: 2; justify-self: stretch; }
+  .hud-top { grid-template-columns: minmax(0, 1fr) auto; gap: 10px; }
+  .jump-bar { grid-column: 1 / -1; grid-row: 2; }
+  .jump { flex: 1; }
 }
 @media (max-width: 720px) {
   .cur-float { right: 16px; bottom: 16px; }
@@ -739,7 +757,7 @@ button, a, [role='button'], summary {
 /* Short landscape phones: one-row header (title + nav + About), no GDP chip, to keep map height */
 @media (max-height: 500px) and (orientation: landscape) {
   .hud-top { grid-template-columns: auto minmax(0, 1fr) auto; padding-top: calc(8px + env(safe-area-inset-top, 0px)); padding-bottom: 8px; }
-  .jump { grid-column: auto; grid-row: auto; justify-self: center; }
+  .jump-bar { grid-column: auto; grid-row: auto; }
   .caption { display: none; }
   .controls, .cur-float { bottom: calc(12px + env(safe-area-inset-bottom, 0px)); }
 }
@@ -828,7 +846,7 @@ button, a, [role='button'], summary {
 /* ---------- lenses (AI view): a second story over the same map ---------- */
 
 /* header: lens toggle(s) next to About */
-.hud-actions { justify-self: end; display: flex; align-items: center; gap: 8px; }
+.hud-actions { grid-column: -2; justify-self: end; display: flex; align-items: center; gap: 8px; }
 .lens-btn {
   display: inline-flex; align-items: center; gap: 6px;
   height: 32px; padding: 0 12px 0 10px;
@@ -986,15 +1004,19 @@ button, a, [role='button'], summary {
   .node.is-pulse, .lens-delta { animation: none; }
 }
 
-/* ---------- phones: AI impact controls ---------- */
-/* narrow phones: the lens button says "AI" and the home crumb gives way (ellipsis) so the country name stays visible */
-.lens-btn-short { display: none; }
-@media (max-width: 400px) {
+/* ---------- compact map header and controls ---------- */
+@media (max-width: 720px) {
+  .crumb span { display: none; }
+  .crumb .icon { display: inline-block; vertical-align: middle; }
+  .crumbs { max-width: 100%; align-items: center; }
+  .crumbs h1 { white-space: normal; overflow-wrap: anywhere; }
   .lens-btn-full { display: none; }
   .lens-btn-short { display: inline; }
-  .title-block, .crumbs { min-width: 0; max-width: 100%; }
-  .crumb { min-width: 0; overflow: hidden; text-overflow: ellipsis; }
-  .crumbs h1 { flex: none; }
+  .title-block { gap: 4px; }
+}
+@media (max-width: 380px) {
+  .controls button, .cur-switch button { padding-inline: 7px; min-width: 36px; }
+  .hud-actions .sources-btn { padding-inline: 8px; }
 }
 /* the slider's label and readout are controls, not content: no selection on long-press */
 .scenario-label, .scenario-scale { -webkit-user-select: none; user-select: none; }
