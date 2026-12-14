@@ -13,12 +13,12 @@
       "y": 0,
       "w": 470,
       "h": 210,
-      "summary": "The Confederation, 26 cantons, about 2,100 communes and the social insurance funds (AHV, IV, unemployment). Cantons and communes spend most",
+      "summary": "The Confederation, the cantons, the communes and the social insurance funds (AHV, IV, unemployment). Cantons and communes spend most",
       "body": [
         "In 2025 general government took in {general_government_total_revenue} and spent {general_government_total_expenditure}, a surplus of {general_government_surplus} ({general_government_surplus_pct_gdp} of GDP). Gross debt is {gross_public_debt}, only {gross_public_debt_pct_gdp} of GDP.",
-        "Switzerland is run from the bottom up. Cantons spent {spending_ktn} and communes {spending_gdn}, against {spending_bund} for the Confederation and {spending_sv} for the social insurance funds (before transfers between them). Cantons set most income-tax rates and run schools, hospitals and police.",
+        "Switzerland is run from the bottom up. Cantons spent {spending_ktn} and communes {spending_gdn}, against {spending_bund} for the Confederation and {spending_sv} for the social insurance funds (before transfers between them).",
         "Taxes and contributions came to {total_tax_revenue}, {tax_burden_pct_gdp} of GDP. The largest are household income tax ({income_tax_on_wages}), corporate profit tax ({corporate_tax}) and VAT ({vat}). Compulsory health-insurance premiums and pension-fund contributions are paid to private insurers and funds; counting them, the burden is {tax_burden_extended_pct_gdp} of GDP.",
-        "The debt brake, in the constitution since 2003, ties federal spending to revenue over the business cycle. The Confederation's ordinary accounts showed a surplus of {federal_ordinary_balance_2025}, and the whole public sector a structural surplus of {structural_balance_pct_gdp} of GDP (FFA)."
+        "The Confederation's ordinary accounts showed a surplus of {federal_ordinary_balance_2025}, and the whole public sector a structural surplus of {structural_balance_pct_gdp} of GDP (FFA)."
       ],
       "stats": [
         {
@@ -78,10 +78,10 @@
       "h": 220,
       "summary": "They earn, spend, pay income tax, buy their own health insurance and save heavily through pension funds",
       "body": [
-        "{population_mean} people live in Switzerland and {employed_persons} work here, {self_employed_persons} of them self-employed. About {cross_border_commuters} of the workers live in France, Italy, Germany or Austria and cross the border every day.",
+        "{population_mean} people live in Switzerland and {employed_persons} work here, {self_employed_persons} of them self-employed. About {cross_border_commuters} of the workers are cross-border commuters who live in a neighbouring country.",
         "Households spent {private_consumption}, {private_consumption%gdp_nominal} of GDP. Health is their second-largest spending item, {cons_health}: basic health insurance is compulsory but sold by private insurers, so its cost counts as household spending, not government spending.",
-        "They save {household_saving_rate} of disposable income, much of it through compulsory occupational pensions: claims on pension funds and insurers are worth {household_pension_entitlements}.",
-        "Most rent: only {owner_households_share_2024} own their home. Yet households owe {household_housing_debt} in mortgages, {mortgage_debt_gdp} of GDP, because owners rarely pay off the first mortgage. Net worth is {household_net_worth}, {household_wealth_per_capita} per person."
+        "They save {household_saving_rate} of disposable income, or {household_saving_rate_excl_pensions} leaving out the growth of their pension-fund claims; claims on pension funds and insurers are worth {household_pension_entitlements}.",
+        "Most rent: only {owner_households_share_2024} own their home. Yet households owe {household_housing_debt} in mortgages, {mortgage_debt_gdp} of GDP. Net worth is {household_net_worth}, {household_wealth_per_capita} per person."
       ],
       "stats": [
         {
@@ -151,11 +151,11 @@
       "y": 420,
       "w": 470,
       "h": 220,
-      "summary": "From farms and watchmakers to Roche, Novartis, Nestle and the commodity traders of Geneva and Zug",
+      "summary": "From farms and watchmakers to pharma groups such as Roche and Novartis, and commodity traders",
       "body": [
         "Businesses paid {compensation_of_employees_business_sector} to employees, including employers contributions to pension funds. Their operating surplus, which includes the income of the self-employed and the imputed rent of home owners, was {gross_operating_surplus_and_mixed_income}.",
         "Chemicals and pharmaceuticals alone added {va_pharma}, {va_pharma_share_of_gdp} of GDP, with only {emp_pharma} workers: {va_pharma_per_worker} of value added per worker, against {va_per_worker_total} on average.",
-        "Non-financial companies paid {s11_d42_paid} in dividends, much of it to foreign shareholders, and {corporate_tax} of profit tax went to government in all."
+        "Non-financial companies paid {s11_d42_paid} in dividends, and {corporate_tax} of profit tax went to government in all."
       ],
       "stats": [
         {
@@ -213,11 +213,11 @@
       "y": 860,
       "w": 470,
       "h": 210,
-      "summary": "UBS, cantonal banks, insurers, {pension_fund_count_2024} pension funds holding {pension_fund_assets}, and the Swiss National Bank",
+      "summary": "Banks such as UBS and the cantonal banks, insurers, {pension_fund_count_2024} pension funds holding {pension_fund_assets}, and the Swiss National Bank",
       "body": [
-        "The Swiss National Bank cut its policy rate from {policy_rate_start_2025} to {policy_rate_year_end} in 2025 to hold back the strong franc. New 10-year fixed mortgages cost {mortgage_rate_fixed10_dec_2025} in December. The SNB made a profit of {snb_profit_2025}, mostly a {snb_gold_gain_2025} gain on gold, and pays {snb_distribution_2025} to the Confederation and the cantons.",
-        "Since UBS took over Credit Suisse in 2023 one bank dominates: UBS has total assets of {ubs_total_assets_2025}, about {ubs_to_gdp} of Swiss GDP, and manages {ubs_invested_assets_2025} for clients. The Federal Council wants it to back its foreign subsidiaries fully with capital, about {tbtf_ubs_extra_capital} more.",
-        "Pension funds, the second pillar, are compulsory for most employees and private. Pension funds and occupational insurers received {s12_pension_contributions_received} of contributions and paid {s12_pension_benefits_paid} in benefits in 2025. Health insurers, also private, paid {health_insurance_benefits_2025} to doctors, hospitals and pharmacies."
+        "The Swiss National Bank cut its policy rate from {policy_rate_start_2025} to {policy_rate_year_end} in 2025. New 10-year fixed mortgages cost {mortgage_rate_fixed10_dec_2025} in December. The SNB made a profit of {snb_profit_2025}, after a {snb_gold_gain_2025} gain on gold, and pays {snb_distribution_2025} to the Confederation and the cantons.",
+        "UBS has total assets of {ubs_total_assets_2025}, about {ubs_to_gdp} of Swiss GDP, and manages {ubs_invested_assets_2025} for clients. The Federal Council proposes that it back its foreign subsidiaries with {tbtf_foreign_subsidiary_backing} capital, about {tbtf_ubs_extra_capital} more.",
+        "Pension funds, the second pillar, insure {pension_active_insured} workers. Pension funds and occupational insurers received {s12_pension_contributions_received} of contributions and paid {s12_pension_benefits_paid} in benefits in 2025. Health insurers paid {health_insurance_benefits_2025} to doctors, hospitals and pharmacies."
       ],
       "stats": [
         {
@@ -260,7 +260,7 @@
       "body": [
         "Pharmaceuticals are the export giant: chemical and pharma goods were {exports_chemicals_pharma}, {exports_pharma_share_total1} of goods exports without gold. Watches ({exports_watches}) and machinery and instruments ({exports_machinery}) follow far behind.",
         "Three flows swell the totals. Gold refiners import and re-export bullion: {exports_gold_precious} of gold, precious metals and gems left the country. Commodity traders earn a net {exports_merchanting} on goods they buy and sell abroad (gross sales {merchanting_gross_sales}). And {compensation_paid_cross_border} of wages goes to cross-border commuters.",
-        "The US is the largest buyer ({exports_goods_share_us} of goods exports incl. gold). In 2025 it hit Swiss goods with a {us_tariff_peak_2025} tariff, the highest in Europe; a deal in November cut it to {us_tariff_after_deal}, with Swiss firms planning {us_investment_pledge} of US investment. Pharmaceuticals and gold were exempt.",
+        "The US is the largest buyer ({exports_goods_share_us} of goods exports incl. gold). In 2025 it put a {us_tariff_peak_2025} tariff on Swiss goods; a deal in November cut it to {us_tariff_after_deal}, with Swiss firms planning {us_investment_pledge} of US investment.",
         "The current-account surplus was {current_account_balance}. Swiss net foreign assets are {net_iip_2025}."
       ],
       "stats": [
@@ -331,7 +331,7 @@
       "summary": "AHV old-age pensions, disability insurance, unemployment, social assistance and premium subsidies",
       "share": "budget_welfare/budget_total",
       "body": [
-        "Old age, mostly the AHV state pension, took {budget_old_age} in 2024; sickness and disability {budget_sickness_disability}; social assistance {budget_social_exclusion}. The AHV fund ended 2025 with {ahv_paygo_result_2025} more coming in than going out, before investment income.",
+        "Old age took {budget_old_age} in 2024; sickness and disability {budget_sickness_disability}; social assistance {budget_social_exclusion}. The AHV fund ended 2025 with {ahv_paygo_result_2025} more coming in than going out, before investment income.",
         "Pension-fund pensions are private and not in this total."
       ],
       "effects": [
@@ -397,7 +397,7 @@
       "summary": "Rail, roads and public transport, farm subsidies, energy",
       "share": "budget_infrastructure/budget_total",
       "body": [
-        "Transport took {budget_transport} in 2024, {budget_transport_infrastructure} of it investment; agriculture, mostly direct payments to farmers, {budget_agriculture}."
+        "Transport took {budget_transport} in 2024, {budget_transport_infrastructure} of it investment; agriculture {budget_agriculture}."
       ],
       "flowsOf": "budget_infrastructure",
       "w": 300,
@@ -449,10 +449,10 @@
       "x": 947,
       "y": -848,
       "value": "{budget_defense}",
-      "summary": "A militia army; defence spending is about {defense_pct_gdp_cofog} of GDP",
+      "summary": "Defence spending is {defense_pct_gdp_cofog} of GDP",
       "share": "budget_defense/budget_total",
       "body": [
-        "Switzerland is neutral and not in NATO; most soldiers are citizens doing militia service, so wages are a small part of the budget ({split_defense_wages})."
+        "Wages are a small part of it ({split_defense_wages}); purchases and investment take {split_defense_purchases}."
       ],
       "flowsOf": "budget_defense",
       "w": 300,
@@ -468,10 +468,10 @@
       "x": 1271,
       "y": -848,
       "value": "{budget_interest}",
-      "summary": "Interest on public debt, tiny thanks to low debt and the lowest bond yields in Europe",
+      "summary": "Interest on public debt, small because debt is low",
       "share": "budget_interest/budget_total",
       "body": [
-        "Interest was only {government_interest_payments_total}: debt is low and the Confederation borrows at around zero."
+        "Interest was only {government_interest_payments_total}, {government_interest_payments_total%general_government_total_expenditure} of government spending, on a gross debt of {gross_public_debt_pct_gdp} of GDP."
       ],
       "flowsOf": "budget_interest",
       "w": 300,
@@ -487,9 +487,9 @@
       "x": 299,
       "y": -628,
       "value": "{spending_ktn}",
-      "summary": "Schools, hospitals, police, social assistance; they set their own income and profit tax rates",
+      "summary": "Schools, hospitals, police, social assistance",
       "body": [
-        "The 26 cantons took in {cantons_tr} and paid {cantons_d1} in wages, the biggest public payroll. They ended 2025 with a surplus of {cantons_b9}. Their gross debt is {cantons_gross_debt}."
+        "The cantons took in {cantons_tr} and paid {cantons_d1} in wages, the biggest public payroll. They ended 2025 with a surplus of {cantons_b9}. Their gross debt is {cantons_gross_debt}."
       ],
       "stats": [
         {
@@ -559,7 +559,7 @@
       "value": "{spending_bund}",
       "summary": "Defence, transport, farming, research, transfers to cantons and the social insurances",
       "body": [
-        "The federal government in Bern spends mostly on transfers. Its own wage bill is only {confederation_d1}. Federal gross debt is {federal_gross_debt}."
+        "The federal government in Bern spent {spending_bund}; its own wage bill is only {confederation_d1}. Federal gross debt is {federal_gross_debt}."
       ],
       "stats": [
         {
@@ -594,7 +594,7 @@
       "value": "{spending_sv}",
       "summary": "AHV old-age pensions, IV disability, EO income replacement, unemployment insurance",
       "body": [
-        "The funds paid {social_security_d62} in cash benefits, financed by payroll contributions ({social_security_and_health_contributions}), a share of VAT and federal money. compenswiss manages {ahv_iv_eo_fund_assets} of reserves."
+        "The funds paid {social_security_d62} in cash benefits, financed mainly by payroll contributions ({social_security_and_health_contributions}). compenswiss manages {ahv_iv_eo_fund_assets} of reserves."
       ],
       "stats": [
         {
@@ -619,7 +619,7 @@
     },
     {
       "id": "lv-brake",
-      "title": "The debt brake",
+      "title": "Debt and structural balance",
       "icon": "scale",
       "variant": "item",
       "group": "budget",
@@ -627,9 +627,9 @@
       "x": 299,
       "y": -408,
       "value": "{gross_public_debt_pct_gdp}",
-      "summary": "Federal spending may not exceed revenue over the cycle; cantons have their own brakes",
+      "summary": "Public debt and the structural balance",
       "body": [
-        "Gross debt is {gross_public_debt_pct_gdp} of GDP (Maastricht), against roughly 90% in the euro area. The public sector ran a structural surplus of {structural_balance_pct_gdp} of GDP in 2025; the fiscal impulse was {fiscal_impulse_pct_gdp}.",
+        "Gross debt is {gross_public_debt_pct_gdp} of GDP (Maastricht), against {euro_area_debt_pct_gdp_2025} in the euro area. The public sector ran a structural surplus of {structural_balance_pct_gdp} of GDP in 2025; the fiscal impulse was {fiscal_impulse_pct_gdp}.",
         "Net debt by the IMF measure is {net_public_debt_imf}."
       ],
       "stats": [
@@ -659,9 +659,9 @@
       "x": 623,
       "y": -408,
       "value": "{snb_distribution_2025}",
-      "summary": "The central bank shares its profits: one third to the Confederation, two thirds to the cantons",
+      "summary": "The central bank shares its profits with the Confederation and the cantons",
       "body": [
-        "For 2025 the SNB pays {snb_distribution_2025}. Its profit of {snb_profit_2025} came from gold ({snb_gold_gain_2025}); the strong franc cost it {snb_fx_loss_2025} on foreign-currency investments. Payouts swing with markets: cantons budget for them carefully."
+        "For 2025 the SNB pays {snb_distribution_2025}. Its profit of {snb_profit_2025} came from gold ({snb_gold_gain_2025}); it lost {snb_fx_loss_2025} on foreign-currency investments."
       ],
       "stats": [
         {
@@ -690,11 +690,11 @@
       "x": 2082,
       "y": 31,
       "value": "{va_pharma}",
-      "summary": "Roche, Novartis, Lonza and hundreds of biotech firms around Basel; the most productive industry",
+      "summary": "Pharma groups such as Roche, Novartis and Lonza, and biotech firms",
       "share": "va_pharma/va_total",
       "body": [
-        "Pharmaceuticals alone added {va_mfg_pharma} in 2024 with {emp_mfg_pharma} workers; chemicals {va_mfg_chemicals}. Value added per worker was {va_pharma_per_worker}, more than five times the average.",
-        "Chemicals and pharma make {io_pharma_share_of_export_va} points of the Swiss value added in all exports (TiVA). Exports to the US were {exports_chem_pharma_to_us}; pharma was spared the 2025 US country tariff."
+        "Pharmaceuticals alone added {va_mfg_pharma} in 2024, chemicals {va_mfg_chemicals}; pharmaceuticals employed {emp_mfg_pharma} people in 2025. Value added per worker in chemicals and pharma was {va_pharma_per_worker} in 2025, more than five times the average ({va_per_worker_total}).",
+        "Chemicals and pharma make {io_pharma_share_of_export_va} points of the Swiss value added in all exports (TiVA). Exports to the US were {exports_chem_pharma_to_us}."
       ],
       "stats": [
         {
@@ -748,11 +748,11 @@
       "x": 2082,
       "y": 251,
       "value": "{va_manufacturing}",
-      "summary": "Watchmaking in the Jura arc, machinery, medical technology, food and metals",
+      "summary": "Watchmaking, machinery, medical technology, food and metals",
       "share": "va_manufacturing/va_total",
       "body": [
-        "Watches, electronics and precision instruments (C26) added {va_mfg_watches_electronics} in 2024 with {emp_mfg_watches_electronics} workers; machinery {va_mfg_machinery}; food and drink {va_mfg_food}.",
-        "Watch exports fell {exports_watches_mechanical_share} in 2025, to {exports_watches}, hit by weak Chinese demand and the US tariff."
+        "Watches, electronics and precision instruments (C26) added {va_mfg_watches_electronics} in 2024 and employed {emp_mfg_watches_electronics} people in 2025; machinery {va_mfg_machinery}; food and drink {va_mfg_food}.",
+        "Watch exports were {exports_watches} in 2025, a change of {exports_watches_mechanical_share} on 2024."
       ],
       "stats": [
         {
@@ -806,10 +806,10 @@
       "x": 2730,
       "y": 31,
       "value": "{va_wholesale_retail}",
-      "summary": "Shops, wholesalers, and the oil, metal and grain traders of Geneva, Zug and Lugano",
+      "summary": "Shops, wholesalers and commodity traders",
       "share": "va_wholesale_retail/va_total",
       "body": [
-        "Wholesale trade added {va_wholesale} in 2024 with {emp_wholesale} workers, more than retail ({va_retail}). It includes merchanting: traders who buy commodities abroad and sell them abroad, earning a net {exports_merchanting} in 2025.",
+        "Wholesale trade added {va_wholesale} in 2024, more than retail ({va_retail}), and employed {emp_wholesale} people in 2025. It includes merchanting: traders who buy commodities abroad and sell them abroad, earning a net {exports_merchanting} in 2025.",
         "Wholesale trade, merchanting included, accounts for {io_trade_share_of_export_va} points of Swiss value added in exports."
       ],
       "stats": [
@@ -867,7 +867,7 @@
       "summary": "Public administration, schools and universities, hospitals, care homes",
       "share": "va_public_services/va_total",
       "body": [
-        "Health care added {va_hospitals} in 2024. Hospitals are run or funded by cantons, but paid largely by private health insurers.",
+        "Health care added {va_hospitals} in 2024. Health insurers paid {health_insurance_hospital_inpatient_2025} for inpatient hospital care in 2025; cantons pay at least {canton_share_inpatient_min} of each inpatient stay.",
         "Teachers, doctors and nurses are here whether employed by the state or by private hospitals and clinics."
       ],
       "stats": [
@@ -913,7 +913,7 @@
       "summary": "Lawyers, accountants, engineers, research labs, head offices of multinationals, temp agencies",
       "share": "va_business_services/va_total",
       "body": [
-        "Legal, accounting and head-office activities added {va_legal_accounting} in 2024, engineering {va_engineering} and scientific research {va_rnd}. Many multinationals run their European or global head offices from Switzerland."
+        "Legal, accounting and head-office activities added {va_legal_accounting} in 2024, engineering {va_engineering} and scientific research {va_rnd}."
       ],
       "stats": [
         {
@@ -967,10 +967,10 @@
       "x": 2730,
       "y": 251,
       "value": "{va_finance}",
-      "summary": "UBS, cantonal and private banks, Zurich, Swiss Re, the asset managers",
+      "summary": "Banks such as UBS, insurers such as Zurich and Swiss Re, and asset managers",
       "share": "va_finance/va_total",
       "body": [
-        "Banks added {va_banks_2025} in 2025 (up strongly after the Credit Suisse integration), insurers {va_insurance_2025} and asset managers {va_fin_auxiliary_2025}. Finance is {va_finance_share_of_gdp} of GDP.",
+        "Banks added {va_banks_2025} in 2025, insurers {va_insurance_2025} and asset managers {va_fin_auxiliary_2025}. Finance is {va_finance_share_of_gdp} of GDP.",
         "Financial services exports were {svc_exp_finance}, insurance {svc_exp_insurance}."
       ],
       "stats": [
@@ -1070,7 +1070,7 @@
       "x": 2406,
       "y": 471,
       "value": "{va_info_comm}",
-      "summary": "IT services, Swisscom, software, publishing",
+      "summary": "IT services, telecoms such as Swisscom, software, publishing",
       "share": "va_info_comm/va_total",
       "body": [
         "IT services added {va_it_services} in 2024 and telecoms {va_telecom}."
@@ -1184,10 +1184,10 @@
       "x": 2082,
       "y": 691,
       "value": "{va_transport}",
-      "summary": "SBB railways, Swiss, logistics firms, Swiss Post",
+      "summary": "Railways, airlines, logistics and postal services",
       "share": "va_transport/va_total",
       "body": [
-        "Land transport, mostly rail, added {va_land_transport} in 2024."
+        "Land transport, rail included, added {va_land_transport} in 2024."
       ],
       "stats": [
         {
@@ -1374,10 +1374,10 @@
       "x": 2406,
       "y": 911,
       "value": "{va_agriculture}",
-      "summary": "Small family farms, dairy and cheese, heavily supported",
+      "summary": "Farms, dairy and cheese, supported by government",
       "share": "va_agriculture/va_total",
       "body": [
-        "Farm subsidies, mostly direct payments, cost {budget_agriculture} in 2024, almost as much as the industry adds. Farm imports carry the remaining Swiss tariffs."
+        "Government spending on agriculture was {budget_agriculture} in 2024, close to the industry's value added ({va_agriculture} in 2025)."
       ],
       "stats": [
         {
@@ -1437,7 +1437,7 @@
       "x": -3,
       "y": 1350,
       "value": "{exports_chemicals_pharma}",
-      "summary": "Medicines, vaccines, antibodies and active ingredients: a record in 2025",
+      "summary": "Medicines, vaccines, antibodies and active ingredients",
       "share": "exports_chemicals_pharma/exports_goods_customs_total1",
       "body": [
         "Pharmaceuticals were {exports_pharma}: antisera and vaccines, a category that holds many antibody drugs, {exports_vaccines_antisera}, medicines {exports_medicines} and active ingredients {exports_pharma_ingredients}. Chemicals {exports_chemicals}."
@@ -1455,10 +1455,10 @@
       "x": 321,
       "y": 1350,
       "value": "{exports_gold_precious}",
-      "summary": "Bullion refined in Ticino and Neuchatel and shipped on: huge flows, little value added",
+      "summary": "Bullion imported, refined and shipped on: huge flows",
       "share": "exports_gold_precious/exports_goods_customs_total",
       "body": [
-        "Gold, other precious metals, gems and art exports were {exports_gold_precious}, against imports of {imports_gold_precious}. In early 2025 bars were rushed to New York ahead of feared US tariffs."
+        "Gold, other precious metals, gems and art exports were {exports_gold_precious}, against imports of {imports_gold_precious}."
       ],
       "w": 300,
       "h": 196
@@ -1475,7 +1475,7 @@
       "value": "{exports_merchanting}",
       "summary": "Oil, metals, grain and coffee bought and sold abroad by Swiss-based traders",
       "body": [
-        "Only the net margin counts as a Swiss export. Gross sales were {merchanting_gross_sales}, about the size of GDP; Glencore, Trafigura, Vitol and Gunvor run their trading from Geneva, Zug and Lugano."
+        "Only the net margin counts as a Swiss export. Gross sales were {merchanting_gross_sales}, {merchanting_gross_sales%gdp_nominal} of GDP."
       ],
       "w": 300,
       "h": 196
@@ -1490,10 +1490,10 @@
       "x": -327,
       "y": 1570,
       "value": "{exports_watches}",
-      "summary": "Rolex, Swatch Group, Richemont, Patek Philippe: down for the second year",
+      "summary": "Brands such as Rolex, Swatch Group, Richemont and Patek Philippe",
       "share": "exports_watches/exports_goods_customs_total1",
       "body": [
-        "Exports fell {exports_watches_mechanical_share} in 2025. Jewellery added {exports_jewellery}."
+        "Exports changed {exports_watches_mechanical_share} in 2025. Jewellery added {exports_jewellery}."
       ],
       "w": 300,
       "h": 196
@@ -1511,7 +1511,7 @@
       "summary": "Machinery, electrical equipment, medical devices and measuring instruments",
       "share": "exports_machinery/exports_goods_customs_total1",
       "body": [
-        "Medical devices {exports_medical_devices}, measuring instruments {exports_precision_instruments}. Exports fell for the third year in a row."
+        "Medical devices {exports_medical_devices}, measuring instruments {exports_precision_instruments}."
       ],
       "w": 300,
       "h": 196
@@ -1530,7 +1530,7 @@
       "share": "exports_to_us/exports_goods_customs_total",
       "body": [
         "Goods exports to the US, gold included, were {exports_to_us}, {exports_goods_share_us} of all goods exports; to Germany {exports_to_germany} and to China {exports_to_china}.",
-        "The {us_tariff_peak_2025} tariff was among the highest the US imposed on any country. Under the November deal Swiss firms plan {us_investment_pledge} of investment in the US by 2028."
+        "Under the November deal Swiss firms plan {us_investment_pledge} of investment in the US by 2028."
       ],
       "w": 300,
       "h": 196
@@ -1644,10 +1644,10 @@
       "x": 1381,
       "y": 1350,
       "value": "{imports_chemicals_pharma}",
-      "summary": "Ingredients and medicines, mostly from the EU",
+      "summary": "Ingredients and medicines",
       "share": "imports_chemicals_pharma/imports_goods_customs_total1",
       "body": [
-        "Up {imports_pharma_growth_2025} in 2025: medicines {imports_medicines}, vaccines and antisera {imports_vaccines_antisera}. Much is processed and re-exported by Swiss sites."
+        "Up {imports_pharma_growth_2025} in 2025: medicines {imports_medicines}, vaccines and antisera {imports_vaccines_antisera}."
       ],
       "w": 300,
       "h": 196
@@ -1662,11 +1662,9 @@
       "x": 1705,
       "y": 1350,
       "value": "{imports_gold_precious}",
-      "summary": "Bars and doré from London, mines and other hubs, to be refined",
+      "summary": "Gold bars and doré, other precious metals and gems",
       "share": "imports_gold_precious/imports_goods_customs_total",
-      "body": [
-        "Imports from Africa, {imports_africa}, are mostly gold."
-      ],
+      "body": [],
       "w": 300,
       "h": 196
     },
@@ -1698,7 +1696,7 @@
       "x": 1057,
       "y": 1570,
       "value": "{imports_vehicles}",
-      "summary": "Switzerland makes no cars",
+      "summary": "Cars, trucks and aircraft",
       "share": "imports_vehicles/imports_goods_customs_total1",
       "body": [
         "Passenger cars {imports_cars}, aircraft {imports_aircraft}."
@@ -1716,7 +1714,7 @@
       "x": 1381,
       "y": 1570,
       "value": "{imports_food_agri}",
-      "summary": "Food, feed and drink: a record in 2025",
+      "summary": "Food, feed and drink",
       "share": "imports_food_agri/imports_goods_customs_total1",
       "w": 300,
       "h": 196
@@ -1779,7 +1777,7 @@
       "x": 1381,
       "y": 1790,
       "value": "{svc_imp_ip_charges}",
-      "summary": "Software, patents and brands, much of it paid to US tech firms and parent companies",
+      "summary": "Software, patents and brands",
       "share": "svc_imp_ip_charges/svc_imp_total_its",
       "w": 300,
       "h": 196
@@ -1809,9 +1807,9 @@
       "x": 2029,
       "y": 1790,
       "value": "{compensation_paid_cross_border}",
-      "summary": "Pay to about {cross_border_commuters} commuters living in France, Italy, Germany and Austria",
+      "summary": "Pay to about {cross_border_commuters} commuters living in neighbouring countries",
       "body": [
-        "Not an import but income paid abroad: Geneva, Basel and Ticino depend on these workers."
+        "Not an import but income paid abroad."
       ],
       "w": 300,
       "h": 196
@@ -1826,9 +1824,9 @@
       "x": 2441,
       "y": 1350,
       "value": "{ahv_paygo_result_2025}",
-      "summary": "Pay-as-you-go pension for everyone, financed by payroll contributions, VAT and federal money",
+      "summary": "The pay-as-you-go state pension",
       "body": [
-        "The AHV took in more than it paid out in 2025, {ahv_paygo_result_2025} before investment income. A 13th monthly pension starts in 2026 and will turn this into a deficit; voters rejected a VAT rise to pay for it."
+        "The AHV took in more than it paid out in 2025, {ahv_paygo_result_2025} before investment income; with investment income its result was {ahv_operating_result_2025}."
       ],
       "stats": [
         {
@@ -1859,7 +1857,7 @@
       "value": "{pension_fund_assets}",
       "summary": "Compulsory occupational pensions run by {pension_fund_count_2024} private and public funds",
       "body": [
-        "Pension funds held {pension_fund_assets} at end-2024, {pension_fund_assets%gdp_nominal} of a year's GDP, invested in shares, bonds and property worldwide. Public-sector funds are still underfunded by {pension_underfunding_2024}."
+        "Pension funds held {pension_fund_assets} at end-2024, {pension_fund_assets%gdp_nominal} of 2025 GDP. The funds that were underfunded were short {pension_underfunding_2024} in all."
       ],
       "stats": [
         {
@@ -1895,7 +1893,7 @@
       "value": "{pension_contributions_received}",
       "summary": "Employers pay more than half",
       "body": [
-        "In 2024 employees paid {pension_employee_contributions_2024} and employers {pension_employer_contributions_2024}. Contributions are deducted from taxable income."
+        "In 2024 employees paid {pension_employee_contributions_2024} and employers {pension_employer_contributions_2024}."
       ],
       "w": 300,
       "h": 196
@@ -1912,7 +1910,7 @@
       "value": "{pension_benefits_paid}",
       "summary": "Retirees can take part of their savings as cash",
       "body": [
-        "Old-age pensions were {pension_old_age_pensions_2024} in 2024, on average {pension_avg_old_age_pension}; lump sums {pension_lump_sums_2024}, on average {pension_avg_lump_sum} per person, often used to pay down a mortgage."
+        "Old-age pensions were {pension_old_age_pensions_2024} in 2024, on average {pension_avg_old_age_pension}; lump sums {pension_lump_sums_2024}, on average {pension_avg_lump_sum} per person."
       ],
       "people": "{pension_old_age_pensioners} retirees",
       "w": 300,
@@ -1928,10 +1926,10 @@
       "x": 2765,
       "y": 1570,
       "value": "{health_insurance_benefits_2025}",
-      "summary": "Everyone must buy basic cover from a private insurer; premiums are per head, not by income",
+      "summary": "Compulsory basic cover, bought from private insurers",
       "body": [
         "Basic insurance paid {health_insurance_benefits_2025} for care in 2025, {health_insurance_cost_per_person_month} per insured person: doctors {health_insurance_doctors_2025}, medicines {health_insurance_medicines_2025}, hospital stays {health_insurance_hospital_inpatient_2025}.",
-        "Premiums are not taxes. Cantons subsidise them for lower-income households."
+        "Premiums are not taxes, so this spending is not government spending."
       ],
       "w": 300,
       "h": 196
@@ -1948,7 +1946,7 @@
       "value": "{health_insurance_cost_sharing_2025}",
       "summary": "Deductibles and co-payments on top of premiums",
       "body": [
-        "Swiss households pay a large share of health costs directly: household health spending was {cons_health} in all, {cons_health_share} of consumption."
+        "Deductibles and co-payments came to {health_insurance_cost_sharing_2025} in 2025. Household health spending was {cons_health} in all, {cons_health_share} of consumption."
       ],
       "w": 300,
       "h": 196
@@ -1984,7 +1982,7 @@
       "summary": "Doctors, hospitals and medicines, mostly paid through compulsory private insurance",
       "share": "cons_health/private_consumption_check",
       "body": [
-        "Unlike most of Europe, Swiss health care is household spending: residents buy basic cover themselves and pay deductibles on top."
+        "Care paid by compulsory basic insurance counts as household spending: residents buy the cover themselves and pay deductibles on top."
       ],
       "w": 300,
       "h": 196
@@ -1999,10 +1997,10 @@
       "x": -512,
       "y": 141,
       "value": "{cons_food_bev_tobacco}",
-      "summary": "Groceries from Migros and Coop, drinks and tobacco",
+      "summary": "Groceries, drinks and tobacco",
       "share": "cons_food_bev_tobacco/private_consumption_check",
       "body": [
-        "Food and soft drinks alone {cons_food}; prices are among the highest in Europe."
+        "Food and soft drinks alone {cons_food}."
       ],
       "w": 300,
       "h": 196
@@ -2107,7 +2105,7 @@
       "x": -1160,
       "y": 801,
       "value": "{cons_clothing_footwear}",
-      "summary": "Mostly imported",
+      "summary": "Clothing, shoes and accessories",
       "share": "cons_clothing_footwear/private_consumption_check",
       "w": 300,
       "h": 196
@@ -2137,7 +2135,7 @@
       "x": -512,
       "y": 801,
       "value": "{cons_education}",
-      "summary": "Fees for private schools and courses: public schools are free",
+      "summary": "Fees for private schools and courses",
       "share": "cons_education/private_consumption_check",
       "w": 300,
       "h": 196
@@ -2169,7 +2167,7 @@
       "x": -1111,
       "y": 1225,
       "value": "{owner_households_share_2024}",
-      "summary": "The lowest home-ownership rate in Europe",
+      "summary": "{owner_households_share_2024} of households own their home (2024)",
       "body": [
         "{owner_occupied_dwellings_2024} homes were lived in by their owners in 2024, houses and condominiums."
       ],
@@ -2203,9 +2201,9 @@
       "x": -1435,
       "y": 1445,
       "value": "{household_housing_debt}",
-      "summary": "Owed by households at end-2025, one of the highest ratios to GDP anywhere",
+      "summary": "Owed by households at end-2025",
       "body": [
-        "That is {mortgage_debt_gdp} of GDP and {household_mortgage_share_of_debt} of all household debt. Banks, insurers and pension funds hold it."
+        "That is {mortgage_debt_gdp} of GDP and {household_mortgage_share_of_debt} of all household debt."
       ],
       "w": 300,
       "h": 196
@@ -2256,7 +2254,7 @@
       "value": "{mortgage_rate_fixed10_dec_2025}",
       "summary": "Rates on new mortgages, December 2025",
       "body": [
-        "10-year fixed {mortgage_rate_fixed10_dec_2025}, 5-year {mortgage_rate_fixed5_dec_2025}, 2-year {mortgage_rate_fixed2_dec_2025}. Rates fell with the SNB policy rate."
+        "10-year fixed {mortgage_rate_fixed10_dec_2025}, 5-year {mortgage_rate_fixed5_dec_2025}, 2-year {mortgage_rate_fixed2_dec_2025}. The SNB policy rate was {policy_rate_year_end} at the end of 2025."
       ],
       "w": 300,
       "h": 196
@@ -2271,9 +2269,9 @@
       "x": -1111,
       "y": 1665,
       "value": "{mortgage_amortise_to_ltv}",
-      "summary": "The first mortgage can stay forever, interest only",
+      "summary": "The loan-to-value a borrower must reach",
       "body": [
-        "Banks require the loan to be paid down to {mortgage_amortise_to_ltv} of the property value within 15 years. The rest is rarely repaid: until now owners could deduct the interest from taxable income, while paying tax on the imputed rent of their home."
+        "Under the banks' guidelines the loan must be paid down to {mortgage_amortise_to_ltv} of the property value within 15 years, or by retirement. Below that, no repayment is required."
       ],
       "w": 300,
       "h": 196
@@ -2289,9 +2287,7 @@
       "y": 1665,
       "value": "{min_hard_equity}",
       "summary": "At least this share of the price in hard equity, not pension money",
-      "body": [
-        "Buyers often add pension-fund savings on top; banks generally lend up to 80% of the value."
-      ],
+      "body": [],
       "w": 300,
       "h": 196
     },
@@ -2307,7 +2303,7 @@
       "value": "{imputed_rent_abolition_vote_yes}",
       "summary": "Voters agreed in September 2025 to stop taxing owners on the rent they would pay themselves",
       "body": [
-        "{imputed_rent_abolition_vote_yes} voted yes. Mortgage-interest deductions largely go too, which strengthens the incentive to pay down mortgages; the change is not expected before 2028."
+        "{imputed_rent_abolition_vote_yes} voted yes."
       ],
       "w": 300,
       "h": 196
@@ -2340,8 +2336,8 @@
       "summary": "Labs in Basel and Zurich, ETH and EPFL, and a public language model",
       "body": [
         "Swiss start-ups raised {ai_capital_raised_2025} in 2025 (Swiss Venture Capital Report), biotech the most. EY counts {ai_core_capital_2025} for AI start-ups alone, about {ai_core_share_of_capital} of its total.",
-        "ETH Zurich and EPFL released Apertus in September 2025, an open language model of up to {swiss_ai_apertus_params} billion parameters trained on the Alps supercomputer in Lugano. Basic research funded by government took {budget_basic_research} in 2024.",
-        "Pharma, the largest user of AI in research, makes {io_pharma_share_of_export_va} points of Swiss value added in exports."
+        "ETH Zurich and EPFL released Apertus in September 2025, an open language model of up to {swiss_ai_apertus_params} billion parameters. Basic research funded by government took {budget_basic_research} in 2024.",
+        "Chemicals and pharma make {io_pharma_share_of_export_va} points of Swiss value added in exports."
       ],
       "stats": [
         {
@@ -2373,7 +2369,7 @@
       "value": "{ip_charges_paid_abroad}",
       "summary": "Software, cloud services and the profits of foreign-owned firms leave the country",
       "body": [
-        "Switzerland paid {ip_charges_paid_abroad} in licence fees and royalties abroad and imported {ict_services_imports} of IT, cloud and telecom services in 2025. AI tools bought from US platforms add to both.",
+        "Switzerland paid {ip_charges_paid_abroad} in licence fees and royalties abroad and imported {ict_services_imports} of IT, cloud and telecom services in 2025.",
         "Income paid to foreign direct investors was {fdi_income_payments}; computers and telecom equipment imports {hightech_goods_imports}."
       ],
       "stats": [
@@ -2406,7 +2402,7 @@
         "social_transfers_to_households",
         "compensation_of_employees_general_government"
       ],
-      "note": "Cash benefits in 2025: AHV old-age pensions, disability (IV) and unemployment benefits, supplementary benefits, social assistance and health-premium subsidies; {social_security_d62} of it paid by the social insurance funds. Public pay is general-government compensation of employees, two-thirds of it paid by the cantons and communes."
+      "note": "Cash benefits in 2025: AHV old-age pensions, disability (IV) and unemployment benefits, supplementary benefits, social assistance and health-premium subsidies; {social_security_d62} of it paid by the social insurance funds. Public pay is general-government compensation of employees; the cantons paid {cantons_d1} of wages and the communes {communes_d1}."
     },
     {
       "id": "household-taxes",
@@ -2417,7 +2413,7 @@
         "contributions {household_direct_taxes_and_contributions}"
       ],
       "value": "household_direct_taxes_and_contributions",
-      "note": "Household income tax ({income_tax_on_wages}), wealth and capital taxes ({wealth_tax}) and AHV/IV/EO/unemployment contributions paid by employees and employers ({social_security_and_health_contributions}). Swiss residents are taxed by assessment, not at source. Health premiums and pension-fund contributions go to private insurers and funds, not to government."
+      "note": "Household income tax ({income_tax_on_wages}), wealth and capital taxes ({wealth_tax}) and AHV/IV/EO/unemployment contributions paid by employees and employers ({social_security_and_health_contributions}). Health premiums and pension-fund contributions go to private insurers and funds, not to government."
     },
     {
       "id": "purchases",
@@ -2522,7 +2518,7 @@
         "SNB payout {snb_distribution_2025}"
       ],
       "value": "snb_distribution_2025",
-      "note": "The SNB distributes part of its profit: one third to the Confederation, two thirds to the cantons. For 2025 it pays {snb_distribution_2025} (paid in 2026), after a profit of {snb_profit_2025}."
+      "note": "The SNB distributes part of its profit to the Confederation and the cantons. For 2025 it pays {snb_distribution_2025} (paid in 2026), after a profit of {snb_profit_2025}."
     },
     {
       "id": "business-credit",
@@ -2558,7 +2554,7 @@
         "workers {compensation_paid_cross_border}"
       ],
       "value": "compensation_paid_cross_border",
-      "note": "Wages earned in Switzerland by about {cross_border_commuters} people living in neighbouring countries. Net, Switzerland paid {net_income_paid_abroad} of primary income abroad, {net_income_account_gdp} of GDP: these wages and dividends to foreign owners ({fdi_income_payments}) outweigh investment income received.",
+      "note": "Wages earned in Switzerland by about {cross_border_commuters} people living in neighbouring countries. Net, Switzerland paid {net_income_paid_abroad} of primary income abroad, {net_income_account_gdp} of GDP: it paid {primary_income_paid_abroad}, these wages and income to foreign direct investors ({fdi_income_payments}) included, and received {primary_income_received_abroad}.",
       "tone": "violet"
     },
     {
@@ -2569,7 +2565,7 @@
         "direct investment",
         "abroad {country_fdi_abroad}"
       ],
-      "note": "Foreign direct investment into Switzerland was about zero in 2025 ({fdi_into_country}); Swiss firms invested {country_fdi_abroad} abroad. Net foreign assets are {net_iip_2025}.",
+      "note": "Foreign direct investment into Switzerland was slightly negative in 2025 ({fdi_into_country}); Swiss firms invested {country_fdi_abroad} abroad. Net foreign assets are {net_iip_2025}.",
       "tone": "violet"
     },
     {
@@ -2577,10 +2573,10 @@
       "from": "banks:bottom@0.5",
       "to": "rest-of-world:bottom@0.5",
       "label": [
-        "pension and SNB reserves",
-        "invested abroad"
+        "portfolio investment",
+        "abroad {bop_portfolio_assets}"
       ],
-      "note": "Pension funds hold {pension_fund_assets} and the SNB holds large foreign-currency reserves; much of both is invested abroad.",
+      "note": "Swiss residents, pension funds and insurers included, bought {bop_portfolio_assets} of foreign securities, net, in 2025 (balance of payments). Pension funds hold {pension_fund_assets} in all.",
       "kind": "detail",
       "reveal": true,
       "tone": "violet"
@@ -3051,9 +3047,9 @@
       "from": "government",
       "to": "i-public",
       "label": [
-        "pays for most public services"
+        "pays for public services"
       ],
-      "note": "Public administration and public schools are government; many hospitals are public companies or private, paid by cantons and health insurers.",
+      "note": "Public administration and public schools are government; hospitals are also paid by the cantons ({budget_hospitals} in 2024) and by health insurers.",
       "kind": "detail",
       "reveal": true
     },
@@ -3075,7 +3071,7 @@
       "label": [
         "transport investment {budget_transport_infrastructure} (2024)"
       ],
-      "note": "Investment in rail, roads and tunnels, built mostly by construction firms.",
+      "note": "Investment in rail, roads and tunnels.",
       "kind": "detail",
       "reveal": true
     },
@@ -3157,7 +3153,7 @@
       "label": [
         "in, refined, out"
       ],
-      "note": "Gold arrives as large bars or doré from mines, is refined into small bars and shipped on: imports {imports_gold_precious}, exports {exports_gold_precious}. Little value stays in Switzerland.",
+      "note": "Gold, other precious metals and gems: imports {imports_gold_precious}, exports {exports_gold_precious}.",
       "kind": "detail",
       "reveal": true
     },
@@ -3166,9 +3162,9 @@
       "from": "m-pharma",
       "to": "i-pharma",
       "label": [
-        "ingredients for Swiss sites"
+        "imports"
       ],
-      "note": "Pharmaceutical imports were {imports_chemicals_pharma}; much is processed and re-exported.",
+      "note": "Chemical and pharmaceutical imports were {imports_chemicals_pharma}.",
       "kind": "detail",
       "reveal": true
     },
@@ -3389,9 +3385,9 @@
       "from": "s-clothing",
       "to": "m-goods",
       "label": [
-        "mostly imported"
+        "imports {imports_clothing}"
       ],
-      "note": "Clothing imports were {imports_clothing}.",
+      "note": "Clothing imports were {imports_clothing}; households spent {cons_clothing_footwear} on clothing and shoes.",
       "kind": "detail",
       "reveal": true,
       "showFor": "from",
@@ -3413,9 +3409,9 @@
       "from": "government",
       "to": "h-imputed",
       "label": [
-        "taxes imputed rent, for now"
+        "imputed rent tax, to be abolished"
       ],
-      "note": "Owners pay income tax on the imputed rental value of their home until the reform takes effect.",
+      "note": "{imputed_rent_abolition_vote_yes} of voters agreed in September 2025.",
       "kind": "detail",
       "reveal": true
     },
@@ -3435,9 +3431,9 @@
       "from": "p-bvg-out",
       "to": "h-debt",
       "label": [
-        "lump sums pay down mortgages"
+        "lump sums {pension_lump_sums_2024}"
       ],
-      "note": "Many retirees take part of their pension as a lump sum (on average {pension_avg_lump_sum}) and use it to reduce their mortgage; savings can also be drawn early to buy a home.",
+      "note": "Retirees took {pension_lump_sums_2024} of pension savings as lump sums in 2024, on average {pension_avg_lump_sum}. How much went to repay mortgages is not published.",
       "kind": "detail",
       "reveal": true
     },
@@ -3449,7 +3445,7 @@
         "start-up funding {ai_capital_raised_2025}"
       ],
       "value": "ai_capital_raised_2025",
-      "note": "Venture money for Swiss start-ups in 2025 (Swiss Venture Capital Report, industry data), much of it from foreign investors. EY counts {ai_core_capital_2025} for AI start-ups.",
+      "note": "Venture money for Swiss start-ups in 2025 (Swiss Venture Capital Report, industry data). EY counts {ai_core_capital_2025} for AI start-ups.",
       "lens": "ai",
       "tone": "blue"
     },
@@ -3458,11 +3454,16 @@
       "from": "i-infocomm:top@0.9",
       "to": "ai-cloud:bottom@0.3",
       "label": [
-        "licences, cloud, profits abroad"
+        "licences {ip_charges_paid_abroad};",
+        "IT and cloud {ict_services_imports}"
       ],
       "note": "Licence fees ({ip_charges_paid_abroad}), IT and cloud services ({ict_services_imports}) and income to foreign owners ({fdi_income_payments}) leave the economy.",
       "lens": "ai",
-      "tone": "violet"
+      "tone": "violet",
+      "value": [
+        "ip_charges_paid_abroad",
+        "ict_services_imports"
+      ]
     },
     {
       "id": "ai-pharma-link",
@@ -3471,7 +3472,7 @@
       "label": [
         "research"
       ],
-      "note": "Pharma and biotech are the main research users of AI in Switzerland.",
+      "note": "Chemicals and pharma added {va_pharma} in 2025.",
       "lens": "ai",
       "tone": "blue",
       "kind": "detail"
@@ -3647,7 +3648,7 @@
     {
       "id": "mortgages",
       "title": "Homes and mortgages",
-      "subtitle": "A nation of renters with record mortgage debt · 2025 unless marked",
+      "subtitle": "Mostly renters, with high mortgage debt · 2025 unless marked",
       "tone": "amber",
       "x": -1467,
       "y": 1125,
@@ -3750,10 +3751,10 @@
       }
     ],
     "caveats": [
-      "Switzerland is a hub for gold refining and commodity trading. Gold flows of well over a hundred billion francs pass through each year and add little; merchanting counts only as a net margin. The national accounts include both; the customs \"Total 1\" excludes gold.",
+      "Switzerland is a hub for gold refining and commodity trading. Large gold flows pass through each year; merchanting counts only as a net margin. The national accounts include both; the customs \"Total 1\" excludes gold.",
       "Compulsory health insurance and occupational pension funds are private. Their premiums are not taxes and their spending is not government spending, so the tax burden and government spending look low next to other European countries. Care paid by health insurance counts as household spending.",
       "Government is four levels: Confederation, cantons, communes and social insurance funds. Transfers between them are counted at both ends in their own totals, so those do not add up to the general-government total.",
-      "Most households rent, but mortgage debt is very high: owners pay down only to two-thirds of the value and keep the rest for life.",
+      "Most households rent, but mortgage debt is very high: borrowers need to pay down only part of the loan.",
       "Industry pay and wage bills are for 2024 and detailed industries are 2024; budget splits by type of spending apply the 2024 structure to 2025 totals. These are labelled.",
       "Ripple effects use the OECD TiVA tables (2024); wage and job content are our estimates. No Swiss fiscal multipliers are published, so none are shown.",
       "AI exposure by industry is our own estimate; start-up funding is industry data.",
@@ -3926,7 +3927,7 @@
             }
           ],
           "body": [
-            "Banks, insurers and asset managers have the highest share of clerical and analyst jobs that AI can take over: more than half of all finance jobs are exposed and at risk of replacement by our estimate."
+            "By our estimate {ai_replace_finance} of finance jobs are exposed and at risk of replacement, the highest share of any industry here."
           ]
         },
         "i-business": {
@@ -4093,7 +4094,7 @@
         "government": {
           "barText": "Income tax on exposed jobs: {ai_income_tax_exposed}",
           "body": [
-            "Workers in AI-exposed jobs pay about {ai_income_tax_exposed} of income tax by our estimate, so changes in their pay matter for cantons and communes, which collect most of it.",
+            "Workers in AI-exposed jobs pay about {ai_income_tax_exposed} of income tax by our estimate.",
             "Government funds basic research, including the ETH domain behind the Apertus model: {budget_basic_research} in 2024."
           ],
           "stats": [
@@ -4119,7 +4120,7 @@
             "i-infocomm"
           ],
           "body": [
-            "Swiss start-ups raised {ai_capital_raised_2025} in 2025, a quarter more than in 2024; EY counts {ai_core_capital_2025} for AI start-ups. That is small next to pharma, the industry that spends most on research and adds {va_pharma} a year.",
+            "Swiss start-ups raised {ai_capital_raised_2025} in 2025; EY counts {ai_core_capital_2025} for AI start-ups. That is small next to chemicals and pharma, which add {va_pharma} a year.",
             "ETH Zurich and EPFL released Apertus, an open Swiss language model, in September 2025."
           ],
           "stats": [
