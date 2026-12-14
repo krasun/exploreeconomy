@@ -35,7 +35,7 @@ const text = (s:string) => toText(s);
       <small role="status" id="count">{figures.length} figures</small>
       <section class="paper">
         {figures.map(([key,v]) => <details id={key}>
-          <summary><span class="fig">{text(formatFigure(v,dataset))}</span>{v.label || key}</summary>
+          <summary><span class="fig-label">{v.label || key}</span><span class="fig">{toText(formatFigure(v,dataset), v.unit==='USD_bn'?'usd':'local')}</span></summary>
           <small>{key} · {v.value} {v.unit} · {v.period} · {v.tier ?? 'official'}{v.derived && ' · derived'}{v.status!=='unspecified' && ' · '+v.status}</small>
           <p>{v.basis}</p><p>{v.note}</p><a href={v.url}>{v.source} ↗</a> · <a href={'#'+key}>Permalink</a>
         </details>)}

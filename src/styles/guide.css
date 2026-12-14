@@ -21,3 +21,11 @@
 .guide th:first-child { text-align:left; width:42%; padding-left:0; }
 .guide th small { font:12px var(--sans); font-weight:400; }
 @media(max-width:520px){.guide table{font-size:12px}.guide th:first-child{width:36%}.guide th,.guide td{padding-left:3px}}
+
+/* figure rows: label then value; a flex row on wide screens, stacked on phones, with our own disclosure marker */
+.guide summary:has(.fig) { display:flex; align-items:baseline; gap:12px; list-style:none; }
+.guide summary:has(.fig)::-webkit-details-marker { display:none; }
+.guide summary:has(.fig)::before { content:'▸'; flex:none; width:12px; }
+.guide details[open] > summary:has(.fig)::before { content:'▾'; }
+.guide summary .fig { float:none; margin-left:auto; flex:none; text-align:right; }
+@media(max-width:540px){ .guide summary:has(.fig) { flex-wrap:wrap; } .guide summary .fig { margin-left:24px; width:100%; text-align:left; font-weight:500; } }
