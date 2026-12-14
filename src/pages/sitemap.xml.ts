@@ -28,9 +28,12 @@ export const GET: APIRoute = ({ site }) => {
       files: [`src/data/canvases/${c.canvas.slug}.json`, `src/data/datasets/${c.canvas.dataset}.json`],
     }))),
   ];
+  const dates = new Map<string, string | undefined>();
   const urls = pages
     .map(({ path, files }) => {
-      const mod = lastmod(files);
+      const key = files.join('|');
+      if (!dates.has(key)) dates.set(key, lastmod(files));
+      const mod = dates.get(key);
       return `  <url><loc>${new URL(path, site).href}</loc>${mod ? `<lastmod>${mod}</lastmod>` : ''}</url>`;
     })
     .join('\n');
