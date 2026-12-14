@@ -1,0 +1,717 @@
+{
+ "country": "United States",
+ "reference_year": 2025,
+ "area": "fiscal_detail",
+ "retrieved": "2026-12-14",
+ "figures": {
+  "budget_welfare": {
+   "label": "Income security",
+   "value": 2449.454,
+   "unit": "LCU_bn",
+   "source": "BEA NIPA (annual update of 24 Sep 2026), Table 3.16 (current expenditures by function) and Table 3.17 (gross investment and capital transfers by function)",
+   "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#T31600",
+   "note": "Current expenditure 2,434.1 + gross investment 8.7 + capital transfers 6.6 bn, all governments consolidated, calendar 2025.",
+   "derived": true,
+   "tier": "official"
+  },
+  "split_welfare_in_kind_care": {
+   "label": "Income security: benefits in kind",
+   "value": 0.0,
+   "unit": "LCU_bn",
+   "source": "BEA NIPA (annual update of 24 Sep 2026), Table 3.16 (current expenditures by function) and Table 3.17 (gross investment and capital transfers by function)",
+   "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#T31700",
+   "note": "SNAP is counted as a cash-like benefit in NIPA.",
+   "derived": true,
+   "tier": "official"
+  },
+  "split_welfare_wages": {
+   "label": "Income security: pay (estimate)",
+   "value": 105.9066,
+   "unit": "LCU_bn",
+   "source": "Estimate: consumption by function split with the 2025 cost shares of federal nondefense and state and local consumption (NIPA Table 3.10.5); BEA NIPA (annual update of 24 Sep 2026), Table 3.16 (current expenditures by function) and Table 3.17 (gross investment and capital transfers by function)",
+   "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#T31700",
+   "note": "Federal consumption 30.2 x 0.454 + state and local consumption 138.8 x 0.664.",
+   "derived": true,
+   "tier": "estimate"
+  },
+  "split_welfare_purchases": {
+   "label": "Income security: purchases and investment (estimate)",
+   "value": 46.1764,
+   "unit": "LCU_bn",
+   "source": "Estimate: consumption by function split with the 2025 cost shares of federal nondefense and state and local consumption (NIPA Table 3.10.5); BEA NIPA (annual update of 24 Sep 2026), Table 3.16 (current expenditures by function) and Table 3.17 (gross investment and capital transfers by function)",
+   "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#T31700",
+   "note": "Purchases share of consumption plus gross investment 8.7 bn.",
+   "derived": true,
+   "tier": "estimate"
+  },
+  "split_welfare_transfers_households": {
+   "label": "Income security: benefits to people",
+   "value": 2258.025,
+   "unit": "LCU_bn",
+   "source": "BEA NIPA (annual update of 24 Sep 2026), Table 3.16 (current expenditures by function) and Table 3.17 (gross investment and capital transfers by function) (social benefits by function)",
+   "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#T31700",
+   "derived": true,
+   "tier": "official"
+  },
+  "split_welfare_transfers_business": {
+   "label": "Income security: subsidies and capital transfers",
+   "value": 6.642,
+   "unit": "LCU_bn",
+   "source": "BEA NIPA (annual update of 24 Sep 2026), Table 3.16 (current expenditures by function) and Table 3.17 (gross investment and capital transfers by function)",
+   "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#T31700",
+   "derived": true,
+   "tier": "official"
+  },
+  "split_welfare_other": {
+   "label": "Income security: depreciation and other",
+   "value": 32.704,
+   "unit": "LCU_bn",
+   "source": "Derived: budget_welfare minus the splits",
+   "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#T31700",
+   "note": "Mostly depreciation of public buildings and roads (non-cash), plus transfers abroad.",
+   "derived": true,
+   "tier": "official"
+  },
+  "budget_health": {
+   "label": "Health",
+   "value": 2926.1,
+   "unit": "LCU_bn",
+   "source": "BEA NIPA (annual update of 24 Sep 2026), Table 3.16 (current expenditures by function) and Table 3.17 (gross investment and capital transfers by function)",
+   "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#T31600",
+   "note": "Current expenditure 2,769.1 + gross investment 140.9 + capital transfers 16.0 bn, all governments consolidated, calendar 2025.",
+   "derived": true,
+   "tier": "official"
+  },
+  "split_health_in_kind_care": {
+   "label": "Health: Medicare, Medicaid and other care paid to providers",
+   "value": 2250.427,
+   "unit": "LCU_bn",
+   "source": "Derived: NIPA Table 3.12 lines 6, 16, 33, 34",
+   "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#W824RC",
+   "note": "Booked as social benefits to persons; the money goes to hospitals, doctors, insurers and drug makers.",
+   "derived": true,
+   "tier": "official"
+  },
+  "split_health_wages": {
+   "label": "Health: pay (estimate)",
+   "value": 167.6801,
+   "unit": "LCU_bn",
+   "source": "Estimate: consumption by function split with the 2025 cost shares of federal nondefense and state and local consumption (NIPA Table 3.10.5); BEA NIPA (annual update of 24 Sep 2026), Table 3.16 (current expenditures by function) and Table 3.17 (gross investment and capital transfers by function)",
+   "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#T31700",
+   "note": "Federal consumption 181.4 x 0.454 + state and local consumption 128.5 x 0.664.",
+   "derived": true,
+   "tier": "estimate"
+  },
+  "split_health_purchases": {
+   "label": "Health: purchases and investment (estimate)",
+   "value": 213.0956,
+   "unit": "LCU_bn",
+   "source": "Estimate: consumption by function split with the 2025 cost shares of federal nondefense and state and local consumption (NIPA Table 3.10.5); BEA NIPA (annual update of 24 Sep 2026), Table 3.16 (current expenditures by function) and Table 3.17 (gross investment and capital transfers by function)",
+   "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#T31700",
+   "note": "Purchases share of consumption plus gross investment 140.9 bn.",
+   "derived": true,
+   "tier": "estimate"
+  },
+  "split_health_transfers_households": {
+   "label": "Health: benefits to people",
+   "value": 206.654,
+   "unit": "LCU_bn",
+   "source": "BEA NIPA (annual update of 24 Sep 2026), Table 3.16 (current expenditures by function) and Table 3.17 (gross investment and capital transfers by function) (social benefits by function)",
+   "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#T31700",
+   "derived": true,
+   "tier": "official"
+  },
+  "split_health_transfers_business": {
+   "label": "Health: subsidies and capital transfers",
+   "value": 16.625,
+   "unit": "LCU_bn",
+   "source": "BEA NIPA (annual update of 24 Sep 2026), Table 3.16 (current expenditures by function) and Table 3.17 (gross investment and capital transfers by function)",
+   "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#T31700",
+   "derived": true,
+   "tier": "official"
+  },
+  "split_health_other": {
+   "label": "Health: depreciation and other",
+   "value": 71.6183,
+   "unit": "LCU_bn",
+   "source": "Derived: budget_health minus the splits",
+   "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#T31700",
+   "note": "Mostly depreciation of public buildings and roads (non-cash), plus transfers abroad.",
+   "derived": true,
+   "tier": "official"
+  },
+  "budget_education": {
+   "label": "Education",
+   "value": 1641.039,
+   "unit": "LCU_bn",
+   "source": "BEA NIPA (annual update of 24 Sep 2026), Table 3.16 (current expenditures by function) and Table 3.17 (gross investment and capital transfers by function)",
+   "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#T31600",
+   "note": "Current expenditure 1,438.0 + gross investment 203.0 + capital transfers 0.0 bn, all governments consolidated, calendar 2025.",
+   "derived": true,
+   "tier": "official"
+  },
+  "split_education_wages": {
+   "label": "Education: pay (estimate)",
+   "value": 858.9748,
+   "unit": "LCU_bn",
+   "source": "Estimate: consumption by function split with the 2025 cost shares of federal nondefense and state and local consumption (NIPA Table 3.10.5); BEA NIPA (annual update of 24 Sep 2026), Table 3.16 (current expenditures by function) and Table 3.17 (gross investment and capital transfers by function)",
+   "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#T31700",
+   "note": "Federal consumption 12.9 x 0.454 + state and local consumption 1,284.1 x 0.664.",
+   "derived": true,
+   "tier": "estimate"
+  },
+  "split_education_purchases": {
+   "label": "Education: purchases and investment (estimate)",
+   "value": 484.8753,
+   "unit": "LCU_bn",
+   "source": "Estimate: consumption by function split with the 2025 cost shares of federal nondefense and state and local consumption (NIPA Table 3.10.5); BEA NIPA (annual update of 24 Sep 2026), Table 3.16 (current expenditures by function) and Table 3.17 (gross investment and capital transfers by function)",
+   "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#T31700",
+   "note": "Purchases share of consumption plus gross investment 203.0 bn.",
+   "derived": true,
+   "tier": "estimate"
+  },
+  "split_education_transfers_households": {
+   "label": "Education: benefits to people",
+   "value": 140.134,
+   "unit": "LCU_bn",
+   "source": "BEA NIPA (annual update of 24 Sep 2026), Table 3.16 (current expenditures by function) and Table 3.17 (gross investment and capital transfers by function) (social benefits by function)",
+   "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#T31700",
+   "derived": true,
+   "tier": "official"
+  },
+  "split_education_transfers_business": {
+   "label": "Education: subsidies and capital transfers",
+   "value": 0.0,
+   "unit": "LCU_bn",
+   "source": "BEA NIPA (annual update of 24 Sep 2026), Table 3.16 (current expenditures by function) and Table 3.17 (gross investment and capital transfers by function)",
+   "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#T31700",
+   "derived": true,
+   "tier": "official"
+  },
+  "split_education_other": {
+   "label": "Education: depreciation and other",
+   "value": 157.0548,
+   "unit": "LCU_bn",
+   "source": "Derived: budget_education minus the splits",
+   "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#T31700",
+   "note": "Mostly depreciation of public buildings and roads (non-cash), plus transfers abroad.",
+   "derived": true,
+   "tier": "official"
+  },
+  "budget_public_order": {
+   "label": "General government and public order",
+   "value": 1187.254,
+   "unit": "LCU_bn",
+   "source": "BEA NIPA (annual update of 24 Sep 2026), Table 3.16 (current expenditures by function) and Table 3.17 (gross investment and capital transfers by function)",
+   "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#T31600",
+   "note": "Current expenditure 1,078.1 + gross investment 105.0 + capital transfers 4.2 bn, all governments consolidated, calendar 2025.",
+   "derived": true,
+   "tier": "official"
+  },
+  "split_public_order_wages": {
+   "label": "General government and public order: pay (estimate)",
+   "value": 651.5327,
+   "unit": "LCU_bn",
+   "source": "Estimate: consumption by function split with the 2025 cost shares of federal nondefense and state and local consumption (NIPA Table 3.10.5); BEA NIPA (annual update of 24 Sep 2026), Table 3.16 (current expenditures by function) and Table 3.17 (gross investment and capital transfers by function)",
+   "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#T31700",
+   "note": "Federal consumption 182.4 x 0.454 + state and local consumption 856.1 x 0.664.",
+   "derived": true,
+   "tier": "estimate"
+  },
+  "split_public_order_purchases": {
+   "label": "General government and public order: purchases and investment (estimate)",
+   "value": 335.3286,
+   "unit": "LCU_bn",
+   "source": "Estimate: consumption by function split with the 2025 cost shares of federal nondefense and state and local consumption (NIPA Table 3.10.5); BEA NIPA (annual update of 24 Sep 2026), Table 3.16 (current expenditures by function) and Table 3.17 (gross investment and capital transfers by function)",
+   "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#T31700",
+   "note": "Purchases share of consumption plus gross investment 105.0 bn.",
+   "derived": true,
+   "tier": "estimate"
+  },
+  "split_public_order_transfers_households": {
+   "label": "General government and public order: benefits to people",
+   "value": 1.952,
+   "unit": "LCU_bn",
+   "source": "BEA NIPA (annual update of 24 Sep 2026), Table 3.16 (current expenditures by function) and Table 3.17 (gross investment and capital transfers by function) (social benefits by function)",
+   "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#T31700",
+   "derived": true,
+   "tier": "official"
+  },
+  "split_public_order_transfers_business": {
+   "label": "General government and public order: subsidies and capital transfers",
+   "value": 4.215,
+   "unit": "LCU_bn",
+   "source": "BEA NIPA (annual update of 24 Sep 2026), Table 3.16 (current expenditures by function) and Table 3.17 (gross investment and capital transfers by function)",
+   "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#T31700",
+   "derived": true,
+   "tier": "official"
+  },
+  "split_public_order_other": {
+   "label": "General government and public order: depreciation and other",
+   "value": 194.2256,
+   "unit": "LCU_bn",
+   "source": "Derived: budget_public_order minus the splits",
+   "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#T31700",
+   "note": "Mostly depreciation of public buildings and roads (non-cash), plus transfers abroad.",
+   "derived": true,
+   "tier": "official"
+  },
+  "budget_infrastructure": {
+   "label": "Economic affairs and transport",
+   "value": 865.489,
+   "unit": "LCU_bn",
+   "source": "BEA NIPA (annual update of 24 Sep 2026), Table 3.16 (current expenditures by function) and Table 3.17 (gross investment and capital transfers by function)",
+   "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#T31600",
+   "note": "Current expenditure 534.4 + gross investment 315.1 + capital transfers 16.0 bn, all governments consolidated, calendar 2025.",
+   "derived": true,
+   "tier": "official"
+  },
+  "split_infrastructure_wages": {
+   "label": "Economic affairs and transport: pay (estimate)",
+   "value": 278.1223,
+   "unit": "LCU_bn",
+   "source": "Estimate: consumption by function split with the 2025 cost shares of federal nondefense and state and local consumption (NIPA Table 3.10.5); BEA NIPA (annual update of 24 Sep 2026), Table 3.16 (current expenditures by function) and Table 3.17 (gross investment and capital transfers by function)",
+   "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#T31700",
+   "note": "Federal consumption 176.3 x 0.454 + state and local consumption 298.2 x 0.664.",
+   "derived": true,
+   "tier": "estimate"
+  },
+  "split_infrastructure_purchases": {
+   "label": "Economic affairs and transport: purchases and investment (estimate)",
+   "value": 422.8311,
+   "unit": "LCU_bn",
+   "source": "Estimate: consumption by function split with the 2025 cost shares of federal nondefense and state and local consumption (NIPA Table 3.10.5); BEA NIPA (annual update of 24 Sep 2026), Table 3.16 (current expenditures by function) and Table 3.17 (gross investment and capital transfers by function)",
+   "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#T31700",
+   "note": "Purchases share of consumption plus gross investment 315.1 bn.",
+   "derived": true,
+   "tier": "estimate"
+  },
+  "split_infrastructure_transfers_households": {
+   "label": "Economic affairs and transport: benefits to people",
+   "value": 5.046,
+   "unit": "LCU_bn",
+   "source": "BEA NIPA (annual update of 24 Sep 2026), Table 3.16 (current expenditures by function) and Table 3.17 (gross investment and capital transfers by function) (social benefits by function)",
+   "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#T31700",
+   "derived": true,
+   "tier": "official"
+  },
+  "split_infrastructure_transfers_business": {
+   "label": "Economic affairs and transport: subsidies and capital transfers",
+   "value": 68.987,
+   "unit": "LCU_bn",
+   "source": "BEA NIPA (annual update of 24 Sep 2026), Table 3.16 (current expenditures by function) and Table 3.17 (gross investment and capital transfers by function)",
+   "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#T31700",
+   "derived": true,
+   "tier": "official"
+  },
+  "split_infrastructure_other": {
+   "label": "Economic affairs and transport: depreciation and other",
+   "value": 90.5026,
+   "unit": "LCU_bn",
+   "source": "Derived: budget_infrastructure minus the splits",
+   "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#T31700",
+   "note": "Mostly depreciation of public buildings and roads (non-cash), plus transfers abroad.",
+   "derived": true,
+   "tier": "official"
+  },
+  "budget_other": {
+   "label": "Housing, community, recreation and culture",
+   "value": 239.19,
+   "unit": "LCU_bn",
+   "source": "BEA NIPA (annual update of 24 Sep 2026), Table 3.16 (current expenditures by function) and Table 3.17 (gross investment and capital transfers by function)",
+   "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#T31600",
+   "note": "Current expenditure 143.3 + gross investment 95.4 + capital transfers 0.5 bn, all governments consolidated, calendar 2025.",
+   "derived": true,
+   "tier": "official"
+  },
+  "split_other_wages": {
+   "label": "Housing, community, recreation and culture: pay (estimate)",
+   "value": 47.0086,
+   "unit": "LCU_bn",
+   "source": "Estimate: consumption by function split with the 2025 cost shares of federal nondefense and state and local consumption (NIPA Table 3.10.5); BEA NIPA (annual update of 24 Sep 2026), Table 3.16 (current expenditures by function) and Table 3.17 (gross investment and capital transfers by function)",
+   "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#T31700",
+   "note": "Federal consumption 7.8 x 0.454 + state and local consumption 65.4 x 0.664.",
+   "derived": true,
+   "tier": "estimate"
+  },
+  "split_other_purchases": {
+   "label": "Housing, community, recreation and culture: purchases and investment (estimate)",
+   "value": 111.5219,
+   "unit": "LCU_bn",
+   "source": "Estimate: consumption by function split with the 2025 cost shares of federal nondefense and state and local consumption (NIPA Table 3.10.5); BEA NIPA (annual update of 24 Sep 2026), Table 3.16 (current expenditures by function) and Table 3.17 (gross investment and capital transfers by function)",
+   "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#T31700",
+   "note": "Purchases share of consumption plus gross investment 95.4 bn.",
+   "derived": true,
+   "tier": "estimate"
+  },
+  "split_other_transfers_households": {
+   "label": "Housing, community, recreation and culture: benefits to people",
+   "value": 0.268,
+   "unit": "LCU_bn",
+   "source": "BEA NIPA (annual update of 24 Sep 2026), Table 3.16 (current expenditures by function) and Table 3.17 (gross investment and capital transfers by function) (social benefits by function)",
+   "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#T31700",
+   "derived": true,
+   "tier": "official"
+  },
+  "split_other_transfers_business": {
+   "label": "Housing, community, recreation and culture: subsidies and capital transfers",
+   "value": 68.924,
+   "unit": "LCU_bn",
+   "source": "BEA NIPA (annual update of 24 Sep 2026), Table 3.16 (current expenditures by function) and Table 3.17 (gross investment and capital transfers by function)",
+   "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#T31700",
+   "derived": true,
+   "tier": "official"
+  },
+  "split_other_other": {
+   "label": "Housing, community, recreation and culture: depreciation and other",
+   "value": 11.4675,
+   "unit": "LCU_bn",
+   "source": "Derived: budget_other minus the splits",
+   "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#T31700",
+   "note": "Mostly depreciation of public buildings and roads (non-cash), plus transfers abroad.",
+   "derived": true,
+   "tier": "official"
+  },
+  "budget_defense": {
+   "label": "National defense",
+   "value": 1125.561,
+   "unit": "LCU_bn",
+   "source": "BEA NIPA (annual update of 24 Sep 2026), Table 3.16 (current expenditures by function) and Table 3.17 (gross investment and capital transfers by function)",
+   "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#T31600",
+   "note": "Current expenditure 895.0 + gross investment 230.6 + capital transfers 0.0 bn, all governments consolidated, calendar 2025.",
+   "derived": true,
+   "tier": "official"
+  },
+  "split_defense_wages": {
+   "label": "Defence: pay",
+   "value": 346.433,
+   "unit": "LCU_bn",
+   "source": "BEA NIPA (annual update of 24 Sep 2026), Table 3.11.5 line 5 (compensation)",
+   "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#B237RC",
+   "derived": false,
+   "tier": "official"
+  },
+  "split_defense_purchases": {
+   "label": "Defence: purchases and investment",
+   "value": 559.636,
+   "unit": "LCU_bn",
+   "source": "Derived: NIPA Table 3.11.5 lines 9 - 27 - 28 (intermediate purchases net of own-account and sales) + line 29 (gross investment)",
+   "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#W087RC",
+   "derived": true,
+   "tier": "official"
+  },
+  "split_defense_transfers_business": {
+   "label": "Defence: subsidies",
+   "value": 0.0,
+   "unit": "LCU_bn",
+   "source": "BEA NIPA (annual update of 24 Sep 2026), Table 3.16 (current expenditures by function) and Table 3.17 (gross investment and capital transfers by function)",
+   "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#T31700",
+   "derived": true,
+   "tier": "official"
+  },
+  "split_defense_other": {
+   "label": "Defence: depreciation and other",
+   "value": 219.492,
+   "unit": "LCU_bn",
+   "source": "Derived: budget_defense - wages - purchases",
+   "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#B432RC",
+   "note": "Mostly depreciation of weapons and bases (consumption of fixed capital, a non-cash cost), plus defence current transfers.",
+   "derived": true,
+   "tier": "official"
+  },
+  "budget_interest": {
+   "label": "Interest on public debt",
+   "value": 1494.19,
+   "unit": "LCU_bn",
+   "source": "BEA NIPA (annual update of 24 Sep 2026), Table 3.16 (current expenditures by function) and Table 3.17 (gross investment and capital transfers by function)",
+   "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#T31600",
+   "note": "Current expenditure 1,494.2 + gross investment 0.0 + capital transfers 0.0 bn, all governments consolidated, calendar 2025.",
+   "derived": true,
+   "tier": "official"
+  },
+  "split_interest_interest": {
+   "label": "Interest paid",
+   "value": 1494.19,
+   "unit": "LCU_bn",
+   "source": "BEA NIPA (annual update of 24 Sep 2026), Table 3.16 (current expenditures by function) and Table 3.17 (gross investment and capital transfers by function), line 5",
+   "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#G16005",
+   "derived": true,
+   "tier": "official"
+  },
+  "budget_total": {
+   "label": "Government spending by function, total",
+   "value": 11928.277,
+   "unit": "LCU_bn",
+   "source": "BEA NIPA (annual update of 24 Sep 2026), Table 3.16 (current expenditures by function) and Table 3.17 (gross investment and capital transfers by function)",
+   "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#T31600",
+   "note": "Current expenditures (10,786.2 bn) + gross investment (1,098.7 bn) + capital transfers (43.4 bn). Larger than total expenditures (11,105.0 bn), which net out depreciation.",
+   "derived": true,
+   "tier": "official"
+  },
+  "budget_old_age": {
+   "label": "Retirement (Social Security)",
+   "value": 1454.456,
+   "unit": "LCU_bn",
+   "basis": "Retirement, 2025",
+   "source": "BEA NIPA (annual update of 24 Sep 2026), Table 3.16 (Government Current Expenditures by Function), line 38 'Retirement', series G16036",
+   "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#G16036",
+   "note": "2025: 1,454.5 bn dollars, current prices.",
+   "derived": false,
+   "tier": "official"
+  },
+  "budget_sickness_disability": {
+   "label": "Disability",
+   "value": 398.58,
+   "unit": "LCU_bn",
+   "basis": "Disability, 2025",
+   "source": "BEA NIPA (annual update of 24 Sep 2026), Table 3.16 (Government Current Expenditures by Function), line 37 'Disability', series G16035",
+   "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#G16035",
+   "note": "2025: 398.6 bn dollars, current prices.",
+   "derived": false,
+   "tier": "official"
+  },
+  "budget_welfare_social_services": {
+   "label": "Welfare and social services",
+   "value": 406.573,
+   "unit": "LCU_bn",
+   "basis": "Welfare and social services, 2025",
+   "source": "BEA NIPA (annual update of 24 Sep 2026), Table 3.16 (Government Current Expenditures by Function), line 39 'Welfare and social services', series G16037",
+   "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#G16037",
+   "note": "2025: 406.6 bn dollars, current prices.",
+   "derived": false,
+   "tier": "official"
+  },
+  "budget_unemployment": {
+   "label": "Unemployment",
+   "value": 37.021,
+   "unit": "LCU_bn",
+   "basis": "Unemployment, 2025",
+   "source": "BEA NIPA (annual update of 24 Sep 2026), Table 3.16 (Government Current Expenditures by Function), line 40 'Unemployment', series G16038",
+   "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#G16038",
+   "note": "2025: 37.0 bn dollars, current prices.",
+   "derived": false,
+   "tier": "official"
+  },
+  "budget_police": {
+   "label": "Police",
+   "value": 250.645,
+   "unit": "LCU_bn",
+   "basis": "Police, 2025",
+   "source": "BEA NIPA (annual update of 24 Sep 2026), Table 3.16 (Government Current Expenditures by Function), line 9 'Police', series G16009",
+   "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#G16009",
+   "note": "2025: 250.6 bn dollars, current prices.",
+   "derived": false,
+   "tier": "official"
+  },
+  "budget_prisons": {
+   "label": "Prisons",
+   "value": 131.87,
+   "unit": "LCU_bn",
+   "basis": "Prisons, 2025",
+   "source": "BEA NIPA (annual update of 24 Sep 2026), Table 3.16 (Government Current Expenditures by Function), line 12 'Prisons', series G16012",
+   "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#G16012",
+   "note": "2025: 131.9 bn dollars, current prices.",
+   "derived": false,
+   "tier": "official"
+  },
+  "budget_courts": {
+   "label": "Law courts",
+   "value": 79.325,
+   "unit": "LCU_bn",
+   "basis": "Law courts, 2025",
+   "source": "BEA NIPA (annual update of 24 Sep 2026), Table 3.16 (Government Current Expenditures by Function), line 11 'Law courts', series G16011",
+   "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#G16011",
+   "note": "2025: 79.3 bn dollars, current prices.",
+   "derived": false,
+   "tier": "official"
+  },
+  "budget_fire": {
+   "label": "Fire protection",
+   "value": 85.827,
+   "unit": "LCU_bn",
+   "basis": "Fire, 2025",
+   "source": "BEA NIPA (annual update of 24 Sep 2026), Table 3.16 (Government Current Expenditures by Function), line 10 'Fire', series G16010",
+   "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#G16010",
+   "note": "2025: 85.8 bn dollars, current prices.",
+   "derived": false,
+   "tier": "official"
+  },
+  "budget_transport": {
+   "label": "Transportation (current)",
+   "value": 278.144,
+   "unit": "LCU_bn",
+   "basis": "Transportation, 2025",
+   "source": "BEA NIPA (annual update of 24 Sep 2026), Table 3.16 (Government Current Expenditures by Function), line 14 'Transportation', series G16018",
+   "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#G16018",
+   "note": "2025: 278.1 bn dollars, current prices.",
+   "derived": false,
+   "tier": "official"
+  },
+  "budget_highways": {
+   "label": "Highways (current)",
+   "value": 216.042,
+   "unit": "LCU_bn",
+   "basis": "Highways, 2025",
+   "source": "BEA NIPA (annual update of 24 Sep 2026), Table 3.16 (Government Current Expenditures by Function), line 15 'Highways', series G16019",
+   "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#G16019",
+   "note": "2025: 216.0 bn dollars, current prices.",
+   "derived": false,
+   "tier": "official"
+  },
+  "budget_schools": {
+   "label": "Elementary and secondary schools",
+   "value": 997.613,
+   "unit": "LCU_bn",
+   "basis": "Elementary and secondary, 2025",
+   "source": "BEA NIPA (annual update of 24 Sep 2026), Table 3.16 (Government Current Expenditures by Function), line 31 'Elementary and secondary', series G16030",
+   "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#G16030",
+   "note": "2025: 997.6 bn dollars, current prices.",
+   "derived": false,
+   "tier": "official"
+  },
+  "budget_higher_education": {
+   "label": "Higher education",
+   "value": 296.53,
+   "unit": "LCU_bn",
+   "basis": "Higher, 2025",
+   "source": "BEA NIPA (annual update of 24 Sep 2026), Table 3.16 (Government Current Expenditures by Function), line 32 'Higher', series G16031",
+   "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#G16031",
+   "note": "2025: 296.5 bn dollars, current prices.",
+   "derived": false,
+   "tier": "official"
+  },
+  "budget_agriculture": {
+   "label": "Agriculture",
+   "value": 57.878,
+   "unit": "LCU_bn",
+   "basis": "Agriculture, 2025",
+   "source": "BEA NIPA (annual update of 24 Sep 2026), Table 3.16 (Government Current Expenditures by Function), line 22 'Agriculture', series G16015",
+   "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#G16015",
+   "note": "2025: 57.9 bn dollars, current prices.",
+   "derived": false,
+   "tier": "official"
+  },
+  "budget_space": {
+   "label": "Space",
+   "value": 21.806,
+   "unit": "LCU_bn",
+   "basis": "Space, 2025",
+   "source": "BEA NIPA (annual update of 24 Sep 2026), Table 3.16 (Government Current Expenditures by Function), line 19 'Space', series G16024",
+   "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#G16024",
+   "note": "2025: 21.8 bn dollars, current prices.",
+   "derived": false,
+   "tier": "official"
+  },
+  "budget_housing_community": {
+   "label": "Housing and community services",
+   "value": 85.38,
+   "unit": "LCU_bn",
+   "basis": "Housing and community services, 2025",
+   "source": "BEA NIPA (annual update of 24 Sep 2026), Table 3.16 (Government Current Expenditures by Function), line 27 'Housing and community services', series G16026",
+   "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#G16026",
+   "note": "2025: 85.4 bn dollars, current prices.",
+   "derived": false,
+   "tier": "official"
+  },
+  "budget_tax_collection": {
+   "label": "Tax collection and financial management",
+   "value": 138.952,
+   "unit": "LCU_bn",
+   "basis": "Tax collection and financial management, 2025",
+   "source": "BEA NIPA (annual update of 24 Sep 2026), Table 3.16 (Government Current Expenditures by Function), line 4 'Tax collection and financial management', series G16004",
+   "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#G16004",
+   "note": "2025: 139.0 bn dollars, current prices.",
+   "derived": false,
+   "tier": "official"
+  },
+  "budget_executive_legislative": {
+   "label": "Executive and legislative",
+   "value": 170.2,
+   "unit": "LCU_bn",
+   "basis": "Executive and legislative, 2025",
+   "source": "BEA NIPA (annual update of 24 Sep 2026), Table 3.16 (Government Current Expenditures by Function), line 3 'Executive and legislative', series G16003",
+   "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#G16003",
+   "note": "2025: 170.2 bn dollars, current prices.",
+   "derived": false,
+   "tier": "official"
+  },
+  "budget_transport_infrastructure": {
+   "label": "Transport investment (all governments)",
+   "value": 95.581,
+   "unit": "LCU_bn",
+   "basis": "Transportation, 2025",
+   "source": "BEA NIPA (annual update of 24 Sep 2026), Table 3.17 (Selected Government Current and Capital Expenditures by Function), line 149 'Transportation', series G17137",
+   "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#G17137",
+   "note": "Federal gross investment in transportation; most road building is state and local (see highways).",
+   "derived": false,
+   "tier": "official"
+  },
+  "state_local_highway_spending": {
+   "label": "State and local spending on highways (consumption + investment)",
+   "value": 364.145,
+   "unit": "LCU_bn",
+   "basis": "Highways, 2025",
+   "source": "BEA NIPA (annual update of 24 Sep 2026), Table 3.15.5 (Government Consumption Expenditures and Gross Investment by Function), line 90 'Highways', series W661RC",
+   "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#W661RC",
+   "note": "2025: 364.1 bn dollars, current prices.",
+   "derived": false,
+   "tier": "official"
+  },
+  "state_local_education_spending": {
+   "label": "State and local education (current)",
+   "value": 1353.706,
+   "unit": "LCU_bn",
+   "basis": "Education, 2025",
+   "source": "BEA NIPA (annual update of 24 Sep 2026), Table 3.16 (Government Current Expenditures by Function), line 106 'Education', series G16107",
+   "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#G16107",
+   "note": "2025: 1,353.7 bn dollars, current prices.",
+   "derived": false,
+   "tier": "official"
+  },
+  "federal_health_spending": {
+   "label": "Federal health spending (current)",
+   "value": 2319.741,
+   "unit": "LCU_bn",
+   "basis": "Health, 2025",
+   "source": "BEA NIPA (annual update of 24 Sep 2026), Table 3.16 (Government Current Expenditures by Function), line 68 'Health', series G16066",
+   "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#G16066",
+   "note": "2025: 2,319.7 bn dollars, current prices.",
+   "derived": false,
+   "tier": "official"
+  },
+  "state_local_health_spending": {
+   "label": "State and local health spending (current, net)",
+   "value": 1172.935,
+   "unit": "LCU_bn",
+   "basis": "Health (net), 2025",
+   "source": "BEA NIPA (annual update of 24 Sep 2026), Table 3.16 (Government Current Expenditures by Function), line 102 'Health (net)', series G16105",
+   "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#G16105",
+   "note": "2025: 1,172.9 bn dollars, current prices.",
+   "derived": false,
+   "tier": "official"
+  },
+  "state_local_income_security": {
+   "label": "State and local income security (current)",
+   "value": 260.985,
+   "unit": "LCU_bn",
+   "basis": "Income security, 2025",
+   "source": "BEA NIPA (annual update of 24 Sep 2026), Table 3.16 (Government Current Expenditures by Function), line 112 'Income security', series G16112",
+   "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#G16112",
+   "note": "2025: 261.0 bn dollars, current prices.",
+   "derived": false,
+   "tier": "official"
+  }
+ },
+ "raw": {
+  "consumption_cost_shares": {
+   "federal_nondefense_wage": 0.4537494204718121,
+   "federal_nondefense_purchases": 0.24415987871363354,
+   "state_local_wage": 0.6643754100336543,
+   "state_local_purchases": 0.2170430375653979,
+   "source": "NIPA Table 3.10.5: compensation / consumption and (intermediate purchases - own-account investment - sales) / consumption"
+  }
+ },
+ "gaps": [
+  "NIPA has no compensation or purchases by function; the pay/purchases split of each function is an estimate from level-wide cost shares."
+ ]
+}

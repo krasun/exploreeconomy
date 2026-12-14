@@ -20,6 +20,7 @@ Countries, each an interactive map of sectors and money flows:
 - **Singapore, 2025**: [ExploreEconomy.com/singapore](https://ExploreEconomy.com/singapore)
 - **Spain, 2025**: [ExploreEconomy.com/spain](https://ExploreEconomy.com/spain)
 - **Sweden, 2025**: [ExploreEconomy.com/sweden](https://ExploreEconomy.com/sweden)
+- **United States, 2025**: [ExploreEconomy.com/united-states](https://ExploreEconomy.com/united-states)
 
 ### Canvas view
 

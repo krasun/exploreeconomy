@@ -1,0 +1,2046 @@
+{
+ "country": "United States",
+ "reference_year": 2025,
+ "area": "industries",
+ "retrieved": "2026-12-14",
+ "figures": {
+  "va_total": {
+   "label": "Value added, all industries (= GDP)",
+   "value": 30861.292,
+   "unit": "LCU_bn",
+   "source": "BEA, GDP by Industry, Value Added by Industry (TVA105-A, data published 30 Sep 2026), line 1 Gross domestic product",
+   "url": "https://apps.bea.gov/industry/Release/XLS/GDPxInd/ValueAdded.xlsx",
+   "note": "In the US industry accounts value added includes taxes on production, so the industries add up to GDP.",
+   "derived": false,
+   "tier": "official"
+  },
+  "va_agriculture": {
+   "label": "Agriculture, forestry and fishing",
+   "value": 255.925,
+   "unit": "LCU_bn",
+   "source": "BEA, GDP by Industry, Value Added by Industry (TVA105-A, data published 30 Sep 2026), line 3 Agriculture, forestry, fishing, and hunting",
+   "url": "https://apps.bea.gov/industry/Release/XLS/GDPxInd/ValueAdded.xlsx",
+   "note": "2025, current dollars: 255.9 bn.",
+   "derived": false,
+   "tier": "official"
+  },
+  "compensation_agriculture": {
+   "label": "Compensation of employees: agriculture, forestry and fishing",
+   "value": 78.444,
+   "unit": "LCU_bn",
+   "source": "BEA NIPA (annual update of 24 Sep 2026), Table 6.2D lines 4",
+   "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#T60200D",
+   "derived": false,
+   "tier": "official"
+  },
+  "wagebill_agriculture": {
+   "label": "Wages and salaries: agriculture, forestry and fishing",
+   "value": 61.414,
+   "unit": "LCU_bn",
+   "source": "BEA NIPA (annual update of 24 Sep 2026), Table 6.3D lines 4",
+   "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#T60300D",
+   "note": "Gross wages and salaries before tax, without employer contributions; the self-employed are not included.",
+   "derived": false,
+   "tier": "official"
+  },
+  "emp_agriculture": {
+   "label": "Employees: agriculture, forestry and fishing",
+   "value": 1390.0,
+   "unit": "persons_thousands",
+   "source": "BEA NIPA (annual update of 24 Sep 2026), Table 6.4D (full-time and part-time employees) lines 4",
+   "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#T60400D",
+   "note": "Jobs held by employees, 2025 annual average; the self-employed are not included.",
+   "derived": false,
+   "tier": "official"
+  },
+  "fte_agriculture": {
+   "label": "Full-time equivalent employees: agriculture, forestry and fishing",
+   "value": 1196.0,
+   "unit": "persons_thousands",
+   "source": "BEA NIPA (annual update of 24 Sep 2026), Table 6.5D lines 4",
+   "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#T60500D",
+   "derived": false,
+   "tier": "official"
+  },
+  "wage_agriculture": {
+   "label": "Average pay per full-time job: agriculture, forestry and fishing",
+   "value": 4279.1249,
+   "unit": "LCU_per_month",
+   "source": "Derived: wagebill_agriculture / fte_agriculture / 12 (NIPA Tables 6.3D and 6.5D)",
+   "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#T60600D",
+   "note": "Wages and salaries per full-time-equivalent employee, per month, before tax.",
+   "derived": true,
+   "tier": "official"
+  },
+  "va_share_agriculture": {
+   "label": "Share of GDP: agriculture, forestry and fishing",
+   "value": 0.8293,
+   "unit": "percent",
+   "source": "Derived: value added / GDP",
+   "url": "https://apps.bea.gov/industry/Release/XLS/GDPxInd/ValueAdded.xlsx",
+   "derived": true,
+   "tier": "official"
+  },
+  "va_mining_energy": {
+   "label": "Mining, oil and gas, utilities",
+   "value": 906.403,
+   "unit": "LCU_bn",
+   "source": "BEA, GDP by Industry, Value Added by Industry (TVA105-A, data published 30 Sep 2026), line 6 Mining + line 10 Utilities",
+   "url": "https://apps.bea.gov/industry/Release/XLS/GDPxInd/ValueAdded.xlsx",
+   "note": "2025, current dollars: 906.4 bn.",
+   "derived": true,
+   "tier": "official"
+  },
+  "compensation_mining_energy": {
+   "label": "Compensation of employees: mining, oil and gas, utilities",
+   "value": 205.763,
+   "unit": "LCU_bn",
+   "source": "BEA NIPA (annual update of 24 Sep 2026), Table 6.2D lines 7, 11",
+   "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#T60200D",
+   "derived": true,
+   "tier": "official"
+  },
+  "wagebill_mining_energy": {
+   "label": "Wages and salaries: mining, oil and gas, utilities",
+   "value": 163.968,
+   "unit": "LCU_bn",
+   "source": "BEA NIPA (annual update of 24 Sep 2026), Table 6.3D lines 7, 11",
+   "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#T60300D",
+   "note": "Gross wages and salaries before tax, without employer contributions; the self-employed are not included.",
+   "derived": true,
+   "tier": "official"
+  },
+  "emp_mining_energy": {
+   "label": "Employees: mining, oil and gas, utilities",
+   "value": 1173.0,
+   "unit": "persons_thousands",
+   "source": "BEA NIPA (annual update of 24 Sep 2026), Table 6.4D (full-time and part-time employees) lines 7, 11",
+   "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#T60400D",
+   "note": "Jobs held by employees, 2025 annual average; the self-employed are not included.",
+   "derived": true,
+   "tier": "official"
+  },
+  "fte_mining_energy": {
+   "label": "Full-time equivalent employees: mining, oil and gas, utilities",
+   "value": 1159.0,
+   "unit": "persons_thousands",
+   "source": "BEA NIPA (annual update of 24 Sep 2026), Table 6.5D lines 7, 11",
+   "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#T60500D",
+   "derived": true,
+   "tier": "official"
+  },
+  "wage_mining_energy": {
+   "label": "Average pay per full-time job: mining, oil and gas, utilities",
+   "value": 11789.4737,
+   "unit": "LCU_per_month",
+   "source": "Derived: wagebill_mining_energy / fte_mining_energy / 12 (NIPA Tables 6.3D and 6.5D)",
+   "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#T60600D",
+   "note": "Wages and salaries per full-time-equivalent employee, per month, before tax.",
+   "derived": true,
+   "tier": "official"
+  },
+  "va_share_mining_energy": {
+   "label": "Share of GDP: mining, oil and gas, utilities",
+   "value": 2.937,
+   "unit": "percent",
+   "source": "Derived: value added / GDP",
+   "url": "https://apps.bea.gov/industry/Release/XLS/GDPxInd/ValueAdded.xlsx",
+   "derived": true,
+   "tier": "official"
+  },
+  "va_construction": {
+   "label": "Construction",
+   "value": 1340.017,
+   "unit": "LCU_bn",
+   "source": "BEA, GDP by Industry, Value Added by Industry (TVA105-A, data published 30 Sep 2026), line 11 Construction",
+   "url": "https://apps.bea.gov/industry/Release/XLS/GDPxInd/ValueAdded.xlsx",
+   "note": "2025, current dollars: 1,340.0 bn.",
+   "derived": false,
+   "tier": "official"
+  },
+  "compensation_construction": {
+   "label": "Compensation of employees: construction",
+   "value": 854.011,
+   "unit": "LCU_bn",
+   "source": "BEA NIPA (annual update of 24 Sep 2026), Table 6.2D lines 12",
+   "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#T60200D",
+   "derived": false,
+   "tier": "official"
+  },
+  "wagebill_construction": {
+   "label": "Wages and salaries: construction",
+   "value": 722.885,
+   "unit": "LCU_bn",
+   "source": "BEA NIPA (annual update of 24 Sep 2026), Table 6.3D lines 12",
+   "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#T60300D",
+   "note": "Gross wages and salaries before tax, without employer contributions; the self-employed are not included.",
+   "derived": false,
+   "tier": "official"
+  },
+  "emp_construction": {
+   "label": "Employees: construction",
+   "value": 8430.0,
+   "unit": "persons_thousands",
+   "source": "BEA NIPA (annual update of 24 Sep 2026), Table 6.4D (full-time and part-time employees) lines 12",
+   "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#T60400D",
+   "note": "Jobs held by employees, 2025 annual average; the self-employed are not included.",
+   "derived": false,
+   "tier": "official"
+  },
+  "fte_construction": {
+   "label": "Full-time equivalent employees: construction",
+   "value": 8129.0,
+   "unit": "persons_thousands",
+   "source": "BEA NIPA (annual update of 24 Sep 2026), Table 6.5D lines 12",
+   "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#T60500D",
+   "derived": false,
+   "tier": "official"
+  },
+  "wage_construction": {
+   "label": "Average pay per full-time job: construction",
+   "value": 7410.5569,
+   "unit": "LCU_per_month",
+   "source": "Derived: wagebill_construction / fte_construction / 12 (NIPA Tables 6.3D and 6.5D)",
+   "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#T60600D",
+   "note": "Wages and salaries per full-time-equivalent employee, per month, before tax.",
+   "derived": true,
+   "tier": "official"
+  },
+  "va_share_construction": {
+   "label": "Share of GDP: construction",
+   "value": 4.3421,
+   "unit": "percent",
+   "source": "Derived: value added / GDP",
+   "url": "https://apps.bea.gov/industry/Release/XLS/GDPxInd/ValueAdded.xlsx",
+   "derived": true,
+   "tier": "official"
+  },
+  "va_manufacturing": {
+   "label": "Manufacturing",
+   "value": 2930.097,
+   "unit": "LCU_bn",
+   "source": "BEA, GDP by Industry, Value Added by Industry (TVA105-A, data published 30 Sep 2026), line 12 Manufacturing",
+   "url": "https://apps.bea.gov/industry/Release/XLS/GDPxInd/ValueAdded.xlsx",
+   "note": "2025, current dollars: 2,930.1 bn.",
+   "derived": false,
+   "tier": "official"
+  },
+  "compensation_manufacturing": {
+   "label": "Compensation of employees: manufacturing",
+   "value": 1412.917,
+   "unit": "LCU_bn",
+   "source": "BEA NIPA (annual update of 24 Sep 2026), Table 6.2D lines 13",
+   "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#T60200D",
+   "derived": false,
+   "tier": "official"
+  },
+  "wagebill_manufacturing": {
+   "label": "Wages and salaries: manufacturing",
+   "value": 1145.449,
+   "unit": "LCU_bn",
+   "source": "BEA NIPA (annual update of 24 Sep 2026), Table 6.3D lines 13",
+   "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#T60300D",
+   "note": "Gross wages and salaries before tax, without employer contributions; the self-employed are not included.",
+   "derived": false,
+   "tier": "official"
+  },
+  "emp_manufacturing": {
+   "label": "Employees: manufacturing",
+   "value": 12586.0,
+   "unit": "persons_thousands",
+   "source": "BEA NIPA (annual update of 24 Sep 2026), Table 6.4D (full-time and part-time employees) lines 13",
+   "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#T60400D",
+   "note": "Jobs held by employees, 2025 annual average; the self-employed are not included.",
+   "derived": false,
+   "tier": "official"
+  },
+  "fte_manufacturing": {
+   "label": "Full-time equivalent employees: manufacturing",
+   "value": 12294.0,
+   "unit": "persons_thousands",
+   "source": "BEA NIPA (annual update of 24 Sep 2026), Table 6.5D lines 13",
+   "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#T60500D",
+   "derived": false,
+   "tier": "official"
+  },
+  "wage_manufacturing": {
+   "label": "Average pay per full-time job: manufacturing",
+   "value": 7764.282,
+   "unit": "LCU_per_month",
+   "source": "Derived: wagebill_manufacturing / fte_manufacturing / 12 (NIPA Tables 6.3D and 6.5D)",
+   "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#T60600D",
+   "note": "Wages and salaries per full-time-equivalent employee, per month, before tax.",
+   "derived": true,
+   "tier": "official"
+  },
+  "va_share_manufacturing": {
+   "label": "Share of GDP: manufacturing",
+   "value": 9.4944,
+   "unit": "percent",
+   "source": "Derived: value added / GDP",
+   "url": "https://apps.bea.gov/industry/Release/XLS/GDPxInd/ValueAdded.xlsx",
+   "derived": true,
+   "tier": "official"
+  },
+  "va_wholesale_retail": {
+   "label": "Wholesale and retail trade",
+   "value": 3762.781,
+   "unit": "LCU_bn",
+   "source": "BEA, GDP by Industry, Value Added by Industry (TVA105-A, data published 30 Sep 2026), line 34 Wholesale trade + line 35 Retail trade",
+   "url": "https://apps.bea.gov/industry/Release/XLS/GDPxInd/ValueAdded.xlsx",
+   "note": "2025, current dollars: 3,762.8 bn.",
+   "derived": true,
+   "tier": "official"
+  },
+  "compensation_wholesale_retail": {
+   "label": "Compensation of employees: wholesale and retail trade",
+   "value": 1607.852,
+   "unit": "LCU_bn",
+   "source": "BEA NIPA (annual update of 24 Sep 2026), Table 6.2D lines 35, 38",
+   "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#T60200D",
+   "derived": true,
+   "tier": "official"
+  },
+  "wagebill_wholesale_retail": {
+   "label": "Wages and salaries: wholesale and retail trade",
+   "value": 1361.893,
+   "unit": "LCU_bn",
+   "source": "BEA NIPA (annual update of 24 Sep 2026), Table 6.3D lines 35, 38",
+   "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#T60300D",
+   "note": "Gross wages and salaries before tax, without employer contributions; the self-employed are not included.",
+   "derived": true,
+   "tier": "official"
+  },
+  "emp_wholesale_retail": {
+   "label": "Employees: wholesale and retail trade",
+   "value": 21751.0,
+   "unit": "persons_thousands",
+   "source": "BEA NIPA (annual update of 24 Sep 2026), Table 6.4D (full-time and part-time employees) lines 35, 38",
+   "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#T60400D",
+   "note": "Jobs held by employees, 2025 annual average; the self-employed are not included.",
+   "derived": true,
+   "tier": "official"
+  },
+  "fte_wholesale_retail": {
+   "label": "Full-time equivalent employees: wholesale and retail trade",
+   "value": 19546.0,
+   "unit": "persons_thousands",
+   "source": "BEA NIPA (annual update of 24 Sep 2026), Table 6.5D lines 35, 38",
+   "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#T60500D",
+   "derived": true,
+   "tier": "official"
+  },
+  "wage_wholesale_retail": {
+   "label": "Average pay per full-time job: wholesale and retail trade",
+   "value": 5806.3585,
+   "unit": "LCU_per_month",
+   "source": "Derived: wagebill_wholesale_retail / fte_wholesale_retail / 12 (NIPA Tables 6.3D and 6.5D)",
+   "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#T60600D",
+   "note": "Wages and salaries per full-time-equivalent employee, per month, before tax.",
+   "derived": true,
+   "tier": "official"
+  },
+  "va_share_wholesale_retail": {
+   "label": "Share of GDP: wholesale and retail trade",
+   "value": 12.1926,
+   "unit": "percent",
+   "source": "Derived: value added / GDP",
+   "url": "https://apps.bea.gov/industry/Release/XLS/GDPxInd/ValueAdded.xlsx",
+   "derived": true,
+   "tier": "official"
+  },
+  "va_transport": {
+   "label": "Transportation and warehousing",
+   "value": 1008.931,
+   "unit": "LCU_bn",
+   "source": "BEA, GDP by Industry, Value Added by Industry (TVA105-A, data published 30 Sep 2026), line 40 Transportation and warehousing",
+   "url": "https://apps.bea.gov/industry/Release/XLS/GDPxInd/ValueAdded.xlsx",
+   "note": "2025, current dollars: 1,008.9 bn.",
+   "derived": false,
+   "tier": "official"
+  },
+  "compensation_transport": {
+   "label": "Compensation of employees: transportation and warehousing",
+   "value": 601.055,
+   "unit": "LCU_bn",
+   "source": "BEA NIPA (annual update of 24 Sep 2026), Table 6.2D lines 43",
+   "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#T60200D",
+   "derived": false,
+   "tier": "official"
+  },
+  "wagebill_transport": {
+   "label": "Wages and salaries: transportation and warehousing",
+   "value": 497.411,
+   "unit": "LCU_bn",
+   "source": "BEA NIPA (annual update of 24 Sep 2026), Table 6.3D lines 43",
+   "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#T60300D",
+   "note": "Gross wages and salaries before tax, without employer contributions; the self-employed are not included.",
+   "derived": false,
+   "tier": "official"
+  },
+  "emp_transport": {
+   "label": "Employees: transportation and warehousing",
+   "value": 6853.0,
+   "unit": "persons_thousands",
+   "source": "BEA NIPA (annual update of 24 Sep 2026), Table 6.4D (full-time and part-time employees) lines 43",
+   "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#T60400D",
+   "note": "Jobs held by employees, 2025 annual average; the self-employed are not included.",
+   "derived": false,
+   "tier": "official"
+  },
+  "fte_transport": {
+   "label": "Full-time equivalent employees: transportation and warehousing",
+   "value": 6423.0,
+   "unit": "persons_thousands",
+   "source": "BEA NIPA (annual update of 24 Sep 2026), Table 6.5D lines 43",
+   "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#T60500D",
+   "derived": false,
+   "tier": "official"
+  },
+  "wage_transport": {
+   "label": "Average pay per full-time job: transportation and warehousing",
+   "value": 6453.5134,
+   "unit": "LCU_per_month",
+   "source": "Derived: wagebill_transport / fte_transport / 12 (NIPA Tables 6.3D and 6.5D)",
+   "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#T60600D",
+   "note": "Wages and salaries per full-time-equivalent employee, per month, before tax.",
+   "derived": true,
+   "tier": "official"
+  },
+  "va_share_transport": {
+   "label": "Share of GDP: transportation and warehousing",
+   "value": 3.2692,
+   "unit": "percent",
+   "source": "Derived: value added / GDP",
+   "url": "https://apps.bea.gov/industry/Release/XLS/GDPxInd/ValueAdded.xlsx",
+   "derived": true,
+   "tier": "official"
+  },
+  "va_info_comm": {
+   "label": "Information (software, telecoms, internet, media)",
+   "value": 1766.412,
+   "unit": "LCU_bn",
+   "source": "BEA, GDP by Industry, Value Added by Industry (TVA105-A, data published 30 Sep 2026), line 49 Information",
+   "url": "https://apps.bea.gov/industry/Release/XLS/GDPxInd/ValueAdded.xlsx",
+   "note": "2025, current dollars: 1,766.4 bn.",
+   "derived": false,
+   "tier": "official"
+  },
+  "compensation_info_comm": {
+   "label": "Compensation of employees: information (software, telecoms, internet, media)",
+   "value": 632.292,
+   "unit": "LCU_bn",
+   "source": "BEA NIPA (annual update of 24 Sep 2026), Table 6.2D lines 52",
+   "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#T60200D",
+   "derived": false,
+   "tier": "official"
+  },
+  "wagebill_info_comm": {
+   "label": "Wages and salaries: information (software, telecoms, internet, media)",
+   "value": 550.915,
+   "unit": "LCU_bn",
+   "source": "BEA NIPA (annual update of 24 Sep 2026), Table 6.3D lines 52",
+   "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#T60300D",
+   "note": "Gross wages and salaries before tax, without employer contributions; the self-employed are not included.",
+   "derived": false,
+   "tier": "official"
+  },
+  "emp_info_comm": {
+   "label": "Employees: information (software, telecoms, internet, media)",
+   "value": 2859.0,
+   "unit": "persons_thousands",
+   "source": "BEA NIPA (annual update of 24 Sep 2026), Table 6.4D (full-time and part-time employees) lines 52",
+   "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#T60400D",
+   "note": "Jobs held by employees, 2025 annual average; the self-employed are not included.",
+   "derived": false,
+   "tier": "official"
+  },
+  "fte_info_comm": {
+   "label": "Full-time equivalent employees: information (software, telecoms, internet, media)",
+   "value": 2693.0,
+   "unit": "persons_thousands",
+   "source": "BEA NIPA (annual update of 24 Sep 2026), Table 6.5D lines 52",
+   "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#T60500D",
+   "derived": false,
+   "tier": "official"
+  },
+  "wage_info_comm": {
+   "label": "Average pay per full-time job: information (software, telecoms, internet, media)",
+   "value": 17047.7472,
+   "unit": "LCU_per_month",
+   "source": "Derived: wagebill_info_comm / fte_info_comm / 12 (NIPA Tables 6.3D and 6.5D)",
+   "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#T60600D",
+   "note": "Wages and salaries per full-time-equivalent employee, per month, before tax.",
+   "derived": true,
+   "tier": "official"
+  },
+  "va_share_info_comm": {
+   "label": "Share of GDP: information (software, telecoms, internet, media)",
+   "value": 5.7237,
+   "unit": "percent",
+   "source": "Derived: value added / GDP",
+   "url": "https://apps.bea.gov/industry/Release/XLS/GDPxInd/ValueAdded.xlsx",
+   "derived": true,
+   "tier": "official"
+  },
+  "va_finance": {
+   "label": "Finance and insurance",
+   "value": 2687.634,
+   "unit": "LCU_bn",
+   "source": "BEA, GDP by Industry, Value Added by Industry (TVA105-A, data published 30 Sep 2026), line 55 Finance and insurance",
+   "url": "https://apps.bea.gov/industry/Release/XLS/GDPxInd/ValueAdded.xlsx",
+   "note": "2025, current dollars: 2,687.6 bn.",
+   "derived": false,
+   "tier": "official"
+  },
+  "compensation_finance": {
+   "label": "Compensation of employees: finance and insurance",
+   "value": 1191.96,
+   "unit": "LCU_bn",
+   "source": "BEA NIPA (annual update of 24 Sep 2026), Table 6.2D lines 57",
+   "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#T60200D",
+   "derived": false,
+   "tier": "official"
+  },
+  "wagebill_finance": {
+   "label": "Wages and salaries: finance and insurance",
+   "value": 1029.211,
+   "unit": "LCU_bn",
+   "source": "BEA NIPA (annual update of 24 Sep 2026), Table 6.3D lines 57",
+   "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#T60300D",
+   "note": "Gross wages and salaries before tax, without employer contributions; the self-employed are not included.",
+   "derived": false,
+   "tier": "official"
+  },
+  "emp_finance": {
+   "label": "Employees: finance and insurance",
+   "value": 6755.0,
+   "unit": "persons_thousands",
+   "source": "BEA NIPA (annual update of 24 Sep 2026), Table 6.4D (full-time and part-time employees) lines 57",
+   "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#T60400D",
+   "note": "Jobs held by employees, 2025 annual average; the self-employed are not included.",
+   "derived": false,
+   "tier": "official"
+  },
+  "fte_finance": {
+   "label": "Full-time equivalent employees: finance and insurance",
+   "value": 6617.0,
+   "unit": "persons_thousands",
+   "source": "BEA NIPA (annual update of 24 Sep 2026), Table 6.5D lines 57",
+   "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#T60500D",
+   "derived": false,
+   "tier": "official"
+  },
+  "wage_finance": {
+   "label": "Average pay per full-time job: finance and insurance",
+   "value": 12961.7022,
+   "unit": "LCU_per_month",
+   "source": "Derived: wagebill_finance / fte_finance / 12 (NIPA Tables 6.3D and 6.5D)",
+   "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#T60600D",
+   "note": "Wages and salaries per full-time-equivalent employee, per month, before tax.",
+   "derived": true,
+   "tier": "official"
+  },
+  "va_share_finance": {
+   "label": "Share of GDP: finance and insurance",
+   "value": 8.7088,
+   "unit": "percent",
+   "source": "Derived: value added / GDP",
+   "url": "https://apps.bea.gov/industry/Release/XLS/GDPxInd/ValueAdded.xlsx",
+   "derived": true,
+   "tier": "official"
+  },
+  "va_real_estate": {
+   "label": "Real estate, rental and leasing",
+   "value": 4234.142,
+   "unit": "LCU_bn",
+   "source": "BEA, GDP by Industry, Value Added by Industry (TVA105-A, data published 30 Sep 2026), line 60 Real estate and rental and leasing",
+   "url": "https://apps.bea.gov/industry/Release/XLS/GDPxInd/ValueAdded.xlsx",
+   "note": "2025, current dollars: 4,234.1 bn.",
+   "derived": false,
+   "tier": "official"
+  },
+  "compensation_real_estate": {
+   "label": "Compensation of employees: real estate, rental and leasing",
+   "value": 234.566,
+   "unit": "LCU_bn",
+   "source": "BEA NIPA (annual update of 24 Sep 2026), Table 6.2D lines 62",
+   "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#T60200D",
+   "derived": false,
+   "tier": "official"
+  },
+  "wagebill_real_estate": {
+   "label": "Wages and salaries: real estate, rental and leasing",
+   "value": 202.995,
+   "unit": "LCU_bn",
+   "source": "BEA NIPA (annual update of 24 Sep 2026), Table 6.3D lines 62",
+   "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#T60300D",
+   "note": "Gross wages and salaries before tax, without employer contributions; the self-employed are not included.",
+   "derived": false,
+   "tier": "official"
+  },
+  "emp_real_estate": {
+   "label": "Employees: real estate, rental and leasing",
+   "value": 2494.0,
+   "unit": "persons_thousands",
+   "source": "BEA NIPA (annual update of 24 Sep 2026), Table 6.4D (full-time and part-time employees) lines 62",
+   "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#T60400D",
+   "note": "Jobs held by employees, 2025 annual average; the self-employed are not included.",
+   "derived": false,
+   "tier": "official"
+  },
+  "fte_real_estate": {
+   "label": "Full-time equivalent employees: real estate, rental and leasing",
+   "value": 2343.0,
+   "unit": "persons_thousands",
+   "source": "BEA NIPA (annual update of 24 Sep 2026), Table 6.5D lines 62",
+   "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#T60500D",
+   "derived": false,
+   "tier": "official"
+  },
+  "wage_real_estate": {
+   "label": "Average pay per full-time job: real estate, rental and leasing",
+   "value": 7219.9104,
+   "unit": "LCU_per_month",
+   "source": "Derived: wagebill_real_estate / fte_real_estate / 12 (NIPA Tables 6.3D and 6.5D)",
+   "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#T60600D",
+   "note": "Wages and salaries per full-time-equivalent employee, per month, before tax.",
+   "derived": true,
+   "tier": "official"
+  },
+  "va_share_real_estate": {
+   "label": "Share of GDP: real estate, rental and leasing",
+   "value": 13.7199,
+   "unit": "percent",
+   "source": "Derived: value added / GDP",
+   "url": "https://apps.bea.gov/industry/Release/XLS/GDPxInd/ValueAdded.xlsx",
+   "derived": true,
+   "tier": "official"
+  },
+  "va_business_services": {
+   "label": "Professional and business services",
+   "value": 3943.653,
+   "unit": "LCU_bn",
+   "source": "BEA, GDP by Industry, Value Added by Industry (TVA105-A, data published 30 Sep 2026), line 65 Professional and business services",
+   "url": "https://apps.bea.gov/industry/Release/XLS/GDPxInd/ValueAdded.xlsx",
+   "note": "2025, current dollars: 3,943.7 bn.",
+   "derived": false,
+   "tier": "official"
+  },
+  "compensation_business_services": {
+   "label": "Compensation of employees: professional and business services",
+   "value": 2836.988,
+   "unit": "LCU_bn",
+   "source": "BEA NIPA (annual update of 24 Sep 2026), Table 6.2D lines 65, 69, 70",
+   "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#T60200D",
+   "derived": true,
+   "tier": "official"
+  },
+  "wagebill_business_services": {
+   "label": "Wages and salaries: professional and business services",
+   "value": 2457.388,
+   "unit": "LCU_bn",
+   "source": "BEA NIPA (annual update of 24 Sep 2026), Table 6.3D lines 65, 69, 70",
+   "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#T60300D",
+   "note": "Gross wages and salaries before tax, without employer contributions; the self-employed are not included.",
+   "derived": true,
+   "tier": "official"
+  },
+  "emp_business_services": {
+   "label": "Employees: professional and business services",
+   "value": 22447.0,
+   "unit": "persons_thousands",
+   "source": "BEA NIPA (annual update of 24 Sep 2026), Table 6.4D (full-time and part-time employees) lines 65, 69, 70",
+   "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#T60400D",
+   "note": "Jobs held by employees, 2025 annual average; the self-employed are not included.",
+   "derived": true,
+   "tier": "official"
+  },
+  "fte_business_services": {
+   "label": "Full-time equivalent employees: professional and business services",
+   "value": 21192.0,
+   "unit": "persons_thousands",
+   "source": "BEA NIPA (annual update of 24 Sep 2026), Table 6.5D lines 65, 69, 70",
+   "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#T60500D",
+   "derived": true,
+   "tier": "official"
+  },
+  "wage_business_services": {
+   "label": "Average pay per full-time job: professional and business services",
+   "value": 9663.1905,
+   "unit": "LCU_per_month",
+   "source": "Derived: wagebill_business_services / fte_business_services / 12 (NIPA Tables 6.3D and 6.5D)",
+   "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#T60600D",
+   "note": "Wages and salaries per full-time-equivalent employee, per month, before tax.",
+   "derived": true,
+   "tier": "official"
+  },
+  "va_share_business_services": {
+   "label": "Share of GDP: professional and business services",
+   "value": 12.7786,
+   "unit": "percent",
+   "source": "Derived: value added / GDP",
+   "url": "https://apps.bea.gov/industry/Release/XLS/GDPxInd/ValueAdded.xlsx",
+   "derived": true,
+   "tier": "official"
+  },
+  "va_health": {
+   "label": "Health care and social assistance",
+   "value": 2327.196,
+   "unit": "LCU_bn",
+   "source": "BEA, GDP by Industry, Value Added by Industry (TVA105-A, data published 30 Sep 2026), line 76 Health care and social assistance",
+   "url": "https://apps.bea.gov/industry/Release/XLS/GDPxInd/ValueAdded.xlsx",
+   "note": "2025, current dollars: 2,327.2 bn.",
+   "derived": false,
+   "tier": "official"
+  },
+  "compensation_health": {
+   "label": "Compensation of employees: health care and social assistance",
+   "value": 1882.675,
+   "unit": "LCU_bn",
+   "source": "BEA NIPA (annual update of 24 Sep 2026), Table 6.2D lines 74",
+   "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#T60200D",
+   "derived": false,
+   "tier": "official"
+  },
+  "wagebill_health": {
+   "label": "Wages and salaries: health care and social assistance",
+   "value": 1574.943,
+   "unit": "LCU_bn",
+   "source": "BEA NIPA (annual update of 24 Sep 2026), Table 6.3D lines 74",
+   "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#T60300D",
+   "note": "Gross wages and salaries before tax, without employer contributions; the self-employed are not included.",
+   "derived": false,
+   "tier": "official"
+  },
+  "emp_health": {
+   "label": "Employees: health care and social assistance",
+   "value": 23356.0,
+   "unit": "persons_thousands",
+   "source": "BEA NIPA (annual update of 24 Sep 2026), Table 6.4D (full-time and part-time employees) lines 74",
+   "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#T60400D",
+   "note": "Jobs held by employees, 2025 annual average; the self-employed are not included.",
+   "derived": false,
+   "tier": "official"
+  },
+  "fte_health": {
+   "label": "Full-time equivalent employees: health care and social assistance",
+   "value": 21214.0,
+   "unit": "persons_thousands",
+   "source": "BEA NIPA (annual update of 24 Sep 2026), Table 6.5D lines 74",
+   "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#T60500D",
+   "derived": false,
+   "tier": "official"
+  },
+  "wage_health": {
+   "label": "Average pay per full-time job: health care and social assistance",
+   "value": 6186.7281,
+   "unit": "LCU_per_month",
+   "source": "Derived: wagebill_health / fte_health / 12 (NIPA Tables 6.3D and 6.5D)",
+   "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#T60600D",
+   "note": "Wages and salaries per full-time-equivalent employee, per month, before tax.",
+   "derived": true,
+   "tier": "official"
+  },
+  "va_share_health": {
+   "label": "Share of GDP: health care and social assistance",
+   "value": 7.5408,
+   "unit": "percent",
+   "source": "Derived: value added / GDP",
+   "url": "https://apps.bea.gov/industry/Release/XLS/GDPxInd/ValueAdded.xlsx",
+   "derived": true,
+   "tier": "official"
+  },
+  "va_public_services": {
+   "label": "Government and private education",
+   "value": 3781.787,
+   "unit": "LCU_bn",
+   "source": "BEA, GDP by Industry, Value Added by Industry (TVA105-A, data published 30 Sep 2026), line 89 Government + line 75 Educational services",
+   "url": "https://apps.bea.gov/industry/Release/XLS/GDPxInd/ValueAdded.xlsx",
+   "note": "2025, current dollars: 3,781.8 bn.",
+   "derived": true,
+   "tier": "official"
+  },
+  "compensation_public_services": {
+   "label": "Compensation of employees: government and private education",
+   "value": 2966.784,
+   "unit": "LCU_bn",
+   "source": "BEA NIPA (annual update of 24 Sep 2026), Table 6.2D lines 86, 73",
+   "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#T60200D",
+   "derived": true,
+   "tier": "official"
+  },
+  "wagebill_public_services": {
+   "label": "Wages and salaries: government and private education",
+   "value": 2162.515,
+   "unit": "LCU_bn",
+   "source": "BEA NIPA (annual update of 24 Sep 2026), Table 6.3D lines 86, 73",
+   "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#T60300D",
+   "note": "Gross wages and salaries before tax, without employer contributions; the self-employed are not included.",
+   "derived": true,
+   "tier": "official"
+  },
+  "emp_public_services": {
+   "label": "Employees: government and private education",
+   "value": 29912.0,
+   "unit": "persons_thousands",
+   "source": "BEA NIPA (annual update of 24 Sep 2026), Table 6.4D (full-time and part-time employees) lines 86, 73",
+   "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#T60400D",
+   "note": "Jobs held by employees, 2025 annual average; the self-employed are not included.",
+   "derived": true,
+   "tier": "official"
+  },
+  "fte_public_services": {
+   "label": "Full-time equivalent employees: government and private education",
+   "value": 25252.0,
+   "unit": "persons_thousands",
+   "source": "BEA NIPA (annual update of 24 Sep 2026), Table 6.5D lines 86, 73",
+   "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#T60500D",
+   "derived": true,
+   "tier": "official"
+  },
+  "wage_public_services": {
+   "label": "Average pay per full-time job: government and private education",
+   "value": 7136.4479,
+   "unit": "LCU_per_month",
+   "source": "Derived: wagebill_public_services / fte_public_services / 12 (NIPA Tables 6.3D and 6.5D)",
+   "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#T60600D",
+   "note": "Wages and salaries per full-time-equivalent employee, per month, before tax.",
+   "derived": true,
+   "tier": "official"
+  },
+  "va_share_public_services": {
+   "label": "Share of GDP: government and private education",
+   "value": 12.2541,
+   "unit": "percent",
+   "source": "Derived: value added / GDP",
+   "url": "https://apps.bea.gov/industry/Release/XLS/GDPxInd/ValueAdded.xlsx",
+   "derived": true,
+   "tier": "official"
+  },
+  "va_accommodation_food": {
+   "label": "Accommodation and food services",
+   "value": 965.347,
+   "unit": "LCU_bn",
+   "source": "BEA, GDP by Industry, Value Added by Industry (TVA105-A, data published 30 Sep 2026), line 85 Accommodation and food services",
+   "url": "https://apps.bea.gov/industry/Release/XLS/GDPxInd/ValueAdded.xlsx",
+   "note": "2025, current dollars: 965.3 bn.",
+   "derived": false,
+   "tier": "official"
+  },
+  "compensation_accommodation_food": {
+   "label": "Compensation of employees: accommodation and food services",
+   "value": 584.259,
+   "unit": "LCU_bn",
+   "source": "BEA NIPA (annual update of 24 Sep 2026), Table 6.2D lines 82",
+   "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#T60200D",
+   "derived": false,
+   "tier": "official"
+  },
+  "wagebill_accommodation_food": {
+   "label": "Wages and salaries: accommodation and food services",
+   "value": 520.427,
+   "unit": "LCU_bn",
+   "source": "BEA NIPA (annual update of 24 Sep 2026), Table 6.3D lines 82",
+   "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#T60300D",
+   "note": "Gross wages and salaries before tax, without employer contributions; the self-employed are not included.",
+   "derived": false,
+   "tier": "official"
+  },
+  "emp_accommodation_food": {
+   "label": "Employees: accommodation and food services",
+   "value": 14192.0,
+   "unit": "persons_thousands",
+   "source": "BEA NIPA (annual update of 24 Sep 2026), Table 6.4D (full-time and part-time employees) lines 82",
+   "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#T60400D",
+   "note": "Jobs held by employees, 2025 annual average; the self-employed are not included.",
+   "derived": false,
+   "tier": "official"
+  },
+  "fte_accommodation_food": {
+   "label": "Full-time equivalent employees: accommodation and food services",
+   "value": 11349.0,
+   "unit": "persons_thousands",
+   "source": "BEA NIPA (annual update of 24 Sep 2026), Table 6.5D lines 82",
+   "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#T60500D",
+   "derived": false,
+   "tier": "official"
+  },
+  "wage_accommodation_food": {
+   "label": "Average pay per full-time job: accommodation and food services",
+   "value": 3821.3866,
+   "unit": "LCU_per_month",
+   "source": "Derived: wagebill_accommodation_food / fte_accommodation_food / 12 (NIPA Tables 6.3D and 6.5D)",
+   "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#T60600D",
+   "note": "Wages and salaries per full-time-equivalent employee, per month, before tax.",
+   "derived": true,
+   "tier": "official"
+  },
+  "va_share_accommodation_food": {
+   "label": "Share of GDP: accommodation and food services",
+   "value": 3.128,
+   "unit": "percent",
+   "source": "Derived: value added / GDP",
+   "url": "https://apps.bea.gov/industry/Release/XLS/GDPxInd/ValueAdded.xlsx",
+   "derived": true,
+   "tier": "official"
+  },
+  "va_other": {
+   "label": "Arts, recreation and other services",
+   "value": 950.97,
+   "unit": "LCU_bn",
+   "source": "BEA, GDP by Industry, Value Added by Industry (TVA105-A, data published 30 Sep 2026), line 82 Arts, entertainment, and recreation + line 88 Other services, except government",
+   "url": "https://apps.bea.gov/industry/Release/XLS/GDPxInd/ValueAdded.xlsx",
+   "note": "2025, current dollars: 951.0 bn.",
+   "derived": true,
+   "tier": "official"
+  },
+  "compensation_other": {
+   "label": "Compensation of employees: arts, recreation and other services",
+   "value": 629.374,
+   "unit": "LCU_bn",
+   "source": "BEA NIPA (annual update of 24 Sep 2026), Table 6.2D lines 79, 85",
+   "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#T60200D",
+   "derived": true,
+   "tier": "official"
+  },
+  "wagebill_other": {
+   "label": "Wages and salaries: arts, recreation and other services",
+   "value": 547.596,
+   "unit": "LCU_bn",
+   "source": "BEA NIPA (annual update of 24 Sep 2026), Table 6.3D lines 79, 85",
+   "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#T60300D",
+   "note": "Gross wages and salaries before tax, without employer contributions; the self-employed are not included.",
+   "derived": true,
+   "tier": "official"
+  },
+  "emp_other": {
+   "label": "Employees: arts, recreation and other services",
+   "value": 9874.0,
+   "unit": "persons_thousands",
+   "source": "BEA NIPA (annual update of 24 Sep 2026), Table 6.4D (full-time and part-time employees) lines 79, 85",
+   "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#T60400D",
+   "note": "Jobs held by employees, 2025 annual average; the self-employed are not included.",
+   "derived": true,
+   "tier": "official"
+  },
+  "fte_other": {
+   "label": "Full-time equivalent employees: arts, recreation and other services",
+   "value": 8317.0,
+   "unit": "persons_thousands",
+   "source": "BEA NIPA (annual update of 24 Sep 2026), Table 6.5D lines 79, 85",
+   "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#T60500D",
+   "derived": true,
+   "tier": "official"
+  },
+  "wage_other": {
+   "label": "Average pay per full-time job: arts, recreation and other services",
+   "value": 5486.714,
+   "unit": "LCU_per_month",
+   "source": "Derived: wagebill_other / fte_other / 12 (NIPA Tables 6.3D and 6.5D)",
+   "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#T60600D",
+   "note": "Wages and salaries per full-time-equivalent employee, per month, before tax.",
+   "derived": true,
+   "tier": "official"
+  },
+  "va_share_other": {
+   "label": "Share of GDP: arts, recreation and other services",
+   "value": 3.0814,
+   "unit": "percent",
+   "source": "Derived: value added / GDP",
+   "url": "https://apps.bea.gov/industry/Release/XLS/GDPxInd/ValueAdded.xlsx",
+   "derived": true,
+   "tier": "official"
+  },
+  "wage_total": {
+   "label": "Average pay per full-time job, all industries",
+   "value": 7332.8888,
+   "unit": "LCU_per_month",
+   "source": "Derived: NIPA Table 6.3D line 2 / Table 6.5D line 2 / 12",
+   "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#T60600D",
+   "derived": true,
+   "tier": "official"
+  },
+  "employees_total_nipa": {
+   "label": "Employees, all domestic industries",
+   "value": 164071.0,
+   "unit": "persons_thousands",
+   "source": "BEA NIPA (annual update of 24 Sep 2026), Table 6.4D line 2",
+   "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#T60400D",
+   "derived": false,
+   "tier": "official"
+  },
+  "fte_total": {
+   "label": "Full-time equivalent employees, all industries",
+   "value": 147725.0,
+   "unit": "persons_thousands",
+   "source": "BEA NIPA (annual update of 24 Sep 2026), Table 6.5D line 2",
+   "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#T60500D",
+   "derived": false,
+   "tier": "official"
+  },
+  "compensation_of_employees_business_sector": {
+   "label": "Pay to employees by private businesses",
+   "value": 13039.548,
+   "unit": "LCU_bn",
+   "basis": "Private industries, 2025",
+   "source": "BEA NIPA (annual update of 24 Sep 2026), Table 6.2D (Compensation of Employees by Industry), line 3 'Private industries', series A4003C",
+   "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#A4003C",
+   "note": "Compensation of employees in private industries (wages, salaries, employer contributions for health insurance, pensions and payroll taxes), 2025.",
+   "derived": false,
+   "tier": "official"
+  },
+  "general_government_employees": {
+   "label": "General government employees",
+   "value": 23940.0,
+   "unit": "persons_thousands",
+   "source": "BEA NIPA (annual update of 24 Sep 2026), Table 6.4D lines 88 (federal general government incl. military) and 93 (state and local general government)",
+   "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#T60400D",
+   "derived": true,
+   "tier": "official"
+  },
+  "military_personnel": {
+   "label": "Military personnel",
+   "value": 2100.0,
+   "unit": "persons_thousands",
+   "source": "BEA NIPA (annual update of 24 Sep 2026), Table 6.4D line 90 (federal military)",
+   "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#T60400D",
+   "derived": false,
+   "tier": "official"
+  },
+  "emp_state_local_education": {
+   "label": "State and local education employees",
+   "value": 10947.0,
+   "unit": "persons_thousands",
+   "source": "BEA NIPA (annual update of 24 Sep 2026), Table 6.4D line 94",
+   "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#T60400D",
+   "derived": false,
+   "tier": "official"
+  },
+  "va_mfg_computers_electronics": {
+   "label": "Computer and electronic products",
+   "value": 315.443,
+   "unit": "LCU_bn",
+   "source": "BEA, GDP by Industry, Value Added by Industry (TVA105-A, data published 30 Sep 2026), line 19 Computer and electronic products",
+   "url": "https://apps.bea.gov/industry/Release/XLS/GDPxInd/ValueAdded.xlsx",
+   "note": "2025, current dollars: 315.4 bn.",
+   "derived": false,
+   "tier": "official"
+  },
+  "va_mfg_chemicals": {
+   "label": "Chemicals (incl. pharmaceuticals)",
+   "value": 579.356,
+   "unit": "LCU_bn",
+   "source": "BEA, GDP by Industry, Value Added by Industry (TVA105-A, data published 30 Sep 2026), line 32 Chemical products",
+   "url": "https://apps.bea.gov/industry/Release/XLS/GDPxInd/ValueAdded.xlsx",
+   "note": "2025, current dollars: 579.4 bn.",
+   "derived": false,
+   "tier": "official"
+  },
+  "va_mfg_food": {
+   "label": "Food, beverages and tobacco",
+   "value": 384.011,
+   "unit": "LCU_bn",
+   "source": "BEA, GDP by Industry, Value Added by Industry (TVA105-A, data published 30 Sep 2026), line 26 Food and beverage and tobacco products",
+   "url": "https://apps.bea.gov/industry/Release/XLS/GDPxInd/ValueAdded.xlsx",
+   "note": "2025, current dollars: 384.0 bn.",
+   "derived": false,
+   "tier": "official"
+  },
+  "va_mfg_vehicles": {
+   "label": "Motor vehicles and parts",
+   "value": 185.076,
+   "unit": "LCU_bn",
+   "source": "BEA, GDP by Industry, Value Added by Industry (TVA105-A, data published 30 Sep 2026), line 21 Motor vehicles, bodies and trailers, and parts",
+   "url": "https://apps.bea.gov/industry/Release/XLS/GDPxInd/ValueAdded.xlsx",
+   "note": "2025, current dollars: 185.1 bn.",
+   "derived": false,
+   "tier": "official"
+  },
+  "va_mfg_aerospace_other_transport": {
+   "label": "Aerospace and other transport equipment",
+   "value": 201.534,
+   "unit": "LCU_bn",
+   "source": "BEA, GDP by Industry, Value Added by Industry (TVA105-A, data published 30 Sep 2026), line 22 Other transportation equipment",
+   "url": "https://apps.bea.gov/industry/Release/XLS/GDPxInd/ValueAdded.xlsx",
+   "note": "2025, current dollars: 201.5 bn.",
+   "derived": false,
+   "tier": "official"
+  },
+  "va_mfg_machinery": {
+   "label": "Machinery",
+   "value": 220.204,
+   "unit": "LCU_bn",
+   "source": "BEA, GDP by Industry, Value Added by Industry (TVA105-A, data published 30 Sep 2026), line 18 Machinery",
+   "url": "https://apps.bea.gov/industry/Release/XLS/GDPxInd/ValueAdded.xlsx",
+   "note": "2025, current dollars: 220.2 bn.",
+   "derived": false,
+   "tier": "official"
+  },
+  "va_mfg_petroleum": {
+   "label": "Petroleum and coal products",
+   "value": 147.973,
+   "unit": "LCU_bn",
+   "source": "BEA, GDP by Industry, Value Added by Industry (TVA105-A, data published 30 Sep 2026), line 31 Petroleum and coal products",
+   "url": "https://apps.bea.gov/industry/Release/XLS/GDPxInd/ValueAdded.xlsx",
+   "note": "2025, current dollars: 148.0 bn.",
+   "derived": false,
+   "tier": "official"
+  },
+  "va_oil_gas": {
+   "label": "Oil and gas extraction",
+   "value": 251.712,
+   "unit": "LCU_bn",
+   "source": "BEA, GDP by Industry, Value Added by Industry (TVA105-A, data published 30 Sep 2026), line 7 Oil and gas extraction",
+   "url": "https://apps.bea.gov/industry/Release/XLS/GDPxInd/ValueAdded.xlsx",
+   "note": "2025, current dollars: 251.7 bn.",
+   "derived": false,
+   "tier": "official"
+  },
+  "va_utilities": {
+   "label": "Utilities",
+   "value": 507.741,
+   "unit": "LCU_bn",
+   "source": "BEA, GDP by Industry, Value Added by Industry (TVA105-A, data published 30 Sep 2026), line 10 Utilities",
+   "url": "https://apps.bea.gov/industry/Release/XLS/GDPxInd/ValueAdded.xlsx",
+   "note": "2025, current dollars: 507.7 bn.",
+   "derived": false,
+   "tier": "official"
+  },
+  "va_wholesale": {
+   "label": "Wholesale trade",
+   "value": 1952.42,
+   "unit": "LCU_bn",
+   "source": "BEA, GDP by Industry, Value Added by Industry (TVA105-A, data published 30 Sep 2026), line 34 Wholesale trade",
+   "url": "https://apps.bea.gov/industry/Release/XLS/GDPxInd/ValueAdded.xlsx",
+   "note": "2025, current dollars: 1,952.4 bn.",
+   "derived": false,
+   "tier": "official"
+  },
+  "va_retail": {
+   "label": "Retail trade",
+   "value": 1810.361,
+   "unit": "LCU_bn",
+   "source": "BEA, GDP by Industry, Value Added by Industry (TVA105-A, data published 30 Sep 2026), line 35 Retail trade",
+   "url": "https://apps.bea.gov/industry/Release/XLS/GDPxInd/ValueAdded.xlsx",
+   "note": "2025, current dollars: 1,810.4 bn.",
+   "derived": false,
+   "tier": "official"
+  },
+  "va_air_transport": {
+   "label": "Air transportation",
+   "value": 182.604,
+   "unit": "LCU_bn",
+   "source": "BEA, GDP by Industry, Value Added by Industry (TVA105-A, data published 30 Sep 2026), line 41 Air transportation",
+   "url": "https://apps.bea.gov/industry/Release/XLS/GDPxInd/ValueAdded.xlsx",
+   "note": "2025, current dollars: 182.6 bn.",
+   "derived": false,
+   "tier": "official"
+  },
+  "va_truck_transport": {
+   "label": "Truck transportation",
+   "value": 248.757,
+   "unit": "LCU_bn",
+   "source": "BEA, GDP by Industry, Value Added by Industry (TVA105-A, data published 30 Sep 2026), line 44 Truck transportation",
+   "url": "https://apps.bea.gov/industry/Release/XLS/GDPxInd/ValueAdded.xlsx",
+   "note": "2025, current dollars: 248.8 bn.",
+   "derived": false,
+   "tier": "official"
+  },
+  "va_warehousing": {
+   "label": "Warehousing and storage",
+   "value": 132.159,
+   "unit": "LCU_bn",
+   "source": "BEA, GDP by Industry, Value Added by Industry (TVA105-A, data published 30 Sep 2026), line 48 Warehousing and storage",
+   "url": "https://apps.bea.gov/industry/Release/XLS/GDPxInd/ValueAdded.xlsx",
+   "note": "2025, current dollars: 132.2 bn.",
+   "derived": false,
+   "tier": "official"
+  },
+  "va_software_publishing": {
+   "label": "Publishing incl. software",
+   "value": 507.546,
+   "unit": "LCU_bn",
+   "source": "BEA, GDP by Industry, Value Added by Industry (TVA105-A, data published 30 Sep 2026), line 50 Publishing industries, except internet (includes software)",
+   "url": "https://apps.bea.gov/industry/Release/XLS/GDPxInd/ValueAdded.xlsx",
+   "note": "2025, current dollars: 507.5 bn.",
+   "derived": false,
+   "tier": "official"
+  },
+  "va_telecom": {
+   "label": "Broadcasting and telecommunications",
+   "value": 548.612,
+   "unit": "LCU_bn",
+   "source": "BEA, GDP by Industry, Value Added by Industry (TVA105-A, data published 30 Sep 2026), line 52 Broadcasting and telecommunications",
+   "url": "https://apps.bea.gov/industry/Release/XLS/GDPxInd/ValueAdded.xlsx",
+   "note": "2025, current dollars: 548.6 bn.",
+   "derived": false,
+   "tier": "official"
+  },
+  "va_data_processing_internet": {
+   "label": "Data processing, internet publishing and search",
+   "value": 595.997,
+   "unit": "LCU_bn",
+   "source": "BEA, GDP by Industry, Value Added by Industry (TVA105-A, data published 30 Sep 2026), line 53 Data processing, internet publishing, and other information services",
+   "url": "https://apps.bea.gov/industry/Release/XLS/GDPxInd/ValueAdded.xlsx",
+   "note": "2025, current dollars: 596.0 bn.",
+   "derived": false,
+   "tier": "official"
+  },
+  "va_banking": {
+   "label": "Banking and credit (incl. Federal Reserve)",
+   "value": 1237.877,
+   "unit": "LCU_bn",
+   "source": "BEA, GDP by Industry, Value Added by Industry (TVA105-A, data published 30 Sep 2026), line 56 Federal Reserve banks, credit intermediation, and related activities",
+   "url": "https://apps.bea.gov/industry/Release/XLS/GDPxInd/ValueAdded.xlsx",
+   "note": "2025, current dollars: 1,237.9 bn.",
+   "derived": false,
+   "tier": "official"
+  },
+  "va_securities": {
+   "label": "Securities and investments",
+   "value": 491.872,
+   "unit": "LCU_bn",
+   "source": "BEA, GDP by Industry, Value Added by Industry (TVA105-A, data published 30 Sep 2026), line 57 Securities, commodity contracts, and investments",
+   "url": "https://apps.bea.gov/industry/Release/XLS/GDPxInd/ValueAdded.xlsx",
+   "note": "2025, current dollars: 491.9 bn.",
+   "derived": false,
+   "tier": "official"
+  },
+  "va_insurance": {
+   "label": "Insurance carriers",
+   "value": 942.955,
+   "unit": "LCU_bn",
+   "source": "BEA, GDP by Industry, Value Added by Industry (TVA105-A, data published 30 Sep 2026), line 58 Insurance carriers and related activities",
+   "url": "https://apps.bea.gov/industry/Release/XLS/GDPxInd/ValueAdded.xlsx",
+   "note": "2025, current dollars: 943.0 bn.",
+   "derived": false,
+   "tier": "official"
+  },
+  "va_ownership_dwellings": {
+   "label": "Housing (incl. imputed rent of owners)",
+   "value": 3028.02,
+   "unit": "LCU_bn",
+   "source": "BEA, GDP by Industry, Value Added by Industry (TVA105-A, data published 30 Sep 2026), line 62 Housing",
+   "url": "https://apps.bea.gov/industry/Release/XLS/GDPxInd/ValueAdded.xlsx",
+   "note": "2025, current dollars: 3,028.0 bn.",
+   "derived": false,
+   "tier": "official"
+  },
+  "va_legal": {
+   "label": "Legal services",
+   "value": 423.9,
+   "unit": "LCU_bn",
+   "source": "BEA, GDP by Industry, Value Added by Industry (TVA105-A, data published 30 Sep 2026), line 67 Legal services",
+   "url": "https://apps.bea.gov/industry/Release/XLS/GDPxInd/ValueAdded.xlsx",
+   "note": "2025, current dollars: 423.9 bn.",
+   "derived": false,
+   "tier": "official"
+  },
+  "va_computer_systems_design": {
+   "label": "Computer systems design",
+   "value": 569.158,
+   "unit": "LCU_bn",
+   "source": "BEA, GDP by Industry, Value Added by Industry (TVA105-A, data published 30 Sep 2026), line 68 Computer systems design and related services",
+   "url": "https://apps.bea.gov/industry/Release/XLS/GDPxInd/ValueAdded.xlsx",
+   "note": "2025, current dollars: 569.2 bn.",
+   "derived": false,
+   "tier": "official"
+  },
+  "va_management_companies": {
+   "label": "Management of companies (head offices)",
+   "value": 558.559,
+   "unit": "LCU_bn",
+   "source": "BEA, GDP by Industry, Value Added by Industry (TVA105-A, data published 30 Sep 2026), line 70 Management of companies and enterprises",
+   "url": "https://apps.bea.gov/industry/Release/XLS/GDPxInd/ValueAdded.xlsx",
+   "note": "2025, current dollars: 558.6 bn.",
+   "derived": false,
+   "tier": "official"
+  },
+  "va_admin_support": {
+   "label": "Administrative and support services",
+   "value": 823.566,
+   "unit": "LCU_bn",
+   "source": "BEA, GDP by Industry, Value Added by Industry (TVA105-A, data published 30 Sep 2026), line 72 Administrative and support services",
+   "url": "https://apps.bea.gov/industry/Release/XLS/GDPxInd/ValueAdded.xlsx",
+   "note": "2025, current dollars: 823.6 bn.",
+   "derived": false,
+   "tier": "official"
+  },
+  "va_education": {
+   "label": "Private educational services",
+   "value": 353.221,
+   "unit": "LCU_bn",
+   "source": "BEA, GDP by Industry, Value Added by Industry (TVA105-A, data published 30 Sep 2026), line 75 Educational services",
+   "url": "https://apps.bea.gov/industry/Release/XLS/GDPxInd/ValueAdded.xlsx",
+   "note": "2025, current dollars: 353.2 bn.",
+   "derived": false,
+   "tier": "official"
+  },
+  "va_ambulatory_care": {
+   "label": "Doctors and outpatient care",
+   "value": 1127.368,
+   "unit": "LCU_bn",
+   "source": "BEA, GDP by Industry, Value Added by Industry (TVA105-A, data published 30 Sep 2026), line 77 Ambulatory health care services",
+   "url": "https://apps.bea.gov/industry/Release/XLS/GDPxInd/ValueAdded.xlsx",
+   "note": "2025, current dollars: 1,127.4 bn.",
+   "derived": false,
+   "tier": "official"
+  },
+  "va_hospitals": {
+   "label": "Hospitals",
+   "value": 728.277,
+   "unit": "LCU_bn",
+   "source": "BEA, GDP by Industry, Value Added by Industry (TVA105-A, data published 30 Sep 2026), line 78 Hospitals",
+   "url": "https://apps.bea.gov/industry/Release/XLS/GDPxInd/ValueAdded.xlsx",
+   "note": "2025, current dollars: 728.3 bn.",
+   "derived": false,
+   "tier": "official"
+  },
+  "va_government": {
+   "label": "Government (federal, state and local)",
+   "value": 3428.566,
+   "unit": "LCU_bn",
+   "source": "BEA, GDP by Industry, Value Added by Industry (TVA105-A, data published 30 Sep 2026), line 89 Government",
+   "url": "https://apps.bea.gov/industry/Release/XLS/GDPxInd/ValueAdded.xlsx",
+   "note": "2025, current dollars: 3,428.6 bn.",
+   "derived": false,
+   "tier": "official"
+  },
+  "va_federal_government": {
+   "label": "Federal government",
+   "value": 1097.458,
+   "unit": "LCU_bn",
+   "source": "BEA, GDP by Industry, Value Added by Industry (TVA105-A, data published 30 Sep 2026), line 90 Federal",
+   "url": "https://apps.bea.gov/industry/Release/XLS/GDPxInd/ValueAdded.xlsx",
+   "note": "2025, current dollars: 1,097.5 bn.",
+   "derived": false,
+   "tier": "official"
+  },
+  "va_state_local_government": {
+   "label": "State and local government",
+   "value": 2331.108,
+   "unit": "LCU_bn",
+   "source": "BEA, GDP by Industry, Value Added by Industry (TVA105-A, data published 30 Sep 2026), line 95 State and local",
+   "url": "https://apps.bea.gov/industry/Release/XLS/GDPxInd/ValueAdded.xlsx",
+   "note": "2025, current dollars: 2,331.1 bn.",
+   "derived": false,
+   "tier": "official"
+  },
+  "va_food_services": {
+   "label": "Restaurants and bars",
+   "value": 708.914,
+   "unit": "LCU_bn",
+   "source": "BEA, GDP by Industry, Value Added by Industry (TVA105-A, data published 30 Sep 2026), line 87 Food services and drinking places",
+   "url": "https://apps.bea.gov/industry/Release/XLS/GDPxInd/ValueAdded.xlsx",
+   "note": "2025, current dollars: 708.9 bn.",
+   "derived": false,
+   "tier": "official"
+  },
+  "va_hightech": {
+   "label": "ICT-producing industries (BEA definition)",
+   "value": 2313.131,
+   "unit": "LCU_bn",
+   "source": "BEA, GDP by Industry, Value Added by Industry (TVA105-A, data published 30 Sep 2026), line 100 Information-communications-technology-producing industries\\3\\",
+   "url": "https://apps.bea.gov/industry/Release/XLS/GDPxInd/ValueAdded.xlsx",
+   "note": "BEA addendum line 100: computer and electronic products (excl. instruments), software publishers, telecoms, data processing and hosting, internet publishing and search, computer systems design.",
+   "derived": false,
+   "tier": "official"
+  },
+  "va_hightech_share_pct": {
+   "label": "ICT-producing industries, % of GDP",
+   "value": 7.4953,
+   "unit": "percent",
+   "source": "Derived: va_hightech / va_total",
+   "url": "https://apps.bea.gov/industry/Release/XLS/GDPxInd/ValueAdded.xlsx",
+   "derived": true,
+   "tier": "official"
+  },
+  "wagebill_hightech": {
+   "label": "Wages and salaries: tech industries",
+   "value": 1108.694,
+   "unit": "LCU_bn",
+   "source": "Derived: BEA NIPA (annual update of 24 Sep 2026), Table 6.3D lines 20 (computer and electronic products), 53 (publishing incl. software), 55 (broadcasting and telecoms), 56 (information and data processing), 67 (computer systems design)",
+   "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#T60300D",
+   "note": "Approximates the BEA ICT-producing group with the closest NIPA industries (instruments makers included, web search within information services).",
+   "derived": true,
+   "tier": "estimate"
+  },
+  "employees_hightech": {
+   "label": "Employees: tech industries",
+   "value": 5884.0,
+   "unit": "persons_thousands",
+   "source": "Derived: NIPA Table 6.4D lines 20, 53, 55, 56, 67",
+   "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#T60400D",
+   "derived": true,
+   "tier": "estimate"
+  },
+  "wage_hightech": {
+   "label": "Average pay per full-time job: tech industries",
+   "value": 16355.3136,
+   "unit": "LCU_per_month",
+   "source": "Derived: tech wages / tech FTE (NIPA 6.3D, 6.5D) / 12",
+   "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#T60600D",
+   "derived": true,
+   "tier": "estimate"
+  },
+  "emp_computer_systems_design": {
+   "label": "Employees: computer systems design",
+   "value": 2393.0,
+   "unit": "persons_thousands",
+   "source": "BEA NIPA (annual update of 24 Sep 2026), Table 6.4D line 67",
+   "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#T60400D",
+   "derived": false,
+   "tier": "official"
+  },
+  "emp_hospitals": {
+   "label": "Employees: hospitals",
+   "value": 5633.0,
+   "unit": "persons_thousands",
+   "source": "BEA NIPA (annual update of 24 Sep 2026), Table 6.4D line 76",
+   "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#T60400D",
+   "derived": false,
+   "tier": "official"
+  },
+  "emp_restaurants": {
+   "label": "Employees: restaurants and bars",
+   "value": 12267.0,
+   "unit": "persons_thousands",
+   "source": "BEA NIPA (annual update of 24 Sep 2026), Table 6.4D line 84",
+   "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#T60400D",
+   "derived": false,
+   "tier": "official"
+  },
+  "emp_retail": {
+   "label": "Employees: retail trade",
+   "value": 15677.0,
+   "unit": "persons_thousands",
+   "source": "BEA NIPA (annual update of 24 Sep 2026), Table 6.4D line 38",
+   "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#T60400D",
+   "derived": false,
+   "tier": "official"
+  },
+  "emp_motor_vehicles_mfg": {
+   "label": "Employees: motor vehicles and parts",
+   "value": 956.0,
+   "unit": "persons_thousands",
+   "source": "BEA NIPA (annual update of 24 Sep 2026), Table 6.4D line 22",
+   "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#T60400D",
+   "derived": false,
+   "tier": "official"
+  },
+  "emp_computer_electronics_mfg": {
+   "label": "Employees: computer and electronics manufacturing",
+   "value": 999.0,
+   "unit": "persons_thousands",
+   "source": "BEA NIPA (annual update of 24 Sep 2026), Table 6.4D line 20",
+   "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#T60400D",
+   "derived": false,
+   "tier": "official"
+  },
+  "emp_admin_support": {
+   "label": "Employees: administrative and support (incl. temp agencies)",
+   "value": 8590.0,
+   "unit": "persons_thousands",
+   "source": "BEA NIPA (annual update of 24 Sep 2026), Table 6.4D line 71",
+   "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#T60400D",
+   "derived": false,
+   "tier": "official"
+  },
+  "emp_trucking": {
+   "label": "Employees: truck transportation",
+   "value": 1512.0,
+   "unit": "persons_thousands",
+   "source": "BEA NIPA (annual update of 24 Sep 2026), Table 6.4D line 47",
+   "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#T60400D",
+   "derived": false,
+   "tier": "official"
+  },
+  "emp_warehousing": {
+   "label": "Employees: warehousing",
+   "value": 1901.0,
+   "unit": "persons_thousands",
+   "source": "BEA NIPA (annual update of 24 Sep 2026), Table 6.4D line 51",
+   "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#T60400D",
+   "derived": false,
+   "tier": "official"
+  },
+  "emp_banking": {
+   "label": "Employees: banking and credit",
+   "value": 2586.0,
+   "unit": "persons_thousands",
+   "source": "BEA NIPA (annual update of 24 Sep 2026), Table 6.4D line 58",
+   "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#T60400D",
+   "derived": false,
+   "tier": "official"
+  },
+  "corporate_profits": {
+   "label": "Corporate profits (with IVA and CCAdj)",
+   "value": 3512.629,
+   "unit": "LCU_bn",
+   "basis": "Corporate profits with inventory valuation and capital consumption adjustments, domestic industries, 2025",
+   "source": "BEA NIPA (annual update of 24 Sep 2026), Table 1.10 (Gross Domestic Income by Type of Income), line 15 'Corporate profits with inventory valuation and capital consumption adjustments, domestic industries', series A445RC",
+   "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#A445RC",
+   "note": "2025: 3,512.6 bn dollars, current prices.",
+   "derived": false,
+   "tier": "official"
+  },
+  "corporate_profits_after_tax": {
+   "label": "Corporate profits after tax",
+   "value": 2873.816,
+   "unit": "LCU_bn",
+   "basis": "Profits after tax with inventory valuation and capital consumption adjustments, 2025",
+   "source": "BEA NIPA (annual update of 24 Sep 2026), Table 1.10 (Gross Domestic Income by Type of Income), line 17 'Profits after tax with inventory valuation and capital consumption adjustments', series W273RC",
+   "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#W273RC",
+   "note": "2025: 2,873.8 bn dollars, current prices.",
+   "derived": false,
+   "tier": "official"
+  },
+  "net_dividends": {
+   "label": "Net dividends paid by corporations",
+   "value": 1768.613,
+   "unit": "LCU_bn",
+   "basis": "Net dividends, 2025",
+   "source": "BEA NIPA (annual update of 24 Sep 2026), Table 1.10 (Gross Domestic Income by Type of Income), line 18 'Net dividends', series A449RC",
+   "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#A449RC",
+   "note": "2025: 1,768.6 bn dollars, current prices.",
+   "derived": false,
+   "tier": "official"
+  },
+  "gross_operating_surplus_and_mixed_income": {
+   "label": "Gross operating surplus of private businesses",
+   "value": 12278.714,
+   "unit": "LCU_bn",
+   "source": "Derived: NIPA Table 1.10 line 10 (net operating surplus, private enterprises) + Table 1.7.5 line 6 (private consumption of fixed capital)",
+   "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#W260RC",
+   "note": "Profits, proprietors' and rental income, net interest and depreciation of private businesses, including the imputed rent of homeowners.",
+   "derived": true,
+   "tier": "official"
+  },
+  "private_fixed_investment": {
+   "label": "Private fixed investment",
+   "value": 5550.692,
+   "unit": "LCU_bn",
+   "basis": "Private fixed investment, 2025",
+   "source": "BEA NIPA (annual update of 24 Sep 2026), Table 1.1.5 (Gross Domestic Product), line 8 'Private fixed investment', series A007RC",
+   "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#A007RC",
+   "note": "2025: 5,550.7 bn dollars, current prices.",
+   "derived": false,
+   "tier": "official"
+  },
+  "private_nonresidential_investment": {
+   "label": "Business investment (nonresidential)",
+   "value": 4365.92,
+   "unit": "LCU_bn",
+   "basis": "Nonresidential, 2025",
+   "source": "BEA NIPA (annual update of 24 Sep 2026), Table 1.1.5 (Gross Domestic Product), line 9 'Nonresidential', series A008RC",
+   "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#A008RC",
+   "note": "2025: 4,365.9 bn dollars, current prices.",
+   "derived": false,
+   "tier": "official"
+  },
+  "residential_investment": {
+   "label": "Residential investment",
+   "value": 1184.772,
+   "unit": "LCU_bn",
+   "basis": "Residential, 2025",
+   "source": "BEA NIPA (annual update of 24 Sep 2026), Table 1.1.5 (Gross Domestic Product), line 13 'Residential', series A011RC",
+   "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#A011RC",
+   "note": "2025: 1,184.8 bn dollars, current prices.",
+   "derived": false,
+   "tier": "official"
+  },
+  "ipp_investment": {
+   "label": "Intellectual property investment (software, R&D)",
+   "value": 1727.095,
+   "unit": "LCU_bn",
+   "basis": "Intellectual property products, 2025",
+   "source": "BEA NIPA (annual update of 24 Sep 2026), Table 1.1.5 (Gross Domestic Product), line 12 'Intellectual property products', series Y001RC",
+   "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#Y001RC",
+   "note": "2025: 1,727.1 bn dollars, current prices.",
+   "derived": false,
+   "tier": "official"
+  },
+  "equipment_investment": {
+   "label": "Equipment investment",
+   "value": 1681.44,
+   "unit": "LCU_bn",
+   "basis": "Equipment, 2025",
+   "source": "BEA NIPA (annual update of 24 Sep 2026), Table 1.1.5 (Gross Domestic Product), line 11 'Equipment', series Y033RC",
+   "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#Y033RC",
+   "note": "2025: 1,681.4 bn dollars, current prices.",
+   "derived": false,
+   "tier": "official"
+  },
+  "structures_investment": {
+   "label": "Business structures investment",
+   "value": 957.385,
+   "unit": "LCU_bn",
+   "basis": "Structures, 2025",
+   "source": "BEA NIPA (annual update of 24 Sep 2026), Table 1.1.5 (Gross Domestic Product), line 10 'Structures', series B009RC",
+   "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#B009RC",
+   "note": "2025: 957.4 bn dollars, current prices.",
+   "derived": false,
+   "tier": "official"
+  },
+  "gross_private_domestic_investment": {
+   "label": "Gross private domestic investment",
+   "value": 5557.215,
+   "unit": "LCU_bn",
+   "basis": "Gross private domestic investment, 2025",
+   "source": "BEA NIPA (annual update of 24 Sep 2026), Table 1.1.5 (Gross Domestic Product), line 7 'Gross private domestic investment', series A006RC",
+   "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt#A006RC",
+   "note": "2025: 5,557.2 bn dollars, current prices.",
+   "derived": false,
+   "tier": "official"
+  },
+  "business_debt": {
+   "label": "Debt of nonfinancial businesses (loans and bonds)",
+   "value": 22797.886,
+   "unit": "LCU_bn",
+   "source": "Federal Reserve, Financial Accounts of the United States (Z.1, release of 11 Dec 2026), Table L.102, series FL144104005 'Nonfinancial business; debt securities and loans; liability', end-2025",
+   "url": "https://www.federalreserve.gov/releases/z1/current/z1.pdf",
+   "note": "Level at 31 Dec 2025: 22,797.9 bn dollars. Series FL144104005 in https://www.federalreserve.gov/releases/z1/data/FRB_Z1_csv.zip.",
+   "derived": false,
+   "tier": "official"
+  },
+  "corporate_debt": {
+   "label": "Debt of nonfinancial corporations",
+   "value": 14671.268,
+   "unit": "LCU_bn",
+   "source": "Federal Reserve, Financial Accounts of the United States (Z.1, release of 11 Dec 2026), Table L.103, series FL104104005 'Nonfinancial corporate business; debt securities and loans; liability', end-2025",
+   "url": "https://www.federalreserve.gov/releases/z1/current/z1.pdf",
+   "note": "Level at 31 Dec 2025: 14,671.3 bn dollars. Series FL104104005 in https://www.federalreserve.gov/releases/z1/data/FRB_Z1_csv.zip.",
+   "derived": false,
+   "tier": "official"
+  },
+  "corporate_bonds": {
+   "label": "Bonds issued by nonfinancial corporations",
+   "value": 8431.606,
+   "unit": "LCU_bn",
+   "source": "Federal Reserve, Financial Accounts of the United States (Z.1, release of 11 Dec 2026), Table L.103, series FL104122005 'Nonfinancial corporate business; debt securities; liability', end-2025",
+   "url": "https://www.federalreserve.gov/releases/z1/current/z1.pdf",
+   "note": "Level at 31 Dec 2025: 8,431.6 bn dollars. Series FL104122005 in https://www.federalreserve.gov/releases/z1/data/FRB_Z1_csv.zip.",
+   "derived": false,
+   "tier": "official"
+  },
+  "business_bank_credit": {
+   "label": "Bank loans to nonfinancial businesses",
+   "value": 2868.23,
+   "unit": "LCU_bn",
+   "source": "Federal Reserve, Financial Accounts of the United States (Z.1, release of 11 Dec 2026), Table L.102, series FL143168005 'Nonfinancial business; depository institution loans n.e.c.; liability', end-2025",
+   "url": "https://www.federalreserve.gov/releases/z1/current/z1.pdf",
+   "note": "Depository institution loans n.e.c. to nonfinancial corporate and noncorporate business, end-2025 (excludes commercial mortgages).",
+   "derived": false,
+   "tier": "official"
+  }
+ },
+ "raw": {
+  "bea_value_added_2025_lines": {
+   "1": [
+    "Gross domestic product",
+    30861.292
+   ],
+   "2": [
+    "Private industries",
+    27432.73
+   ],
+   "3": [
+    "Agriculture, forestry, fishing, and hunting",
+    255.925
+   ],
+   "4": [
+    "Farms",
+    203.549
+   ],
+   "5": [
+    "Forestry, fishing, and related activities",
+    52.377
+   ],
+   "6": [
+    "Mining",
+    398.662
+   ],
+   "7": [
+    "Oil and gas extraction",
+    251.712
+   ],
+   "8": [
+    "Mining, except oil and gas",
+    81.207
+   ],
+   "9": [
+    "Support activities for mining",
+    65.744
+   ],
+   "10": [
+    "Utilities",
+    507.741
+   ],
+   "11": [
+    "Construction",
+    1340.017
+   ],
+   "12": [
+    "Manufacturing",
+    2930.097
+   ],
+   "13": [
+    "Durable goods",
+    1581.288
+   ],
+   "14": [
+    "Wood products",
+    55.509
+   ],
+   "15": [
+    "Nonmetallic mineral products",
+    85.094
+   ],
+   "16": [
+    "Primary metals",
+    77.837
+   ],
+   "17": [
+    "Fabricated metal products",
+    199.166
+   ],
+   "18": [
+    "Machinery",
+    220.204
+   ],
+   "19": [
+    "Computer and electronic products",
+    315.443
+   ],
+   "20": [
+    "Electrical equipment, appliances, and components",
+    87.092
+   ],
+   "21": [
+    "Motor vehicles, bodies and trailers, and parts",
+    185.076
+   ],
+   "22": [
+    "Other transportation equipment",
+    201.534
+   ],
+   "23": [
+    "Furniture and related products",
+    35.391
+   ],
+   "24": [
+    "Miscellaneous manufacturing",
+    118.941
+   ],
+   "25": [
+    "Nondurable goods",
+    1348.81
+   ],
+   "26": [
+    "Food and beverage and tobacco products",
+    384.011
+   ],
+   "27": [
+    "Textile mills and textile product mills",
+    17.747
+   ],
+   "28": [
+    "Apparel and leather and allied products",
+    12.201
+   ],
+   "29": [
+    "Paper products",
+    70.916
+   ],
+   "30": [
+    "Printing and related support activities",
+    42.531
+   ],
+   "31": [
+    "Petroleum and coal products",
+    147.973
+   ],
+   "32": [
+    "Chemical products",
+    579.356
+   ],
+   "33": [
+    "Plastics and rubber products",
+    94.074
+   ],
+   "34": [
+    "Wholesale trade",
+    1952.42
+   ],
+   "35": [
+    "Retail trade",
+    1810.361
+   ],
+   "36": [
+    "Motor vehicle and parts dealers",
+    357.075
+   ],
+   "37": [
+    "Food and beverage stores",
+    234.709
+   ],
+   "38": [
+    "General merchandise stores",
+    226.315
+   ],
+   "39": [
+    "Other retail",
+    992.262
+   ],
+   "40": [
+    "Transportation and warehousing",
+    1008.931
+   ],
+   "41": [
+    "Air transportation",
+    182.604
+   ],
+   "42": [
+    "Rail transportation",
+    50.585
+   ],
+   "43": [
+    "Water transportation",
+    26.24
+   ],
+   "44": [
+    "Truck transportation",
+    248.757
+   ],
+   "45": [
+    "Transit and ground passenger transportation",
+    86.69
+   ],
+   "46": [
+    "Pipeline transportation",
+    51.998
+   ],
+   "47": [
+    "Other transportation and support activities",
+    229.897
+   ],
+   "48": [
+    "Warehousing and storage",
+    132.159
+   ],
+   "49": [
+    "Information",
+    1766.412
+   ],
+   "50": [
+    "Publishing industries, except internet (includes software)",
+    507.546
+   ],
+   "51": [
+    "Motion picture and sound recording industries",
+    114.257
+   ],
+   "52": [
+    "Broadcasting and telecommunications",
+    548.612
+   ],
+   "53": [
+    "Data processing, internet publishing, and other information services",
+    595.997
+   ],
+   "54": [
+    "Finance, insurance, real estate, rental, and leasing",
+    6921.776
+   ],
+   "55": [
+    "Finance and insurance",
+    2687.634
+   ],
+   "56": [
+    "Federal Reserve banks, credit intermediation, and related activities",
+    1237.877
+   ],
+   "57": [
+    "Securities, commodity contracts, and investments",
+    491.872
+   ],
+   "58": [
+    "Insurance carriers and related activities",
+    942.955
+   ],
+   "59": [
+    "Funds, trusts, and other financial vehicles",
+    14.931
+   ],
+   "60": [
+    "Real estate and rental and leasing",
+    4234.142
+   ],
+   "61": [
+    "Real estate",
+    3881.549
+   ],
+   "62": [
+    "Housing",
+    3028.02
+   ],
+   "63": [
+    "Other real estate",
+    853.529
+   ],
+   "64": [
+    "Rental and leasing services and lessors of intangible assets",
+    352.592
+   ],
+   "65": [
+    "Professional and business services",
+    3943.653
+   ],
+   "66": [
+    "Professional, scientific, and technical services",
+    2465.15
+   ],
+   "67": [
+    "Legal services",
+    423.9
+   ],
+   "68": [
+    "Computer systems design and related services",
+    569.158
+   ],
+   "69": [
+    "Miscellaneous professional, scientific, and technical services",
+    1472.091
+   ],
+   "70": [
+    "Management of companies and enterprises",
+    558.559
+   ],
+   "71": [
+    "Administrative and waste management services",
+    919.944
+   ],
+   "72": [
+    "Administrative and support services",
+    823.566
+   ],
+   "73": [
+    "Waste management and remediation services",
+    96.378
+   ],
+   "74": [
+    "Educational services, health care, and social assistance",
+    2680.417
+   ],
+   "75": [
+    "Educational services",
+    353.221
+   ],
+   "76": [
+    "Health care and social assistance",
+    2327.196
+   ],
+   "77": [
+    "Ambulatory health care services",
+    1127.368
+   ],
+   "78": [
+    "Hospitals",
+    728.277
+   ],
+   "79": [
+    "Nursing and residential care facilities",
+    222.265
+   ],
+   "80": [
+    "Social assistance",
+    249.286
+   ],
+   "81": [
+    "Arts, entertainment, recreation, accommodation, and food services",
+    1286.603
+   ],
+   "82": [
+    "Arts, entertainment, and recreation",
+    321.256
+   ],
+   "83": [
+    "Performing arts, spectator sports, museums, and related activities",
+    177.889
+   ],
+   "84": [
+    "Amusements, gambling, and recreation industries",
+    143.368
+   ],
+   "85": [
+    "Accommodation and food services",
+    965.347
+   ],
+   "86": [
+    "Accommodation",
+    256.433
+   ],
+   "87": [
+    "Food services and drinking places",
+    708.914
+   ],
+   "88": [
+    "Other services, except government",
+    629.714
+   ],
+   "89": [
+    "Government",
+    3428.566
+   ],
+   "90": [
+    "Federal",
+    1097.458
+   ],
+   "91": [
+    "General government",
+    1012.009
+   ],
+   "92": [
+    "National defense",
+    565.309
+   ],
+   "93": [
+    "Nondefense",
+    446.7
+   ],
+   "94": [
+    "Government enterprises",
+    85.448
+   ],
+   "95": [
+    "State and local",
+    2331.108
+   ],
+   "96": [
+    "General government",
+    2169.664
+   ],
+   "97": [
+    "Government enterprises",
+    161.443
+   ],
+   "98": [
+    "Private goods-producing industries\\1\\",
+    4924.702
+   ],
+   "99": [
+    "Private services-producing industries\\2\\",
+    22508.027
+   ],
+   "100": [
+    "Information-communications-technology-producing industries\\3\\",
+    2313.131
+   ]
+  }
+ },
+ "gaps": [
+  "No official bank credit by industry for the US comparable to the European data; the industries group has no bank-credit links.",
+  "Self-employed by industry not available in the NIPA flat files (Table 6.7D/6.8D absent); emp_* count employees only."
+ ]
+}

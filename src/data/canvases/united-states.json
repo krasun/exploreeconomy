@@ -1,0 +1,4824 @@
+{
+  "slug": "united-states",
+  "title": "United States",
+  "description": "Sectors of the US economy and the money flowing between them, from official 2025 data.",
+  "dataset": "united-states-2025",
+  "caption": "2025 · GDP {gdp_nominal}",
+  "nodes": [
+    {
+      "id": "government",
+      "title": "Government",
+      "icon": "landmark",
+      "x": 700,
+      "y": 0,
+      "w": 470,
+      "h": 210,
+      "summary": "Washington, the 50 states and local governments. Federal money pays for pensions and health care; states and cities run schools, police and roads",
+      "body": [
+        "All US governments together took in {general_government_total_revenue} in 2025 and spent {general_government_total_expenditure}, borrowing {general_government_deficit} ({general_government_deficit_pct_gdp} of GDP) on the national-accounts basis. In the federal fiscal year to September 2025 Washington ran a deficit of {federal_deficit_fy2025}, about {federal_deficit_fy2025_pct_gdp} of GDP, in a year without recession or war.",
+        "Most federal money goes to people, not to services: Social Security ({social_security_benefits}), Medicare ({medicare_benefits}) and Medicaid ({medicaid_benefits}) are the three biggest programmes. Interest on the debt came to {federal_interest_payments}, more than the {defense_consumption_investment} spent on defence; in the fiscal year, net interest ({mts_fy_net_interest}) also exceeded defence outlays ({mts_fy_defense}).",
+        "Taxes and social contributions were {total_tax_revenue}, {tax_burden_pct_gdp} of GDP, low for a rich country. The income tax is the backbone ({income_tax_on_wages} federal, state and local); payroll taxes for Social Security and Medicare bring in {social_security_and_health_contributions}. There is no national VAT: states and cities levy sales taxes ({sales_taxes}) and property taxes ({property_taxes}).",
+        "Federal debt held by the public reached {federal_debt_held_by_public} at the end of 2025, {federal_debt_held_by_public_pct_gdp} of GDP; {debt_held_by_foreigners} of Treasuries are held abroad."
+      ],
+      "stats": [
+        {
+          "label": "Spending (all governments)",
+          "value": "{general_government_total_expenditure}"
+        },
+        {
+          "label": "Revenue",
+          "value": "{general_government_total_revenue}"
+        },
+        {
+          "label": "Net borrowing",
+          "value": "{general_government_deficit_pct_gdp} of GDP"
+        },
+        {
+          "label": "Federal deficit, FY2025",
+          "value": "{federal_deficit_fy2025}"
+        },
+        {
+          "label": "Taxes and contributions",
+          "value": "{tax_burden_pct_gdp} of GDP"
+        },
+        {
+          "label": "Federal debt held by the public",
+          "value": "{federal_debt_held_by_public_pct_gdp} of GDP"
+        },
+        {
+          "label": "Interest paid",
+          "value": "{government_interest_payments_total}"
+        },
+        {
+          "label": "Defence (national accounts)",
+          "value": "{defense_consumption_investment}"
+        }
+      ],
+      "effects": [
+        {
+          "label": "Leaks abroad as imports",
+          "value": "{io_import_content_government_consumption}"
+        },
+        {
+          "label": "Stays as US value added",
+          "value": "{io_domestic_va_share_government_consumption}"
+        },
+        {
+          "label": "Ends up as wages",
+          "value": "{io_compensation_share_government_consumption}"
+        },
+        {
+          "label": "Jobs supported",
+          "value": "{io_jobs_per_million_government_consumption}",
+          "note": "employee jobs, 2023 prices"
+        },
+        {
+          "label": "$1 more federal purchases → GDP",
+          "value": "{multiplier_purchases_cbo_low}–{multiplier_purchases_cbo_high}",
+          "note": "CBO range"
+        },
+        {
+          "label": "$1 more transfers to people → GDP",
+          "value": "{multiplier_transfers_cbo_low}–{multiplier_transfers_cbo_high}",
+          "note": "CBO range"
+        },
+        {
+          "label": "$1 tax cut for lower and middle incomes → GDP",
+          "value": "{multiplier_tax_cut_cbo_low}–{multiplier_tax_cut_cbo_high}",
+          "note": "CBO range"
+        }
+      ],
+      "effectsNote": "Per dollar of government consumption. Ratios from BEA's 2023 input-output tables (the latest annual tables), our calculation, including supply chains. Value added includes production taxes, so imports and US value added add up to 100%. Jobs are employee jobs at 2023 prices. Multipliers are CBO's ranges of model estimates for the 2009 Recovery Act, not measured effects.",
+      "people": "{government_jobs} government jobs · {social_security_beneficiaries} on Social Security"
+    },
+    {
+      "id": "households",
+      "title": "Households",
+      "icon": "users",
+      "x": 0,
+      "y": 420,
+      "w": 470,
+      "h": 220,
+      "summary": "They earn, spend about two-thirds of GDP, pay income and payroll taxes, and borrow for homes, cars and college",
+      "body": [
+        "{population_mean} people live in the United States in {households_total} households; {employed_persons} have a job and {self_employed_persons} work for themselves. Unemployment averaged {unemployment_rate} in 2025.",
+        "Consumer spending was {private_consumption}, {pce_share_gdp} of GDP. It counts health care paid by Medicare, Medicaid and employer insurance and the rent homeowners would pay themselves ({cons_housing_imputed_rent}), so households paid directly for less. They saved {household_saving_rate} of disposable income.",
+        "Health insurance comes mostly with the job: {employer_coverage_share} of Americans have employer coverage, and employers paid {employer_group_health_contributions} for it, part of pay that is not taxed (a {tax_exclusion_employer_health} tax break). {medicare_enrollees} people are on Medicare and {medicaid_chip_enrollees} on Medicaid or CHIP; {uninsured_persons} had no insurance.",
+        "Households owe {household_debt}: {household_housing_debt} on homes and {household_consumer_credit} in car loans, card debt and student loans. Their net worth is {household_net_worth}, including {household_equities_total} in shares held directly or through funds and {household_pension_entitlements} of pension savings."
+      ],
+      "stats": [
+        {
+          "label": "Population",
+          "value": "{population_mean}"
+        },
+        {
+          "label": "Employed",
+          "value": "{employed_persons}"
+        },
+        {
+          "label": "Consumer spending",
+          "value": "{private_consumption}"
+        },
+        {
+          "label": "GDP per person",
+          "value": "{gdp_per_capita}"
+        },
+        {
+          "label": "Saving rate",
+          "value": "{household_saving_rate}"
+        },
+        {
+          "label": "Household debt",
+          "value": "{household_debt}"
+        },
+        {
+          "label": "Net worth",
+          "value": "{household_net_worth}"
+        },
+        {
+          "label": "Employer health coverage",
+          "value": "{employer_coverage_share}"
+        }
+      ],
+      "effects": [
+        {
+          "label": "Leaks abroad as imports",
+          "value": "{io_import_content_private_consumption}"
+        },
+        {
+          "label": "Stays as US value added",
+          "value": "{io_domestic_va_share_private_consumption}"
+        },
+        {
+          "label": "Ends up as wages",
+          "value": "{io_compensation_share_private_consumption}"
+        },
+        {
+          "label": "Jobs supported",
+          "value": "{io_jobs_per_million_private_consumption}",
+          "note": "employee jobs, 2023 prices"
+        },
+        {
+          "label": "their spending → imports",
+          "value": "{household_spending_own*io_import_content_private_consumption}"
+        }
+      ],
+      "effectsNote": "Per dollar of consumer spending. Ratios from BEA's 2023 input-output tables (the latest annual tables), our calculation, including supply chains. Value added includes production taxes, so imports and US value added add up to 100%. Jobs are employee jobs at 2023 prices. Imputed rent and health care, which use few imports, keep the ratio low; for goods alone it is much higher.",
+      "people": "{employed_persons} employed of {population_mean} people"
+    },
+    {
+      "id": "businesses",
+      "title": "Businesses",
+      "icon": "factory",
+      "x": 1400,
+      "y": 420,
+      "w": 470,
+      "h": 220,
+      "summary": "From family farms and diners to Apple, Nvidia and Walmart; private firms produce most of GDP",
+      "body": [
+        "Private businesses paid {compensation_of_employees_business_sector} to employees, including about {employer_group_health_contributions} of employer health-insurance premiums. Their gross operating surplus, which also counts the self-employed and homeowners' imputed rent, was {gross_operating_surplus_and_mixed_income}; corporate profits were {corporate_profits}, and corporations paid out {net_dividends} in dividends.",
+        "Business investment was {private_nonresidential_investment}. Software and R&D ({ipp_investment}) now outweigh buildings ({structures_investment}), and spending on computers ({computer_equipment_investment}) and data centres ({data_center_investment}) jumped as tech firms built out AI.",
+        "Companies borrow mostly in the bond market rather than from banks: non-financial businesses owe {business_debt}, of which {corporate_bonds} in corporate bonds and {business_bank_credit} in bank loans."
+      ],
+      "stats": [
+        {
+          "label": "Pay to employees",
+          "value": "{compensation_of_employees_business_sector}"
+        },
+        {
+          "label": "Corporate profits",
+          "value": "{corporate_profits}"
+        },
+        {
+          "label": "Business investment",
+          "value": "{private_nonresidential_investment}"
+        },
+        {
+          "label": "Exports",
+          "value": "{exports_goods_services}"
+        },
+        {
+          "label": "Debt (loans and bonds)",
+          "value": "{business_debt}"
+        },
+        {
+          "label": "Bank loans",
+          "value": "{business_bank_credit}"
+        }
+      ],
+      "effects": [
+        {
+          "label": "Leaks abroad as imports",
+          "value": "{io_import_content_investment}"
+        },
+        {
+          "label": "Stays as US value added",
+          "value": "{io_domestic_va_share_investment}"
+        },
+        {
+          "label": "Ends up as wages",
+          "value": "{io_compensation_share_investment}"
+        },
+        {
+          "label": "Jobs supported",
+          "value": "{io_jobs_per_million_investment}",
+          "note": "employee jobs, 2023 prices"
+        },
+        {
+          "label": "Imported directly (machines, computers)",
+          "value": "{io_direct_import_share_investment}"
+        }
+      ],
+      "effectsNote": "Per dollar of fixed investment. Ratios from BEA's 2023 input-output tables (the latest annual tables), our calculation, including supply chains. Value added includes production taxes, so imports and US value added add up to 100%. Jobs are employee jobs at 2023 prices.",
+      "people": "{payroll_jobs_private} private payroll jobs, {self_employed_persons} self-employed"
+    },
+    {
+      "id": "banks",
+      "title": "Banks, the Fed and markets",
+      "icon": "vault",
+      "x": 700,
+      "y": 860,
+      "w": 470,
+      "h": 210,
+      "summary": "The Federal Reserve sets rates for the world currency; banks, Fannie Mae, Freddie Mac and bond markets fund homes and firms",
+      "body": [
+        "The Federal Reserve cut its target range three times in 2025, to {policy_rate_lower_year_end}–{policy_rate_year_end} in December. It owns {fed_holdings_treasuries} of Treasuries and {fed_holdings_mbs} of mortgage-backed securities, bought to hold down long-term rates.",
+        "Banks and credit unions hold {bank_credit_nonfinancial_private} of loans. Most mortgages are not kept by banks: they are sold to Fannie Mae and Freddie Mac, two government-controlled companies under federal conservatorship since 2008, or insured by the government and pooled by Ginnie Mae. Together these agencies back {household_mortgage_debt_institutional} of mortgages; banks and credit unions hold {household_mortgage_debt_banks}.",
+        "Retirement saving runs through employers and markets: employers paid {employer_pension_contributions} into pension and 401(k) plans in 2025, and plans paid out {pension_benefits_paid}. Households hold {household_pension_entitlements} of pension entitlements and {household_equities_total} of shares.",
+        "The dollar's role shows in the accounts: foreigners hold {rest_of_world_us_assets} of US financial assets, including {debt_held_by_foreigners} of Treasuries and {foreign_holdings_us_equities} of US shares. The US owes the world {net_international_investment_position} net, yet pays out about as much income as it receives."
+      ],
+      "stats": [
+        {
+          "label": "Fed funds rate, end-2025",
+          "value": "{policy_rate_lower_year_end}–{policy_rate_year_end}"
+        },
+        {
+          "label": "Bank and credit-union loans",
+          "value": "{bank_credit_nonfinancial_private}"
+        },
+        {
+          "label": "Mortgage debt",
+          "value": "{household_housing_debt}"
+        },
+        {
+          "label": "New mortgages, 2025",
+          "value": "{new_mortgages}"
+        },
+        {
+          "label": "Fed balance sheet",
+          "value": "{fed_total_assets}"
+        },
+        {
+          "label": "Pension entitlements",
+          "value": "{household_pension_entitlements}"
+        }
+      ],
+      "people": "{mortgage_households_count_2025} mortgages · {emp_finance} finance employees"
+    },
+    {
+      "id": "rest-of-world",
+      "title": "Rest of the world",
+      "icon": "globe",
+      "tone": "violet",
+      "x": 1400,
+      "y": 860,
+      "w": 470,
+      "h": 210,
+      "summary": "Buys {exports_goods_services} of US goods and services and sells {imports_goods_services}; a deficit in goods, a surplus in services",
+      "body": [
+        "The US imports far more goods than it exports: the goods deficit was {goods_trade_deficit} in 2025. In services it runs a surplus of {services_trade_surplus}, from licences, finance, software and foreign students and tourists. The current account was {current_account_balance} ({current_account_pct_gdp} of GDP).",
+        "Mexico ({imports_goods_share_mexico} of goods imports) overtook China as the biggest supplier; Canada ({imports_goods_share_canada}) and the EU ({imports_goods_share_eu}) follow. After the 2025 tariffs imports from China fell to {imports_goods_china}, from {imports_goods_china_2024} in 2024, while Vietnam and Taiwan sold more.",
+        "The deficits are financed by selling assets to foreigners. Japan ({treasury_holdings_japan}), the UK ({treasury_holdings_uk}) and China ({treasury_holdings_china}) hold the most Treasuries. Foreign firms' direct investment in the US reached {fdi_position_inward}, led by Japan.",
+        "Because the dollar is the world's reserve currency, foreigners accept low returns on US Treasuries and deposits while US firms earn more abroad: income received ({primary_income_received_abroad}) matched income paid ({primary_income_paid_abroad})."
+      ],
+      "stats": [
+        {
+          "label": "Exports",
+          "value": "{exports_goods_services}"
+        },
+        {
+          "label": "Imports",
+          "value": "{imports_goods_services}"
+        },
+        {
+          "label": "Goods deficit",
+          "value": "{goods_trade_deficit}"
+        },
+        {
+          "label": "Services surplus",
+          "value": "{services_trade_surplus}"
+        },
+        {
+          "label": "Current account",
+          "value": "{current_account_balance}"
+        },
+        {
+          "label": "Net international position",
+          "value": "{net_international_investment_position}"
+        },
+        {
+          "label": "Treasuries held abroad",
+          "value": "{debt_held_by_foreigners}"
+        }
+      ],
+      "effects": [
+        {
+          "label": "Leaks abroad as imports",
+          "value": "{io_import_content_exports}"
+        },
+        {
+          "label": "Stays as US value added",
+          "value": "{io_domestic_va_share_exports}"
+        },
+        {
+          "label": "Ends up as wages",
+          "value": "{io_compensation_share_exports}"
+        },
+        {
+          "label": "Jobs supported",
+          "value": "{io_jobs_per_million_exports}",
+          "note": "employee jobs, 2023 prices"
+        },
+        {
+          "label": "exports → imports used to make them",
+          "value": "{exports_goods_services*io_import_content_exports}"
+        }
+      ],
+      "effectsNote": "Per dollar of exports. Ratios from BEA's 2023 input-output tables (the latest annual tables), our calculation, including supply chains. Value added includes production taxes, so imports and US value added add up to 100%. Jobs are employee jobs at 2023 prices.",
+      "people": "Trade with {imports_goods_share_mexico} Mexico, {imports_goods_share_canada} Canada, {imports_goods_share_china} China (share of goods imports)"
+    },
+    {
+      "id": "b-welfare",
+      "variant": "item",
+      "group": "budget",
+      "tone": "blue",
+      "icon": "hand-heart",
+      "title": "Social Security and income support",
+      "value": "{budget_welfare}",
+      "summary": "Social Security pensions, disability, SNAP, SSI, refundable tax credits, unemployment",
+      "x": 623,
+      "y": -1068,
+      "share": "budget_welfare/budget_total",
+      "body": [
+        "Retirement, mostly Social Security, took {budget_old_age}, paid to {social_security_beneficiaries} beneficiaries at an average {social_security_avg_benefit}. Disability {budget_sickness_disability}, welfare and social services {budget_welfare_social_services}, unemployment {budget_unemployment}.",
+        "Social Security is pay-as-you-go: today's payroll taxes pay today's pensions, and its trust fund holds Treasury bonds. Refundable tax credits ({refundable_tax_credits}) and SNAP food aid ({snap_benefits}) support low-income working families.",
+        "Pensions for government workers and private 401(k) plans are paid by pension funds, not counted here."
+      ],
+      "w": 300,
+      "h": 196,
+      "flowsOf": "budget_welfare",
+      "effects": [
+        {
+          "label": "pay spent by households → imports",
+          "value": "{split_welfare_wages*io_import_content_private_consumption}",
+          "note": "if all spent"
+        },
+        {
+          "label": "$1 more benefits → GDP",
+          "value": "{multiplier_transfers_cbo_low}–{multiplier_transfers_cbo_high}",
+          "note": "CBO range"
+        }
+      ],
+      "effectsNote": "Split by type: pay and purchases are our estimate from cost shares (NIPA Table 3.10.5); benefits and subsidies are NIPA Table 3.17. All governments together, 2025. Multipliers are CBO's ranges for the 2009 Recovery Act."
+    },
+    {
+      "id": "b-health",
+      "variant": "item",
+      "group": "budget",
+      "tone": "blue",
+      "icon": "heart-pulse",
+      "title": "Health: Medicare and Medicaid",
+      "value": "{budget_health}",
+      "summary": "Medicare for over-65s, Medicaid for low-income families, public hospitals, veterans",
+      "x": 299,
+      "y": -1068,
+      "share": "budget_health/budget_total",
+      "body": [
+        "The biggest item. Medicare paid {medicare_benefits} of care for {medicare_enrollees} older and disabled people; Medicaid, run by states with federal money, paid {medicaid_benefits} for {medicaid_chip_enrollees} enrollees. In all {split_health_in_kind_care} went to hospitals, doctors, nursing homes, drug makers and the private insurers that run Medicare Advantage plans ({medicare_advantage_enrollees} members).",
+        "Federal grants to states, mostly for Medicaid, totalled {federal_grants_to_state_local}; they are netted out here so the money is counted once.",
+        "Most working-age Americans are covered through their employer instead; that is private spending, encouraged by a {tax_exclusion_employer_health} tax break."
+      ],
+      "w": 300,
+      "h": 196,
+      "flowsOf": "budget_health",
+      "effects": [
+        {
+          "label": "pay spent by households → imports",
+          "value": "{split_health_wages*io_import_content_private_consumption}",
+          "note": "if all spent"
+        },
+        {
+          "label": "$1 more benefits → GDP",
+          "value": "{multiplier_transfers_cbo_low}–{multiplier_transfers_cbo_high}",
+          "note": "CBO range"
+        }
+      ],
+      "effectsNote": "Split by type: pay and purchases are our estimate from cost shares (NIPA Table 3.10.5); benefits and subsidies are NIPA Table 3.17. All governments together, 2025. Multipliers are CBO's ranges for the 2009 Recovery Act."
+    },
+    {
+      "id": "b-education",
+      "variant": "item",
+      "group": "budget",
+      "tone": "blue",
+      "icon": "graduation-cap",
+      "title": "Education",
+      "value": "{budget_education}",
+      "summary": "Public schools, state universities, student aid; mostly state and local",
+      "x": 947,
+      "y": -1068,
+      "share": "budget_education/budget_total",
+      "body": [
+        "Schools are run by local school districts and paid largely from local property taxes and state aid: elementary and secondary schools cost {budget_schools}, public colleges and student aid {budget_higher_education}. State and local governments employ {emp_state_local_education} people in education."
+      ],
+      "w": 300,
+      "h": 196,
+      "flowsOf": "budget_education",
+      "effects": [
+        {
+          "label": "pay spent by households → imports",
+          "value": "{split_education_wages*io_import_content_private_consumption}",
+          "note": "if all spent"
+        },
+        {
+          "label": "$1 more purchases → GDP",
+          "value": "{multiplier_purchases_cbo_low}–{multiplier_purchases_cbo_high}",
+          "note": "CBO range"
+        }
+      ],
+      "effectsNote": "Split by type: pay and purchases are our estimate from cost shares (NIPA Table 3.10.5); benefits and subsidies are NIPA Table 3.17. All governments together, 2025. Multipliers are CBO's ranges for the 2009 Recovery Act."
+    },
+    {
+      "id": "b-admin",
+      "variant": "item",
+      "group": "budget",
+      "tone": "blue",
+      "icon": "scale",
+      "title": "Administration and public order",
+      "value": "{budget_public_order}",
+      "summary": "Police, prisons, courts, fire, tax collection, legislatures",
+      "x": 623,
+      "y": -848,
+      "share": "budget_public_order/budget_total",
+      "body": [
+        "Police cost {budget_police}, prisons {budget_prisons}, courts {budget_courts} and fire protection {budget_fire}, nearly all of it state and local. Interest on the debt is shown on its own."
+      ],
+      "w": 300,
+      "h": 196,
+      "flowsOf": "budget_public_order",
+      "effects": [
+        {
+          "label": "pay spent by households → imports",
+          "value": "{split_public_order_wages*io_import_content_private_consumption}",
+          "note": "if all spent"
+        },
+        {
+          "label": "$1 more purchases → GDP",
+          "value": "{multiplier_purchases_cbo_low}–{multiplier_purchases_cbo_high}",
+          "note": "CBO range"
+        }
+      ],
+      "effectsNote": "Split by type: pay and purchases are our estimate from cost shares (NIPA Table 3.10.5); benefits and subsidies are NIPA Table 3.17. All governments together, 2025. Multipliers are CBO's ranges for the 2009 Recovery Act."
+    },
+    {
+      "id": "b-economic",
+      "variant": "item",
+      "group": "budget",
+      "tone": "blue",
+      "icon": "train-front",
+      "title": "Economy and transport",
+      "value": "{budget_infrastructure}",
+      "summary": "Highways, airports, transit, farm support, energy, space",
+      "x": 947,
+      "y": -848,
+      "share": "budget_infrastructure/budget_total",
+      "body": [
+        "Transportation, mostly highways built and run by states, took {budget_transport} in current spending; state and local governments spent {state_local_highway_spending} on highways including construction. Farm programmes cost {budget_agriculture} and NASA {budget_space}."
+      ],
+      "w": 300,
+      "h": 196,
+      "flowsOf": "budget_infrastructure",
+      "effects": [
+        {
+          "label": "pay spent by households → imports",
+          "value": "{split_infrastructure_wages*io_import_content_private_consumption}",
+          "note": "if all spent"
+        },
+        {
+          "label": "$1 more purchases → GDP",
+          "value": "{multiplier_purchases_cbo_low}–{multiplier_purchases_cbo_high}",
+          "note": "CBO range"
+        }
+      ],
+      "effectsNote": "Split by type: pay and purchases are our estimate from cost shares (NIPA Table 3.10.5); benefits and subsidies are NIPA Table 3.17. All governments together, 2025. Multipliers are CBO's ranges for the 2009 Recovery Act."
+    },
+    {
+      "id": "b-other",
+      "variant": "item",
+      "group": "budget",
+      "tone": "blue",
+      "icon": "trees",
+      "title": "Housing, community and culture",
+      "value": "{budget_other}",
+      "summary": "Housing assistance, water and sewers, parks, libraries",
+      "x": 1271,
+      "y": -848,
+      "share": "budget_other/budget_total",
+      "body": [
+        "Housing and community services took {budget_housing_community}, including federal rental assistance paid to landlords as subsidies."
+      ],
+      "w": 300,
+      "h": 196,
+      "flowsOf": "budget_other",
+      "effects": [
+        {
+          "label": "pay spent by households → imports",
+          "value": "{split_other_wages*io_import_content_private_consumption}",
+          "note": "if all spent"
+        },
+        {
+          "label": "$1 more purchases → GDP",
+          "value": "{multiplier_purchases_cbo_low}–{multiplier_purchases_cbo_high}",
+          "note": "CBO range"
+        }
+      ],
+      "effectsNote": "Split by type: pay and purchases are our estimate from cost shares (NIPA Table 3.10.5); benefits and subsidies are NIPA Table 3.17. All governments together, 2025. Multipliers are CBO's ranges for the 2009 Recovery Act."
+    },
+    {
+      "id": "b-defense",
+      "variant": "item",
+      "group": "budget",
+      "tone": "blue",
+      "icon": "shield",
+      "title": "Defence",
+      "value": "{budget_defense}",
+      "summary": "Armed forces, weapons, bases and military R&D",
+      "x": 299,
+      "y": -848,
+      "share": "budget_defense/budget_total",
+      "body": [
+        "National-accounts defence spending was {defense_consumption_investment}, {defense_pct_gdp} of GDP: pay for {military_personnel} service members and defence civilians ({split_defense_wages}), weapons, fuel and services bought from contractors, and military R&D ({defense_rd_investment}). In the federal budget, national defence outlays were {mts_fy_defense} in FY2025.",
+        "{split_defense_other} is depreciation of weapons and bases, a cost but not a payment."
+      ],
+      "w": 300,
+      "h": 196,
+      "flowsOf": "budget_defense",
+      "effects": [
+        {
+          "label": "pay spent by households → imports",
+          "value": "{split_defense_wages*io_import_content_private_consumption}",
+          "note": "if all spent"
+        },
+        {
+          "label": "$1 more purchases → GDP",
+          "value": "{multiplier_purchases_cbo_low}–{multiplier_purchases_cbo_high}",
+          "note": "CBO range"
+        }
+      ],
+      "effectsNote": "Split by type: pay and purchases are our estimate from cost shares (NIPA Table 3.10.5); benefits and subsidies are NIPA Table 3.17. All governments together, 2025. Multipliers are CBO's ranges for the 2009 Recovery Act."
+    },
+    {
+      "id": "b-interest",
+      "variant": "item",
+      "group": "budget",
+      "tone": "blue",
+      "icon": "percent",
+      "title": "Interest",
+      "value": "{budget_interest}",
+      "summary": "Interest on federal, state and local debt; now more than defence",
+      "x": 1271,
+      "y": -1068,
+      "share": "budget_interest/budget_total",
+      "body": [
+        "Interest rose with the debt and with higher rates: the federal government paid {federal_interest_payments} in 2025, against {defense_consumption_investment} for defence. The average rate on marketable Treasury debt was {treasury_avg_interest_rate} at the end of 2025. {government_interest_to_nonresidents} went to foreign holders.",
+        "In the budget, net interest outlays were {mts_fy_net_interest} in FY2025, up from {mts_fy2024_net_interest} a year earlier."
+      ],
+      "w": 300,
+      "h": 196,
+      "flowsOf": "budget_interest",
+      "effects": [],
+      "effectsNote": "Split by type: pay and purchases are our estimate from cost shares (NIPA Table 3.10.5); benefits and subsidies are NIPA Table 3.17. All governments together, 2025. Multipliers are CBO's ranges for the 2009 Recovery Act."
+    },
+    {
+      "id": "g-federal",
+      "variant": "item",
+      "group": "budget",
+      "tone": "blue",
+      "icon": "landmark",
+      "title": "Federal budget, FY2025",
+      "value": "{federal_outlays_fy2025}",
+      "summary": "outlays in the year to September 2025, against {federal_receipts_fy2025} of receipts",
+      "stats": [
+        {
+          "label": "Outlays",
+          "value": "{federal_outlays_fy2025}"
+        },
+        {
+          "label": "Receipts",
+          "value": "{federal_receipts_fy2025}"
+        },
+        {
+          "label": "Deficit",
+          "value": "{federal_deficit_fy2025}"
+        }
+      ],
+      "people": "{federal_jobs} federal civilian employees",
+      "x": 299,
+      "y": -628,
+      "body": [
+        "The federal fiscal year runs October to September. In FY2025 Washington spent {federal_outlays_fy2025} and collected {federal_receipts_fy2025}, a deficit of {federal_deficit_fy2025}.",
+        "Receipts: individual income tax {mts_fy_individual_income_tax}, payroll taxes {mts_fy_payroll_taxes}, corporate tax {mts_fy_corporate_tax}, customs {mts_fy_customs_duties}, excise {mts_fy_excise_taxes}. Outlays: Social Security {mts_fy_social_security}, Medicare {mts_fy_medicare}, health incl. Medicaid {mts_fy_health}, net interest {mts_fy_net_interest}, defence {mts_fy_defense}, income security {mts_fy_income_security}, veterans {mts_fy_veterans}."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "g-deficit",
+      "variant": "item",
+      "group": "budget",
+      "tone": "red",
+      "icon": "trending-up-down",
+      "title": "Federal deficit",
+      "value": "{federal_deficit_fy2025_pct_gdp}",
+      "summary": "of GDP in FY2025, with unemployment at {unemployment_rate}",
+      "x": 623,
+      "y": -628,
+      "body": [
+        "Deficits this large usually come with recessions or wars. In 2025 the economy was growing, yet the federal deficit was {federal_deficit_fy2025}: spending on pensions, health and interest outpaces taxes. On the national-accounts basis all governments borrowed {general_government_deficit}."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "g-state-local",
+      "variant": "item",
+      "group": "budget",
+      "tone": "blue",
+      "icon": "building-2",
+      "title": "States and local governments",
+      "value": "{state_local_total_expenditures}",
+      "summary": "spent by states, counties, cities and school districts; most must balance their budgets",
+      "stats": [
+        {
+          "label": "Spending",
+          "value": "{state_local_total_expenditures}"
+        },
+        {
+          "label": "Federal grants received",
+          "value": "{federal_grants_to_state_local}"
+        },
+        {
+          "label": "Debt",
+          "value": "{state_local_debt}"
+        }
+      ],
+      "people": "{state_local_jobs} state and local jobs",
+      "x": 947,
+      "y": -628,
+      "body": [
+        "States and localities spent {state_local_total_expenditures} and took in {state_local_total_receipts}, including {federal_grants_to_state_local} of federal grants. They pay {state_local_compensation} to teachers, police and other staff and do most public investment.",
+        "Their money comes from income taxes ({state_local_personal_income_tax}), sales taxes ({sales_taxes}) and property taxes ({property_taxes}). Unlike Washington, most states have balanced-budget rules, so they borrow mainly for buildings and roads; their debt is {state_local_debt}."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "d-public",
+      "variant": "item",
+      "group": "budget",
+      "tone": "blue",
+      "icon": "banknote",
+      "title": "Federal debt held by the public",
+      "value": "{federal_debt_held_by_public}",
+      "summary": "at the end of 2025, {federal_debt_held_by_public_pct_gdp} of GDP",
+      "x": 1271,
+      "y": -628,
+      "body": [
+        "Treasury bills, notes and bonds held outside the government. A further {federal_debt_intragovernmental} is owed to federal trust funds such as Social Security, for {federal_debt_total} of total public debt. Adding state and local debt gives {gross_public_debt} ({gross_public_debt_pct_gdp} of GDP)."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "d-foreign",
+      "variant": "item",
+      "group": "budget",
+      "tone": "violet",
+      "icon": "globe",
+      "title": "Held abroad",
+      "value": "{debt_held_by_foreigners}",
+      "summary": "of Treasuries held by foreigners, about {debt_held_by_foreigners_share} of the debt held by the public",
+      "x": 299,
+      "y": -408,
+      "share": "debt_held_by_foreigners/federal_debt_held_by_public",
+      "body": [
+        "Foreign central banks and governments hold {debt_held_by_foreign_official}; the rest is private investors. Treasuries are the main reserve asset of the world's central banks, which keeps US borrowing costs lower than they would otherwise be. Interest paid to foreign holders by all US governments was {government_interest_to_nonresidents}."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "d-japan-china",
+      "variant": "item",
+      "group": "budget",
+      "tone": "violet",
+      "icon": "map",
+      "title": "Japan, the UK and China",
+      "value": "{treasury_holdings_japan}",
+      "summary": "held in Japan, the largest holder; the UK {treasury_holdings_uk}, China {treasury_holdings_china}",
+      "x": 623,
+      "y": -408,
+      "body": [
+        "China's holdings have been falling for years, to {treasury_holdings_china} at the end of 2025. Holdings recorded in the UK, Belgium ({treasury_holdings_belgium}) and the Cayman Islands ({treasury_holdings_cayman}) largely reflect custodians and funds acting for investors elsewhere."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "d-fed",
+      "variant": "item",
+      "group": "budget",
+      "tone": "blue",
+      "icon": "vault",
+      "title": "Held by the Federal Reserve",
+      "value": "{fed_holdings_treasuries}",
+      "summary": "of Treasuries on the Fed balance sheet of {fed_total_assets}",
+      "x": 947,
+      "y": -408,
+      "body": [
+        "The Fed bought Treasuries and mortgage securities to support the economy in 2020-21 and has been shrinking its holdings since 2022. It also holds {fed_holdings_mbs} of mortgage-backed securities."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "d-rate",
+      "variant": "item",
+      "group": "budget",
+      "tone": "amber",
+      "icon": "percent",
+      "title": "Cost of the debt",
+      "value": "{treasury_avg_interest_rate}",
+      "summary": "average rate on marketable Treasury debt at the end of 2025; bills paid {treasury_bill_rate_avg}",
+      "x": 1271,
+      "y": -408,
+      "body": [
+        "As cheap debt issued in 2020-21 matures, it is refinanced at higher rates, so interest costs keep rising even without new borrowing. Net interest outlays rose from {mts_fy2024_net_interest} in FY2024 to {mts_fy_net_interest} in FY2025."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "i-hightech",
+      "variant": "item",
+      "group": "industries",
+      "tone": "amber",
+      "icon": "cpu",
+      "title": "Tech (ICT-producing)",
+      "value": "{va_hightech}",
+      "summary": "Chips, software, telecoms, cloud and search; {va_hightech_share_pct} of GDP",
+      "people": "{employees_hightech} employees · {wage_hightech}",
+      "stats": [
+        {
+          "label": "Employees (approx.)",
+          "value": "{employees_hightech}"
+        },
+        {
+          "label": "Average pay per full-time job",
+          "value": "{wage_hightech}"
+        },
+        {
+          "label": "Wage bill",
+          "value": "{wagebill_hightech}"
+        },
+        {
+          "label": "Share of GDP",
+          "value": "{va_hightech_share_pct}"
+        }
+      ],
+      "x": 2082,
+      "y": 31,
+      "share": "va_hightech/va_total",
+      "body": [
+        "BEA's ICT-producing industries: computer and electronic products, software publishing, telecoms, data processing and hosting, internet publishing and search, and computer systems design. They cut across manufacturing, information and business services and are not added to the total.",
+        "About {employees_hightech} employees earn on average {wage_hightech} a month per full-time job, more than twice the all-industry average of {wage_total}. Here sit Apple, Microsoft, Alphabet, Amazon Web Services, Meta and Nvidia, whose AI build-out drove much of 2025's business investment."
+      ],
+      "w": 300,
+      "h": 196,
+      "effects": [
+        {
+          "label": "Closest proxy: information import content",
+          "value": "{io_import_content_industry_ict}"
+        },
+        {
+          "label": "Closest proxy: information US value added",
+          "value": "{io_domestic_va_share_industry_ict}"
+        },
+        {
+          "label": "Computers and electronics: import content",
+          "value": "{io_import_content_industry_computers_electronics}"
+        }
+      ],
+      "effectsNote": "Tech is not separate in the input-output table; information and computer-and-electronics manufacturing are shown. Ratios from BEA's 2023 input-output tables (the latest annual tables), our calculation, including supply chains. Value added includes production taxes, so imports and US value added add up to 100%. Jobs are employee jobs at 2023 prices."
+    },
+    {
+      "id": "i-health",
+      "variant": "item",
+      "group": "industries",
+      "tone": "green",
+      "icon": "stethoscope",
+      "title": "Health care",
+      "value": "{va_health}",
+      "summary": "Hospitals, doctors, nursing homes and social assistance; the largest employer",
+      "x": 2406,
+      "y": 471,
+      "share": "va_health/va_total",
+      "body": [
+        "Doctors' offices and outpatient care added {va_ambulatory_care}, hospitals {va_hospitals}. Most hospitals are private non-profits; they are paid by employer insurers, Medicare, Medicaid and patients.",
+        "Hospitals alone employ {emp_hospitals} people. Health spending of every kind made up {cons_health} of consumer spending."
+      ],
+      "w": 300,
+      "h": 196,
+      "people": "{emp_health} employees · {wage_health}",
+      "stats": [
+        {
+          "label": "Employees",
+          "value": "{emp_health}"
+        },
+        {
+          "label": "Full-time equivalents",
+          "value": "{fte_health}"
+        },
+        {
+          "label": "Average pay per full-time job",
+          "value": "{wage_health}"
+        },
+        {
+          "label": "Wage bill",
+          "value": "{wagebill_health}"
+        },
+        {
+          "label": "Compensation incl. benefits",
+          "value": "{compensation_health}"
+        },
+        {
+          "label": "Share of GDP",
+          "value": "{va_share_health}"
+        }
+      ],
+      "effects": [
+        {
+          "label": "Import content",
+          "value": "{io_import_content_industry_health}"
+        },
+        {
+          "label": "US value added",
+          "value": "{io_domestic_va_share_industry_health}"
+        },
+        {
+          "label": "Wages",
+          "value": "{io_compensation_share_industry_health}"
+        },
+        {
+          "label": "Jobs supported",
+          "value": "{io_jobs_per_million_industry_health}",
+          "note": "employee jobs, 2023 prices"
+        },
+        {
+          "label": "Output multiplier",
+          "value": "{io_output_multiplier_industry_health}"
+        }
+      ],
+      "effectsNote": "Per dollar of final demand for this industry's output. Ratios from BEA's 2023 input-output tables (the latest annual tables), our calculation, including supply chains. Value added includes production taxes, so imports and US value added add up to 100%. Jobs are employee jobs at 2023 prices."
+    },
+    {
+      "id": "i-public",
+      "variant": "item",
+      "group": "industries",
+      "tone": "green",
+      "icon": "graduation-cap",
+      "title": "Government and education",
+      "value": "{va_public_services}",
+      "summary": "Federal, state and local government, the military and private schools and colleges",
+      "x": 2082,
+      "y": 251,
+      "share": "va_public_services/va_total",
+      "body": [
+        "Government value added is mainly the pay of its {general_government_employees} employees, including {military_personnel} in the military, plus depreciation. State and local government ({va_state_local_government}) is twice the size of federal ({va_federal_government}). Private schools and universities added {va_education}."
+      ],
+      "w": 300,
+      "h": 196,
+      "people": "{emp_public_services} employees · {wage_public_services}",
+      "stats": [
+        {
+          "label": "Employees",
+          "value": "{emp_public_services}"
+        },
+        {
+          "label": "Full-time equivalents",
+          "value": "{fte_public_services}"
+        },
+        {
+          "label": "Average pay per full-time job",
+          "value": "{wage_public_services}"
+        },
+        {
+          "label": "Wage bill",
+          "value": "{wagebill_public_services}"
+        },
+        {
+          "label": "Compensation incl. benefits",
+          "value": "{compensation_public_services}"
+        },
+        {
+          "label": "Share of GDP",
+          "value": "{va_share_public_services}"
+        }
+      ]
+    },
+    {
+      "id": "i-business",
+      "variant": "item",
+      "group": "industries",
+      "tone": "green",
+      "icon": "briefcase",
+      "title": "Professional and business services",
+      "value": "{va_business_services}",
+      "summary": "Law, consulting, accounting, engineering, IT services, head offices, staffing",
+      "x": 2730,
+      "y": 31,
+      "share": "va_business_services/va_total",
+      "body": [
+        "Legal services added {va_legal}, computer systems design {va_computer_systems_design}, company head offices {va_management_companies} and administrative and support services, including temp agencies, {va_admin_support}.",
+        "{emp_computer_systems_design} people work in computer systems design and {emp_admin_support} in administrative and support services."
+      ],
+      "w": 300,
+      "h": 196,
+      "people": "{emp_business_services} employees · {wage_business_services}",
+      "stats": [
+        {
+          "label": "Employees",
+          "value": "{emp_business_services}"
+        },
+        {
+          "label": "Full-time equivalents",
+          "value": "{fte_business_services}"
+        },
+        {
+          "label": "Average pay per full-time job",
+          "value": "{wage_business_services}"
+        },
+        {
+          "label": "Wage bill",
+          "value": "{wagebill_business_services}"
+        },
+        {
+          "label": "Compensation incl. benefits",
+          "value": "{compensation_business_services}"
+        },
+        {
+          "label": "Share of GDP",
+          "value": "{va_share_business_services}"
+        }
+      ],
+      "effects": [
+        {
+          "label": "Import content",
+          "value": "{io_import_content_industry_professional_scientific}"
+        },
+        {
+          "label": "US value added",
+          "value": "{io_domestic_va_share_industry_professional_scientific}"
+        },
+        {
+          "label": "Wages",
+          "value": "{io_compensation_share_industry_professional_scientific}"
+        },
+        {
+          "label": "Jobs supported",
+          "value": "{io_jobs_per_million_industry_professional_scientific}",
+          "note": "employee jobs, 2023 prices"
+        },
+        {
+          "label": "Output multiplier",
+          "value": "{io_output_multiplier_industry_professional_scientific}"
+        }
+      ],
+      "effectsNote": "Per dollar of final demand for this industry's output. Ratios from BEA's 2023 input-output tables (the latest annual tables), our calculation, including supply chains. Value added includes production taxes, so imports and US value added add up to 100%. Jobs are employee jobs at 2023 prices."
+    },
+    {
+      "id": "i-wholesale",
+      "variant": "item",
+      "group": "industries",
+      "tone": "green",
+      "icon": "store",
+      "title": "Wholesale and retail trade",
+      "value": "{va_wholesale_retail}",
+      "summary": "Wholesalers, supermarkets, car dealers, Amazon and Walmart",
+      "x": 2406,
+      "y": 251,
+      "share": "va_wholesale_retail/va_total",
+      "body": [
+        "Wholesale added {va_wholesale} and retail {va_retail}; retail employs {emp_retail} people. Their value added is the margin on what they sell, much of it imported goods."
+      ],
+      "w": 300,
+      "h": 196,
+      "people": "{emp_wholesale_retail} employees · {wage_wholesale_retail}",
+      "stats": [
+        {
+          "label": "Employees",
+          "value": "{emp_wholesale_retail}"
+        },
+        {
+          "label": "Full-time equivalents",
+          "value": "{fte_wholesale_retail}"
+        },
+        {
+          "label": "Average pay per full-time job",
+          "value": "{wage_wholesale_retail}"
+        },
+        {
+          "label": "Wage bill",
+          "value": "{wagebill_wholesale_retail}"
+        },
+        {
+          "label": "Compensation incl. benefits",
+          "value": "{compensation_wholesale_retail}"
+        },
+        {
+          "label": "Share of GDP",
+          "value": "{va_share_wholesale_retail}"
+        }
+      ],
+      "effects": [
+        {
+          "label": "Import content",
+          "value": "{io_import_content_industry_wholesale}"
+        },
+        {
+          "label": "US value added",
+          "value": "{io_domestic_va_share_industry_wholesale}"
+        },
+        {
+          "label": "Wages",
+          "value": "{io_compensation_share_industry_wholesale}"
+        },
+        {
+          "label": "Jobs supported",
+          "value": "{io_jobs_per_million_industry_wholesale}",
+          "note": "employee jobs, 2023 prices"
+        },
+        {
+          "label": "Output multiplier",
+          "value": "{io_output_multiplier_industry_wholesale}"
+        }
+      ],
+      "effectsNote": "Per dollar of final demand for this industry's output. Ratios from BEA's 2023 input-output tables (the latest annual tables), our calculation, including supply chains. Value added includes production taxes, so imports and US value added add up to 100%. Jobs are employee jobs at 2023 prices."
+    },
+    {
+      "id": "i-manufacturing",
+      "variant": "item",
+      "group": "industries",
+      "tone": "green",
+      "icon": "factory",
+      "title": "Manufacturing",
+      "value": "{va_manufacturing}",
+      "summary": "Chemicals and drugs, chips and electronics, food, cars, aircraft, refining",
+      "x": 2730,
+      "y": 251,
+      "share": "va_manufacturing/va_total",
+      "body": [
+        "Chemicals including pharmaceuticals added {va_mfg_chemicals}, food and drink {va_mfg_food}, computers and electronics {va_mfg_computers_electronics}, aircraft and other transport equipment {va_mfg_aerospace_other_transport}, cars and parts {va_mfg_vehicles}, machinery {va_mfg_machinery} and refining {va_mfg_petroleum}.",
+        "Factories employ {emp_manufacturing} people, under a tenth of jobs. The 2025 tariffs were meant to bring production home; they also raised the cost of imported parts and materials."
+      ],
+      "w": 300,
+      "h": 196,
+      "people": "{emp_manufacturing} employees · {wage_manufacturing}",
+      "stats": [
+        {
+          "label": "Employees",
+          "value": "{emp_manufacturing}"
+        },
+        {
+          "label": "Full-time equivalents",
+          "value": "{fte_manufacturing}"
+        },
+        {
+          "label": "Average pay per full-time job",
+          "value": "{wage_manufacturing}"
+        },
+        {
+          "label": "Wage bill",
+          "value": "{wagebill_manufacturing}"
+        },
+        {
+          "label": "Compensation incl. benefits",
+          "value": "{compensation_manufacturing}"
+        },
+        {
+          "label": "Share of GDP",
+          "value": "{va_share_manufacturing}"
+        }
+      ],
+      "effects": [
+        {
+          "label": "Import content",
+          "value": "{io_import_content_industry_manufacturing}"
+        },
+        {
+          "label": "US value added",
+          "value": "{io_domestic_va_share_industry_manufacturing}"
+        },
+        {
+          "label": "Wages",
+          "value": "{io_compensation_share_industry_manufacturing}"
+        },
+        {
+          "label": "Jobs supported",
+          "value": "{io_jobs_per_million_industry_manufacturing}",
+          "note": "employee jobs, 2023 prices"
+        },
+        {
+          "label": "Output multiplier",
+          "value": "{io_output_multiplier_industry_manufacturing}"
+        }
+      ],
+      "effectsNote": "Per dollar of final demand for this industry's output. Ratios from BEA's 2023 input-output tables (the latest annual tables), our calculation, including supply chains. Value added includes production taxes, so imports and US value added add up to 100%. Jobs are employee jobs at 2023 prices."
+    },
+    {
+      "id": "i-realestate",
+      "variant": "item",
+      "group": "industries",
+      "tone": "green",
+      "icon": "building",
+      "title": "Real estate",
+      "value": "{va_real_estate}",
+      "summary": "Landlords, developers and the rent homeowners would pay themselves",
+      "x": 2406,
+      "y": 31,
+      "share": "va_real_estate/va_total",
+      "body": [
+        "Most of it is housing ({va_ownership_dwellings}), including the imputed rent of homeowners, which is counted as if they rented their homes from themselves. It has few workers ({emp_real_estate})."
+      ],
+      "w": 300,
+      "h": 196,
+      "people": "{emp_real_estate} employees · {wage_real_estate}",
+      "stats": [
+        {
+          "label": "Employees",
+          "value": "{emp_real_estate}"
+        },
+        {
+          "label": "Full-time equivalents",
+          "value": "{fte_real_estate}"
+        },
+        {
+          "label": "Average pay per full-time job",
+          "value": "{wage_real_estate}"
+        },
+        {
+          "label": "Wage bill",
+          "value": "{wagebill_real_estate}"
+        },
+        {
+          "label": "Compensation incl. benefits",
+          "value": "{compensation_real_estate}"
+        },
+        {
+          "label": "Share of GDP",
+          "value": "{va_share_real_estate}"
+        }
+      ],
+      "effects": [
+        {
+          "label": "Import content",
+          "value": "{io_import_content_industry_real_estate}"
+        },
+        {
+          "label": "US value added",
+          "value": "{io_domestic_va_share_industry_real_estate}"
+        },
+        {
+          "label": "Wages",
+          "value": "{io_compensation_share_industry_real_estate}"
+        },
+        {
+          "label": "Jobs supported",
+          "value": "{io_jobs_per_million_industry_real_estate}",
+          "note": "employee jobs, 2023 prices"
+        },
+        {
+          "label": "Output multiplier",
+          "value": "{io_output_multiplier_industry_real_estate}"
+        }
+      ],
+      "effectsNote": "Per dollar of final demand for this industry's output. Ratios from BEA's 2023 input-output tables (the latest annual tables), our calculation, including supply chains. Value added includes production taxes, so imports and US value added add up to 100%. Jobs are employee jobs at 2023 prices."
+    },
+    {
+      "id": "i-finance",
+      "variant": "item",
+      "group": "industries",
+      "tone": "green",
+      "icon": "landmark",
+      "title": "Finance and insurance",
+      "value": "{va_finance}",
+      "summary": "Banks, Wall Street, asset managers and insurers, including health insurers",
+      "x": 2082,
+      "y": 471,
+      "share": "va_finance/va_total",
+      "body": [
+        "Banking and credit added {va_banking}, securities and investment {va_securities}, insurance {va_insurance}. Health insurers such as UnitedHealth are counted here; they administer employer plans and Medicare Advantage."
+      ],
+      "w": 300,
+      "h": 196,
+      "people": "{emp_finance} employees · {wage_finance}",
+      "stats": [
+        {
+          "label": "Employees",
+          "value": "{emp_finance}"
+        },
+        {
+          "label": "Full-time equivalents",
+          "value": "{fte_finance}"
+        },
+        {
+          "label": "Average pay per full-time job",
+          "value": "{wage_finance}"
+        },
+        {
+          "label": "Wage bill",
+          "value": "{wagebill_finance}"
+        },
+        {
+          "label": "Compensation incl. benefits",
+          "value": "{compensation_finance}"
+        },
+        {
+          "label": "Share of GDP",
+          "value": "{va_share_finance}"
+        }
+      ],
+      "effects": [
+        {
+          "label": "Import content",
+          "value": "{io_import_content_industry_finance}"
+        },
+        {
+          "label": "US value added",
+          "value": "{io_domestic_va_share_industry_finance}"
+        },
+        {
+          "label": "Wages",
+          "value": "{io_compensation_share_industry_finance}"
+        },
+        {
+          "label": "Jobs supported",
+          "value": "{io_jobs_per_million_industry_finance}",
+          "note": "employee jobs, 2023 prices"
+        },
+        {
+          "label": "Output multiplier",
+          "value": "{io_output_multiplier_industry_finance}"
+        }
+      ],
+      "effectsNote": "Per dollar of final demand for this industry's output. Ratios from BEA's 2023 input-output tables (the latest annual tables), our calculation, including supply chains. Value added includes production taxes, so imports and US value added add up to 100%. Jobs are employee jobs at 2023 prices."
+    },
+    {
+      "id": "i-construction",
+      "variant": "item",
+      "group": "industries",
+      "tone": "green",
+      "icon": "hard-hat",
+      "title": "Construction",
+      "value": "{va_construction}",
+      "summary": "Homes, factories, data centres, roads",
+      "x": 2082,
+      "y": 691,
+      "share": "va_construction/va_total",
+      "body": [
+        "Residential investment was {residential_investment}; building data centres took {data_center_investment} in 2025, up from {data_center_investment_2024}. Many construction workers are self-employed and not in the employee count."
+      ],
+      "w": 300,
+      "h": 196,
+      "people": "{emp_construction} employees · {wage_construction}",
+      "stats": [
+        {
+          "label": "Employees",
+          "value": "{emp_construction}"
+        },
+        {
+          "label": "Full-time equivalents",
+          "value": "{fte_construction}"
+        },
+        {
+          "label": "Average pay per full-time job",
+          "value": "{wage_construction}"
+        },
+        {
+          "label": "Wage bill",
+          "value": "{wagebill_construction}"
+        },
+        {
+          "label": "Compensation incl. benefits",
+          "value": "{compensation_construction}"
+        },
+        {
+          "label": "Share of GDP",
+          "value": "{va_share_construction}"
+        }
+      ],
+      "effects": [
+        {
+          "label": "Import content",
+          "value": "{io_import_content_industry_construction}"
+        },
+        {
+          "label": "US value added",
+          "value": "{io_domestic_va_share_industry_construction}"
+        },
+        {
+          "label": "Wages",
+          "value": "{io_compensation_share_industry_construction}"
+        },
+        {
+          "label": "Jobs supported",
+          "value": "{io_jobs_per_million_industry_construction}",
+          "note": "employee jobs, 2023 prices"
+        },
+        {
+          "label": "Output multiplier",
+          "value": "{io_output_multiplier_industry_construction}"
+        }
+      ],
+      "effectsNote": "Per dollar of final demand for this industry's output. Ratios from BEA's 2023 input-output tables (the latest annual tables), our calculation, including supply chains. Value added includes production taxes, so imports and US value added add up to 100%. Jobs are employee jobs at 2023 prices."
+    },
+    {
+      "id": "i-infocomm",
+      "variant": "item",
+      "group": "industries",
+      "tone": "green",
+      "icon": "network",
+      "title": "Information",
+      "value": "{va_info_comm}",
+      "summary": "Software, telecoms, internet search and social media, film and publishing",
+      "x": 2730,
+      "y": 471,
+      "share": "va_info_comm/va_total",
+      "body": [
+        "Software publishing added {va_software_publishing}, data processing, hosting, internet publishing and search {va_data_processing_internet}, telecoms and broadcasting {va_telecom}. With {emp_info_comm} employees it is one of the best-paid industries."
+      ],
+      "w": 300,
+      "h": 196,
+      "people": "{emp_info_comm} employees · {wage_info_comm}",
+      "stats": [
+        {
+          "label": "Employees",
+          "value": "{emp_info_comm}"
+        },
+        {
+          "label": "Full-time equivalents",
+          "value": "{fte_info_comm}"
+        },
+        {
+          "label": "Average pay per full-time job",
+          "value": "{wage_info_comm}"
+        },
+        {
+          "label": "Wage bill",
+          "value": "{wagebill_info_comm}"
+        },
+        {
+          "label": "Compensation incl. benefits",
+          "value": "{compensation_info_comm}"
+        },
+        {
+          "label": "Share of GDP",
+          "value": "{va_share_info_comm}"
+        }
+      ],
+      "effects": [
+        {
+          "label": "Import content",
+          "value": "{io_import_content_industry_ict}"
+        },
+        {
+          "label": "US value added",
+          "value": "{io_domestic_va_share_industry_ict}"
+        },
+        {
+          "label": "Wages",
+          "value": "{io_compensation_share_industry_ict}"
+        },
+        {
+          "label": "Jobs supported",
+          "value": "{io_jobs_per_million_industry_ict}",
+          "note": "employee jobs, 2023 prices"
+        },
+        {
+          "label": "Output multiplier",
+          "value": "{io_output_multiplier_industry_ict}"
+        }
+      ],
+      "effectsNote": "Per dollar of final demand for this industry's output. Ratios from BEA's 2023 input-output tables (the latest annual tables), our calculation, including supply chains. Value added includes production taxes, so imports and US value added add up to 100%. Jobs are employee jobs at 2023 prices."
+    },
+    {
+      "id": "i-transport",
+      "variant": "item",
+      "group": "industries",
+      "tone": "green",
+      "icon": "truck",
+      "title": "Transportation and warehousing",
+      "value": "{va_transport}",
+      "summary": "Trucking, airlines, railroads, pipelines, warehouses and delivery",
+      "x": 2406,
+      "y": 691,
+      "share": "va_transport/va_total",
+      "body": [
+        "Trucking added {va_truck_transport}, airlines {va_air_transport}, warehousing {va_warehousing}. Trucking employs {emp_trucking} and warehousing {emp_warehousing}."
+      ],
+      "w": 300,
+      "h": 196,
+      "people": "{emp_transport} employees · {wage_transport}",
+      "stats": [
+        {
+          "label": "Employees",
+          "value": "{emp_transport}"
+        },
+        {
+          "label": "Full-time equivalents",
+          "value": "{fte_transport}"
+        },
+        {
+          "label": "Average pay per full-time job",
+          "value": "{wage_transport}"
+        },
+        {
+          "label": "Wage bill",
+          "value": "{wagebill_transport}"
+        },
+        {
+          "label": "Compensation incl. benefits",
+          "value": "{compensation_transport}"
+        },
+        {
+          "label": "Share of GDP",
+          "value": "{va_share_transport}"
+        }
+      ],
+      "effects": [
+        {
+          "label": "Import content",
+          "value": "{io_import_content_industry_transport}"
+        },
+        {
+          "label": "US value added",
+          "value": "{io_domestic_va_share_industry_transport}"
+        },
+        {
+          "label": "Wages",
+          "value": "{io_compensation_share_industry_transport}"
+        },
+        {
+          "label": "Jobs supported",
+          "value": "{io_jobs_per_million_industry_transport}",
+          "note": "employee jobs, 2023 prices"
+        },
+        {
+          "label": "Output multiplier",
+          "value": "{io_output_multiplier_industry_transport}"
+        }
+      ],
+      "effectsNote": "Per dollar of final demand for this industry's output. Ratios from BEA's 2023 input-output tables (the latest annual tables), our calculation, including supply chains. Value added includes production taxes, so imports and US value added add up to 100%. Jobs are employee jobs at 2023 prices."
+    },
+    {
+      "id": "i-mining",
+      "variant": "item",
+      "group": "industries",
+      "tone": "green",
+      "icon": "flame",
+      "title": "Oil, gas, mining and utilities",
+      "value": "{va_mining_energy}",
+      "summary": "Shale oil and gas, coal and metals, power and water utilities",
+      "x": 2406,
+      "y": 911,
+      "share": "va_mining_energy/va_total",
+      "body": [
+        "Oil and gas extraction added {va_oil_gas}: the US is the world's largest oil and gas producer and a net energy exporter. Utilities added {va_utilities}; investment in power plants and grids was {electric_power_investment}, pushed up by demand from data centres."
+      ],
+      "w": 300,
+      "h": 196,
+      "people": "{emp_mining_energy} employees · {wage_mining_energy}",
+      "stats": [
+        {
+          "label": "Employees",
+          "value": "{emp_mining_energy}"
+        },
+        {
+          "label": "Full-time equivalents",
+          "value": "{fte_mining_energy}"
+        },
+        {
+          "label": "Average pay per full-time job",
+          "value": "{wage_mining_energy}"
+        },
+        {
+          "label": "Wage bill",
+          "value": "{wagebill_mining_energy}"
+        },
+        {
+          "label": "Compensation incl. benefits",
+          "value": "{compensation_mining_energy}"
+        },
+        {
+          "label": "Share of GDP",
+          "value": "{va_share_mining_energy}"
+        }
+      ],
+      "effects": [
+        {
+          "label": "Import content",
+          "value": "{io_import_content_industry_mining_energy}"
+        },
+        {
+          "label": "US value added",
+          "value": "{io_domestic_va_share_industry_mining_energy}"
+        },
+        {
+          "label": "Wages",
+          "value": "{io_compensation_share_industry_mining_energy}"
+        },
+        {
+          "label": "Jobs supported",
+          "value": "{io_jobs_per_million_industry_mining_energy}",
+          "note": "employee jobs, 2023 prices"
+        },
+        {
+          "label": "Output multiplier",
+          "value": "{io_output_multiplier_industry_mining_energy}"
+        }
+      ],
+      "effectsNote": "Per dollar of final demand for this industry's output. Ratios from BEA's 2023 input-output tables (the latest annual tables), our calculation, including supply chains. Value added includes production taxes, so imports and US value added add up to 100%. Jobs are employee jobs at 2023 prices."
+    },
+    {
+      "id": "i-accommodation",
+      "variant": "item",
+      "group": "industries",
+      "tone": "green",
+      "icon": "utensils-crossed",
+      "title": "Restaurants and hotels",
+      "value": "{va_accommodation_food}",
+      "summary": "Restaurants, bars, fast food and hotels",
+      "x": 2730,
+      "y": 691,
+      "share": "va_accommodation_food/va_total",
+      "body": [
+        "Restaurants and bars added {va_food_services} and employ {emp_restaurants} people, many part-time and paid partly in tips, so pay per full-time job is the lowest of any industry."
+      ],
+      "w": 300,
+      "h": 196,
+      "people": "{emp_accommodation_food} employees · {wage_accommodation_food}",
+      "stats": [
+        {
+          "label": "Employees",
+          "value": "{emp_accommodation_food}"
+        },
+        {
+          "label": "Full-time equivalents",
+          "value": "{fte_accommodation_food}"
+        },
+        {
+          "label": "Average pay per full-time job",
+          "value": "{wage_accommodation_food}"
+        },
+        {
+          "label": "Wage bill",
+          "value": "{wagebill_accommodation_food}"
+        },
+        {
+          "label": "Compensation incl. benefits",
+          "value": "{compensation_accommodation_food}"
+        },
+        {
+          "label": "Share of GDP",
+          "value": "{va_share_accommodation_food}"
+        }
+      ],
+      "effects": [
+        {
+          "label": "Import content",
+          "value": "{io_import_content_industry_accommodation_food}"
+        },
+        {
+          "label": "US value added",
+          "value": "{io_domestic_va_share_industry_accommodation_food}"
+        },
+        {
+          "label": "Wages",
+          "value": "{io_compensation_share_industry_accommodation_food}"
+        },
+        {
+          "label": "Jobs supported",
+          "value": "{io_jobs_per_million_industry_accommodation_food}",
+          "note": "employee jobs, 2023 prices"
+        },
+        {
+          "label": "Output multiplier",
+          "value": "{io_output_multiplier_industry_accommodation_food}"
+        }
+      ],
+      "effectsNote": "Per dollar of final demand for this industry's output. Ratios from BEA's 2023 input-output tables (the latest annual tables), our calculation, including supply chains. Value added includes production taxes, so imports and US value added add up to 100%. Jobs are employee jobs at 2023 prices."
+    },
+    {
+      "id": "i-other",
+      "variant": "item",
+      "group": "industries",
+      "tone": "green",
+      "icon": "wrench",
+      "title": "Recreation and other services",
+      "value": "{va_other}",
+      "summary": "Repair shops, hair salons, gyms, casinos, sports, museums, churches",
+      "x": 2082,
+      "y": 911,
+      "share": "va_other/va_total",
+      "body": [
+        "Many of these businesses are small and run by their owners, who are not counted as employees."
+      ],
+      "w": 300,
+      "h": 196,
+      "people": "{emp_other} employees · {wage_other}",
+      "stats": [
+        {
+          "label": "Employees",
+          "value": "{emp_other}"
+        },
+        {
+          "label": "Full-time equivalents",
+          "value": "{fte_other}"
+        },
+        {
+          "label": "Average pay per full-time job",
+          "value": "{wage_other}"
+        },
+        {
+          "label": "Wage bill",
+          "value": "{wagebill_other}"
+        },
+        {
+          "label": "Compensation incl. benefits",
+          "value": "{compensation_other}"
+        },
+        {
+          "label": "Share of GDP",
+          "value": "{va_share_other}"
+        }
+      ]
+    },
+    {
+      "id": "i-agriculture",
+      "variant": "item",
+      "group": "industries",
+      "tone": "green",
+      "icon": "wheat",
+      "title": "Agriculture",
+      "value": "{va_agriculture}",
+      "summary": "Corn, soybeans, cattle and dairy, forestry and fishing",
+      "x": 2730,
+      "y": 911,
+      "share": "va_agriculture/va_total",
+      "body": [
+        "Farms are a small part of GDP but a large exporter: agricultural exports were {exports_agricultural_goods}. Most farm work is done by owners and family members, who are not counted as employees."
+      ],
+      "w": 300,
+      "h": 196,
+      "people": "{emp_agriculture} employees · {wage_agriculture}",
+      "stats": [
+        {
+          "label": "Employees",
+          "value": "{emp_agriculture}"
+        },
+        {
+          "label": "Full-time equivalents",
+          "value": "{fte_agriculture}"
+        },
+        {
+          "label": "Average pay per full-time job",
+          "value": "{wage_agriculture}"
+        },
+        {
+          "label": "Wage bill",
+          "value": "{wagebill_agriculture}"
+        },
+        {
+          "label": "Compensation incl. benefits",
+          "value": "{compensation_agriculture}"
+        },
+        {
+          "label": "Share of GDP",
+          "value": "{va_share_agriculture}"
+        }
+      ],
+      "effects": [
+        {
+          "label": "Import content",
+          "value": "{io_import_content_industry_agriculture}"
+        },
+        {
+          "label": "US value added",
+          "value": "{io_domestic_va_share_industry_agriculture}"
+        },
+        {
+          "label": "Wages",
+          "value": "{io_compensation_share_industry_agriculture}"
+        },
+        {
+          "label": "Jobs supported",
+          "value": "{io_jobs_per_million_industry_agriculture}",
+          "note": "employee jobs, 2023 prices"
+        },
+        {
+          "label": "Output multiplier",
+          "value": "{io_output_multiplier_industry_agriculture}"
+        }
+      ],
+      "effectsNote": "Per dollar of final demand for this industry's output. Ratios from BEA's 2023 input-output tables (the latest annual tables), our calculation, including supply chains. Value added includes production taxes, so imports and US value added add up to 100%. Jobs are employee jobs at 2023 prices."
+    },
+    {
+      "id": "x-goods",
+      "variant": "item",
+      "group": "exports",
+      "tone": "violet",
+      "icon": "package",
+      "title": "Goods",
+      "value": "{exports_goods}",
+      "summary": "National accounts; customs records {exports_goods_customs_total}",
+      "x": -327,
+      "y": 1350,
+      "share": "exports_goods/exports_goods_services",
+      "body": [
+        "The biggest goods exports are industrial supplies such as oil, gas and chemicals ({exports_industrial_supplies}) and capital goods such as aircraft, machines and chips ({exports_capital_goods})."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "x-services",
+      "variant": "item",
+      "group": "exports",
+      "tone": "violet",
+      "icon": "cloud",
+      "title": "Services",
+      "value": "{exports_services}",
+      "summary": "Licences, finance, software, travel and education",
+      "x": -3,
+      "y": 1350,
+      "share": "exports_services/exports_goods_services",
+      "body": [
+        "The US sells more services than it buys: the surplus was {services_trade_surplus} in 2025, offsetting part of the goods deficit."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "x-energy",
+      "variant": "item",
+      "group": "exports",
+      "tone": "violet",
+      "icon": "fuel",
+      "title": "Oil, gas and fuels",
+      "value": "{exports_petroleum}",
+      "summary": "Crude oil, refined products and LNG from the shale boom",
+      "x": 321,
+      "y": 1350,
+      "share": "exports_petroleum/exports_goods",
+      "body": [],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "x-aircraft",
+      "variant": "item",
+      "group": "exports",
+      "tone": "violet",
+      "icon": "plane",
+      "title": "Aircraft and engines",
+      "value": "{exports_civilian_aircraft}",
+      "summary": "Boeing jets, GE and Pratt & Whitney engines and parts",
+      "x": 645,
+      "y": 1350,
+      "share": "exports_civilian_aircraft/exports_goods",
+      "body": [],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "x-chips",
+      "variant": "item",
+      "group": "exports",
+      "tone": "violet",
+      "icon": "microchip",
+      "title": "Chips, computers and telecom gear",
+      "value": "{exports_tech_goods}",
+      "summary": "Semiconductors {exports_semiconductors}, computers {exports_computers}",
+      "x": -327,
+      "y": 1570,
+      "share": "exports_tech_goods/exports_goods",
+      "body": [],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "x-pharma",
+      "variant": "item",
+      "group": "exports",
+      "tone": "violet",
+      "icon": "pill",
+      "title": "Medicines",
+      "value": "{exports_pharma}",
+      "summary": "Pharmaceuticals and vitamins",
+      "x": -3,
+      "y": 1570,
+      "share": "exports_pharma/exports_goods",
+      "body": [],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "x-food",
+      "variant": "item",
+      "group": "exports",
+      "tone": "violet",
+      "icon": "wheat",
+      "title": "Food and farm products",
+      "value": "{exports_food}",
+      "summary": "Soybeans, corn, meat, nuts",
+      "x": 321,
+      "y": 1570,
+      "share": "exports_food/exports_goods",
+      "body": [],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "x-autos",
+      "variant": "item",
+      "group": "exports",
+      "tone": "violet",
+      "icon": "car",
+      "title": "Cars and parts",
+      "value": "{exports_autos}",
+      "summary": "Mostly to Canada and Mexico within North American supply chains",
+      "x": 645,
+      "y": 1570,
+      "share": "exports_autos/exports_goods",
+      "body": [],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "x-ip",
+      "variant": "item",
+      "group": "exports",
+      "tone": "violet",
+      "icon": "key-round",
+      "title": "Licences and royalties",
+      "value": "{svc_exp_ip_charges}",
+      "summary": "Software, film, brands, patents",
+      "x": -327,
+      "y": 1790,
+      "share": "svc_exp_ip_charges/exports_services",
+      "body": [
+        "Foreigners pay to use US software, films, brands and patents. Much of it is paid to US multinationals' affiliates, so where the profit is booked can shape the number."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "x-finance",
+      "variant": "item",
+      "group": "exports",
+      "tone": "violet",
+      "icon": "banknote",
+      "title": "Financial services",
+      "value": "{exp_financial_services}",
+      "summary": "Wall Street fees, asset management, card networks",
+      "x": -3,
+      "y": 1790,
+      "share": "exp_financial_services/exports_services",
+      "body": [],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "x-business",
+      "variant": "item",
+      "group": "exports",
+      "tone": "violet",
+      "icon": "briefcase",
+      "title": "Business and IT services",
+      "value": "{exp_prof_admin_services}",
+      "summary": "Consulting, legal, engineering, R&D; computer and information services {exp_info_comm}",
+      "x": 321,
+      "y": 1790,
+      "share": "exp_prof_admin_services/exports_services",
+      "body": [],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "x-tourism",
+      "variant": "item",
+      "group": "exports",
+      "tone": "violet",
+      "icon": "plane-landing",
+      "title": "Visitors and students",
+      "value": "{exports_tourism}",
+      "summary": "Spending by foreign tourists and students in the US; education alone {exports_education}",
+      "x": 645,
+      "y": 1790,
+      "share": "exports_tourism/exports_services",
+      "body": [],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "m-goods",
+      "variant": "item",
+      "group": "imports",
+      "tone": "violet",
+      "icon": "package",
+      "title": "Goods",
+      "value": "{imports_goods}",
+      "summary": "National accounts; customs records {imports_goods_customs_total}",
+      "x": 1057,
+      "y": 1350,
+      "share": "imports_goods/imports_goods_services",
+      "body": [],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "m-services",
+      "variant": "item",
+      "group": "imports",
+      "tone": "violet",
+      "icon": "cloud",
+      "title": "Services",
+      "value": "{imports_services}",
+      "summary": "Travel, insurance, transport, business services",
+      "x": 1381,
+      "y": 1350,
+      "share": "imports_services/imports_goods_services",
+      "body": [],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "m-capital",
+      "variant": "item",
+      "group": "imports",
+      "tone": "violet",
+      "icon": "cog",
+      "title": "Machines and equipment",
+      "value": "{imports_investment_goods}",
+      "summary": "Capital goods: industrial machines, computers, telecom equipment",
+      "x": 1705,
+      "y": 1350,
+      "share": "imports_investment_goods/imports_goods",
+      "body": [],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "m-chips",
+      "variant": "item",
+      "group": "imports",
+      "tone": "violet",
+      "icon": "server",
+      "title": "Computers and servers",
+      "value": "{hightech_goods_imports}",
+      "summary": "up from {imports_computers_2024} in 2024, mostly servers for AI data centres",
+      "x": 2029,
+      "y": 1350,
+      "share": "hightech_goods_imports/imports_goods",
+      "body": [
+        "Imports of computers jumped in 2025 as data centres were filled with AI servers, much of them assembled in Mexico and Taiwan. Semiconductors ({imports_semiconductors}) and telecom equipment including phones ({imports_telecom_equipment}) came on top."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "m-consumer",
+      "variant": "item",
+      "group": "imports",
+      "tone": "violet",
+      "icon": "shopping-bag",
+      "title": "Consumer goods",
+      "value": "{imports_consumer_goods}",
+      "summary": "Phones, clothes, toys, furniture, appliances, medicines",
+      "x": 1057,
+      "y": 1570,
+      "share": "imports_consumer_goods/imports_goods",
+      "body": [
+        "Clothing, shoes and household textiles {imports_apparel}; phones and other household goods {imports_cellphones_household}."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "m-autos",
+      "variant": "item",
+      "group": "imports",
+      "tone": "violet",
+      "icon": "car",
+      "title": "Cars and parts",
+      "value": "{imports_autos}",
+      "summary": "From Mexico, Japan, Canada, Korea and Germany",
+      "x": 1381,
+      "y": 1570,
+      "share": "imports_autos/imports_goods",
+      "body": [
+        "Finished vehicles {imports_cars}. Cars and parts cross the Mexican and Canadian borders several times during production."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "m-pharma",
+      "variant": "item",
+      "group": "imports",
+      "tone": "violet",
+      "icon": "pill",
+      "title": "Medicines",
+      "value": "{imports_pharma}",
+      "summary": "Mostly from Ireland, Switzerland and other European plants of drug companies",
+      "x": 1705,
+      "y": 1570,
+      "share": "imports_pharma/imports_goods",
+      "body": [],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "m-inputs",
+      "variant": "item",
+      "group": "imports",
+      "tone": "violet",
+      "icon": "factory",
+      "title": "Industrial supplies",
+      "value": "{imports_raw_materials}",
+      "summary": "Metals, chemicals, building materials, fuels",
+      "x": 2029,
+      "y": 1570,
+      "share": "imports_raw_materials/imports_goods",
+      "body": [
+        "Includes oil and refined products ({imports_crude_oil}); the US imports heavy crude, mostly from Canada, while exporting light shale oil."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "m-food",
+      "variant": "item",
+      "group": "imports",
+      "tone": "violet",
+      "icon": "shopping-basket",
+      "title": "Food and drink",
+      "value": "{imports_food_agri}",
+      "summary": "Fruit and vegetables from Mexico, wine, coffee, seafood",
+      "x": 1057,
+      "y": 1790,
+      "share": "imports_food_agri/imports_goods",
+      "body": [],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "m-travel",
+      "variant": "item",
+      "group": "imports",
+      "tone": "violet",
+      "icon": "luggage",
+      "title": "Travel abroad",
+      "value": "{svc_imp_travel}",
+      "summary": "Spending by Americans abroad",
+      "x": 1381,
+      "y": 1790,
+      "share": "svc_imp_travel/imports_services",
+      "body": [],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "m-insurance",
+      "variant": "item",
+      "group": "imports",
+      "tone": "violet",
+      "icon": "shield-check",
+      "title": "Insurance and finance",
+      "value": "{svc_imp_insurance}",
+      "summary": "Reinsurance from Bermuda and Europe; financial services {svc_imp_financial}",
+      "x": 1705,
+      "y": 1790,
+      "share": "svc_imp_insurance/imports_services",
+      "body": [],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "m-business",
+      "variant": "item",
+      "group": "imports",
+      "tone": "violet",
+      "icon": "building-2",
+      "title": "Business services",
+      "value": "{svc_imp_business}",
+      "summary": "Consulting, IT and back-office services, licences {svc_imp_ip_charges}",
+      "x": 2029,
+      "y": 1790,
+      "share": "svc_imp_business/imports_services",
+      "body": [],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "p-tariffs",
+      "variant": "item",
+      "group": "partners",
+      "tone": "red",
+      "icon": "badge-dollar-sign",
+      "title": "Tariffs",
+      "value": "{customs_duties}",
+      "summary": "customs duties in 2025, up from {customs_duties_2024} in 2024",
+      "stats": [
+        {
+          "label": "Customs duties, 2025 (NIPA)",
+          "value": "{customs_duties}"
+        },
+        {
+          "label": "Customs duties, 2024",
+          "value": "{customs_duties_2024}"
+        },
+        {
+          "label": "FY2025 (Treasury)",
+          "value": "{mts_fy_customs_duties}"
+        },
+        {
+          "label": "FY2024",
+          "value": "{mts_fy2024_customs_duties}"
+        }
+      ],
+      "x": 2441,
+      "y": 1350,
+      "body": [
+        "In 2025 the US raised tariffs on nearly all imports: a 10% baseline on most countries from April, higher 'reciprocal' rates for many, and sector tariffs on steel, aluminium, cars and parts. Customs receipts rose from {customs_duties_monthly_jan_2025} in January to {customs_duties_monthly_oct_2025} in October.",
+        "Importers pay the duty to the government when goods arrive; who finally bears it, foreign sellers, US firms or consumers through higher prices, depends on how prices adjust. Treasury collected {customs_duties_cal2025_mts} in calendar 2025 and {mts_fy_customs_duties} in FY2025, against {mts_fy2024_customs_duties} in FY2024."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "p-deficit",
+      "variant": "item",
+      "group": "partners",
+      "tone": "violet",
+      "icon": "scale",
+      "title": "Goods deficit, all countries",
+      "value": "{goods_deficit_customs}",
+      "summary": "Census basis: imports {imports_goods_customs_total}, exports {exports_goods_customs_total}",
+      "x": 2765,
+      "y": 1350,
+      "body": [
+        "The goods deficit with the world on Census customs records. The national accounts adjust these for coverage and timing ({goods_trade_deficit})."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "p-mexico",
+      "variant": "item",
+      "group": "partners",
+      "tone": "violet",
+      "icon": "map",
+      "title": "Mexico",
+      "value": "{goods_deficit_mexico}",
+      "summary": "deficit; the largest supplier of US goods",
+      "x": 3089,
+      "y": 1350,
+      "share": "imports_goods_mexico/imports_goods_customs_total",
+      "body": [
+        "Cars and parts, computers and servers, fruit and vegetables. Much of the trade is inside North American supply chains, and goods meeting the USMCA rules were largely spared the 2025 tariffs."
+      ],
+      "w": 300,
+      "h": 196,
+      "stats": [
+        {
+          "label": "Goods imports",
+          "value": "{imports_goods_mexico}"
+        },
+        {
+          "label": "Goods exports",
+          "value": "{exports_goods_mexico}"
+        },
+        {
+          "label": "Deficit",
+          "value": "{goods_deficit_mexico}"
+        },
+        {
+          "label": "Share of US goods imports",
+          "value": "{imports_goods_share_mexico}"
+        }
+      ]
+    },
+    {
+      "id": "p-canada",
+      "variant": "item",
+      "group": "partners",
+      "tone": "violet",
+      "icon": "trees",
+      "title": "Canada",
+      "value": "{goods_deficit_canada}",
+      "summary": "deficit, mostly oil and gas; the largest buyer of US goods",
+      "x": 2441,
+      "y": 1570,
+      "share": "imports_goods_canada/imports_goods_customs_total",
+      "body": [
+        "The US buys Canadian crude oil, gas, electricity, cars and lumber; Canada buys US machinery, cars and food. Without energy the trade is roughly balanced."
+      ],
+      "w": 300,
+      "h": 196,
+      "stats": [
+        {
+          "label": "Goods imports",
+          "value": "{imports_goods_canada}"
+        },
+        {
+          "label": "Goods exports",
+          "value": "{exports_goods_canada}"
+        },
+        {
+          "label": "Deficit",
+          "value": "{goods_deficit_canada}"
+        },
+        {
+          "label": "Share of US goods imports",
+          "value": "{imports_goods_share_canada}"
+        }
+      ]
+    },
+    {
+      "id": "p-china",
+      "variant": "item",
+      "group": "partners",
+      "tone": "violet",
+      "icon": "factory",
+      "title": "China",
+      "value": "{goods_deficit_china}",
+      "summary": "deficit, down from {goods_deficit_china_2024} in 2024 as tariffs cut imports",
+      "x": 2765,
+      "y": 1570,
+      "share": "imports_goods_china/imports_goods_customs_total",
+      "body": [
+        "Imports from China fell from {imports_goods_china_2024} in 2024 to {imports_goods_china} in 2025 under tariffs that reached triple digits in April 2025 before a truce. Part of the trade moved to Vietnam and other countries, some of it with Chinese parts."
+      ],
+      "w": 300,
+      "h": 196,
+      "stats": [
+        {
+          "label": "Goods imports",
+          "value": "{imports_goods_china}"
+        },
+        {
+          "label": "Goods exports",
+          "value": "{exports_goods_china}"
+        },
+        {
+          "label": "Deficit",
+          "value": "{goods_deficit_china}"
+        },
+        {
+          "label": "Share of US goods imports",
+          "value": "{imports_goods_share_china}"
+        }
+      ]
+    },
+    {
+      "id": "p-eu",
+      "variant": "item",
+      "group": "partners",
+      "tone": "violet",
+      "icon": "globe",
+      "title": "European Union",
+      "value": "{goods_deficit_eu}",
+      "summary": "deficit; medicines, cars and machinery from Ireland, Germany and Italy",
+      "x": 3089,
+      "y": 1570,
+      "share": "imports_goods_eu/imports_goods_customs_total",
+      "body": [],
+      "w": 300,
+      "h": 196,
+      "stats": [
+        {
+          "label": "Goods imports",
+          "value": "{imports_goods_eu}"
+        },
+        {
+          "label": "Goods exports",
+          "value": "{exports_goods_eu}"
+        },
+        {
+          "label": "Deficit",
+          "value": "{goods_deficit_eu}"
+        },
+        {
+          "label": "Share of US goods imports",
+          "value": "{imports_goods_share_eu}"
+        }
+      ]
+    },
+    {
+      "id": "p-vietnam",
+      "variant": "item",
+      "group": "partners",
+      "tone": "violet",
+      "icon": "shirt",
+      "title": "Vietnam",
+      "value": "{goods_deficit_vietnam}",
+      "summary": "deficit; electronics, furniture and clothes, much of it relocated from China",
+      "x": 2441,
+      "y": 1790,
+      "share": "imports_goods_vietnam/imports_goods_customs_total",
+      "body": [],
+      "w": 300,
+      "h": 196,
+      "stats": [
+        {
+          "label": "Goods imports",
+          "value": "{imports_goods_vietnam}"
+        },
+        {
+          "label": "Goods exports",
+          "value": "{exports_goods_vietnam}"
+        },
+        {
+          "label": "Deficit",
+          "value": "{goods_deficit_vietnam}"
+        },
+        {
+          "label": "Share of US goods imports",
+          "value": "{imports_goods_share_vietnam}"
+        }
+      ]
+    },
+    {
+      "id": "p-taiwan",
+      "variant": "item",
+      "group": "partners",
+      "tone": "violet",
+      "icon": "microchip",
+      "title": "Taiwan",
+      "value": "{goods_deficit_taiwan}",
+      "summary": "deficit; chips and AI servers",
+      "x": 2765,
+      "y": 1790,
+      "share": "imports_goods_taiwan/imports_goods_customs_total",
+      "body": [],
+      "w": 300,
+      "h": 196,
+      "stats": [
+        {
+          "label": "Goods imports",
+          "value": "{imports_goods_taiwan}"
+        },
+        {
+          "label": "Goods exports",
+          "value": "{exports_goods_taiwan}"
+        },
+        {
+          "label": "Deficit",
+          "value": "{goods_deficit_taiwan}"
+        },
+        {
+          "label": "Share of US goods imports",
+          "value": "{imports_goods_share_taiwan}"
+        }
+      ]
+    },
+    {
+      "id": "p-japan",
+      "variant": "item",
+      "group": "partners",
+      "tone": "violet",
+      "icon": "car",
+      "title": "Japan",
+      "value": "{goods_deficit_japan}",
+      "summary": "deficit; cars, machinery and parts",
+      "x": 3089,
+      "y": 1790,
+      "share": "imports_goods_japan/imports_goods_customs_total",
+      "body": [],
+      "w": 300,
+      "h": 196,
+      "stats": [
+        {
+          "label": "Goods imports",
+          "value": "{imports_goods_japan}"
+        },
+        {
+          "label": "Goods exports",
+          "value": "{exports_goods_japan}"
+        },
+        {
+          "label": "Deficit",
+          "value": "{goods_deficit_japan}"
+        },
+        {
+          "label": "Share of US goods imports",
+          "value": "{imports_goods_share_japan}"
+        }
+      ]
+    },
+    {
+      "id": "s-health",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "stethoscope",
+      "title": "Health care (all payers)",
+      "value": "{cons_health}",
+      "summary": "Hospitals, doctors, drugs; paid mostly by insurers, Medicare and Medicaid",
+      "x": -1160,
+      "y": -189,
+      "share": "cons_health/private_consumption",
+      "body": [
+        "The largest category, because the national accounts count health care bought on households' behalf: by Medicare and Medicaid ({split_health_in_kind_care}) and by employer and private insurance. Hospitals and nursing homes {cons_hospitals}, doctors, dentists and outpatient care {cons_outpatient}, medicines {cons_pharma}. What households pay out of their own pockets is much smaller."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-housing",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "house",
+      "title": "Housing",
+      "value": "{cons_housing}",
+      "summary": "Rent and the rent owners would pay themselves",
+      "x": -836,
+      "y": -189,
+      "share": "cons_housing/private_consumption",
+      "body": [
+        "The imputed rent of homeowners, what they would pay to rent their own homes, is {cons_housing_imputed_rent}; tenants paid {cons_housing_rent_paid}. Mortgage interest and house prices are not consumption."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-food",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "shopping-basket",
+      "title": "Groceries, drink and tobacco",
+      "value": "{cons_food_bev_tobacco}",
+      "summary": "Food and drink to take home, alcohol, cigarettes",
+      "x": -512,
+      "y": -189,
+      "share": "cons_food_bev_tobacco/private_consumption",
+      "body": [],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-restaurants",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "utensils-crossed",
+      "title": "Restaurants and hotels",
+      "value": "{cons_restaurants_hotels}",
+      "summary": "Restaurants and bars {cons_restaurants}, hotels {cons_accommodation}",
+      "x": -1160,
+      "y": 31,
+      "share": "cons_restaurants_hotels/private_consumption",
+      "body": [],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-finance",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "shield-check",
+      "title": "Finance and insurance",
+      "value": "{cons_finance_insurance}",
+      "summary": "Bank fees, investment management, insurance",
+      "x": -836,
+      "y": 31,
+      "share": "cons_finance_insurance/private_consumption",
+      "body": [
+        "Includes {cons_financial_services_imputed} of services banks provide without explicit charge (paid for through lower interest on deposits) and {cons_health_insurance} for the administration and profit of health insurers."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-car-running",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "fuel",
+      "title": "Running a car",
+      "value": "{cons_vehicle_running}",
+      "summary": "Gasoline {cons_fuel}, repairs, parts, insurance",
+      "x": -512,
+      "y": 31,
+      "share": "cons_vehicle_running/private_consumption",
+      "body": [],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-recreation",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "ticket",
+      "title": "Recreation services",
+      "value": "{cons_recreation_services}",
+      "summary": "Streaming, sports, concerts, gambling ({cons_gambling}), pets",
+      "x": -1160,
+      "y": 251,
+      "share": "cons_recreation_services/private_consumption",
+      "body": [],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-hobbies",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "laptop",
+      "title": "Electronics and leisure goods",
+      "value": "{cons_recreation_goods}",
+      "summary": "Computers, TVs, sports gear, boats and RVs",
+      "x": -836,
+      "y": 251,
+      "share": "cons_recreation_goods/private_consumption",
+      "body": [],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-vehicles",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "car",
+      "title": "Buying cars",
+      "value": "{cons_vehicles}",
+      "summary": "New and used cars and light trucks",
+      "x": -512,
+      "y": 251,
+      "share": "cons_vehicles/private_consumption",
+      "body": [],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-furniture",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "sofa",
+      "title": "Home furnishings and upkeep",
+      "value": "{cons_furniture}",
+      "summary": "Furniture, appliances, household supplies and services",
+      "x": -1160,
+      "y": 471,
+      "share": "cons_furniture/private_consumption",
+      "body": [],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-clothing",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "shirt",
+      "title": "Clothing and shoes",
+      "value": "{cons_clothing_footwear}",
+      "summary": "Mostly imported",
+      "x": -836,
+      "y": 471,
+      "share": "cons_clothing_footwear/private_consumption",
+      "body": [],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-energy",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "zap",
+      "title": "Utilities",
+      "value": "{cons_fuel_electricity_water}",
+      "summary": "Electricity, gas, water and sewer",
+      "x": -512,
+      "y": 471,
+      "share": "cons_fuel_electricity_water/private_consumption",
+      "body": [],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-npish",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "hand-helping",
+      "title": "Non-profits serving households",
+      "value": "{cons_npish}",
+      "summary": "Charities, private universities and hospitals: what they spend beyond what they charge",
+      "x": -1160,
+      "y": 691,
+      "share": "cons_npish/private_consumption",
+      "body": [
+        "Non-profit institutions' own consumption counts as personal consumption in the US accounts."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-education",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "book-open",
+      "title": "Education",
+      "value": "{cons_education}",
+      "summary": "College tuition {cons_higher_education}, private schools, training",
+      "x": -836,
+      "y": 691,
+      "share": "cons_education/private_consumption",
+      "body": [
+        "Tuition is shown net of grants and scholarships; student loans are part of consumer credit."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-social",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "baby",
+      "title": "Child care and social services",
+      "value": "{cons_social_work}",
+      "summary": "Day care, elder care, religious and welfare organisations",
+      "x": -512,
+      "y": 691,
+      "share": "cons_social_work/private_consumption",
+      "body": [],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-communications",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "smartphone",
+      "title": "Phone and internet",
+      "value": "{cons_communications}",
+      "summary": "Mobile and broadband plans, phones, postage",
+      "x": -1160,
+      "y": 911,
+      "share": "cons_communications/private_consumption",
+      "body": [],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-personal",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "sparkles",
+      "title": "Personal care",
+      "value": "{cons_personal_care}",
+      "summary": "Hairdressers, cosmetics, toiletries",
+      "x": -836,
+      "y": 911,
+      "share": "cons_personal_care/private_consumption",
+      "body": [],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-transport",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "train-front",
+      "title": "Flights and public transport",
+      "value": "{cons_transport_services}",
+      "summary": "Air travel {cons_air_travel}, transit, taxis and ride-hailing",
+      "x": -512,
+      "y": 911,
+      "share": "cons_transport_services/private_consumption",
+      "body": [],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-abroad",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "luggage",
+      "title": "Spending abroad",
+      "value": "{cons_abroad}",
+      "summary": "Trips abroad by US residents; visitors spent {cons_less_nonresidents} in the US",
+      "x": -1160,
+      "y": 1131,
+      "share": "cons_abroad/private_consumption",
+      "body": [],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "h-owners",
+      "variant": "item",
+      "group": "mortgages",
+      "tone": "amber",
+      "icon": "key-round",
+      "title": "Homeowners",
+      "value": "{owner_households_share_2025}",
+      "summary": "of households own their home: {owner_households_count} owners, {renter_households_count} renters",
+      "x": -1435,
+      "y": 1555,
+      "body": [
+        "About {mortgage_households_share_2025} of owners have a mortgage (approximate); the rest own outright, many of them older households."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "h-mortgaged",
+      "variant": "item",
+      "group": "mortgages",
+      "tone": "amber",
+      "icon": "users",
+      "title": "Mortgages outstanding",
+      "value": "{mortgage_households_count_2025}",
+      "summary": "first-lien mortgages with {mortgage_upb_nmdb} still to pay",
+      "x": -1111,
+      "y": 1555,
+      "body": [
+        "The average mortgage has a loan-to-value of only {mortgage_avg_mtm_ltv} at today's prices: house prices have risen so much that most owners hold large equity."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "h-debt",
+      "variant": "item",
+      "group": "mortgages",
+      "tone": "amber",
+      "icon": "banknote",
+      "title": "Mortgage debt",
+      "value": "{household_housing_debt}",
+      "summary": "owed by households on one-to-four-family homes at the end of 2025",
+      "x": -787,
+      "y": 1555,
+      "body": [
+        "Mortgage debt is about two-thirds of household debt ({household_debt}). Households added {household_new_mortgage_borrowing} of mortgage debt, net of repayments, in 2025."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "h-fannie",
+      "variant": "item",
+      "group": "mortgages",
+      "tone": "amber",
+      "icon": "landmark",
+      "title": "Fannie Mae and Freddie Mac",
+      "value": "{mortgages_gse_total}",
+      "summary": "of mortgages held or guaranteed by the two government-sponsored enterprises",
+      "x": -1435,
+      "y": 1775,
+      "share": "mortgages_gse_total/mortgages_all_one_to_four",
+      "body": [
+        "Fannie Mae ({mortgages_fannie_mae}) and Freddie Mac ({mortgages_freddie_mac}) buy mortgages from lenders, guarantee them and sell them as bonds to investors worldwide. They have been in federal conservatorship since 2008. Because investors trust the guarantee, US borrowers can get 30-year fixed rates that banks alone would not offer. They back {mortgage_share_enterprise} of outstanding loans."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "h-ginnie",
+      "variant": "item",
+      "group": "mortgages",
+      "tone": "amber",
+      "icon": "shield",
+      "title": "FHA and VA loans (Ginnie Mae)",
+      "value": "{mortgages_ginnie_pools}",
+      "summary": "of government-insured mortgages pooled by Ginnie Mae",
+      "x": -1111,
+      "y": 1775,
+      "share": "mortgages_ginnie_pools/mortgages_all_one_to_four",
+      "body": [
+        "Loans insured by the Federal Housing Administration, the Department of Veterans Affairs and USDA, used mostly by first-time and lower-income buyers; {mortgage_share_government} of outstanding loans."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "h-banks",
+      "variant": "item",
+      "group": "mortgages",
+      "tone": "amber",
+      "icon": "vault",
+      "title": "Held by banks and credit unions",
+      "value": "{household_mortgage_debt_banks}",
+      "summary": "of mortgages kept on bank balance sheets, many of them jumbo or adjustable loans",
+      "x": -787,
+      "y": 1775,
+      "share": "household_mortgage_debt_banks/mortgages_all_one_to_four",
+      "body": [
+        "Credit unions hold {mortgages_credit_unions} of it. Private-label securities, without a government guarantee, are only {mortgages_private_label} since the 2008 crisis."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "h-new",
+      "variant": "item",
+      "group": "mortgages",
+      "tone": "amber",
+      "icon": "file-signature",
+      "title": "New mortgages",
+      "value": "{new_mortgages_volume_2025}",
+      "summary": "{new_mortgages_count_2025} loans in 2025, average {new_mortgage_avg_size_2025}",
+      "x": -1435,
+      "y": 1995,
+      "body": [
+        "{new_mortgage_purchase_share} were for buying a home and the rest refinanced; {new_mortgage_first_time_buyer_share} went to first-time buyers. Borrowers put down about {new_mortgage_avg_ltv} loan-to-value and spend {new_mortgage_avg_dti} of income on debt payments."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "h-rate",
+      "variant": "item",
+      "group": "mortgages",
+      "tone": "amber",
+      "icon": "percent",
+      "title": "The 30-year fixed mortgage",
+      "value": "{mortgage_share_30yr_fixed}",
+      "summary": "of mortgages are fixed for 30 years; new loans cost {mortgage_rate_new_2025} on average in 2025",
+      "x": -1111,
+      "y": 1995,
+      "body": [
+        "A US speciality: the rate is fixed for the whole loan and borrowers can repay early without penalty, so when rates fall they refinance, and when rates rise they keep their old loan. {new_mortgage_30yr_share} of 2025's new loans were 30-year fixed."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "h-lockin",
+      "variant": "item",
+      "group": "mortgages",
+      "tone": "amber",
+      "icon": "lock",
+      "title": "Locked in",
+      "value": "{mortgage_share_rate_below_4}",
+      "summary": "of mortgages carry a rate below 4%, against {mortgage_rate_new_2025} on a new loan in 2025",
+      "x": -787,
+      "y": 1995,
+      "body": [
+        "Owners who moved would swap a cheap old mortgage for an expensive new one, so many stay put. {mortgage_share_rate_below_3} pay less than 3%, while {mortgage_share_rate_6_plus} now pay 6% or more. The average rate on all outstanding mortgages is {mortgage_avg_rate_outstanding}. Fewer homes come up for sale, which keeps prices high even with high rates."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "h-prices",
+      "variant": "item",
+      "group": "mortgages",
+      "tone": "amber",
+      "icon": "tag",
+      "title": "Home values",
+      "value": "{home_avg_price_2025}",
+      "summary": "average value of homes financed with a new mortgage in 2025",
+      "x": -1435,
+      "y": 2215,
+      "body": [],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "h-costs",
+      "variant": "item",
+      "group": "mortgages",
+      "tone": "amber",
+      "icon": "wallet",
+      "title": "Monthly payments",
+      "value": "{mortgage_avg_payment_outstanding}",
+      "summary": "average payment on an outstanding mortgage; {new_mortgage_avg_payment_2025} on a new one",
+      "x": -1111,
+      "y": 2215,
+      "body": [
+        "The gap between old and new payments is the lock-in effect in dollars."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "h-relief",
+      "variant": "item",
+      "group": "mortgages",
+      "tone": "amber",
+      "icon": "percent",
+      "title": "Mortgage interest deduction",
+      "value": "{mortgage_interest_deduction_cost_2025}",
+      "summary": "tax not collected in FY2025; small since 2018, because few households itemise",
+      "x": -787,
+      "y": 2215,
+      "body": [
+        "Homeowners who itemise can deduct mortgage interest and, up to a cap, property taxes ({tax_deduction_property_tax_homes}). The much larger housing subsidy is the federal backing of Fannie Mae, Freddie Mac and FHA."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "ai-bigtech",
+      "lens": "ai",
+      "variant": "item",
+      "tone": "blue",
+      "icon": "server",
+      "title": "Big Tech builds AI data centres",
+      "eyebrow": "AI impact · money in",
+      "x": 2400,
+      "y": -330,
+      "value": "{capex_big_tech_2025}",
+      "summary": "capital spending by Alphabet, Amazon and Meta in 2025, mostly on data centres and chips",
+      "body": [
+        "Alphabet ({capex_alphabet_2025}), Amazon ({capex_amazon_2025}) and Meta ({capex_meta_2025}) spent more on buildings and equipment in 2025 than ever, mostly for AI (Microsoft, whose year ends in June, is not included). Company figures, worldwide.",
+        "In the national accounts the boom shows as {computer_equipment_investment} of investment in computers (up from {info_processing_equipment_investment_2024} for all information-processing equipment in 2024 to {info_processing_equipment_investment} in 2025) and {data_center_investment} of data-centre construction. Software investment was {software_investment} and R&D {rd_investment}.",
+        "Venture investors put {ai_core_capital_2025} into AI start-ups, {ai_core_share_of_capital} of all US venture money (industry data)."
+      ],
+      "stats": [
+        {
+          "label": "Alphabet, Amazon, Meta capex",
+          "value": "{capex_big_tech_2025}"
+        },
+        {
+          "label": "Computer investment (NIPA)",
+          "value": "{computer_equipment_investment}"
+        },
+        {
+          "label": "Data-centre construction",
+          "value": "{data_center_investment}"
+        },
+        {
+          "label": "Venture capital into AI",
+          "value": "{ai_core_capital_2025}"
+        }
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "ai-datacentres",
+      "lens": "ai",
+      "variant": "item",
+      "tone": "violet",
+      "icon": "zap",
+      "title": "Servers, chips and power",
+      "eyebrow": "AI impact · money out",
+      "x": 2724,
+      "y": -330,
+      "value": "{hightech_goods_imports}",
+      "summary": "of computers and servers imported in 2025; data centres used {data_centers_electricity_share} of US electricity in 2023",
+      "body": [
+        "The chips are designed in the US but most are made in Taiwan and assembled into servers in Taiwan and Mexico, so much of the AI spending leaves as imports: computers {hightech_goods_imports}, semiconductors {imports_semiconductors}.",
+        "Data centres used {data_centers_electricity_share} of US electricity in 2023 (latest official estimate) and the share is rising; utilities are investing {electric_power_investment} a year in power plants and grids."
+      ],
+      "stats": [
+        {
+          "label": "Computer imports",
+          "value": "{hightech_goods_imports}"
+        },
+        {
+          "label": "Computer imports, 2024",
+          "value": "{imports_computers_2024}"
+        },
+        {
+          "label": "Data centres' share of electricity",
+          "value": "{data_centers_electricity_share}",
+          "note": "2023"
+        },
+        {
+          "label": "Power investment",
+          "value": "{electric_power_investment}"
+        }
+      ],
+      "w": 300,
+      "h": 196
+    }
+  ],
+  "edges": [
+    {
+      "id": "benefits",
+      "from": "government:left@0.25",
+      "to": "households:top@0.3",
+      "labelAt": 0.3,
+      "label": [
+        "benefits {social_insurance_benefits_cash};",
+        "public pay {compensation_of_employees_general_government}"
+      ],
+      "value": [
+        "social_insurance_benefits_cash",
+        "compensation_of_employees_general_government"
+      ],
+      "note": "Cash benefits in 2025: Social Security ({social_security_benefits}), veterans, unemployment, SNAP, SSI and refundable tax credits; plus the pay of government employees. Medicare and Medicaid are on the flow to businesses, because they pay providers directly."
+    },
+    {
+      "id": "household-taxes",
+      "from": "households:top@0.75",
+      "to": "government:left@0.75",
+      "labelAt": 0.3,
+      "label": [
+        "income and payroll taxes",
+        "{household_direct_taxes_and_contributions}"
+      ],
+      "value": "household_direct_taxes_and_contributions",
+      "note": "Personal income taxes, federal, state and local ({income_tax_on_wages}), and contributions for social insurance ({social_security_and_health_contributions}): Social Security and Medicare payroll taxes, including the half employers pay, and Medicare premiums."
+    },
+    {
+      "id": "purchases",
+      "from": "government:right@0.25",
+      "to": "businesses:top@0.7",
+      "labelAt": 0.7,
+      "label": [
+        "buys {government_purchases_from_businesses};",
+        "Medicare, Medicaid care {social_transfers_in_kind_purchased}"
+      ],
+      "value": [
+        "government_purchases_from_businesses",
+        "social_transfers_in_kind_purchased"
+      ],
+      "note": "Goods and services governments buy, from fighter jets to school buses, plus investment built by contractors; and the care Medicare and Medicaid pay hospitals, doctors, drug makers and insurers for. The national accounts book that care as benefits to persons who then spend it."
+    },
+    {
+      "id": "business-taxes",
+      "from": "businesses:top@0.25",
+      "to": "government:right@0.75",
+      "labelAt": 0.7,
+      "label": [
+        "corporate tax {corporate_tax};",
+        "sales, property, excise, tariffs {taxes_on_production_and_imports}"
+      ],
+      "value": [
+        "corporate_tax",
+        "taxes_on_production_and_imports"
+      ],
+      "note": "Taxes on production and imports: sales taxes ({sales_taxes}), property taxes ({property_taxes}), excise duties ({excise_duties}) and customs duties ({customs_duties}). Businesses hand them over, but customers, owners and foreign suppliers bear them in part."
+    },
+    {
+      "id": "spending",
+      "from": "households:right@0.25",
+      "to": "businesses:left@0.25",
+      "labelAt": 0.32,
+      "label": [
+        "spending",
+        "{household_spending_own}"
+      ],
+      "value": "household_spending_own",
+      "note": "Personal consumption expenditures ({private_consumption}) less the care paid by Medicare and Medicaid, which is on the government flow. Includes employer-paid health insurance and the imputed rent of homeowners."
+    },
+    {
+      "id": "wages",
+      "from": "businesses:left@0.75",
+      "to": "households:right@0.75",
+      "labelAt": 0.32,
+      "label": [
+        "pay {compensation_of_employees_business_sector};",
+        "profits, interest, rent"
+      ],
+      "value": "compensation_of_employees_business_sector",
+      "note": "Compensation of employees in private industries, 2025, including employer contributions for health insurance ({employer_group_health_contributions}), pensions and payroll taxes. Households also receive proprietors' income ({proprietors_income}), dividends ({personal_dividend_income}) and interest ({personal_interest_income})."
+    },
+    {
+      "id": "pensions",
+      "from": "households:bottom@0.75",
+      "to": "banks:left@0.3",
+      "both": true,
+      "labelAt": 0.45,
+      "label": [
+        "pension and 401(k) contributions {employer_pension_contributions};",
+        "pensions {pension_benefits_paid}"
+      ],
+      "value": "employer_pension_contributions",
+      "valueBack": "pension_benefits_paid",
+      "note": "Employers' contributions to private and government employee pension plans, of which {employer_dc_contributions} to 401(k)-type plans; employees' own contributions come on top. Pension plans paid out {pension_benefits_paid}. Social Security is government, not here."
+    },
+    {
+      "id": "loans",
+      "from": "banks:left@0.75",
+      "to": "households:bottom@0.3",
+      "labelAt": 0.55,
+      "label": [
+        "new mortgages",
+        "{new_mortgages}"
+      ],
+      "value": "new_mortgages",
+      "note": "First-lien mortgages originated in 2025 (FHFA National Mortgage Database), {new_mortgages_count_2025} loans, including refinancing. Net of repayments, mortgage debt grew by {household_new_mortgage_borrowing}."
+    },
+    {
+      "id": "public-debt",
+      "from": "government:bottom@0.7",
+      "to": "banks:top@0.7",
+      "both": true,
+      "labelAt": 0.75,
+      "label": [
+        "interest {government_interest_payments_total};",
+        "borrows {general_government_deficit}"
+      ],
+      "value": "government_interest_payments_total",
+      "valueBack": "general_government_deficit",
+      "note": "Interest paid by all governments in 2025, and net borrowing financed by selling Treasury and municipal bonds, to US investors, the Federal Reserve and foreigners. {government_interest_to_nonresidents} of the interest went abroad."
+    },
+    {
+      "id": "business-credit",
+      "from": "banks:right@0.2",
+      "to": "businesses:bottom@0.25",
+      "both": true,
+      "labelAt": 0.4,
+      "labelOffset": [
+        10,
+        -46
+      ],
+      "label": [
+        "bank loans {business_bank_credit};",
+        "bonds {corporate_bonds}"
+      ],
+      "note": "Stocks at the end of 2025, not yearly flows. US companies raise most of their debt in the bond market rather than from banks."
+    },
+    {
+      "id": "trade",
+      "from": "businesses:bottom@0.7",
+      "to": "rest-of-world:top@0.7",
+      "both": true,
+      "tone": "violet",
+      "labelAt": 0.5,
+      "label": [
+        "imports {imports_goods_services};",
+        "exports {exports_goods_services}"
+      ],
+      "value": "imports_goods_services",
+      "valueBack": "exports_goods_services",
+      "note": "Money flows the opposite way to goods: US buyers pay foreign sellers for imports, the world pays US firms for exports. Goods deficit {goods_trade_deficit}, services surplus {services_trade_surplus}."
+    },
+    {
+      "id": "income-abroad",
+      "from": "businesses:right@0.85",
+      "to": "rest-of-world:right@0.3",
+      "tone": "violet",
+      "bend": 150,
+      "labelAt": 0.5,
+      "label": [
+        "income paid {primary_income_paid_abroad};",
+        "received {primary_income_received_abroad}"
+      ],
+      "note": "Interest, dividends and profits paid to foreign owners and received from abroad, 2025. Net {net_income_account_gdp} of GDP: US multinationals earn more abroad ({fdi_income_receipts}) than foreign firms earn in the US ({fdi_income_payments}), offsetting the interest on Treasuries held abroad."
+    },
+    {
+      "id": "foreign-debt",
+      "from": "rest-of-world:left@0.2",
+      "to": "banks:right@0.6",
+      "tone": "violet",
+      "labelAt": 0.5,
+      "label": [
+        "holds {debt_held_by_foreigners} of Treasuries",
+        "invests {fdi_into_country} directly"
+      ],
+      "note": "Stocks and position changes, not yearly flows. Foreign investors and central banks hold {debt_held_by_foreigners} of Treasury securities and {foreign_holdings_us_equities} of US shares; foreign direct investment in the US grew by {fdi_into_country} in 2025 to {fdi_position_inward}."
+    },
+    {
+      "id": "budget-detail",
+      "from": "government:top",
+      "to": "budget:bottom",
+      "kind": "detail",
+      "label": "spends {budget_total}",
+      "note": "Spending of all US governments in 2025 by function (NIPA Tables 3.16 and 3.17), including gross investment. Interest on the debt is shown on its own."
+    },
+    {
+      "id": "industries-detail",
+      "from": "businesses:right",
+      "to": "industries:left",
+      "kind": "detail",
+      "label": [
+        "value added",
+        "{va_total}"
+      ],
+      "note": "Value added by industry, 2025; in the US accounts it adds up to GDP."
+    },
+    {
+      "id": "exports-detail",
+      "from": "rest-of-world:bottom@0.3",
+      "to": "exports:top@0.75",
+      "kind": "detail",
+      "label": [
+        "buys from the US",
+        "{exports_goods_services}"
+      ]
+    },
+    {
+      "id": "imports-detail",
+      "from": "rest-of-world:bottom@0.6",
+      "to": "imports:top@0.25",
+      "kind": "detail",
+      "label": [
+        "sells to the US",
+        "{imports_goods_services}"
+      ]
+    },
+    {
+      "id": "partners-detail",
+      "from": "rest-of-world:right@0.8",
+      "to": "partners:top@0.3",
+      "kind": "detail",
+      "label": [
+        "goods deficit by country"
+      ]
+    },
+    {
+      "id": "mg-hh",
+      "from": "households:bottom@0.12",
+      "to": "mortgages:right@0.12",
+      "kind": "detail",
+      "label": [
+        "homes and mortgages"
+      ]
+    },
+    {
+      "id": "mg-hh-spend",
+      "from": "households:left@0.5",
+      "to": "spending:right@0.45",
+      "kind": "detail",
+      "label": [
+        "spends {private_consumption}"
+      ]
+    },
+    {
+      "id": "b-welfare-to-households",
+      "from": "b-welfare:bottom@0.25",
+      "to": "households:top@0.5",
+      "reveal": true,
+      "value": [
+        "split_welfare_wages",
+        "split_welfare_transfers_households"
+      ],
+      "label": [
+        "pay {split_welfare_wages}; benefits {split_welfare_transfers_households}"
+      ],
+      "labelAt": 0.42,
+      "note": "All US governments, 2025: NIPA Table 3.16 by function, split by type with Table 3.17; pay and purchases are our estimate. Pay is compensation of government employees in this function."
+    },
+    {
+      "id": "b-welfare-to-businesses",
+      "from": "b-welfare:bottom@0.6",
+      "to": "businesses:top@0.45",
+      "reveal": true,
+      "value": [
+        "split_welfare_purchases",
+        "split_welfare_transfers_business"
+      ],
+      "label": [
+        "purchases {split_welfare_purchases}; subsidies {split_welfare_transfers_business}"
+      ],
+      "labelAt": 0.42,
+      "note": "All US governments, 2025: NIPA Table 3.16 by function, split by type with Table 3.17; pay and purchases are our estimate. Purchases include public investment built by contractors."
+    },
+    {
+      "id": "b-health-to-households",
+      "from": "b-health:bottom@0.25",
+      "to": "households:top@0.5",
+      "reveal": true,
+      "value": [
+        "split_health_wages",
+        "split_health_transfers_households"
+      ],
+      "label": [
+        "pay {split_health_wages}; benefits {split_health_transfers_households}"
+      ],
+      "labelAt": 0.42,
+      "note": "All US governments, 2025: NIPA Table 3.16 by function, split by type with Table 3.17; pay and purchases are our estimate. Pay is compensation of government employees in this function."
+    },
+    {
+      "id": "b-health-to-businesses",
+      "from": "b-health:bottom@0.6",
+      "to": "businesses:top@0.45",
+      "reveal": true,
+      "value": [
+        "split_health_purchases",
+        "split_health_transfers_business"
+      ],
+      "label": [
+        "purchases {split_health_purchases}; subsidies {split_health_transfers_business}"
+      ],
+      "labelAt": 0.42,
+      "note": "All US governments, 2025: NIPA Table 3.16 by function, split by type with Table 3.17; pay and purchases are our estimate. Purchases include public investment built by contractors."
+    },
+    {
+      "id": "b-education-to-households",
+      "from": "b-education:bottom@0.25",
+      "to": "households:top@0.5",
+      "reveal": true,
+      "value": [
+        "split_education_wages",
+        "split_education_transfers_households"
+      ],
+      "label": [
+        "pay {split_education_wages}; benefits {split_education_transfers_households}"
+      ],
+      "labelAt": 0.42,
+      "note": "All US governments, 2025: NIPA Table 3.16 by function, split by type with Table 3.17; pay and purchases are our estimate. Pay is compensation of government employees in this function."
+    },
+    {
+      "id": "b-education-to-businesses",
+      "from": "b-education:bottom@0.6",
+      "to": "businesses:top@0.45",
+      "reveal": true,
+      "value": [
+        "split_education_purchases",
+        "split_education_transfers_business"
+      ],
+      "label": [
+        "purchases {split_education_purchases}; subsidies {split_education_transfers_business}"
+      ],
+      "labelAt": 0.42,
+      "note": "All US governments, 2025: NIPA Table 3.16 by function, split by type with Table 3.17; pay and purchases are our estimate. Purchases include public investment built by contractors."
+    },
+    {
+      "id": "b-admin-to-households",
+      "from": "b-admin:bottom@0.25",
+      "to": "households:top@0.5",
+      "reveal": true,
+      "value": [
+        "split_public_order_wages",
+        "split_public_order_transfers_households"
+      ],
+      "label": [
+        "pay {split_public_order_wages}; benefits {split_public_order_transfers_households}"
+      ],
+      "labelAt": 0.42,
+      "note": "All US governments, 2025: NIPA Table 3.16 by function, split by type with Table 3.17; pay and purchases are our estimate. Pay is compensation of government employees in this function."
+    },
+    {
+      "id": "b-admin-to-businesses",
+      "from": "b-admin:bottom@0.6",
+      "to": "businesses:top@0.45",
+      "reveal": true,
+      "value": [
+        "split_public_order_purchases",
+        "split_public_order_transfers_business"
+      ],
+      "label": [
+        "purchases {split_public_order_purchases}; subsidies {split_public_order_transfers_business}"
+      ],
+      "labelAt": 0.42,
+      "note": "All US governments, 2025: NIPA Table 3.16 by function, split by type with Table 3.17; pay and purchases are our estimate. Purchases include public investment built by contractors."
+    },
+    {
+      "id": "b-economic-to-households",
+      "from": "b-economic:bottom@0.25",
+      "to": "households:top@0.5",
+      "reveal": true,
+      "value": [
+        "split_infrastructure_wages",
+        "split_infrastructure_transfers_households"
+      ],
+      "label": [
+        "pay {split_infrastructure_wages}; benefits {split_infrastructure_transfers_households}"
+      ],
+      "labelAt": 0.42,
+      "note": "All US governments, 2025: NIPA Table 3.16 by function, split by type with Table 3.17; pay and purchases are our estimate. Pay is compensation of government employees in this function."
+    },
+    {
+      "id": "b-economic-to-businesses",
+      "from": "b-economic:bottom@0.6",
+      "to": "businesses:top@0.45",
+      "reveal": true,
+      "value": [
+        "split_infrastructure_purchases",
+        "split_infrastructure_transfers_business"
+      ],
+      "label": [
+        "purchases {split_infrastructure_purchases}; subsidies {split_infrastructure_transfers_business}"
+      ],
+      "labelAt": 0.42,
+      "note": "All US governments, 2025: NIPA Table 3.16 by function, split by type with Table 3.17; pay and purchases are our estimate. Purchases include public investment built by contractors."
+    },
+    {
+      "id": "b-other-to-households",
+      "from": "b-other:bottom@0.25",
+      "to": "households:top@0.5",
+      "reveal": true,
+      "value": [
+        "split_other_wages",
+        "split_other_transfers_households"
+      ],
+      "label": [
+        "pay {split_other_wages}; benefits {split_other_transfers_households}"
+      ],
+      "labelAt": 0.42,
+      "note": "All US governments, 2025: NIPA Table 3.16 by function, split by type with Table 3.17; pay and purchases are our estimate. Pay is compensation of government employees in this function."
+    },
+    {
+      "id": "b-other-to-businesses",
+      "from": "b-other:bottom@0.6",
+      "to": "businesses:top@0.45",
+      "reveal": true,
+      "value": [
+        "split_other_purchases",
+        "split_other_transfers_business"
+      ],
+      "label": [
+        "purchases {split_other_purchases}; subsidies {split_other_transfers_business}"
+      ],
+      "labelAt": 0.42,
+      "note": "All US governments, 2025: NIPA Table 3.16 by function, split by type with Table 3.17; pay and purchases are our estimate. Purchases include public investment built by contractors."
+    },
+    {
+      "id": "b-health-care",
+      "from": "b-health:bottom@0.85",
+      "to": "i-health",
+      "reveal": true,
+      "labelAt": 0.3,
+      "value": "split_health_in_kind_care",
+      "label": [
+        "Medicare and Medicaid pay providers {split_health_in_kind_care}"
+      ],
+      "note": "Care paid by Medicare, Medicaid and other programmes to hospitals, doctors, nursing homes, pharmacies and private plans. The national accounts book it as a benefit to households."
+    },
+    {
+      "id": "b-defense-to-households",
+      "from": "b-defense:bottom@0.25",
+      "to": "households:top@0.5",
+      "reveal": true,
+      "value": "split_defense_wages",
+      "label": [
+        "pay {split_defense_wages}"
+      ],
+      "labelAt": 0.42,
+      "note": "Compensation of the armed forces and defence civilians (NIPA Table 3.11.5)."
+    },
+    {
+      "id": "b-defense-to-businesses",
+      "from": "b-defense:bottom@0.6",
+      "to": "businesses:top@0.45",
+      "reveal": true,
+      "value": "split_defense_purchases",
+      "label": [
+        "contractors {split_defense_purchases}"
+      ],
+      "labelAt": 0.42,
+      "note": "Weapons, equipment, fuel, services and R&D bought from defence contractors, and defence investment (NIPA Table 3.11.5)."
+    },
+    {
+      "id": "b-interest-to-banks",
+      "from": "b-interest:bottom@0.45",
+      "to": "banks:top@0.5",
+      "reveal": true,
+      "value": "split_interest_interest",
+      "label": [
+        "interest {split_interest_interest}"
+      ],
+      "labelAt": 0.42,
+      "note": "Interest on Treasury and municipal bonds, paid to holders at home and abroad."
+    },
+    {
+      "id": "wb-i-hightech",
+      "from": "i-hightech",
+      "to": "households",
+      "reveal": true,
+      "showFor": "from",
+      "value": "wagebill_hightech",
+      "label": [
+        "wages {wagebill_hightech}",
+        "{employees_hightech} employees"
+      ],
+      "note": "Wages and salaries in the tech industries (approximation). Overlaps the industries it cuts across."
+    },
+    {
+      "id": "wb-i-health",
+      "from": "i-health",
+      "to": "households",
+      "reveal": true,
+      "showFor": "from",
+      "value": "wagebill_health",
+      "label": [
+        "wages {wagebill_health}",
+        "{emp_health} employees"
+      ],
+      "note": "Wages and salaries in this industry, 2025 (NIPA Table 6.3D): gross pay before tax, without employer benefits and payroll taxes. The self-employed are not included."
+    },
+    {
+      "id": "wb-i-public",
+      "from": "i-public",
+      "to": "households",
+      "reveal": true,
+      "showFor": "from",
+      "value": "wagebill_public_services",
+      "label": [
+        "wages {wagebill_public_services}",
+        "{emp_public_services} employees"
+      ],
+      "note": "Wages and salaries in this industry, 2025 (NIPA Table 6.3D): gross pay before tax, without employer benefits and payroll taxes. The self-employed are not included."
+    },
+    {
+      "id": "wb-i-business",
+      "from": "i-business",
+      "to": "households",
+      "reveal": true,
+      "showFor": "from",
+      "value": "wagebill_business_services",
+      "label": [
+        "wages {wagebill_business_services}",
+        "{emp_business_services} employees"
+      ],
+      "note": "Wages and salaries in this industry, 2025 (NIPA Table 6.3D): gross pay before tax, without employer benefits and payroll taxes. The self-employed are not included."
+    },
+    {
+      "id": "wb-i-wholesale",
+      "from": "i-wholesale",
+      "to": "households",
+      "reveal": true,
+      "showFor": "from",
+      "value": "wagebill_wholesale_retail",
+      "label": [
+        "wages {wagebill_wholesale_retail}",
+        "{emp_wholesale_retail} employees"
+      ],
+      "note": "Wages and salaries in this industry, 2025 (NIPA Table 6.3D): gross pay before tax, without employer benefits and payroll taxes. The self-employed are not included."
+    },
+    {
+      "id": "wb-i-manufacturing",
+      "from": "i-manufacturing",
+      "to": "households",
+      "reveal": true,
+      "showFor": "from",
+      "value": "wagebill_manufacturing",
+      "label": [
+        "wages {wagebill_manufacturing}",
+        "{emp_manufacturing} employees"
+      ],
+      "note": "Wages and salaries in this industry, 2025 (NIPA Table 6.3D): gross pay before tax, without employer benefits and payroll taxes. The self-employed are not included."
+    },
+    {
+      "id": "wb-i-realestate",
+      "from": "i-realestate",
+      "to": "households",
+      "reveal": true,
+      "showFor": "from",
+      "value": "wagebill_real_estate",
+      "label": [
+        "wages {wagebill_real_estate}",
+        "{emp_real_estate} employees"
+      ],
+      "note": "Wages and salaries in this industry, 2025 (NIPA Table 6.3D): gross pay before tax, without employer benefits and payroll taxes. The self-employed are not included."
+    },
+    {
+      "id": "wb-i-finance",
+      "from": "i-finance",
+      "to": "households",
+      "reveal": true,
+      "showFor": "from",
+      "value": "wagebill_finance",
+      "label": [
+        "wages {wagebill_finance}",
+        "{emp_finance} employees"
+      ],
+      "note": "Wages and salaries in this industry, 2025 (NIPA Table 6.3D): gross pay before tax, without employer benefits and payroll taxes. The self-employed are not included."
+    },
+    {
+      "id": "wb-i-construction",
+      "from": "i-construction",
+      "to": "households",
+      "reveal": true,
+      "showFor": "from",
+      "value": "wagebill_construction",
+      "label": [
+        "wages {wagebill_construction}",
+        "{emp_construction} employees"
+      ],
+      "note": "Wages and salaries in this industry, 2025 (NIPA Table 6.3D): gross pay before tax, without employer benefits and payroll taxes. The self-employed are not included."
+    },
+    {
+      "id": "wb-i-infocomm",
+      "from": "i-infocomm",
+      "to": "households",
+      "reveal": true,
+      "showFor": "from",
+      "value": "wagebill_info_comm",
+      "label": [
+        "wages {wagebill_info_comm}",
+        "{emp_info_comm} employees"
+      ],
+      "note": "Wages and salaries in this industry, 2025 (NIPA Table 6.3D): gross pay before tax, without employer benefits and payroll taxes. The self-employed are not included."
+    },
+    {
+      "id": "wb-i-transport",
+      "from": "i-transport",
+      "to": "households",
+      "reveal": true,
+      "showFor": "from",
+      "value": "wagebill_transport",
+      "label": [
+        "wages {wagebill_transport}",
+        "{emp_transport} employees"
+      ],
+      "note": "Wages and salaries in this industry, 2025 (NIPA Table 6.3D): gross pay before tax, without employer benefits and payroll taxes. The self-employed are not included."
+    },
+    {
+      "id": "wb-i-mining",
+      "from": "i-mining",
+      "to": "households",
+      "reveal": true,
+      "showFor": "from",
+      "value": "wagebill_mining_energy",
+      "label": [
+        "wages {wagebill_mining_energy}",
+        "{emp_mining_energy} employees"
+      ],
+      "note": "Wages and salaries in this industry, 2025 (NIPA Table 6.3D): gross pay before tax, without employer benefits and payroll taxes. The self-employed are not included."
+    },
+    {
+      "id": "wb-i-accommodation",
+      "from": "i-accommodation",
+      "to": "households",
+      "reveal": true,
+      "showFor": "from",
+      "value": "wagebill_accommodation_food",
+      "label": [
+        "wages {wagebill_accommodation_food}",
+        "{emp_accommodation_food} employees"
+      ],
+      "note": "Wages and salaries in this industry, 2025 (NIPA Table 6.3D): gross pay before tax, without employer benefits and payroll taxes. The self-employed are not included."
+    },
+    {
+      "id": "wb-i-other",
+      "from": "i-other",
+      "to": "households",
+      "reveal": true,
+      "showFor": "from",
+      "value": "wagebill_other",
+      "label": [
+        "wages {wagebill_other}",
+        "{emp_other} employees"
+      ],
+      "note": "Wages and salaries in this industry, 2025 (NIPA Table 6.3D): gross pay before tax, without employer benefits and payroll taxes. The self-employed are not included."
+    },
+    {
+      "id": "wb-i-agriculture",
+      "from": "i-agriculture",
+      "to": "households",
+      "reveal": true,
+      "showFor": "from",
+      "value": "wagebill_agriculture",
+      "label": [
+        "wages {wagebill_agriculture}",
+        "{emp_agriculture} employees"
+      ],
+      "note": "Wages and salaries in this industry, 2025 (NIPA Table 6.3D): gross pay before tax, without employer benefits and payroll taxes. The self-employed are not included."
+    },
+    {
+      "id": "link-gov-public",
+      "from": "government",
+      "to": "i-public",
+      "kind": "detail",
+      "reveal": true,
+      "label": [
+        "is most of it"
+      ],
+      "note": "Government value added is the pay of public employees and the depreciation of public capital."
+    },
+    {
+      "id": "link-banks-finance",
+      "from": "banks",
+      "to": "i-finance",
+      "kind": "detail",
+      "reveal": true,
+      "label": [
+        "the industry behind it"
+      ],
+      "note": "Banks, investment firms and insurers are the finance industry: value added {va_finance}."
+    },
+    {
+      "id": "link-infocomm-hightech",
+      "from": "i-infocomm",
+      "to": "i-hightech",
+      "kind": "detail",
+      "reveal": true,
+      "label": [
+        "core of tech"
+      ],
+      "note": "Software, data processing, internet search and telecoms are most of the ICT-producing industries; chips, computers and IT services make up the rest."
+    },
+    {
+      "id": "link-economic-construction",
+      "from": "b-economic:bottom@0.8",
+      "to": "i-construction",
+      "kind": "detail",
+      "reveal": true,
+      "label": [
+        "highways {state_local_highway_spending}"
+      ],
+      "note": "State and local spending on highways including construction, much of it built by contractors."
+    },
+    {
+      "id": "trade-link-i-manufacturing-x-aircraft",
+      "from": "i-manufacturing",
+      "to": "x-aircraft",
+      "reveal": true,
+      "tone": "violet",
+      "labelAt": 0.86,
+      "value": "exports_civilian_aircraft",
+      "label": [
+        "aircraft {exports_civilian_aircraft}"
+      ],
+      "note": "Civilian aircraft, engines and parts (NIPA)."
+    },
+    {
+      "id": "trade-link-i-manufacturing-x-pharma",
+      "from": "i-manufacturing",
+      "to": "x-pharma",
+      "reveal": true,
+      "tone": "violet",
+      "labelAt": 0.86,
+      "value": "exports_pharma",
+      "label": [
+        "medicines {exports_pharma}"
+      ],
+      "note": "Medicinal and pharmaceutical exports (NIPA)."
+    },
+    {
+      "id": "trade-link-i-manufacturing-x-chips",
+      "from": "i-manufacturing",
+      "to": "x-chips",
+      "reveal": true,
+      "tone": "violet",
+      "labelAt": 0.86,
+      "value": "exports_tech_goods",
+      "label": [
+        "chips and computers {exports_tech_goods}"
+      ],
+      "note": "Semiconductors, computers and telecom equipment (NIPA)."
+    },
+    {
+      "id": "trade-link-i-manufacturing-x-autos",
+      "from": "i-manufacturing",
+      "to": "x-autos",
+      "reveal": true,
+      "tone": "violet",
+      "labelAt": 0.86,
+      "value": "exports_autos",
+      "label": [
+        "cars and parts {exports_autos}"
+      ],
+      "note": "Automotive vehicles, engines and parts (NIPA)."
+    },
+    {
+      "id": "trade-link-i-mining-x-energy",
+      "from": "i-mining",
+      "to": "x-energy",
+      "reveal": true,
+      "tone": "violet",
+      "labelAt": 0.86,
+      "value": "exports_petroleum",
+      "label": [
+        "oil and fuels {exports_petroleum}"
+      ],
+      "note": "Petroleum and products, including refined fuels (NIPA)."
+    },
+    {
+      "id": "trade-link-i-agriculture-x-food",
+      "from": "i-agriculture",
+      "to": "x-food",
+      "reveal": true,
+      "tone": "violet",
+      "labelAt": 0.86,
+      "value": "exports_food",
+      "label": [
+        "food {exports_food}"
+      ],
+      "note": "Foods, feeds and beverages (NIPA)."
+    },
+    {
+      "id": "trade-link-i-finance-x-finance",
+      "from": "i-finance",
+      "to": "x-finance",
+      "reveal": true,
+      "tone": "violet",
+      "labelAt": 0.86,
+      "value": "exp_financial_services",
+      "label": [
+        "{exp_financial_services} of services"
+      ],
+      "note": "Financial services sold abroad (NIPA)."
+    },
+    {
+      "id": "trade-link-i-business-x-business",
+      "from": "i-business",
+      "to": "x-business",
+      "reveal": true,
+      "tone": "violet",
+      "labelAt": 0.86,
+      "value": "exp_prof_admin_services",
+      "label": [
+        "{exp_prof_admin_services} of services"
+      ],
+      "note": "Professional, technical and other business services sold abroad (NIPA)."
+    },
+    {
+      "id": "trade-link-i-infocomm-x-ip",
+      "from": "i-infocomm",
+      "to": "x-ip",
+      "reveal": true,
+      "tone": "violet",
+      "labelAt": 0.86,
+      "value": "svc_exp_ip_charges",
+      "label": [
+        "licences {svc_exp_ip_charges}"
+      ],
+      "note": "Charges for the use of intellectual property: software, media, brands, patents (NIPA)."
+    },
+    {
+      "id": "link-accommodation-tourism",
+      "from": "i-accommodation",
+      "to": "x-tourism",
+      "kind": "detail",
+      "reveal": true,
+      "label": [
+        "visitors pay"
+      ],
+      "note": "Spending by foreign visitors and students in the US counts as a service export ({exports_tourism})."
+    },
+    {
+      "id": "link-chips-bigtech",
+      "from": "m-chips",
+      "to": "i-hightech",
+      "kind": "detail",
+      "reveal": true,
+      "label": [
+        "servers for data centres"
+      ],
+      "note": "Imported servers and computers go largely into data centres of cloud and AI firms."
+    },
+    {
+      "id": "trade-link-businesses-m-inputs",
+      "from": "businesses",
+      "to": "m-inputs",
+      "reveal": true,
+      "tone": "violet",
+      "labelAt": 0.86,
+      "value": "imports_raw_materials",
+      "label": [
+        "inputs {imports_raw_materials}"
+      ],
+      "note": "Imported industrial supplies used by US firms: metals, chemicals, fuels, building materials (NIPA)."
+    },
+    {
+      "id": "trade-link-households-m-travel",
+      "from": "s-abroad",
+      "to": "m-travel",
+      "kind": "detail",
+      "reveal": true,
+      "label": [
+        "the same trips, counted as imports"
+      ],
+      "note": "Residents' spending abroad is part of consumption ({cons_abroad}) and appears in trade as travel imports ({svc_imp_travel})."
+    },
+    {
+      "id": "tariffs-to-government",
+      "from": "p-tariffs",
+      "to": "government",
+      "reveal": true,
+      "showFor": "from",
+      "tone": "red",
+      "value": "customs_duties",
+      "label": [
+        "customs duties {customs_duties}"
+      ],
+      "note": "Duties paid by importers to US Customs and Border Protection, calendar 2025. Part of the business-taxes flow."
+    },
+    {
+      "id": "link-china-vietnam",
+      "from": "p-china",
+      "to": "p-vietnam",
+      "kind": "detail",
+      "reveal": true,
+      "label": [
+        "trade rerouted"
+      ],
+      "note": "As tariffs on China rose, imports from Vietnam ({imports_goods_vietnam}) and Taiwan ({imports_goods_taiwan}) grew."
+    },
+    {
+      "id": "sp-s-health",
+      "from": "s-health",
+      "to": "i-health",
+      "reveal": true,
+      "showFor": "from",
+      "value": "cons_health",
+      "label": [
+        "{cons_health}"
+      ],
+      "note": "Household spending on this product goes mainly to this industry. Spending is classified by product, so the match to industries is approximate."
+    },
+    {
+      "id": "sp-s-housing",
+      "from": "s-housing",
+      "to": "i-realestate",
+      "reveal": true,
+      "showFor": "from",
+      "value": "cons_housing",
+      "label": [
+        "{cons_housing}"
+      ],
+      "note": "Household spending on this product goes mainly to this industry. Spending is classified by product, so the match to industries is approximate."
+    },
+    {
+      "id": "sp-s-food",
+      "from": "s-food",
+      "to": "i-wholesale",
+      "reveal": true,
+      "showFor": "from",
+      "value": "cons_food_bev_tobacco",
+      "label": [
+        "{cons_food_bev_tobacco}"
+      ],
+      "note": "Household spending on this product goes mainly to this industry. Spending is classified by product, so the match to industries is approximate."
+    },
+    {
+      "id": "sp-s-restaurants",
+      "from": "s-restaurants",
+      "to": "i-accommodation",
+      "reveal": true,
+      "showFor": "from",
+      "value": "cons_restaurants_hotels",
+      "label": [
+        "{cons_restaurants_hotels}"
+      ],
+      "note": "Household spending on this product goes mainly to this industry. Spending is classified by product, so the match to industries is approximate."
+    },
+    {
+      "id": "sp-s-finance",
+      "from": "s-finance",
+      "to": "i-finance",
+      "reveal": true,
+      "showFor": "from",
+      "value": "cons_finance_insurance",
+      "label": [
+        "{cons_finance_insurance}"
+      ],
+      "note": "Household spending on this product goes mainly to this industry. Spending is classified by product, so the match to industries is approximate."
+    },
+    {
+      "id": "sp-s-car-running",
+      "from": "s-car-running",
+      "to": "i-wholesale",
+      "reveal": true,
+      "showFor": "from",
+      "value": "cons_vehicle_running",
+      "label": [
+        "{cons_vehicle_running}"
+      ],
+      "note": "Household spending on this product goes mainly to this industry. Spending is classified by product, so the match to industries is approximate."
+    },
+    {
+      "id": "sp-s-recreation",
+      "from": "s-recreation",
+      "to": "i-other",
+      "reveal": true,
+      "showFor": "from",
+      "value": "cons_recreation_services",
+      "label": [
+        "{cons_recreation_services}"
+      ],
+      "note": "Household spending on this product goes mainly to this industry. Spending is classified by product, so the match to industries is approximate."
+    },
+    {
+      "id": "sp-s-hobbies",
+      "from": "s-hobbies",
+      "to": "i-wholesale",
+      "reveal": true,
+      "showFor": "from",
+      "value": "cons_recreation_goods",
+      "label": [
+        "{cons_recreation_goods}"
+      ],
+      "note": "Household spending on this product goes mainly to this industry. Spending is classified by product, so the match to industries is approximate."
+    },
+    {
+      "id": "sp-s-vehicles",
+      "from": "s-vehicles",
+      "to": "i-wholesale",
+      "reveal": true,
+      "showFor": "from",
+      "value": "cons_vehicles",
+      "label": [
+        "{cons_vehicles}"
+      ],
+      "note": "Household spending on this product goes mainly to this industry. Spending is classified by product, so the match to industries is approximate."
+    },
+    {
+      "id": "sp-s-furniture",
+      "from": "s-furniture",
+      "to": "i-wholesale",
+      "reveal": true,
+      "showFor": "from",
+      "value": "cons_furniture",
+      "label": [
+        "{cons_furniture}"
+      ],
+      "note": "Household spending on this product goes mainly to this industry. Spending is classified by product, so the match to industries is approximate."
+    },
+    {
+      "id": "sp-s-energy",
+      "from": "s-energy",
+      "to": "i-mining",
+      "reveal": true,
+      "showFor": "from",
+      "value": "cons_fuel_electricity_water",
+      "label": [
+        "{cons_fuel_electricity_water}"
+      ],
+      "note": "Household spending on this product goes mainly to this industry. Spending is classified by product, so the match to industries is approximate."
+    },
+    {
+      "id": "sp-s-education",
+      "from": "s-education",
+      "to": "i-public",
+      "reveal": true,
+      "showFor": "from",
+      "value": "cons_education",
+      "label": [
+        "{cons_education}"
+      ],
+      "note": "Household spending on this product goes mainly to this industry. Spending is classified by product, so the match to industries is approximate."
+    },
+    {
+      "id": "sp-s-social",
+      "from": "s-social",
+      "to": "i-health",
+      "reveal": true,
+      "showFor": "from",
+      "value": "cons_social_work",
+      "label": [
+        "{cons_social_work}"
+      ],
+      "note": "Household spending on this product goes mainly to this industry. Spending is classified by product, so the match to industries is approximate."
+    },
+    {
+      "id": "sp-s-communications",
+      "from": "s-communications",
+      "to": "i-infocomm",
+      "reveal": true,
+      "showFor": "from",
+      "value": "cons_communications",
+      "label": [
+        "{cons_communications}"
+      ],
+      "note": "Household spending on this product goes mainly to this industry. Spending is classified by product, so the match to industries is approximate."
+    },
+    {
+      "id": "sp-s-personal",
+      "from": "s-personal",
+      "to": "i-other",
+      "reveal": true,
+      "showFor": "from",
+      "value": "cons_personal_care",
+      "label": [
+        "{cons_personal_care}"
+      ],
+      "note": "Household spending on this product goes mainly to this industry. Spending is classified by product, so the match to industries is approximate."
+    },
+    {
+      "id": "sp-s-transport",
+      "from": "s-transport",
+      "to": "i-transport",
+      "reveal": true,
+      "showFor": "from",
+      "value": "cons_transport_services",
+      "label": [
+        "{cons_transport_services}"
+      ],
+      "note": "Household spending on this product goes mainly to this industry. Spending is classified by product, so the match to industries is approximate."
+    },
+    {
+      "id": "sp-s-abroad",
+      "from": "s-abroad",
+      "to": "rest-of-world",
+      "reveal": true,
+      "showFor": "from",
+      "tone": "violet",
+      "value": "cons_abroad",
+      "label": [
+        "{cons_abroad}"
+      ],
+      "note": "Spent abroad by US residents: it goes straight to the rest of the world."
+    },
+    {
+      "id": "sp-s-clothing",
+      "from": "s-clothing",
+      "to": "m-consumer",
+      "reveal": true,
+      "showFor": "from",
+      "kind": "detail",
+      "tone": "violet",
+      "label": [
+        "mostly imported"
+      ],
+      "note": "Most clothing and shoes sold in the US are imported ({imports_apparel} including household textiles)."
+    },
+    {
+      "id": "mg-banks-new",
+      "from": "banks",
+      "to": "h-new",
+      "reveal": true,
+      "value": "new_mortgages_volume_2025",
+      "label": [
+        "lends {new_mortgages_volume_2025}"
+      ],
+      "note": "First-lien mortgages originated in 2025 by banks, credit unions and non-bank lenders (FHFA NMDB)."
+    },
+    {
+      "id": "mg-fannie-banks",
+      "from": "h-fannie",
+      "to": "banks",
+      "kind": "detail",
+      "reveal": true,
+      "label": [
+        "buy and guarantee loans"
+      ],
+      "note": "Lenders sell most new loans to Fannie Mae and Freddie Mac or pool FHA and VA loans in Ginnie Mae securities, then lend again."
+    },
+    {
+      "id": "mg-gov-fannie",
+      "from": "government",
+      "to": "h-fannie",
+      "kind": "detail",
+      "reveal": true,
+      "label": [
+        "conservator since 2008"
+      ],
+      "note": "The Treasury backs Fannie Mae and Freddie Mac and owns senior preferred shares in them; FHFA runs them as conservator."
+    },
+    {
+      "id": "mg-gov-relief",
+      "from": "government",
+      "to": "h-relief",
+      "kind": "detail",
+      "reveal": true,
+      "label": [
+        "tax relief {mortgage_interest_deduction_cost_2025}"
+      ],
+      "note": "Tax not collected rather than a payment: the FY2025 cost of the mortgage interest deduction (Treasury, Tax Expenditures FY2027)."
+    },
+    {
+      "id": "mg-new-builders",
+      "from": "h-new",
+      "to": "i-construction",
+      "kind": "detail",
+      "reveal": true,
+      "label": [
+        "pays for homes"
+      ],
+      "note": "Loan money pays for new homes (to builders) and existing ones (to sellers). Residential investment was {residential_investment}."
+    },
+    {
+      "id": "mg-lockin-rate",
+      "from": "h-rate",
+      "to": "h-lockin",
+      "kind": "detail",
+      "reveal": true,
+      "label": [
+        "fixed rates lock owners in"
+      ]
+    },
+    {
+      "id": "ai-capex",
+      "from": "i-hightech:top@0.6",
+      "to": "ai-bigtech:bottom@0.4",
+      "lens": "ai",
+      "tone": "blue",
+      "labelAt": 0.5,
+      "label": [
+        "capital spending {capex_big_tech_2025}"
+      ],
+      "value": "capex_big_tech_2025",
+      "note": "Alphabet, Amazon and Meta capital spending in 2025, company figures, worldwide."
+    },
+    {
+      "id": "ai-vc",
+      "from": "banks:right@0.9",
+      "to": "i-hightech:left@0.6",
+      "lens": "ai",
+      "tone": "blue",
+      "bend": 260,
+      "labelAt": 0.5,
+      "label": [
+        "venture capital to AI {ai_core_capital_2025}"
+      ],
+      "value": "ai_core_capital_2025",
+      "note": "Venture money raised by US AI companies in 2025 (PitchBook-NVCA, industry data): {ai_core_share_of_capital} of all venture investment."
+    },
+    {
+      "id": "ai-build",
+      "from": "ai-bigtech:bottom@0.2",
+      "to": "i-construction:top@0.5",
+      "lens": "ai",
+      "tone": "blue",
+      "labelAt": 0.5,
+      "label": [
+        "data-centre construction {data_center_investment}"
+      ],
+      "value": "data_center_investment",
+      "note": "Private investment in data-centre buildings, 2025 (NIPA Table 5.4.5)."
+    },
+    {
+      "id": "ai-leak",
+      "from": "ai-bigtech:right@0.5",
+      "to": "ai-datacentres:left@0.5",
+      "lens": "ai",
+      "tone": "violet",
+      "labelAt": 0.5,
+      "label": [
+        "servers and chips"
+      ],
+      "kind": "detail",
+      "note": "Most AI hardware is made abroad, so much of the investment leaves the US as imports."
+    },
+    {
+      "id": "ai-imports",
+      "from": "ai-datacentres:bottom@0.8",
+      "to": "rest-of-world:right@0.6",
+      "lens": "ai",
+      "tone": "violet",
+      "bend": 200,
+      "labelAt": 0.4,
+      "label": [
+        "computer imports {hightech_goods_imports}"
+      ],
+      "value": "hightech_goods_imports",
+      "note": "Computers, peripherals and parts imported in 2025 (NIPA Table 4.2.5B), up from {imports_computers_2024} in 2024."
+    }
+  ],
+  "groups": [
+    {
+      "id": "budget",
+      "title": "Budget and debt",
+      "subtitle": "Where all governments spend, the federal deficit and who holds the debt · 2025",
+      "tone": "blue",
+      "x": 267,
+      "y": -1168,
+      "w": 1336,
+      "h": 988,
+      "layout": {
+        "side": "top",
+        "cols": 4,
+        "order": [
+          "b-health",
+          "b-welfare",
+          "b-education",
+          "b-interest",
+          "b-defense",
+          "b-admin",
+          "b-economic",
+          "b-other",
+          "g-federal",
+          "g-deficit",
+          "g-state-local",
+          "d-public",
+          "d-foreign",
+          "d-japan-china",
+          "d-fed",
+          "d-rate"
+        ]
+      }
+    },
+    {
+      "id": "industries",
+      "title": "Industries",
+      "subtitle": "Value added by industry · 2025",
+      "tone": "green",
+      "x": 2050,
+      "y": -69,
+      "w": 1012,
+      "h": 1208,
+      "layout": {
+        "side": "right",
+        "cols": 3,
+        "order": [
+          "i-hightech",
+          "i-realestate",
+          "i-business",
+          "i-public",
+          "i-wholesale",
+          "i-manufacturing",
+          "i-finance",
+          "i-health",
+          "i-infocomm",
+          "i-construction",
+          "i-transport",
+          "i-accommodation",
+          "i-other",
+          "i-mining",
+          "i-agriculture"
+        ]
+      }
+    },
+    {
+      "id": "exports",
+      "title": "Exports",
+      "subtitle": "What the US sells abroad · 2025",
+      "tone": "violet",
+      "x": -359,
+      "y": 1250,
+      "w": 1336,
+      "h": 768,
+      "layout": {
+        "side": "bottom",
+        "cols": 4,
+        "order": [
+          "x-goods",
+          "x-services",
+          "x-energy",
+          "x-aircraft",
+          "x-chips",
+          "x-pharma",
+          "x-food",
+          "x-autos",
+          "x-ip",
+          "x-finance",
+          "x-business",
+          "x-tourism"
+        ]
+      }
+    },
+    {
+      "id": "imports",
+      "title": "Imports",
+      "subtitle": "What the US buys abroad · 2025",
+      "tone": "violet",
+      "x": 1025,
+      "y": 1250,
+      "w": 1336,
+      "h": 768,
+      "layout": {
+        "side": "bottom",
+        "cols": 4,
+        "order": [
+          "m-goods",
+          "m-services",
+          "m-capital",
+          "m-chips",
+          "m-consumer",
+          "m-autos",
+          "m-pharma",
+          "m-inputs",
+          "m-food",
+          "m-travel",
+          "m-insurance",
+          "m-business"
+        ]
+      }
+    },
+    {
+      "id": "partners",
+      "title": "Tariffs",
+      "subtitle": "Customs duties and goods trade by country · 2025",
+      "tone": "violet",
+      "x": 2409,
+      "y": 1250,
+      "w": 1012,
+      "h": 768,
+      "layout": {
+        "side": "bottom",
+        "cols": 3,
+        "order": [
+          "p-tariffs",
+          "p-deficit",
+          "p-mexico",
+          "p-canada",
+          "p-china",
+          "p-eu",
+          "p-vietnam",
+          "p-taiwan",
+          "p-japan"
+        ]
+      }
+    },
+    {
+      "id": "spending",
+      "title": "Spending",
+      "subtitle": "What households buy · 2025",
+      "tone": "blue",
+      "x": -1192,
+      "y": -289,
+      "w": 1012,
+      "h": 1648,
+      "layout": {
+        "side": "left",
+        "cols": 3
+      }
+    },
+    {
+      "id": "mortgages",
+      "title": "Homes",
+      "subtitle": "Homeowners, mortgages and who lends · end-2025",
+      "tone": "amber",
+      "x": -1467,
+      "y": 1455,
+      "w": 1012,
+      "h": 988,
+      "layout": {
+        "side": "left",
+        "cols": 3,
+        "order": [
+          "h-owners",
+          "h-mortgaged",
+          "h-debt",
+          "h-fannie",
+          "h-ginnie",
+          "h-banks",
+          "h-new",
+          "h-rate",
+          "h-lockin",
+          "h-prices",
+          "h-costs",
+          "h-relief"
+        ]
+      }
+    }
+  ],
+  "about": {
+    "intro": [
+      "A map of how money moves through the US economy: between households, businesses, governments, banks and the Federal Reserve, and the rest of the world, and down into the budget, federal and state finances, industries, trade and tariffs, household spending and homes.",
+      "Figures are for calendar 2025 and come from official open data, mostly the Bureau of Economic Analysis, the Treasury, the Federal Reserve, the Bureau of Labor Statistics, the Census Bureau and the FHFA. Federal budget figures are for fiscal year 2025 (October to September) and are labelled so. Click any box or flow to see its sources."
+    ],
+    "sources": [
+      {
+        "name": "BEA · National Income and Product Accounts (annual update, September 2026)",
+        "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt",
+        "what": "GDP, income, consumption, government by function, trade by product, wages and employees by industry"
+      },
+      {
+        "name": "BEA · Value Added by Industry (GDP by industry)",
+        "url": "https://apps.bea.gov/industry/Release/XLS/GDPxInd/ValueAdded.xlsx",
+        "what": "Industries, including ICT-producing industries"
+      },
+      {
+        "name": "BEA · Input-output accounts, 2023 summary tables",
+        "url": "https://apps.bea.gov/industry/iTables%20Static%20Files/AllTablesIO.zip",
+        "what": "Ripple effects: import content, value added, wages, jobs (our calculation)"
+      },
+      {
+        "name": "BEA · International transactions and direct investment, 2025",
+        "url": "https://www.bea.gov/news/2026/direct-investment-country-and-industry-2025",
+        "what": "Direct investment, net international investment position"
+      },
+      {
+        "name": "U.S. Treasury · Monthly Treasury Statement (Fiscal Data API)",
+        "url": "https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v1/accounting/mts/mts_table_9?filter=record_date:eq:2025-09-30",
+        "what": "Federal receipts and outlays, FY2025; customs duties by month"
+      },
+      {
+        "name": "U.S. Treasury · Debt to the Penny and TIC major foreign holders",
+        "url": "https://ticdata.treasury.gov/resource-center/data-chart-center/tic/Documents/mfhhis01.txt",
+        "what": "Federal debt and who holds it"
+      },
+      {
+        "name": "Federal Reserve · Financial Accounts of the United States (Z.1)",
+        "url": "https://www.federalreserve.gov/releases/z1/current/z1.pdf",
+        "what": "Household and business debt, mortgages by holder, net worth, Fed holdings"
+      },
+      {
+        "name": "Census Bureau · U.S. trade in goods by country",
+        "url": "https://www.census.gov/foreign-trade/balance/c5700.html",
+        "what": "Trade partners"
+      },
+      {
+        "name": "Census Bureau · Housing Vacancy Survey, annual 2025",
+        "url": "https://www.census.gov/housing/hvs/files/annual25/ann25t_14.xlsx",
+        "what": "Homeownership and households"
+      },
+      {
+        "name": "FHFA · National Mortgage Database aggregate statistics",
+        "url": "https://www.fhfa.gov/data/national-mortgage-database-aggregate-statistics",
+        "what": "Mortgages: rates, lock-in, payments, new loans"
+      },
+      {
+        "name": "BLS · CPS, CES and OEWS (public API)",
+        "url": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+        "what": "Employment, unemployment, occupations for the AI estimate"
+      },
+      {
+        "name": "CMS · Fast Facts 2026; SSA · Monthly Statistical Snapshot",
+        "url": "https://data.cms.gov/sites/default/files/2026-04/CMSFastFacts2026_508.pdf",
+        "what": "Medicare, Medicaid and Social Security beneficiaries"
+      },
+      {
+        "name": "CBO · The Fiscal Multiplier and Economic Policy Analysis in the United States (2015)",
+        "url": "https://www.cbo.gov/sites/default/files/114th-congress-2015-2016/workingpaper/49925-FiscalMultiplier_1.pdf",
+        "what": "Fiscal multipliers (model ranges)"
+      },
+      {
+        "name": "U.S. Treasury · Tax Expenditures FY2027",
+        "url": "https://home.treasury.gov/system/files/131/Tax-Expenditures-FY2027.xlsx",
+        "what": "Employer health insurance exclusion, mortgage interest deduction"
+      }
+    ],
+    "caveats": [
+      "Personal consumption (about two-thirds of GDP) includes health care paid by Medicare, Medicaid and employers and the rent homeowners would pay themselves. On the map, the care Medicare and Medicaid pay for flows from government to businesses, and households' own spending excludes it, so nothing is counted twice.",
+      "Government means federal, state and local together, on the national-accounts basis for calendar 2025. The federal budget year runs October to September; FY2025 figures from the Treasury are labelled.",
+      "The budget's split into pay and purchases is our estimate: the national accounts do not publish pay by function.",
+      "Value added in the US accounts includes taxes on production, so industries add up to GDP. Industry employment counts employees only.",
+      "Ripple effects are our calculation from BEA's 2023 input-output tables, the latest available, applied to 2025. The US imports little relative to its size, so most spending stays in the country.",
+      "AI exposure by industry is our estimate from occupation data, and venture capital and company investment are industry data, not official statistics.",
+      "The dollar is the local currency, so the two currency views show the same amounts."
+    ]
+  },
+  "lenses": [
+    {
+      "id": "ai",
+      "button": "AI impact",
+      "buttonShort": "AI",
+      "icon": "trending-up-down",
+      "title": "AI in the US economy",
+      "intro": [
+        "Where AI money comes from, where it goes, where it leaks abroad, and whose jobs it reaches.",
+        "The cards and flows that carry the story stay lit, and the two cards marked AI exist only here. Industry cards show the share of jobs highly exposed to AI."
+      ],
+      "highlight": {
+        "nodes": [
+          "rest-of-world",
+          "businesses",
+          "households",
+          "government",
+          "banks",
+          "industries",
+          "m-chips",
+          "x-chips",
+          "x-ip"
+        ],
+        "edges": [
+          "trade",
+          "wages",
+          "household-taxes",
+          "business-taxes",
+          "industries-detail",
+          "imports-detail",
+          "exports-detail",
+          "wb-i-hightech",
+          "wb-i-infocomm",
+          "link-infocomm-hightech",
+          "link-chips-bigtech"
+        ]
+      },
+      "steps": [
+        {
+          "id": "in",
+          "title": "Money in: the data-centre boom",
+          "focus": [
+            "ai-bigtech",
+            "i-hightech",
+            "i-construction"
+          ],
+          "body": [
+            "The biggest AI money in 2025 was not start-up funding but the investment of the largest tech firms: Alphabet, Amazon and Meta alone spent {capex_big_tech_2025}. In the national accounts, investment in computers rose to {computer_equipment_investment} and data-centre construction to {data_center_investment}.",
+            "Venture investors put {ai_core_capital_2025} into AI start-ups, {ai_core_share_of_capital} of all US venture money (industry data)."
+          ],
+          "stats": [
+            {
+              "label": "Big Tech capex (3 firms)",
+              "value": "{capex_big_tech_2025}",
+              "note": "company data"
+            },
+            {
+              "label": "Computer investment",
+              "value": "{computer_equipment_investment}"
+            },
+            {
+              "label": "Data-centre construction",
+              "value": "{data_center_investment}"
+            },
+            {
+              "label": "Venture capital to AI",
+              "value": "{ai_core_capital_2025}",
+              "note": "industry data"
+            }
+          ]
+        },
+        {
+          "id": "spread",
+          "title": "Spreads: wages, profits and AI use",
+          "focus": [
+            "i-hightech",
+            "i-infocomm",
+            "households",
+            "government"
+          ],
+          "body": [
+            "The tech industries added {va_hightech}, {va_hightech_share_pct} of GDP; their {employees_hightech} employees earn on average {wage_hightech} a month per full-time job, against {wage_total} across the economy.",
+            "Use is spreading slowly: {ai_firms_using_2025} of firms used AI in some business function in December 2025 (Census survey); about {ai_firms_using_production_2025} used it to produce goods or services under the older question.",
+            "Wages come back as income and payroll taxes, profits as corporate tax ({corporate_tax} in all)."
+          ],
+          "stats": [
+            {
+              "label": "Tech value added",
+              "value": "{va_hightech}"
+            },
+            {
+              "label": "Firms using AI, Dec 2025",
+              "value": "{ai_firms_using_2025}"
+            },
+            {
+              "label": "Corporate tax, all firms",
+              "value": "{corporate_tax}"
+            }
+          ]
+        },
+        {
+          "id": "leak",
+          "title": "Leaks: imported servers and power",
+          "focus": [
+            "ai-datacentres",
+            "m-chips",
+            "rest-of-world"
+          ],
+          "body": [
+            "Much of the hardware is made abroad: computer imports reached {hightech_goods_imports} in 2025, from {imports_computers_2024} in 2024, and semiconductor imports were {imports_semiconductors}. Taiwan ({imports_goods_taiwan} of goods) and Mexico supply most AI servers.",
+            "Data centres used {data_centers_electricity_share} of US electricity in 2023, and utilities invest {electric_power_investment} a year in power plants and grids."
+          ],
+          "stats": [
+            {
+              "label": "Computer imports",
+              "value": "{hightech_goods_imports}"
+            },
+            {
+              "label": "Semiconductor imports",
+              "value": "{imports_semiconductors}"
+            },
+            {
+              "label": "Data centres' electricity share",
+              "value": "{data_centers_electricity_share}",
+              "note": "2023"
+            }
+          ]
+        },
+        {
+          "id": "jobs",
+          "title": "Jobs: who is exposed",
+          "focus": [
+            "industries"
+          ],
+          "body": [
+            "By our estimate {ai_exposed_share_total} of jobs, about {ai_exposed_persons_total}, are highly exposed to AI: {ai_helped_share_total} of all jobs are likely helped and {ai_replace_share_total}, about {ai_replace_persons_total}, are exposed with a real risk of replacement, mostly office, administrative, business and computer jobs.",
+            "Exposure is highest in finance ({ai_exposure_finance}) and information ({ai_exposure_info_comm}), lowest in restaurants ({ai_exposure_accommodation_food}) and transport ({ai_exposure_transport}). Health care ({ai_exposure_health}) and government and education ({ai_exposure_public_services}) are highly exposed, but mostly doctors, nurses and teachers, whom AI is more likely to help."
+          ],
+          "stats": [
+            {
+              "label": "Workers in exposed jobs",
+              "value": "{ai_exposed_persons_total}",
+              "note": "estimate"
+            },
+            {
+              "label": "Likely helped",
+              "value": "{ai_helped_persons_total}",
+              "note": "estimate"
+            },
+            {
+              "label": "At risk of replacement",
+              "value": "{ai_replace_persons_total}",
+              "note": "estimate"
+            }
+          ]
+        }
+      ],
+      "scenario": {
+        "title": "What if AI pays off",
+        "label": "Output gain in AI-exposed jobs",
+        "max": 5,
+        "step": 0.25,
+        "body": [
+          "Suppose AI lets people in exposed jobs produce more in the same hours. For comparison, the OECD puts AI's boost to US labour-productivity growth over the next decade at {ai_productivity_low} with slow adoption, {ai_productivity_mid} with medium and {ai_productivity_high} with rapid adoption."
+        ],
+        "sectors": [
+          {
+            "node": "i-manufacturing",
+            "va": "va_manufacturing",
+            "exposure": "ai_exposure_manufacturing",
+            "wagebill": "wagebill_manufacturing"
+          },
+          {
+            "node": "i-construction",
+            "va": "va_construction",
+            "exposure": "ai_exposure_construction",
+            "wagebill": "wagebill_construction"
+          },
+          {
+            "node": "i-wholesale",
+            "va": "va_wholesale_retail",
+            "exposure": "ai_exposure_trade",
+            "wagebill": "wagebill_wholesale_retail"
+          },
+          {
+            "node": "i-accommodation",
+            "va": "va_accommodation_food",
+            "exposure": "ai_exposure_accommodation_food",
+            "wagebill": "wagebill_accommodation_food"
+          },
+          {
+            "node": "i-infocomm",
+            "va": "va_info_comm",
+            "exposure": "ai_exposure_info_comm",
+            "wagebill": "wagebill_info_comm"
+          },
+          {
+            "node": "i-finance",
+            "va": "va_finance",
+            "exposure": "ai_exposure_finance",
+            "wagebill": "wagebill_finance"
+          },
+          {
+            "node": "i-business",
+            "va": "va_business_services",
+            "exposure": "ai_exposure_business_services",
+            "wagebill": "wagebill_business_services"
+          },
+          {
+            "node": "i-transport",
+            "va": "va_transport",
+            "exposure": "ai_exposure_transport",
+            "wagebill": "wagebill_transport"
+          },
+          {
+            "node": "i-mining",
+            "va": "va_mining_energy",
+            "exposure": "ai_exposure_mining_energy",
+            "wagebill": "wagebill_mining_energy"
+          },
+          {
+            "node": "i-other",
+            "va": "va_other",
+            "exposure": "ai_exposure_other",
+            "wagebill": "wagebill_other"
+          },
+          {
+            "node": "i-agriculture",
+            "va": "va_agriculture",
+            "exposure": "ai_exposure_agriculture",
+            "wagebill": "wagebill_agriculture"
+          },
+          {
+            "node": "i-health",
+            "va": "va_health",
+            "exposure": "ai_exposure_health",
+            "wagebill": "wagebill_health"
+          }
+        ],
+        "incomeTaxRate": [
+          "income_tax_on_wages",
+          "compensation_of_employees_total"
+        ],
+        "corporateTaxRate": [
+          "corporate_tax",
+          "gross_operating_surplus_and_mixed_income"
+        ],
+        "importContent": "io_import_content_industry_ict",
+        "domesticValueAdded": "io_domestic_va_share_industry_ict",
+        "targets": {
+          "wages": "households",
+          "tax": "government",
+          "profits": "businesses",
+          "imports": "ai-datacentres"
+        },
+        "note": "A scenario, not a forecast: one year, first round only. It leaves out job losses, prices and who captures the gain. Exposure for each industry is estimated from a few representative sub-industries. The wage part uses wages and salaries without employer benefits; the operating surplus includes the self-employed and homeowners' imputed rent, so the corporate-tax rate is low. Real estate and government are left out of the totals."
+      },
+      "method": [
+        "Exposure: our estimate. No official US source publishes AI exposure by industry, so we apply the IMF's occupation framework (managers, professionals, technicians and office workers highly exposed; office and administrative, business and financial, and computer occupations at risk of replacement) to the BLS Occupational Employment and Wage Statistics for May 2025: {ai_exposed_share_total} of jobs in all. Industry shares use two to four representative 3-digit industries per card, because the BLS public API does not return sector totals.",
+        "Exposure measures what AI could technically do, not what it will do to jobs.",
+        "Investment: company filings (Alphabet 10-K, Amazon and Meta results) and BEA national accounts. Venture capital: PitchBook-NVCA (industry data). AI use: Census Business Trends and Outlook Survey.",
+        "What-if: extra value added = gain × exposed share × the industry's 2025 value added. The wage part follows each industry's wages and salaries ÷ value added; the rest is profit. Taxes use average rates (personal income taxes ÷ compensation of employees; corporate tax ÷ gross operating surplus). Extra imports use the information industry's import content from the 2023 input-output table."
+      ]
+    }
+  ]
+}
