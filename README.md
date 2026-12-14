@@ -24,6 +24,7 @@ Countries, each an interactive map of sectors and money flows:
 - **South Korea, 2025**: [ExploreEconomy.com/south-korea](https://ExploreEconomy.com/south-korea)
 - **Spain, 2025**: [ExploreEconomy.com/spain](https://ExploreEconomy.com/spain)
 - **Sweden, 2025**: [ExploreEconomy.com/sweden](https://ExploreEconomy.com/sweden)
+- **Switzerland, 2025**: [ExploreEconomy.com/switzerland](https://ExploreEconomy.com/switzerland)
 - **United Kingdom, 2025**: [ExploreEconomy.com/united-kingdom](https://ExploreEconomy.com/united-kingdom)
 - **United States, 2025**: [ExploreEconomy.com/united-states](https://ExploreEconomy.com/united-states)
 

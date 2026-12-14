@@ -1,0 +1,4334 @@
+{
+  "slug": "switzerland",
+  "title": "Switzerland",
+  "description": "Sectors of the Swiss economy and the money flowing between them, from official 2025 data.",
+  "dataset": "switzerland-2025",
+  "caption": "2025 · GDP {gdp_nominal}",
+  "nodes": [
+    {
+      "id": "government",
+      "title": "Government",
+      "icon": "landmark",
+      "x": 700,
+      "y": 0,
+      "w": 470,
+      "h": 210,
+      "summary": "The Confederation, 26 cantons, about 2,100 communes and the social insurance funds (AHV, IV, unemployment). Cantons and communes spend most",
+      "body": [
+        "In 2025 general government took in {general_government_total_revenue} and spent {general_government_total_expenditure}, a surplus of {general_government_surplus} ({general_government_surplus_pct_gdp} of GDP). Gross debt is {gross_public_debt}, only {gross_public_debt_pct_gdp} of GDP.",
+        "Switzerland is run from the bottom up. Cantons spent {spending_ktn} and communes {spending_gdn}, against {spending_bund} for the Confederation and {spending_sv} for the social insurance funds (before transfers between them). Cantons set most income-tax rates and run schools, hospitals and police.",
+        "Taxes and contributions came to {total_tax_revenue}, {tax_burden_pct_gdp} of GDP. The largest are household income tax ({income_tax_on_wages}), corporate profit tax ({corporate_tax}) and VAT ({vat}). Compulsory health-insurance premiums and pension-fund contributions are paid to private insurers and funds; counting them, the burden is {tax_burden_extended_pct_gdp} of GDP.",
+        "The debt brake, in the constitution since 2003, ties federal spending to revenue over the business cycle. The Confederation's ordinary accounts showed a surplus of {federal_ordinary_balance_2025}, and the whole public sector a structural surplus of {structural_balance_pct_gdp} of GDP (FFA)."
+      ],
+      "stats": [
+        {
+          "label": "Spending",
+          "value": "{general_government_total_expenditure}"
+        },
+        {
+          "label": "Revenue",
+          "value": "{general_government_total_revenue}"
+        },
+        {
+          "label": "Surplus",
+          "value": "{general_government_surplus}"
+        },
+        {
+          "label": "Tax burden",
+          "value": "{tax_burden_pct_gdp} of GDP"
+        },
+        {
+          "label": "Incl. health premiums and pensions",
+          "value": "{tax_burden_extended_pct_gdp} of GDP"
+        },
+        {
+          "label": "Gross debt (Maastricht)",
+          "value": "{gross_public_debt_pct_gdp} of GDP"
+        }
+      ],
+      "effects": [
+        {
+          "label": "Leaks abroad as imports",
+          "value": "{io_import_content_government_consumption}"
+        },
+        {
+          "label": "Stays as Swiss value added",
+          "value": "{io_domestic_va_share_government_consumption}"
+        },
+        {
+          "label": "Ends up as wages",
+          "value": "{io_compensation_share_government_consumption}"
+        },
+        {
+          "label": "Jobs supported",
+          "value": "{io_jobs_per_million_government_consumption}",
+          "note": "estimate"
+        }
+      ],
+      "effectsNote": "Per franc of final consumption (TiVA does not split households and government). Ratios from the OECD Trade in Value Added tables (2026 edition, year 2024), supply chains included. Wage and job content are our estimates: the domestic value-added share times the economy-wide ratios of pay and jobs to value added. No Swiss fiscal multipliers are published by SECO, the SNB or the FFA.",
+      "people": "{general_government_employees} work in public administration"
+    },
+    {
+      "id": "households",
+      "title": "Households",
+      "icon": "users",
+      "x": 0,
+      "y": 420,
+      "w": 470,
+      "h": 220,
+      "summary": "They earn, spend, pay income tax, buy their own health insurance and save heavily through pension funds",
+      "body": [
+        "{population_mean} people live in Switzerland and {employed_persons} work here, {self_employed_persons} of them self-employed. About {cross_border_commuters} of the workers live in France, Italy, Germany or Austria and cross the border every day.",
+        "Households spent {private_consumption}, {private_consumption%gdp_nominal} of GDP. Health is their second-largest spending item, {cons_health}: basic health insurance is compulsory but sold by private insurers, so its cost counts as household spending, not government spending.",
+        "They save {household_saving_rate} of disposable income, much of it through compulsory occupational pensions: claims on pension funds and insurers are worth {household_pension_entitlements}.",
+        "Most rent: only {owner_households_share_2024} own their home. Yet households owe {household_housing_debt} in mortgages, {mortgage_debt_gdp} of GDP, because owners rarely pay off the first mortgage. Net worth is {household_net_worth}, {household_wealth_per_capita} per person."
+      ],
+      "stats": [
+        {
+          "label": "Population",
+          "value": "{population_mean}"
+        },
+        {
+          "label": "Employed",
+          "value": "{employed_persons}"
+        },
+        {
+          "label": "Consumption",
+          "value": "{private_consumption}"
+        },
+        {
+          "label": "GDP per person",
+          "value": "{gdp_per_capita}"
+        },
+        {
+          "label": "Saving rate",
+          "value": "{household_saving_rate}"
+        },
+        {
+          "label": "Mortgage debt",
+          "value": "{household_housing_debt}"
+        },
+        {
+          "label": "Net worth",
+          "value": "{household_net_worth}"
+        },
+        {
+          "label": "Home owners",
+          "value": "{owner_households_share_2024}"
+        }
+      ],
+      "effects": [
+        {
+          "label": "Leaks abroad as imports",
+          "value": "{io_import_content_private_consumption}"
+        },
+        {
+          "label": "Stays as Swiss value added",
+          "value": "{io_domestic_va_share_private_consumption}"
+        },
+        {
+          "label": "Ends up as wages",
+          "value": "{io_compensation_share_private_consumption}"
+        },
+        {
+          "label": "Jobs supported",
+          "value": "{io_jobs_per_million_private_consumption}",
+          "note": "estimate"
+        },
+        {
+          "label": "their spending → imports",
+          "value": "{private_consumption*io_import_content_private_consumption}"
+        }
+      ],
+      "effectsNote": "Per franc of final consumption. Ratios from the OECD Trade in Value Added tables (2026 edition, year 2024), supply chains included. Wage and job content are our estimates: the domestic value-added share times the economy-wide ratios of pay and jobs to value added.",
+      "people": "{employed_persons} employed of {population_mean} people"
+    },
+    {
+      "id": "businesses",
+      "title": "Businesses",
+      "icon": "factory",
+      "x": 1400,
+      "y": 420,
+      "w": 470,
+      "h": 220,
+      "summary": "From farms and watchmakers to Roche, Novartis, Nestle and the commodity traders of Geneva and Zug",
+      "body": [
+        "Businesses paid {compensation_of_employees_business_sector} to employees, including employers contributions to pension funds. Their operating surplus, which includes the income of the self-employed and the imputed rent of home owners, was {gross_operating_surplus_and_mixed_income}.",
+        "Chemicals and pharmaceuticals alone added {va_pharma}, {va_pharma_share_of_gdp} of GDP, with only {emp_pharma} workers: {va_pharma_per_worker} of value added per worker, against {va_per_worker_total} on average.",
+        "Non-financial companies paid {s11_d42_paid} in dividends, much of it to foreign shareholders, and {corporate_tax} of profit tax went to government in all."
+      ],
+      "stats": [
+        {
+          "label": "Pay to employees",
+          "value": "{compensation_of_employees_business_sector}"
+        },
+        {
+          "label": "Operating surplus",
+          "value": "{gross_operating_surplus_and_mixed_income}"
+        },
+        {
+          "label": "Exports",
+          "value": "{exports_goods_services}"
+        },
+        {
+          "label": "Investment (non-financial firms)",
+          "value": "{s11_p51g_value}"
+        },
+        {
+          "label": "Debt (loans and bonds)",
+          "value": "{business_debt}"
+        },
+        {
+          "label": "Dividends paid",
+          "value": "{s11_d42_paid}"
+        }
+      ],
+      "effects": [
+        {
+          "label": "Leaks abroad as imports",
+          "value": "{io_import_content_investment}"
+        },
+        {
+          "label": "Stays as Swiss value added",
+          "value": "{io_domestic_va_share_investment}"
+        },
+        {
+          "label": "Ends up as wages",
+          "value": "{io_compensation_share_investment}"
+        },
+        {
+          "label": "Jobs supported",
+          "value": "{io_jobs_per_million_investment}",
+          "note": "estimate"
+        }
+      ],
+      "effectsNote": "Per franc of fixed investment. Ratios from the OECD Trade in Value Added tables (2026 edition, year 2024), supply chains included. Wage and job content are our estimates: the domestic value-added share times the economy-wide ratios of pay and jobs to value added.",
+      "people": "{employed_persons} at work in all industries, {self_employed_persons} self-employed"
+    },
+    {
+      "id": "banks",
+      "title": "Banks, insurers, pension funds and the SNB",
+      "icon": "vault",
+      "x": 700,
+      "y": 860,
+      "w": 470,
+      "h": 210,
+      "summary": "UBS, cantonal banks, insurers, {pension_fund_count_2024} pension funds holding {pension_fund_assets}, and the Swiss National Bank",
+      "body": [
+        "The Swiss National Bank cut its policy rate from {policy_rate_start_2025} to {policy_rate_year_end} in 2025 to hold back the strong franc. New 10-year fixed mortgages cost {mortgage_rate_fixed10_dec_2025} in December. The SNB made a profit of {snb_profit_2025}, mostly a {snb_gold_gain_2025} gain on gold, and pays {snb_distribution_2025} to the Confederation and the cantons.",
+        "Since UBS took over Credit Suisse in 2023 one bank dominates: UBS has total assets of {ubs_total_assets_2025}, about {ubs_to_gdp} of Swiss GDP, and manages {ubs_invested_assets_2025} for clients. The Federal Council wants it to back its foreign subsidiaries fully with capital, about {tbtf_ubs_extra_capital} more.",
+        "Pension funds, the second pillar, are compulsory for most employees and private. Pension funds and occupational insurers received {s12_pension_contributions_received} of contributions and paid {s12_pension_benefits_paid} in benefits in 2025. Health insurers, also private, paid {health_insurance_benefits_2025} to doctors, hospitals and pharmacies."
+      ],
+      "stats": [
+        {
+          "label": "SNB policy rate, end-2025",
+          "value": "{policy_rate_year_end}"
+        },
+        {
+          "label": "Household mortgages",
+          "value": "{household_housing_debt}"
+        },
+        {
+          "label": "Pension fund assets (2024)",
+          "value": "{pension_fund_assets}"
+        },
+        {
+          "label": "UBS total assets",
+          "value": "{ubs_total_assets_2025}"
+        },
+        {
+          "label": "SNB profit",
+          "value": "{snb_profit_2025}"
+        },
+        {
+          "label": "Health insurance benefits",
+          "value": "{health_insurance_benefits_2025}"
+        }
+      ],
+      "people": "{pension_active_insured} workers insured in a pension fund"
+    },
+    {
+      "id": "rest-of-world",
+      "title": "Rest of the world",
+      "icon": "globe",
+      "tone": "violet",
+      "x": 1400,
+      "y": 860,
+      "w": 470,
+      "h": 210,
+      "summary": "Buys {exports_goods_services} of Swiss goods and services, {exports_goods_services%gdp_nominal} of GDP, and sells {imports_goods_services} to Switzerland",
+      "body": [
+        "Pharmaceuticals are the export giant: chemical and pharma goods were {exports_chemicals_pharma}, {exports_pharma_share_total1} of goods exports without gold. Watches ({exports_watches}) and machinery and instruments ({exports_machinery}) follow far behind.",
+        "Three flows swell the totals. Gold refiners import and re-export bullion: {exports_gold_precious} of gold, precious metals and gems left the country. Commodity traders earn a net {exports_merchanting} on goods they buy and sell abroad (gross sales {merchanting_gross_sales}). And {compensation_paid_cross_border} of wages goes to cross-border commuters.",
+        "The US is the largest buyer ({exports_goods_share_us} of goods exports incl. gold). In 2025 it hit Swiss goods with a {us_tariff_peak_2025} tariff, the highest in Europe; a deal in November cut it to {us_tariff_after_deal}, with Swiss firms planning {us_investment_pledge} of US investment. Pharmaceuticals and gold were exempt.",
+        "The current-account surplus was {current_account_balance}. Swiss net foreign assets are {net_iip_2025}."
+      ],
+      "stats": [
+        {
+          "label": "Exports",
+          "value": "{exports_goods_services}"
+        },
+        {
+          "label": "Imports",
+          "value": "{imports_goods_services}"
+        },
+        {
+          "label": "Pharma and chemicals exports",
+          "value": "{exports_chemicals_pharma}"
+        },
+        {
+          "label": "Current account",
+          "value": "{current_account_balance}"
+        },
+        {
+          "label": "Net income paid abroad",
+          "value": "{net_income_account_gdp} of GDP"
+        },
+        {
+          "label": "US tariff after the deal",
+          "value": "{us_tariff_after_deal}"
+        }
+      ],
+      "effects": [
+        {
+          "label": "Leaks abroad as imports",
+          "value": "{io_import_content_exports}"
+        },
+        {
+          "label": "Stays as Swiss value added",
+          "value": "{io_domestic_va_share_exports}"
+        },
+        {
+          "label": "Ends up as wages",
+          "value": "{io_compensation_share_exports}"
+        },
+        {
+          "label": "Jobs supported",
+          "value": "{io_jobs_per_million_exports}",
+          "note": "estimate"
+        },
+        {
+          "label": "Swiss services inside exports",
+          "value": "{io_services_content_exports}"
+        },
+        {
+          "label": "exports → imports used to make them",
+          "value": "{exports_goods_services*io_import_content_exports}"
+        }
+      ],
+      "effectsNote": "Per franc of exports. Ratios from the OECD Trade in Value Added tables (2026 edition, year 2024), supply chains included. Wage and job content are our estimates: the domestic value-added share times the economy-wide ratios of pay and jobs to value added."
+    },
+    {
+      "id": "b-welfare",
+      "title": "Social protection",
+      "icon": "hand-heart",
+      "variant": "item",
+      "group": "budget",
+      "tone": "blue",
+      "x": 299,
+      "y": -1068,
+      "value": "{budget_welfare}",
+      "summary": "AHV old-age pensions, disability insurance, unemployment, social assistance and premium subsidies",
+      "share": "budget_welfare/budget_total",
+      "body": [
+        "Old age, mostly the AHV state pension, took {budget_old_age} in 2024; sickness and disability {budget_sickness_disability}; social assistance {budget_social_exclusion}. The AHV fund ended 2025 with {ahv_paygo_result_2025} more coming in than going out, before investment income.",
+        "Pension-fund pensions are private and not in this total."
+      ],
+      "effects": [
+        {
+          "label": "benefits spent by households → imports",
+          "value": "{split_welfare_transfers_households*io_import_content_private_consumption}",
+          "note": "if all spent"
+        }
+      ],
+      "effectsNote": "Split by type of spending: 2024 structure (Eurostat, FFA data) applied to the 2025 function total; estimate.",
+      "flowsOf": "budget_welfare",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "b-public",
+      "title": "Administration, police, research",
+      "icon": "scale",
+      "variant": "item",
+      "group": "budget",
+      "tone": "blue",
+      "x": 623,
+      "y": -1068,
+      "value": "{budget_public_order}",
+      "summary": "General services of all levels, basic research and universities funding, police, courts and fire services",
+      "share": "budget_public_order/budget_total",
+      "body": [
+        "Basic research, including the ETH domain, took {budget_basic_research} and police {budget_police} (2024)."
+      ],
+      "flowsOf": "budget_public_order",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "b-education",
+      "title": "Education",
+      "icon": "graduation-cap",
+      "variant": "item",
+      "group": "budget",
+      "tone": "blue",
+      "x": 947,
+      "y": -1068,
+      "value": "{budget_education}",
+      "summary": "Public schools run by cantons and communes, vocational schools, universities and the two ETHs",
+      "share": "budget_education/budget_total",
+      "body": [
+        "Primary schools took {budget_pre_primary_primary}, secondary schools including apprenticeship colleges {budget_secondary_education} and universities {budget_tertiary_education} (2024)."
+      ],
+      "flowsOf": "budget_education",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "b-economic",
+      "title": "Economy and transport",
+      "icon": "train-front",
+      "variant": "item",
+      "group": "budget",
+      "tone": "blue",
+      "x": 1271,
+      "y": -1068,
+      "value": "{budget_infrastructure}",
+      "summary": "Rail, roads and public transport, farm subsidies, energy",
+      "share": "budget_infrastructure/budget_total",
+      "body": [
+        "Transport took {budget_transport} in 2024, {budget_transport_infrastructure} of it investment; agriculture, mostly direct payments to farmers, {budget_agriculture}."
+      ],
+      "flowsOf": "budget_infrastructure",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "b-health",
+      "title": "Health",
+      "icon": "heart-pulse",
+      "variant": "item",
+      "group": "budget",
+      "tone": "blue",
+      "x": 299,
+      "y": -848,
+      "value": "{budget_health}",
+      "summary": "Mostly cantonal payments to hospitals; the bulk of health care is paid by private compulsory insurance",
+      "share": "budget_health/budget_total",
+      "body": [
+        "Hospital services took {budget_hospitals} in 2024: the cantons pay at least {canton_share_inpatient_min} of every inpatient stay. Doctors, medicines and the rest are paid by health insurers ({health_insurance_benefits_2025}) and by patients themselves, which is why government health spending looks small."
+      ],
+      "flowsOf": "budget_health",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "b-other",
+      "title": "Environment, housing, culture",
+      "icon": "trees",
+      "variant": "item",
+      "group": "budget",
+      "tone": "blue",
+      "x": 623,
+      "y": -848,
+      "value": "{budget_other}",
+      "summary": "Waste and water, environment, community development, sport and culture",
+      "share": "budget_other/budget_total",
+      "body": [],
+      "flowsOf": "budget_other",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "b-defense",
+      "title": "Defence",
+      "icon": "shield",
+      "variant": "item",
+      "group": "budget",
+      "tone": "blue",
+      "x": 947,
+      "y": -848,
+      "value": "{budget_defense}",
+      "summary": "A militia army; defence spending is about {defense_pct_gdp_cofog} of GDP",
+      "share": "budget_defense/budget_total",
+      "body": [
+        "Switzerland is neutral and not in NATO; most soldiers are citizens doing militia service, so wages are a small part of the budget ({split_defense_wages})."
+      ],
+      "flowsOf": "budget_defense",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "b-interest",
+      "title": "Interest",
+      "icon": "percent",
+      "variant": "item",
+      "group": "budget",
+      "tone": "blue",
+      "x": 1271,
+      "y": -848,
+      "value": "{budget_interest}",
+      "summary": "Interest on public debt, tiny thanks to low debt and the lowest bond yields in Europe",
+      "share": "budget_interest/budget_total",
+      "body": [
+        "Interest was only {government_interest_payments_total}: debt is low and the Confederation borrows at around zero."
+      ],
+      "flowsOf": "budget_interest",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "lv-cantons",
+      "title": "Cantons",
+      "icon": "map",
+      "variant": "item",
+      "group": "budget",
+      "tone": "blue",
+      "x": 299,
+      "y": -628,
+      "value": "{spending_ktn}",
+      "summary": "Schools, hospitals, police, social assistance; they set their own income and profit tax rates",
+      "body": [
+        "The 26 cantons took in {cantons_tr} and paid {cantons_d1} in wages, the biggest public payroll. They ended 2025 with a surplus of {cantons_b9}. Their gross debt is {cantons_gross_debt}."
+      ],
+      "stats": [
+        {
+          "label": "Spending",
+          "value": "{spending_ktn}"
+        },
+        {
+          "label": "Share of GDP",
+          "value": "{spending_ratio_ktn}"
+        },
+        {
+          "label": "Wages",
+          "value": "{cantons_d1}"
+        },
+        {
+          "label": "Subsidies",
+          "value": "{cantons_d3}"
+        }
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "lv-communes",
+      "title": "Communes",
+      "icon": "building",
+      "variant": "item",
+      "group": "budget",
+      "tone": "blue",
+      "x": 623,
+      "y": -628,
+      "value": "{spending_gdn}",
+      "summary": "Primary schools, local roads, water, waste and social assistance",
+      "body": [
+        "The communes took in {communes_tr} and invested {communes_p51g}. Their balance was {communes_b9} (FFA estimate: not all communal accounts for 2025 are in)."
+      ],
+      "stats": [
+        {
+          "label": "Spending",
+          "value": "{spending_gdn}"
+        },
+        {
+          "label": "Share of GDP",
+          "value": "{spending_ratio_gdn}"
+        },
+        {
+          "label": "Wages",
+          "value": "{communes_d1}"
+        },
+        {
+          "label": "Gross debt",
+          "value": "{communes_gross_debt}"
+        }
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "lv-confederation",
+      "title": "Confederation",
+      "icon": "landmark",
+      "variant": "item",
+      "group": "budget",
+      "tone": "blue",
+      "x": 947,
+      "y": -628,
+      "value": "{spending_bund}",
+      "summary": "Defence, transport, farming, research, transfers to cantons and the social insurances",
+      "body": [
+        "The federal government in Bern spends mostly on transfers. Its own wage bill is only {confederation_d1}. Federal gross debt is {federal_gross_debt}."
+      ],
+      "stats": [
+        {
+          "label": "Spending",
+          "value": "{spending_bund}"
+        },
+        {
+          "label": "Share of GDP",
+          "value": "{spending_ratio_bund}"
+        },
+        {
+          "label": "Revenue",
+          "value": "{confederation_tr}"
+        },
+        {
+          "label": "Gross debt",
+          "value": "{federal_gross_debt}"
+        }
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "lv-social",
+      "title": "Social insurance funds",
+      "icon": "hand-coins",
+      "variant": "item",
+      "group": "budget",
+      "tone": "blue",
+      "x": 1271,
+      "y": -628,
+      "value": "{spending_sv}",
+      "summary": "AHV old-age pensions, IV disability, EO income replacement, unemployment insurance",
+      "body": [
+        "The funds paid {social_security_d62} in cash benefits, financed by payroll contributions ({social_security_and_health_contributions}), a share of VAT and federal money. compenswiss manages {ahv_iv_eo_fund_assets} of reserves."
+      ],
+      "stats": [
+        {
+          "label": "Spending",
+          "value": "{spending_sv}"
+        },
+        {
+          "label": "Cash benefits",
+          "value": "{social_security_d62}"
+        },
+        {
+          "label": "Surplus",
+          "value": "{social_security_b9}"
+        },
+        {
+          "label": "AHV operating result",
+          "value": "{ahv_operating_result_2025}"
+        }
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "lv-brake",
+      "title": "The debt brake",
+      "icon": "scale",
+      "variant": "item",
+      "group": "budget",
+      "tone": "blue",
+      "x": 299,
+      "y": -408,
+      "value": "{gross_public_debt_pct_gdp}",
+      "summary": "Federal spending may not exceed revenue over the cycle; cantons have their own brakes",
+      "body": [
+        "Gross debt is {gross_public_debt_pct_gdp} of GDP (Maastricht), against roughly 90% in the euro area. The public sector ran a structural surplus of {structural_balance_pct_gdp} of GDP in 2025; the fiscal impulse was {fiscal_impulse_pct_gdp}.",
+        "Net debt by the IMF measure is {net_public_debt_imf}."
+      ],
+      "stats": [
+        {
+          "label": "Maastricht debt",
+          "value": "{gross_public_debt}"
+        },
+        {
+          "label": "Debt ratio",
+          "value": "{gross_public_debt_pct_gdp}"
+        },
+        {
+          "label": "Structural balance",
+          "value": "{structural_balance_pct_gdp} of GDP"
+        }
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "lv-snb",
+      "title": "SNB profit payout",
+      "icon": "swiss-franc",
+      "variant": "item",
+      "group": "budget",
+      "tone": "blue",
+      "x": 623,
+      "y": -408,
+      "value": "{snb_distribution_2025}",
+      "summary": "The central bank shares its profits: one third to the Confederation, two thirds to the cantons",
+      "body": [
+        "For 2025 the SNB pays {snb_distribution_2025}. Its profit of {snb_profit_2025} came from gold ({snb_gold_gain_2025}); the strong franc cost it {snb_fx_loss_2025} on foreign-currency investments. Payouts swing with markets: cantons budget for them carefully."
+      ],
+      "stats": [
+        {
+          "label": "Payout",
+          "value": "{snb_distribution_2025}"
+        },
+        {
+          "label": "SNB profit",
+          "value": "{snb_profit_2025}"
+        },
+        {
+          "label": "Provisions",
+          "value": "{snb_provisions_2025}"
+        }
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "i-pharma",
+      "title": "Chemicals and pharma",
+      "icon": "pill",
+      "variant": "item",
+      "group": "industries",
+      "tone": "green",
+      "x": 2082,
+      "y": 31,
+      "value": "{va_pharma}",
+      "summary": "Roche, Novartis, Lonza and hundreds of biotech firms around Basel; the most productive industry",
+      "share": "va_pharma/va_total",
+      "body": [
+        "Pharmaceuticals alone added {va_mfg_pharma} in 2024 with {emp_mfg_pharma} workers; chemicals {va_mfg_chemicals}. Value added per worker was {va_pharma_per_worker}, more than five times the average.",
+        "Chemicals and pharma make {io_pharma_share_of_export_va} points of the Swiss value added in all exports (TiVA). Exports to the US were {exports_chem_pharma_to_us}; pharma was spared the 2025 US country tariff."
+      ],
+      "stats": [
+        {
+          "label": "Employed (incl. self-employed)",
+          "value": "{emp_pharma}"
+        },
+        {
+          "label": "Employees (2024)",
+          "value": "{empjobs_pharma}"
+        },
+        {
+          "label": "Average monthly pay (2024)",
+          "value": "{wage_pharma}"
+        },
+        {
+          "label": "Wages and salaries (2024)",
+          "value": "{wagebill_pharma}"
+        }
+      ],
+      "effects": [
+        {
+          "label": "Import content",
+          "value": "{io_import_content_industry_pharma}"
+        },
+        {
+          "label": "Swiss value added",
+          "value": "{io_domestic_va_share_industry_pharma}"
+        },
+        {
+          "label": "Value added per franc of output",
+          "value": "{io_va_output_ratio_industry_pharma}"
+        },
+        {
+          "label": "Average rent as share of pay",
+          "value": "{rent_share_pay_pharma}",
+          "note": "pay per employee"
+        }
+      ],
+      "effectsNote": "Per franc of this industry's exports. OECD TiVA 2026 edition (2024). Pay and rent: 2024 averages per employee (part-timers count as one).",
+      "people": "{emp_pharma} employed · {wage_pharma}",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "i-manufacturing",
+      "title": "Watches, machines, food",
+      "icon": "watch",
+      "variant": "item",
+      "group": "industries",
+      "tone": "green",
+      "x": 2082,
+      "y": 251,
+      "value": "{va_manufacturing}",
+      "summary": "Watchmaking in the Jura arc, machinery, medical technology, food and metals",
+      "share": "va_manufacturing/va_total",
+      "body": [
+        "Watches, electronics and precision instruments (C26) added {va_mfg_watches_electronics} in 2024 with {emp_mfg_watches_electronics} workers; machinery {va_mfg_machinery}; food and drink {va_mfg_food}.",
+        "Watch exports fell {exports_watches_mechanical_share} in 2025, to {exports_watches}, hit by weak Chinese demand and the US tariff."
+      ],
+      "stats": [
+        {
+          "label": "Employed (incl. self-employed)",
+          "value": "{emp_manufacturing}"
+        },
+        {
+          "label": "Employees (2024)",
+          "value": "{empjobs_manufacturing}"
+        },
+        {
+          "label": "Average monthly pay (2024)",
+          "value": "{wage_manufacturing}"
+        },
+        {
+          "label": "Wages and salaries (2024)",
+          "value": "{wagebill_manufacturing}"
+        }
+      ],
+      "effects": [
+        {
+          "label": "Import content",
+          "value": "{io_import_content_industry_watches}"
+        },
+        {
+          "label": "Swiss value added",
+          "value": "{io_domestic_va_share_industry_watches}"
+        },
+        {
+          "label": "Value added per franc of output",
+          "value": "{io_va_output_ratio_industry_watches}"
+        },
+        {
+          "label": "Average rent as share of pay",
+          "value": "{rent_share_pay_manufacturing}",
+          "note": "pay per employee"
+        }
+      ],
+      "effectsNote": "Per franc of this industry's exports. OECD TiVA 2026 edition (2024). Pay and rent: 2024 averages per employee (part-timers count as one).",
+      "people": "{emp_manufacturing} employed · {wage_manufacturing}",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "i-wholesale",
+      "title": "Trade and commodity trading",
+      "icon": "ship",
+      "variant": "item",
+      "group": "industries",
+      "tone": "green",
+      "x": 2730,
+      "y": 31,
+      "value": "{va_wholesale_retail}",
+      "summary": "Shops, wholesalers, and the oil, metal and grain traders of Geneva, Zug and Lugano",
+      "share": "va_wholesale_retail/va_total",
+      "body": [
+        "Wholesale trade added {va_wholesale} in 2024 with {emp_wholesale} workers, more than retail ({va_retail}). It includes merchanting: traders who buy commodities abroad and sell them abroad, earning a net {exports_merchanting} in 2025.",
+        "Wholesale trade, merchanting included, accounts for {io_trade_share_of_export_va} points of Swiss value added in exports."
+      ],
+      "stats": [
+        {
+          "label": "Employed (incl. self-employed)",
+          "value": "{emp_wholesale_retail}"
+        },
+        {
+          "label": "Employees (2024)",
+          "value": "{empjobs_wholesale_retail}"
+        },
+        {
+          "label": "Average monthly pay (2024)",
+          "value": "{wage_wholesale_retail}"
+        },
+        {
+          "label": "Wages and salaries (2024)",
+          "value": "{wagebill_wholesale_retail}"
+        }
+      ],
+      "effects": [
+        {
+          "label": "Import content",
+          "value": "{io_import_content_industry_wholesale}"
+        },
+        {
+          "label": "Swiss value added",
+          "value": "{io_domestic_va_share_industry_wholesale}"
+        },
+        {
+          "label": "Value added per franc of output",
+          "value": "{io_va_output_ratio_industry_wholesale}"
+        },
+        {
+          "label": "Average rent as share of pay",
+          "value": "{rent_share_pay_wholesale_retail}",
+          "note": "pay per employee"
+        }
+      ],
+      "effectsNote": "Per franc of this industry's exports. OECD TiVA 2026 edition (2024). Pay and rent: 2024 averages per employee (part-timers count as one).",
+      "people": "{emp_wholesale_retail} employed · {wage_wholesale_retail}",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "i-public",
+      "title": "Public services",
+      "icon": "stethoscope",
+      "variant": "item",
+      "group": "industries",
+      "tone": "green",
+      "x": 2406,
+      "y": 31,
+      "value": "{va_public_services}",
+      "summary": "Public administration, schools and universities, hospitals, care homes",
+      "share": "va_public_services/va_total",
+      "body": [
+        "Health care added {va_hospitals} in 2024. Hospitals are run or funded by cantons, but paid largely by private health insurers.",
+        "Teachers, doctors and nurses are here whether employed by the state or by private hospitals and clinics."
+      ],
+      "stats": [
+        {
+          "label": "Employed (incl. self-employed)",
+          "value": "{emp_public_services}"
+        },
+        {
+          "label": "Employees (2024)",
+          "value": "{empjobs_public_services}"
+        },
+        {
+          "label": "Average monthly pay (2024)",
+          "value": "{wage_public_services}"
+        },
+        {
+          "label": "Wages and salaries (2024)",
+          "value": "{wagebill_public_services}"
+        }
+      ],
+      "effects": [
+        {
+          "label": "Average rent as share of pay",
+          "value": "{rent_share_pay_public_services}",
+          "note": "pay per employee"
+        }
+      ],
+      "effectsNote": "Per franc of this industry's exports. OECD TiVA 2026 edition (2024). Pay and rent: 2024 averages per employee (part-timers count as one).",
+      "people": "{emp_public_services} employed · {wage_public_services}",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "i-business",
+      "title": "Business services",
+      "icon": "briefcase",
+      "variant": "item",
+      "group": "industries",
+      "tone": "green",
+      "x": 2406,
+      "y": 251,
+      "value": "{va_business_services}",
+      "summary": "Lawyers, accountants, engineers, research labs, head offices of multinationals, temp agencies",
+      "share": "va_business_services/va_total",
+      "body": [
+        "Legal, accounting and head-office activities added {va_legal_accounting} in 2024, engineering {va_engineering} and scientific research {va_rnd}. Many multinationals run their European or global head offices from Switzerland."
+      ],
+      "stats": [
+        {
+          "label": "Employed (incl. self-employed)",
+          "value": "{emp_business_services}"
+        },
+        {
+          "label": "Employees (2024)",
+          "value": "{empjobs_business_services}"
+        },
+        {
+          "label": "Average monthly pay (2024)",
+          "value": "{wage_business_services}"
+        },
+        {
+          "label": "Wages and salaries (2024)",
+          "value": "{wagebill_business_services}"
+        }
+      ],
+      "effects": [
+        {
+          "label": "Import content",
+          "value": "{io_import_content_industry_professional_scientific}"
+        },
+        {
+          "label": "Swiss value added",
+          "value": "{io_domestic_va_share_industry_professional_scientific}"
+        },
+        {
+          "label": "Value added per franc of output",
+          "value": "{io_va_output_ratio_industry_professional_scientific}"
+        },
+        {
+          "label": "Average rent as share of pay",
+          "value": "{rent_share_pay_business_services}",
+          "note": "pay per employee"
+        }
+      ],
+      "effectsNote": "Per franc of this industry's exports. OECD TiVA 2026 edition (2024). Pay and rent: 2024 averages per employee (part-timers count as one).",
+      "people": "{emp_business_services} employed · {wage_business_services}",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "i-finance",
+      "title": "Finance and insurance",
+      "icon": "landmark",
+      "variant": "item",
+      "group": "industries",
+      "tone": "green",
+      "x": 2730,
+      "y": 251,
+      "value": "{va_finance}",
+      "summary": "UBS, cantonal and private banks, Zurich, Swiss Re, the asset managers",
+      "share": "va_finance/va_total",
+      "body": [
+        "Banks added {va_banks_2025} in 2025 (up strongly after the Credit Suisse integration), insurers {va_insurance_2025} and asset managers {va_fin_auxiliary_2025}. Finance is {va_finance_share_of_gdp} of GDP.",
+        "Financial services exports were {svc_exp_finance}, insurance {svc_exp_insurance}."
+      ],
+      "stats": [
+        {
+          "label": "Employed (incl. self-employed)",
+          "value": "{emp_finance}"
+        },
+        {
+          "label": "Employees (2024)",
+          "value": "{empjobs_finance}"
+        },
+        {
+          "label": "Average monthly pay (2024)",
+          "value": "{wage_finance}"
+        },
+        {
+          "label": "Wages and salaries (2024)",
+          "value": "{wagebill_finance}"
+        }
+      ],
+      "effects": [
+        {
+          "label": "Import content",
+          "value": "{io_import_content_industry_finance}"
+        },
+        {
+          "label": "Swiss value added",
+          "value": "{io_domestic_va_share_industry_finance}"
+        },
+        {
+          "label": "Value added per franc of output",
+          "value": "{io_va_output_ratio_industry_finance}"
+        },
+        {
+          "label": "Average rent as share of pay",
+          "value": "{rent_share_pay_finance}",
+          "note": "pay per employee"
+        }
+      ],
+      "effectsNote": "Per franc of this industry's exports. OECD TiVA 2026 edition (2024). Pay and rent: 2024 averages per employee (part-timers count as one).",
+      "people": "{emp_finance} employed · {wage_finance}",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "i-realestate",
+      "title": "Real estate",
+      "icon": "house",
+      "variant": "item",
+      "group": "industries",
+      "tone": "green",
+      "x": 2082,
+      "y": 471,
+      "value": "{va_real_estate}",
+      "summary": "Landlords, property managers, and the rent home owners would pay themselves",
+      "share": "va_real_estate/va_total",
+      "body": [
+        "Most of the value added is rent: actual rents paid by the {rented_dwellings_2024} renting households and the imputed rent of owner-occupiers."
+      ],
+      "stats": [
+        {
+          "label": "Employed (incl. self-employed)",
+          "value": "{emp_real_estate}"
+        },
+        {
+          "label": "Employees (2024)",
+          "value": "{empjobs_real_estate}"
+        },
+        {
+          "label": "Average monthly pay (2024)",
+          "value": "{wage_real_estate}"
+        },
+        {
+          "label": "Wages and salaries (2024)",
+          "value": "{wagebill_real_estate}"
+        }
+      ],
+      "effects": [
+        {
+          "label": "Average rent as share of pay",
+          "value": "{rent_share_pay_real_estate}",
+          "note": "pay per employee"
+        }
+      ],
+      "effectsNote": "Per franc of this industry's exports. OECD TiVA 2026 edition (2024). Pay and rent: 2024 averages per employee (part-timers count as one).",
+      "people": "{emp_real_estate} employed · {wage_real_estate}",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "i-infocomm",
+      "title": "Information and communication",
+      "icon": "laptop",
+      "variant": "item",
+      "group": "industries",
+      "tone": "green",
+      "x": 2406,
+      "y": 471,
+      "value": "{va_info_comm}",
+      "summary": "IT services, Swisscom, software, publishing",
+      "share": "va_info_comm/va_total",
+      "body": [
+        "IT services added {va_it_services} in 2024 and telecoms {va_telecom}."
+      ],
+      "stats": [
+        {
+          "label": "Employed (incl. self-employed)",
+          "value": "{emp_info_comm}"
+        },
+        {
+          "label": "Employees (2024)",
+          "value": "{empjobs_info_comm}"
+        },
+        {
+          "label": "Average monthly pay (2024)",
+          "value": "{wage_info_comm}"
+        },
+        {
+          "label": "Wages and salaries (2024)",
+          "value": "{wagebill_info_comm}"
+        }
+      ],
+      "effects": [
+        {
+          "label": "Import content",
+          "value": "{io_import_content_industry_ict}"
+        },
+        {
+          "label": "Swiss value added",
+          "value": "{io_domestic_va_share_industry_ict}"
+        },
+        {
+          "label": "Value added per franc of output",
+          "value": "{io_va_output_ratio_industry_ict}"
+        },
+        {
+          "label": "Average rent as share of pay",
+          "value": "{rent_share_pay_info_comm}",
+          "note": "pay per employee"
+        }
+      ],
+      "effectsNote": "Per franc of this industry's exports. OECD TiVA 2026 edition (2024). Pay and rent: 2024 averages per employee (part-timers count as one).",
+      "people": "{emp_info_comm} employed · {wage_info_comm}",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "i-construction",
+      "title": "Construction",
+      "icon": "hard-hat",
+      "variant": "item",
+      "group": "industries",
+      "tone": "green",
+      "x": 2730,
+      "y": 471,
+      "value": "{va_construction}",
+      "summary": "Housing, tunnels and rail; specialised trades",
+      "share": "va_construction/va_total",
+      "body": [
+        "Specialised trades (installation, finishing) added {va_construction_specialised} in 2024."
+      ],
+      "stats": [
+        {
+          "label": "Employed (incl. self-employed)",
+          "value": "{emp_construction}"
+        },
+        {
+          "label": "Employees (2024)",
+          "value": "{empjobs_construction}"
+        },
+        {
+          "label": "Average monthly pay (2024)",
+          "value": "{wage_construction}"
+        },
+        {
+          "label": "Wages and salaries (2024)",
+          "value": "{wagebill_construction}"
+        }
+      ],
+      "effects": [
+        {
+          "label": "Import content",
+          "value": "{io_import_content_industry_construction}"
+        },
+        {
+          "label": "Swiss value added",
+          "value": "{io_domestic_va_share_industry_construction}"
+        },
+        {
+          "label": "Value added per franc of output",
+          "value": "{io_va_output_ratio_industry_construction}"
+        },
+        {
+          "label": "Average rent as share of pay",
+          "value": "{rent_share_pay_construction}",
+          "note": "pay per employee"
+        }
+      ],
+      "effectsNote": "Per franc of this industry's exports. OECD TiVA 2026 edition (2024). Pay and rent: 2024 averages per employee (part-timers count as one).",
+      "people": "{emp_construction} employed · {wage_construction}",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "i-transport",
+      "title": "Transport and logistics",
+      "icon": "train-front",
+      "variant": "item",
+      "group": "industries",
+      "tone": "green",
+      "x": 2082,
+      "y": 691,
+      "value": "{va_transport}",
+      "summary": "SBB railways, Swiss, logistics firms, Swiss Post",
+      "share": "va_transport/va_total",
+      "body": [
+        "Land transport, mostly rail, added {va_land_transport} in 2024."
+      ],
+      "stats": [
+        {
+          "label": "Employed (incl. self-employed)",
+          "value": "{emp_transport}"
+        },
+        {
+          "label": "Employees (2024)",
+          "value": "{empjobs_transport}"
+        },
+        {
+          "label": "Average monthly pay (2024)",
+          "value": "{wage_transport}"
+        },
+        {
+          "label": "Wages and salaries (2024)",
+          "value": "{wagebill_transport}"
+        }
+      ],
+      "effects": [
+        {
+          "label": "Import content",
+          "value": "{io_import_content_industry_transport}"
+        },
+        {
+          "label": "Swiss value added",
+          "value": "{io_domestic_va_share_industry_transport}"
+        },
+        {
+          "label": "Value added per franc of output",
+          "value": "{io_va_output_ratio_industry_transport}"
+        },
+        {
+          "label": "Average rent as share of pay",
+          "value": "{rent_share_pay_transport}",
+          "note": "pay per employee"
+        }
+      ],
+      "effectsNote": "Per franc of this industry's exports. OECD TiVA 2026 edition (2024). Pay and rent: 2024 averages per employee (part-timers count as one).",
+      "people": "{emp_transport} employed · {wage_transport}",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "i-other",
+      "title": "Other services",
+      "icon": "ellipsis",
+      "variant": "item",
+      "group": "industries",
+      "tone": "green",
+      "x": 2406,
+      "y": 691,
+      "value": "{va_other}",
+      "summary": "Water and waste, culture and sport, repairs, personal services, household staff",
+      "share": "va_other/va_total",
+      "body": [],
+      "stats": [
+        {
+          "label": "Employed (incl. self-employed)",
+          "value": "{emp_other}"
+        },
+        {
+          "label": "Employees (2024)",
+          "value": "{empjobs_other}"
+        },
+        {
+          "label": "Average monthly pay (2024)",
+          "value": "{wage_other}"
+        },
+        {
+          "label": "Wages and salaries (2024)",
+          "value": "{wagebill_other}"
+        }
+      ],
+      "effects": [
+        {
+          "label": "Average rent as share of pay",
+          "value": "{rent_share_pay_other}",
+          "note": "pay per employee"
+        }
+      ],
+      "effectsNote": "Per franc of this industry's exports. OECD TiVA 2026 edition (2024). Pay and rent: 2024 averages per employee (part-timers count as one).",
+      "people": "{emp_other} employed · {wage_other}",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "i-accommodation",
+      "title": "Hotels and restaurants",
+      "icon": "utensils",
+      "variant": "item",
+      "group": "industries",
+      "tone": "green",
+      "x": 2730,
+      "y": 691,
+      "value": "{va_accommodation_food}",
+      "summary": "Mountain resorts, city hotels and restaurants",
+      "share": "va_accommodation_food/va_total",
+      "body": [
+        "Hotels added {va_hotels} and restaurants {va_restaurants} in 2024. Foreign visitors spent {exports_tourism}."
+      ],
+      "stats": [
+        {
+          "label": "Employed (incl. self-employed)",
+          "value": "{emp_accommodation_food}"
+        },
+        {
+          "label": "Employees (2024)",
+          "value": "{empjobs_accommodation_food}"
+        },
+        {
+          "label": "Average monthly pay (2024)",
+          "value": "{wage_accommodation_food}"
+        },
+        {
+          "label": "Wages and salaries (2024)",
+          "value": "{wagebill_accommodation_food}"
+        }
+      ],
+      "effects": [
+        {
+          "label": "Average rent as share of pay",
+          "value": "{rent_share_pay_accommodation_food}",
+          "note": "pay per employee"
+        }
+      ],
+      "effectsNote": "Per franc of this industry's exports. OECD TiVA 2026 edition (2024). Pay and rent: 2024 averages per employee (part-timers count as one).",
+      "people": "{emp_accommodation_food} employed · {wage_accommodation_food}",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "i-mining",
+      "title": "Energy",
+      "icon": "zap",
+      "variant": "item",
+      "group": "industries",
+      "tone": "green",
+      "x": 2082,
+      "y": 911,
+      "value": "{va_mining_energy}",
+      "summary": "Hydropower, nuclear plants and electricity trading",
+      "share": "va_mining_energy/va_total",
+      "body": [
+        "Electricity and gas supply added {va_energy_supply} in 2024. Switzerland exported {exports_electricity} of electricity and imported {imports_electricity}."
+      ],
+      "stats": [
+        {
+          "label": "Employed (incl. self-employed)",
+          "value": "{emp_mining_energy}"
+        },
+        {
+          "label": "Employees (2024)",
+          "value": "{empjobs_mining_energy}"
+        },
+        {
+          "label": "Average monthly pay (2024)",
+          "value": "{wage_mining_energy}"
+        },
+        {
+          "label": "Wages and salaries (2024)",
+          "value": "{wagebill_mining_energy}"
+        }
+      ],
+      "effects": [
+        {
+          "label": "Average rent as share of pay",
+          "value": "{rent_share_pay_mining_energy}",
+          "note": "pay per employee"
+        }
+      ],
+      "effectsNote": "Per franc of this industry's exports. OECD TiVA 2026 edition (2024). Pay and rent: 2024 averages per employee (part-timers count as one).",
+      "people": "{emp_mining_energy} employed · {wage_mining_energy}",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "i-agriculture",
+      "title": "Agriculture",
+      "icon": "wheat",
+      "variant": "item",
+      "group": "industries",
+      "tone": "green",
+      "x": 2406,
+      "y": 911,
+      "value": "{va_agriculture}",
+      "summary": "Small family farms, dairy and cheese, heavily supported",
+      "share": "va_agriculture/va_total",
+      "body": [
+        "Farm subsidies, mostly direct payments, cost {budget_agriculture} in 2024, almost as much as the industry adds. Farm imports carry the remaining Swiss tariffs."
+      ],
+      "stats": [
+        {
+          "label": "Employed (incl. self-employed)",
+          "value": "{emp_agriculture}"
+        },
+        {
+          "label": "Employees (2024)",
+          "value": "{empjobs_agriculture}"
+        },
+        {
+          "label": "Average monthly pay (2024)",
+          "value": "{wage_agriculture}"
+        },
+        {
+          "label": "Wages and salaries (2024)",
+          "value": "{wagebill_agriculture}"
+        }
+      ],
+      "effects": [
+        {
+          "label": "Average rent as share of pay",
+          "value": "{rent_share_pay_agriculture}",
+          "note": "pay per employee"
+        }
+      ],
+      "effectsNote": "Per franc of this industry's exports. OECD TiVA 2026 edition (2024). Pay and rent: 2024 averages per employee (part-timers count as one).",
+      "people": "{emp_agriculture} employed · {wage_agriculture}",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "x-goods",
+      "title": "Goods",
+      "icon": "package",
+      "variant": "item",
+      "group": "exports",
+      "tone": "violet",
+      "x": -327,
+      "y": 1350,
+      "value": "{exports_goods}",
+      "summary": "National accounts, gold and merchanting included",
+      "share": "exports_goods/exports_goods_services",
+      "body": [
+        "Customs count {exports_goods_customs_total1} of goods exports without gold and other valuables (Total 1) and {exports_goods_customs_total} with them (Total 2)."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "x-pharma",
+      "title": "Pharma and chemicals",
+      "icon": "pill",
+      "variant": "item",
+      "group": "exports",
+      "tone": "violet",
+      "x": -3,
+      "y": 1350,
+      "value": "{exports_chemicals_pharma}",
+      "summary": "Medicines, vaccines, antibodies and active ingredients: a record in 2025",
+      "share": "exports_chemicals_pharma/exports_goods_customs_total1",
+      "body": [
+        "Pharmaceuticals were {exports_pharma}: antisera and vaccines, a category that holds many antibody drugs, {exports_vaccines_antisera}, medicines {exports_medicines} and active ingredients {exports_pharma_ingredients}. Chemicals {exports_chemicals}."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "x-gold",
+      "title": "Gold",
+      "icon": "gem",
+      "variant": "item",
+      "group": "exports",
+      "tone": "violet",
+      "x": 321,
+      "y": 1350,
+      "value": "{exports_gold_precious}",
+      "summary": "Bullion refined in Ticino and Neuchatel and shipped on: huge flows, little value added",
+      "share": "exports_gold_precious/exports_goods_customs_total",
+      "body": [
+        "Gold, other precious metals, gems and art exports were {exports_gold_precious}, against imports of {imports_gold_precious}. In early 2025 bars were rushed to New York ahead of feared US tariffs."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "x-merchanting",
+      "title": "Commodity trading",
+      "icon": "ship",
+      "variant": "item",
+      "group": "exports",
+      "tone": "violet",
+      "x": 645,
+      "y": 1350,
+      "value": "{exports_merchanting}",
+      "summary": "Oil, metals, grain and coffee bought and sold abroad by Swiss-based traders",
+      "body": [
+        "Only the net margin counts as a Swiss export. Gross sales were {merchanting_gross_sales}, about the size of GDP; Glencore, Trafigura, Vitol and Gunvor run their trading from Geneva, Zug and Lugano."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "x-watches",
+      "title": "Watches",
+      "icon": "watch",
+      "variant": "item",
+      "group": "exports",
+      "tone": "violet",
+      "x": -327,
+      "y": 1570,
+      "value": "{exports_watches}",
+      "summary": "Rolex, Swatch Group, Richemont, Patek Philippe: down for the second year",
+      "share": "exports_watches/exports_goods_customs_total1",
+      "body": [
+        "Exports fell {exports_watches_mechanical_share} in 2025. Jewellery added {exports_jewellery}."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "x-machinery",
+      "title": "Machines and instruments",
+      "icon": "cog",
+      "variant": "item",
+      "group": "exports",
+      "tone": "violet",
+      "x": -3,
+      "y": 1570,
+      "value": "{exports_machinery}",
+      "summary": "Machinery, electrical equipment, medical devices and measuring instruments",
+      "share": "exports_machinery/exports_goods_customs_total1",
+      "body": [
+        "Medical devices {exports_medical_devices}, measuring instruments {exports_precision_instruments}. Exports fell for the third year in a row."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "x-us",
+      "title": "US market and tariffs",
+      "icon": "trending-up-down",
+      "variant": "item",
+      "group": "exports",
+      "tone": "violet",
+      "x": 321,
+      "y": 1570,
+      "value": "{exports_to_us}",
+      "summary": "The largest buyer; a {us_tariff_peak_2025} tariff in August, {us_tariff_after_deal} from November",
+      "share": "exports_to_us/exports_goods_customs_total",
+      "body": [
+        "Goods exports to the US, gold included, were {exports_to_us}, {exports_goods_share_us} of all goods exports; to Germany {exports_to_germany} and to China {exports_to_china}.",
+        "The {us_tariff_peak_2025} tariff was among the highest the US imposed on any country. Under the November deal Swiss firms plan {us_investment_pledge} of investment in the US by 2028."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "x-services",
+      "title": "Services",
+      "icon": "briefcase",
+      "variant": "item",
+      "group": "exports",
+      "tone": "violet",
+      "x": 645,
+      "y": 1570,
+      "value": "{exports_services}",
+      "summary": "Finance, licences, research, trade and tourism",
+      "share": "exports_services/exports_goods_services",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "x-finance",
+      "title": "Financial services",
+      "icon": "landmark",
+      "variant": "item",
+      "group": "exports",
+      "tone": "violet",
+      "x": -327,
+      "y": 1790,
+      "value": "{svc_exp_finance}",
+      "summary": "Asset management and private banking for clients abroad",
+      "share": "svc_exp_finance/svc_exp_total_its",
+      "body": [
+        "Net, Switzerland earned {svc_balance_finance} from financial services. Insurance exports added {svc_exp_insurance}."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "x-ip",
+      "title": "Licences and patents",
+      "icon": "file-signature",
+      "variant": "item",
+      "group": "exports",
+      "tone": "violet",
+      "x": -3,
+      "y": 1790,
+      "value": "{svc_exp_ip_charges}",
+      "summary": "Royalties for patents, trademarks and software owned in Switzerland",
+      "share": "svc_exp_ip_charges/svc_exp_total_its",
+      "body": [
+        "Switzerland also pays out {svc_imp_ip_charges}, so the balance is {svc_balance_ip}."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "x-business",
+      "title": "Business services",
+      "icon": "clipboard-list",
+      "variant": "item",
+      "group": "exports",
+      "tone": "violet",
+      "x": 321,
+      "y": 1790,
+      "value": "{svc_exp_business}",
+      "summary": "Research, consulting, head-office and trade-related services",
+      "share": "svc_exp_business/svc_exp_total_its",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "x-tourism",
+      "title": "Tourism",
+      "icon": "mountain",
+      "variant": "item",
+      "group": "exports",
+      "tone": "violet",
+      "x": 645,
+      "y": 1790,
+      "value": "{exports_tourism}",
+      "summary": "Spending by foreign visitors",
+      "share": "exports_tourism/svc_exp_total_its",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "m-goods",
+      "title": "Goods",
+      "icon": "package",
+      "variant": "item",
+      "group": "imports",
+      "tone": "violet",
+      "x": 1057,
+      "y": 1350,
+      "value": "{imports_goods}",
+      "summary": "National accounts, gold included",
+      "share": "imports_goods/imports_goods_services",
+      "body": [
+        "Customs count {imports_goods_customs_total1} without gold (Total 1). Germany ({imports_goods_share_germany} incl. gold) and the US ({imports_goods_share_us}) sell the most."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "m-pharma",
+      "title": "Pharma and chemicals",
+      "icon": "flask-conical",
+      "variant": "item",
+      "group": "imports",
+      "tone": "violet",
+      "x": 1381,
+      "y": 1350,
+      "value": "{imports_chemicals_pharma}",
+      "summary": "Ingredients and medicines, mostly from the EU",
+      "share": "imports_chemicals_pharma/imports_goods_customs_total1",
+      "body": [
+        "Up {imports_pharma_growth_2025} in 2025: medicines {imports_medicines}, vaccines and antisera {imports_vaccines_antisera}. Much is processed and re-exported by Swiss sites."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "m-gold",
+      "title": "Gold",
+      "icon": "gem",
+      "variant": "item",
+      "group": "imports",
+      "tone": "violet",
+      "x": 1705,
+      "y": 1350,
+      "value": "{imports_gold_precious}",
+      "summary": "Bars and doré from London, mines and other hubs, to be refined",
+      "share": "imports_gold_precious/imports_goods_customs_total",
+      "body": [
+        "Imports from Africa, {imports_africa}, are mostly gold."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "m-machinery",
+      "title": "Machines and electronics",
+      "icon": "cpu",
+      "variant": "item",
+      "group": "imports",
+      "tone": "violet",
+      "x": 2029,
+      "y": 1350,
+      "value": "{imports_machinery}",
+      "summary": "Machinery, computers, phones, electrical equipment",
+      "share": "imports_machinery/imports_goods_customs_total1",
+      "body": [
+        "Computers {imports_computers} and telecom equipment {imports_telecom_equipment}."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "m-vehicles",
+      "title": "Cars and vehicles",
+      "icon": "car",
+      "variant": "item",
+      "group": "imports",
+      "tone": "violet",
+      "x": 1057,
+      "y": 1570,
+      "value": "{imports_vehicles}",
+      "summary": "Switzerland makes no cars",
+      "share": "imports_vehicles/imports_goods_customs_total1",
+      "body": [
+        "Passenger cars {imports_cars}, aircraft {imports_aircraft}."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "m-food",
+      "title": "Food and drink",
+      "icon": "shopping-basket",
+      "variant": "item",
+      "group": "imports",
+      "tone": "violet",
+      "x": 1381,
+      "y": 1570,
+      "value": "{imports_food_agri}",
+      "summary": "Food, feed and drink: a record in 2025",
+      "share": "imports_food_agri/imports_goods_customs_total1",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "m-energy",
+      "title": "Energy",
+      "icon": "fuel",
+      "variant": "item",
+      "group": "imports",
+      "tone": "violet",
+      "x": 1705,
+      "y": 1570,
+      "value": "{imports_fuel}",
+      "summary": "Oil products, gas and electricity",
+      "share": "imports_fuel/imports_goods_customs_total1",
+      "body": [
+        "Mineral oil and crude {imports_crude_and_oil_products}, electricity {imports_electricity}."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "m-services",
+      "title": "Services",
+      "icon": "briefcase",
+      "variant": "item",
+      "group": "imports",
+      "tone": "violet",
+      "x": 2029,
+      "y": 1570,
+      "value": "{imports_services}",
+      "summary": "Business services, licences, transport, travel",
+      "share": "imports_services/imports_goods_services",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "m-business",
+      "title": "Business services",
+      "icon": "clipboard-list",
+      "variant": "item",
+      "group": "imports",
+      "tone": "violet",
+      "x": 1057,
+      "y": 1790,
+      "value": "{svc_imp_business}",
+      "summary": "Research, consulting and services bought from group companies abroad",
+      "share": "svc_imp_business/svc_imp_total_its",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "m-ip",
+      "title": "Licences and royalties",
+      "icon": "file-signature",
+      "variant": "item",
+      "group": "imports",
+      "tone": "violet",
+      "x": 1381,
+      "y": 1790,
+      "value": "{svc_imp_ip_charges}",
+      "summary": "Software, patents and brands, much of it paid to US tech firms and parent companies",
+      "share": "svc_imp_ip_charges/svc_imp_total_its",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "m-travel",
+      "title": "Travel abroad",
+      "icon": "plane",
+      "variant": "item",
+      "group": "imports",
+      "tone": "violet",
+      "x": 1705,
+      "y": 1790,
+      "value": "{svc_imp_travel}",
+      "summary": "Swiss residents on holiday and business trips",
+      "share": "svc_imp_travel/svc_imp_total_its",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "m-commuters",
+      "title": "Cross-border workers",
+      "icon": "users",
+      "variant": "item",
+      "group": "imports",
+      "tone": "violet",
+      "x": 2029,
+      "y": 1790,
+      "value": "{compensation_paid_cross_border}",
+      "summary": "Pay to about {cross_border_commuters} commuters living in France, Italy, Germany and Austria",
+      "body": [
+        "Not an import but income paid abroad: Geneva, Basel and Ticino depend on these workers."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "p-ahv",
+      "title": "AHV state pension (1st pillar)",
+      "icon": "hand-coins",
+      "variant": "item",
+      "group": "pillars",
+      "tone": "amber",
+      "x": 2441,
+      "y": 1350,
+      "value": "{ahv_paygo_result_2025}",
+      "summary": "Pay-as-you-go pension for everyone, financed by payroll contributions, VAT and federal money",
+      "body": [
+        "The AHV took in more than it paid out in 2025, {ahv_paygo_result_2025} before investment income. A 13th monthly pension starts in 2026 and will turn this into a deficit; voters rejected a VAT rise to pay for it."
+      ],
+      "stats": [
+        {
+          "label": "Result before investment income",
+          "value": "{ahv_paygo_result_2025}"
+        },
+        {
+          "label": "Operating result",
+          "value": "{ahv_operating_result_2025}"
+        },
+        {
+          "label": "Reserves (AHV, IV, EO)",
+          "value": "{ahv_iv_eo_fund_assets}"
+        }
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "p-bvg",
+      "title": "Pension funds (2nd pillar)",
+      "icon": "piggy-bank",
+      "variant": "item",
+      "group": "pillars",
+      "tone": "amber",
+      "x": 2765,
+      "y": 1350,
+      "value": "{pension_fund_assets}",
+      "summary": "Compulsory occupational pensions run by {pension_fund_count_2024} private and public funds",
+      "body": [
+        "Pension funds held {pension_fund_assets} at end-2024, {pension_fund_assets%gdp_nominal} of a year's GDP, invested in shares, bonds and property worldwide. Public-sector funds are still underfunded by {pension_underfunding_2024}."
+      ],
+      "stats": [
+        {
+          "label": "Assets (2024)",
+          "value": "{pension_fund_assets}"
+        },
+        {
+          "label": "Active insured",
+          "value": "{pension_active_insured}"
+        },
+        {
+          "label": "Retirees",
+          "value": "{pension_old_age_pensioners}"
+        },
+        {
+          "label": "Investment income (2024)",
+          "value": "{pension_investment_return_2024}"
+        }
+      ],
+      "people": "{pension_active_insured} insured workers",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "p-bvg-in",
+      "title": "Pension contributions",
+      "icon": "banknote",
+      "variant": "item",
+      "group": "pillars",
+      "tone": "amber",
+      "x": 3089,
+      "y": 1350,
+      "value": "{pension_contributions_received}",
+      "summary": "Employers pay more than half",
+      "body": [
+        "In 2024 employees paid {pension_employee_contributions_2024} and employers {pension_employer_contributions_2024}. Contributions are deducted from taxable income."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "p-bvg-out",
+      "title": "Pensions and lump sums",
+      "icon": "wallet",
+      "variant": "item",
+      "group": "pillars",
+      "tone": "amber",
+      "x": 2441,
+      "y": 1570,
+      "value": "{pension_benefits_paid}",
+      "summary": "Retirees can take part of their savings as cash",
+      "body": [
+        "Old-age pensions were {pension_old_age_pensions_2024} in 2024, on average {pension_avg_old_age_pension}; lump sums {pension_lump_sums_2024}, on average {pension_avg_lump_sum} per person, often used to pay down a mortgage."
+      ],
+      "people": "{pension_old_age_pensioners} retirees",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "p-health",
+      "title": "Health insurance",
+      "icon": "heart-pulse",
+      "variant": "item",
+      "group": "pillars",
+      "tone": "amber",
+      "x": 2765,
+      "y": 1570,
+      "value": "{health_insurance_benefits_2025}",
+      "summary": "Everyone must buy basic cover from a private insurer; premiums are per head, not by income",
+      "body": [
+        "Basic insurance paid {health_insurance_benefits_2025} for care in 2025, {health_insurance_cost_per_person_month} per insured person: doctors {health_insurance_doctors_2025}, medicines {health_insurance_medicines_2025}, hospital stays {health_insurance_hospital_inpatient_2025}.",
+        "Premiums are not taxes. Cantons subsidise them for lower-income households."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "p-health-own",
+      "title": "Patients' own share",
+      "icon": "wallet",
+      "variant": "item",
+      "group": "pillars",
+      "tone": "amber",
+      "x": 3089,
+      "y": 1570,
+      "value": "{health_insurance_cost_sharing_2025}",
+      "summary": "Deductibles and co-payments on top of premiums",
+      "body": [
+        "Swiss households pay a large share of health costs directly: household health spending was {cons_health} in all, {cons_health_share} of consumption."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-housing",
+      "title": "Housing and energy",
+      "icon": "house",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "x": -1160,
+      "y": 141,
+      "value": "{cons_housing}",
+      "summary": "Rent, the imputed rent of owners, heating, electricity and water",
+      "share": "cons_housing/private_consumption_check",
+      "body": [
+        "The average rent was {avg_rent_2024} in 2024. Housing and energy take {cons_housing_share} of household spending."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-health",
+      "title": "Health",
+      "icon": "heart-pulse",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "x": -836,
+      "y": 141,
+      "value": "{cons_health}",
+      "summary": "Doctors, hospitals and medicines, mostly paid through compulsory private insurance",
+      "share": "cons_health/private_consumption_check",
+      "body": [
+        "Unlike most of Europe, Swiss health care is household spending: residents buy basic cover themselves and pay deductibles on top."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-food",
+      "title": "Food, drink, tobacco",
+      "icon": "shopping-cart",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "x": -512,
+      "y": 141,
+      "value": "{cons_food_bev_tobacco}",
+      "summary": "Groceries from Migros and Coop, drinks and tobacco",
+      "share": "cons_food_bev_tobacco/private_consumption_check",
+      "body": [
+        "Food and soft drinks alone {cons_food}; prices are among the highest in Europe."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-transport",
+      "title": "Transport",
+      "icon": "car",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "x": -1160,
+      "y": 361,
+      "value": "{cons_transport}",
+      "summary": "Cars, fuel, rail passes and flights",
+      "share": "cons_transport/private_consumption_check",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-finance",
+      "title": "Insurance and finance",
+      "icon": "shield-check",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "x": -836,
+      "y": 361,
+      "value": "{cons_finance_insurance}",
+      "summary": "Bank fees and insurance, apart from health insurance",
+      "share": "cons_finance_insurance/private_consumption_check",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-restaurants",
+      "title": "Restaurants and hotels",
+      "icon": "utensils",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "x": -512,
+      "y": 361,
+      "value": "{cons_restaurants_hotels}",
+      "summary": "Eating out and holidays at home",
+      "share": "cons_restaurants_hotels/private_consumption_check",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-recreation",
+      "title": "Recreation and culture",
+      "icon": "ticket",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "x": -1160,
+      "y": 581,
+      "value": "{cons_recreation}",
+      "summary": "Sport, culture, holidays and hobbies",
+      "share": "cons_recreation/private_consumption_check",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-furniture",
+      "title": "Furnishings",
+      "icon": "sofa",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "x": -836,
+      "y": 581,
+      "value": "{cons_furniture}",
+      "summary": "Furniture, appliances and household goods",
+      "share": "cons_furniture/private_consumption_check",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-communications",
+      "title": "Communications",
+      "icon": "smartphone",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "x": -512,
+      "y": 581,
+      "value": "{cons_communications}",
+      "summary": "Phones, internet and devices",
+      "share": "cons_communications/private_consumption_check",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-clothing",
+      "title": "Clothing and shoes",
+      "icon": "shirt",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "x": -1160,
+      "y": 801,
+      "value": "{cons_clothing_footwear}",
+      "summary": "Mostly imported",
+      "share": "cons_clothing_footwear/private_consumption_check",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-personal",
+      "title": "Personal care and other",
+      "icon": "sparkles",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "x": -836,
+      "y": 801,
+      "value": "{cons_personal_care}",
+      "summary": "Hairdressers, care services and other spending",
+      "share": "cons_personal_care/private_consumption_check",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-education",
+      "title": "Education",
+      "icon": "book-open",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "x": -512,
+      "y": 801,
+      "value": "{cons_education}",
+      "summary": "Fees for private schools and courses: public schools are free",
+      "share": "cons_education/private_consumption_check",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "h-renters",
+      "title": "Renters",
+      "icon": "key-round",
+      "variant": "item",
+      "group": "mortgages",
+      "tone": "amber",
+      "x": -1435,
+      "y": 1225,
+      "value": "{renter_share_2024}",
+      "summary": "Most households rent, from private landlords, pension funds, insurers and cooperatives",
+      "body": [
+        "{rented_dwellings_2024} homes were rented in 2024 and {coop_dwellings_2024} belonged to housing cooperatives."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "h-owners",
+      "title": "Home owners",
+      "icon": "house",
+      "variant": "item",
+      "group": "mortgages",
+      "tone": "amber",
+      "x": -1111,
+      "y": 1225,
+      "value": "{owner_households_share_2024}",
+      "summary": "The lowest home-ownership rate in Europe",
+      "body": [
+        "{owner_occupied_dwellings_2024} homes were lived in by their owners in 2024, houses and condominiums."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "h-rent",
+      "title": "Average rent",
+      "icon": "wallet",
+      "variant": "item",
+      "group": "mortgages",
+      "tone": "amber",
+      "x": -787,
+      "y": 1225,
+      "value": "{avg_rent_2024}",
+      "summary": "Net rent of a rented home, 2024",
+      "body": [
+        "A one-room flat cost {avg_rent_1room_2024}, a three-room flat {avg_rent_3room_2024} and a four-room flat {avg_rent_4room_2024}; in the canton of Zurich {avg_rent_zurich_2024} on average."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "h-debt",
+      "title": "Mortgage debt",
+      "icon": "landmark",
+      "variant": "item",
+      "group": "mortgages",
+      "tone": "amber",
+      "x": -1435,
+      "y": 1445,
+      "value": "{household_housing_debt}",
+      "summary": "Owed by households at end-2025, one of the highest ratios to GDP anywhere",
+      "body": [
+        "That is {mortgage_debt_gdp} of GDP and {household_mortgage_share_of_debt} of all household debt. Banks, insurers and pension funds hold it."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "h-per-owner",
+      "title": "Debt per owned home",
+      "icon": "calculator",
+      "variant": "item",
+      "group": "mortgages",
+      "tone": "amber",
+      "x": -1111,
+      "y": 1445,
+      "value": "{mortgage_debt_per_owner_household}",
+      "summary": "Household mortgages divided by owner-occupied homes",
+      "body": [
+        "An upper bound: household mortgages also finance second homes and flats let to tenants."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "h-new",
+      "title": "Net new mortgages",
+      "icon": "trending-up-down",
+      "variant": "item",
+      "group": "mortgages",
+      "tone": "amber",
+      "x": -787,
+      "y": 1445,
+      "value": "{mortgage_debt_increase_2025}",
+      "summary": "Growth of household mortgage debt in 2025",
+      "body": [
+        "New loans minus repayments. Gross new lending is much larger, but is not published as an annual total."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "h-rates",
+      "title": "Mortgage rates",
+      "icon": "percent",
+      "variant": "item",
+      "group": "mortgages",
+      "tone": "amber",
+      "x": -1435,
+      "y": 1665,
+      "value": "{mortgage_rate_fixed10_dec_2025}",
+      "summary": "Rates on new mortgages, December 2025",
+      "body": [
+        "10-year fixed {mortgage_rate_fixed10_dec_2025}, 5-year {mortgage_rate_fixed5_dec_2025}, 2-year {mortgage_rate_fixed2_dec_2025}. Rates fell with the SNB policy rate."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "h-rules",
+      "title": "Pay down only to two-thirds",
+      "icon": "scale",
+      "variant": "item",
+      "group": "mortgages",
+      "tone": "amber",
+      "x": -1111,
+      "y": 1665,
+      "value": "{mortgage_amortise_to_ltv}",
+      "summary": "The first mortgage can stay forever, interest only",
+      "body": [
+        "Banks require the loan to be paid down to {mortgage_amortise_to_ltv} of the property value within 15 years. The rest is rarely repaid: until now owners could deduct the interest from taxable income, while paying tax on the imputed rent of their home."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "h-equity",
+      "title": "Own cash needed",
+      "icon": "piggy-bank",
+      "variant": "item",
+      "group": "mortgages",
+      "tone": "amber",
+      "x": -787,
+      "y": 1665,
+      "value": "{min_hard_equity}",
+      "summary": "At least this share of the price in hard equity, not pension money",
+      "body": [
+        "Buyers often add pension-fund savings on top; banks generally lend up to 80% of the value."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "h-imputed",
+      "title": "Imputed rent abolished",
+      "icon": "gavel",
+      "variant": "item",
+      "group": "mortgages",
+      "tone": "amber",
+      "x": -1435,
+      "y": 1885,
+      "value": "{imputed_rent_abolition_vote_yes}",
+      "summary": "Voters agreed in September 2025 to stop taxing owners on the rent they would pay themselves",
+      "body": [
+        "{imputed_rent_abolition_vote_yes} voted yes. Mortgage-interest deductions largely go too, which strengthens the incentive to pay down mortgages; the change is not expected before 2028."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "h-wealth",
+      "title": "Household real estate",
+      "icon": "building-2",
+      "variant": "item",
+      "group": "mortgages",
+      "tone": "amber",
+      "x": -1111,
+      "y": 1885,
+      "value": "{household_real_estate}",
+      "summary": "Market value of homes owned by households, end-2025",
+      "body": [
+        "Real estate is {household_real_estate%household_net_worth} of household net worth; claims on pension funds and insurers are another {household_pension_entitlements}."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "ai-pharma",
+      "title": "Research, pharma and AI",
+      "icon": "atom",
+      "variant": "item",
+      "x": 2050,
+      "y": -700,
+      "value": "{ai_capital_raised_2025}",
+      "summary": "Labs in Basel and Zurich, ETH and EPFL, and a public language model",
+      "body": [
+        "Swiss start-ups raised {ai_capital_raised_2025} in 2025 (Swiss Venture Capital Report), biotech the most. EY counts {ai_core_capital_2025} for AI start-ups alone, about {ai_core_share_of_capital} of its total.",
+        "ETH Zurich and EPFL released Apertus in September 2025, an open language model of up to {swiss_ai_apertus_params} billion parameters trained on the Alps supercomputer in Lugano. Basic research funded by government took {budget_basic_research} in 2024.",
+        "Pharma, the largest user of AI in research, makes {io_pharma_share_of_export_va} points of Swiss value added in exports."
+      ],
+      "stats": [
+        {
+          "label": "Start-up funding",
+          "value": "{ai_capital_raised_2025}"
+        },
+        {
+          "label": "AI start-ups (EY)",
+          "value": "{ai_core_capital_2025}"
+        },
+        {
+          "label": "ICT start-ups",
+          "value": "{vc_ict_2025}"
+        },
+        {
+          "label": "Apertus, billion parameters",
+          "value": "{swiss_ai_apertus_params}"
+        }
+      ],
+      "lens": "ai"
+    },
+    {
+      "id": "ai-cloud",
+      "title": "Cloud, licences and owners abroad",
+      "icon": "cloud",
+      "variant": "item",
+      "x": 2450,
+      "y": -700,
+      "value": "{ip_charges_paid_abroad}",
+      "summary": "Software, cloud services and the profits of foreign-owned firms leave the country",
+      "body": [
+        "Switzerland paid {ip_charges_paid_abroad} in licence fees and royalties abroad and imported {ict_services_imports} of IT, cloud and telecom services in 2025. AI tools bought from US platforms add to both.",
+        "Income paid to foreign direct investors was {fdi_income_payments}; computers and telecom equipment imports {hightech_goods_imports}."
+      ],
+      "stats": [
+        {
+          "label": "Licences and royalties paid",
+          "value": "{ip_charges_paid_abroad}"
+        },
+        {
+          "label": "IT and cloud services imported",
+          "value": "{ict_services_imports}"
+        },
+        {
+          "label": "Income to foreign direct investors",
+          "value": "{fdi_income_payments}"
+        }
+      ],
+      "lens": "ai"
+    }
+  ],
+  "edges": [
+    {
+      "id": "benefits",
+      "from": "government:left@0.25",
+      "to": "households:top@0.3",
+      "label": [
+        "benefits {social_transfers_to_households};",
+        "public pay {compensation_of_employees_general_government}"
+      ],
+      "value": [
+        "social_transfers_to_households",
+        "compensation_of_employees_general_government"
+      ],
+      "note": "Cash benefits in 2025: AHV old-age pensions, disability (IV) and unemployment benefits, supplementary benefits, social assistance and health-premium subsidies; {social_security_d62} of it paid by the social insurance funds. Public pay is general-government compensation of employees, two-thirds of it paid by the cantons and communes."
+    },
+    {
+      "id": "household-taxes",
+      "from": "households:top@0.75",
+      "to": "government:left@0.75",
+      "label": [
+        "income and wealth tax,",
+        "contributions {household_direct_taxes_and_contributions}"
+      ],
+      "value": "household_direct_taxes_and_contributions",
+      "note": "Household income tax ({income_tax_on_wages}), wealth and capital taxes ({wealth_tax}) and AHV/IV/EO/unemployment contributions paid by employees and employers ({social_security_and_health_contributions}). Swiss residents are taxed by assessment, not at source. Health premiums and pension-fund contributions go to private insurers and funds, not to government."
+    },
+    {
+      "id": "purchases",
+      "from": "government:right@0.25",
+      "to": "businesses:top@0.7",
+      "label": [
+        "buys {government_purchases_from_businesses};",
+        "subsidies {government_subsidies}"
+      ],
+      "value": [
+        "government_purchases_from_businesses",
+        "government_subsidies"
+      ],
+      "note": "Purchases are goods and services used by government plus public investment ({government_investment}), imports included. Subsidies include cantonal payments to hospitals, direct payments to farmers and payments to public transport."
+    },
+    {
+      "id": "business-taxes",
+      "from": "businesses:top@0.25",
+      "to": "government:right@0.75",
+      "label": [
+        "profit tax {corporate_tax};",
+        "VAT {vat}"
+      ],
+      "value": [
+        "corporate_tax",
+        "vat"
+      ],
+      "note": "Businesses hand over VAT, but customers pay it; the standard rate is {vat_standard_rate}. They also collect mineral oil tax ({mineral_oil_tax}) and tobacco tax ({tobacco_tax}) and withhold the {withholding_tax_rate} withholding tax on dividends and interest. All taxes on production and imports came to {taxes_on_production_and_imports}."
+    },
+    {
+      "id": "spending",
+      "from": "households:right@0.25",
+      "to": "businesses:left@0.25",
+      "label": [
+        "spending",
+        "{private_consumption}"
+      ],
+      "value": "private_consumption",
+      "note": "Including care paid through compulsory health insurance, which households buy themselves."
+    },
+    {
+      "id": "wages",
+      "from": "businesses:left@0.75",
+      "to": "households:right@0.75",
+      "label": [
+        "pay {compensation_of_employees_business_sector};",
+        "profits and rent"
+      ],
+      "value": "compensation_of_employees_business_sector",
+      "note": "Compensation of employees paid by businesses in 2025, including employers contributions to AHV and pension funds. The self-employed earn profits, not wages: their income is in the operating surplus ({gross_operating_surplus_and_mixed_income})."
+    },
+    {
+      "id": "pensions",
+      "from": "households:bottom@0.75",
+      "to": "banks:left@0.3",
+      "label": [
+        "pension contributions {s12_pension_contributions_received};",
+        "benefits {s12_pension_benefits_paid}"
+      ],
+      "value": "s12_pension_contributions_received",
+      "valueBack": "s12_pension_benefits_paid",
+      "note": "Occupational pensions are private: employers and employees pay into pension funds and insurers, which pay pensions and lump sums back. National-accounts figures for 2025, including the return credited on entitlements and occupational accident insurance. Pension-fund statistics (2024): contributions {pension_contributions_received}, pensions and lump sums {pension_benefits_paid}. The AHV state pension is separate and paid by government.",
+      "both": true
+    },
+    {
+      "id": "health-care",
+      "from": "banks:top@0.95",
+      "to": "businesses:left@0.92",
+      "label": [
+        "health insurers pay care",
+        "{health_insurance_benefits_2025}"
+      ],
+      "value": "health_insurance_benefits_2025",
+      "note": "Compulsory basic health insurance (KVG) paid doctors, hospitals, pharmacies and care homes {health_insurance_benefits_2025} in 2025, including the patients own share ({health_insurance_cost_sharing_2025}). The premiums come from households and are part of their spending on insurance and health."
+    },
+    {
+      "id": "loans",
+      "from": "banks:left@0.75",
+      "to": "households:bottom@0.3",
+      "label": [
+        "net new mortgages",
+        "{mortgage_debt_increase_2025}"
+      ],
+      "value": "mortgage_debt_increase_2025",
+      "note": "Growth of household mortgage debt in 2025 (SNB financial accounts): new loans minus repayments. Households owed {household_housing_debt} at the end of 2025."
+    },
+    {
+      "id": "public-debt",
+      "from": "government:bottom@0.7",
+      "to": "banks:top@0.7",
+      "label": [
+        "interest {government_interest_payments_total}"
+      ],
+      "value": "government_interest_payments_total",
+      "note": "Interest on public debt in 2025. Government ran a surplus of {general_government_surplus}, so it did not need to borrow in net terms; Maastricht debt is {gross_public_debt}."
+    },
+    {
+      "id": "snb-payout",
+      "from": "banks:top@0.3",
+      "to": "government:bottom@0.3",
+      "label": [
+        "SNB payout {snb_distribution_2025}"
+      ],
+      "value": "snb_distribution_2025",
+      "note": "The SNB distributes part of its profit: one third to the Confederation, two thirds to the cantons. For 2025 it pays {snb_distribution_2025} (paid in 2026), after a profit of {snb_profit_2025}."
+    },
+    {
+      "id": "business-credit",
+      "from": "banks:right@0.2",
+      "to": "businesses:bottom@0.25",
+      "label": [
+        "loans {business_loans};",
+        "bonds, shares, dividends"
+      ],
+      "note": "Loans to non-financial companies outstanding at the end of 2025, a stock rather than a yearly flow, including loans within multinational groups. Companies owe {business_debt} in loans and bonds.",
+      "both": true
+    },
+    {
+      "id": "trade",
+      "from": "businesses:bottom@0.7",
+      "to": "rest-of-world:top@0.7",
+      "label": [
+        "exports {exports_goods_services};",
+        "imports {imports_goods_services}"
+      ],
+      "value": "imports_goods_services",
+      "valueBack": "exports_goods_services",
+      "note": "Money flows the opposite way to goods. National-accounts basis: includes gold and net merchanting.",
+      "both": true,
+      "tone": "violet"
+    },
+    {
+      "id": "commuters",
+      "from": "businesses:right@0.85",
+      "to": "rest-of-world:right@0.3",
+      "label": [
+        "pay to cross-border",
+        "workers {compensation_paid_cross_border}"
+      ],
+      "value": "compensation_paid_cross_border",
+      "note": "Wages earned in Switzerland by about {cross_border_commuters} people living in neighbouring countries. Net, Switzerland paid {net_income_paid_abroad} of primary income abroad, {net_income_account_gdp} of GDP: these wages and dividends to foreign owners ({fdi_income_payments}) outweigh investment income received.",
+      "tone": "violet"
+    },
+    {
+      "id": "fdi",
+      "from": "rest-of-world:left@0.5",
+      "to": "banks:right@0.6",
+      "label": [
+        "direct investment",
+        "abroad {country_fdi_abroad}"
+      ],
+      "note": "Foreign direct investment into Switzerland was about zero in 2025 ({fdi_into_country}); Swiss firms invested {country_fdi_abroad} abroad. Net foreign assets are {net_iip_2025}.",
+      "tone": "violet"
+    },
+    {
+      "id": "pensions-abroad",
+      "from": "banks:bottom@0.5",
+      "to": "rest-of-world:bottom@0.5",
+      "label": [
+        "pension and SNB reserves",
+        "invested abroad"
+      ],
+      "note": "Pension funds hold {pension_fund_assets} and the SNB holds large foreign-currency reserves; much of both is invested abroad.",
+      "kind": "detail",
+      "reveal": true,
+      "tone": "violet"
+    },
+    {
+      "id": "budget-detail",
+      "from": "government:top",
+      "to": "budget:bottom",
+      "label": "spends {budget_total}",
+      "note": "General-government spending in 2025 by function (COFOG, FFA GFS model). Interest on the public debt is shown on its own.",
+      "kind": "detail"
+    },
+    {
+      "id": "industries-detail",
+      "from": "businesses:right",
+      "to": "industries:left",
+      "label": [
+        "value added",
+        "{va_total}"
+      ],
+      "note": "Gross value added at basic prices, 2025. Adding taxes on products less subsidies gives GDP ({gdp_nominal}).",
+      "kind": "detail"
+    },
+    {
+      "id": "exports-detail",
+      "from": "rest-of-world:bottom@0.3",
+      "to": "exports:top@0.75",
+      "label": [
+        "buys from Switzerland",
+        "{exports_goods_services}"
+      ],
+      "kind": "detail"
+    },
+    {
+      "id": "imports-detail",
+      "from": "rest-of-world:bottom@0.7",
+      "to": "imports:top@0.25",
+      "label": [
+        "sells to Switzerland",
+        "{imports_goods_services}"
+      ],
+      "kind": "detail"
+    },
+    {
+      "id": "pillars-detail",
+      "from": "banks:bottom@0.3",
+      "to": "pillars:top@0.5",
+      "label": [
+        "pensions and health insurance"
+      ],
+      "kind": "detail"
+    },
+    {
+      "id": "mg-hh",
+      "from": "households:bottom@0.12",
+      "to": "mortgages:right@0.12",
+      "label": [
+        "homes and mortgages"
+      ],
+      "kind": "detail"
+    },
+    {
+      "id": "mg-hh-spend",
+      "from": "households:left@0.5",
+      "to": "spending:right@0.45",
+      "label": [
+        "spends {private_consumption}"
+      ],
+      "kind": "detail"
+    },
+    {
+      "id": "b-welfare-to-households",
+      "from": "b-welfare:bottom@0.25",
+      "to": "households:top@0.5",
+      "label": [
+        "wages {split_welfare_wages}; benefits {split_welfare_transfers_households}"
+      ],
+      "value": [
+        "split_welfare_wages",
+        "split_welfare_transfers_households"
+      ],
+      "note": "Split of the 2025 function total by type of spending, using the 2024 structure (Eurostat gov_10a_exp, FFA data): an estimate. Wages are compensation of government employees in this function.",
+      "reveal": true
+    },
+    {
+      "id": "b-welfare-to-businesses",
+      "from": "b-welfare:bottom@0.6",
+      "to": "businesses:top@0.45",
+      "label": [
+        "purchases {split_welfare_purchases}; subsidies {split_welfare_transfers_business}"
+      ],
+      "value": [
+        "split_welfare_purchases",
+        "split_welfare_transfers_business"
+      ],
+      "note": "Split of the 2025 function total by type of spending, using the 2024 structure (Eurostat gov_10a_exp, FFA data): an estimate. Purchases are goods and services used plus investment; subsidies are paid to producers.",
+      "reveal": true
+    },
+    {
+      "id": "b-public-to-households",
+      "from": "b-public:bottom@0.25",
+      "to": "households:top@0.5",
+      "label": [
+        "wages {split_public_order_wages}"
+      ],
+      "value": [
+        "split_public_order_wages"
+      ],
+      "note": "Split of the 2025 function total by type of spending, using the 2024 structure (Eurostat gov_10a_exp, FFA data): an estimate. Wages are compensation of government employees in this function.",
+      "reveal": true
+    },
+    {
+      "id": "b-public-to-businesses",
+      "from": "b-public:bottom@0.6",
+      "to": "businesses:top@0.45",
+      "label": [
+        "purchases {split_public_order_purchases}; subsidies {split_public_order_transfers_business}"
+      ],
+      "value": [
+        "split_public_order_purchases",
+        "split_public_order_transfers_business"
+      ],
+      "note": "Split of the 2025 function total by type of spending, using the 2024 structure (Eurostat gov_10a_exp, FFA data): an estimate. Purchases are goods and services used plus investment; subsidies are paid to producers.",
+      "reveal": true
+    },
+    {
+      "id": "b-education-to-households",
+      "from": "b-education:bottom@0.25",
+      "to": "households:top@0.5",
+      "label": [
+        "wages {split_education_wages}; benefits {split_education_transfers_households}"
+      ],
+      "value": [
+        "split_education_wages",
+        "split_education_transfers_households"
+      ],
+      "note": "Split of the 2025 function total by type of spending, using the 2024 structure (Eurostat gov_10a_exp, FFA data): an estimate. Wages are compensation of government employees in this function.",
+      "reveal": true
+    },
+    {
+      "id": "b-education-to-businesses",
+      "from": "b-education:bottom@0.6",
+      "to": "businesses:top@0.45",
+      "label": [
+        "purchases {split_education_purchases}; subsidies {split_education_transfers_business}"
+      ],
+      "value": [
+        "split_education_purchases",
+        "split_education_transfers_business"
+      ],
+      "note": "Split of the 2025 function total by type of spending, using the 2024 structure (Eurostat gov_10a_exp, FFA data): an estimate. Purchases are goods and services used plus investment; subsidies are paid to producers.",
+      "reveal": true
+    },
+    {
+      "id": "b-economic-to-households",
+      "from": "b-economic:bottom@0.25",
+      "to": "households:top@0.5",
+      "label": [
+        "wages {split_infrastructure_wages}"
+      ],
+      "value": [
+        "split_infrastructure_wages"
+      ],
+      "note": "Split of the 2025 function total by type of spending, using the 2024 structure (Eurostat gov_10a_exp, FFA data): an estimate. Wages are compensation of government employees in this function.",
+      "reveal": true
+    },
+    {
+      "id": "b-economic-to-businesses",
+      "from": "b-economic:bottom@0.6",
+      "to": "businesses:top@0.45",
+      "label": [
+        "purchases {split_infrastructure_purchases}; subsidies {split_infrastructure_transfers_business}"
+      ],
+      "value": [
+        "split_infrastructure_purchases",
+        "split_infrastructure_transfers_business"
+      ],
+      "note": "Split of the 2025 function total by type of spending, using the 2024 structure (Eurostat gov_10a_exp, FFA data): an estimate. Purchases are goods and services used plus investment; subsidies are paid to producers.",
+      "reveal": true
+    },
+    {
+      "id": "b-health-to-households",
+      "from": "b-health:bottom@0.25",
+      "to": "households:top@0.5",
+      "label": [
+        "wages {split_health_wages}"
+      ],
+      "value": [
+        "split_health_wages"
+      ],
+      "note": "Split of the 2025 function total by type of spending, using the 2024 structure (Eurostat gov_10a_exp, FFA data): an estimate. Wages are compensation of government employees in this function.",
+      "reveal": true
+    },
+    {
+      "id": "b-health-to-businesses",
+      "from": "b-health:bottom@0.6",
+      "to": "businesses:top@0.45",
+      "label": [
+        "purchases {split_health_purchases}; subsidies {split_health_transfers_business}"
+      ],
+      "value": [
+        "split_health_purchases",
+        "split_health_transfers_business"
+      ],
+      "note": "Split of the 2025 function total by type of spending, using the 2024 structure (Eurostat gov_10a_exp, FFA data): an estimate. Purchases are goods and services used plus investment; subsidies are paid to producers.",
+      "reveal": true
+    },
+    {
+      "id": "b-other-to-households",
+      "from": "b-other:bottom@0.25",
+      "to": "households:top@0.5",
+      "label": [
+        "wages {split_other_wages}"
+      ],
+      "value": [
+        "split_other_wages"
+      ],
+      "note": "Split of the 2025 function total by type of spending, using the 2024 structure (Eurostat gov_10a_exp, FFA data): an estimate. Wages are compensation of government employees in this function.",
+      "reveal": true
+    },
+    {
+      "id": "b-other-to-businesses",
+      "from": "b-other:bottom@0.6",
+      "to": "businesses:top@0.45",
+      "label": [
+        "purchases {split_other_purchases}; subsidies {split_other_transfers_business}"
+      ],
+      "value": [
+        "split_other_purchases",
+        "split_other_transfers_business"
+      ],
+      "note": "Split of the 2025 function total by type of spending, using the 2024 structure (Eurostat gov_10a_exp, FFA data): an estimate. Purchases are goods and services used plus investment; subsidies are paid to producers.",
+      "reveal": true
+    },
+    {
+      "id": "b-defense-to-households",
+      "from": "b-defense:bottom@0.25",
+      "to": "households:top@0.5",
+      "label": [
+        "wages {split_defense_wages}"
+      ],
+      "value": [
+        "split_defense_wages"
+      ],
+      "note": "Split of the 2025 function total by type of spending, using the 2024 structure (Eurostat gov_10a_exp, FFA data): an estimate. Wages are compensation of government employees in this function.",
+      "reveal": true
+    },
+    {
+      "id": "b-defense-to-businesses",
+      "from": "b-defense:bottom@0.6",
+      "to": "businesses:top@0.45",
+      "label": [
+        "purchases {split_defense_purchases}; subsidies {split_defense_transfers_business}"
+      ],
+      "value": [
+        "split_defense_purchases",
+        "split_defense_transfers_business"
+      ],
+      "note": "Split of the 2025 function total by type of spending, using the 2024 structure (Eurostat gov_10a_exp, FFA data): an estimate. Purchases are goods and services used plus investment; subsidies are paid to producers.",
+      "reveal": true
+    },
+    {
+      "id": "b-interest-to-banks",
+      "from": "b-interest:bottom@0.45",
+      "to": "banks:top@0.5",
+      "label": [
+        "interest {split_interest_interest}"
+      ],
+      "value": "split_interest_interest",
+      "note": "Interest on federal, cantonal and communal bonds and loans, paid to holders at home and abroad.",
+      "reveal": true
+    },
+    {
+      "id": "b-health-hospitals",
+      "from": "b-health:bottom@0.85",
+      "to": "i-public",
+      "label": [
+        "hospitals {budget_hospitals} (2024)"
+      ],
+      "note": "Cantons pay at least {canton_share_inpatient_min} of inpatient hospital costs; insurers pay the rest.",
+      "kind": "detail",
+      "reveal": true
+    },
+    {
+      "id": "wb-i-pharma",
+      "from": "i-pharma",
+      "to": "households",
+      "label": [
+        "wages {wagebill_pharma}",
+        "{empjobs_pharma} employees"
+      ],
+      "value": "wagebill_pharma",
+      "note": "Wages and salaries in this industry, 2024 (FSO, latest by industry): gross pay before tax, without employers contributions. The self-employed are not included.",
+      "reveal": true,
+      "showFor": "from"
+    },
+    {
+      "id": "wb-i-manufacturing",
+      "from": "i-manufacturing",
+      "to": "households",
+      "label": [
+        "wages {wagebill_manufacturing}",
+        "{empjobs_manufacturing} employees"
+      ],
+      "value": "wagebill_manufacturing",
+      "note": "Wages and salaries in this industry, 2024 (FSO, latest by industry): gross pay before tax, without employers contributions. The self-employed are not included.",
+      "reveal": true,
+      "showFor": "from"
+    },
+    {
+      "id": "wb-i-wholesale",
+      "from": "i-wholesale",
+      "to": "households",
+      "label": [
+        "wages {wagebill_wholesale_retail}",
+        "{empjobs_wholesale_retail} employees"
+      ],
+      "value": "wagebill_wholesale_retail",
+      "note": "Wages and salaries in this industry, 2024 (FSO, latest by industry): gross pay before tax, without employers contributions. The self-employed are not included.",
+      "reveal": true,
+      "showFor": "from"
+    },
+    {
+      "id": "wb-i-public",
+      "from": "i-public",
+      "to": "households",
+      "label": [
+        "wages {wagebill_public_services}",
+        "{empjobs_public_services} employees"
+      ],
+      "value": "wagebill_public_services",
+      "note": "Wages and salaries in this industry, 2024 (FSO, latest by industry): gross pay before tax, without employers contributions. The self-employed are not included.",
+      "reveal": true,
+      "showFor": "from"
+    },
+    {
+      "id": "wb-i-business",
+      "from": "i-business",
+      "to": "households",
+      "label": [
+        "wages {wagebill_business_services}",
+        "{empjobs_business_services} employees"
+      ],
+      "value": "wagebill_business_services",
+      "note": "Wages and salaries in this industry, 2024 (FSO, latest by industry): gross pay before tax, without employers contributions. The self-employed are not included.",
+      "reveal": true,
+      "showFor": "from"
+    },
+    {
+      "id": "wb-i-finance",
+      "from": "i-finance",
+      "to": "households",
+      "label": [
+        "wages {wagebill_finance}",
+        "{empjobs_finance} employees"
+      ],
+      "value": "wagebill_finance",
+      "note": "Wages and salaries in this industry, 2024 (FSO, latest by industry): gross pay before tax, without employers contributions. The self-employed are not included.",
+      "reveal": true,
+      "showFor": "from"
+    },
+    {
+      "id": "wb-i-realestate",
+      "from": "i-realestate",
+      "to": "households",
+      "label": [
+        "wages {wagebill_real_estate}",
+        "{empjobs_real_estate} employees"
+      ],
+      "value": "wagebill_real_estate",
+      "note": "Wages and salaries in this industry, 2024 (FSO, latest by industry): gross pay before tax, without employers contributions. The self-employed are not included.",
+      "reveal": true,
+      "showFor": "from"
+    },
+    {
+      "id": "wb-i-infocomm",
+      "from": "i-infocomm",
+      "to": "households",
+      "label": [
+        "wages {wagebill_info_comm}",
+        "{empjobs_info_comm} employees"
+      ],
+      "value": "wagebill_info_comm",
+      "note": "Wages and salaries in this industry, 2024 (FSO, latest by industry): gross pay before tax, without employers contributions. The self-employed are not included.",
+      "reveal": true,
+      "showFor": "from"
+    },
+    {
+      "id": "wb-i-construction",
+      "from": "i-construction",
+      "to": "households",
+      "label": [
+        "wages {wagebill_construction}",
+        "{empjobs_construction} employees"
+      ],
+      "value": "wagebill_construction",
+      "note": "Wages and salaries in this industry, 2024 (FSO, latest by industry): gross pay before tax, without employers contributions. The self-employed are not included.",
+      "reveal": true,
+      "showFor": "from"
+    },
+    {
+      "id": "wb-i-transport",
+      "from": "i-transport",
+      "to": "households",
+      "label": [
+        "wages {wagebill_transport}",
+        "{empjobs_transport} employees"
+      ],
+      "value": "wagebill_transport",
+      "note": "Wages and salaries in this industry, 2024 (FSO, latest by industry): gross pay before tax, without employers contributions. The self-employed are not included.",
+      "reveal": true,
+      "showFor": "from"
+    },
+    {
+      "id": "wb-i-other",
+      "from": "i-other",
+      "to": "households",
+      "label": [
+        "wages {wagebill_other}",
+        "{empjobs_other} employees"
+      ],
+      "value": "wagebill_other",
+      "note": "Wages and salaries in this industry, 2024 (FSO, latest by industry): gross pay before tax, without employers contributions. The self-employed are not included.",
+      "reveal": true,
+      "showFor": "from"
+    },
+    {
+      "id": "wb-i-accommodation",
+      "from": "i-accommodation",
+      "to": "households",
+      "label": [
+        "wages {wagebill_accommodation_food}",
+        "{empjobs_accommodation_food} employees"
+      ],
+      "value": "wagebill_accommodation_food",
+      "note": "Wages and salaries in this industry, 2024 (FSO, latest by industry): gross pay before tax, without employers contributions. The self-employed are not included.",
+      "reveal": true,
+      "showFor": "from"
+    },
+    {
+      "id": "wb-i-mining",
+      "from": "i-mining",
+      "to": "households",
+      "label": [
+        "wages {wagebill_mining_energy}",
+        "{empjobs_mining_energy} employees"
+      ],
+      "value": "wagebill_mining_energy",
+      "note": "Wages and salaries in this industry, 2024 (FSO, latest by industry): gross pay before tax, without employers contributions. The self-employed are not included.",
+      "reveal": true,
+      "showFor": "from"
+    },
+    {
+      "id": "wb-i-agriculture",
+      "from": "i-agriculture",
+      "to": "households",
+      "label": [
+        "wages {wagebill_agriculture}",
+        "{empjobs_agriculture} employees"
+      ],
+      "value": "wagebill_agriculture",
+      "note": "Wages and salaries in this industry, 2024 (FSO, latest by industry): gross pay before tax, without employers contributions. The self-employed are not included.",
+      "reveal": true,
+      "showFor": "from"
+    },
+    {
+      "id": "link-gov-public",
+      "from": "government",
+      "to": "i-public",
+      "label": [
+        "pays for most public services"
+      ],
+      "note": "Public administration and public schools are government; many hospitals are public companies or private, paid by cantons and health insurers.",
+      "kind": "detail",
+      "reveal": true
+    },
+    {
+      "id": "link-banks-finance",
+      "from": "banks",
+      "to": "i-finance",
+      "label": [
+        "the industry behind it"
+      ],
+      "note": "Banks, insurers and asset managers are the finance industry: value added {va_finance}.",
+      "kind": "detail",
+      "reveal": true
+    },
+    {
+      "id": "link-economic-construction",
+      "from": "b-economic:bottom@0.8",
+      "to": "i-construction",
+      "label": [
+        "transport investment {budget_transport_infrastructure} (2024)"
+      ],
+      "note": "Investment in rail, roads and tunnels, built mostly by construction firms.",
+      "kind": "detail",
+      "reveal": true
+    },
+    {
+      "id": "trade-link-i-pharma-x-pharma",
+      "from": "i-pharma",
+      "to": "x-pharma",
+      "label": [
+        "pharma and chemicals {exports_chemicals_pharma}"
+      ],
+      "value": "exports_chemicals_pharma",
+      "note": "Chemical and pharmaceutical goods exports, 2025 (customs, Total 1).",
+      "reveal": true,
+      "tone": "violet"
+    },
+    {
+      "id": "trade-link-i-manufacturing-x-watches",
+      "from": "i-manufacturing",
+      "to": "x-watches",
+      "label": [
+        "watches {exports_watches}"
+      ],
+      "value": "exports_watches",
+      "note": "Watch exports, 2025 (customs).",
+      "reveal": true,
+      "tone": "violet"
+    },
+    {
+      "id": "trade-link-i-manufacturing-x-machinery",
+      "from": "i-manufacturing",
+      "to": "x-machinery",
+      "label": [
+        "machines {exports_machinery}"
+      ],
+      "value": "exports_machinery",
+      "note": "Machinery, electronics and instruments exports, 2025 (customs).",
+      "reveal": true,
+      "tone": "violet"
+    },
+    {
+      "id": "trade-link-i-wholesale-x-merchanting",
+      "from": "i-wholesale",
+      "to": "x-merchanting",
+      "label": [
+        "net trading margin {exports_merchanting}"
+      ],
+      "value": "exports_merchanting",
+      "note": "Commodity traders are classed in wholesale trade. Only their net margin on goods bought and sold abroad counts as an export.",
+      "reveal": true,
+      "tone": "violet"
+    },
+    {
+      "id": "trade-link-i-finance-x-finance",
+      "from": "i-finance",
+      "to": "x-finance",
+      "label": [
+        "{svc_exp_finance} of services"
+      ],
+      "value": "svc_exp_finance",
+      "note": "Financial services sold abroad (balance of payments).",
+      "reveal": true,
+      "tone": "violet"
+    },
+    {
+      "id": "link-accommodation-tourism",
+      "from": "i-accommodation",
+      "to": "x-tourism",
+      "label": [
+        "visitors pay"
+      ],
+      "note": "Spending by foreign visitors in hotels, restaurants, shops and ski lifts counts as a service export ({exports_tourism}).",
+      "kind": "detail",
+      "reveal": true
+    },
+    {
+      "id": "link-gold-in-out",
+      "from": "m-gold",
+      "to": "x-gold",
+      "label": [
+        "in, refined, out"
+      ],
+      "note": "Gold arrives as large bars or doré from mines, is refined into small bars and shipped on: imports {imports_gold_precious}, exports {exports_gold_precious}. Little value stays in Switzerland.",
+      "kind": "detail",
+      "reveal": true
+    },
+    {
+      "id": "link-pharma-imports",
+      "from": "m-pharma",
+      "to": "i-pharma",
+      "label": [
+        "ingredients for Swiss sites"
+      ],
+      "note": "Pharmaceutical imports were {imports_chemicals_pharma}; much is processed and re-exported.",
+      "kind": "detail",
+      "reveal": true
+    },
+    {
+      "id": "trade-link-businesses-m-machinery",
+      "from": "businesses",
+      "to": "m-machinery",
+      "label": [
+        "machines {imports_machinery}"
+      ],
+      "value": "imports_machinery",
+      "note": "Imports of machinery, electronics and instruments (customs).",
+      "reveal": true,
+      "tone": "violet"
+    },
+    {
+      "id": "trade-link-households-m-travel",
+      "from": "s-recreation",
+      "to": "m-travel",
+      "label": [
+        "trips abroad, counted as imports"
+      ],
+      "note": "Residents spending abroad appears in trade in services as travel imports ({svc_imp_travel}).",
+      "kind": "detail",
+      "reveal": true
+    },
+    {
+      "id": "link-commuters",
+      "from": "businesses",
+      "to": "m-commuters",
+      "label": [
+        "wages {compensation_paid_cross_border}"
+      ],
+      "note": "Pay to cross-border workers living abroad (balance of payments).",
+      "kind": "detail",
+      "reveal": true
+    },
+    {
+      "id": "pl-contrib",
+      "from": "households",
+      "to": "p-bvg-in",
+      "label": [
+        "employees {pension_employee_contributions_2024}"
+      ],
+      "note": "Employee contributions to pension funds, 2024. Employers paid {pension_employer_contributions_2024}.",
+      "kind": "detail",
+      "reveal": true,
+      "showFor": "to"
+    },
+    {
+      "id": "pl-out",
+      "from": "p-bvg-out",
+      "to": "households",
+      "label": [
+        "pensions {pension_old_age_pensions_2024}; lump sums {pension_lump_sums_2024}"
+      ],
+      "note": "Pension fund statistics 2024.",
+      "kind": "detail",
+      "reveal": true,
+      "showFor": "from"
+    },
+    {
+      "id": "pl-health",
+      "from": "p-health",
+      "to": "i-public",
+      "label": [
+        "pays doctors and hospitals"
+      ],
+      "note": "Basic health insurance paid {health_insurance_benefits_2025} for care in 2025.",
+      "kind": "detail",
+      "reveal": true
+    },
+    {
+      "id": "pl-ahv",
+      "from": "government",
+      "to": "p-ahv",
+      "label": [
+        "AHV pensions"
+      ],
+      "note": "The AHV is a social insurance fund inside general government; old age took {budget_old_age} in 2024.",
+      "kind": "detail",
+      "reveal": true
+    },
+    {
+      "id": "sp-s-housing",
+      "from": "s-housing",
+      "to": "i-realestate",
+      "label": [
+        "{cons_housing}"
+      ],
+      "value": "cons_housing",
+      "note": "Household spending on this product goes mainly to this industry. Spending is classified by product, so the match to industries is approximate.",
+      "reveal": true,
+      "showFor": "from"
+    },
+    {
+      "id": "sp-s-health",
+      "from": "s-health",
+      "to": "i-public",
+      "label": [
+        "{cons_health}"
+      ],
+      "value": "cons_health",
+      "note": "Household spending on this product goes mainly to this industry. Spending is classified by product, so the match to industries is approximate.",
+      "reveal": true,
+      "showFor": "from"
+    },
+    {
+      "id": "sp-s-food",
+      "from": "s-food",
+      "to": "i-wholesale",
+      "label": [
+        "{cons_food_bev_tobacco}"
+      ],
+      "value": "cons_food_bev_tobacco",
+      "note": "Household spending on this product goes mainly to this industry. Spending is classified by product, so the match to industries is approximate.",
+      "reveal": true,
+      "showFor": "from"
+    },
+    {
+      "id": "sp-s-transport",
+      "from": "s-transport",
+      "to": "i-transport",
+      "label": [
+        "{cons_transport}"
+      ],
+      "value": "cons_transport",
+      "note": "Household spending on this product goes mainly to this industry. Spending is classified by product, so the match to industries is approximate.",
+      "reveal": true,
+      "showFor": "from"
+    },
+    {
+      "id": "sp-s-finance",
+      "from": "s-finance",
+      "to": "i-finance",
+      "label": [
+        "{cons_finance_insurance}"
+      ],
+      "value": "cons_finance_insurance",
+      "note": "Household spending on this product goes mainly to this industry. Spending is classified by product, so the match to industries is approximate.",
+      "reveal": true,
+      "showFor": "from"
+    },
+    {
+      "id": "sp-s-restaurants",
+      "from": "s-restaurants",
+      "to": "i-accommodation",
+      "label": [
+        "{cons_restaurants_hotels}"
+      ],
+      "value": "cons_restaurants_hotels",
+      "note": "Household spending on this product goes mainly to this industry. Spending is classified by product, so the match to industries is approximate.",
+      "reveal": true,
+      "showFor": "from"
+    },
+    {
+      "id": "sp-s-recreation",
+      "from": "s-recreation",
+      "to": "i-other",
+      "label": [
+        "{cons_recreation}"
+      ],
+      "value": "cons_recreation",
+      "note": "Household spending on this product goes mainly to this industry. Spending is classified by product, so the match to industries is approximate.",
+      "reveal": true,
+      "showFor": "from"
+    },
+    {
+      "id": "sp-s-furniture",
+      "from": "s-furniture",
+      "to": "i-wholesale",
+      "label": [
+        "{cons_furniture}"
+      ],
+      "value": "cons_furniture",
+      "note": "Household spending on this product goes mainly to this industry. Spending is classified by product, so the match to industries is approximate.",
+      "reveal": true,
+      "showFor": "from"
+    },
+    {
+      "id": "sp-s-communications",
+      "from": "s-communications",
+      "to": "i-infocomm",
+      "label": [
+        "{cons_communications}"
+      ],
+      "value": "cons_communications",
+      "note": "Household spending on this product goes mainly to this industry. Spending is classified by product, so the match to industries is approximate.",
+      "reveal": true,
+      "showFor": "from"
+    },
+    {
+      "id": "sp-s-personal",
+      "from": "s-personal",
+      "to": "i-other",
+      "label": [
+        "{cons_personal_care}"
+      ],
+      "value": "cons_personal_care",
+      "note": "Household spending on this product goes mainly to this industry. Spending is classified by product, so the match to industries is approximate.",
+      "reveal": true,
+      "showFor": "from"
+    },
+    {
+      "id": "sp-s-education",
+      "from": "s-education",
+      "to": "i-public",
+      "label": [
+        "{cons_education}"
+      ],
+      "value": "cons_education",
+      "note": "Household spending on this product goes mainly to this industry. Spending is classified by product, so the match to industries is approximate.",
+      "reveal": true,
+      "showFor": "from"
+    },
+    {
+      "id": "sp-s-clothing",
+      "from": "s-clothing",
+      "to": "m-goods",
+      "label": [
+        "mostly imported"
+      ],
+      "note": "Clothing imports were {imports_clothing}.",
+      "kind": "detail",
+      "reveal": true,
+      "showFor": "from",
+      "tone": "violet"
+    },
+    {
+      "id": "mg-banks-new",
+      "from": "banks",
+      "to": "h-new",
+      "label": [
+        "lends {mortgage_debt_increase_2025} net"
+      ],
+      "value": "mortgage_debt_increase_2025",
+      "note": "Net growth of household mortgage debt in 2025 (SNB).",
+      "reveal": true
+    },
+    {
+      "id": "mg-gov-imputed",
+      "from": "government",
+      "to": "h-imputed",
+      "label": [
+        "taxes imputed rent, for now"
+      ],
+      "note": "Owners pay income tax on the imputed rental value of their home until the reform takes effect.",
+      "kind": "detail",
+      "reveal": true
+    },
+    {
+      "id": "mg-owners-realestate",
+      "from": "h-renters",
+      "to": "i-realestate",
+      "label": [
+        "rent paid"
+      ],
+      "note": "Rent goes to landlords: private owners, pension funds, insurers, cooperatives. Average rent {avg_rent_2024} (2024).",
+      "kind": "detail",
+      "reveal": true
+    },
+    {
+      "id": "mg-lumpsum",
+      "from": "p-bvg-out",
+      "to": "h-debt",
+      "label": [
+        "lump sums pay down mortgages"
+      ],
+      "note": "Many retirees take part of their pension as a lump sum (on average {pension_avg_lump_sum}) and use it to reduce their mortgage; savings can also be drawn early to buy a home.",
+      "kind": "detail",
+      "reveal": true
+    },
+    {
+      "id": "ai-vc",
+      "from": "rest-of-world:right@0.7",
+      "to": "ai-pharma:bottom@0.5",
+      "label": [
+        "start-up funding {ai_capital_raised_2025}"
+      ],
+      "value": "ai_capital_raised_2025",
+      "note": "Venture money for Swiss start-ups in 2025 (Swiss Venture Capital Report, industry data), much of it from foreign investors. EY counts {ai_core_capital_2025} for AI start-ups.",
+      "lens": "ai",
+      "tone": "blue"
+    },
+    {
+      "id": "ai-leak",
+      "from": "i-infocomm:top@0.9",
+      "to": "ai-cloud:bottom@0.3",
+      "label": [
+        "licences, cloud, profits abroad"
+      ],
+      "note": "Licence fees ({ip_charges_paid_abroad}), IT and cloud services ({ict_services_imports}) and income to foreign owners ({fdi_income_payments}) leave the economy.",
+      "lens": "ai",
+      "tone": "violet"
+    },
+    {
+      "id": "ai-pharma-link",
+      "from": "ai-pharma:left@0.6",
+      "to": "i-pharma:top@0.5",
+      "label": [
+        "research"
+      ],
+      "note": "Pharma and biotech are the main research users of AI in Switzerland.",
+      "lens": "ai",
+      "tone": "blue",
+      "kind": "detail"
+    }
+  ],
+  "groups": [
+    {
+      "id": "budget",
+      "title": "Budget",
+      "subtitle": "Where government money goes, and which level spends it · 2025",
+      "tone": "blue",
+      "x": 267,
+      "y": -1168,
+      "w": 1336,
+      "h": 988,
+      "layout": {
+        "side": "top",
+        "cols": 4,
+        "order": [
+          "b-welfare",
+          "b-public",
+          "b-education",
+          "b-economic",
+          "b-health",
+          "b-other",
+          "b-defense",
+          "b-interest",
+          "lv-cantons",
+          "lv-communes",
+          "lv-confederation",
+          "lv-social",
+          "lv-brake",
+          "lv-snb"
+        ]
+      }
+    },
+    {
+      "id": "industries",
+      "title": "Industries",
+      "subtitle": "Value added by industry · 2025, pay 2024",
+      "tone": "green",
+      "x": 2050,
+      "y": -69,
+      "w": 1012,
+      "h": 1208,
+      "layout": {
+        "side": "right",
+        "cols": 3,
+        "order": [
+          "i-pharma",
+          "i-public",
+          "i-wholesale",
+          "i-manufacturing",
+          "i-business",
+          "i-finance",
+          "i-realestate",
+          "i-infocomm",
+          "i-construction",
+          "i-transport",
+          "i-other",
+          "i-accommodation",
+          "i-mining",
+          "i-agriculture"
+        ]
+      }
+    },
+    {
+      "id": "exports",
+      "title": "Exports",
+      "subtitle": "What Switzerland sells abroad · 2025",
+      "tone": "violet",
+      "x": -359,
+      "y": 1250,
+      "w": 1336,
+      "h": 768,
+      "layout": {
+        "side": "bottom",
+        "cols": 4,
+        "order": [
+          "x-goods",
+          "x-pharma",
+          "x-gold",
+          "x-merchanting",
+          "x-watches",
+          "x-machinery",
+          "x-us",
+          "x-services",
+          "x-finance",
+          "x-ip",
+          "x-business",
+          "x-tourism"
+        ]
+      }
+    },
+    {
+      "id": "imports",
+      "title": "Imports",
+      "subtitle": "What Switzerland buys abroad · 2025",
+      "tone": "violet",
+      "x": 1025,
+      "y": 1250,
+      "w": 1336,
+      "h": 768,
+      "layout": {
+        "side": "bottom",
+        "cols": 4,
+        "order": [
+          "m-goods",
+          "m-pharma",
+          "m-gold",
+          "m-machinery",
+          "m-vehicles",
+          "m-food",
+          "m-energy",
+          "m-services",
+          "m-business",
+          "m-ip",
+          "m-travel",
+          "m-commuters"
+        ]
+      }
+    },
+    {
+      "id": "pillars",
+      "title": "Pensions",
+      "subtitle": "Three pillars and private health insurance · 2025 unless marked",
+      "tone": "amber",
+      "x": 2409,
+      "y": 1250,
+      "w": 1012,
+      "h": 548,
+      "layout": {
+        "side": "bottom",
+        "cols": 3,
+        "order": [
+          "p-ahv",
+          "p-bvg",
+          "p-bvg-in",
+          "p-bvg-out",
+          "p-health",
+          "p-health-own"
+        ]
+      }
+    },
+    {
+      "id": "spending",
+      "title": "Spending",
+      "subtitle": "What households buy · 2025",
+      "tone": "blue",
+      "x": -1192,
+      "y": 41,
+      "w": 1012,
+      "h": 988,
+      "layout": {
+        "side": "left",
+        "cols": 3,
+        "order": [
+          "s-housing",
+          "s-health",
+          "s-food",
+          "s-transport",
+          "s-finance",
+          "s-restaurants",
+          "s-recreation",
+          "s-furniture",
+          "s-communications",
+          "s-clothing",
+          "s-personal",
+          "s-education"
+        ]
+      }
+    },
+    {
+      "id": "mortgages",
+      "title": "Homes and mortgages",
+      "subtitle": "A nation of renters with record mortgage debt · 2025 unless marked",
+      "tone": "amber",
+      "x": -1467,
+      "y": 1125,
+      "w": 1012,
+      "h": 988,
+      "layout": {
+        "side": "left",
+        "cols": 3,
+        "order": [
+          "h-renters",
+          "h-owners",
+          "h-rent",
+          "h-debt",
+          "h-per-owner",
+          "h-new",
+          "h-rates",
+          "h-rules",
+          "h-equity",
+          "h-imputed",
+          "h-wealth"
+        ]
+      }
+    }
+  ],
+  "about": {
+    "intro": [
+      "A map of how money moves through the Swiss economy: between households, businesses, government, banks, insurers and pension funds, and the rest of the world, and down into the budget, the four levels of government, industries, trade, pensions and health insurance, household spending and homes.",
+      "Figures are for 2025 and come from official open data: the Federal Statistical Office (FSO), the Federal Finance Administration (FFA), the Swiss National Bank (SNB) and the customs office (BAZG), partly through Eurostat. Click any box or flow to see its sources."
+    ],
+    "sources": [
+      {
+        "name": "FSO · National accounts 2025 (provisional, Aug 2026)",
+        "url": "https://dam-api.bfs.admin.ch/hub/api/dam/assets/36813575/master",
+        "what": "Sequence of accounts by sector; GDP, consumption, income, saving"
+      },
+      {
+        "name": "FSO · Production account by industry",
+        "url": "https://dam-api.bfs.admin.ch/hub/api/dam/assets/36813586/master",
+        "what": "Value added by industry, 2025; 64 industries for 2024"
+      },
+      {
+        "name": "FSO · Compensation of employees by industry",
+        "url": "https://dam-api.bfs.admin.ch/hub/api/dam/assets/36221270/master",
+        "what": "Wage bills by industry, 2024"
+      },
+      {
+        "name": "FFA · Financial statistics, main aggregates and COFOG",
+        "url": "https://www.data.finance.admin.ch/static/assets/datasets/fs_dashboard/main_extern.csv",
+        "what": "Spending of the Confederation, cantons, communes and social insurance; debt; tax ratios"
+      },
+      {
+        "name": "Eurostat · Government finance for Switzerland (gov_10a_main, gov_10a_taxag, gov_10a_exp)",
+        "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10a_main?geo=CH&time=2025&unit=MIO_NAC&sector=S13",
+        "what": "Revenue, spending and taxes as transmitted by the FFA"
+      },
+      {
+        "name": "SNB · Balance of payments (via Eurostat bop_c6_a)",
+        "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/bop_c6_a?geo=CH&time=2025&currency=MIO_NAC&partner=WRL_REST&sector10=S1&sectpart=S1",
+        "what": "Current account, merchanting, services, income, direct investment"
+      },
+      {
+        "name": "SNB · Financial accounts, household wealth",
+        "url": "https://data.snb.ch/api/cube/frsekgevehup/data/csv/en?fromDate=2025&toDate=2025",
+        "what": "Mortgages, net worth, pension claims"
+      },
+      {
+        "name": "SNB · Exchange rates, interest rates",
+        "url": "https://data.snb.ch/api/cube/devkua/data/csv/en?fromDate=2025-01-01&toDate=2025-12-31",
+        "what": "Franc per dollar, policy rate, mortgage rates"
+      },
+      {
+        "name": "BAZG · Swiss foreign trade 2025",
+        "url": "https://cms.news.admin.ch/fileservice/sdweb-docs-prod-nsbcch-files/files/2026/01/28/e10b19f2-4348-4712-bdac-429d8eff1ebb.pdf",
+        "what": "Exports and imports by product (Total 1)"
+      },
+      {
+        "name": "FSO · Pension fund statistics 2024",
+        "url": "https://dam-api.bfs.admin.ch/hub/api/dam/assets/36333466/master",
+        "what": "Second-pillar assets, contributions, pensions"
+      },
+      {
+        "name": "FOPH · Compulsory health insurance 2025",
+        "url": "https://www.bag.admin.ch/dam/de/sd-web/sg2hK6uwWoUB/PG27-FB-Leistungen%20der%20Krankenversicherung_DE.pdf",
+        "what": "Care paid by basic health insurance"
+      },
+      {
+        "name": "OECD · Trade in Value Added, 2026 edition",
+        "url": "https://sdmx.oecd.org/sti-public/rest/data/OECD.STI.PIE,DSD_TIVA_MAINSH@DF_MAINSH,/.CHE..CHE+W+WXD..A?startPeriod=2024&endPeriod=2024",
+        "what": "Ripple effects: import content, Swiss value added"
+      },
+      {
+        "name": "Eurostat · Labour Force Survey for Switzerland (lfsa_eisn2)",
+        "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_eisn2?geo=CH&time=2025&sex=T&unit=THS_PER&age=Y_GE15",
+        "what": "AI exposure by industry (our estimate)"
+      },
+      {
+        "name": "Swiss Venture Capital Report 2026",
+        "url": "https://www.seca.ch/media/dfom01dp/vcreport_2026_web.pdf",
+        "what": "Start-up funding (industry data)"
+      }
+    ],
+    "caveats": [
+      "Switzerland is a hub for gold refining and commodity trading. Gold flows of well over a hundred billion francs pass through each year and add little; merchanting counts only as a net margin. The national accounts include both; the customs \"Total 1\" excludes gold.",
+      "Compulsory health insurance and occupational pension funds are private. Their premiums are not taxes and their spending is not government spending, so the tax burden and government spending look low next to other European countries. Care paid by health insurance counts as household spending.",
+      "Government is four levels: Confederation, cantons, communes and social insurance funds. Transfers between them are counted at both ends in their own totals, so those do not add up to the general-government total.",
+      "Most households rent, but mortgage debt is very high: owners pay down only to two-thirds of the value and keep the rest for life.",
+      "Industry pay and wage bills are for 2024 and detailed industries are 2024; budget splits by type of spending apply the 2024 structure to 2025 totals. These are labelled.",
+      "Ripple effects use the OECD TiVA tables (2024); wage and job content are our estimates. No Swiss fiscal multipliers are published, so none are shown.",
+      "AI exposure by industry is our own estimate; start-up funding is industry data.",
+      "Flows are gross amounts from different accounts and dates, so they do not add up to a balanced total."
+    ]
+  },
+  "lenses": [
+    {
+      "id": "ai",
+      "button": "AI impact",
+      "buttonShort": "AI",
+      "icon": "trending-up-down",
+      "title": "AI in the Swiss economy",
+      "intro": [
+        "Where AI money comes in, where it spreads, where it leaks abroad, and whose jobs it reaches.",
+        "The cards and flows that carry the story stay lit, and the two cards marked AI exist only here. Industry cards show the share of jobs highly exposed to AI."
+      ],
+      "highlight": {
+        "nodes": [
+          "rest-of-world",
+          "businesses",
+          "households",
+          "government",
+          "banks",
+          "industries",
+          "x-pharma",
+          "m-ip",
+          "x-ip"
+        ],
+        "edges": [
+          "fdi",
+          "trade",
+          "commuters",
+          "wages",
+          "household-taxes",
+          "business-taxes",
+          "industries-detail",
+          "exports-detail",
+          "imports-detail",
+          "trade-link-i-pharma-x-pharma",
+          "wb-i-infocomm",
+          "wb-i-finance"
+        ]
+      },
+      "overlays": {
+        "i-pharma": {
+          "bar": "ai_exposure_manufacturing",
+          "barText": "{ai_exposure_manufacturing} of jobs highly exposed (shared estimate)",
+          "stats": [
+            {
+              "label": "Workers in highly exposed jobs",
+              "value": "{ai_exposed_persons_manufacturing}",
+              "note": "all manufacturing"
+            },
+            {
+              "label": "Exposed and at risk of replacement",
+              "value": "{ai_replace_manufacturing}",
+              "note": "share of all jobs, estimate"
+            }
+          ],
+          "body": [
+            "There is no separate estimate for this industry: the bar shows one estimate for all manufacturing together."
+          ]
+        },
+        "i-manufacturing": {
+          "bar": "ai_exposure_manufacturing",
+          "barText": "{ai_exposure_manufacturing} of jobs highly exposed (shared estimate)",
+          "stats": [
+            {
+              "label": "Workers in highly exposed jobs",
+              "value": "{ai_exposed_persons_manufacturing}",
+              "note": "all manufacturing"
+            },
+            {
+              "label": "Exposed and at risk of replacement",
+              "value": "{ai_replace_manufacturing}",
+              "note": "share of all jobs, estimate"
+            }
+          ],
+          "body": [
+            "There is no separate estimate for this industry: the bar shows one estimate for all manufacturing together."
+          ]
+        },
+        "i-construction": {
+          "bar": "ai_exposure_construction",
+          "barText": "{ai_exposure_construction} of jobs highly exposed",
+          "stats": [
+            {
+              "label": "Workers in highly exposed jobs",
+              "value": "{ai_exposed_persons_construction}",
+              "note": "estimate"
+            },
+            {
+              "label": "Exposed and at risk of replacement",
+              "value": "{ai_replace_construction}",
+              "note": "share of all jobs, estimate"
+            }
+          ],
+          "body": []
+        },
+        "i-wholesale": {
+          "bar": "ai_exposure_trade",
+          "barText": "{ai_exposure_trade} of jobs highly exposed (shared estimate)",
+          "stats": [
+            {
+              "label": "Workers in highly exposed jobs",
+              "value": "{ai_exposed_persons_trade}",
+              "note": "trade, hotels and restaurants"
+            },
+            {
+              "label": "Exposed and at risk of replacement",
+              "value": "{ai_replace_trade}",
+              "note": "share of all jobs, estimate"
+            }
+          ],
+          "body": [
+            "There is no separate estimate for this industry: the bar shows one estimate for trade, hotels and restaurants together.",
+            "Shop and sales workers are counted as not exposed, so trade is understated."
+          ]
+        },
+        "i-accommodation": {
+          "bar": "ai_exposure_trade",
+          "barText": "{ai_exposure_trade} of jobs highly exposed (shared estimate)",
+          "stats": [
+            {
+              "label": "Workers in highly exposed jobs",
+              "value": "{ai_exposed_persons_trade}",
+              "note": "trade, hotels and restaurants"
+            },
+            {
+              "label": "Exposed and at risk of replacement",
+              "value": "{ai_replace_trade}",
+              "note": "share of all jobs, estimate"
+            }
+          ],
+          "body": [
+            "There is no separate estimate for this industry: the bar shows one estimate for trade, hotels and restaurants together."
+          ]
+        },
+        "i-infocomm": {
+          "bar": "ai_exposure_info_comm",
+          "barText": "{ai_exposure_info_comm} of jobs highly exposed",
+          "stats": [
+            {
+              "label": "Workers in highly exposed jobs",
+              "value": "{ai_exposed_persons_info_comm}",
+              "note": "estimate"
+            },
+            {
+              "label": "Exposed and at risk of replacement",
+              "value": "{ai_replace_info_comm}",
+              "note": "share of all jobs, estimate"
+            }
+          ],
+          "body": []
+        },
+        "i-finance": {
+          "bar": "ai_exposure_finance",
+          "barText": "{ai_exposure_finance} of jobs highly exposed",
+          "stats": [
+            {
+              "label": "Workers in highly exposed jobs",
+              "value": "{ai_exposed_persons_finance}",
+              "note": "estimate"
+            },
+            {
+              "label": "Exposed and at risk of replacement",
+              "value": "{ai_replace_finance}",
+              "note": "share of all jobs, estimate"
+            }
+          ],
+          "body": [
+            "Banks, insurers and asset managers have the highest share of clerical and analyst jobs that AI can take over: more than half of all finance jobs are exposed and at risk of replacement by our estimate."
+          ]
+        },
+        "i-business": {
+          "bar": "ai_exposure_other",
+          "barText": "{ai_exposure_other} of jobs highly exposed (shared estimate)",
+          "stats": [
+            {
+              "label": "Workers in highly exposed jobs",
+              "value": "{ai_exposed_persons_other}",
+              "note": "transport, business services, energy and other services"
+            },
+            {
+              "label": "Exposed and at risk of replacement",
+              "value": "{ai_replace_other}",
+              "note": "share of all jobs, estimate"
+            }
+          ],
+          "body": [
+            "There is no separate estimate for this industry: the bar shows one estimate for transport, business services, energy and other services together."
+          ]
+        },
+        "i-transport": {
+          "bar": "ai_exposure_other",
+          "barText": "{ai_exposure_other} of jobs highly exposed (shared estimate)",
+          "stats": [
+            {
+              "label": "Workers in highly exposed jobs",
+              "value": "{ai_exposed_persons_other}",
+              "note": "transport, business services, energy and other services"
+            },
+            {
+              "label": "Exposed and at risk of replacement",
+              "value": "{ai_replace_other}",
+              "note": "share of all jobs, estimate"
+            }
+          ],
+          "body": [
+            "There is no separate estimate for this industry: the bar shows one estimate for transport, business services, energy and other services together."
+          ]
+        },
+        "i-mining": {
+          "bar": "ai_exposure_other",
+          "barText": "{ai_exposure_other} of jobs highly exposed (shared estimate)",
+          "stats": [
+            {
+              "label": "Workers in highly exposed jobs",
+              "value": "{ai_exposed_persons_other}",
+              "note": "transport, business services, energy and other services"
+            },
+            {
+              "label": "Exposed and at risk of replacement",
+              "value": "{ai_replace_other}",
+              "note": "share of all jobs, estimate"
+            }
+          ],
+          "body": [
+            "There is no separate estimate for this industry: the bar shows one estimate for transport, business services, energy and other services together."
+          ]
+        },
+        "i-other": {
+          "bar": "ai_exposure_other",
+          "barText": "{ai_exposure_other} of jobs highly exposed (shared estimate)",
+          "stats": [
+            {
+              "label": "Workers in highly exposed jobs",
+              "value": "{ai_exposed_persons_other}",
+              "note": "transport, business services, energy and other services"
+            },
+            {
+              "label": "Exposed and at risk of replacement",
+              "value": "{ai_replace_other}",
+              "note": "share of all jobs, estimate"
+            }
+          ],
+          "body": [
+            "There is no separate estimate for this industry: the bar shows one estimate for transport, business services, energy and other services together."
+          ]
+        },
+        "i-agriculture": {
+          "bar": "ai_exposure_agriculture",
+          "barText": "{ai_exposure_agriculture} of jobs highly exposed",
+          "stats": [
+            {
+              "label": "Workers in highly exposed jobs",
+              "value": "{ai_exposed_persons_agriculture}",
+              "note": "estimate"
+            },
+            {
+              "label": "Exposed and at risk of replacement",
+              "value": "{ai_replace_agriculture}",
+              "note": "share of all jobs, estimate"
+            }
+          ],
+          "body": []
+        },
+        "i-realestate": {
+          "bar": "ai_exposure_real_estate",
+          "barText": "{ai_exposure_real_estate} of jobs highly exposed",
+          "stats": [
+            {
+              "label": "Workers in highly exposed jobs",
+              "value": "{ai_exposed_persons_real_estate}",
+              "note": "estimate"
+            },
+            {
+              "label": "Exposed and at risk of replacement",
+              "value": "{ai_replace_real_estate}",
+              "note": "share of all jobs, estimate"
+            }
+          ],
+          "body": [
+            "Left out of the what-if totals: much of this industry's value added is the rent owners would pay themselves, which AI does not change."
+          ]
+        },
+        "i-public": {
+          "bar": "ai_exposure_public_services",
+          "barText": "{ai_exposure_public_services} of jobs highly exposed",
+          "stats": [
+            {
+              "label": "Workers in highly exposed jobs",
+              "value": "{ai_exposed_persons_public_services}",
+              "note": "estimate"
+            },
+            {
+              "label": "Exposed and at risk of replacement",
+              "value": "{ai_replace_public_services}",
+              "note": "share of all jobs, estimate"
+            }
+          ],
+          "body": [
+            "Most exposed jobs here are teachers, doctors and nurses, whom AI is more likely to help than replace. Left out of the what-if totals: public services are measured by what they cost, so time AI saves here does not show up as GDP."
+          ]
+        },
+        "households": {
+          "bar": "ai_exposed_share_total",
+          "barText": "{ai_exposed_persons_total} workers in AI-exposed jobs · {ai_exposed_share_total}",
+          "body": [
+            "By our estimate, following the IMF's method, {ai_exposed_share_total} of workers are in jobs highly exposed to AI. For most of them AI is more likely to help: {ai_helped_share_total} of all workers are likely helped and {ai_replace_share_total} are exposed with a real risk of replacement.",
+            "Women are more exposed than men ({ai_exposed_share_women} against {ai_exposed_share_men}). {ai_genai_users_share_2025} of people aged 15 to 88 had used generative AI by spring 2025, {ai_genai_work_share_2025} for work (FSO)."
+          ],
+          "stats": [
+            {
+              "label": "Workers in exposed jobs",
+              "value": "{ai_exposed_persons_total}",
+              "note": "estimate"
+            },
+            {
+              "label": "Likely helped",
+              "value": "{ai_helped_persons_total}",
+              "note": "estimate"
+            },
+            {
+              "label": "At risk of replacement",
+              "value": "{ai_replace_persons_total}",
+              "note": "estimate"
+            },
+            {
+              "label": "Wages in exposed jobs",
+              "value": "{ai_exposed_wagebill_total}",
+              "note": "estimate, 2024 pay"
+            }
+          ]
+        },
+        "government": {
+          "barText": "Income tax on exposed jobs: {ai_income_tax_exposed}",
+          "body": [
+            "Workers in AI-exposed jobs pay about {ai_income_tax_exposed} of income tax by our estimate, so changes in their pay matter for cantons and communes, which collect most of it.",
+            "Government funds basic research, including the ETH domain behind the Apertus model: {budget_basic_research} in 2024."
+          ],
+          "stats": [
+            {
+              "label": "Income tax on exposed wages",
+              "value": "{ai_income_tax_exposed}",
+              "note": "estimate"
+            },
+            {
+              "label": "Basic research (2024)",
+              "value": "{budget_basic_research}"
+            }
+          ]
+        }
+      },
+      "steps": [
+        {
+          "id": "in",
+          "title": "Money in: start-ups and research",
+          "focus": [
+            "ai-pharma",
+            "i-pharma",
+            "i-infocomm"
+          ],
+          "body": [
+            "Swiss start-ups raised {ai_capital_raised_2025} in 2025, a quarter more than in 2024; EY counts {ai_core_capital_2025} for AI start-ups. That is small next to pharma, the industry that spends most on research and adds {va_pharma} a year.",
+            "ETH Zurich and EPFL released Apertus, an open Swiss language model, in September 2025."
+          ],
+          "stats": [
+            {
+              "label": "Start-up funding",
+              "value": "{ai_capital_raised_2025}",
+              "note": "industry data"
+            },
+            {
+              "label": "AI start-ups",
+              "value": "{ai_core_capital_2025}",
+              "note": "EY, industry data"
+            },
+            {
+              "label": "Chemicals and pharma value added",
+              "value": "{va_pharma}"
+            }
+          ]
+        },
+        {
+          "id": "spread",
+          "title": "Spreads: wages, taxes and AI use",
+          "focus": [
+            "i-infocomm",
+            "i-finance",
+            "households",
+            "government"
+          ],
+          "body": [
+            "Information and communication added {va_info_comm}; its {emp_info_comm} workers earned on average {wage_info_comm} in 2024, against {wage_total} across the economy.",
+            "{ai_genai_users_share_2025} of people had used generative AI by spring 2025 and {ai_genai_work_share_2025} used it for work (FSO). There is no official survey of AI use by Swiss firms."
+          ],
+          "stats": [
+            {
+              "label": "Generative AI users",
+              "value": "{ai_genai_users_share_2025}"
+            },
+            {
+              "label": "Using it for work",
+              "value": "{ai_genai_work_share_2025}"
+            },
+            {
+              "label": "Information and communication",
+              "value": "{va_info_comm}"
+            }
+          ]
+        },
+        {
+          "id": "leak",
+          "title": "Leaks: licences, cloud and owners abroad",
+          "focus": [
+            "ai-cloud",
+            "m-ip",
+            "rest-of-world"
+          ],
+          "body": [
+            "Switzerland paid {ip_charges_paid_abroad} in licence fees and royalties and imported {ict_services_imports} of IT and cloud services. Income paid to foreign direct investors was {fdi_income_payments}."
+          ],
+          "stats": [
+            {
+              "label": "Licences and royalties paid",
+              "value": "{ip_charges_paid_abroad}"
+            },
+            {
+              "label": "IT and cloud imports",
+              "value": "{ict_services_imports}"
+            },
+            {
+              "label": "Net income paid abroad",
+              "value": "{net_income_account_gdp} of GDP"
+            }
+          ]
+        },
+        {
+          "id": "jobs",
+          "title": "Jobs: who is exposed",
+          "focus": [
+            "industries"
+          ],
+          "body": [
+            "By our estimate {ai_exposed_share_total} of workers, about {ai_exposed_persons_total} people, are in jobs highly exposed to AI. {ai_helped_share_total} of all workers are likely helped and {ai_replace_share_total}, about {ai_replace_persons_total}, are exposed with a real risk of replacement.",
+            "Exposure is highest in finance ({ai_exposure_finance}) and information and communication ({ai_exposure_info_comm}), lowest in agriculture ({ai_exposure_agriculture}) and construction ({ai_exposure_construction}). Finance stands out: {ai_replace_finance} of its jobs are exposed and at risk of replacement."
+          ],
+          "stats": [
+            {
+              "label": "Workers in exposed jobs",
+              "value": "{ai_exposed_persons_total}",
+              "note": "estimate"
+            },
+            {
+              "label": "Likely helped",
+              "value": "{ai_helped_persons_total}",
+              "note": "estimate"
+            },
+            {
+              "label": "At risk of replacement",
+              "value": "{ai_replace_persons_total}",
+              "note": "estimate"
+            }
+          ]
+        }
+      ],
+      "scenario": {
+        "title": "What if AI pays off",
+        "label": "Output gain in AI-exposed jobs",
+        "max": 5,
+        "step": 0.25,
+        "body": [
+          "Suppose AI lets people in exposed jobs produce more in the same hours. For comparison, the OECD puts AI's boost to annual labour-productivity growth in the G7 at {ai_productivity_oecd_low} to {ai_productivity_oecd_high} over ten years. There is no Swiss forecast."
+        ],
+        "sectors": [
+          {
+            "node": "i-pharma",
+            "va": "va_pharma",
+            "exposure": "ai_exposure_manufacturing",
+            "wagebill": "wagebill_pharma"
+          },
+          {
+            "node": "i-manufacturing",
+            "va": "va_manufacturing",
+            "exposure": "ai_exposure_manufacturing",
+            "wagebill": "wagebill_manufacturing"
+          },
+          {
+            "node": "i-construction",
+            "va": "va_construction",
+            "exposure": "ai_exposure_construction",
+            "wagebill": "wagebill_construction"
+          },
+          {
+            "node": "i-wholesale",
+            "va": "va_wholesale_retail",
+            "exposure": "ai_exposure_trade",
+            "wagebill": "wagebill_wholesale_retail"
+          },
+          {
+            "node": "i-accommodation",
+            "va": "va_accommodation_food",
+            "exposure": "ai_exposure_trade",
+            "wagebill": "wagebill_accommodation_food"
+          },
+          {
+            "node": "i-infocomm",
+            "va": "va_info_comm",
+            "exposure": "ai_exposure_info_comm",
+            "wagebill": "wagebill_info_comm"
+          },
+          {
+            "node": "i-finance",
+            "va": "va_finance",
+            "exposure": "ai_exposure_finance",
+            "wagebill": "wagebill_finance"
+          },
+          {
+            "node": "i-business",
+            "va": "va_business_services",
+            "exposure": "ai_exposure_other",
+            "wagebill": "wagebill_business_services"
+          },
+          {
+            "node": "i-transport",
+            "va": "va_transport",
+            "exposure": "ai_exposure_other",
+            "wagebill": "wagebill_transport"
+          },
+          {
+            "node": "i-mining",
+            "va": "va_mining_energy",
+            "exposure": "ai_exposure_other",
+            "wagebill": "wagebill_mining_energy"
+          },
+          {
+            "node": "i-other",
+            "va": "va_other",
+            "exposure": "ai_exposure_other",
+            "wagebill": "wagebill_other"
+          },
+          {
+            "node": "i-agriculture",
+            "va": "va_agriculture",
+            "exposure": "ai_exposure_agriculture",
+            "wagebill": "wagebill_agriculture"
+          }
+        ],
+        "incomeTaxRate": [
+          "income_tax_on_wages",
+          "compensation_of_employees_total"
+        ],
+        "corporateTaxRate": [
+          "corporate_tax",
+          "gross_operating_surplus_and_mixed_income"
+        ],
+        "importContent": "io_import_content_industry_ict",
+        "domesticValueAdded": "io_domestic_va_share_industry_ict",
+        "targets": {
+          "wages": "households",
+          "tax": "government",
+          "profits": "businesses",
+          "imports": "ai-cloud"
+        },
+        "note": "A scenario, not a forecast: one year, first round only. It leaves out job losses, prices and who captures the gain. Several industries share one exposure estimate (all manufacturing; trade with hotels and restaurants; transport, business services, energy and other services together). The wage part uses 2024 wages and salaries without employers contributions; the operating surplus includes the self-employed. Real estate and public services are left out of the totals (see their cards)."
+      },
+      "method": [
+        "Exposure: our estimate. No IMF, OECD, SECO or SNB study publishes AI exposure by industry for Switzerland, so we apply the IMF's occupation framework (managers, professionals, technicians and clerks are highly exposed; clerks, business and ICT professionals and ICT technicians are at risk of replacement) to the 2025 Swiss Labour Force Survey by industry and occupation (via Eurostat): {ai_exposed_share_total} of workers in all. Industry at-risk shares assume the national mix of professionals, so they are rough.",
+        "Exposure measures what AI could technically do, not what it will do to jobs.",
+        "Funding: Swiss Venture Capital Report 2026 (startupticker.ch and SECA) and EY Start-up Barometer 2026 (industry data). AI use by people: FSO survey on internet use 2025.",
+        "What-if: extra value added = gain × exposed share × the industry's 2025 value added. The wage part follows each industry's 2024 wages and salaries ÷ value added; the rest is profit. Taxes use average rates (household income tax ÷ compensation of employees; profit tax ÷ operating surplus). Extra imports use the import content of information and communication exports (OECD TiVA 2024).",
+        "Figures marked Estimate are derived here; Industry data comes from non-official sources. Everything else is official."
+      ]
+    }
+  ]
+}
