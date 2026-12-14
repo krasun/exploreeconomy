@@ -1,7 +1,7 @@
 ---
 import Icon from './Icon.astro';
 import type { RenderCanvas, RenderEdge, RenderNode } from '../lib/load';
-import { pct, toText } from '../lib/format';
+import { pct } from '../lib/format';
 import T from './T.astro';
 import PanelTemplates from './PanelTemplates.astro';
 
@@ -21,7 +21,6 @@ const lensPayload = Object.fromEntries(lenses.filter((l) => l.scenario).map((l) 
 
 const tones = ['blue', 'violet', 'green', 'amber', 'red', 'gray'];
 const nodeTitle: Record<string, string> = Object.fromEntries([...nodes, ...groups].map((n) => [n.id, n.title]));
-const flowText = (e: RenderEdge) => e.lines.join(' ');
 const variantOf = Object.fromEntries(nodes.map((n) => [n.id, n.variant]));
 /** A hidden detail flow into a big sector box stays hidden when that sector is selected (it would add one line per budget item). */
 const quietFor = (e: RenderEdge) => {
@@ -165,7 +164,8 @@ const payload = Object.fromEntries(nodes.map((n) => [n.id, impactPayload(n)]));
         <button type="button" class={`flow-label tone-${e.tone}${e.reveal ? ' is-reveal' : ''}`} data-edge-label={e.id}
           data-quiet-for={quietFor(e)} {...lensAttrs(e)}
           data-from={e.from} data-to={e.to} style={`left:${e.label!.x}px;top:${e.label!.y}px`}
-          aria-label={`${nodeTitle[e.from]} to ${nodeTitle[e.to]}: ${toText(flowText(e))}`}>
+          >
+          <span class="text-version">{nodeTitle[e.from]} {e.both || e.kind !== 'flow' ? 'and' : 'to'} {nodeTitle[e.to]} </span>
           {e.lines.map((l) => <span><T t={l} /></span>)}
         </button>
       ))}
