@@ -97,6 +97,11 @@ export function formatFigure(fig: Figure, ds: Dataset, mode: FormatMode = 'defau
       return both(`${L}${smallMoney(value)}/m² a month`, `$${smallMoney(value / ds.usdRate)}/m² a month`);
     case 'ratio':
       return `${value < 0 ? '−' : ''}${group(Math.abs(value), 1)}×`;
+    // These series use source-year dollars. The map exchange rate can be from another year.
+    case 'USD/month':
+      return `$${smallMoney(value)}/mo`;
+    case 'USD/person':
+      return `$${smallMoney(value)}/person`;
     case 'LCU_per_month':
       return both(`${L}${group(value)}/mo`, `$${group(value / ds.usdRate)}/mo`);
     case 'count_thousands':
