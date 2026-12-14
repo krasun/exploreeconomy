@@ -13,11 +13,11 @@
       "y": 0,
       "w": 470,
       "h": 210,
-      "summary": "The state, 290 municipalities, 21 regions and the public pension system. Taxes high, debt low, and most of the work done locally",
+      "summary": "The state, municipalities, regions and the public pension system; most public employees work for municipalities and regions",
       "body": [
-        "In 2025 general government took in {general_government_total_revenue} and spent {general_government_total_expenditure}, a deficit of {general_government_deficit} ({general_government_deficit_pct_gdp} of GDP). Gross debt is only {gross_public_debt_pct_gdp} of GDP, at the 35% anchor of the fiscal framework, which also asks for a surplus over the business cycle.",
+        "In 2025 general government took in {general_government_total_revenue} and spent {general_government_total_expenditure}, a deficit of {general_government_deficit} ({general_government_deficit_pct_gdp} of GDP). Gross debt is {gross_public_debt_pct_gdp} of GDP.",
         "Taxes and compulsory contributions came to {total_tax_revenue}, {tax_burden_pct_gdp} of GDP. The biggest are income tax ({income_tax_on_wages}), the employers' payroll tax (arbetsgivaravgifter, {payroll_tax}) and VAT (moms, {vat}).",
-        "Most public services are local. Municipalities (kommuner) run schools, pre-schools and elderly care; regions (regioner) run health care and public transport. Together they pay {compensation_of_employees_local_government} of wages, {local_government_share_of_public_wages} of all public pay, funded mainly by their own flat income tax, on average {average_municipal_tax_rate_2025} of earnings, and state grants ({local_gov_general_grants_total} of general grants and equalisation). Municipalities employ {employees_municipalities} people and regions {employees_regions}, against {employees_central_government} for the state.",
+        "Municipalities (kommuner) run schools, pre-schools and elderly care; regions (regioner) run health care and public transport. Together they pay {compensation_of_employees_local_government} of wages, {local_government_share_of_public_wages} of all public pay, funded by their own flat income tax, on average {average_municipal_tax_rate_2025} of earnings, and state grants ({local_gov_general_grants_total} of general grants and equalisation). Municipalities employ {employees_municipalities} people and regions {employees_regions}, against {employees_central_government} for the state.",
         "The income pension is public too: contributions go to the AP buffer funds, which ran a surplus of {pension_system_surplus}."
       ],
       "stats": [
@@ -99,11 +99,11 @@
       "y": 420,
       "w": 470,
       "h": 220,
-      "summary": "They earn, spend, pay some of the world's highest taxes, save for pensions and carry large mortgages",
+      "summary": "They earn, spend, pay taxes, save for pensions and carry mortgages",
       "body": [
-        "{population_mean} people live in Sweden and {employed_persons} of them work, {self_employed_persons} self-employed. Employment is high for both women and men.",
-        "Households spent {private_consumption}, {private_consumption%gdp_nominal} of GDP, and saved {household_saving_rate} of disposable income, much of it compulsory pension saving.",
-        "They owe {household_debt}, {household_debt_to_income} of disposable income, one of the highest ratios in Europe; {household_housing_debt} of it is mortgages, most at variable rates. Against that they hold {household_net_worth} of net worth, including {household_pension_entitlements} of funded pension entitlements."
+        "{population_mean} people live in Sweden and {employed_persons} of them work, {self_employed_persons} self-employed.",
+        "Households spent {private_consumption}, {private_consumption%gdp_nominal} of GDP, and saved {household_saving_rate} of disposable income.",
+        "They owe {household_debt}, {household_debt_to_income} of disposable income; {household_housing_debt} of it is mortgages, {mortgage_variable_rate_share_stock_dec_2025} of them at variable rates. Against that they hold {household_net_worth} of net worth, including {household_pension_entitlements} of funded pension entitlements."
       ],
       "stats": [
         {
@@ -173,10 +173,10 @@
       "y": 420,
       "w": 470,
       "h": 220,
-      "summary": "From forests and iron-ore mines to Volvo, Ericsson, Atlas Copco and Spotify",
+      "summary": "From forestry and mines to large groups such as Volvo, Ericsson and Atlas Copco",
       "body": [
         "Businesses paid {compensation_of_employees_business_sector} to employees, including the employer payroll tax. Their operating surplus, which includes the income of the self-employed and owner-occupiers' imputed rent, was {gross_operating_surplus_and_mixed_income}.",
-        "Sweden has an unusual number of large multinationals for its size, and they own more abroad than foreigners own here: income from abroad exceeds income paid out. Foreign-controlled firms still make {foreign_controlled_va_share_2024} of business value added (2024).",
+        "Swedish firms earn more from their direct investment abroad ({fdi_income_received}) than foreign owners earn here ({fdi_income_payments}). Foreign-controlled firms still make {foreign_controlled_va_share_2024} of business value added (2024).",
         "Companies owe {business_debt} (loans and bonds, without loans inside groups). Real-estate firms and housing co-operatives take {credit_real_estate_share_2025} of all bank lending to companies."
       ],
       "stats": [
@@ -237,9 +237,9 @@
       "h": 210,
       "summary": "The Riksbank sets rates; banks lend for homes and firms; pension funds invest workers' savings",
       "body": [
-        "Sweden has its own currency and central bank. The Riksbank cut its policy rate four times in 2025, to {policy_rate_year_end}. Because {mortgage_variable_rate_share_stock_dec_2025} of mortgage debt is on variable rates, its decisions reach household budgets within months.",
+        "Sweden has its own currency and central bank. The Riksbank cut its policy rate during 2025, to {policy_rate_year_end} at the end of the year; {mortgage_variable_rate_share_stock_dec_2025} of mortgage debt is on variable rates.",
         "Banks and mortgage institutions lent {bank_credit_nonfinancial_private} to households and firms, {household_housing_debt} of it as home loans. New mortgages cost {mortgage_rate_new_dec_2025} in December 2025.",
-        "Pensions have three layers. The public income pension is pay-as-you-go with the AP buffer funds ({ap_buffer_funds_assets}); in the premium pension every worker invests 2.5% of pay in funds they choose, {premium_pension_assets} in all, much of it in the state default fund AP7 Såfa ({ap7_safa_assets}). On top, occupational pensions agreed by unions and employers are run by insurers such as Alecta ({alecta_assets})."
+        "The public income pension's AP buffer funds hold {ap_buffer_funds_assets}. The premium pension, invested in funds that savers choose, holds {premium_pension_assets}, {ap7_safa_assets} of it in the state default fund AP7 Såfa. Occupational pensions are run by insurers such as Alecta ({alecta_assets})."
       ],
       "stats": [
         {
@@ -280,9 +280,9 @@
       "h": 210,
       "summary": "Buys {exports_goods_services} of Swedish goods and services, {exports_goods_services%gdp_nominal} of GDP, and sells {imports_goods_services} to Sweden",
       "body": [
-        "Sweden lives from trade. Vehicles, machinery, telecom equipment, medicines, forest products and steel lead goods exports; services, from IT and engineering to music streaming and games, are more than a third of the total.",
-        "The current-account surplus was {current_account_balance}, {current_account_balance_pct_gdp} of GDP. Swedish multinationals earn more abroad than foreign owners earn here: {primary_income_received_abroad} of income came in and {primary_income_paid_abroad} went out.",
-        "Norway ({exports_goods_share_norway}), Germany ({exports_goods_share_germany}) and the US ({exports_goods_share_us}) are the top buyers of Swedish goods, and {exports_goods_share_eu} goes to the EU. Germany ({imports_goods_share_germany}) and Norway ({imports_goods_share_norway}) sell the most to Sweden."
+        "Goods exports include vehicles, machinery, telecom equipment, medicines, forest products and steel; services are {exports_services%exports_goods_services} of all exports.",
+        "The current-account surplus was {current_account_balance}, {current_account_balance_pct_gdp} of GDP. More income came in from abroad ({primary_income_received_abroad}) than went out ({primary_income_paid_abroad}).",
+        "Norway ({exports_goods_share_norway}), Germany ({exports_goods_share_germany}) and the US ({exports_goods_share_us}) are the top buyers of Swedish goods, and {exports_goods_share_eu} goes to the EU. Germany ({imports_goods_share_germany}) and the Netherlands ({imports_goods_share_netherlands}) sell the most to Sweden, ahead of Norway ({imports_goods_share_norway})."
       ],
       "stats": [
         {
@@ -380,11 +380,11 @@
       "x": 623,
       "y": -628,
       "value": "{budget_health}",
-      "summary": "Hospitals and health centres, run by the 21 regions",
+      "summary": "Hospitals and health centres, run by the regions",
       "share": "budget_health/budget_total",
       "body": [
-        "Health care is run and largely staffed by the regions, so most of the money is wages: {split_health_wages}. Regions also pay private health centres and specialists, {split_health_in_kind_care} in all, under the same rules as their own clinics.",
-        "In 2025 the regions spent {regions_health_care_cost} on health care. In 2024 hospitals took {budget_hospitals}, outpatient care {budget_outpatient}. Households paid {cons_health} out of their own pockets in 2025, capped by the high-cost protection (högkostnadsskydd)."
+        "Wages took {split_health_wages}. Regions also pay private health centres and specialists, {split_health_in_kind_care} in all.",
+        "In 2025 the regions spent {regions_health_care_cost} on health care. In 2024 hospitals took {budget_hospitals}, outpatient care {budget_outpatient}. Households paid {cons_health} out of their own pockets in 2025."
       ],
       "flowsOf": "budget_health",
       "effects": [
@@ -416,8 +416,8 @@
       "summary": "Pre-schools and schools run by municipalities, universities by the state",
       "share": "budget_education/budget_total",
       "body": [
-        "Pre-school and compulsory school cost {budget_preprimary_primary}, universities {budget_tertiary}. Since the 1992 school-voucher reform, about a sixth of pupils attend independent schools (friskolor), many run by listed companies; municipalities paid them {split_education_in_kind_care}.",
-        "Higher education is free, and students borrow from the state (CSN) to live: household student loans are {household_student_loans_gov}."
+        "Pre-school and compulsory school cost {budget_preprimary_primary}, universities {budget_tertiary}. Municipalities paid independent schools (friskolor) and private pre-schools {split_education_in_kind_care}.",
+        "Students borrow from the state (CSN) to live: household student loans are {household_student_loans_gov}."
       ],
       "flowsOf": "budget_education",
       "effects": [
@@ -444,7 +444,7 @@
       "summary": "Police, courts, prisons, tax agency, foreign aid, councils",
       "share": "budget_public_order/budget_total",
       "body": [
-        "The police alone cost {budget_police}. Sweden is among the largest aid donors relative to its size. Official statistics also put interest on the public debt under general services; here it is shown on its own."
+        "The police alone cost {budget_police}. Official statistics also put interest on the public debt under general services; here it is shown on its own."
       ],
       "flowsOf": "budget_public_order",
       "effects": [
@@ -508,7 +508,7 @@
       "summary": "Waste and water, housing and planning, culture and sport",
       "share": "budget_other/budget_total",
       "body": [
-        "Mostly municipal: water and waste, planning, libraries, sports halls and culture."
+        "Water and waste, planning, libraries, sports halls and culture."
       ],
       "flowsOf": "budget_other",
       "effects": [
@@ -535,7 +535,7 @@
       "summary": "Armed forces, conscription, equipment, aid to Ukraine",
       "share": "budget_defense/budget_total",
       "body": [
-        "Sweden joined NATO in March 2024 and is rebuilding the defence it cut after the Cold War, with conscription brought back and civil defence (totalförsvar) restored. National accounts put defence at {budget_defense} in 2024; NATO's definition gives {defense_expenditure} for 2025, {defense_pct_gdp_nato} of GDP. The goal is 3.5% of GDP by 2030, partly paid for with up to {defence_loan_ceiling_2026_2034} of borrowing over 2026-2034.",
+        "National accounts put defence at {budget_defense} in 2024; NATO's definition gives {defense_expenditure} for 2025, {defense_pct_gdp_nato} of GDP. Up to {defence_loan_ceiling_2026_2034} of borrowing is allowed for defence over 2026-2034.",
         "The armed forces have {military_personnel} military personnel (NATO count). Foreign military aid, mostly to Ukraine, was {budget_ukraine_military_aid_2024} in 2024; Sweden had given about {ukraine_military_support_cumulative} in all by February 2026."
       ],
       "flowsOf": "budget_defense",
@@ -565,10 +565,10 @@
       "x": 1271,
       "y": -408,
       "value": "{budget_interest}",
-      "summary": "On Swedish government bonds; low because debt is low",
+      "summary": "On government bonds and bills; {government_interest_payments_total%gdp_nominal} of GDP in 2025",
       "share": "budget_interest/budget_total",
       "body": [
-        "Paid to bondholders at home and abroad. Interest is under 1% of GDP: debt is low, and the AP funds and the state also earn interest."
+        "Paid to bondholders at home and abroad: {government_interest_payments_total} in 2025."
       ],
       "flowsOf": "budget_interest",
       "w": 300,
@@ -588,7 +588,6 @@
       "share": "va_hightech_2024/va_total",
       "body": [
         "Sweden has no official tech series. This estimate adds IT services, telecoms and electronics from the 2024 national accounts. Pharmaceuticals and research labs, which count as high-tech elsewhere, are kept confidential for Sweden and are left out. It cuts across the other cards and is not added to the total.",
-        "Stockholm is one of Europe's busiest start-up cities: Spotify, Klarna, Skype, King and Mojang (Minecraft) started here, and Lovable is one of the fastest-growing AI companies anywhere.",
         "{employees_hightech_2024} employees earned on average {wage_hightech_2024} in 2024, against {wage_total_2024} across all industries."
       ],
       "effects": [
@@ -643,7 +642,7 @@
       "share": "va_public_services/va_total",
       "body": [
         "The biggest employer by far. Social care, which includes elderly care, disability support and pre-schools, added {va_social_care_2024} in 2024, health care {va_health_2024} and education {va_education_2024}.",
-        "Most of it is run by municipalities and regions, but private firms and co-operatives run a large share of pre-schools, schools, health centres and care homes, paid with public money."
+        "Municipalities and regions also pay private providers: {split_education_in_kind_care} to independent schools and pre-schools and {split_welfare_in_kind_care} for care (2024)."
       ],
       "effects": [
         {
@@ -775,8 +774,8 @@
       "summary": "Vehicles, machinery, steel, paper, medicines and defence equipment",
       "share": "va_manufacturing/va_total",
       "body": [
-        "Vehicles lead: Volvo Cars, the Volvo Group and Scania added {va_mfg_vehicles_2024} in 2024. Machinery (Atlas Copco, Sandvik, SKF, Alfa Laval) added {va_mfg_machinery_2024}, chemicals and pharmaceuticals (AstraZeneca) about {va_mfg_chem_pharma_2024}, aircraft and other transport equipment, including Saab's Gripen, {va_mfg_other_transport_2024}.",
-        "The forest industry turns trees into pulp, paper and timber: paper added {va_mfg_paper_2024} and wood products {va_mfg_wood_2024}. Steel (SSAB) and other basic metals added {va_mfg_basic_metals_2024}."
+        "Vehicles, made by firms such as Volvo Cars, the Volvo Group and Scania, added {va_mfg_vehicles_2024} in 2024. Machinery, from firms such as Atlas Copco, Sandvik, SKF and Alfa Laval, added {va_mfg_machinery_2024}, chemicals and pharmaceuticals about {va_mfg_chem_pharma_2024}, aircraft and other transport equipment {va_mfg_other_transport_2024}.",
+        "The forest industry turns trees into pulp, paper and timber: paper added {va_mfg_paper_2024} and wood products {va_mfg_wood_2024}. Steel and other basic metals added {va_mfg_basic_metals_2024}."
       ],
       "effects": [
         {
@@ -839,10 +838,10 @@
       "x": 2406,
       "y": 251,
       "value": "{va_wholesale_retail}",
-      "summary": "Shops, wholesalers, car dealers; IKEA and H&M started here",
+      "summary": "Shops, wholesalers, car dealers",
       "share": "va_wholesale_retail/va_total",
       "body": [
-        "Wholesale added {va_wholesale_2024} and retail {va_retail_2024} in 2024. Alcohol stronger than 3.5% is sold only by the state monopoly Systembolaget."
+        "Wholesale added {va_wholesale_2024} and retail {va_retail_2024} in 2024."
       ],
       "effects": [
         {
@@ -909,7 +908,7 @@
       "share": "va_real_estate/va_total",
       "body": [
         "{va_ownership_dwellings_2024} of it (2024) is the imputed rent of owner-occupiers, an estimate of what they would pay if they rented their own homes; no money changes hands.",
-        "Listed property companies, municipal housing companies and housing co-operatives borrow heavily: real estate takes {credit_real_estate_share_2025} of all bank lending to companies."
+        "Property companies, municipal housing companies and housing co-operatives take {credit_real_estate_share_2025} of all bank lending to companies."
       ],
       "effects": [
         {
@@ -975,7 +974,7 @@
       "summary": "Software, IT services, telecoms, games, media",
       "share": "va_info_comm/va_total",
       "body": [
-        "IT services added {va_it_services_2024} and telecoms {va_telecom_2024} in 2024; publishing, which includes software and games, {va_publishing_2024}. Sweden is a big games exporter (Minecraft's Mojang, King, Paradox, Embracer)."
+        "IT services added {va_it_services_2024} and telecoms {va_telecom_2024} in 2024; publishing, which includes software and games, {va_publishing_2024}."
       ],
       "effects": [
         {
@@ -1038,10 +1037,10 @@
       "x": 2406,
       "y": 471,
       "value": "{va_construction}",
-      "summary": "Homes, offices, roads, rail and the new battery and steel plants",
+      "summary": "Homes, offices, roads and rail",
       "share": "va_construction/va_total",
       "body": [
-        "Housing construction fell sharply after rates rose in 2022: {dwellings_started_2025} new dwellings were started in 2025."
+        "{dwellings_started_2025} new dwellings were started in 2025."
       ],
       "effects": [
         {
@@ -1167,10 +1166,10 @@
       "x": 2082,
       "y": 691,
       "value": "{va_finance}",
-      "summary": "Four big banks, mortgage institutions, pension insurers, Klarna",
+      "summary": "Banks, mortgage institutions, insurers and payment firms",
       "share": "va_finance/va_total",
       "body": [
-        "Banking is dominated by Handelsbanken, SEB, Swedbank and Nordea. Pension insurers such as Alecta and AMF manage occupational pensions; the AP funds are public, in government."
+        "Pension insurers such as Alecta and AMF manage occupational pensions; the AP funds are public, in government."
       ],
       "effects": [
         {
@@ -1278,7 +1277,7 @@
       "summary": "Iron ore and metals from the north; hydro, nuclear and wind power",
       "share": "va_mining_energy/va_total",
       "body": [
-        "Electricity and heat added {va_energy_supply_2024} in 2024 and mining {va_mining_2024}. LKAB in Kiruna mines most of the EU's iron ore; Boliden mines copper, zinc and gold. Power comes mostly from hydro, nuclear and wind, and Sweden exports electricity."
+        "Electricity and heat added {va_energy_supply_2024} in 2024 and mining {va_mining_2024}. Sweden exported {exports_electricity} of electricity and {exports_iron_ore} of iron ore in 2025."
       ],
       "effects": [
         {
@@ -1404,10 +1403,10 @@
       "x": 2406,
       "y": 911,
       "value": "{va_agriculture}",
-      "summary": "Forests cover most of the country; farms, fishing",
+      "summary": "Forestry, farms and fishing",
       "share": "va_agriculture/va_total",
       "body": [
-        "Forestry added {va_forestry_2024} in 2024, nearly as much as farming ({va_agriculture_crops_2024}). Most forest is owned by about 300,000 private owners and by companies such as SCA, Holmen and the state-owned Sveaskog; it feeds the sawmills, pulp and paper mills."
+        "Forestry added {va_forestry_2024} in 2024, nearly as much as farming ({va_agriculture_crops_2024}); it feeds the sawmills, pulp and paper mills."
       ],
       "effects": [
         {
@@ -1488,10 +1487,10 @@
       "x": 527,
       "y": 1350,
       "value": "{exports_road_vehicles}",
-      "summary": "Volvo Cars, Volvo trucks, Scania",
+      "summary": "Cars, trucks and buses, and parts",
       "share": "exports_road_vehicles/exports_goods_customs_total",
       "body": [
-        "Passenger cars {exports_cars}, trucks and special vehicles {exports_trucks}, the rest parts. Volvo Cars is owned by China's Geely; the Volvo Group and Scania (Traton, part of Volkswagen) make trucks and buses."
+        "Passenger cars {exports_cars}, trucks and special vehicles {exports_trucks}, the rest parts."
       ],
       "w": 300,
       "h": 196
@@ -1509,7 +1508,7 @@
       "summary": "Compressors, mining and machine tools, bearings, engines",
       "share": "exports_machinery/exports_goods_customs_total",
       "body": [
-        "Atlas Copco, Sandvik, Epiroc, SKF, Alfa Laval and ABB's Swedish plants. Electrical machinery adds {exports_electrical}."
+        "Makers include Atlas Copco, Sandvik, Epiroc, SKF and Alfa Laval. Electrical machinery adds {exports_electrical}."
       ],
       "w": 300,
       "h": 196
@@ -1524,11 +1523,8 @@
       "x": 1175,
       "y": 1350,
       "value": "{exports_telecom_equipment}",
-      "summary": "Ericsson's mobile-network gear",
+      "summary": "Mobile-network equipment, such as Ericsson's",
       "share": "exports_telecom_equipment/exports_goods_customs_total",
-      "body": [
-        "Ericsson builds much of the world's 4G and 5G networks; much of its value is in design and software, which appears as services and licence income rather than goods."
-      ],
       "w": 300,
       "h": 196
     },
@@ -1542,7 +1538,7 @@
       "x": 203,
       "y": 1570,
       "value": "{exports_pharma}",
-      "summary": "AstraZeneca's plants in Södertälje and Gothenburg",
+      "summary": "Medicines, such as AstraZeneca's",
       "share": "exports_pharma/exports_goods_customs_total",
       "w": 300,
       "h": 196
@@ -1559,9 +1555,6 @@
       "value": "{exports_forest_products}",
       "summary": "Paper {exports_paper}, pulp {exports_pulp}, timber and wood {exports_wood}",
       "share": "exports_forest_products/exports_goods_customs_total",
-      "body": [
-        "Sweden is one of the world's largest exporters of pulp, paper and sawn timber."
-      ],
       "w": 300,
       "h": 196
     },
@@ -1578,7 +1571,7 @@
       "summary": "Iron and steel; plus ores {exports_metal_ores} and other metals {exports_nonferrous}",
       "share": "exports_iron_steel/exports_goods_customs_total",
       "body": [
-        "LKAB exports iron ore ({exports_iron_ore}), mostly as pellets; SSAB and others export steel; Boliden exports copper, zinc and gold."
+        "Iron ore exports were {exports_iron_ore}."
       ],
       "w": 300,
       "h": 196
@@ -1596,7 +1589,7 @@
       "summary": "Refined petroleum {exports_refined_petroleum}, electricity {exports_electricity}",
       "share": "exports_fuels/exports_goods_customs_total",
       "body": [
-        "Preem's refineries in Lysekil and Gothenburg turn imported crude oil into diesel and petrol for export; surplus hydro, nuclear and wind power is sold to neighbours."
+        "Sweden refines imported crude oil ({imports_crude_oil}) and exports fuels and electricity."
       ],
       "w": 300,
       "h": 196
@@ -1643,9 +1636,6 @@
       "value": "{svc_exp_business}",
       "summary": "R&D, engineering, consulting, trade services",
       "share": "svc_exp_business/svc_exp_total_its",
-      "body": [
-        "Much of it is sold by Swedish groups' head offices and research centres to their own units abroad."
-      ],
       "w": 300,
       "h": 196
     },
@@ -1662,7 +1652,7 @@
       "summary": "Patents, software and brand licences",
       "share": "svc_exp_ip_charges/svc_exp_total_its",
       "body": [
-        "Ericsson's mobile patents are a large part. Sweden still pays out more for licences ({svc_imp_ip_charges}) than it receives."
+        "Sweden pays out more for licences ({svc_imp_ip_charges}) than it receives."
       ],
       "w": 300,
       "h": 196
@@ -1680,7 +1670,7 @@
       "summary": "Personal, cultural and recreational services",
       "share": "svc_exp_personal_cultural/svc_exp_total_its",
       "body": [
-        "Includes audiovisual services such as streaming and games. Spotify had {spotify_revenue_2025} of revenue in 2025 (company accounts), most of it from listeners abroad. Sweden sells almost four times as much of these services as it buys."
+        "Includes audiovisual services such as streaming and games. Spotify had {spotify_revenue_2025} of revenue in 2025 (company accounts). Sweden sells almost four times as much of these services as it buys ({svc_imp_personal_cultural})."
       ],
       "w": 300,
       "h": 196
@@ -1728,7 +1718,7 @@
       "x": 1911,
       "y": 1350,
       "value": "{imports_road_vehicles}",
-      "summary": "Cars {imports_cars}, plus parts for Swedish assembly lines",
+      "summary": "Cars {imports_cars}, plus parts",
       "share": "imports_road_vehicles/imports_goods_customs_total",
       "w": 300,
       "h": 196
@@ -1743,7 +1733,7 @@
       "x": 2235,
       "y": 1350,
       "value": "{hightech_goods_imports}",
-      "summary": "Almost all computers, phones and chips are imported",
+      "summary": "Computers, phones and chips bought abroad",
       "share": "hightech_goods_imports/imports_goods_customs_total",
       "w": 300,
       "h": 196
@@ -1775,9 +1765,6 @@
       "value": "{imports_fuel}",
       "summary": "Crude oil {imports_crude_oil} for the refineries, plus diesel and petrol",
       "share": "imports_fuel/imports_goods_customs_total",
-      "body": [
-        "Sweden has no oil or gas of its own; most crude comes from Norway."
-      ],
       "w": 300,
       "h": 196
     },
@@ -1853,9 +1840,6 @@
       "value": "{svc_imp_business}",
       "summary": "R&D, consulting, head-office services",
       "share": "svc_imp_business/svc_imp_total_its",
-      "body": [
-        "Often bought by foreign-owned firms in Sweden from their parents abroad."
-      ],
       "w": 300,
       "h": 196
     },
@@ -1901,9 +1885,6 @@
       "value": "{svc_imp_travel}",
       "summary": "Swedes' spending on trips abroad",
       "share": "svc_imp_travel/svc_imp_total_its",
-      "body": [
-        "Package holidays to the Mediterranean and Thailand and weekend trips to Copenhagen and Oslo."
-      ],
       "w": 300,
       "h": 196
     },
@@ -2004,7 +1985,7 @@
       "summary": "Hairdressers, toiletries, childcare and elderly-care fees, other services",
       "share": "cons_personal_care/private_consumption",
       "body": [
-        "Fees for pre-school and elderly care are capped and low, so social protection was only {cons_social_protection_2024} in 2024."
+        "Households paid {cons_social_protection_2024} for social-protection services, such as pre-school and elderly-care fees, in 2024."
       ],
       "w": 300,
       "h": 196
@@ -2022,7 +2003,7 @@
       "summary": "Insurance premiums and bank charges",
       "share": "cons_finance_insurance/private_consumption",
       "body": [
-        "Insurance {cons_insurance_2024} and financial services {cons_financial_services_2024} in 2024; most bank charges are hidden in interest margins."
+        "Insurance {cons_insurance_2024} and financial services {cons_financial_services_2024} in 2024; financial services include the interest margins banks charge."
       ],
       "w": 300,
       "h": 196
@@ -2085,7 +2066,7 @@
       "x": -836,
       "y": 691,
       "value": "{cons_clothing_footwear}",
-      "summary": "Mostly imported, sold by H&M and others",
+      "summary": "Clothes and shoes",
       "share": "cons_clothing_footwear/private_consumption",
       "w": 300,
       "h": 196
@@ -2102,9 +2083,6 @@
       "value": "{cons_health}",
       "summary": "Medicines, dental care, patient fees",
       "share": "cons_health/private_consumption",
-      "body": [
-        "Patient fees and medicine costs are capped each year; dental care for adults is largely paid by patients."
-      ],
       "w": 300,
       "h": 196
     },
@@ -2118,7 +2096,7 @@
       "x": -1160,
       "y": 911,
       "value": "{cons_alcohol_tobacco}",
-      "summary": "Bought mostly at Systembolaget, the state retail monopoly",
+      "summary": "Alcoholic drinks and tobacco",
       "share": "cons_alcohol_tobacco/private_consumption",
       "w": 300,
       "h": 196
@@ -2133,7 +2111,7 @@
       "x": -836,
       "y": 911,
       "value": "{cons_education}",
-      "summary": "Courses and private tuition; schools and universities are free",
+      "summary": "Courses and private tuition",
       "share": "cons_education/private_consumption",
       "w": 300,
       "h": 196
@@ -2185,7 +2163,7 @@
       "value": "{households_rental_share_2025}",
       "summary": "of households rent; municipal housing companies own {social_housing_dwellings} homes",
       "body": [
-        "Municipal housing companies (allmännyttan) own {social_housing_share} of all dwellings, open to everyone, not only to low earners. Rents are negotiated with the tenants' union rather than set by the market: they rose {rent_increase_2025} in 2025, to {avg_rent_per_dwelling_2025} on average. Queues for rental flats in the big cities run to years."
+        "Municipal housing companies (allmännyttan) own {social_housing_share} of all dwellings. Rents rose {rent_increase_2025} in 2025, to {avg_rent_per_dwelling_2025} on average."
       ],
       "w": 300,
       "h": 196
@@ -2202,7 +2180,7 @@
       "value": "{household_housing_debt}",
       "summary": "owed at the end of 2025, {household_housing_debt%gdp_nominal} of GDP",
       "body": [
-        "Mortgage debt is {household_mortgage_debt_to_income} of household disposable income. Loans are made by banks and their mortgage institutions and funded largely with covered bonds."
+        "Mortgage debt is {household_mortgage_debt_to_income} of household disposable income. Loans are made by banks and their mortgage institutions."
       ],
       "w": 300,
       "h": 196
@@ -2219,7 +2197,7 @@
       "value": "{mortgage_variable_rate_share_stock_dec_2025}",
       "summary": "of mortgage debt has a rate fixed for three months or less",
       "body": [
-        "So Riksbank decisions pass through to households fast. New mortgages cost {mortgage_rate_new_dec_2025} in December 2025, down from {mortgage_rate_new_jan_2025} in January as the policy rate fell."
+        "New mortgages cost {mortgage_rate_new_dec_2025} in December 2025, down from {mortgage_rate_new_jan_2025} in January."
       ],
       "w": 300,
       "h": 196
@@ -2253,7 +2231,7 @@
       "value": "{max_ltv_rule}",
       "summary": "of a home's value was the most a buyer could borrow in 2025",
       "body": [
-        "The amortisation requirement made borrowers repay {amortisation_rate_ltv_above_70} of the loan a year above 70% loan-to-value, 1% above 50%, and an extra {amortisation_extra_dti_above_450} if debt exceeded 4.5 times income. From 1 April 2026 the cap rose to {max_ltv_rule_from_apr_2026} and the extra income-based requirement was dropped. {new_mortgage_amortising_share_2025} of new borrowers amortise."
+        "The amortisation requirement made borrowers repay {amortisation_rate_ltv_above_70} of the loan a year above 70% loan-to-value, 1% above 50%, and an extra {amortisation_extra_dti_above_450} if debt exceeded 4.5 times income. From 1 April 2026 the cap rose to {max_ltv_rule_from_apr_2026}. {new_mortgage_amortising_share_2025} of new borrowers amortise."
       ],
       "w": 300,
       "h": 196
@@ -2270,7 +2248,7 @@
       "value": "{home_avg_price_2025}",
       "summary": "average price of a house sold in 2025; {home_sales_2025} were sold",
       "body": [
-        "A tenant-owned flat cost {brf_avg_price_2025} on average. Prices fell after 2022 when rates rose and have been flat since."
+        "A tenant-owned flat cost {brf_avg_price_2025} on average."
       ],
       "w": 300,
       "h": 196
@@ -2287,7 +2265,7 @@
       "value": "{interest_deduction_capital_deficit_2024}",
       "summary": "of tax relief on interest, 2024; {interest_deduction_people_2024} people claimed it",
       "body": [
-        "30% of interest paid, on mortgages and other loans, is deducted from tax (21% above SEK 100,000 a year). Owners also pay no tax on the rent they save by owning ({imputed_rent_untaxed_2025} of tax not collected in 2025), and the municipal property fee is capped."
+        "The tax reduction covers interest on mortgages and other loans. Owners also pay no tax on the rent they save by owning ({imputed_rent_untaxed_2025} of tax not collected in 2025)."
       ],
       "w": 300,
       "h": 196
@@ -2356,8 +2334,8 @@
       "value": "{lovable_valuation_dec_2025}",
       "summary": "Lovable's valuation in December 2025, after raising {lovable_capital_raised_2025} in the year",
       "body": [
-        "AI money reaches Sweden mainly through start-ups and the investors behind them. Lovable, which builds apps from plain-language prompts, reached {lovable_arr_jul_2025} of annual recurring revenue within eight months of launch and raised {lovable_capital_raised_2025} in 2025, much of it from US investors.",
-        "Klarna listed on the New York Stock Exchange in September 2025, raising {klarna_ipo_raise} at a valuation of {klarna_ipo_valuation}; it says AI let it shrink its staff to {klarna_employees_2025}. Spotify, the other Stockholm giant, had {spotify_revenue_2025} of revenue and about {spotify_employees_sweden} staff in Sweden.",
+        "Lovable, which builds apps from plain-language prompts, reached {lovable_arr_jul_2025} of annual recurring revenue by July 2025 and raised {lovable_capital_raised_2025} in the year.",
+        "Klarna listed on the New York Stock Exchange in September 2025, raising {klarna_ipo_raise} at a valuation of {klarna_ipo_valuation}; its full-time staff fell to {klarna_employees_2025} by mid-2025. Spotify had {spotify_revenue_2025} of revenue and about {spotify_employees_sweden} staff in Sweden.",
         "Company accounts and filings, not national statistics."
       ],
       "stats": [
@@ -2396,8 +2374,8 @@
       "value": "{ict_services_imports}",
       "summary": "of IT and cloud services bought abroad in 2025, plus {ip_charges_imports} of licence fees",
       "body": [
-        "AI tools mostly arrive as services from US cloud and software firms. Sweden imported {ict_services_imports} of IT services and paid {ip_charges_imports} for licences and royalties in 2025, both about a quarter more than in 2024.",
-        "Cheap, clean power from the north has drawn data centres: they used {data_centers_electricity_share_2024} of Sweden's electricity in 2024. Their profits mostly go to owners abroad; foreign-controlled firms made {foreign_controlled_va_share_2024} of business value added.",
+        "Sweden imported {ict_services_imports} of IT services and paid {ip_charges_imports} for licences and royalties in 2025.",
+        "Data centres used {data_centers_electricity_share_2024} of Sweden's electricity in 2024. Foreign-controlled firms made {foreign_controlled_va_share_2024} of business value added.",
         "Computers, phones and chips worth {hightech_goods_imports} were imported in 2025."
       ],
       "stats": [
@@ -2452,7 +2430,7 @@
         "contributions {household_direct_taxes_and_contributions}"
       ],
       "value": "household_direct_taxes_and_contributions",
-      "note": "Income tax on wages, pensions, benefits and capital ({income_tax_on_wages}): mostly the flat municipal and regional tax of about a third of income, plus state tax on high earners. Plus old-age pension contributions ({social_security_and_health_contributions}) into the income pension. The employers' payroll tax is on the businesses flow."
+      "note": "Income tax on wages, pensions, benefits and capital ({income_tax_on_wages}): mostly the flat municipal and regional tax, on average {average_municipal_tax_rate_2025} of income, plus state tax on high earners. Plus old-age pension contributions ({social_security_and_health_contributions}) into the income pension. The employers' payroll tax is on the businesses flow."
     },
     {
       "id": "purchases",
@@ -2483,7 +2461,7 @@
         "vat",
         "corporate_tax"
       ],
-      "note": "Employers pay 31.42% on top of gross pay, booked mostly as a payroll tax (arbetsgivaravgifter); public employers pay it too. Businesses hand over VAT, but their customers pay it. Corporate tax is 20.6%. Excise duties on energy, alcohol and tobacco brought another {excise_duties}."
+      "note": "What employers pay on top of gross pay is booked mostly as a payroll tax (arbetsgivaravgifter); public employers pay it too. Businesses hand over VAT, but their customers pay it. Excise duties on energy, alcohol and tobacco brought another {excise_duties}."
     },
     {
       "id": "spending",
@@ -2546,7 +2524,7 @@
       ],
       "value": "government_interest_payments_total",
       "valueBack": "general_government_deficit",
-      "note": "Interest on the public debt in 2025, and the deficit borrowed, mostly through the Debt Office (Riksgälden) selling government bonds and bills. Debt is low, so interest costs are under 1% of GDP."
+      "note": "Interest on the public debt in 2025, and the deficit borrowed, mostly through the Debt Office (Riksgälden) selling government bonds and bills. Interest was {government_interest_payments_total%gdp_nominal} of GDP."
     },
     {
       "id": "business-credit",
@@ -2562,7 +2540,7 @@
         "bank credit {business_bank_credit};",
         "bonds, shares, interest"
       ],
-      "note": "Bank and mortgage-institution loans to non-financial companies at the end of 2025, a stock rather than a yearly flow. Companies owe {business_debt} in all, {business_debt_securities} of it in bonds and notes, which Swedish property companies use a lot."
+      "note": "Bank and mortgage-institution loans to non-financial companies at the end of 2025, a stock rather than a yearly flow. Companies owe {business_debt} in all, {business_debt_securities} of it in bonds and notes."
     },
     {
       "id": "trade",
@@ -2590,7 +2568,7 @@
         "net income from abroad",
         "{net_primary_income}"
       ],
-      "note": "Net primary income in 2025: {primary_income_received_abroad} received, mostly profits of Swedish multinationals' foreign subsidiaries ({fdi_income_received}) and returns on pension and fund savings invested abroad, against {primary_income_paid_abroad} paid, {fdi_income_payments} of it to foreign owners of firms in Sweden. Sweden earns more than it pays. The flow has no width on the map because the gross amounts are much larger than the net."
+      "note": "Net primary income in 2025: {primary_income_received_abroad} received, {fdi_income_received} of it profits of Swedish firms' foreign subsidiaries, against {primary_income_paid_abroad} paid, {fdi_income_payments} of it to foreign owners of firms in Sweden. Sweden earns more than it pays. The flow has no width on the map because the gross amounts are much larger than the net."
     },
     {
       "id": "fdi",
@@ -2616,7 +2594,7 @@
       "label": [
         "pension savings invested abroad"
       ],
-      "note": "The AP buffer funds ({ap_buffer_funds_assets}) and premium-pension funds ({premium_pension_assets}) hold much of their money in foreign shares and bonds, so part of Swedish retirement income will come from abroad."
+      "note": "The AP buffer funds ({ap_buffer_funds_assets}) and premium-pension funds ({premium_pension_assets}) can invest in foreign shares and bonds; no split by country is shown here."
     },
     {
       "id": "budget-detail",
@@ -3209,9 +3187,9 @@
       "kind": "detail",
       "reveal": true,
       "label": [
-        "pays for most public services"
+        "pays for public services"
       ],
-      "note": "Municipalities, regions and the state run most schools, hospitals and care homes and pay private providers for the rest, so almost all of this industry is paid for with taxes."
+      "note": "Municipalities, regions and the state employ public staff and also pay private providers of schools and care ({split_education_in_kind_care} and {split_welfare_in_kind_care} in 2024)."
     },
     {
       "id": "link-banks-finance",
@@ -3385,7 +3363,7 @@
       "label": [
         "iron ore {exports_iron_ore}"
       ],
-      "note": "LKAB's iron ore from Kiruna and Malmberget, 2025."
+      "note": "Iron ore exports, 2025."
     },
     {
       "id": "link-agriculture-forest",
@@ -3418,7 +3396,7 @@
       "label": [
         "crude oil refined and exported"
       ],
-      "note": "Imported crude oil is refined at Lysekil and Gothenburg and much of it is exported as diesel and petrol."
+      "note": "Imported crude oil ({imports_crude_oil}) is refined in Sweden; refined fuels exported came to {exports_refined_petroleum}."
     },
     {
       "id": "trade-link-households-m-travel",
@@ -3440,7 +3418,7 @@
       "label": [
         "parts for assembly"
       ],
-      "note": "Swedish car and truck plants import many parts."
+      "note": "Vehicle plants use imported parts."
     },
     {
       "id": "sp-s-housing",
@@ -3608,7 +3586,7 @@
       "kind": "detail",
       "tone": "violet",
       "label": [
-        "mostly imported"
+        "clothes and shoes"
       ],
       "note": "Most clothing and footwear is imported and sold through Swedish shops."
     },
@@ -3676,7 +3654,7 @@
       "label": [
         "policy rate {policy_rate_year_end}"
       ],
-      "note": "The Riksbank's policy rate passes through to variable mortgage rates within weeks."
+      "note": "The policy rate was {policy_rate_year_end} at the end of 2025; {mortgage_variable_rate_share_stock_dec_2025} of mortgage debt has a rate fixed for three months or less."
     },
     {
       "id": "ai-vc",
@@ -3690,7 +3668,7 @@
         "Lovable raised {lovable_capital_raised_2025}"
       ],
       "value": "lovable_capital_raised_2025",
-      "note": "Venture money raised by Lovable in 2025, mostly from investors abroad (company announcements, industry data). Total Swedish start-up funding for 2025 is not in official statistics."
+      "note": "Venture money raised by Lovable in 2025 (company announcements, industry data). Total Swedish start-up funding for 2025 is not in official statistics."
     },
     {
       "id": "ai-scaleups-link",
@@ -4142,7 +4120,7 @@
             }
           ],
           "body": [
-            "Klarna says AI let it cut its staff by almost half between 2022 and 2025."
+            "Klarna's full-time staff fell to {klarna_employees_2025} by mid-2025 (company filing)."
           ]
         },
         "i-business": {
@@ -4298,7 +4276,7 @@
             }
           ],
           "body": [
-            "Most exposed jobs here are teachers, doctors and nurses, whom AI is more likely to help than replace. Left out of the what-if totals: public services are measured by what they cost, so time AI saves here does not show up as GDP."
+            "By our estimate only {ai_replace_public_services} of jobs here are at risk of replacement. Left out of the what-if totals: public services are measured by what they cost, so time AI saves here does not show up as GDP."
           ]
         },
         "i-hightech": {
@@ -4323,8 +4301,8 @@
           "bar": "ai_exposed_share_total",
           "barText": "{ai_exposed_persons_total} workers in AI-exposed jobs · {ai_exposed_share_total}",
           "body": [
-            "By our estimate, following the IMF's method, {ai_exposed_share_total} of workers are in jobs highly exposed to AI, more than in most countries because so many Swedes work in professional and technical jobs. For most AI is more likely to help: {ai_helped_share_total} of all workers are likely helped and {ai_replace_share_total} are exposed with a real risk of replacement. Clerical jobs, the most at risk, are already few.",
-            "Women are more exposed than men ({ai_exposed_share_women} against {ai_exposed_share_men}), because more of them work as teachers, nurses and administrators. Konjunkturinstitutet finds no effect on overall employment yet, but young graduates in AI-exposed occupations have done worse since 2023."
+            "By our estimate, following the IMF's method, {ai_exposed_share_total} of workers are in jobs highly exposed to AI. {ai_helped_share_total} of all workers are likely helped and {ai_replace_share_total} are exposed with a real risk of replacement.",
+            "Women are more exposed than men ({ai_exposed_share_women} against {ai_exposed_share_men})."
           ],
           "stats": [
             {
@@ -4352,8 +4330,8 @@
         "government": {
           "barText": "AI and digitalisation: {ai_national_program_budget} in the 2026 budget",
           "body": [
-            "The 2026 budget bill put {ai_national_program_budget} into AI and digitalisation reforms, following the AI Commission's 2024 report. The state co-funds Sweden's EU AI factory in Linköping with {ai_factory_sweden_gov} a year.",
-            "Workers in AI-exposed jobs pay about {ai_income_tax_exposed} of income tax (estimate), so changes in their pay matter for the budget, above all for municipalities, which live on income tax."
+            "The 2026 budget bill put {ai_national_program_budget} into AI and digitalisation reforms. The state co-funds Sweden's EU AI factory with {ai_factory_sweden_gov} a year.",
+            "Workers in AI-exposed jobs pay about {ai_income_tax_exposed} of income tax (estimate), so changes in their pay matter for the budget."
           ],
           "stats": [
             {
@@ -4383,7 +4361,7 @@
             "i-infocomm"
           ],
           "body": [
-            "AI money reaches Sweden mainly through its start-ups. Lovable, a Stockholm company that writes software from plain-language prompts, raised {lovable_capital_raised_2025} in 2025 and was valued at {lovable_valuation_dec_2025} by December.",
+            "Lovable, a Stockholm company that writes software from plain-language prompts, raised {lovable_capital_raised_2025} in 2025 and was valued at {lovable_valuation_dec_2025} by December.",
             "Klarna's New York listing raised {klarna_ipo_raise}. Official statistics do not track venture funding, so the total for Swedish AI start-ups is not shown."
           ],
           "stats": [
@@ -4419,7 +4397,7 @@
           ],
           "body": [
             "Tech industries added {va_hightech_2024} in 2024 by our estimate; their {employees_hightech_2024} employees earned on average {wage_hightech_2024}, against {wage_total_2024} across the economy.",
-            "{ai_firms_using_2025} of Swedish firms used AI in 2025, one of the highest shares in the EU (EU {ai_firms_using_eu_2025}), and {ai_firms_using_information_communication} in information and communication. SCB found {ai_firms_using_2026} in 2026, with a new industry classification.",
+            "{ai_firms_using_2025} of Swedish firms used AI in 2025 (EU {ai_firms_using_eu_2025}), and {ai_firms_using_information_communication} in information and communication. SCB found {ai_firms_using_2026} in 2026, with a new industry classification.",
             "Wages come back as municipal income tax and payroll tax, profits as corporate tax."
           ],
           "stats": [
@@ -4453,8 +4431,8 @@
             "rest-of-world"
           ],
           "body": [
-            "AI arrives mostly as a service. Sweden bought {ict_services_imports} of IT services and paid {ip_charges_imports} of licence fees abroad in 2025, both up about a quarter. Computers, phones and chips worth {hightech_goods_imports} were imported.",
-            "Data centres, drawn by cheap clean power, used {data_centers_electricity_share_2024} of electricity in 2024. Foreign-controlled firms make {foreign_controlled_va_share_2024} of business value added, and their profits go abroad; but Swedish multinationals earn more abroad, so net income still flows in."
+            "Sweden bought {ict_services_imports} of IT services and paid {ip_charges_imports} of licence fees abroad in 2025. Computers, phones and chips worth {hightech_goods_imports} were imported.",
+            "Data centres used {data_centers_electricity_share_2024} of electricity in 2024. Foreign-controlled firms make {foreign_controlled_va_share_2024} of business value added; direct-investment income paid abroad ({fdi_income_payments}) was less than the {fdi_income_received} that came in."
           ],
           "stats": [
             {
@@ -4484,7 +4462,7 @@
           ],
           "body": [
             "By our estimate {ai_exposed_share_total} of workers, about {ai_exposed_persons_total} people, are in jobs highly exposed to AI. For most AI is more likely to help: {ai_helped_share_total} of all workers are likely helped and {ai_replace_share_total}, about {ai_replace_persons_total}, are exposed with a real risk of replacement.",
-            "Exposure is highest in finance ({ai_exposure_finance}) and information and communication ({ai_exposure_info_comm}), lowest in agriculture and forestry ({ai_exposure_agriculture}) and construction ({ai_exposure_construction}). Public services ({ai_exposure_public_services}) are highly exposed but mostly teachers and care staff, whom AI is more likely to help."
+            "Exposure is highest in finance ({ai_exposure_finance}) and information and communication ({ai_exposure_info_comm}), lowest in agriculture and forestry ({ai_exposure_agriculture}) and construction ({ai_exposure_construction}). Public services ({ai_exposure_public_services}) are highly exposed, but by our estimate only {ai_replace_public_services} of their jobs are at risk of replacement."
           ],
           "stats": [
             {
