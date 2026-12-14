@@ -1,0 +1,4740 @@
+{
+  "slug": "spain",
+  "title": "Spain",
+  "description": "Sectors of the Spanish economy and the money flowing between them, from official 2025 data.",
+  "dataset": "spain-2025",
+  "caption": "2025 · GDP {gdp_nominal}",
+  "nodes": [
+    {
+      "id": "government",
+      "title": "Government",
+      "icon": "landmark",
+      "x": 700,
+      "y": 0,
+      "w": 470,
+      "h": 210,
+      "summary": "The state, 17 regions, councils and Social Security. Regions run hospitals and schools; Social Security pays pensions",
+      "body": [
+        "In 2025 general government took in {general_government_total_revenue} and spent {general_government_total_expenditure}, a deficit of {general_government_deficit} ({general_government_deficit_pct_gdp} of GDP). Gross debt is {gross_public_debt}, {gross_public_debt_pct_gdp} of GDP.",
+        "Spain is one of the most decentralised countries in Europe. The 17 autonomous communities (comunidades autónomas) spent {regions_expenditure}, about {regions_share_of_spending} of all public spending before transfers between levels are netted out, mostly on health and schools; the central state sent them {regional_transfers_from_central}. Councils spent {local_expenditure}. Social Security spent {social_security_expenditure}, most of it on pensions.",
+        "Taxes and social contributions came to {total_tax_revenue}, {tax_burden_pct_gdp} of GDP. The largest are personal income tax (IRPF, {personal_income_tax_total}), VAT (IVA, {vat}) and corporate tax ({corporate_tax}). Social contributions ({social_security_and_health_contributions}) pay for Social Security."
+      ],
+      "stats": [
+        {
+          "label": "Spending",
+          "value": "{general_government_total_expenditure}"
+        },
+        {
+          "label": "Revenue",
+          "value": "{general_government_total_revenue}"
+        },
+        {
+          "label": "Deficit",
+          "value": "{general_government_deficit}"
+        },
+        {
+          "label": "Tax burden (taxes and contributions)",
+          "value": "{tax_burden_pct_gdp} of GDP"
+        },
+        {
+          "label": "Gross debt",
+          "value": "{gross_public_debt_pct_gdp} of GDP"
+        },
+        {
+          "label": "Regions' spending",
+          "value": "{regions_expenditure}"
+        },
+        {
+          "label": "Defence, NATO definition",
+          "value": "{defense_expenditure}"
+        }
+      ],
+      "effects": [
+        {
+          "label": "Leaks abroad as imports",
+          "value": "{io_import_content_government_consumption}"
+        },
+        {
+          "label": "Stays as Spanish value added",
+          "value": "{io_domestic_va_share_government_consumption}"
+        },
+        {
+          "label": "Ends up as wages",
+          "value": "{io_compensation_share_government_consumption}"
+        },
+        {
+          "label": "Jobs supported",
+          "value": "{io_jobs_per_million_government_consumption}",
+          "note": "head counts, 2022 prices"
+        },
+        {
+          "label": "€1 more public consumption → GDP",
+          "value": "{multiplier_public_consumption_bde_mtbe}",
+          "note": "Banco de España model result"
+        },
+        {
+          "label": "€1 more pensions → GDP",
+          "value": "{multiplier_pensions_bde_mtbe}",
+          "note": "Banco de España model result"
+        },
+        {
+          "label": "€1 more income tax → GDP",
+          "value": "{multiplier_income_tax_bde_mtbe}",
+          "note": "Banco de España model result"
+        }
+      ],
+      "effectsNote": "Per euro of government consumption. Ratios from the 2022 input-output table (INE, via Eurostat; the latest), including supply chains. Jobs are head counts, part-timers and the self-employed included, at 2022 prices; in 2025 euros they are about an eighth lower. Multipliers are Banco de España MTBE model simulations (2017), cumulative after three years, not measured effects.",
+      "people": "{general_government_employees} people work for government"
+    },
+    {
+      "id": "households",
+      "title": "Households",
+      "icon": "users",
+      "x": 0,
+      "y": 420,
+      "w": 470,
+      "h": 220,
+      "summary": "They earn, spend, pay taxes and contributions, draw pensions and borrow for homes",
+      "body": [
+        "{population_mean} people live in Spain. The population grew by {population_growth_2025} in 2025, all of it through immigration: net migration was {net_migration_2025}, while deaths outnumbered births. {foreign_born_share_jan_2026} of residents were born abroad.",
+        "{employed_persons} people work, {self_employed_persons} of them self-employed. Unemployment is the highest in the EU: {unemployment_rate} of the labour force, {unemployed_persons} people, and {youth_unemployment_rate} of under-25s. Temporary contracts fell to {temporary_contract_share} of employees after the 2022 labour reform.",
+        "Households spent {private_consumption}, {private_consumption%gdp_nominal} of GDP, and saved {household_saving_rate} of disposable income. They owe {household_debt}, {household_housing_debt} of it on mortgages. Most of their wealth is their home: {owner_households_share_2025} of households own one."
+      ],
+      "stats": [
+        {
+          "label": "Population",
+          "value": "{population_mean}"
+        },
+        {
+          "label": "Employed",
+          "value": "{employed_persons}"
+        },
+        {
+          "label": "Unemployed",
+          "value": "{unemployed_persons}"
+        },
+        {
+          "label": "Unemployment rate",
+          "value": "{unemployment_rate}"
+        },
+        {
+          "label": "Consumption",
+          "value": "{private_consumption}"
+        },
+        {
+          "label": "GDP per person",
+          "value": "{gdp_per_capita}"
+        },
+        {
+          "label": "Saving rate",
+          "value": "{household_saving_rate}"
+        },
+        {
+          "label": "Household debt",
+          "value": "{household_debt}"
+        }
+      ],
+      "effects": [
+        {
+          "label": "Leaks abroad as imports",
+          "value": "{io_import_content_private_consumption}"
+        },
+        {
+          "label": "Stays as Spanish value added",
+          "value": "{io_domestic_va_share_private_consumption}"
+        },
+        {
+          "label": "Ends up as wages",
+          "value": "{io_compensation_share_private_consumption}"
+        },
+        {
+          "label": "Jobs supported",
+          "value": "{io_jobs_per_million_private_consumption}",
+          "note": "head counts, 2022 prices"
+        },
+        {
+          "label": "their spending → imports",
+          "value": "{private_consumption*io_import_content_private_consumption}"
+        }
+      ],
+      "effectsNote": "Per euro households spend. Ratios from the 2022 input-output table (INE, via Eurostat; the latest), including supply chains. Jobs are head counts, part-timers and the self-employed included, at 2022 prices; in 2025 euros they are about an eighth lower. In the Spanish table, foreign tourists' spending sits inside household consumption.",
+      "people": "{employed_persons} employed of {population_mean} people"
+    },
+    {
+      "id": "businesses",
+      "title": "Businesses",
+      "icon": "factory",
+      "x": 1400,
+      "y": 420,
+      "w": 470,
+      "h": 220,
+      "summary": "From farms and family bars to car plants, Inditex, Santander and the hotel chains",
+      "body": [
+        "Businesses paid {compensation_of_employees_business_sector} to employees, including employers' social contributions. Their operating surplus, which includes the income of the self-employed, was {gross_operating_surplus_and_mixed_income}.",
+        "Affiliates of foreign multinationals employ {foreign_controlled_emp_share} of workers in industry, construction, trade and market services and make {foreign_controlled_turnover_share} of their turnover (2024). In car and transport-equipment making it is {foreign_controlled_transport_equipment_share}: Spain is Europe's second-largest car maker, but the factories belong to Stellantis, Renault, Volkswagen and others.",
+        "Firms borrow mostly from banks: {business_bank_credit} of bank loans, {business_debt} of debt in all."
+      ],
+      "stats": [
+        {
+          "label": "Pay to employees",
+          "value": "{compensation_of_employees_business_sector}"
+        },
+        {
+          "label": "Operating surplus",
+          "value": "{gross_operating_surplus_and_mixed_income}"
+        },
+        {
+          "label": "Exports",
+          "value": "{exports_goods_services}"
+        },
+        {
+          "label": "Bank credit",
+          "value": "{business_bank_credit}"
+        },
+        {
+          "label": "Debt (loans and bonds)",
+          "value": "{business_debt}"
+        },
+        {
+          "label": "Workers at foreign-owned firms",
+          "value": "{foreign_controlled_emp_share}"
+        }
+      ],
+      "effects": [
+        {
+          "label": "Leaks abroad as imports",
+          "value": "{io_import_content_investment}"
+        },
+        {
+          "label": "Stays as Spanish value added",
+          "value": "{io_domestic_va_share_investment}"
+        },
+        {
+          "label": "Ends up as wages",
+          "value": "{io_compensation_share_investment}"
+        },
+        {
+          "label": "Jobs supported",
+          "value": "{io_jobs_per_million_investment}",
+          "note": "head counts, 2022 prices"
+        },
+        {
+          "label": "€1 more public investment → GDP",
+          "value": "{multiplier_public_investment_bde_mtbe}",
+          "note": "Banco de España model result"
+        }
+      ],
+      "effectsNote": "Per euro of investment. Ratios from the 2022 input-output table (INE, via Eurostat; the latest), including supply chains. Jobs are head counts, part-timers and the self-employed included, at 2022 prices; in 2025 euros they are about an eighth lower.",
+      "people": "{employed_persons} at work in all industries, {self_employed_persons} self-employed"
+    },
+    {
+      "id": "banks",
+      "title": "Banks and markets",
+      "icon": "vault",
+      "x": 700,
+      "y": 860,
+      "w": 470,
+      "h": 210,
+      "summary": "Banks lend for homes and firms; the Euribor sets the payments on variable-rate mortgages",
+      "body": [
+        "Interest rates are set in Frankfurt. The European Central Bank's deposit facility rate was {policy_rate_year_end} at the end of 2025. What Spanish borrowers feel is the 12-month Euribor, which averaged {euribor_12m_avg_2025} in 2025: most older mortgages are variable and reset to it once or twice a year.",
+        "Banks lent {bank_credit_nonfinancial_private} to Spanish households and firms: {household_housing_debt} in mortgages, {household_consumer_credit} in consumer credit and {business_bank_credit} to companies. New mortgages cost {mortgage_rate_new_dec_2025} in December 2025, below the euro-area average ({mortgage_rate_new_ea_dec_2025}).",
+        "Households keep {household_deposits} in bank deposits. Unlike the Netherlands, Spain has few pension funds: pension entitlements are only {household_pension_entitlements}, because retirement income comes from Social Security, paid out of current contributions (see Government). Its reserve fund holds just {pension_reserve_fund}."
+      ],
+      "stats": [
+        {
+          "label": "ECB deposit rate, end-2025",
+          "value": "{policy_rate_year_end}"
+        },
+        {
+          "label": "12-month Euribor, 2025 average",
+          "value": "{euribor_12m_avg_2025}"
+        },
+        {
+          "label": "Bank credit to the private sector",
+          "value": "{bank_credit_nonfinancial_private}"
+        },
+        {
+          "label": "Mortgage debt",
+          "value": "{household_housing_debt}"
+        },
+        {
+          "label": "New mortgages",
+          "value": "{new_mortgages}"
+        },
+        {
+          "label": "Household deposits",
+          "value": "{household_deposits}"
+        }
+      ],
+      "people": "{mortgage_households_count_2025} households with a mortgage"
+    },
+    {
+      "id": "rest-of-world",
+      "title": "Rest of the world",
+      "icon": "globe",
+      "tone": "violet",
+      "x": 1400,
+      "y": 860,
+      "w": 470,
+      "h": 210,
+      "summary": "Buys {exports_goods_services} of Spanish goods and services, {exports_goods_services%gdp_nominal} of GDP, and sells {imports_goods_services} to Spain",
+      "body": [
+        "Tourism is Spain's biggest export. A record {tourist_arrivals} foreign tourists came in 2025 and spent {tourist_spending_egatur} (INE's EGATUR survey, travel included); the balance of payments counts {exports_tourism} of travel receipts. The tourism surplus, {tourism_net_surplus}, more than pays for the deficit in goods ({bop_goods_balance}), most of it energy ({energy_trade_balance}).",
+        "The current-account surplus was {current_account_balance}, {current_account_pct_gdp} of GDP. France ({exports_goods_share_france}), Germany ({exports_goods_share_germany}) and Portugal ({exports_goods_share_portugal}) buy the most Spanish goods; Germany ({imports_goods_share_germany}) and China ({imports_goods_share_china}) sell the most to Spain.",
+        "The EU sent {rrf_disbursement_2025_gross} from its NextGenerationEU recovery fund in 2025. Foreign firms invested {fdi_into_country} directly in Spain, and Spanish firms {country_fdi_abroad} abroad. Spanish banks and multinationals earn a lot abroad, so net income from abroad was slightly positive, {net_income_received_gdp} of GDP."
+      ],
+      "stats": [
+        {
+          "label": "Exports",
+          "value": "{exports_goods_services}"
+        },
+        {
+          "label": "Imports",
+          "value": "{imports_goods_services}"
+        },
+        {
+          "label": "Tourism receipts",
+          "value": "{exports_tourism}"
+        },
+        {
+          "label": "Current account",
+          "value": "{current_account_balance}"
+        },
+        {
+          "label": "Energy trade balance",
+          "value": "{energy_trade_balance}"
+        },
+        {
+          "label": "FDI into Spain",
+          "value": "{fdi_into_country}"
+        }
+      ],
+      "effects": [
+        {
+          "label": "Leaks abroad as imports",
+          "value": "{io_import_content_exports_incl_tourism}"
+        },
+        {
+          "label": "Stays as Spanish value added",
+          "value": "{io_domestic_va_share_exports_incl_tourism}"
+        },
+        {
+          "label": "Ends up as wages",
+          "value": "{io_compensation_share_exports}",
+          "note": "exports without tourism"
+        },
+        {
+          "label": "Jobs supported",
+          "value": "{io_jobs_per_million_exports_incl_tourism}",
+          "note": "head counts, 2022 prices"
+        },
+        {
+          "label": "Tourist spending: Spanish value added",
+          "value": "{io_domestic_va_share_tourism_exports}",
+          "note": "estimate"
+        },
+        {
+          "label": "exports → imports used to make them",
+          "value": "{exports_goods_services*io_import_content_exports_incl_tourism}"
+        }
+      ],
+      "effectsNote": "Per euro of exports, tourism included. Ratios from the 2022 input-output table (INE, via Eurostat; the latest), including supply chains. Jobs are head counts, part-timers and the self-employed included, at 2022 prices; in 2025 euros they are about an eighth lower. The tourism ratio is our estimate from INE's tourism satellite account run through the table."
+    },
+    {
+      "id": "b-welfare",
+      "variant": "item",
+      "group": "budget",
+      "tone": "blue",
+      "icon": "hand-heart",
+      "title": "Social protection",
+      "x": 299,
+      "y": -848,
+      "value": "{budget_welfare}",
+      "summary": "Pensions, unemployment and sick pay, disability, families, minimum income",
+      "share": "budget_welfare/budget_total",
+      "flowsOf": "budget_welfare",
+      "body": [
+        "Old age, mostly Social Security retirement pensions, took {budget_old_age}; survivors' pensions {budget_survivors}; sickness and disability {budget_sickness_disability}; unemployment {budget_unemployment}; families and children {budget_family_children}.",
+        "Social Security paid {contributory_pensions_spending_2025} of contributory pensions to {pensioners_count_2025} pensioners, {pensions_share_of_spending} of all public spending. The average pension was {average_pension_2025} a month in December 2025, paid 14 times a year.",
+        "The minimum income scheme (ingreso mínimo vital) reached {ingreso_minimo_vital_households_2025} households, {ingreso_minimo_vital_beneficiaries_2025} people."
+      ],
+      "effects": [
+        {
+          "label": "wages spent by households → imports",
+          "value": "{split_welfare_wages*io_import_content_private_consumption}",
+          "note": "if all spent"
+        },
+        {
+          "label": "€1 more pensions → GDP",
+          "value": "{multiplier_pensions_bde_mtbe}",
+          "note": "Banco de España model result"
+        }
+      ],
+      "effectsNote": "Split by type of spending: IGAE national accounts by function (COFOG), 2025. The multiplier is a Banco de España model simulation (MTBE, 2017) for the whole economy, not a measured effect.",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "b-health",
+      "variant": "item",
+      "group": "budget",
+      "tone": "blue",
+      "icon": "heart-pulse",
+      "title": "Health",
+      "x": 623,
+      "y": -848,
+      "value": "{budget_health}",
+      "summary": "Public hospitals and health centres run by the regions, prescriptions",
+      "share": "budget_health/budget_total",
+      "flowsOf": "budget_health",
+      "body": [
+        "The national health system is run by the regions, which pay about {regions_health_expenditure} of it. Most care is given in public hospitals and health centres by public staff ({split_health_wages} of pay).",
+        "{split_health_in_kind_care} is care bought for patients, mostly prescriptions dispensed by private pharmacies. Hospitals spent {budget_hospital_services} and outpatient care {budget_outpatient_services}. Households also pay {cons_health} out of their own pockets."
+      ],
+      "effects": [
+        {
+          "label": "wages spent by households → imports",
+          "value": "{split_health_wages*io_import_content_private_consumption}",
+          "note": "if all spent"
+        },
+        {
+          "label": "€1 more public employment → GDP",
+          "value": "{multiplier_public_employment_bde_mtbe}",
+          "note": "Banco de España model result"
+        }
+      ],
+      "effectsNote": "Split by type of spending: IGAE national accounts by function (COFOG), 2025. The multiplier is a Banco de España model simulation (MTBE, 2017) for the whole economy, not a measured effect.",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "b-education",
+      "variant": "item",
+      "group": "budget",
+      "tone": "blue",
+      "icon": "graduation-cap",
+      "title": "Education",
+      "x": 947,
+      "y": -848,
+      "value": "{budget_education}",
+      "summary": "Schools, universities, grants; state-funded private schools",
+      "share": "budget_education/budget_total",
+      "flowsOf": "budget_education",
+      "body": [
+        "Schools took {budget_school_education} and universities {budget_tertiary_education}. Teachers' pay is the wage part ({split_education_wages}).",
+        "{split_education_in_kind_concerted_schools} pays privately run, state-funded schools (colegios concertados), many of them Catholic, which teach about a quarter of pupils."
+      ],
+      "effects": [
+        {
+          "label": "wages spent by households → imports",
+          "value": "{split_education_wages*io_import_content_private_consumption}",
+          "note": "if all spent"
+        },
+        {
+          "label": "€1 more public consumption → GDP",
+          "value": "{multiplier_public_consumption_bde_mtbe}",
+          "note": "Banco de España model result"
+        }
+      ],
+      "effectsNote": "Split by type of spending: IGAE national accounts by function (COFOG), 2025. The multiplier is a Banco de España model simulation (MTBE, 2017) for the whole economy, not a measured effect.",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "b-admin",
+      "variant": "item",
+      "group": "budget",
+      "tone": "blue",
+      "icon": "scale",
+      "title": "Administration and public order",
+      "x": 1271,
+      "y": -848,
+      "value": "{budget_public_order}",
+      "summary": "Police, courts, prisons, tax office, transfers to the EU, councils",
+      "share": "budget_public_order/budget_total",
+      "flowsOf": "budget_public_order",
+      "body": [
+        "The police and Guardia Civil cost {budget_police}. Official statistics also put interest on the public debt under general services; here it is shown on its own."
+      ],
+      "effects": [
+        {
+          "label": "wages spent by households → imports",
+          "value": "{split_public_order_wages*io_import_content_private_consumption}",
+          "note": "if all spent"
+        },
+        {
+          "label": "€1 more public employment → GDP",
+          "value": "{multiplier_public_employment_bde_mtbe}",
+          "note": "Banco de España model result"
+        }
+      ],
+      "effectsNote": "Split by type of spending: IGAE national accounts by function (COFOG), 2025. The multiplier is a Banco de España model simulation (MTBE, 2017) for the whole economy, not a measured effect.",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "b-economic",
+      "variant": "item",
+      "group": "budget",
+      "tone": "blue",
+      "icon": "train-front",
+      "title": "Economy and transport",
+      "x": 299,
+      "y": -628,
+      "value": "{budget_infrastructure}",
+      "summary": "High-speed rail, roads, energy, farming, business support",
+      "share": "budget_infrastructure/budget_total",
+      "flowsOf": "budget_infrastructure",
+      "body": [
+        "Transport took {budget_transport}, of which {budget_transport_infrastructure} was investment in rail and roads. Subsidies to businesses came to {split_infrastructure_transfers_business}. Much of the recovery-fund money for green and digital projects passes through here."
+      ],
+      "effects": [
+        {
+          "label": "wages spent by households → imports",
+          "value": "{split_infrastructure_wages*io_import_content_private_consumption}",
+          "note": "if all spent"
+        },
+        {
+          "label": "€1 more public investment → GDP",
+          "value": "{multiplier_public_investment_bde_mtbe}",
+          "note": "Banco de España model result"
+        }
+      ],
+      "effectsNote": "Split by type of spending: IGAE national accounts by function (COFOG), 2025. The multiplier is a Banco de España model simulation (MTBE, 2017) for the whole economy, not a measured effect.",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "b-other",
+      "variant": "item",
+      "group": "budget",
+      "tone": "blue",
+      "icon": "trees",
+      "title": "Environment, housing, culture",
+      "x": 623,
+      "y": -628,
+      "value": "{budget_other}",
+      "summary": "Water and waste, parks, housing and towns, sport and culture",
+      "share": "budget_other/budget_total",
+      "flowsOf": "budget_other",
+      "body": [],
+      "effects": [
+        {
+          "label": "wages spent by households → imports",
+          "value": "{split_other_wages*io_import_content_private_consumption}",
+          "note": "if all spent"
+        },
+        {
+          "label": "€1 more public consumption → GDP",
+          "value": "{multiplier_public_consumption_bde_mtbe}",
+          "note": "Banco de España model result"
+        }
+      ],
+      "effectsNote": "Split by type of spending: IGAE national accounts by function (COFOG), 2025. The multiplier is a Banco de España model simulation (MTBE, 2017) for the whole economy, not a measured effect.",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "b-defense",
+      "variant": "item",
+      "group": "budget",
+      "tone": "blue",
+      "icon": "shield",
+      "title": "Defence",
+      "x": 947,
+      "y": -628,
+      "value": "{budget_defense}",
+      "summary": "Armed forces and equipment",
+      "share": "budget_defense/budget_total",
+      "flowsOf": "budget_defense",
+      "body": [
+        "National accounts put defence at {budget_defense}. NATO's wider definition, which adds items such as military pensions, the Guardia Civil's military tasks and arms programmes, gives {defense_expenditure}, {defense_pct_gdp_nato} of GDP: Spain reached NATO's 2% target in 2025 but refused the new 5% goal agreed at The Hague.",
+        "{military_personnel} military personnel. Equipment was {defense_equipment_share_2025} of NATO-defined spending."
+      ],
+      "effects": [
+        {
+          "label": "wages spent by households → imports",
+          "value": "{split_defense_wages*io_import_content_private_consumption}",
+          "note": "if all spent"
+        },
+        {
+          "label": "€1 more public consumption → GDP",
+          "value": "{multiplier_public_consumption_bde_mtbe}",
+          "note": "Banco de España model result"
+        }
+      ],
+      "effectsNote": "Split by type of spending: IGAE national accounts by function (COFOG), 2025. The multiplier is a Banco de España model simulation (MTBE, 2017) for the whole economy, not a measured effect.",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "b-interest",
+      "variant": "item",
+      "group": "budget",
+      "tone": "blue",
+      "icon": "percent",
+      "title": "Interest",
+      "x": 1271,
+      "y": -628,
+      "value": "{budget_interest}",
+      "summary": "On Spanish state bonds and other public debt",
+      "share": "budget_interest/budget_total",
+      "flowsOf": "budget_interest",
+      "body": [
+        "Paid to bondholders at home and abroad, including the ECB; no split by creditor is published."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "b-regions",
+      "variant": "item",
+      "group": "budget",
+      "tone": "blue",
+      "icon": "map",
+      "title": "Who spends: the regions",
+      "x": 299,
+      "y": -408,
+      "value": "{regions_expenditure}",
+      "summary": "spent by the 17 autonomous communities, {regions_share_of_spending} of the total",
+      "share": "regions_expenditure/general_government_total_expenditure",
+      "body": [
+        "The regions run health, schools and social care, so their spending is spread across the function cards. They pay {regions_compensation_of_employees} of wages, most of the public payroll, and spent {regions_health_expenditure} on health.",
+        "Most of their money comes from the state: shares of IRPF, VAT and excise duties collected for them ({regions_share_of_state_taxes_aeat}) and other transfers, {regional_transfers_from_central} in all. They ran a deficit of {regions_deficit} and owe {regions_debt}, much of it to the state's own liquidity funds.",
+        "The largest are Catalonia ({regions_expenditure_cataluna}), Madrid ({regions_expenditure_madrid}) and Andalusia ({regions_expenditure_andalucia}). The Basque Country and Navarre collect their own taxes under historical charters.",
+        "Amounts are before transfers between levels of government are netted out, so the share is approximate."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "b-socsec",
+      "variant": "item",
+      "group": "budget",
+      "tone": "blue",
+      "icon": "hand-coins",
+      "title": "Who spends: Social Security",
+      "x": 623,
+      "y": -408,
+      "value": "{social_security_expenditure}",
+      "summary": "spent by Social Security, mostly on pensions; {social_security_affiliates_2025} people pay in",
+      "share": "social_security_expenditure/general_government_total_expenditure",
+      "body": [
+        "A pay-as-you-go system: today's workers and employers pay contributions ({social_security_contributions_received}) and Social Security pays today's pensions ({contributory_pensions_spending_2025}), sick pay ({sick_pay_spending_2025}) and other benefits. The state tops it up with {social_security_transfers_from_state} from taxes, and it still ran a deficit of {social_security_system_deficit}.",
+        "{social_security_affiliates_2025} people were registered as paying in (December 2025), about two for every pension. Since 2023 an extra intergenerational-equity levy ({mei_rate_2025} of wages in 2025) builds up the reserve fund ({pension_reserve_fund}).",
+        "Amounts are before transfers between levels of government are netted out."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "b-nextgen",
+      "variant": "item",
+      "group": "budget",
+      "tone": "blue",
+      "icon": "euro",
+      "title": "NextGenerationEU",
+      "x": 947,
+      "y": -408,
+      "value": "{rrf_disbursement_2025_gross}",
+      "summary": "received from the EU recovery fund in 2025; {rrf_grants_disbursed_2025} grants, {rrf_loans_disbursed_2025} loans",
+      "body": [
+        "Spain is one of the largest recipients of the EU's Recovery and Resilience Facility, created after COVID-19. Payments come when reforms and investment milestones are met; the fifth payment arrived in August 2025.",
+        "By then Spain had received over {rrf_grants_received_cumulative_2025} of grants in all. The money pays for green energy, electric-car and chip projects (PERTE), digitalisation and housing renovation, spent through the function cards above, including {ai_national_program_budget} for the national AI strategy.",
+        "Spain also receives other EU funds ({eu_capital_transfers_received} of capital transfers in 2025) and pays {eu_own_resources_paid} into the EU budget."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "i-hightech",
+      "variant": "item",
+      "group": "industries",
+      "tone": "amber",
+      "icon": "cpu",
+      "title": "High-tech",
+      "x": 2082,
+      "y": 471,
+      "value": "{va_hightech}",
+      "share": "va_hightech/va_total",
+      "summary": "Pharma, electronics, telecoms, IT and R&D; {va_hightech_share_pct} of GDP (2024)",
+      "body": [
+        "Spain has no official high-tech series. This estimate applies the OECD list of high-tech industries used for Israel (pharmaceuticals, electronics, telecoms, IT services and scientific R&D) to INE industry data for 2024, the latest year with that detail. It cuts across the other cards and is not added to the total.",
+        "Airbus's Spanish plants (aircraft, {va_mfg_other_transport} with ships and trains) are not in it.",
+        "{employees_hightech} employees earn on average {wage_hightech} a month per job, against {wage_total} across all industries."
+      ],
+      "stats": [
+        {
+          "label": "Employees (2024)",
+          "value": "{employees_hightech}"
+        },
+        {
+          "label": "Average pay per job (2024)",
+          "value": "{wage_hightech}"
+        },
+        {
+          "label": "Wage bill (2024)",
+          "value": "{wagebill_hightech}"
+        },
+        {
+          "label": "Share of GDP (2024)",
+          "value": "{va_hightech_share_pct}"
+        }
+      ],
+      "effects": [
+        {
+          "label": "Closest proxy: ICT import content",
+          "value": "{io_import_content_industry_ict}"
+        },
+        {
+          "label": "Closest proxy: ICT Spanish value added",
+          "value": "{io_domestic_va_share_industry_ict}"
+        },
+        {
+          "label": "Years of pay for an average home",
+          "value": "{mortgage_years_pay_hightech}",
+          "note": "pay per job"
+        }
+      ],
+      "effectsNote": "High-tech is not separate in the input-output table; information and communication is shown. Per euro of final demand for this industry's output, 2022 table.",
+      "people": "{employees_hightech} employees · {wage_hightech}",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "i-manufacturing",
+      "variant": "item",
+      "group": "industries",
+      "tone": "green",
+      "icon": "factory",
+      "title": "Manufacturing",
+      "x": 2082,
+      "y": 251,
+      "value": "{va_manufacturing}",
+      "share": "va_manufacturing/va_total",
+      "summary": "Cars, food and drink, chemicals, pharma, metals",
+      "body": [
+        "Spain built {vehicles_produced} vehicles in 2025 and exported {vehicles_exported} of them (industry data, ANFAC). Car making added {va_mfg_motor_vehicles} with {emp_mfg_motor_vehicles} workers in 2024; the plants belong to foreign groups.",
+        "Food and drink is the largest branch: {va_mfg_food} with {emp_mfg_food} workers (2024), processing Spanish meat, fruit, olive oil and wine. Chemicals added {va_mfg_chemicals} and pharmaceuticals {va_mfg_pharma} (2024).",
+        "Bank credit is published for all industry together, manufacturing, energy, mining and water: {credit_industry} at the end of 2025."
+      ],
+      "stats": [
+        {
+          "label": "Employed (incl. self-employed)",
+          "value": "{emp_manufacturing}"
+        },
+        {
+          "label": "Employee jobs",
+          "value": "{empjobs_manufacturing}"
+        },
+        {
+          "label": "Average pay per job",
+          "value": "{wage_manufacturing}"
+        },
+        {
+          "label": "Wages and salaries",
+          "value": "{wagebill_manufacturing}"
+        }
+      ],
+      "effects": [
+        {
+          "label": "Import content",
+          "value": "{io_import_content_industry_manufacturing}"
+        },
+        {
+          "label": "Spanish value added",
+          "value": "{io_domestic_va_share_industry_manufacturing}"
+        },
+        {
+          "label": "Wages",
+          "value": "{io_compensation_share_industry_manufacturing}"
+        },
+        {
+          "label": "Jobs supported",
+          "value": "{io_jobs_per_million_industry_manufacturing}",
+          "note": "head counts, 2022 prices"
+        },
+        {
+          "label": "Cars: import content",
+          "value": "{io_import_content_industry_motor_vehicles}"
+        },
+        {
+          "label": "Food industry: Spanish value added",
+          "value": "{io_domestic_va_share_industry_food_manufacturing}"
+        },
+        {
+          "label": "Output multiplier",
+          "value": "{io_output_multiplier_industry_manufacturing}"
+        },
+        {
+          "label": "Years of pay for an average home",
+          "value": "{mortgage_years_pay_manufacturing}",
+          "note": "pay per job"
+        }
+      ],
+      "effectsNote": "Per euro of final demand for this industry's output. 2022 input-output table (INE via Eurostat), including supply chains; jobs are head counts at 2022 prices. Home: average 2025 price of a home (appraised value per m² × 90 m², estimate) ÷ a year of average pay per job here.",
+      "people": "{emp_manufacturing} employed · {wage_manufacturing}",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "i-wholesale",
+      "variant": "item",
+      "group": "industries",
+      "tone": "green",
+      "icon": "store",
+      "title": "Wholesale and retail",
+      "x": 2730,
+      "y": 31,
+      "value": "{va_wholesale_retail}",
+      "share": "va_wholesale_retail/va_total",
+      "summary": "Shops, supermarkets, wholesalers and car dealers",
+      "body": [
+        "Wholesale added {va_wholesale}, retail {va_retail} and car sales and repair {va_motor_trade} (2024). Shops sell to tourists as well as residents.",
+        "Ripple effects are for wholesale trade."
+      ],
+      "stats": [
+        {
+          "label": "Employed (incl. self-employed)",
+          "value": "{emp_wholesale_retail}"
+        },
+        {
+          "label": "Employee jobs",
+          "value": "{empjobs_wholesale_retail}"
+        },
+        {
+          "label": "Average pay per job",
+          "value": "{wage_wholesale_retail}"
+        },
+        {
+          "label": "Wages and salaries",
+          "value": "{wagebill_wholesale_retail}"
+        },
+        {
+          "label": "Bank credit, end-2025",
+          "value": "{credit_wholesale_retail}"
+        }
+      ],
+      "effects": [
+        {
+          "label": "Import content",
+          "value": "{io_import_content_industry_wholesale}"
+        },
+        {
+          "label": "Spanish value added",
+          "value": "{io_domestic_va_share_industry_wholesale}"
+        },
+        {
+          "label": "Wages",
+          "value": "{io_compensation_share_industry_wholesale}"
+        },
+        {
+          "label": "Jobs supported",
+          "value": "{io_jobs_per_million_industry_wholesale}",
+          "note": "head counts, 2022 prices"
+        },
+        {
+          "label": "Output multiplier",
+          "value": "{io_output_multiplier_industry_wholesale}"
+        },
+        {
+          "label": "Years of pay for an average home",
+          "value": "{mortgage_years_pay_wholesale_retail}",
+          "note": "pay per job"
+        }
+      ],
+      "effectsNote": "Per euro of final demand for this industry's output. 2022 input-output table (INE via Eurostat), including supply chains; jobs are head counts at 2022 prices. Home: average 2025 price of a home (appraised value per m² × 90 m², estimate) ÷ a year of average pay per job here.",
+      "people": "{emp_wholesale_retail} employed · {wage_wholesale_retail}",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "i-accommodation",
+      "variant": "item",
+      "group": "industries",
+      "tone": "green",
+      "icon": "utensils-crossed",
+      "title": "Hotels and restaurants",
+      "x": 2082,
+      "y": 31,
+      "value": "{va_accommodation_food}",
+      "share": "va_accommodation_food/va_total",
+      "summary": "Hotels, bars and restaurants: the heart of tourism",
+      "body": [
+        "Foreign tourists spent {exports_tourism} in Spain (balance of payments). Hotels and restaurants are only part of tourism: counting transport, shops and everything tourists buy, INE's tourism accounts put tourism at {tourism_gdp_share_2024} of GDP and {tourism_employment_share_2024} of jobs (2024).",
+        "Pay per job is among the lowest, {wage_accommodation_food} a month, and much of the work is seasonal.",
+        "A euro spent here keeps more value in Spain than almost any other industry and supports the most jobs."
+      ],
+      "stats": [
+        {
+          "label": "Employed (incl. self-employed)",
+          "value": "{emp_accommodation_food}"
+        },
+        {
+          "label": "Employee jobs",
+          "value": "{empjobs_accommodation_food}"
+        },
+        {
+          "label": "Average pay per job",
+          "value": "{wage_accommodation_food}"
+        },
+        {
+          "label": "Wages and salaries",
+          "value": "{wagebill_accommodation_food}"
+        },
+        {
+          "label": "Bank credit, end-2025",
+          "value": "{credit_accommodation_food}"
+        }
+      ],
+      "effects": [
+        {
+          "label": "Import content",
+          "value": "{io_import_content_industry_accommodation_food}"
+        },
+        {
+          "label": "Spanish value added",
+          "value": "{io_domestic_va_share_industry_accommodation_food}"
+        },
+        {
+          "label": "Wages",
+          "value": "{io_compensation_share_industry_accommodation_food}"
+        },
+        {
+          "label": "Jobs supported",
+          "value": "{io_jobs_per_million_industry_accommodation_food}",
+          "note": "head counts, 2022 prices"
+        },
+        {
+          "label": "Output multiplier",
+          "value": "{io_output_multiplier_industry_accommodation_food}"
+        },
+        {
+          "label": "Years of pay for an average home",
+          "value": "{mortgage_years_pay_accommodation_food}",
+          "note": "pay per job"
+        }
+      ],
+      "effectsNote": "Per euro of final demand for this industry's output. 2022 input-output table (INE via Eurostat), including supply chains; jobs are head counts at 2022 prices. Home: average 2025 price of a home (appraised value per m² × 90 m², estimate) ÷ a year of average pay per job here.",
+      "people": "{emp_accommodation_food} employed · {wage_accommodation_food}",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "i-business",
+      "variant": "item",
+      "group": "industries",
+      "tone": "green",
+      "icon": "briefcase",
+      "title": "Business services",
+      "x": 2730,
+      "y": 251,
+      "value": "{va_business_services}",
+      "share": "va_business_services/va_total",
+      "summary": "Consultants, lawyers, engineers, temp agencies, cleaning, travel agencies",
+      "body": [
+        "Professional services (law, accounting, consulting, engineering, R&D) added {va_professional}, and administrative and support services {va_admin_support}. Temp agencies added {va_temp_agencies} and travel agencies and tour operators {va_travel_agencies} (2024).",
+        "Ripple effects are for professional services only; bank credit is published only for all other services together ({credit_other_services})."
+      ],
+      "stats": [
+        {
+          "label": "Employed (incl. self-employed)",
+          "value": "{emp_business_services}"
+        },
+        {
+          "label": "Employee jobs",
+          "value": "{empjobs_business_services}"
+        },
+        {
+          "label": "Average pay per job",
+          "value": "{wage_business_services}"
+        },
+        {
+          "label": "Wages and salaries",
+          "value": "{wagebill_business_services}"
+        }
+      ],
+      "effects": [
+        {
+          "label": "Import content",
+          "value": "{io_import_content_industry_professional_scientific}"
+        },
+        {
+          "label": "Spanish value added",
+          "value": "{io_domestic_va_share_industry_professional_scientific}"
+        },
+        {
+          "label": "Wages",
+          "value": "{io_compensation_share_industry_professional_scientific}"
+        },
+        {
+          "label": "Jobs supported",
+          "value": "{io_jobs_per_million_industry_professional_scientific}",
+          "note": "head counts, 2022 prices"
+        },
+        {
+          "label": "Output multiplier",
+          "value": "{io_output_multiplier_industry_professional_scientific}"
+        },
+        {
+          "label": "Years of pay for an average home",
+          "value": "{mortgage_years_pay_business_services}",
+          "note": "pay per job"
+        }
+      ],
+      "effectsNote": "Per euro of final demand for this industry's output. 2022 input-output table (INE via Eurostat), including supply chains; jobs are head counts at 2022 prices. Home: average 2025 price of a home (appraised value per m² × 90 m², estimate) ÷ a year of average pay per job here.",
+      "people": "{emp_business_services} employed · {wage_business_services}",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "i-public",
+      "variant": "item",
+      "group": "industries",
+      "tone": "green",
+      "icon": "graduation-cap",
+      "title": "Public services",
+      "x": 2406,
+      "y": 31,
+      "value": "{va_public_services}",
+      "share": "va_public_services/va_total",
+      "summary": "Public administration, defence, schools, hospitals and care",
+      "body": [
+        "Public administration and defence added {va_public_admin_defence}, education {va_education} and health and social care {va_health_social}.",
+        "Most hospitals and schools are public and run by the regions; private hospitals, state-funded private schools and care homes are also counted here."
+      ],
+      "stats": [
+        {
+          "label": "Employed (incl. self-employed)",
+          "value": "{emp_public_services}"
+        },
+        {
+          "label": "Employee jobs",
+          "value": "{empjobs_public_services}"
+        },
+        {
+          "label": "Average pay per job",
+          "value": "{wage_public_services}"
+        },
+        {
+          "label": "Wages and salaries",
+          "value": "{wagebill_public_services}"
+        }
+      ],
+      "effects": [
+        {
+          "label": "Years of pay for an average home",
+          "value": "{mortgage_years_pay_public_services}",
+          "note": "pay per job"
+        }
+      ],
+      "effectsNote": "No input-output ratios for this industry on its own. Home: average 2025 price of a home (appraised value per m² × 90 m², estimate) ÷ a year of average pay per job here.",
+      "people": "{emp_public_services} employed · {wage_public_services}",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "i-realestate",
+      "variant": "item",
+      "group": "industries",
+      "tone": "green",
+      "icon": "building",
+      "title": "Real estate",
+      "x": 2406,
+      "y": 251,
+      "value": "{va_real_estate}",
+      "share": "va_real_estate/va_total",
+      "summary": "Landlords, agents, and the rent owners would pay themselves",
+      "body": [
+        "Includes {va_ownership_dwellings} of imputed rent (2024), what owner-occupiers would pay if they rented their own homes. In a country where three in four households own, it is most of the industry.",
+        "Real estate firms owe banks {credit_real_estate}, and builders {credit_construction} (end-2025), far less than before the 2008 property crash."
+      ],
+      "stats": [
+        {
+          "label": "Employed (incl. self-employed)",
+          "value": "{emp_real_estate}"
+        },
+        {
+          "label": "Employee jobs",
+          "value": "{empjobs_real_estate}"
+        },
+        {
+          "label": "Average pay per job",
+          "value": "{wage_real_estate}"
+        },
+        {
+          "label": "Wages and salaries",
+          "value": "{wagebill_real_estate}"
+        },
+        {
+          "label": "Bank credit, end-2025",
+          "value": "{credit_real_estate}"
+        }
+      ],
+      "effects": [
+        {
+          "label": "Years of pay for an average home",
+          "value": "{mortgage_years_pay_real_estate}",
+          "note": "pay per job"
+        }
+      ],
+      "effectsNote": "No input-output ratios for this industry on its own. Home: average 2025 price of a home (appraised value per m² × 90 m², estimate) ÷ a year of average pay per job here.",
+      "people": "{emp_real_estate} employed · {wage_real_estate}",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "i-construction",
+      "variant": "item",
+      "group": "industries",
+      "tone": "green",
+      "icon": "hard-hat",
+      "title": "Construction",
+      "x": 2406,
+      "y": 471,
+      "value": "{va_construction}",
+      "share": "va_construction/va_total",
+      "summary": "Homes, rail, roads and renovation; many builders work for themselves",
+      "body": [
+        "{emp_construction} people work in construction, but there are only {empjobs_construction} employee jobs: many builders are self-employed, so their income counts as profit, not wages.",
+        "Home building is slow next to demand: about {new_home_sales_2025} new homes were sold in 2025, against {home_sales_2025} sales in all."
+      ],
+      "stats": [
+        {
+          "label": "Employed (incl. self-employed)",
+          "value": "{emp_construction}"
+        },
+        {
+          "label": "Employee jobs",
+          "value": "{empjobs_construction}"
+        },
+        {
+          "label": "Average pay per job",
+          "value": "{wage_construction}"
+        },
+        {
+          "label": "Wages and salaries",
+          "value": "{wagebill_construction}"
+        },
+        {
+          "label": "Bank credit, end-2025",
+          "value": "{credit_construction}"
+        }
+      ],
+      "effects": [
+        {
+          "label": "Import content",
+          "value": "{io_import_content_industry_construction}"
+        },
+        {
+          "label": "Spanish value added",
+          "value": "{io_domestic_va_share_industry_construction}"
+        },
+        {
+          "label": "Wages",
+          "value": "{io_compensation_share_industry_construction}"
+        },
+        {
+          "label": "Jobs supported",
+          "value": "{io_jobs_per_million_industry_construction}",
+          "note": "head counts, 2022 prices"
+        },
+        {
+          "label": "Output multiplier",
+          "value": "{io_output_multiplier_industry_construction}"
+        },
+        {
+          "label": "Years of pay for an average home",
+          "value": "{mortgage_years_pay_construction}",
+          "note": "pay per job"
+        }
+      ],
+      "effectsNote": "Per euro of final demand for this industry's output. 2022 input-output table (INE via Eurostat), including supply chains; jobs are head counts at 2022 prices. Home: average 2025 price of a home (appraised value per m² × 90 m², estimate) ÷ a year of average pay per job here.",
+      "people": "{emp_construction} employed · {wage_construction}",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "i-finance",
+      "variant": "item",
+      "group": "industries",
+      "tone": "green",
+      "icon": "landmark",
+      "title": "Finance and insurance",
+      "x": 2730,
+      "y": 471,
+      "value": "{va_finance}",
+      "share": "va_finance/va_total",
+      "summary": "Banks such as Santander, BBVA and CaixaBank, insurers",
+      "body": [
+        "Banking added {va_banking} and insurance {va_insurance} (2024). The largest Spanish banks earn most of their profits abroad, in Latin America, the UK and Turkey."
+      ],
+      "stats": [
+        {
+          "label": "Employed (incl. self-employed)",
+          "value": "{emp_finance}"
+        },
+        {
+          "label": "Employee jobs",
+          "value": "{empjobs_finance}"
+        },
+        {
+          "label": "Average pay per job",
+          "value": "{wage_finance}"
+        },
+        {
+          "label": "Wages and salaries",
+          "value": "{wagebill_finance}"
+        },
+        {
+          "label": "Bank credit, end-2025",
+          "value": "{credit_finance}"
+        }
+      ],
+      "effects": [
+        {
+          "label": "Import content",
+          "value": "{io_import_content_industry_finance}"
+        },
+        {
+          "label": "Spanish value added",
+          "value": "{io_domestic_va_share_industry_finance}"
+        },
+        {
+          "label": "Wages",
+          "value": "{io_compensation_share_industry_finance}"
+        },
+        {
+          "label": "Jobs supported",
+          "value": "{io_jobs_per_million_industry_finance}",
+          "note": "head counts, 2022 prices"
+        },
+        {
+          "label": "Output multiplier",
+          "value": "{io_output_multiplier_industry_finance}"
+        },
+        {
+          "label": "Years of pay for an average home",
+          "value": "{mortgage_years_pay_finance}",
+          "note": "pay per job"
+        }
+      ],
+      "effectsNote": "Per euro of final demand for this industry's output. 2022 input-output table (INE via Eurostat), including supply chains; jobs are head counts at 2022 prices. Home: average 2025 price of a home (appraised value per m² × 90 m², estimate) ÷ a year of average pay per job here.",
+      "people": "{emp_finance} employed · {wage_finance}",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "i-infocomm",
+      "variant": "item",
+      "group": "industries",
+      "tone": "green",
+      "icon": "network",
+      "title": "Information and communication",
+      "x": 2406,
+      "y": 691,
+      "value": "{va_info_comm}",
+      "share": "va_info_comm/va_total",
+      "summary": "Software, IT services, telecoms, media",
+      "body": [
+        "IT services added {va_it_services} and telecoms {va_telecom} (2024). The core of the high-tech estimate."
+      ],
+      "stats": [
+        {
+          "label": "Employed (incl. self-employed)",
+          "value": "{emp_info_comm}"
+        },
+        {
+          "label": "Employee jobs",
+          "value": "{empjobs_info_comm}"
+        },
+        {
+          "label": "Average pay per job",
+          "value": "{wage_info_comm}"
+        },
+        {
+          "label": "Wages and salaries",
+          "value": "{wagebill_info_comm}"
+        }
+      ],
+      "effects": [
+        {
+          "label": "Import content",
+          "value": "{io_import_content_industry_ict}"
+        },
+        {
+          "label": "Spanish value added",
+          "value": "{io_domestic_va_share_industry_ict}"
+        },
+        {
+          "label": "Wages",
+          "value": "{io_compensation_share_industry_ict}"
+        },
+        {
+          "label": "Jobs supported",
+          "value": "{io_jobs_per_million_industry_ict}",
+          "note": "head counts, 2022 prices"
+        },
+        {
+          "label": "Output multiplier",
+          "value": "{io_output_multiplier_industry_ict}"
+        },
+        {
+          "label": "Years of pay for an average home",
+          "value": "{mortgage_years_pay_info_comm}",
+          "note": "pay per job"
+        }
+      ],
+      "effectsNote": "Per euro of final demand for this industry's output. 2022 input-output table (INE via Eurostat), including supply chains; jobs are head counts at 2022 prices. Home: average 2025 price of a home (appraised value per m² × 90 m², estimate) ÷ a year of average pay per job here.",
+      "people": "{emp_info_comm} employed · {wage_info_comm}",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "i-transport",
+      "variant": "item",
+      "group": "industries",
+      "tone": "green",
+      "icon": "ship",
+      "title": "Transport and logistics",
+      "x": 2082,
+      "y": 691,
+      "value": "{va_transport}",
+      "share": "va_transport/va_total",
+      "summary": "Trucking, airlines and airports, ports, rail, warehouses",
+      "body": [
+        "Land transport added {va_land_transport}, warehousing and port and airport services {va_warehousing_logistics} and air transport {va_air_transport} (2024).",
+        "Transport firms sold {svc_exp_transport} of services abroad (balance of payments)."
+      ],
+      "stats": [
+        {
+          "label": "Employed (incl. self-employed)",
+          "value": "{emp_transport}"
+        },
+        {
+          "label": "Employee jobs",
+          "value": "{empjobs_transport}"
+        },
+        {
+          "label": "Average pay per job",
+          "value": "{wage_transport}"
+        },
+        {
+          "label": "Wages and salaries",
+          "value": "{wagebill_transport}"
+        },
+        {
+          "label": "Bank credit, end-2025",
+          "value": "{credit_transport}"
+        }
+      ],
+      "effects": [
+        {
+          "label": "Import content",
+          "value": "{io_import_content_industry_transport}"
+        },
+        {
+          "label": "Spanish value added",
+          "value": "{io_domestic_va_share_industry_transport}"
+        },
+        {
+          "label": "Wages",
+          "value": "{io_compensation_share_industry_transport}"
+        },
+        {
+          "label": "Jobs supported",
+          "value": "{io_jobs_per_million_industry_transport}",
+          "note": "head counts, 2022 prices"
+        },
+        {
+          "label": "Output multiplier",
+          "value": "{io_output_multiplier_industry_transport}"
+        },
+        {
+          "label": "Years of pay for an average home",
+          "value": "{mortgage_years_pay_transport}",
+          "note": "pay per job"
+        }
+      ],
+      "effectsNote": "Per euro of final demand for this industry's output. 2022 input-output table (INE via Eurostat), including supply chains; jobs are head counts at 2022 prices. Home: average 2025 price of a home (appraised value per m² × 90 m², estimate) ÷ a year of average pay per job here.",
+      "people": "{emp_transport} employed · {wage_transport}",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "i-mining",
+      "variant": "item",
+      "group": "industries",
+      "tone": "green",
+      "icon": "sun",
+      "title": "Energy and mining",
+      "x": 2406,
+      "y": 911,
+      "value": "{va_mining_energy}",
+      "share": "va_mining_energy/va_total",
+      "summary": "Power from sun and wind: {elec_renewable_share} of electricity",
+      "body": [
+        "Electricity and gas supply added {va_energy_supply}, mining only {va_mining}.",
+        "Spain makes more of its electricity from renewables than most of Europe: {elec_renewable_share} in 2025. Solar panels produced {elec_solar_pv_gwh} ({elec_solar_share} of generation), wind {elec_wind_gwh} and nuclear {elec_nuclear_gwh}. Spain was a net exporter of electricity ({elec_net_exports_gwh}), mostly to Portugal and Morocco.",
+        "Oil and gas are still almost all imported: energy imports were {imports_energy_products}. A nationwide blackout on 28 April 2025 put the grid's stability under scrutiny."
+      ],
+      "stats": [
+        {
+          "label": "Employed (incl. self-employed)",
+          "value": "{emp_mining_energy}"
+        },
+        {
+          "label": "Employee jobs",
+          "value": "{empjobs_mining_energy}"
+        },
+        {
+          "label": "Average pay per job",
+          "value": "{wage_mining_energy}"
+        },
+        {
+          "label": "Wages and salaries",
+          "value": "{wagebill_mining_energy}"
+        }
+      ],
+      "effects": [
+        {
+          "label": "Years of pay for an average home",
+          "value": "{mortgage_years_pay_mining_energy}",
+          "note": "pay per job"
+        }
+      ],
+      "effectsNote": "No input-output ratios for this industry on its own. Home: average 2025 price of a home (appraised value per m² × 90 m², estimate) ÷ a year of average pay per job here.",
+      "people": "{emp_mining_energy} employed · {wage_mining_energy}",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "i-other",
+      "variant": "item",
+      "group": "industries",
+      "tone": "green",
+      "icon": "layers",
+      "title": "Other industries",
+      "x": 2730,
+      "y": 691,
+      "value": "{va_other}",
+      "share": "va_other/va_total",
+      "summary": "Water and waste, arts, sport, hairdressers, domestic workers",
+      "body": [
+        "Water supply and waste management added {va_utilities_water_waste} and arts and recreation {va_arts_recreation}.",
+        "Households employ {emp_households_employers} domestic workers, cleaners and carers, many of them immigrant women."
+      ],
+      "stats": [
+        {
+          "label": "Employed (incl. self-employed)",
+          "value": "{emp_other}"
+        },
+        {
+          "label": "Employee jobs",
+          "value": "{empjobs_other}"
+        },
+        {
+          "label": "Average pay per job",
+          "value": "{wage_other}"
+        },
+        {
+          "label": "Wages and salaries",
+          "value": "{wagebill_other}"
+        }
+      ],
+      "effects": [
+        {
+          "label": "Years of pay for an average home",
+          "value": "{mortgage_years_pay_other}",
+          "note": "pay per job"
+        }
+      ],
+      "effectsNote": "No input-output ratios for this industry on its own. Home: average 2025 price of a home (appraised value per m² × 90 m², estimate) ÷ a year of average pay per job here.",
+      "people": "{emp_other} employed · {wage_other}",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "i-agriculture",
+      "variant": "item",
+      "group": "industries",
+      "tone": "green",
+      "icon": "wheat",
+      "title": "Agriculture",
+      "x": 2082,
+      "y": 911,
+      "value": "{va_agriculture}",
+      "share": "va_agriculture/va_total",
+      "summary": "Fruit and vegetables, olive oil, pork, wine: Europe's orchard",
+      "body": [
+        "Farms produced {agri_output_total}: fruit {agri_output_fruit}, vegetables {agri_output_vegetables}, olive oil {agri_output_olive_oil} and livestock {agri_output_animals}. They received {agri_other_subsidies} of EU and national subsidies.",
+        "Food and farm exports came to {exports_agrifood_hs01_24}: fruit and nuts {exports_fruit_nuts_hs08}, pork {exports_pork_hs0203}, olive oil {exports_olive_oil_hs1509}. Farm pay is the lowest of any industry, {wage_agriculture} a month per job, much of it seasonal."
+      ],
+      "stats": [
+        {
+          "label": "Employed (incl. self-employed)",
+          "value": "{emp_agriculture}"
+        },
+        {
+          "label": "Employee jobs",
+          "value": "{empjobs_agriculture}"
+        },
+        {
+          "label": "Average pay per job",
+          "value": "{wage_agriculture}"
+        },
+        {
+          "label": "Wages and salaries",
+          "value": "{wagebill_agriculture}"
+        },
+        {
+          "label": "Bank credit, end-2025",
+          "value": "{credit_agriculture}"
+        }
+      ],
+      "effects": [
+        {
+          "label": "Import content",
+          "value": "{io_import_content_industry_agriculture}"
+        },
+        {
+          "label": "Spanish value added",
+          "value": "{io_domestic_va_share_industry_agriculture}"
+        },
+        {
+          "label": "Wages",
+          "value": "{io_compensation_share_industry_agriculture}"
+        },
+        {
+          "label": "Jobs supported",
+          "value": "{io_jobs_per_million_industry_agriculture}",
+          "note": "head counts, 2022 prices"
+        },
+        {
+          "label": "Output multiplier",
+          "value": "{io_output_multiplier_industry_agriculture}"
+        },
+        {
+          "label": "Years of pay for an average home",
+          "value": "{mortgage_years_pay_agriculture}",
+          "note": "pay per job"
+        }
+      ],
+      "effectsNote": "Per euro of final demand for this industry's output. 2022 input-output table (INE via Eurostat), including supply chains; jobs are head counts at 2022 prices. Home: average 2025 price of a home (appraised value per m² × 90 m², estimate) ÷ a year of average pay per job here.",
+      "people": "{emp_agriculture} employed · {wage_agriculture}",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "x-tourism",
+      "variant": "item",
+      "group": "exports",
+      "tone": "violet",
+      "icon": "plane",
+      "title": "Tourism",
+      "x": 203,
+      "y": 1350,
+      "value": "{exports_tourism}",
+      "summary": "{tourist_arrivals} foreign tourists, a record; the biggest single export",
+      "share": "exports_tourism/exports_goods_services",
+      "body": [
+        "What foreign visitors spent in Spain, a service export (balance of payments, travel). INE's visitor survey (EGATUR), which also counts their flights and package trips, puts tourist spending at {tourist_spending_egatur}, {tourist_spend_per_trip} per trip.",
+        "The British came most ({tourist_arrivals_uk}, spending {tourist_spending_uk}), then the French ({tourist_arrivals_france}) and Germans ({tourist_arrivals_germany}). Catalonia ({tourist_arrivals_dest_catalonia}), the Balearic ({tourist_arrivals_dest_balearics}) and Canary Islands ({tourist_arrivals_dest_canaries}) received the most.",
+        "Spaniards spent {svc_imp_travel} travelling abroad, so tourism earned a net {tourism_net_surplus}. About {io_domestic_va_share_tourism_exports} of each tourist euro stays as Spanish value added (estimate)."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "x-goods",
+      "variant": "item",
+      "group": "exports",
+      "tone": "violet",
+      "icon": "package",
+      "title": "Goods",
+      "x": 527,
+      "y": 1350,
+      "value": "{exports_goods}",
+      "summary": "National accounts; customs statistics count {exports_goods_customs_total}",
+      "share": "exports_goods/exports_goods_services",
+      "body": [
+        "{exporters_count} firms exported goods, but the top 100 made {exports_top100_share} of the value. The cards below use Spain's customs statistics (Ministry of Economy, December 2025 report), which differ slightly from the national accounts."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "x-cars",
+      "variant": "item",
+      "group": "exports",
+      "tone": "violet",
+      "icon": "car",
+      "title": "Cars and parts",
+      "x": 851,
+      "y": 1350,
+      "value": "{exports_sector_autos_sector}",
+      "summary": "Cars {exports_cars_motorcycles}, components {exports_auto_components}",
+      "share": "exports_sector_autos_sector/exports_goods_customs_total",
+      "body": [
+        "Spain is Europe's second-largest car maker after Germany: {vehicles_produced} vehicles in 2025 (ANFAC), most of them exported, largely to France, Germany and the UK. Foreign groups own the plants, so profits flow to them."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "x-food",
+      "variant": "item",
+      "group": "exports",
+      "tone": "violet",
+      "icon": "grape",
+      "title": "Food and drink",
+      "x": 1175,
+      "y": 1350,
+      "value": "{exports_sector_food_bev_tobacco}",
+      "summary": "Fruit and vegetables {exports_fruit_veg}, meat {exports_meat}, olive oil {exports_olive_oil_hs1509}",
+      "share": "exports_sector_food_bev_tobacco/exports_goods_customs_total",
+      "body": [
+        "Spain is the world's largest olive-oil producer and a top exporter of pork, citrus and vegetables. Wine exports were {exports_wine_hs2204}."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "x-chemicals",
+      "variant": "item",
+      "group": "exports",
+      "tone": "violet",
+      "icon": "flask-conical",
+      "title": "Chemicals and medicines",
+      "x": 203,
+      "y": 1570,
+      "value": "{exports_sector_chemicals}",
+      "summary": "Medicines {exports_medicines}, plastics, chemicals",
+      "share": "exports_sector_chemicals/exports_goods_customs_total",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "x-capital",
+      "variant": "item",
+      "group": "exports",
+      "tone": "violet",
+      "icon": "cog",
+      "title": "Machinery and equipment",
+      "x": 527,
+      "y": 1570,
+      "value": "{exports_sector_capital_goods}",
+      "summary": "Machinery, electrical equipment {exports_electrical_apparatus}, aircraft {exports_aircraft}",
+      "share": "exports_sector_capital_goods/exports_goods_customs_total",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "x-consumer",
+      "variant": "item",
+      "group": "exports",
+      "tone": "violet",
+      "icon": "shirt",
+      "title": "Clothing and consumer goods",
+      "x": 851,
+      "y": 1570,
+      "value": "{exports_sector_consumer_manufactures}",
+      "summary": "Clothing {exports_clothing} (Inditex, Mango), shoes, toys, ceramics",
+      "share": "exports_sector_consumer_manufactures/exports_goods_customs_total",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "x-energy",
+      "variant": "item",
+      "group": "exports",
+      "tone": "violet",
+      "icon": "fuel",
+      "title": "Fuels",
+      "x": 1175,
+      "y": 1570,
+      "value": "{exports_energy_products}",
+      "summary": "Refined oil products made from imported crude",
+      "share": "exports_energy_products/exports_goods_customs_total",
+      "body": [
+        "Refineries in Cartagena, Huelva, Tarragona and elsewhere turn imported crude into diesel and jet fuel; refined products were {exports_oil_products_hs2710}."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "x-services",
+      "variant": "item",
+      "group": "exports",
+      "tone": "violet",
+      "icon": "cloud",
+      "title": "Services",
+      "x": 203,
+      "y": 1790,
+      "value": "{exports_services}",
+      "summary": "Business services, IT, transport, plus tourism; national accounts",
+      "share": "exports_services/exports_goods_services",
+      "body": [
+        "National-accounts services exports, tourism included. The cards by type use the balance of payments, which totals slightly differently."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "x-business",
+      "variant": "item",
+      "group": "exports",
+      "tone": "violet",
+      "icon": "briefcase",
+      "title": "Business services",
+      "x": 527,
+      "y": 1790,
+      "value": "{svc_exp_business}",
+      "summary": "Engineering, consulting, R&D, back offices",
+      "share": "svc_exp_business/exports_services",
+      "body": [
+        "Spanish engineering and construction groups design and build abroad; multinationals run regional hubs from Madrid and Barcelona."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "x-transport",
+      "variant": "item",
+      "group": "exports",
+      "tone": "violet",
+      "icon": "ship",
+      "title": "Transport services",
+      "x": 851,
+      "y": 1790,
+      "value": "{svc_exp_transport}",
+      "summary": "Airlines, shipping, trucking, ports",
+      "share": "svc_exp_transport/exports_services",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "x-ict",
+      "variant": "item",
+      "group": "exports",
+      "tone": "violet",
+      "icon": "network",
+      "title": "IT and telecoms",
+      "x": 1175,
+      "y": 1790,
+      "value": "{svc_exp_ict}",
+      "summary": "Software, IT and telecom services",
+      "share": "svc_exp_ict/exports_services",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "m-goods",
+      "variant": "item",
+      "group": "imports",
+      "tone": "violet",
+      "icon": "package",
+      "title": "Goods",
+      "x": 1587,
+      "y": 1350,
+      "value": "{imports_goods}",
+      "summary": "National accounts; customs statistics count {imports_goods_customs_total}",
+      "share": "imports_goods/imports_goods_services",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "m-energy",
+      "variant": "item",
+      "group": "imports",
+      "tone": "violet",
+      "icon": "flame",
+      "title": "Oil and gas",
+      "x": 1911,
+      "y": 1350,
+      "value": "{imports_energy_products}",
+      "summary": "Crude oil {imports_crude_oil}, LNG {imports_lng}, pipeline gas from Algeria",
+      "share": "imports_energy_products/imports_goods_customs_total",
+      "body": [
+        "Spain produces almost no oil or gas. Energy imports left a deficit of {energy_trade_balance} after fuel exports. LNG arrives at six regasification terminals, the most in Europe; pipeline gas comes from Algeria ({imports_pipeline_gas})."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "m-inputs",
+      "variant": "item",
+      "group": "imports",
+      "tone": "violet",
+      "icon": "factory",
+      "title": "Materials and parts",
+      "x": 2235,
+      "y": 1350,
+      "value": "{imports_raw_materials}",
+      "summary": "Chemicals, steel, plastics and other inputs, energy excluded",
+      "share": "imports_raw_materials/imports_goods_customs_total",
+      "body": [
+        "Built from the ministry's product sectors (raw materials, semi-manufactures, chemicals), because Spain publishes no 2025 split of imports by use. Chemicals include finished medicines ({imports_pharma_hs30} of pharmaceuticals in all)."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "m-investment",
+      "variant": "item",
+      "group": "imports",
+      "tone": "violet",
+      "icon": "cog",
+      "title": "Machinery and equipment",
+      "x": 2559,
+      "y": 1350,
+      "value": "{imports_investment_goods}",
+      "summary": "Machinery, electrical and telecom equipment, aircraft",
+      "share": "imports_investment_goods/imports_goods_customs_total",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "m-cars",
+      "variant": "item",
+      "group": "imports",
+      "tone": "violet",
+      "icon": "car",
+      "title": "Cars and parts",
+      "x": 1587,
+      "y": 1570,
+      "value": "{imports_sector_autos_sector}",
+      "summary": "Parts for Spanish plants and cars for Spanish buyers",
+      "share": "imports_sector_autos_sector/imports_goods_customs_total",
+      "body": [
+        "Car plants import many components, and most cars sold in Spain are made elsewhere: Spain exports the models it builds and imports the ones it buys."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "m-consumer",
+      "variant": "item",
+      "group": "imports",
+      "tone": "violet",
+      "icon": "shopping-bag",
+      "title": "Consumer goods",
+      "x": 1911,
+      "y": 1570,
+      "value": "{imports_consumer_goods}",
+      "summary": "Clothes, electronics and household goods; food and cars apart",
+      "share": "imports_consumer_goods/imports_goods_customs_total",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "m-food",
+      "variant": "item",
+      "group": "imports",
+      "tone": "violet",
+      "icon": "shopping-basket",
+      "title": "Food and drink",
+      "x": 2235,
+      "y": 1570,
+      "value": "{imports_sector_food_bev_tobacco}",
+      "summary": "Grain and feed for livestock, fish, other food",
+      "share": "imports_sector_food_bev_tobacco/imports_goods_customs_total",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "m-chips",
+      "variant": "item",
+      "group": "imports",
+      "tone": "violet",
+      "icon": "cpu",
+      "title": "Computers and chips",
+      "x": 2559,
+      "y": 1570,
+      "value": "{hightech_goods_imports}",
+      "summary": "Servers, computers and chips; data centres are buying",
+      "body": [
+        "Computers, servers and chips (Eurostat Comext, HS 8471, 8473, 8542), up from 2024 as data centres were fitted out."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "m-services",
+      "variant": "item",
+      "group": "imports",
+      "tone": "violet",
+      "icon": "cloud",
+      "title": "Services",
+      "x": 1587,
+      "y": 1790,
+      "value": "{imports_services}",
+      "summary": "Business services, licences, travel, transport",
+      "share": "imports_services/imports_goods_services",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "m-business",
+      "variant": "item",
+      "group": "imports",
+      "tone": "violet",
+      "icon": "building-2",
+      "title": "Business services",
+      "x": 1911,
+      "y": 1790,
+      "value": "{svc_imp_business}",
+      "summary": "Consulting, R&D, head-office services",
+      "share": "svc_imp_business/imports_services",
+      "body": [
+        "Services by type come from the balance of payments; the share is of national-accounts services imports."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "m-ip",
+      "variant": "item",
+      "group": "imports",
+      "tone": "violet",
+      "icon": "key-round",
+      "title": "Licences and royalties",
+      "x": 2235,
+      "y": 1790,
+      "value": "{svc_imp_ip_charges}",
+      "summary": "Patents, software and brands; {svc_exp_ip_charges} earned the other way",
+      "share": "svc_imp_ip_charges/imports_services",
+      "body": [
+        "Services by type come from the balance of payments; the share is of national-accounts services imports."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "m-travel",
+      "variant": "item",
+      "group": "imports",
+      "tone": "violet",
+      "icon": "luggage",
+      "title": "Travel abroad",
+      "x": 2559,
+      "y": 1790,
+      "value": "{svc_imp_travel}",
+      "summary": "Spaniards' spending on trips abroad, a third of what tourists spend here",
+      "share": "svc_imp_travel/imports_services",
+      "body": [
+        "Services by type come from the balance of payments; the share is of national-accounts services imports."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-restaurants",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "utensils-crossed",
+      "title": "Restaurants and hotels",
+      "x": -1160,
+      "y": -189,
+      "value": "{cons_restaurants_hotels}",
+      "summary": "Bars, restaurants, hotels; tourists included",
+      "share": "cons_restaurants_hotels/private_consumption",
+      "body": [
+        "Spending in Spain's bars, restaurants and hotels, by residents and foreign visitors alike. Foreign visitors' spending ({cons_less_nonresidents} across all products) is taken out only in the total."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-housing",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "house",
+      "title": "Housing",
+      "x": -836,
+      "y": -189,
+      "value": "{cons_housing}",
+      "summary": "Rent and the rent owners would pay themselves",
+      "share": "cons_housing/private_consumption",
+      "body": [
+        "Owner-occupiers' imputed rent, what they would pay if they rented their own homes, is {cons_housing_imputed_rent}; rent actually paid is {cons_housing_rent_paid}. Owners' mortgage payments are not consumption."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-food",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "shopping-basket",
+      "title": "Food, drink, tobacco",
+      "x": -512,
+      "y": -189,
+      "value": "{cons_food_bev_tobacco}",
+      "summary": "Groceries for home",
+      "share": "cons_food_bev_tobacco/private_consumption",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-recreation",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "ticket",
+      "title": "Recreation and holidays",
+      "x": -1160,
+      "y": 31,
+      "value": "{cons_recreation_services}",
+      "summary": "Package holidays, sport, events, lotteries, streaming",
+      "share": "cons_recreation_services/private_consumption",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-car-running",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "fuel",
+      "title": "Running a car",
+      "x": -836,
+      "y": 31,
+      "value": "{cons_vehicle_running}",
+      "summary": "Fuel, repairs, parking, tolls",
+      "share": "cons_vehicle_running/private_consumption",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-finance",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "shield-check",
+      "title": "Insurance and finance",
+      "x": -512,
+      "y": 31,
+      "value": "{cons_finance_insurance}",
+      "summary": "Insurance and bank fees",
+      "share": "cons_finance_insurance/private_consumption",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-energy",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "zap",
+      "title": "Energy and water",
+      "x": -1160,
+      "y": 251,
+      "value": "{cons_fuel_electricity_water}",
+      "summary": "Electricity, gas, butane, water",
+      "share": "cons_fuel_electricity_water/private_consumption",
+      "body": [
+        "Household energy (electricity, gas and other fuels) was {cons_household_energy}."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-health",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "stethoscope",
+      "title": "Health, out of pocket",
+      "x": -836,
+      "y": 251,
+      "value": "{cons_health}",
+      "summary": "Dentists, glasses, private insurance-free care, medicines",
+      "share": "cons_health/private_consumption",
+      "body": [
+        "Only what households pay themselves: dentists and glasses, which the public system mostly does not cover, private doctors, and the patient's share of prescriptions. Public health care is government spending (see Health in the budget)."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-vehicles",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "car",
+      "title": "Buying cars",
+      "x": -512,
+      "y": 251,
+      "value": "{cons_vehicles}",
+      "summary": "New and used cars, motorbikes, bikes",
+      "share": "cons_vehicles/private_consumption",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-clothing",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "shirt",
+      "title": "Clothing and footwear",
+      "x": -1160,
+      "y": 471,
+      "value": "{cons_clothing_footwear}",
+      "summary": "Much of it imported",
+      "share": "cons_clothing_footwear/private_consumption",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-personal",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "sparkles",
+      "title": "Personal care",
+      "x": -836,
+      "y": 471,
+      "value": "{cons_personal_care}",
+      "summary": "Hairdressers, cosmetics",
+      "share": "cons_personal_care/private_consumption",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-communications",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "smartphone",
+      "title": "Communications",
+      "x": -512,
+      "y": 471,
+      "value": "{cons_communications}",
+      "summary": "Mobile, internet, TV",
+      "share": "cons_communications/private_consumption",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-transport",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "train-front",
+      "title": "Public transport and travel",
+      "x": -1160,
+      "y": 691,
+      "value": "{cons_transport_services}",
+      "summary": "Trains, buses, flights, taxis",
+      "share": "cons_transport_services/private_consumption",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-hobbies",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "bike",
+      "title": "Recreation goods",
+      "x": -836,
+      "y": 691,
+      "value": "{cons_recreation_goods}",
+      "summary": "Gadgets, garden, pets, books",
+      "share": "cons_recreation_goods/private_consumption",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-appliances",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "washing-machine",
+      "title": "Appliances and electronics",
+      "x": -512,
+      "y": 691,
+      "value": "{cons_appliances}",
+      "summary": "Appliances, computers, phones",
+      "share": "cons_appliances/private_consumption",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-furniture",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "sofa",
+      "title": "Furniture and furnishings",
+      "x": -1160,
+      "y": 911,
+      "value": "{cons_furniture}",
+      "summary": "Furniture, carpets, home textiles",
+      "share": "cons_furniture/private_consumption",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-education",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "book-open",
+      "title": "Education",
+      "x": -836,
+      "y": 911,
+      "value": "{cons_education}",
+      "summary": "Private schools, academies, language classes",
+      "share": "cons_education/private_consumption",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-care",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "baby",
+      "title": "Care and social services",
+      "x": -512,
+      "y": 911,
+      "value": "{cons_social_work}",
+      "summary": "Own payments for nurseries and elderly care",
+      "share": "cons_social_work/private_consumption",
+      "body": [
+        "Families' own payments for nurseries, day centres and care homes; most care for the elderly is still given unpaid by relatives."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-abroad",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "luggage",
+      "title": "Spending abroad",
+      "x": -1160,
+      "y": 1131,
+      "value": "{cons_abroad}",
+      "summary": "Trips and shopping in other countries",
+      "share": "cons_abroad/private_consumption",
+      "body": [
+        "Household spending counts what residents buy anywhere, so their spending abroad is added and foreign visitors' spending in Spain ({cons_less_nonresidents}) is taken out of the product totals."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "h-owners",
+      "variant": "item",
+      "group": "mortgages",
+      "tone": "amber",
+      "icon": "key-round",
+      "title": "Homeowners",
+      "x": -1256,
+      "y": 1555,
+      "value": "{owner_households_share_2025}",
+      "summary": "of households own their home; {outright_owner_households_share_2025} own it outright",
+      "body": [
+        "One of the highest ownership rates in western Europe ({owner_households_count_2025} households, INE living-conditions survey 2025). Ownership rises with age: {owner_share_age_16_29_2025} of households headed by someone under 30 own, {owner_share_age_65plus_2025} of those over 65.",
+        "Among households of non-EU foreigners, only {owner_share_foreign_noneu_2025} own, against {owner_share_spanish_2025} of Spanish households."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "h-mortgaged",
+      "variant": "item",
+      "group": "mortgages",
+      "tone": "amber",
+      "icon": "users",
+      "title": "Households with a mortgage",
+      "x": -932,
+      "y": 1555,
+      "value": "{mortgage_households_count_2025}",
+      "summary": "{mortgage_households_share_2025} of all households; a third of owners",
+      "body": [
+        "Estimate: the survey share of households paying a mortgage ({mortgage_households_share_2025}) times INE's count of households ({households_count_mid_2025}). Most owners, many of them older, have paid theirs off."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "h-debt",
+      "variant": "item",
+      "group": "mortgages",
+      "tone": "amber",
+      "icon": "banknote",
+      "title": "Mortgage debt",
+      "x": -608,
+      "y": 1555,
+      "value": "{household_housing_debt}",
+      "summary": "owed at the end of 2025, {household_housing_debt%gdp_nominal} of GDP",
+      "body": [
+        "Bank lending to households for home purchase (Banco de España). It has fallen relative to income since the 2008 crash; only {housing_npl_ratio_dec_2025} of home loans are doubtful."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "h-variable",
+      "variant": "item",
+      "group": "mortgages",
+      "tone": "amber",
+      "icon": "refresh-cw",
+      "title": "Fixed or Euribor",
+      "x": -1256,
+      "y": 1775,
+      "value": "{mortgage_fixed_share_2025}",
+      "summary": "of new home mortgages were fixed-rate in 2025; the rest follow the Euribor",
+      "body": [
+        "For decades most Spanish mortgages were variable, reset every six or twelve months to the 12-month Euribor plus a margin, so ECB rate rises hit monthly payments within a year. Since 2022 most new loans are fixed: {mortgage_fixed_share_2025} in 2025, against {mortgage_variable_share_2025} variable.",
+        "The Euribor averaged {euribor_12m_avg_2025} in 2025 and was {euribor_12m_dec_2025} in December. No official figure splits the whole stock of mortgages by rate type."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "h-new",
+      "variant": "item",
+      "group": "mortgages",
+      "tone": "amber",
+      "icon": "file-signature",
+      "title": "New mortgages",
+      "x": -932,
+      "y": 1775,
+      "value": "{new_mortgages_volume_2025}",
+      "summary": "{new_mortgages_count_2025} home mortgages, {new_mortgage_avg_size_2025} on average",
+      "body": [
+        "Home mortgages registered in 2025 (INE), at an average rate of {mortgage_avg_rate_registered_2025} over {mortgage_avg_term_2025}. Banks' own figure for new home loans, excluding renegotiations, is {new_mortgages_bank_mir_2025}."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "h-prices",
+      "variant": "item",
+      "group": "mortgages",
+      "tone": "amber",
+      "icon": "tag",
+      "title": "Home prices",
+      "x": -608,
+      "y": 1775,
+      "value": "{house_price_growth_2025}",
+      "summary": "rise in home prices in 2025; an average home costs about {home_avg_price_2025}",
+      "body": [
+        "INE's house price index rose {house_price_growth_2025} on average in 2025, second-hand homes {house_price_growth_secondhand_2025}. Prices are pushed up by immigration-driven population growth, few new homes and buyers from abroad.",
+        "The average price is our estimate: the ministry's appraised value per square metre ({home_price_m2_2025}) times 90 m². It is {mortgage_years_pay_total} of average pay per job, from {mortgage_years_pay_finance} in finance to {mortgage_years_pay_agriculture} in farming."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "h-sales",
+      "variant": "item",
+      "group": "mortgages",
+      "tone": "amber",
+      "icon": "house",
+      "title": "Home sales",
+      "x": -1256,
+      "y": 1995,
+      "value": "{home_sales_2025}",
+      "summary": "homes sold in 2025, {new_home_sales_2025} of them new",
+      "body": [
+        "Sales registered with the property registries (INE). Another {home_inheritances_2025} homes changed hands by inheritance: much Spanish housing wealth is passed down, not bought."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "h-investors",
+      "variant": "item",
+      "group": "mortgages",
+      "tone": "amber",
+      "icon": "building",
+      "title": "Company buyers",
+      "x": -932,
+      "y": 1995,
+      "value": "{investor_home_purchases_2025}",
+      "summary": "homes bought by companies, {company_buyers_share_2025} of purchases",
+      "body": [
+        "Estimate: INE's share of home sales to legal persons applied to all sales; it includes developers and investment funds, not individual landlords or foreign buyers."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "h-renters",
+      "variant": "item",
+      "group": "mortgages",
+      "tone": "amber",
+      "icon": "building-2",
+      "title": "Renters",
+      "x": -608,
+      "y": 1995,
+      "value": "{market_renter_households_share_2025}",
+      "summary": "of households rent at market prices; {housing_cost_overburden_market_renters_2025} of them spend over 40% of income on housing",
+      "body": [
+        "{renter_households_count_2025} renting households. Rents have risen faster than wages, especially in Madrid, Barcelona, the islands and tourist areas, where short-term holiday lets compete for flats. In the EU as a whole, {housing_cost_overburden_market_renters_2025} compares with about one renter in five."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "h-young",
+      "variant": "item",
+      "group": "mortgages",
+      "tone": "amber",
+      "icon": "user-round",
+      "title": "Young owners",
+      "x": -1256,
+      "y": 2215,
+      "value": "{owner_share_age_16_29_2025}",
+      "summary": "of households headed by someone under 30 own their home",
+      "body": [
+        "Young Spaniards leave home later than almost anyone else in Europe; high rents, temporary jobs and youth unemployment ({youth_unemployment_rate}) keep ownership out of reach."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "h-costs",
+      "variant": "item",
+      "group": "mortgages",
+      "tone": "amber",
+      "icon": "wallet",
+      "title": "Housing costs",
+      "x": -932,
+      "y": 2215,
+      "value": "{housing_cost_share_income_2025}",
+      "summary": "of disposable income goes on housing, on average",
+      "body": [
+        "Eurostat's measure: rent or mortgage interest, utilities and upkeep as a share of household income. Only {housing_cost_overburden_mortgage_owners_2025} of owners with a mortgage are overburdened, against {housing_cost_overburden_market_renters_2025} of market renters."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "h-foreclosures",
+      "variant": "item",
+      "group": "mortgages",
+      "tone": "amber",
+      "icon": "gavel",
+      "title": "Foreclosures",
+      "x": -608,
+      "y": 2215,
+      "value": "{home_foreclosures_2025}",
+      "summary": "foreclosures started on homes in 2025; {primary_home_foreclosures_individuals_2025} on family homes",
+      "body": [
+        "A fraction of the wave after 2008, when variable-rate mortgages and mass unemployment cost hundreds of thousands of families their homes."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "ai-datacentres",
+      "variant": "item",
+      "tone": "violet",
+      "icon": "server",
+      "eyebrow": "AI impact · money in and out",
+      "lens": "ai",
+      "title": "Data centres in Aragon",
+      "x": 2082,
+      "y": -330,
+      "value": "{aragon_datacentre_investment_announced}",
+      "summary": "of data-centre investment announced in Aragon; few jobs, imported servers, profits abroad",
+      "body": [
+        "US cloud firms are building some of Europe's largest data-centre campuses in Aragon, drawn by cheap land, water and solar and wind power. Announced projects add up to about {aragon_datacentre_investment_announced}, {aragon_datacentre_investment_filed} of it with an official regional file, for some {aragon_datacentre_capacity_mw} MW of capacity. Amazon Web Services alone plans {aws_spain_investment} by 2033.",
+        "These are announcements over a decade, not 2025 spending. Building them brings construction work; running them needs about {aragon_datacentre_jobs_operation} permanent jobs. The servers and chips are imported ({hightech_goods_imports} of computers and chips in 2025), and the profits go to owners abroad.",
+        "Industry and company data, not official statistics."
+      ],
+      "stats": [
+        {
+          "label": "Investment announced, Aragon",
+          "value": "{aragon_datacentre_investment_announced}"
+        },
+        {
+          "label": "With an official file",
+          "value": "{aragon_datacentre_investment_filed}"
+        },
+        {
+          "label": "AWS plan to 2033",
+          "value": "{aws_spain_investment}"
+        },
+        {
+          "label": "Permanent jobs once running",
+          "value": "{aragon_datacentre_jobs_operation}"
+        },
+        {
+          "label": "Computer and chip imports",
+          "value": "{hightech_goods_imports}"
+        }
+      ]
+    },
+    {
+      "id": "ai-public",
+      "variant": "item",
+      "tone": "blue",
+      "icon": "cpu",
+      "eyebrow": "AI impact · public money",
+      "lens": "ai",
+      "title": "Public AI: ALIA and MareNostrum",
+      "x": 2406,
+      "y": -330,
+      "value": "{ai_national_program_budget}",
+      "summary": "national AI strategy, paid from EU recovery funds; open Spanish-language models",
+      "body": [
+        "The 2024 national AI strategy put {ai_national_program_budget} of public money, mostly NextGenerationEU funds, into AI. It funds ALIA, a family of open language models for Spanish and the co-official languages, trained on the MareNostrum 5 supercomputer in Barcelona, and {marenostrum_ai_investment} to extend MareNostrum's AI capacity.",
+        "Spanish start-ups raised {ai_capital_raised_2025} of venture capital in 2025, {ai_core_capital_2025} of it for AI companies (industry data)."
+      ],
+      "stats": [
+        {
+          "label": "AI strategy 2024",
+          "value": "{ai_national_program_budget}"
+        },
+        {
+          "label": "MareNostrum AI upgrade",
+          "value": "{marenostrum_ai_investment}"
+        },
+        {
+          "label": "Venture money, Spanish tech",
+          "value": "{ai_capital_raised_2025}"
+        },
+        {
+          "label": "Of it, AI",
+          "value": "{ai_core_capital_2025}"
+        }
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "id": "benefits",
+      "from": "government:left@0.25",
+      "to": "households:top@0.3",
+      "labelAt": 0.3,
+      "label": [
+        "pensions and benefits {social_transfers_to_households};",
+        "public pay {compensation_of_employees_general_government}"
+      ],
+      "value": [
+        "social_transfers_to_households",
+        "compensation_of_employees_general_government"
+      ],
+      "note": "Cash benefits in 2025, most of them pensions: {contributory_pensions_spending_2025} of contributory pensions to {pensioners_count_2025} pensioners, plus unemployment benefits ({unemployment_benefits_spending}), sick pay, family benefits and the minimum income. Care given in kind goes to the providers and is shown on the flow to businesses. Public pay is general-government compensation of employees, including teachers and doctors employed by the regions."
+    },
+    {
+      "id": "household-taxes",
+      "from": "households:top@0.75",
+      "to": "government:left@0.75",
+      "labelAt": 0.3,
+      "label": [
+        "income tax and",
+        "contributions {household_direct_taxes_and_contributions}"
+      ],
+      "value": "household_direct_taxes_and_contributions",
+      "note": "Personal income tax (IRPF, {personal_income_tax_total}, withheld from wages and pensions and settled in the yearly return) and social contributions, including the part employers pay ({employers_social_contributions_received})."
+    },
+    {
+      "id": "pensions",
+      "from": "households:top@0.1",
+      "to": "government:left@0.5",
+      "both": true,
+      "kind": "detail",
+      "labelAt": 0.5,
+      "label": [
+        "Social Security: contributions {social_security_contributions_received};",
+        "pensions {contributory_pensions_spending_2025}"
+      ],
+      "note": "The pension loop inside the two flows above: workers and employers pay contributions to Social Security, which pays them out at once as pensions to today's retirees. There is no big pension fund in between; the state tops up the gap from taxes ({social_security_transfers_from_state}). Not drawn to scale because it is already in the other two flows."
+    },
+    {
+      "id": "purchases",
+      "from": "government:right@0.25",
+      "to": "businesses:top@0.7",
+      "labelAt": 0.7,
+      "label": [
+        "buys {government_purchases_from_businesses};",
+        "care and schools {social_transfers_in_kind_purchased}"
+      ],
+      "value": [
+        "government_purchases_from_businesses",
+        "social_transfers_in_kind_purchased"
+      ],
+      "note": "Purchases are goods and services used by government plus public investment ({government_investment}), imports included. Care and schools are what the regions buy for households from private providers: prescriptions at pharmacies, state-funded private schools, care homes. The accounts book it as a benefit in kind to households, but the money goes to the providers."
+    },
+    {
+      "id": "business-taxes",
+      "from": "businesses:top@0.25",
+      "to": "government:right@0.75",
+      "labelAt": 0.7,
+      "label": [
+        "corporate tax {corporate_tax};",
+        "VAT {vat}"
+      ],
+      "value": [
+        "corporate_tax",
+        "vat"
+      ],
+      "note": "Businesses hand over VAT (IVA), but their customers pay it. They also collect excise duties ({excise_duties}) on fuel, alcohol, tobacco and electricity. All taxes on production and imports came to {taxes_on_production_and_imports}."
+    },
+    {
+      "id": "spending",
+      "from": "households:right@0.25",
+      "to": "businesses:left@0.25",
+      "labelAt": 0.32,
+      "label": [
+        "spending",
+        "{private_consumption}"
+      ],
+      "value": "private_consumption"
+    },
+    {
+      "id": "wages",
+      "from": "businesses:left@0.75",
+      "to": "households:right@0.75",
+      "labelAt": 0.32,
+      "label": [
+        "pay {compensation_of_employees_business_sector};",
+        "profits and rent"
+      ],
+      "value": "compensation_of_employees_business_sector",
+      "note": "Compensation of employees paid by businesses in 2025, including employers' social contributions. The self-employed earn profits, not wages: their income is in the operating surplus ({gross_operating_surplus_and_mixed_income}), along with company profits, interest and rent. The minimum wage was {min_wage_monthly_2025} a month in 14 payments."
+    },
+    {
+      "id": "loans",
+      "from": "banks:left@0.75",
+      "to": "households:bottom@0.3",
+      "labelAt": 0.55,
+      "label": [
+        "new mortgages",
+        "{new_mortgages}"
+      ],
+      "value": "new_mortgages",
+      "note": "Home mortgages registered in 2025 (INE). Households owed {household_housing_debt} on mortgages at the end of 2025, and took {new_consumer_loans_2025} of new consumer loans."
+    },
+    {
+      "id": "deposits",
+      "from": "households:bottom@0.75",
+      "to": "banks:left@0.3",
+      "kind": "detail",
+      "labelAt": 0.45,
+      "label": [
+        "deposits {household_deposits}"
+      ],
+      "note": "Households' bank deposits at the end of 2025, a stock. Spaniards keep much of their financial savings in banks, earning {household_deposit_rate_dec_2025} on new deposits in December 2025."
+    },
+    {
+      "id": "public-debt",
+      "from": "government:bottom@0.7",
+      "to": "banks:top@0.7",
+      "both": true,
+      "labelAt": 0.75,
+      "label": [
+        "interest {government_interest_payments_total};",
+        "borrows {general_government_deficit}"
+      ],
+      "value": "government_interest_payments_total",
+      "valueBack": "general_government_deficit",
+      "note": "Interest on the public debt in 2025, and the deficit borrowed, mostly by selling state bonds. Much of the debt is held by the ECB and investors abroad; no split of the interest by creditor is published."
+    },
+    {
+      "id": "business-credit",
+      "from": "banks:right@0.2",
+      "to": "businesses:bottom@0.25",
+      "both": true,
+      "labelAt": 0.4,
+      "label": [
+        "bank credit {business_bank_credit};",
+        "bonds, shares, interest"
+      ],
+      "labelOffset": [
+        10,
+        -46
+      ],
+      "note": "Bank loans to non-financial companies outstanding at the end of 2025, a stock rather than a yearly flow. Companies owe {business_debt} in all."
+    },
+    {
+      "id": "trade",
+      "from": "businesses:bottom@0.7",
+      "to": "rest-of-world:top@0.7",
+      "both": true,
+      "tone": "violet",
+      "labelAt": 0.5,
+      "label": [
+        "exports {exports_goods_services};",
+        "imports {imports_goods_services}"
+      ],
+      "value": "imports_goods_services",
+      "valueBack": "exports_goods_services",
+      "note": "Money flows the opposite way to goods: the world pays Spanish firms for exports, including what tourists spend here ({exports_tourism}), and Spanish buyers pay foreign sellers for imports. National-accounts basis."
+    },
+    {
+      "id": "income-abroad",
+      "from": "rest-of-world:right@0.3",
+      "to": "businesses:right@0.85",
+      "tone": "violet",
+      "bend": 150,
+      "labelAt": 0.5,
+      "label": [
+        "net income from abroad",
+        "{net_income_received_gdp} of GDP"
+      ],
+      "note": "Net primary income in 2025. Gross, {primary_income_received_abroad} was received from abroad, much of it profits of Spanish banks and firms abroad ({fdi_income_receipts} of direct-investment income), and {primary_income_paid_abroad} was paid abroad, {fdi_income_payments} to foreign direct investors and much of the rest as interest on debt held abroad."
+    },
+    {
+      "id": "fdi",
+      "from": "rest-of-world:left@0.5",
+      "to": "banks:right@0.6",
+      "tone": "violet",
+      "labelAt": 0.5,
+      "label": [
+        "direct investment",
+        "{fdi_into_country}"
+      ],
+      "note": "Foreign direct investment into Spain in 2025 (balance of payments). Spanish firms invested {country_fdi_abroad} abroad."
+    },
+    {
+      "id": "eu-funds",
+      "from": "rest-of-world:top@0.2",
+      "to": "government:right@0.6",
+      "tone": "violet",
+      "bend": 200,
+      "labelAt": 0.4,
+      "label": [
+        "EU recovery funds",
+        "{rrf_disbursement_2025_gross}"
+      ],
+      "value": "rrf_disbursement_2025_gross",
+      "note": "NextGenerationEU payments received in 2025: {rrf_grants_disbursed_2025} of grants and {rrf_loans_disbursed_2025} of loans (Ministry of Finance). Grants are spent through the budget; loans add to the public debt."
+    },
+    {
+      "id": "budget-detail",
+      "from": "government:top",
+      "to": "budget:bottom",
+      "kind": "detail",
+      "label": "spends {budget_total}",
+      "note": "General-government spending in 2025 by function (COFOG), IGAE national accounts. Interest on the public debt is shown on its own."
+    },
+    {
+      "id": "industries-detail",
+      "from": "businesses:right",
+      "to": "industries:left",
+      "kind": "detail",
+      "label": [
+        "value added",
+        "{va_total}"
+      ],
+      "note": "Gross value added at basic prices, 2025. Adding taxes on products less subsidies gives GDP ({gdp_nominal})."
+    },
+    {
+      "id": "exports-detail",
+      "from": "rest-of-world:bottom@0.3",
+      "to": "exports:top@0.75",
+      "kind": "detail",
+      "label": [
+        "buys from Spain",
+        "{exports_goods_services}"
+      ]
+    },
+    {
+      "id": "imports-detail",
+      "from": "rest-of-world:bottom@0.7",
+      "to": "imports:top@0.25",
+      "kind": "detail",
+      "label": [
+        "sells to Spain",
+        "{imports_goods_services}"
+      ]
+    },
+    {
+      "id": "cr-detail",
+      "from": "banks:right@0.85",
+      "to": "industries:bottom@0.3",
+      "kind": "detail",
+      "labelAt": 0.82,
+      "label": [
+        "credit to firms {credit_total_business}, end-2025"
+      ],
+      "note": "Bank credit to productive activities by industry (Banco de España); shown when you select an industry."
+    },
+    {
+      "id": "mg-hh",
+      "from": "households:bottom@0.12",
+      "to": "mortgages:right@0.12",
+      "kind": "detail",
+      "label": [
+        "homes and mortgages"
+      ]
+    },
+    {
+      "id": "mg-hh-spend",
+      "from": "households:left@0.5",
+      "to": "spending:right@0.45",
+      "kind": "detail",
+      "label": [
+        "spends {private_consumption}"
+      ]
+    },
+    {
+      "id": "link-gov-public",
+      "from": "government",
+      "to": "i-public",
+      "kind": "detail",
+      "reveal": true,
+      "label": [
+        "pays for most public services"
+      ],
+      "note": "Public administration, defence, public schools and hospitals are government, most of them run by the regions; state-funded private schools, pharmacies and care homes are paid with public money."
+    },
+    {
+      "id": "link-banks-finance",
+      "from": "banks",
+      "to": "i-finance",
+      "kind": "detail",
+      "reveal": true,
+      "label": [
+        "the industry behind it"
+      ],
+      "note": "Banks and insurers are the finance industry: value added {va_finance}."
+    },
+    {
+      "id": "link-economic-construction",
+      "from": "b-economic:bottom@0.8",
+      "to": "i-construction",
+      "kind": "detail",
+      "reveal": true,
+      "label": [
+        "of which transport investment {budget_transport_infrastructure}"
+      ],
+      "note": "Investment in high-speed rail and roads, built mostly by construction firms."
+    },
+    {
+      "id": "link-infocomm-hightech",
+      "from": "i-infocomm",
+      "to": "i-hightech",
+      "kind": "detail",
+      "reveal": true,
+      "label": [
+        "core of high-tech"
+      ],
+      "note": "IT services and telecoms are most of the high-tech estimate; pharmaceuticals, electronics and R&D make up the rest."
+    },
+    {
+      "id": "link-socsec-households",
+      "from": "b-socsec",
+      "to": "households",
+      "kind": "detail",
+      "reveal": true,
+      "label": [
+        "pensions {contributory_pensions_spending_2025}"
+      ],
+      "note": "Contributory pensions paid by Social Security in 2025 to {pensioners_count_2025} pensioners ({pensions_count_2025} pensions, as some people draw two)."
+    },
+    {
+      "id": "link-nextgen-rest",
+      "from": "rest-of-world",
+      "to": "b-nextgen",
+      "kind": "detail",
+      "reveal": true,
+      "tone": "violet",
+      "label": [
+        "from the EU"
+      ],
+      "note": "Paid by the European Commission, which borrows on markets to fund NextGenerationEU."
+    },
+    {
+      "id": "trade-link-i-manufacturing-x-cars",
+      "from": "i-manufacturing",
+      "to": "x-cars",
+      "reveal": true,
+      "tone": "violet",
+      "labelAt": 0.86,
+      "value": "exports_sector_autos_sector",
+      "label": [
+        "cars and parts {exports_sector_autos_sector}"
+      ],
+      "note": "Exports of the automotive sector (customs statistics)."
+    },
+    {
+      "id": "trade-link-i-manufacturing-x-chemicals",
+      "from": "i-manufacturing",
+      "to": "x-chemicals",
+      "reveal": true,
+      "tone": "violet",
+      "labelAt": 0.86,
+      "value": "exports_sector_chemicals",
+      "label": [
+        "chemicals and medicines {exports_sector_chemicals}"
+      ],
+      "note": "Exports of the chemical sector, medicines included (customs statistics)."
+    },
+    {
+      "id": "trade-link-i-agriculture-x-food",
+      "from": "i-agriculture",
+      "to": "x-food",
+      "reveal": true,
+      "tone": "violet",
+      "kind": "detail",
+      "labelAt": 0.86,
+      "label": [
+        "farms and the food industry"
+      ],
+      "note": "Fresh fruit and vegetables go straight from farms; olive oil, ham, wine and processed food through the food industry. Customs statistics do not split the two."
+    },
+    {
+      "id": "trade-link-i-transport-x-transport",
+      "from": "i-transport",
+      "to": "x-transport",
+      "reveal": true,
+      "tone": "violet",
+      "labelAt": 0.86,
+      "value": "svc_exp_transport",
+      "label": [
+        "{svc_exp_transport} of services"
+      ],
+      "note": "Transport services sold abroad (balance of payments)."
+    },
+    {
+      "id": "trade-link-i-business-x-business",
+      "from": "i-business",
+      "to": "x-business",
+      "reveal": true,
+      "tone": "violet",
+      "labelAt": 0.86,
+      "value": "svc_exp_business",
+      "label": [
+        "{svc_exp_business} of services"
+      ],
+      "note": "Other business services sold abroad (balance of payments)."
+    },
+    {
+      "id": "trade-link-i-infocomm-x-ict",
+      "from": "i-infocomm",
+      "to": "x-ict",
+      "reveal": true,
+      "tone": "violet",
+      "labelAt": 0.86,
+      "value": "svc_exp_ict",
+      "label": [
+        "{svc_exp_ict} of services"
+      ],
+      "note": "Telecom, computer and information services sold abroad (balance of payments)."
+    },
+    {
+      "id": "link-accommodation-tourism",
+      "from": "i-accommodation",
+      "to": "x-tourism",
+      "kind": "detail",
+      "reveal": true,
+      "label": [
+        "visitors pay"
+      ],
+      "note": "Spending by foreign visitors in hotels, restaurants, shops and museums counts as a service export ({exports_tourism})."
+    },
+    {
+      "id": "link-mining-energy",
+      "from": "i-mining",
+      "to": "m-energy",
+      "kind": "detail",
+      "reveal": true,
+      "tone": "violet",
+      "label": [
+        "oil and gas bought abroad"
+      ],
+      "note": "Sun and wind make most electricity, but oil for transport and gas for industry and heating are imported."
+    },
+    {
+      "id": "link-energy-fuels",
+      "from": "m-energy",
+      "to": "x-energy",
+      "kind": "detail",
+      "reveal": true,
+      "label": [
+        "refined and sold on"
+      ],
+      "note": "Refineries turn imported crude into fuels, part of them exported."
+    },
+    {
+      "id": "trade-link-businesses-m-inputs",
+      "from": "businesses",
+      "to": "m-inputs",
+      "reveal": true,
+      "tone": "violet",
+      "labelAt": 0.86,
+      "value": "imports_raw_materials",
+      "label": [
+        "inputs {imports_raw_materials}"
+      ],
+      "note": "Imported materials and parts used by Spanish industries, energy excluded (customs statistics)."
+    },
+    {
+      "id": "trade-link-households-m-travel",
+      "from": "s-abroad",
+      "to": "m-travel",
+      "kind": "detail",
+      "reveal": true,
+      "label": [
+        "the same trips, counted as imports"
+      ],
+      "note": "Residents' spending abroad is part of household consumption ({cons_abroad}) and appears in the balance of payments as travel imports ({svc_imp_travel}); the two measures differ."
+    },
+    {
+      "id": "link-cars-imports",
+      "from": "m-cars",
+      "to": "i-manufacturing",
+      "kind": "detail",
+      "reveal": true,
+      "tone": "violet",
+      "label": [
+        "parts for Spanish plants"
+      ],
+      "note": "Car plants import engines, electronics and other components and export finished cars."
+    },
+    {
+      "id": "b-welfare-to-households",
+      "from": "b-welfare:bottom@0.25",
+      "to": "households:top@0.5",
+      "reveal": true,
+      "value": [
+        "split_welfare_wages",
+        "split_welfare_transfers_households"
+      ],
+      "label": [
+        "wages {split_welfare_wages}; benefits {split_welfare_transfers_households}"
+      ],
+      "labelAt": 0.42,
+      "note": "General government, 2025, IGAE national accounts by function (COFOG) and transaction. Wages are compensation of government employees in this function; benefits are paid in cash or as care bought for households."
+    },
+    {
+      "id": "b-welfare-to-businesses",
+      "from": "b-welfare:bottom@0.6",
+      "to": "businesses:top@0.45",
+      "reveal": true,
+      "value": [
+        "split_welfare_purchases",
+        "split_welfare_transfers_business"
+      ],
+      "label": [
+        "purchases {split_welfare_purchases}; subsidies {split_welfare_transfers_business}"
+      ],
+      "labelAt": 0.42,
+      "note": "General government, 2025, IGAE national accounts by function (COFOG) and transaction. Purchases are goods and services used plus investment; subsidies are paid to producers."
+    },
+    {
+      "id": "b-health-to-households",
+      "from": "b-health:bottom@0.25",
+      "to": "households:top@0.5",
+      "reveal": true,
+      "value": [
+        "split_health_wages",
+        "split_health_transfers_households"
+      ],
+      "label": [
+        "wages {split_health_wages}; benefits {split_health_transfers_households}"
+      ],
+      "labelAt": 0.42,
+      "note": "General government, 2025, IGAE national accounts by function (COFOG) and transaction. Wages are compensation of government employees in this function; benefits are paid in cash or as care bought for households."
+    },
+    {
+      "id": "b-health-to-businesses",
+      "from": "b-health:bottom@0.6",
+      "to": "businesses:top@0.45",
+      "reveal": true,
+      "value": [
+        "split_health_purchases",
+        "split_health_transfers_business"
+      ],
+      "label": [
+        "purchases {split_health_purchases}; subsidies {split_health_transfers_business}"
+      ],
+      "labelAt": 0.42,
+      "note": "General government, 2025, IGAE national accounts by function (COFOG) and transaction. Purchases are goods and services used plus investment; subsidies are paid to producers."
+    },
+    {
+      "id": "b-education-to-households",
+      "from": "b-education:bottom@0.25",
+      "to": "households:top@0.5",
+      "reveal": true,
+      "value": [
+        "split_education_wages",
+        "split_education_transfers_households"
+      ],
+      "label": [
+        "wages {split_education_wages}; benefits {split_education_transfers_households}"
+      ],
+      "labelAt": 0.42,
+      "note": "General government, 2025, IGAE national accounts by function (COFOG) and transaction. Wages are compensation of government employees in this function; benefits are paid in cash or as care bought for households."
+    },
+    {
+      "id": "b-education-to-businesses",
+      "from": "b-education:bottom@0.6",
+      "to": "businesses:top@0.45",
+      "reveal": true,
+      "value": [
+        "split_education_purchases",
+        "split_education_transfers_business"
+      ],
+      "label": [
+        "purchases {split_education_purchases}; subsidies {split_education_transfers_business}"
+      ],
+      "labelAt": 0.42,
+      "note": "General government, 2025, IGAE national accounts by function (COFOG) and transaction. Purchases are goods and services used plus investment; subsidies are paid to producers."
+    },
+    {
+      "id": "b-admin-to-households",
+      "from": "b-admin:bottom@0.25",
+      "to": "households:top@0.5",
+      "reveal": true,
+      "value": [
+        "split_public_order_wages"
+      ],
+      "label": [
+        "wages {split_public_order_wages}"
+      ],
+      "labelAt": 0.42,
+      "note": "General government, 2025, IGAE national accounts by function (COFOG) and transaction. Wages are compensation of government employees in this function; benefits are paid in cash or as care bought for households."
+    },
+    {
+      "id": "b-admin-to-businesses",
+      "from": "b-admin:bottom@0.6",
+      "to": "businesses:top@0.45",
+      "reveal": true,
+      "value": [
+        "split_public_order_purchases",
+        "split_public_order_transfers_business"
+      ],
+      "label": [
+        "purchases {split_public_order_purchases}; subsidies {split_public_order_transfers_business}"
+      ],
+      "labelAt": 0.42,
+      "note": "General government, 2025, IGAE national accounts by function (COFOG) and transaction. Purchases are goods and services used plus investment; subsidies are paid to producers."
+    },
+    {
+      "id": "b-economic-to-households",
+      "from": "b-economic:bottom@0.25",
+      "to": "households:top@0.5",
+      "reveal": true,
+      "value": [
+        "split_infrastructure_wages"
+      ],
+      "label": [
+        "wages {split_infrastructure_wages}"
+      ],
+      "labelAt": 0.42,
+      "note": "General government, 2025, IGAE national accounts by function (COFOG) and transaction. Wages are compensation of government employees in this function; benefits are paid in cash or as care bought for households."
+    },
+    {
+      "id": "b-economic-to-businesses",
+      "from": "b-economic:bottom@0.6",
+      "to": "businesses:top@0.45",
+      "reveal": true,
+      "value": [
+        "split_infrastructure_purchases",
+        "split_infrastructure_transfers_business"
+      ],
+      "label": [
+        "purchases {split_infrastructure_purchases}; subsidies {split_infrastructure_transfers_business}"
+      ],
+      "labelAt": 0.42,
+      "note": "General government, 2025, IGAE national accounts by function (COFOG) and transaction. Purchases are goods and services used plus investment; subsidies are paid to producers."
+    },
+    {
+      "id": "b-other-to-households",
+      "from": "b-other:bottom@0.25",
+      "to": "households:top@0.5",
+      "reveal": true,
+      "value": [
+        "split_other_wages",
+        "split_other_transfers_households"
+      ],
+      "label": [
+        "wages {split_other_wages}; benefits {split_other_transfers_households}"
+      ],
+      "labelAt": 0.42,
+      "note": "General government, 2025, IGAE national accounts by function (COFOG) and transaction. Wages are compensation of government employees in this function; benefits are paid in cash or as care bought for households."
+    },
+    {
+      "id": "b-other-to-businesses",
+      "from": "b-other:bottom@0.6",
+      "to": "businesses:top@0.45",
+      "reveal": true,
+      "value": [
+        "split_other_purchases",
+        "split_other_transfers_business"
+      ],
+      "label": [
+        "purchases {split_other_purchases}; subsidies {split_other_transfers_business}"
+      ],
+      "labelAt": 0.42,
+      "note": "General government, 2025, IGAE national accounts by function (COFOG) and transaction. Purchases are goods and services used plus investment; subsidies are paid to producers."
+    },
+    {
+      "id": "b-defense-to-households",
+      "from": "b-defense:bottom@0.25",
+      "to": "households:top@0.5",
+      "reveal": true,
+      "value": [
+        "split_defense_wages"
+      ],
+      "label": [
+        "wages {split_defense_wages}"
+      ],
+      "labelAt": 0.42,
+      "note": "General government, 2025, IGAE national accounts by function (COFOG) and transaction. Wages are compensation of government employees in this function; benefits are paid in cash or as care bought for households."
+    },
+    {
+      "id": "b-defense-to-businesses",
+      "from": "b-defense:bottom@0.6",
+      "to": "businesses:top@0.45",
+      "reveal": true,
+      "value": [
+        "split_defense_purchases",
+        "split_defense_transfers_business"
+      ],
+      "label": [
+        "purchases {split_defense_purchases}; subsidies {split_defense_transfers_business}"
+      ],
+      "labelAt": 0.42,
+      "note": "General government, 2025, IGAE national accounts by function (COFOG) and transaction. Purchases are goods and services used plus investment; subsidies are paid to producers."
+    },
+    {
+      "id": "b-interest-to-banks",
+      "from": "b-interest:bottom@0.45",
+      "to": "banks:top@0.5",
+      "reveal": true,
+      "value": "split_interest_interest",
+      "label": [
+        "interest {split_interest_interest}"
+      ],
+      "labelAt": 0.42,
+      "note": "Interest on Spanish state bonds (Bonos and Obligaciones del Estado), regional debt and other public debt, paid to holders at home and abroad."
+    },
+    {
+      "id": "b-health-care",
+      "from": "b-health:bottom@0.85",
+      "to": "i-public",
+      "reveal": true,
+      "kind": "detail",
+      "labelAt": 0.3,
+      "label": [
+        "of which care bought {split_health_in_kind_care}"
+      ],
+      "note": "Prescriptions dispensed by private pharmacies and hospital and outpatient care bought from private providers. Part of the benefits flow to households in the accounts, but paid to the providers."
+    },
+    {
+      "id": "b-education-concertados",
+      "from": "b-education:bottom@0.85",
+      "to": "i-public",
+      "reveal": true,
+      "kind": "detail",
+      "labelAt": 0.3,
+      "label": [
+        "state-funded private schools {split_education_in_kind_concerted_schools}"
+      ],
+      "note": "Payments to colegios concertados: privately run schools that teach for free under an agreement with the region."
+    },
+    {
+      "id": "b-welfare-care",
+      "from": "b-welfare:bottom@0.85",
+      "to": "i-public",
+      "reveal": true,
+      "kind": "detail",
+      "labelAt": 0.3,
+      "label": [
+        "of which care in kind {split_welfare_in_kind_care}"
+      ],
+      "note": "Places in care homes, home help and other services under the dependency law, bought from private providers."
+    },
+    {
+      "id": "wb-i-hightech",
+      "from": "i-hightech",
+      "to": "households",
+      "reveal": true,
+      "showFor": "from",
+      "value": "wagebill_hightech",
+      "label": [
+        "wages {wagebill_hightech}",
+        "{employees_hightech} employees"
+      ],
+      "note": "Wages and salaries in the high-tech industries, 2024 (estimate, national accounts). Overlaps the industries it cuts across."
+    },
+    {
+      "id": "wb-i-manufacturing",
+      "from": "i-manufacturing",
+      "to": "households",
+      "reveal": true,
+      "showFor": "from",
+      "value": "wagebill_manufacturing",
+      "label": [
+        "wages {wagebill_manufacturing}",
+        "{empjobs_manufacturing} jobs"
+      ],
+      "note": "Wages and salaries in this industry, 2025 (national accounts): gross pay before tax, without employers' social contributions. The self-employed are not included. Pay per job averages the two extra annual payments over twelve months."
+    },
+    {
+      "id": "wb-i-wholesale",
+      "from": "i-wholesale",
+      "to": "households",
+      "reveal": true,
+      "showFor": "from",
+      "value": "wagebill_wholesale_retail",
+      "label": [
+        "wages {wagebill_wholesale_retail}",
+        "{empjobs_wholesale_retail} jobs"
+      ],
+      "note": "Wages and salaries in this industry, 2025 (national accounts): gross pay before tax, without employers' social contributions. The self-employed are not included. Pay per job averages the two extra annual payments over twelve months."
+    },
+    {
+      "id": "wb-i-business",
+      "from": "i-business",
+      "to": "households",
+      "reveal": true,
+      "showFor": "from",
+      "value": "wagebill_business_services",
+      "label": [
+        "wages {wagebill_business_services}",
+        "{empjobs_business_services} jobs"
+      ],
+      "note": "Wages and salaries in this industry, 2025 (national accounts): gross pay before tax, without employers' social contributions. The self-employed are not included. Pay per job averages the two extra annual payments over twelve months."
+    },
+    {
+      "id": "wb-i-public",
+      "from": "i-public",
+      "to": "households",
+      "reveal": true,
+      "showFor": "from",
+      "value": "wagebill_public_services",
+      "label": [
+        "wages {wagebill_public_services}",
+        "{empjobs_public_services} jobs"
+      ],
+      "note": "Wages and salaries in this industry, 2025 (national accounts): gross pay before tax, without employers' social contributions. The self-employed are not included. Pay per job averages the two extra annual payments over twelve months."
+    },
+    {
+      "id": "wb-i-realestate",
+      "from": "i-realestate",
+      "to": "households",
+      "reveal": true,
+      "showFor": "from",
+      "value": "wagebill_real_estate",
+      "label": [
+        "wages {wagebill_real_estate}",
+        "{empjobs_real_estate} jobs"
+      ],
+      "note": "Wages and salaries in this industry, 2025 (national accounts): gross pay before tax, without employers' social contributions. The self-employed are not included. Pay per job averages the two extra annual payments over twelve months."
+    },
+    {
+      "id": "wb-i-construction",
+      "from": "i-construction",
+      "to": "households",
+      "reveal": true,
+      "showFor": "from",
+      "value": "wagebill_construction",
+      "label": [
+        "wages {wagebill_construction}",
+        "{empjobs_construction} jobs"
+      ],
+      "note": "Wages and salaries in this industry, 2025 (national accounts): gross pay before tax, without employers' social contributions. The self-employed are not included. Pay per job averages the two extra annual payments over twelve months."
+    },
+    {
+      "id": "wb-i-finance",
+      "from": "i-finance",
+      "to": "households",
+      "reveal": true,
+      "showFor": "from",
+      "value": "wagebill_finance",
+      "label": [
+        "wages {wagebill_finance}",
+        "{empjobs_finance} jobs"
+      ],
+      "note": "Wages and salaries in this industry, 2025 (national accounts): gross pay before tax, without employers' social contributions. The self-employed are not included. Pay per job averages the two extra annual payments over twelve months."
+    },
+    {
+      "id": "wb-i-infocomm",
+      "from": "i-infocomm",
+      "to": "households",
+      "reveal": true,
+      "showFor": "from",
+      "value": "wagebill_info_comm",
+      "label": [
+        "wages {wagebill_info_comm}",
+        "{empjobs_info_comm} jobs"
+      ],
+      "note": "Wages and salaries in this industry, 2025 (national accounts): gross pay before tax, without employers' social contributions. The self-employed are not included. Pay per job averages the two extra annual payments over twelve months."
+    },
+    {
+      "id": "wb-i-transport",
+      "from": "i-transport",
+      "to": "households",
+      "reveal": true,
+      "showFor": "from",
+      "value": "wagebill_transport",
+      "label": [
+        "wages {wagebill_transport}",
+        "{empjobs_transport} jobs"
+      ],
+      "note": "Wages and salaries in this industry, 2025 (national accounts): gross pay before tax, without employers' social contributions. The self-employed are not included. Pay per job averages the two extra annual payments over twelve months."
+    },
+    {
+      "id": "wb-i-mining",
+      "from": "i-mining",
+      "to": "households",
+      "reveal": true,
+      "showFor": "from",
+      "value": "wagebill_mining_energy",
+      "label": [
+        "wages {wagebill_mining_energy}",
+        "{empjobs_mining_energy} jobs"
+      ],
+      "note": "Wages and salaries in this industry, 2025 (national accounts): gross pay before tax, without employers' social contributions. The self-employed are not included. Pay per job averages the two extra annual payments over twelve months."
+    },
+    {
+      "id": "wb-i-other",
+      "from": "i-other",
+      "to": "households",
+      "reveal": true,
+      "showFor": "from",
+      "value": "wagebill_other",
+      "label": [
+        "wages {wagebill_other}",
+        "{empjobs_other} jobs"
+      ],
+      "note": "Wages and salaries in this industry, 2025 (national accounts): gross pay before tax, without employers' social contributions. The self-employed are not included. Pay per job averages the two extra annual payments over twelve months."
+    },
+    {
+      "id": "wb-i-accommodation",
+      "from": "i-accommodation",
+      "to": "households",
+      "reveal": true,
+      "showFor": "from",
+      "value": "wagebill_accommodation_food",
+      "label": [
+        "wages {wagebill_accommodation_food}",
+        "{empjobs_accommodation_food} jobs"
+      ],
+      "note": "Wages and salaries in this industry, 2025 (national accounts): gross pay before tax, without employers' social contributions. The self-employed are not included. Pay per job averages the two extra annual payments over twelve months."
+    },
+    {
+      "id": "wb-i-agriculture",
+      "from": "i-agriculture",
+      "to": "households",
+      "reveal": true,
+      "showFor": "from",
+      "value": "wagebill_agriculture",
+      "label": [
+        "wages {wagebill_agriculture}",
+        "{empjobs_agriculture} jobs"
+      ],
+      "note": "Wages and salaries in this industry, 2025 (national accounts): gross pay before tax, without employers' social contributions. The self-employed are not included. Pay per job averages the two extra annual payments over twelve months."
+    },
+    {
+      "id": "cr-i-wholesale",
+      "from": "banks",
+      "to": "i-wholesale",
+      "reveal": true,
+      "showFor": "to",
+      "kind": "detail",
+      "tone": "gray",
+      "label": [
+        "bank credit {credit_wholesale_retail}, end-2025"
+      ],
+      "note": "Bank loans outstanding to firms in this industry at the end of 2025 (Banco de España, financing of productive activities); a stock, not a yearly flow."
+    },
+    {
+      "id": "cr-i-accommodation",
+      "from": "banks",
+      "to": "i-accommodation",
+      "reveal": true,
+      "showFor": "to",
+      "kind": "detail",
+      "tone": "gray",
+      "label": [
+        "bank credit {credit_accommodation_food}, end-2025"
+      ],
+      "note": "Bank loans outstanding to firms in this industry at the end of 2025 (Banco de España, financing of productive activities); a stock, not a yearly flow."
+    },
+    {
+      "id": "cr-i-realestate",
+      "from": "banks",
+      "to": "i-realestate",
+      "reveal": true,
+      "showFor": "to",
+      "kind": "detail",
+      "tone": "gray",
+      "label": [
+        "bank credit {credit_real_estate}, end-2025"
+      ],
+      "note": "Bank loans outstanding to firms in this industry at the end of 2025 (Banco de España, financing of productive activities); a stock, not a yearly flow."
+    },
+    {
+      "id": "cr-i-construction",
+      "from": "banks",
+      "to": "i-construction",
+      "reveal": true,
+      "showFor": "to",
+      "kind": "detail",
+      "tone": "gray",
+      "label": [
+        "bank credit {credit_construction}, end-2025"
+      ],
+      "note": "Bank loans outstanding to firms in this industry at the end of 2025 (Banco de España, financing of productive activities); a stock, not a yearly flow."
+    },
+    {
+      "id": "cr-i-transport",
+      "from": "banks",
+      "to": "i-transport",
+      "reveal": true,
+      "showFor": "to",
+      "kind": "detail",
+      "tone": "gray",
+      "label": [
+        "bank credit {credit_transport}, end-2025"
+      ],
+      "note": "Bank loans outstanding to firms in this industry at the end of 2025 (Banco de España, financing of productive activities); a stock, not a yearly flow."
+    },
+    {
+      "id": "cr-i-agriculture",
+      "from": "banks",
+      "to": "i-agriculture",
+      "reveal": true,
+      "showFor": "to",
+      "kind": "detail",
+      "tone": "gray",
+      "label": [
+        "bank credit {credit_agriculture}, end-2025"
+      ],
+      "note": "Bank loans outstanding to firms in this industry at the end of 2025 (Banco de España, financing of productive activities); a stock, not a yearly flow."
+    },
+    {
+      "id": "cr-i-manufacturing",
+      "from": "banks",
+      "to": "i-manufacturing",
+      "reveal": true,
+      "showFor": "to",
+      "kind": "detail",
+      "tone": "gray",
+      "label": [
+        "bank credit {credit_industry}, end-2025"
+      ],
+      "note": "Bank loans outstanding to firms in this industry at the end of 2025 (Banco de España, financing of productive activities); a stock, not a yearly flow. Covers all industry: manufacturing, energy, mining and water."
+    },
+    {
+      "id": "sp-s-housing",
+      "from": "s-housing",
+      "to": "i-realestate",
+      "reveal": true,
+      "showFor": "from",
+      "value": "cons_housing",
+      "label": [
+        "{cons_housing}"
+      ],
+      "note": "Household spending on this product goes mainly to this industry. Spending is classified by product, so the match to industries is approximate."
+    },
+    {
+      "id": "sp-s-food",
+      "from": "s-food",
+      "to": "i-wholesale",
+      "reveal": true,
+      "showFor": "from",
+      "value": "cons_food_bev_tobacco",
+      "label": [
+        "{cons_food_bev_tobacco}"
+      ],
+      "note": "Household spending on this product goes mainly to this industry. Spending is classified by product, so the match to industries is approximate."
+    },
+    {
+      "id": "sp-s-restaurants",
+      "from": "s-restaurants",
+      "to": "i-accommodation",
+      "reveal": true,
+      "showFor": "from",
+      "value": "cons_restaurants_hotels",
+      "label": [
+        "{cons_restaurants_hotels}"
+      ],
+      "note": "Household spending on this product goes mainly to this industry. Spending is classified by product, so the match to industries is approximate."
+    },
+    {
+      "id": "sp-s-finance",
+      "from": "s-finance",
+      "to": "i-finance",
+      "reveal": true,
+      "showFor": "from",
+      "value": "cons_finance_insurance",
+      "label": [
+        "{cons_finance_insurance}"
+      ],
+      "note": "Household spending on this product goes mainly to this industry. Spending is classified by product, so the match to industries is approximate."
+    },
+    {
+      "id": "sp-s-recreation",
+      "from": "s-recreation",
+      "to": "i-other",
+      "reveal": true,
+      "showFor": "from",
+      "value": "cons_recreation_services",
+      "label": [
+        "{cons_recreation_services}"
+      ],
+      "note": "Household spending on this product goes mainly to this industry. Spending is classified by product, so the match to industries is approximate."
+    },
+    {
+      "id": "sp-s-energy",
+      "from": "s-energy",
+      "to": "i-mining",
+      "reveal": true,
+      "showFor": "from",
+      "value": "cons_fuel_electricity_water",
+      "label": [
+        "{cons_fuel_electricity_water}"
+      ],
+      "note": "Household spending on this product goes mainly to this industry. Spending is classified by product, so the match to industries is approximate."
+    },
+    {
+      "id": "sp-s-hobbies",
+      "from": "s-hobbies",
+      "to": "i-wholesale",
+      "reveal": true,
+      "showFor": "from",
+      "value": "cons_recreation_goods",
+      "label": [
+        "{cons_recreation_goods}"
+      ],
+      "note": "Household spending on this product goes mainly to this industry. Spending is classified by product, so the match to industries is approximate."
+    },
+    {
+      "id": "sp-s-health",
+      "from": "s-health",
+      "to": "i-public",
+      "reveal": true,
+      "showFor": "from",
+      "value": "cons_health",
+      "label": [
+        "{cons_health}"
+      ],
+      "note": "Household spending on this product goes mainly to this industry. Spending is classified by product, so the match to industries is approximate."
+    },
+    {
+      "id": "sp-s-furniture",
+      "from": "s-furniture",
+      "to": "i-wholesale",
+      "reveal": true,
+      "showFor": "from",
+      "value": "cons_furniture",
+      "label": [
+        "{cons_furniture}"
+      ],
+      "note": "Household spending on this product goes mainly to this industry. Spending is classified by product, so the match to industries is approximate."
+    },
+    {
+      "id": "sp-s-transport",
+      "from": "s-transport",
+      "to": "i-transport",
+      "reveal": true,
+      "showFor": "from",
+      "value": "cons_transport_services",
+      "label": [
+        "{cons_transport_services}"
+      ],
+      "note": "Household spending on this product goes mainly to this industry. Spending is classified by product, so the match to industries is approximate."
+    },
+    {
+      "id": "sp-s-personal",
+      "from": "s-personal",
+      "to": "i-other",
+      "reveal": true,
+      "showFor": "from",
+      "value": "cons_personal_care",
+      "label": [
+        "{cons_personal_care}"
+      ],
+      "note": "Household spending on this product goes mainly to this industry. Spending is classified by product, so the match to industries is approximate."
+    },
+    {
+      "id": "sp-s-communications",
+      "from": "s-communications",
+      "to": "i-infocomm",
+      "reveal": true,
+      "showFor": "from",
+      "value": "cons_communications",
+      "label": [
+        "{cons_communications}"
+      ],
+      "note": "Household spending on this product goes mainly to this industry. Spending is classified by product, so the match to industries is approximate."
+    },
+    {
+      "id": "sp-s-care",
+      "from": "s-care",
+      "to": "i-public",
+      "reveal": true,
+      "showFor": "from",
+      "value": "cons_social_work",
+      "label": [
+        "{cons_social_work}"
+      ],
+      "note": "Household spending on this product goes mainly to this industry. Spending is classified by product, so the match to industries is approximate."
+    },
+    {
+      "id": "sp-s-education",
+      "from": "s-education",
+      "to": "i-public",
+      "reveal": true,
+      "showFor": "from",
+      "value": "cons_education",
+      "label": [
+        "{cons_education}"
+      ],
+      "note": "Household spending on this product goes mainly to this industry. Spending is classified by product, so the match to industries is approximate."
+    },
+    {
+      "id": "sp-s-car-running",
+      "from": "s-car-running",
+      "to": "i-wholesale",
+      "reveal": true,
+      "showFor": "from",
+      "value": "cons_vehicle_running",
+      "label": [
+        "{cons_vehicle_running}"
+      ],
+      "note": "Household spending on this product goes mainly to this industry. Spending is classified by product, so the match to industries is approximate."
+    },
+    {
+      "id": "sp-s-abroad",
+      "from": "s-abroad",
+      "to": "rest-of-world",
+      "reveal": true,
+      "showFor": "from",
+      "tone": "violet",
+      "value": "cons_abroad",
+      "label": [
+        "{cons_abroad}"
+      ],
+      "note": "Spent abroad by Spanish residents: it goes straight to the rest of the world."
+    },
+    {
+      "id": "sp-s-clothing",
+      "from": "s-clothing",
+      "to": "m-consumer",
+      "reveal": true,
+      "showFor": "from",
+      "kind": "detail",
+      "tone": "violet",
+      "label": [
+        "mostly imported"
+      ],
+      "note": "Most clothing is made in Asia, Morocco and Turkey, including much of what Spanish fashion groups sell."
+    },
+    {
+      "id": "sp-s-vehicles",
+      "from": "s-vehicles",
+      "to": "m-cars",
+      "reveal": true,
+      "showFor": "from",
+      "kind": "detail",
+      "tone": "violet",
+      "label": [
+        "mostly imported models"
+      ],
+      "note": "Spain exports most of the cars it builds and imports most of the cars it buys."
+    },
+    {
+      "id": "mg-banks-new",
+      "from": "banks",
+      "to": "h-new",
+      "reveal": true,
+      "value": "new_mortgages_volume_2025",
+      "label": [
+        "lends {new_mortgages_volume_2025}"
+      ],
+      "note": "Home mortgages registered in 2025 (INE), almost all from banks."
+    },
+    {
+      "id": "mg-euribor",
+      "from": "banks",
+      "to": "h-variable",
+      "kind": "detail",
+      "reveal": true,
+      "label": [
+        "Euribor resets payments"
+      ],
+      "note": "Variable-rate payments follow the 12-month Euribor, which follows ECB rates."
+    },
+    {
+      "id": "mg-new-builders",
+      "from": "h-new",
+      "to": "i-construction",
+      "kind": "detail",
+      "reveal": true,
+      "label": [
+        "pays for homes"
+      ],
+      "note": "Loan money pays for new homes (to builders and developers) and existing ones (to sellers)."
+    },
+    {
+      "id": "mg-investors-realestate",
+      "from": "h-investors",
+      "to": "i-realestate",
+      "kind": "detail",
+      "reveal": true,
+      "label": [
+        "landlords and funds"
+      ],
+      "note": "Companies buying homes are counted in real estate, which owes banks {credit_real_estate} (end-2025)."
+    },
+    {
+      "id": "ai-dc",
+      "from": "rest-of-world:right@0.7",
+      "to": "ai-datacentres:bottom@0.5",
+      "lens": "ai",
+      "tone": "violet",
+      "bend": 260,
+      "labelAt": 0.5,
+      "label": [
+        "US cloud firms build",
+        "{aragon_datacentre_investment_announced} announced"
+      ],
+      "note": "Announced investment in Aragon data centres (Fundación Basilio Paraíso, Sep 2026, industry data). Not 2025 spending, so the flow has no width."
+    },
+    {
+      "id": "ai-gov",
+      "from": "government:right@0.12",
+      "to": "ai-public:left@0.55",
+      "lens": "ai",
+      "tone": "blue",
+      "labelAt": 0.45,
+      "label": [
+        "AI strategy",
+        "{ai_national_program_budget}"
+      ],
+      "note": "Public money for the 2024 national AI strategy, from NextGenerationEU funds; spread over 2024-2025, so it has no width."
+    },
+    {
+      "id": "ai-vc",
+      "from": "rest-of-world:right@0.85",
+      "to": "i-hightech:left@0.6",
+      "lens": "ai",
+      "tone": "blue",
+      "labelAt": 0.5,
+      "bend": 260,
+      "label": [
+        "AI start-up funding {ai_core_capital_2025}",
+        "{ai_investment_foreign_share} from abroad"
+      ],
+      "value": "ai_core_capital_2025",
+      "note": "Venture money raised by Spanish AI start-ups in 2025: {ai_capital_raised_2025} for all Spanish tech, {ai_core_share_of_capital} of it for AI (Dealroom, industry data). About {ai_investment_foreign_share} of all the money came from investors abroad."
+    },
+    {
+      "id": "ai-leak",
+      "from": "i-hightech:top@0.95",
+      "to": "ai-datacentres:bottom@0.15",
+      "lens": "ai",
+      "tone": "violet",
+      "labelAt": 0.7,
+      "labelOffset": [
+        120,
+        0
+      ],
+      "label": "cloud, chips, profits abroad",
+      "note": "Cloud services, imported hardware and the profits of foreign-owned firms leave the economy. Affiliates of foreign multinationals make {foreign_controlled_turnover_share} of business turnover (2024)."
+    }
+  ],
+  "groups": [
+    {
+      "id": "budget",
+      "title": "Budget",
+      "subtitle": "Where government money goes · 2025",
+      "tone": "blue",
+      "x": 267,
+      "y": -948,
+      "w": 1336,
+      "h": 768,
+      "layout": {
+        "side": "top",
+        "cols": 4,
+        "order": [
+          "b-welfare",
+          "b-health",
+          "b-education",
+          "b-admin",
+          "b-economic",
+          "b-other",
+          "b-defense",
+          "b-interest",
+          "b-regions",
+          "b-socsec",
+          "b-nextgen"
+        ]
+      }
+    },
+    {
+      "id": "industries",
+      "title": "Industries",
+      "subtitle": "Value added by industry · 2025",
+      "tone": "green",
+      "x": 2050,
+      "y": -69,
+      "w": 1012,
+      "h": 1208,
+      "layout": {
+        "side": "right",
+        "cols": 3,
+        "order": [
+          "i-accommodation",
+          "i-public",
+          "i-wholesale",
+          "i-manufacturing",
+          "i-realestate",
+          "i-business",
+          "i-hightech",
+          "i-construction",
+          "i-finance",
+          "i-transport",
+          "i-infocomm",
+          "i-other",
+          "i-agriculture",
+          "i-mining"
+        ]
+      }
+    },
+    {
+      "id": "exports",
+      "title": "Exports",
+      "subtitle": "What Spain sells abroad · 2025",
+      "tone": "violet",
+      "x": 171,
+      "y": 1250,
+      "w": 1336,
+      "h": 768,
+      "layout": {
+        "side": "bottom",
+        "cols": 4,
+        "order": [
+          "x-tourism",
+          "x-goods",
+          "x-cars",
+          "x-food",
+          "x-chemicals",
+          "x-capital",
+          "x-consumer",
+          "x-energy",
+          "x-services",
+          "x-business",
+          "x-transport",
+          "x-ict"
+        ]
+      }
+    },
+    {
+      "id": "imports",
+      "title": "Imports",
+      "subtitle": "What Spain buys abroad · 2025",
+      "tone": "violet",
+      "x": 1555,
+      "y": 1250,
+      "w": 1336,
+      "h": 768,
+      "layout": {
+        "side": "bottom",
+        "cols": 4,
+        "order": [
+          "m-goods",
+          "m-energy",
+          "m-inputs",
+          "m-investment",
+          "m-cars",
+          "m-consumer",
+          "m-food",
+          "m-chips",
+          "m-services",
+          "m-business",
+          "m-ip",
+          "m-travel"
+        ]
+      }
+    },
+    {
+      "id": "spending",
+      "title": "Household spending",
+      "subtitle": "What households buy · 2025",
+      "tone": "blue",
+      "x": -1192,
+      "y": -289,
+      "w": 1012,
+      "h": 1648,
+      "layout": {
+        "side": "left",
+        "cols": 3
+      }
+    },
+    {
+      "id": "mortgages",
+      "title": "Homes and mortgages",
+      "subtitle": "Who owns, who lends · 2025",
+      "tone": "amber",
+      "x": -1288,
+      "y": 1455,
+      "w": 1012,
+      "h": 988,
+      "layout": {
+        "side": "left",
+        "cols": 3,
+        "order": [
+          "h-owners",
+          "h-mortgaged",
+          "h-debt",
+          "h-variable",
+          "h-new",
+          "h-prices",
+          "h-sales",
+          "h-investors",
+          "h-renters",
+          "h-young",
+          "h-costs",
+          "h-foreclosures"
+        ]
+      }
+    }
+  ],
+  "about": {
+    "intro": [
+      "A map of how money moves through the Spanish economy: between households, businesses, government, banks and the rest of the world, and down into the budget, industries, trade, household spending and homes.",
+      "Figures are for 2025 and come from official open data: INE (the National Statistics Institute), IGAE and the tax agency, Banco de España and Eurostat. Click any box or flow to see its sources."
+    ],
+    "sources": [
+      {
+        "name": "Eurostat · Main GDP aggregates (nama_10_gdp), Spain",
+        "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_gdp?geo=ES&time=2025&unit=CP_MEUR",
+        "what": "GDP, consumption, exports and imports, as sent by INE"
+      },
+      {
+        "name": "Eurostat · National accounts by industry (nama_10_a64), Spain",
+        "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_a64?geo=ES&time=2025&unit=CP_MEUR&na_item=B1G&na_item=D11",
+        "what": "Value added, employment and wages by industry"
+      },
+      {
+        "name": "IGAE · General government accounts by function (COFOG)",
+        "url": "https://www.igae.pap.hacienda.gob.es/sitios/igae/es-ES/Contabilidad/ContabilidadNacional/Publicaciones/Paginas/Publicaciones.aspx",
+        "what": "Budget by function, split into wages, purchases and benefits; taxes"
+      },
+      {
+        "name": "Eurostat · Government finance by subsector (gov_10a_main), Spain",
+        "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10a_main?geo=ES&time=2025&unit=MIO_EUR",
+        "what": "Revenue, spending and deficit of the state, regions, councils and Social Security"
+      },
+      {
+        "name": "AEAT · Annual tax revenue report 2025",
+        "url": "https://sede.agenciatributaria.gob.es/static_files/AEAT/Estudios/Estadisticas/Informes_Estadisticos/Informes_Anuales_de_Recaudacion_Tributaria/Ejercicio_2025/Cuadros_IART25_es_es.xlsx",
+        "what": "Income tax on wages and pensions"
+      },
+      {
+        "name": "Seguridad Social · Pensions, December 2025",
+        "url": "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/inclusion/Paginas/2025/261225-pensiones-diciembre.aspx",
+        "what": "Pensions, pensioners and average pension"
+      },
+      {
+        "name": "INE · Frontur and Egatur 2025",
+        "url": "https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736176996",
+        "what": "Foreign tourists and their spending"
+      },
+      {
+        "name": "Ministerio de Economía · Foreign trade report, December 2025",
+        "url": "https://comercio.gob.es/ImportacionExportacion/Informes_Estadisticas/Historico_Informes/Mensuales/2025/2025-12_Informe_Mensual_Comercio_Exterior.pdf",
+        "what": "Goods trade by sector and partner"
+      },
+      {
+        "name": "Eurostat · Balance of payments (bop_c6_a), Spain",
+        "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/bop_c6_a?geo=ES&time=2025&currency=MIO_EUR&partner=WRL_REST&sector10=S1&sectpart=S1&bop_item=CA&bop_item=IN1",
+        "what": "Current account, tourism, income paid and received"
+      },
+      {
+        "name": "Eurostat · Input-output table 2022, Spain (naio_10_cp1700)",
+        "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/naio_10_cp1700?geo=ES&unit=MIO_EUR&stk_flow=DOM&time=2022",
+        "what": "Ripple effects: import content, value added, wages, jobs"
+      },
+      {
+        "name": "INE · Mortgage statistics 2025",
+        "url": "https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736170236",
+        "what": "New mortgages, fixed and variable rates"
+      },
+      {
+        "name": "INE · Living Conditions Survey 2025",
+        "url": "https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736176807",
+        "what": "Home ownership and renting"
+      },
+      {
+        "name": "Banco de España · Statistical Bulletin",
+        "url": "https://www.bde.es/webbe/es/estadisticas/",
+        "what": "Bank credit, mortgage debt, Euribor, credit by industry"
+      },
+      {
+        "name": "Red Eléctrica · REData generation 2025",
+        "url": "https://apidatos.ree.es/es/datos/generacion/estructura-generacion?start_date=2025-01-01T00:00&end_date=2025-12-31T23:59&time_trunc=year",
+        "what": "Electricity from solar, wind and other sources"
+      },
+      {
+        "name": "Ministerio de Hacienda · Recovery plan payments",
+        "url": "https://www.hacienda.gob.es/es-ES/Prensa/Noticias/Paginas/2025/20250808-NP-QUINTO-DESEMBOLSO-PLAN-RECUPERACION.aspx",
+        "what": "NextGenerationEU funds received"
+      },
+      {
+        "name": "Banco de España · Fiscal multipliers in the MTBE model (DO 1709)",
+        "url": "https://www.bde.es/f/webbde/SES/Secciones/Publicaciones/PublicacionesSeriadas/DocumentosOcasionales/17/Fich/do1709e.pdf",
+        "what": "Effect of spending and tax changes on GDP"
+      },
+      {
+        "name": "ECB · Deposit facility rate and euro reference rates",
+        "url": "https://data-api.ecb.europa.eu/service/data/EXR/D.USD.EUR.SP00.A?startPeriod=2025-01-01&endPeriod=2025-12-31&format=csvdata",
+        "what": "Interest rate and the euro-dollar rate"
+      },
+      {
+        "name": "Dealroom · The Spanish Tech Ecosystem Report 2026",
+        "url": "https://capital-riesgo.es/en/articles/spanish-startups-raise-3-1b-in-2025-the-biggest-leap-in-venture-capital-investment-since-2022/",
+        "what": "Venture capital (industry data)"
+      }
+    ],
+    "caveats": [
+      "Tourism is counted in several ways: travel receipts in the balance of payments (used for exports), INE's visitor survey (which adds flights and package trips) and the tourism satellite account (tourism's whole share of GDP, latest 2024).",
+      "Spain is highly decentralised. Regions, councils and Social Security are part of general government; their own totals include transfers between levels, so they add up to more than general-government spending.",
+      "Pensions are paid by Social Security out of current contributions, not by pension funds, so they are inside the government flows. The Social Security loop on the map is a detail of those flows, not extra money.",
+      "Interest rates are set by the European Central Bank for the whole euro area. Spanish mortgage payments follow the 12-month Euribor where the rate is variable.",
+      "Some breakdowns are older than 2025: sub-industries and high-tech (2024), the household balance sheet (2024), the input-output table (2022) and the tourism satellite account (2024). Each is labelled.",
+      "The average home price is our estimate (appraised value per square metre × 90 m²); Spain publishes no official average sale price. The years-of-pay figures rest on it.",
+      "Goods trade is counted three ways (national accounts, Spanish customs, Eurostat Comext); the big flows use the national accounts and the product cards use customs statistics.",
+      "Some numbers are calculated here from published ones, such as the high-tech sector, ripple effects, households with a mortgage and AI exposure by industry. They are marked as derived or Estimate in the source list.",
+      "Flows are gross amounts from different accounts and dates, so they do not add up to a balanced total."
+    ]
+  },
+  "lenses": [
+    {
+      "id": "ai",
+      "button": "AI impact",
+      "buttonShort": "AI",
+      "icon": "trending-up-down",
+      "title": "AI in the Spanish economy",
+      "intro": [
+        "Where AI money comes in, where it spreads, where it leaks abroad, and whose jobs it reaches.",
+        "The cards and flows that carry the story stay lit, and the two cards marked AI exist only here. Industry cards show the share of jobs highly exposed to AI."
+      ],
+      "highlight": {
+        "nodes": [
+          "rest-of-world",
+          "businesses",
+          "households",
+          "government",
+          "industries",
+          "m-chips",
+          "b-nextgen"
+        ],
+        "edges": [
+          "trade",
+          "income-abroad",
+          "wages",
+          "household-taxes",
+          "business-taxes",
+          "industries-detail",
+          "imports-detail",
+          "eu-funds",
+          "wb-i-hightech",
+          "wb-i-infocomm",
+          "link-infocomm-hightech"
+        ]
+      },
+      "overlays": {
+        "i-manufacturing": {
+          "bar": "ai_exposure_manufacturing",
+          "barText": "{ai_exposure_manufacturing} of jobs highly exposed",
+          "stats": [
+            {
+              "label": "Workers in highly exposed jobs",
+              "value": "{ai_exposed_persons_manufacturing}",
+              "note": "estimate"
+            },
+            {
+              "label": "Exposed and at risk of replacement",
+              "value": "{ai_replace_manufacturing}",
+              "note": "share of all jobs, estimate"
+            },
+            {
+              "label": "Firms using AI, 2025",
+              "value": "{ai_firms_using_manufacturing}",
+              "note": "INE via Eurostat"
+            }
+          ],
+          "body": [
+            "Car makers use AI the most in manufacturing ({ai_firms_using_motor_vehicles} of firms)."
+          ]
+        },
+        "i-construction": {
+          "bar": "ai_exposure_construction",
+          "barText": "{ai_exposure_construction} of jobs highly exposed",
+          "stats": [
+            {
+              "label": "Workers in highly exposed jobs",
+              "value": "{ai_exposed_persons_construction}",
+              "note": "estimate"
+            },
+            {
+              "label": "Exposed and at risk of replacement",
+              "value": "{ai_replace_construction}",
+              "note": "share of all jobs, estimate"
+            },
+            {
+              "label": "Firms using AI, 2025",
+              "value": "{ai_firms_using_construction}",
+              "note": "INE via Eurostat"
+            }
+          ],
+          "body": [
+            "Many builders are self-employed; exposure covers all workers, but the what-if wage part covers employees only."
+          ]
+        },
+        "i-wholesale": {
+          "bar": "ai_exposure_wholesale_retail",
+          "barText": "{ai_exposure_wholesale_retail} of jobs highly exposed",
+          "stats": [
+            {
+              "label": "Workers in highly exposed jobs",
+              "value": "{ai_exposed_persons_wholesale_retail}",
+              "note": "estimate"
+            },
+            {
+              "label": "Exposed and at risk of replacement",
+              "value": "{ai_replace_wholesale_retail}",
+              "note": "share of all jobs, estimate"
+            },
+            {
+              "label": "Firms using AI, 2025",
+              "value": "{ai_firms_using_wholesale_retail}",
+              "note": "INE via Eurostat"
+            }
+          ],
+          "body": [
+            "Shop and sales workers are counted as not exposed, so trade is understated."
+          ]
+        },
+        "i-accommodation": {
+          "bar": "ai_exposure_accommodation_food",
+          "barText": "{ai_exposure_accommodation_food} of jobs highly exposed",
+          "stats": [
+            {
+              "label": "Workers in highly exposed jobs",
+              "value": "{ai_exposed_persons_accommodation_food}",
+              "note": "estimate"
+            },
+            {
+              "label": "Exposed and at risk of replacement",
+              "value": "{ai_replace_accommodation_food}",
+              "note": "share of all jobs, estimate"
+            },
+            {
+              "label": "Firms using AI, 2025",
+              "value": "{ai_firms_using_accommodation_food}",
+              "note": "INE via Eurostat"
+            }
+          ],
+          "body": [
+            "Waiters, cooks and cleaners do work AI barely touches, so Spain's biggest tourism industry is among the least exposed. Hotels use AI more ({ai_firms_using_accommodation}), for pricing and bookings."
+          ]
+        },
+        "i-infocomm": {
+          "bar": "ai_exposure_info_comm",
+          "barText": "{ai_exposure_info_comm} of jobs highly exposed",
+          "stats": [
+            {
+              "label": "Workers in highly exposed jobs",
+              "value": "{ai_exposed_persons_info_comm}",
+              "note": "estimate"
+            },
+            {
+              "label": "Exposed and at risk of replacement",
+              "value": "{ai_replace_info_comm}",
+              "note": "share of all jobs, estimate"
+            },
+            {
+              "label": "Firms using AI, 2025",
+              "value": "{ai_firms_using_information_communication}",
+              "note": "INE via Eurostat"
+            }
+          ],
+          "body": []
+        },
+        "i-finance": {
+          "bar": "ai_exposure_finance",
+          "barText": "{ai_exposure_finance} of jobs highly exposed",
+          "stats": [
+            {
+              "label": "Workers in highly exposed jobs",
+              "value": "{ai_exposed_persons_finance}",
+              "note": "estimate"
+            },
+            {
+              "label": "Exposed and at risk of replacement",
+              "value": "{ai_replace_finance}",
+              "note": "share of all jobs, estimate"
+            }
+          ],
+          "body": []
+        },
+        "i-business": {
+          "bar": "ai_exposure_business_services",
+          "barText": "{ai_exposure_business_services} of jobs highly exposed",
+          "stats": [
+            {
+              "label": "Workers in highly exposed jobs",
+              "value": "{ai_exposed_persons_business_services}",
+              "note": "estimate"
+            },
+            {
+              "label": "Exposed and at risk of replacement",
+              "value": "{ai_replace_business_services}",
+              "note": "share of all jobs, estimate"
+            },
+            {
+              "label": "Firms using AI, 2025: professional services",
+              "value": "{ai_firms_using_professional}",
+              "note": "INE via Eurostat"
+            }
+          ],
+          "body": []
+        },
+        "i-transport": {
+          "bar": "ai_exposure_transport",
+          "barText": "{ai_exposure_transport} of jobs highly exposed",
+          "stats": [
+            {
+              "label": "Workers in highly exposed jobs",
+              "value": "{ai_exposed_persons_transport}",
+              "note": "estimate"
+            },
+            {
+              "label": "Exposed and at risk of replacement",
+              "value": "{ai_replace_transport}",
+              "note": "share of all jobs, estimate"
+            },
+            {
+              "label": "Firms using AI, 2025",
+              "value": "{ai_firms_using_transport}",
+              "note": "INE via Eurostat"
+            }
+          ],
+          "body": []
+        },
+        "i-mining": {
+          "bar": "ai_exposure_mining_energy",
+          "barText": "{ai_exposure_mining_energy} of jobs highly exposed",
+          "stats": [
+            {
+              "label": "Workers in highly exposed jobs",
+              "value": "{ai_exposed_persons_mining_energy}",
+              "note": "estimate"
+            },
+            {
+              "label": "Exposed and at risk of replacement",
+              "value": "{ai_replace_mining_energy}",
+              "note": "share of all jobs, estimate"
+            },
+            {
+              "label": "Firms using AI, 2025: energy and water",
+              "value": "{ai_firms_using_energy_water}",
+              "note": "INE via Eurostat"
+            }
+          ],
+          "body": []
+        },
+        "i-other": {
+          "bar": "ai_exposure_other_services",
+          "barText": "{ai_exposure_other_services} of jobs highly exposed",
+          "stats": [
+            {
+              "label": "Workers in highly exposed jobs",
+              "value": "{ai_exposed_persons_other_services}",
+              "note": "estimate"
+            },
+            {
+              "label": "Exposed and at risk of replacement",
+              "value": "{ai_replace_other_services}",
+              "note": "share of all jobs, estimate"
+            }
+          ],
+          "body": [
+            "Covers water and waste, arts and recreation, other services and domestic workers."
+          ]
+        },
+        "i-agriculture": {
+          "bar": "ai_exposure_agriculture",
+          "barText": "{ai_exposure_agriculture} of jobs highly exposed",
+          "stats": [
+            {
+              "label": "Workers in highly exposed jobs",
+              "value": "{ai_exposed_persons_agriculture}",
+              "note": "estimate"
+            },
+            {
+              "label": "Exposed and at risk of replacement",
+              "value": "{ai_replace_agriculture}",
+              "note": "share of all jobs, estimate"
+            }
+          ],
+          "body": []
+        },
+        "i-realestate": {
+          "bar": "ai_exposure_real_estate",
+          "barText": "{ai_exposure_real_estate} of jobs highly exposed",
+          "stats": [
+            {
+              "label": "Workers in highly exposed jobs",
+              "value": "{ai_exposed_persons_real_estate}",
+              "note": "estimate"
+            },
+            {
+              "label": "Exposed and at risk of replacement",
+              "value": "{ai_replace_real_estate}",
+              "note": "share of all jobs, estimate"
+            },
+            {
+              "label": "Firms using AI, 2025",
+              "value": "{ai_firms_using_real_estate}",
+              "note": "INE via Eurostat"
+            }
+          ],
+          "body": [
+            "Left out of the what-if totals: much of this industry's value added is the rent owners would pay themselves, which AI does not change."
+          ]
+        },
+        "i-public": {
+          "bar": "ai_exposure_public_services",
+          "barText": "{ai_exposure_public_services} of jobs highly exposed",
+          "stats": [
+            {
+              "label": "Workers in highly exposed jobs",
+              "value": "{ai_exposed_persons_public_services}",
+              "note": "estimate"
+            },
+            {
+              "label": "Exposed and at risk of replacement",
+              "value": "{ai_replace_public_services}",
+              "note": "share of all jobs, estimate"
+            }
+          ],
+          "body": [
+            "Most exposed jobs here are teachers, doctors and nurses, whom AI is more likely to help than replace. Left out of the what-if totals: public services are measured by what they cost, so time AI saves here does not show up as GDP."
+          ]
+        },
+        "i-hightech": {
+          "barText": "{employees_hightech} employees · {wage_hightech} per job (2024)",
+          "stats": [
+            {
+              "label": "Venture money raised, Spanish tech",
+              "value": "{ai_capital_raised_2025}",
+              "note": "industry data"
+            },
+            {
+              "label": "Of it, AI companies",
+              "value": "{ai_core_capital_2025}"
+            },
+            {
+              "label": "ICT firms using AI, 2025",
+              "value": "{ai_firms_using_ict_sector}",
+              "note": "INE via Eurostat"
+            }
+          ],
+          "body": [
+            "There is no exposure estimate for high-tech as such; information and communication, its core, is {ai_exposure_info_comm} exposed. It overlaps the other industries and is left out of the what-if totals."
+          ]
+        },
+        "households": {
+          "bar": "ai_exposed_share_total",
+          "barText": "{ai_exposed_persons_total} workers in AI-exposed jobs · {ai_exposed_share_total}",
+          "body": [
+            "By our estimate, following the IMF's method, {ai_exposed_share_total} of workers are in jobs highly exposed to AI, well below the Netherlands, because more Spaniards work in hospitality, shops, building, farming and care. For most of the exposed AI is more likely to help: {ai_helped_share_total} of all workers are likely helped and {ai_replace_share_total} are exposed with a real risk of replacement."
+          ],
+          "stats": [
+            {
+              "label": "Workers in exposed jobs",
+              "value": "{ai_exposed_persons_total}",
+              "note": "estimate"
+            },
+            {
+              "label": "Likely helped",
+              "value": "{ai_helped_persons_total}",
+              "note": "estimate"
+            },
+            {
+              "label": "At risk of replacement",
+              "value": "{ai_replace_persons_total}",
+              "note": "estimate"
+            },
+            {
+              "label": "Wages in exposed jobs",
+              "value": "{ai_exposed_wagebill_total}",
+              "note": "estimate"
+            }
+          ]
+        },
+        "government": {
+          "barText": "AI strategy: {ai_national_program_budget}",
+          "body": [
+            "The 2024 AI strategy put {ai_national_program_budget} of mostly EU recovery money into AI, including the ALIA public language models and {marenostrum_ai_investment} for MareNostrum 5.",
+            "Workers in AI-exposed jobs pay about {ai_income_tax_exposed} of income tax (estimate), so changes in their pay matter for the budget."
+          ],
+          "stats": [
+            {
+              "label": "AI strategy 2024",
+              "value": "{ai_national_program_budget}",
+              "note": "EU recovery funds"
+            },
+            {
+              "label": "Income tax from exposed jobs",
+              "value": "{ai_income_tax_exposed}",
+              "note": "estimate"
+            }
+          ]
+        }
+      },
+      "steps": [
+        {
+          "id": "in",
+          "title": "Money in: data centres, EU funds and venture capital",
+          "focus": [
+            "ai-datacentres",
+            "ai-public",
+            "i-hightech"
+          ],
+          "body": [
+            "The biggest AI money coming to Spain is for data centres: about {aragon_datacentre_investment_announced} of projects announced in Aragon, led by Amazon Web Services, drawn by cheap solar and wind power. These are plans over a decade, not 2025 spending.",
+            "The state put {ai_national_program_budget} of EU recovery money into its AI strategy. Spanish start-ups raised {ai_capital_raised_2025} of venture capital, {ai_core_capital_2025} of it for AI companies."
+          ],
+          "stats": [
+            {
+              "label": "Data centres announced, Aragon",
+              "value": "{aragon_datacentre_investment_announced}",
+              "note": "industry data"
+            },
+            {
+              "label": "AI strategy",
+              "value": "{ai_national_program_budget}"
+            },
+            {
+              "label": "Venture money, Spanish tech",
+              "value": "{ai_capital_raised_2025}",
+              "note": "industry data"
+            },
+            {
+              "label": "Of it, AI",
+              "value": "{ai_core_capital_2025}"
+            }
+          ]
+        },
+        {
+          "id": "spread",
+          "title": "Spreads: wages, taxes and AI use",
+          "focus": [
+            "i-hightech",
+            "i-infocomm",
+            "households",
+            "government"
+          ],
+          "body": [
+            "High-tech industries added {va_hightech} in 2024 by our estimate; their {employees_hightech} employees earn on average {wage_hightech} a month per job, against {wage_total} across the economy.",
+            "{ai_firms_using_2025} of Spanish firms used AI in 2025, up from {ai_firms_using_2024} a year earlier and level with the EU ({ai_firms_using_eu_2025}); in information and communication it was {ai_firms_using_information_communication}. In the Banco de España's own survey, most firms using AI do not expect it to cut jobs."
+          ],
+          "stats": [
+            {
+              "label": "High-tech value added, 2024",
+              "value": "{va_hightech}",
+              "note": "estimate"
+            },
+            {
+              "label": "Firms using AI, 2025",
+              "value": "{ai_firms_using_2025}"
+            },
+            {
+              "label": "EU average",
+              "value": "{ai_firms_using_eu_2025}"
+            },
+            {
+              "label": "Income tax from exposed jobs",
+              "value": "{ai_income_tax_exposed}",
+              "note": "estimate"
+            }
+          ]
+        },
+        {
+          "id": "leak",
+          "title": "Leaks: hardware, cloud and owners abroad",
+          "focus": [
+            "ai-datacentres",
+            "m-chips",
+            "rest-of-world"
+          ],
+          "body": [
+            "Computers and chips worth {hightech_goods_imports} were imported in 2025. The data centres' profits, like those of other foreign-owned firms ({foreign_controlled_turnover_share} of business turnover), mostly go to owners abroad, and Spain pays {svc_imp_ip_charges} a year in licences and royalties.",
+            "Spanish banks and multinationals earn even more abroad, so net income from abroad stayed slightly positive ({net_income_received_gdp} of GDP)."
+          ],
+          "stats": [
+            {
+              "label": "Computer and chip imports",
+              "value": "{hightech_goods_imports}"
+            },
+            {
+              "label": "Foreign-owned share of turnover",
+              "value": "{foreign_controlled_turnover_share}",
+              "note": "2024"
+            },
+            {
+              "label": "Licences paid abroad",
+              "value": "{svc_imp_ip_charges}"
+            },
+            {
+              "label": "Net income from abroad",
+              "value": "{net_income_received_gdp} of GDP"
+            }
+          ]
+        },
+        {
+          "id": "jobs",
+          "title": "Jobs: who is exposed",
+          "focus": [
+            "industries"
+          ],
+          "body": [
+            "By our estimate {ai_exposed_share_total} of workers, about {ai_exposed_persons_total} people, are in jobs highly exposed to AI. For most AI is more likely to help: {ai_helped_share_total} of all workers are likely helped and {ai_replace_share_total}, about {ai_replace_persons_total}, are exposed with a real risk of replacement.",
+            "Exposure is highest in finance ({ai_exposure_finance}) and information and communication ({ai_exposure_info_comm}), lowest in agriculture ({ai_exposure_agriculture}) and hotels and restaurants ({ai_exposure_accommodation_food}). Spain's large tourism and building sectors shield it more than most rich economies; public services ({ai_exposure_public_services}) are highly exposed, but mostly teachers and health staff, whom AI is more likely to help."
+          ],
+          "stats": [
+            {
+              "label": "Workers in exposed jobs",
+              "value": "{ai_exposed_persons_total}",
+              "note": "estimate"
+            },
+            {
+              "label": "Likely helped",
+              "value": "{ai_helped_persons_total}",
+              "note": "estimate"
+            },
+            {
+              "label": "At risk of replacement",
+              "value": "{ai_replace_persons_total}",
+              "note": "estimate"
+            },
+            {
+              "label": "Firms using AI, 2025",
+              "value": "{ai_firms_using_2025}"
+            }
+          ]
+        }
+      ],
+      "scenario": {
+        "title": "What if AI pays off",
+        "label": "Output gain in AI-exposed jobs",
+        "max": 5,
+        "step": 0.25,
+        "body": [
+          "Suppose AI lets people in exposed jobs produce more in the same hours. For comparison, the OECD's main scenarios put AI's boost to labour productivity growth at {ai_productivity_oecd_low} to {ai_productivity_oecd_high} a year in the US, and somewhat less elsewhere. None of these is a Spanish forecast."
+        ],
+        "sectors": [
+          {
+            "node": "i-manufacturing",
+            "va": "va_manufacturing",
+            "exposure": "ai_exposure_manufacturing",
+            "wagebill": "wagebill_manufacturing"
+          },
+          {
+            "node": "i-construction",
+            "va": "va_construction",
+            "exposure": "ai_exposure_construction",
+            "wagebill": "wagebill_construction"
+          },
+          {
+            "node": "i-wholesale",
+            "va": "va_wholesale_retail",
+            "exposure": "ai_exposure_wholesale_retail",
+            "wagebill": "wagebill_wholesale_retail"
+          },
+          {
+            "node": "i-accommodation",
+            "va": "va_accommodation_food",
+            "exposure": "ai_exposure_accommodation_food",
+            "wagebill": "wagebill_accommodation_food"
+          },
+          {
+            "node": "i-infocomm",
+            "va": "va_info_comm",
+            "exposure": "ai_exposure_info_comm",
+            "wagebill": "wagebill_info_comm"
+          },
+          {
+            "node": "i-finance",
+            "va": "va_finance",
+            "exposure": "ai_exposure_finance",
+            "wagebill": "wagebill_finance"
+          },
+          {
+            "node": "i-business",
+            "va": "va_business_services",
+            "exposure": "ai_exposure_business_services",
+            "wagebill": "wagebill_business_services"
+          },
+          {
+            "node": "i-transport",
+            "va": "va_transport",
+            "exposure": "ai_exposure_transport",
+            "wagebill": "wagebill_transport"
+          },
+          {
+            "node": "i-mining",
+            "va": "va_mining_energy",
+            "exposure": "ai_exposure_mining_energy",
+            "wagebill": "wagebill_mining_energy"
+          },
+          {
+            "node": "i-other",
+            "va": "va_other",
+            "exposure": "ai_exposure_other_services",
+            "wagebill": "wagebill_other"
+          },
+          {
+            "node": "i-agriculture",
+            "va": "va_agriculture",
+            "exposure": "ai_exposure_agriculture",
+            "wagebill": "wagebill_agriculture"
+          }
+        ],
+        "incomeTaxRate": [
+          "income_tax_on_wages",
+          "compensation_of_employees_total"
+        ],
+        "corporateTaxRate": [
+          "corporate_tax",
+          "gross_operating_surplus_and_mixed_income"
+        ],
+        "importContent": "io_import_content_industry_ict",
+        "domesticValueAdded": "io_domestic_va_share_industry_ict",
+        "targets": {
+          "wages": "households",
+          "tax": "government",
+          "profits": "businesses",
+          "imports": "ai-datacentres"
+        },
+        "note": "A scenario, not a forecast: one year, first round only. It leaves out job losses, prices and who captures the gain. The wage part uses wages and salaries without employers' contributions, and the operating surplus includes the self-employed. Real estate, public services and high-tech are left out of the totals (see their cards)."
+      },
+      "method": [
+        "Exposure: our estimate. No IMF, OECD or Banco de España study publishes AI exposure by industry for Spain, so we apply the IMF's occupation framework (managers, professionals, technicians and clerks are highly exposed; clerks, business and ICT professionals and ICT technicians are at risk of replacement) to Eurostat's 2025 Labour Force Survey by industry and occupation: {ai_exposed_share_total} of workers in all. Industry at-risk shares assume the national mix of professionals, so they are rough.",
+        "Exposure measures what AI could technically do, not what it will do to jobs.",
+        "Funding: Dealroom, The Spanish Tech Ecosystem Report 2026 (industry data). Data-centre figures: Fundación Basilio Paraíso and Amazon Web Services (industry and company data). AI strategy: La Moncloa.",
+        "Firms using AI: INE survey on ICT use in enterprises, via Eurostat.",
+        "What-if: extra value added = gain × exposed share × the industry's 2025 value added. The wage part follows each industry's wages and salaries ÷ value added; the rest is profit. Taxes use average rates (income tax on wages and pensions ÷ compensation of employees; corporate tax ÷ operating surplus). Extra imports use the import content of information and communication (input-output table 2022).",
+        "Figures marked Estimate are derived here; Industry data comes from non-official sources. Everything else is official."
+      ]
+    }
+  ]
+}
