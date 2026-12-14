@@ -1,0 +1,4732 @@
+{
+  "slug": "ireland",
+  "title": "Ireland",
+  "description": "Sectors of the Irish economy and the money flowing between them, from official 2025 data.",
+  "dataset": "ireland-2025",
+  "caption": "2025 · GDP {gdp_nominal}",
+  "nodes": [
+    {
+      "id": "government",
+      "title": "Government",
+      "icon": "landmark",
+      "x": 700,
+      "y": 0,
+      "w": 470,
+      "h": 210,
+      "summary": "Central government, local authorities and the Social Insurance Fund. Runs a surplus on corporation tax from a handful of multinationals and saves part of it",
+      "body": [
+        "In 2025 general government took in {general_government_total_revenue} and spent {general_government_total_expenditure}, a surplus of {general_government_surplus} ({general_government_surplus_pct_gni_star} of GNI*). Gross debt is {gross_public_debt}: {gross_public_debt_pct_gdp} of GDP looks low, but it is {gross_public_debt_pct_gni_star} of GNI*, the measure of the domestic economy.",
+        "Taxes and social contributions came to {total_tax_revenue}. Income tax and USC ({income_tax_on_wages}), corporation tax ({corporate_tax}) and VAT ({vat}) bring in most of it; PRSI social insurance adds {prsi_contributions}. Corporation tax is a quarter of all revenue, paid mostly by a few large US-owned groups.",
+        "The Department of Finance reckons {excess_corporation_tax_2025} of 2025 corporation tax was a windfall the domestic economy does not explain. Without it the budget would have been in deficit by {underlying_balance_excl_excess_ct_2025} ({underlying_balance_excl_excess_ct_pct_gni_2025} of GNI*, Fiscal Council).",
+        "Part of the windfall is saved: the Future Ireland Fund, for the cost of an older population from 2041, held {future_ireland_fund_2025} at the end of 2025, and the Infrastructure, Climate and Nature Fund {icnf_2025}. The Apple state-aid case added {apple_state_aid_total} from escrow in 2024-25."
+      ],
+      "stats": [
+        {
+          "label": "Spending",
+          "value": "{general_government_total_expenditure}"
+        },
+        {
+          "label": "Revenue",
+          "value": "{general_government_total_revenue}"
+        },
+        {
+          "label": "Surplus",
+          "value": "{general_government_surplus_pct_gni_star} of GNI*"
+        },
+        {
+          "label": "Windfall corporation tax",
+          "value": "{excess_corporation_tax_2025}"
+        },
+        {
+          "label": "Gross debt",
+          "value": "{gross_public_debt_pct_gni_star} of GNI*"
+        },
+        {
+          "label": "Tax burden",
+          "value": "{tax_burden_pct_gni_star} of GNI*"
+        }
+      ],
+      "effects": [
+        {
+          "label": "Leaks abroad as imports",
+          "value": "{io_import_content_government_consumption}"
+        },
+        {
+          "label": "Stays as Irish value added",
+          "value": "{io_domestic_va_share_government_consumption}"
+        },
+        {
+          "label": "Ends up as wages",
+          "value": "{io_compensation_share_government_consumption}"
+        },
+        {
+          "label": "Jobs supported",
+          "value": "{io_jobs_per_million_government_consumption}",
+          "note": "head counts, 2024 prices"
+        },
+        {
+          "label": "€1 more government consumption → GDP",
+          "value": "{multiplier_gov_consumption_firgem}",
+          "note": "first year; ESRI FIR-GEM model"
+        }
+      ],
+      "effectsNote": "Per euro of government consumption. Ratios from Eurostat's FIGARO input-output table for 2024 (industry by industry; Ireland publishes no table of its own at Eurostat), including supply chains. Jobs are head counts, the self-employed and farmers included, at 2024 prices. The multiplier is a model simulation (Varthalitis, ESRI, 2019); it is small because so much spending leaks into imports.",
+      "people": "{general_government_employees} work in public administration, schools and health care"
+    },
+    {
+      "id": "households",
+      "title": "Households",
+      "icon": "users",
+      "x": 0,
+      "y": 420,
+      "w": 470,
+      "h": 220,
+      "summary": "They earn, spend, pay income tax, USC and PRSI, and pay rents and mortgages in a short housing market",
+      "body": [
+        "{population_mean} people live in Ireland and {employed_persons} work, {self_employed_persons} of them self-employed. GDP per person is {gdp_per_capita}, but much of it is multinational profit that leaves the country; GNI* per person, {gni_star_per_capita}, is a better guide to living standards.",
+        "Households and non-profits spent {private_consumption}, only {private_consumption%gdp_nominal} of GDP but {private_consumption%gni_star} of GNI*. They saved {household_saving_rate} of disposable income and hold {household_deposits} in deposits and cash.",
+        "They owe {household_debt}, {household_debt%gni_star} of GNI*: after the 2008 crash households paid down debt for years, and mortgage rules now cap a first-time buyer's loan at {lti_limit_ftb} gross income. {owner_households_share_2025} of people live in a home their household owns; {renter_share_2025} rent."
+      ],
+      "stats": [
+        {
+          "label": "Population",
+          "value": "{population_mean}"
+        },
+        {
+          "label": "Employed",
+          "value": "{employed_persons}"
+        },
+        {
+          "label": "Consumption",
+          "value": "{private_consumption}"
+        },
+        {
+          "label": "GNI* per person",
+          "value": "{gni_star_per_capita}"
+        },
+        {
+          "label": "GDP per person",
+          "value": "{gdp_per_capita}"
+        },
+        {
+          "label": "Saving rate",
+          "value": "{household_saving_rate}"
+        },
+        {
+          "label": "Household debt",
+          "value": "{household_debt}"
+        },
+        {
+          "label": "Average monthly pay per employee",
+          "value": "{wage_total}"
+        }
+      ],
+      "effects": [
+        {
+          "label": "Leaks abroad as imports",
+          "value": "{io_import_content_private_consumption}"
+        },
+        {
+          "label": "Stays as Irish value added",
+          "value": "{io_domestic_va_share_private_consumption}"
+        },
+        {
+          "label": "Ends up as wages",
+          "value": "{io_compensation_share_private_consumption}"
+        },
+        {
+          "label": "Jobs supported",
+          "value": "{io_jobs_per_million_private_consumption}",
+          "note": "head counts, 2024 prices"
+        },
+        {
+          "label": "their spending → imports",
+          "value": "{private_consumption*io_import_content_private_consumption}"
+        }
+      ],
+      "effectsNote": "Per euro households spend. Ratios from Eurostat's FIGARO input-output table for 2024 (industry by industry; Ireland publishes no table of its own at Eurostat), including supply chains. Jobs are head counts, the self-employed and farmers included, at 2024 prices. Taxes on imported products count as taxes here, not imports.",
+      "people": "{population_mean} people · {employed_persons} at work"
+    },
+    {
+      "id": "businesses",
+      "title": "Businesses",
+      "icon": "factory",
+      "x": 1400,
+      "y": 420,
+      "w": 470,
+      "h": 220,
+      "summary": "Irish farms, pubs and builders side by side with the European bases of Pfizer, Apple, Google, Meta, Intel and Medtronic",
+      "body": [
+        "Ireland has two economies. Foreign-owned multinationals dominate sectors that made {mne_gva} of value added, {mne_gva_share} of the total: pharma, medical devices, chips, software and digital services, and aircraft leasing. The rest of the economy made {domestic_gva}.",
+        "Businesses paid {compensation_of_employees_business_sector} to employees, but their operating surplus was {gross_operating_surplus_and_mixed_income}, {gross_operating_surplus_and_mixed_income%gdp_nominal} of GDP: the profits that US groups book in Ireland on patents, software and brands, often moved here and written down over years ({ip_depreciation} of depreciation on IP in 2025).",
+        "Most of that profit belongs to foreign owners: {fdi_income_payments} was paid or owed to foreign direct investors in 2025. The 12.5% corporation tax on what stays here (15% for the largest groups from 2024) is why Ireland has a budget surplus."
+      ],
+      "stats": [
+        {
+          "label": "Pay to employees",
+          "value": "{compensation_of_employees_business_sector}"
+        },
+        {
+          "label": "Operating surplus",
+          "value": "{gross_operating_surplus_and_mixed_income}"
+        },
+        {
+          "label": "Exports",
+          "value": "{exports_goods_services}"
+        },
+        {
+          "label": "Multinational share of value added",
+          "value": "{mne_gva_share}"
+        },
+        {
+          "label": "Profits to foreign owners",
+          "value": "{fdi_income_payments}"
+        },
+        {
+          "label": "Debt (loans and bonds)",
+          "value": "{business_debt}"
+        }
+      ],
+      "effects": [
+        {
+          "label": "Leaks abroad as imports",
+          "value": "{io_import_content_investment}"
+        },
+        {
+          "label": "Stays as Irish value added",
+          "value": "{io_domestic_va_share_investment}"
+        },
+        {
+          "label": "Ends up as wages",
+          "value": "{io_compensation_share_investment}"
+        },
+        {
+          "label": "Jobs supported",
+          "value": "{io_jobs_per_million_investment}",
+          "note": "head counts, 2024 prices"
+        }
+      ],
+      "effectsNote": "Per euro of investment. Ratios from Eurostat's FIGARO input-output table for 2024 (industry by industry; Ireland publishes no table of its own at Eurostat), including supply chains. Jobs are head counts, the self-employed and farmers included, at 2024 prices. Investment in Ireland includes imported intellectual property and aircraft, so three quarters of it leaks abroad.",
+      "people": "{employed_persons} at work in all industries, {self_employed_persons} self-employed"
+    },
+    {
+      "id": "banks",
+      "title": "Banks, funds and markets",
+      "icon": "vault",
+      "x": 700,
+      "y": 860,
+      "w": 470,
+      "h": 210,
+      "summary": "Three domestic banks lend for homes; the IFSC funds industry manages money for the world; the ECB sets rates",
+      "body": [
+        "Interest rates are set in Frankfurt: the ECB's deposit rate was {policy_rate_year_end} at the end of 2025. The Central Bank of Ireland supervises the banks and sets the mortgage rules: loans capped at {lti_limit_ftb} gross income for first-time buyers and {lti_limit_ssb} for movers, and at {max_ltv_rule} of the home's value.",
+        "Irish banks hold {household_mortgage_debt_banks} of mortgages; {mortgage_fixed_share_stock_2025} of owner-occupier mortgages are on fixed rates, and {mortgage_tracker_stock_2025} of trackers from before 2008 remain. New mortgages drawn down in 2025: {new_mortgages}.",
+        "The International Financial Services Centre in Dublin hosts funds and lessors with assets far bigger than the economy: Irish-domiciled funds paid {fund_income_paid_abroad} of income to investors abroad, and aircraft lessors own {aircraft_leasing_fleet_value} of planes."
+      ],
+      "stats": [
+        {
+          "label": "ECB deposit rate, end-2025",
+          "value": "{policy_rate_year_end}"
+        },
+        {
+          "label": "Bank mortgage loans",
+          "value": "{household_mortgage_debt_banks}"
+        },
+        {
+          "label": "New mortgages",
+          "value": "{new_mortgages}"
+        },
+        {
+          "label": "Household deposits",
+          "value": "{household_deposits}"
+        },
+        {
+          "label": "Future Ireland Fund",
+          "value": "{future_ireland_fund_2025}"
+        },
+        {
+          "label": "Pension and insurance savings",
+          "value": "{household_pension_entitlements}"
+        }
+      ],
+      "people": "{mortgage_households_count_2025} owner-occupier mortgage accounts"
+    },
+    {
+      "id": "rest-of-world",
+      "title": "Rest of the world",
+      "icon": "globe",
+      "x": 1400,
+      "y": 860,
+      "w": 470,
+      "h": 210,
+      "tone": "violet",
+      "summary": "Buys {exports_goods_services} of Irish goods and services, {exports_goods_services%gdp_nominal} of GDP, sells {imports_goods_services}, and collects {net_primary_income_paid} of net income",
+      "body": [
+        "The United States takes {exports_goods_share_us} of Irish goods exports, {exports_to_us}, most of it medicines ({exports_pharma_to_us}). Services exports are larger still: {svc_exp_ict} of computer and information services sold by the European headquarters of US tech firms.",
+        "The money flows back: Irish subsidiaries paid {svc_imp_ip_charges} in royalties and licence fees and {svc_imp_rnd} for R&D, and {fdi_income_payments} of profits went to foreign owners. Net, {net_primary_income_paid} of income, {net_income_account_gdp} of GDP, left the country.",
+        "The current account shows a surplus of {current_account_balance}; CSO's modified current account, without these multinational flows, is {modified_current_account}. Britain remains the land bridge and a main supplier of fuel and groceries: {imports_goods_share_uk} of goods imports."
+      ],
+      "stats": [
+        {
+          "label": "Exports",
+          "value": "{exports_goods_services}"
+        },
+        {
+          "label": "Imports",
+          "value": "{imports_goods_services}"
+        },
+        {
+          "label": "Current account",
+          "value": "{current_account_balance}"
+        },
+        {
+          "label": "Modified current account",
+          "value": "{modified_current_account}"
+        },
+        {
+          "label": "Net income paid abroad",
+          "value": "{net_income_account_gdp} of GDP"
+        },
+        {
+          "label": "Goods exports to the US",
+          "value": "{exports_goods_share_us}"
+        }
+      ],
+      "effects": [
+        {
+          "label": "Leaks abroad as imports",
+          "value": "{io_import_content_exports}"
+        },
+        {
+          "label": "Stays as Irish value added",
+          "value": "{io_domestic_va_share_exports}"
+        },
+        {
+          "label": "Ends up as wages",
+          "value": "{io_compensation_share_exports}"
+        },
+        {
+          "label": "Jobs supported",
+          "value": "{io_jobs_per_million_exports}",
+          "note": "head counts, 2024 prices"
+        },
+        {
+          "label": "exports → imports used to make them",
+          "value": "{exports_goods_services*io_import_content_exports}"
+        }
+      ],
+      "effectsNote": "Per euro of exports. Ratios from Eurostat's FIGARO input-output table for 2024 (industry by industry; Ireland publishes no table of its own at Eurostat), including supply chains. Jobs are head counts, the self-employed and farmers included, at 2024 prices. Irish value added in exports includes multinational profits that are paid abroad."
+    },
+    {
+      "id": "b-health",
+      "variant": "item",
+      "group": "budget",
+      "tone": "blue",
+      "icon": "heart-pulse",
+      "title": "Health",
+      "x": 137,
+      "y": -848,
+      "value": "{budget_health}",
+      "summary": "The HSE: public hospitals, GPs under the medical card, medicines",
+      "share": "budget_health/budget_total",
+      "body": [
+        "The Health Service Executive employs most hospital staff directly, so wages ({split_health_wages}) and supplies ({split_health_purchases}) dominate. Hospital services alone took {budget_hospitals}.",
+        "It also buys {split_health_in_kind_care} of care and medicines from GPs, pharmacies and private providers for medical-card holders. Health is funded from general taxation; there is no health contribution."
+      ],
+      "flowsOf": "budget_health",
+      "effects": [
+        {
+          "label": "wages spent by households → imports",
+          "value": "{split_health_wages*io_import_content_private_consumption}",
+          "note": "if all spent"
+        },
+        {
+          "label": "€1 more public pay → GDP",
+          "value": "{multiplier_public_wages_firgem}",
+          "note": "first year, FIR-GEM model"
+        }
+      ],
+      "effectsNote": "Split by type of spending: Eurostat COFOG by transaction, 2024, the latest year published for Ireland.",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "b-pensions",
+      "variant": "item",
+      "group": "budget",
+      "tone": "blue",
+      "icon": "hand-heart",
+      "title": "Pensions",
+      "x": 461,
+      "y": -848,
+      "value": "{budget_pensions}",
+      "summary": "State Pension and public-service pensions",
+      "share": "budget_pensions/budget_total",
+      "body": [
+        "Old age took {budget_old_age} in 2024. The State Pension is a flat weekly payment funded by PRSI through the Social Insurance Fund; public servants also get occupational pensions from the State.",
+        "Social protection statistics put old-age benefits at {social_protection_old_age_2025} in 2025."
+      ],
+      "flowsOf": "budget_pensions",
+      "effects": [
+        {
+          "label": "benefits spent by pensioners → imports",
+          "value": "{split_pensions_transfers_households*io_import_content_private_consumption}",
+          "note": "if all spent"
+        },
+        {
+          "label": "€1 more transfers → GDP",
+          "value": "{multiplier_transfers_firgem}",
+          "note": "first year, FIR-GEM model"
+        }
+      ],
+      "effectsNote": "Split by type of spending: Eurostat COFOG by transaction, 2024, the latest year published for Ireland.",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "b-welfare",
+      "variant": "item",
+      "group": "budget",
+      "tone": "blue",
+      "icon": "hand-helping",
+      "title": "Other social protection",
+      "x": 785,
+      "y": -848,
+      "value": "{budget_welfare}",
+      "summary": "Illness and disability, jobseekers, housing support, carers",
+      "share": "budget_welfare/budget_total",
+      "body": [
+        "Sickness and disability took {budget_sickness_disability}, unemployment {budget_unemployment} and housing support {budget_housing_benefits} in 2024.",
+        "Housing support is mostly the Housing Assistance Payment (HAP): the State pays private landlords part of the rent of social-housing tenants."
+      ],
+      "flowsOf": "budget_welfare",
+      "effects": [
+        {
+          "label": "wages spent by households → imports",
+          "value": "{split_welfare_wages*io_import_content_private_consumption}",
+          "note": "if all spent"
+        }
+      ],
+      "effectsNote": "Split by type of spending: Eurostat COFOG by transaction, 2024, the latest year published for Ireland.",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "b-education",
+      "variant": "item",
+      "group": "budget",
+      "tone": "blue",
+      "icon": "graduation-cap",
+      "title": "Education",
+      "x": 1109,
+      "y": -848,
+      "value": "{budget_education}",
+      "summary": "Primary and secondary schools, universities, further education",
+      "share": "budget_education/budget_total",
+      "body": [
+        "Most schools are owned by churches and boards but paid by the State, so teachers' pay ({split_education_wages}) is most of the bill."
+      ],
+      "flowsOf": "budget_education",
+      "effects": [
+        {
+          "label": "wages spent by households → imports",
+          "value": "{split_education_wages*io_import_content_private_consumption}",
+          "note": "if all spent"
+        }
+      ],
+      "effectsNote": "Split by type of spending: Eurostat COFOG by transaction, 2024, the latest year published for Ireland.",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "b-family",
+      "variant": "item",
+      "group": "budget",
+      "tone": "blue",
+      "icon": "baby",
+      "title": "Family and children",
+      "x": 1433,
+      "y": -848,
+      "value": "{budget_family}",
+      "summary": "Child Benefit, childcare subsidies, maternity and parent's benefit",
+      "share": "budget_family/budget_total",
+      "body": [
+        "Child Benefit is paid for every child regardless of income. Family benefits came to {social_protection_family_2025} in 2025 on the social-protection measure."
+      ],
+      "flowsOf": "budget_family",
+      "effects": [
+        {
+          "label": "benefits spent by families → imports",
+          "value": "{split_family_transfers_households*io_import_content_private_consumption}",
+          "note": "if all spent"
+        }
+      ],
+      "effectsNote": "Split by type of spending: Eurostat COFOG by transaction, 2024, the latest year published for Ireland.",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "b-admin",
+      "variant": "item",
+      "group": "budget",
+      "tone": "blue",
+      "icon": "scale",
+      "title": "Administration and public order",
+      "x": 137,
+      "y": -628,
+      "value": "{budget_public_order}",
+      "summary": "Government departments, Revenue, courts, An Garda Síochána, prisons",
+      "share": "budget_public_order/budget_total",
+      "body": [
+        "The Garda Síochána (police) cost {budget_police}. Includes Ireland's contribution to the EU budget ({government_eu_own_resources} in 2025)."
+      ],
+      "flowsOf": "budget_public_order",
+      "effects": [
+        {
+          "label": "wages spent by households → imports",
+          "value": "{split_public_order_wages*io_import_content_private_consumption}",
+          "note": "if all spent"
+        }
+      ],
+      "effectsNote": "Split by type of spending: Eurostat COFOG by transaction, 2024, the latest year published for Ireland.",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "b-economic",
+      "variant": "item",
+      "group": "budget",
+      "tone": "blue",
+      "icon": "train-front",
+      "title": "Economy and transport",
+      "x": 461,
+      "y": -628,
+      "value": "{budget_infrastructure}",
+      "summary": "Roads, rail and buses, energy, farming and enterprise support",
+      "share": "budget_infrastructure/budget_total",
+      "body": [
+        "Transport took {budget_transport}, of which {budget_transport_infrastructure} was investment. Enterprise agencies (IDA Ireland, Enterprise Ireland) and farm schemes are here too."
+      ],
+      "flowsOf": "budget_infrastructure",
+      "effects": [
+        {
+          "label": "wages spent by households → imports",
+          "value": "{split_infrastructure_wages*io_import_content_private_consumption}",
+          "note": "if all spent"
+        },
+        {
+          "label": "€1 more public investment → GDP",
+          "value": "{multiplier_public_investment_firgem}",
+          "note": "first year, FIR-GEM model"
+        }
+      ],
+      "effectsNote": "Split by type of spending: Eurostat COFOG by transaction, 2024, the latest year published for Ireland.",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "b-housing",
+      "variant": "item",
+      "group": "budget",
+      "tone": "blue",
+      "icon": "house",
+      "title": "Housing and communities",
+      "x": 785,
+      "y": -628,
+      "value": "{budget_housing}",
+      "summary": "Social housing built by local authorities and housing bodies, water",
+      "share": "budget_housing/budget_total",
+      "body": [
+        "Mostly investment: {split_housing_purchases} of purchases and building. Rent support for tenants of private landlords is under Other social protection."
+      ],
+      "flowsOf": "budget_housing",
+      "effects": [
+        {
+          "label": "wages spent by households → imports",
+          "value": "{split_housing_wages*io_import_content_private_consumption}",
+          "note": "if all spent"
+        }
+      ],
+      "effectsNote": "Split by type of spending: Eurostat COFOG by transaction, 2024, the latest year published for Ireland.",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "b-other",
+      "variant": "item",
+      "group": "budget",
+      "tone": "blue",
+      "icon": "trees",
+      "title": "Environment, recreation, culture",
+      "x": 1109,
+      "y": -628,
+      "value": "{budget_other}",
+      "summary": "Waste, environment, sport, culture, broadcasting",
+      "share": "budget_other/budget_total",
+      "body": [],
+      "flowsOf": "budget_other",
+      "effects": [
+        {
+          "label": "wages spent by households → imports",
+          "value": "{split_other_wages*io_import_content_private_consumption}",
+          "note": "if all spent"
+        }
+      ],
+      "effectsNote": "Split by type of spending: Eurostat COFOG by transaction, 2024, the latest year published for Ireland.",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "b-defense",
+      "variant": "item",
+      "group": "budget",
+      "tone": "red",
+      "icon": "shield",
+      "title": "Defence",
+      "x": 1433,
+      "y": -628,
+      "value": "{budget_defense}",
+      "summary": "The Defence Forces; Ireland is militarily neutral and not in NATO",
+      "share": "budget_defense/budget_total",
+      "body": [
+        "{defense_pct_gdp_cofog_2024} of GDP in 2024 (COFOG), among the lowest in Europe. Mostly pay ({split_defense_wages})."
+      ],
+      "flowsOf": "budget_defense",
+      "effects": [
+        {
+          "label": "wages spent by households → imports",
+          "value": "{split_defense_wages*io_import_content_private_consumption}",
+          "note": "if all spent"
+        }
+      ],
+      "effectsNote": "Split by type of spending: Eurostat COFOG by transaction, 2024, the latest year published for Ireland.",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "b-interest",
+      "variant": "item",
+      "group": "budget",
+      "tone": "blue",
+      "icon": "percent",
+      "title": "Interest",
+      "x": 137,
+      "y": -408,
+      "value": "{budget_interest}",
+      "summary": "Interest on the public debt, 2024; {government_interest_payments_total} in 2025",
+      "share": "budget_interest/budget_total",
+      "body": [
+        "Interest is low: {government_interest_payments_total} in 2025, {government_interest_payments_total%gni_star} of GNI*."
+      ],
+      "flowsOf": "budget_interest",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "b-windfall",
+      "variant": "item",
+      "group": "budget",
+      "tone": "amber",
+      "icon": "trending-up",
+      "title": "Corporation tax windfall",
+      "x": 461,
+      "y": -408,
+      "value": "{excess_corporation_tax_2025}",
+      "summary": "of 2025 corporation tax the domestic economy does not explain (Department of Finance)",
+      "body": [
+        "Corporation tax brought {corporate_tax} in 2025 on the national-accounts basis; the Exchequer received {exchequer_corporation_tax_2025} in cash, of which {apple_cjeu_receipts_2025} was the last of the Apple money.",
+        "The Department of Finance and the Fiscal Council treat {excess_corporation_tax_2025} of it as a windfall that could vanish if a few firms move profits elsewhere. Without it, the 2025 budget balance was {underlying_balance_excl_excess_ct_2025}."
+      ],
+      "stats": [
+        {
+          "label": "Corporation tax (ESA)",
+          "value": "{corporate_tax}"
+        },
+        {
+          "label": "Exchequer receipts incl. Apple",
+          "value": "{exchequer_corporation_tax_2025}"
+        },
+        {
+          "label": "Windfall share",
+          "value": "{excess_corporation_tax_2025%corporate_tax}"
+        },
+        {
+          "label": "Balance without windfall",
+          "value": "{underlying_balance_excl_excess_ct_pct_gni_2025} of GNI*"
+        }
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "b-funds",
+      "variant": "item",
+      "group": "budget",
+      "tone": "amber",
+      "icon": "piggy-bank",
+      "title": "State savings funds",
+      "x": 785,
+      "y": -408,
+      "value": "{future_ireland_fund_2025}",
+      "summary": "in the Future Ireland Fund at end-2025, plus {icnf_2025} in the Infrastructure, Climate and Nature Fund",
+      "body": [
+        "Set up in 2024 to save part of the windfall. The Future Ireland Fund gets 0.8% of GDP a year ({future_ireland_fund_contribution_2025} in 2025) and cannot be spent before 2041, when pensions and health care for an older population will cost more.",
+        "The Infrastructure, Climate and Nature Fund gets {icnf_contribution_2025} a year, for a downturn or for climate and nature projects. The Apple state-aid money ({apple_state_aid_total}) went to the Exchequer in 2024-25.",
+        "The Fiscal Council warns that planned contributions of {funds_contributions_2026_2030} over 2026-2030 are bigger than the surpluses, so the State will partly borrow to save."
+      ],
+      "stats": [
+        {
+          "label": "Future Ireland Fund",
+          "value": "{future_ireland_fund_2025}"
+        },
+        {
+          "label": "ICNF",
+          "value": "{icnf_2025}"
+        },
+        {
+          "label": "Paid in, 2025",
+          "value": "{future_ireland_fund_contribution_2025}"
+        },
+        {
+          "label": "Apple money",
+          "value": "{apple_state_aid_total}"
+        }
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "i-hightech",
+      "variant": "item",
+      "group": "industries",
+      "tone": "amber",
+      "icon": "cpu",
+      "title": "Multinational sector",
+      "x": 2082,
+      "y": 31,
+      "value": "{va_hightech}",
+      "summary": "Value added in sectors dominated by foreign-owned multinationals; {va_hightech_share_pct} of GDP",
+      "share": "va_hightech/va_total",
+      "body": [
+        "CSO splits the economy into sectors dominated by foreign-owned multinationals and the rest. The multinational part, mostly pharma, medical devices, chips, software and digital services and aircraft leasing, made {va_hightech}. It cuts across the other cards and is not added to the total.",
+        "It employs relatively few people: pharma {emp_mfg_pharma}, electronics {emp_mfg_electronics}, medical devices {emp_mfg_medical_devices}, IT services {emp_it_services}. CSO keeps value added for pharma, electronics and software confidential to protect individual firms."
+      ],
+      "effects": [
+        {
+          "label": "Pharma: import content",
+          "value": "{io_import_content_industry_pharma}"
+        },
+        {
+          "label": "Pharma: wages per euro of demand",
+          "value": "{io_compensation_share_industry_pharma}"
+        },
+        {
+          "label": "Pharma: jobs per €1m",
+          "value": "{io_jobs_per_million_industry_pharma}",
+          "note": "head counts, 2024 prices"
+        }
+      ],
+      "effectsNote": "Pharmaceuticals (C21) shown as the largest multinational industry. Ratios from Eurostat's FIGARO input-output table for 2024 (industry by industry; Ireland publishes no table of its own at Eurostat), including supply chains. Jobs are head counts, the self-employed and farmers included, at 2024 prices.",
+      "people": "{employees_hightech} employees in pharma, electronics, telecoms, IT and R&D",
+      "stats": [
+        {
+          "label": "High-tech employees",
+          "value": "{employees_hightech}"
+        },
+        {
+          "label": "Share of value added",
+          "value": "{mne_gva_share}"
+        },
+        {
+          "label": "Profits paid to foreign owners",
+          "value": "{fdi_income_payments}"
+        },
+        {
+          "label": "Royalties paid abroad",
+          "value": "{svc_imp_ip_charges}"
+        }
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "i-manufacturing",
+      "variant": "item",
+      "group": "industries",
+      "tone": "green",
+      "icon": "factory",
+      "title": "Manufacturing",
+      "x": 2406,
+      "y": 31,
+      "value": "{va_manufacturing}",
+      "summary": "Medicines, medical devices, chips, food and drink",
+      "share": "va_manufacturing/va_total",
+      "body": [
+        "Manufacturing is almost a third of value added, but most of it is the profit of foreign-owned pharma and tech groups on patents held in Ireland, including goods made under contract abroad. Value added per worker is {va_per_worker_manufacturing}.",
+        "Pharmaceuticals employ {emp_mfg_pharma} people, medical devices and other manufacturing {emp_mfg_medical_devices} (value added {va_mfg_medical_devices}), electronics including Intel's chip plant {emp_mfg_electronics}. Irish-owned food and drink firms added {va_mfg_food} with {emp_mfg_food} workers."
+      ],
+      "effects": [
+        {
+          "label": "Import content",
+          "value": "{io_import_content_industry_manufacturing}"
+        },
+        {
+          "label": "Irish value added",
+          "value": "{io_domestic_va_share_industry_manufacturing}"
+        },
+        {
+          "label": "Wages",
+          "value": "{io_compensation_share_industry_manufacturing}"
+        },
+        {
+          "label": "Jobs supported",
+          "value": "{io_jobs_per_million_industry_manufacturing}",
+          "note": "head counts, 2024 prices"
+        },
+        {
+          "label": "Output multiplier",
+          "value": "{io_output_multiplier_industry_manufacturing}"
+        },
+        {
+          "label": "Years of pay for an average home",
+          "value": "{mortgage_years_pay_manufacturing}",
+          "note": "gross pay per employee"
+        }
+      ],
+      "effectsNote": "Per euro of final demand for this industry's output. Ratios from Eurostat's FIGARO input-output table for 2024 (industry by industry; Ireland publishes no table of its own at Eurostat), including supply chains. Jobs are head counts, the self-employed and farmers included, at 2024 prices. Home: average 2025 market price of a home (CSO, {home_avg_price_2025}) ÷ a year of average gross pay per employee here.",
+      "people": "{emp_manufacturing} employed · {wage_manufacturing}",
+      "stats": [
+        {
+          "label": "Employed (incl. self-employed)",
+          "value": "{emp_manufacturing}"
+        },
+        {
+          "label": "Employees",
+          "value": "{empjobs_manufacturing}"
+        },
+        {
+          "label": "Average monthly pay per employee",
+          "value": "{wage_manufacturing}"
+        },
+        {
+          "label": "Value added per worker",
+          "value": "{va_per_worker_manufacturing}"
+        }
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "i-infocomm",
+      "variant": "item",
+      "group": "industries",
+      "tone": "green",
+      "icon": "network",
+      "title": "Information and communication",
+      "x": 2730,
+      "y": 31,
+      "value": "{va_info_comm}",
+      "summary": "The European headquarters of Google, Meta, Microsoft, Apple, TikTok",
+      "share": "va_info_comm/va_total",
+      "body": [
+        "Digital advertising, cloud and software sales across Europe and beyond are booked by the Dublin subsidiaries of US tech firms, which is why Ireland sold {svc_exp_ict} of computer services abroad. Value added per worker is {va_per_worker_info_comm}.",
+        "IT services employ {emp_it_services} people and pay the highest wages of any industry; most of the value added goes abroad as royalties and profits."
+      ],
+      "effects": [
+        {
+          "label": "Import content",
+          "value": "{io_import_content_industry_ict}"
+        },
+        {
+          "label": "Irish value added",
+          "value": "{io_domestic_va_share_industry_ict}"
+        },
+        {
+          "label": "Wages",
+          "value": "{io_compensation_share_industry_ict}"
+        },
+        {
+          "label": "Jobs supported",
+          "value": "{io_jobs_per_million_industry_ict}",
+          "note": "head counts, 2024 prices"
+        },
+        {
+          "label": "Output multiplier",
+          "value": "{io_output_multiplier_industry_ict}"
+        },
+        {
+          "label": "Years of pay for an average home",
+          "value": "{mortgage_years_pay_info_comm}",
+          "note": "gross pay per employee"
+        }
+      ],
+      "effectsNote": "Per euro of final demand for this industry's output. Ratios from Eurostat's FIGARO input-output table for 2024 (industry by industry; Ireland publishes no table of its own at Eurostat), including supply chains. Jobs are head counts, the self-employed and farmers included, at 2024 prices. Home: average 2025 market price of a home (CSO, {home_avg_price_2025}) ÷ a year of average gross pay per employee here.",
+      "people": "{emp_info_comm} employed · {wage_info_comm}",
+      "stats": [
+        {
+          "label": "Employed (incl. self-employed)",
+          "value": "{emp_info_comm}"
+        },
+        {
+          "label": "Employees",
+          "value": "{empjobs_info_comm}"
+        },
+        {
+          "label": "Average monthly pay per employee",
+          "value": "{wage_info_comm}"
+        },
+        {
+          "label": "Value added per worker",
+          "value": "{va_per_worker_info_comm}"
+        }
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "i-public",
+      "variant": "item",
+      "group": "industries",
+      "tone": "green",
+      "icon": "graduation-cap",
+      "title": "Public services",
+      "x": 2082,
+      "y": 251,
+      "value": "{va_public_services}",
+      "summary": "Public administration, defence, schools, hospitals and care",
+      "share": "va_public_services/va_total",
+      "body": [
+        "Administration and defence added {va_public_admin_defence}, education {va_education}, health and social work {va_health_social}. Most of it is paid for by government; output is measured by cost, mostly wages."
+      ],
+      "effects": [
+        {
+          "label": "Years of pay for an average home",
+          "value": "{mortgage_years_pay_public_services}",
+          "note": "gross pay per employee"
+        }
+      ],
+      "effectsNote": "Home: average 2025 market price of a home (CSO, {home_avg_price_2025}) ÷ a year of average gross pay per employee here.",
+      "people": "{emp_public_services} employed · {wage_public_services}",
+      "stats": [
+        {
+          "label": "Employed (incl. self-employed)",
+          "value": "{emp_public_services}"
+        },
+        {
+          "label": "Employees",
+          "value": "{empjobs_public_services}"
+        },
+        {
+          "label": "Average monthly pay per employee",
+          "value": "{wage_public_services}"
+        },
+        {
+          "label": "Value added per worker",
+          "value": "{va_per_worker_public_services}"
+        }
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "i-business",
+      "variant": "item",
+      "group": "industries",
+      "tone": "green",
+      "icon": "briefcase",
+      "title": "Business services",
+      "x": 2406,
+      "y": 251,
+      "value": "{va_business_services}",
+      "summary": "Aircraft leasing, law, accounting, consulting, recruitment",
+      "share": "va_business_services/va_total",
+      "body": [
+        "Professional and technical services added {va_professional}, administrative and support services {va_admin_support}, of which rental and leasing {va_leasing}: Irish-based lessors own a large share of the world's leased airliners."
+      ],
+      "effects": [
+        {
+          "label": "Import content",
+          "value": "{io_import_content_industry_professional_scientific}"
+        },
+        {
+          "label": "Irish value added",
+          "value": "{io_domestic_va_share_industry_professional_scientific}"
+        },
+        {
+          "label": "Wages",
+          "value": "{io_compensation_share_industry_professional_scientific}"
+        },
+        {
+          "label": "Jobs supported",
+          "value": "{io_jobs_per_million_industry_professional_scientific}",
+          "note": "head counts, 2024 prices"
+        },
+        {
+          "label": "Output multiplier",
+          "value": "{io_output_multiplier_industry_professional_scientific}"
+        },
+        {
+          "label": "Years of pay for an average home",
+          "value": "{mortgage_years_pay_business_services}",
+          "note": "gross pay per employee"
+        }
+      ],
+      "effectsNote": "Per euro of final demand for this industry's output. Ratios from Eurostat's FIGARO input-output table for 2024 (industry by industry; Ireland publishes no table of its own at Eurostat), including supply chains. Jobs are head counts, the self-employed and farmers included, at 2024 prices. Home: average 2025 market price of a home (CSO, {home_avg_price_2025}) ÷ a year of average gross pay per employee here.",
+      "people": "{emp_business_services} employed · {wage_business_services}",
+      "stats": [
+        {
+          "label": "Employed (incl. self-employed)",
+          "value": "{emp_business_services}"
+        },
+        {
+          "label": "Employees",
+          "value": "{empjobs_business_services}"
+        },
+        {
+          "label": "Average monthly pay per employee",
+          "value": "{wage_business_services}"
+        },
+        {
+          "label": "Value added per worker",
+          "value": "{va_per_worker_business_services}"
+        }
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "i-wholesale",
+      "variant": "item",
+      "group": "industries",
+      "tone": "green",
+      "icon": "store",
+      "title": "Wholesale and retail",
+      "x": 2730,
+      "y": 251,
+      "value": "{va_wholesale_retail}",
+      "summary": "Shops, supermarkets, wholesalers and car dealers",
+      "share": "va_wholesale_retail/va_total",
+      "body": [
+        "Retail added {va_retail} and employs {emp_retail} people; wholesale {va_wholesale}. Supermarkets include Tesco, Dunnes Stores, SuperValu, Lidl and Aldi."
+      ],
+      "effects": [
+        {
+          "label": "Import content",
+          "value": "{io_import_content_industry_wholesale}"
+        },
+        {
+          "label": "Irish value added",
+          "value": "{io_domestic_va_share_industry_wholesale}"
+        },
+        {
+          "label": "Wages",
+          "value": "{io_compensation_share_industry_wholesale}"
+        },
+        {
+          "label": "Jobs supported",
+          "value": "{io_jobs_per_million_industry_wholesale}",
+          "note": "head counts, 2024 prices"
+        },
+        {
+          "label": "Output multiplier",
+          "value": "{io_output_multiplier_industry_wholesale}"
+        },
+        {
+          "label": "Years of pay for an average home",
+          "value": "{mortgage_years_pay_wholesale_retail}",
+          "note": "gross pay per employee"
+        }
+      ],
+      "effectsNote": "Per euro of final demand for this industry's output. Ratios from Eurostat's FIGARO input-output table for 2024 (industry by industry; Ireland publishes no table of its own at Eurostat), including supply chains. Jobs are head counts, the self-employed and farmers included, at 2024 prices. Home: average 2025 market price of a home (CSO, {home_avg_price_2025}) ÷ a year of average gross pay per employee here.",
+      "people": "{emp_wholesale_retail} employed · {wage_wholesale_retail}",
+      "stats": [
+        {
+          "label": "Employed (incl. self-employed)",
+          "value": "{emp_wholesale_retail}"
+        },
+        {
+          "label": "Employees",
+          "value": "{empjobs_wholesale_retail}"
+        },
+        {
+          "label": "Average monthly pay per employee",
+          "value": "{wage_wholesale_retail}"
+        },
+        {
+          "label": "Value added per worker",
+          "value": "{va_per_worker_wholesale_retail}"
+        }
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "i-realestate",
+      "variant": "item",
+      "group": "industries",
+      "tone": "green",
+      "icon": "building",
+      "title": "Real estate",
+      "x": 2082,
+      "y": 471,
+      "value": "{va_real_estate}",
+      "summary": "Mostly the rent owners would pay themselves",
+      "share": "va_real_estate/va_total",
+      "body": [
+        "Most of it is imputed rent of owner-occupiers ({va_ownership_dwellings}), not a business. Few people work here, so pay per employee is not meaningful."
+      ],
+      "effects": [
+        {
+          "label": "Years of pay for an average home",
+          "value": "{mortgage_years_pay_real_estate}",
+          "note": "gross pay per employee"
+        }
+      ],
+      "effectsNote": "Home: average 2025 market price of a home (CSO, {home_avg_price_2025}) ÷ a year of average gross pay per employee here.",
+      "people": "{emp_real_estate} employed · {wage_real_estate}",
+      "stats": [
+        {
+          "label": "Employed (incl. self-employed)",
+          "value": "{emp_real_estate}"
+        },
+        {
+          "label": "Employees",
+          "value": "{empjobs_real_estate}"
+        },
+        {
+          "label": "Average monthly pay per employee",
+          "value": "{wage_real_estate}"
+        },
+        {
+          "label": "Value added per worker",
+          "value": "{va_per_worker_real_estate}"
+        }
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "i-finance",
+      "variant": "item",
+      "group": "industries",
+      "tone": "green",
+      "icon": "landmark",
+      "title": "Finance and insurance",
+      "x": 2406,
+      "y": 471,
+      "value": "{va_finance}",
+      "summary": "AIB, Bank of Ireland, PTSB; IFSC funds, insurers and reinsurers",
+      "share": "va_finance/va_total",
+      "body": [
+        "Banking and fund management added {va_banking}, insurance {va_insurance}. Three domestic banks dominate lending after foreign banks left the market; Dublin is also a hub for EU funds and insurance."
+      ],
+      "effects": [
+        {
+          "label": "Import content",
+          "value": "{io_import_content_industry_finance}"
+        },
+        {
+          "label": "Irish value added",
+          "value": "{io_domestic_va_share_industry_finance}"
+        },
+        {
+          "label": "Wages",
+          "value": "{io_compensation_share_industry_finance}"
+        },
+        {
+          "label": "Jobs supported",
+          "value": "{io_jobs_per_million_industry_finance}",
+          "note": "head counts, 2024 prices"
+        },
+        {
+          "label": "Output multiplier",
+          "value": "{io_output_multiplier_industry_finance}"
+        },
+        {
+          "label": "Years of pay for an average home",
+          "value": "{mortgage_years_pay_finance}",
+          "note": "gross pay per employee"
+        }
+      ],
+      "effectsNote": "Per euro of final demand for this industry's output. Ratios from Eurostat's FIGARO input-output table for 2024 (industry by industry; Ireland publishes no table of its own at Eurostat), including supply chains. Jobs are head counts, the self-employed and farmers included, at 2024 prices. Home: average 2025 market price of a home (CSO, {home_avg_price_2025}) ÷ a year of average gross pay per employee here.",
+      "people": "{emp_finance} employed · {wage_finance}",
+      "stats": [
+        {
+          "label": "Employed (incl. self-employed)",
+          "value": "{emp_finance}"
+        },
+        {
+          "label": "Employees",
+          "value": "{empjobs_finance}"
+        },
+        {
+          "label": "Average monthly pay per employee",
+          "value": "{wage_finance}"
+        },
+        {
+          "label": "Value added per worker",
+          "value": "{va_per_worker_finance}"
+        }
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "i-construction",
+      "variant": "item",
+      "group": "industries",
+      "tone": "green",
+      "icon": "hard-hat",
+      "title": "Construction",
+      "x": 2730,
+      "y": 471,
+      "value": "{va_construction}",
+      "summary": "Homes, data centres, offices, roads",
+      "share": "va_construction/va_total",
+      "body": [
+        "Builders completed {dwellings_completed_2025} homes in 2025, well short of what population growth needs. Data centres and pharma plants are large commercial projects."
+      ],
+      "effects": [
+        {
+          "label": "Import content",
+          "value": "{io_import_content_industry_construction}"
+        },
+        {
+          "label": "Irish value added",
+          "value": "{io_domestic_va_share_industry_construction}"
+        },
+        {
+          "label": "Wages",
+          "value": "{io_compensation_share_industry_construction}"
+        },
+        {
+          "label": "Jobs supported",
+          "value": "{io_jobs_per_million_industry_construction}",
+          "note": "head counts, 2024 prices"
+        },
+        {
+          "label": "Output multiplier",
+          "value": "{io_output_multiplier_industry_construction}"
+        },
+        {
+          "label": "Years of pay for an average home",
+          "value": "{mortgage_years_pay_construction}",
+          "note": "gross pay per employee"
+        }
+      ],
+      "effectsNote": "Per euro of final demand for this industry's output. Ratios from Eurostat's FIGARO input-output table for 2024 (industry by industry; Ireland publishes no table of its own at Eurostat), including supply chains. Jobs are head counts, the self-employed and farmers included, at 2024 prices. Home: average 2025 market price of a home (CSO, {home_avg_price_2025}) ÷ a year of average gross pay per employee here.",
+      "people": "{emp_construction} employed · {wage_construction}",
+      "stats": [
+        {
+          "label": "Employed (incl. self-employed)",
+          "value": "{emp_construction}"
+        },
+        {
+          "label": "Employees",
+          "value": "{empjobs_construction}"
+        },
+        {
+          "label": "Average monthly pay per employee",
+          "value": "{wage_construction}"
+        },
+        {
+          "label": "Value added per worker",
+          "value": "{va_per_worker_construction}"
+        }
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "i-transport",
+      "variant": "item",
+      "group": "industries",
+      "tone": "green",
+      "icon": "truck",
+      "title": "Transport and logistics",
+      "x": 2082,
+      "y": 691,
+      "value": "{va_transport}",
+      "summary": "Ryanair and Aer Lingus, ports, haulage, buses",
+      "share": "va_transport/va_total",
+      "body": [
+        "Air transport employs {emp_air_transport} people; Ryanair, Europe's largest airline by passengers, is Irish. Transport services exports were {svc_exp_transport}."
+      ],
+      "effects": [
+        {
+          "label": "Import content",
+          "value": "{io_import_content_industry_transport}"
+        },
+        {
+          "label": "Irish value added",
+          "value": "{io_domestic_va_share_industry_transport}"
+        },
+        {
+          "label": "Wages",
+          "value": "{io_compensation_share_industry_transport}"
+        },
+        {
+          "label": "Jobs supported",
+          "value": "{io_jobs_per_million_industry_transport}",
+          "note": "head counts, 2024 prices"
+        },
+        {
+          "label": "Output multiplier",
+          "value": "{io_output_multiplier_industry_transport}"
+        },
+        {
+          "label": "Years of pay for an average home",
+          "value": "{mortgage_years_pay_transport}",
+          "note": "gross pay per employee"
+        }
+      ],
+      "effectsNote": "Per euro of final demand for this industry's output. Ratios from Eurostat's FIGARO input-output table for 2024 (industry by industry; Ireland publishes no table of its own at Eurostat), including supply chains. Jobs are head counts, the self-employed and farmers included, at 2024 prices. Home: average 2025 market price of a home (CSO, {home_avg_price_2025}) ÷ a year of average gross pay per employee here.",
+      "people": "{emp_transport} employed · {wage_transport}",
+      "stats": [
+        {
+          "label": "Employed (incl. self-employed)",
+          "value": "{emp_transport}"
+        },
+        {
+          "label": "Employees",
+          "value": "{empjobs_transport}"
+        },
+        {
+          "label": "Average monthly pay per employee",
+          "value": "{wage_transport}"
+        },
+        {
+          "label": "Value added per worker",
+          "value": "{va_per_worker_transport}"
+        }
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "i-accommodation",
+      "variant": "item",
+      "group": "industries",
+      "tone": "green",
+      "icon": "utensils-crossed",
+      "title": "Hotels, pubs and restaurants",
+      "x": 2406,
+      "y": 691,
+      "value": "{va_accommodation_food}",
+      "summary": "Hotels, pubs, restaurants and catering",
+      "share": "va_accommodation_food/va_total",
+      "body": [
+        "Foreign visitors spent {exports_tourism} in Ireland. The industry employs {emp_accommodation_food} people, many part-time, on the lowest pay of any industry."
+      ],
+      "effects": [
+        {
+          "label": "Import content",
+          "value": "{io_import_content_industry_accommodation_food}"
+        },
+        {
+          "label": "Irish value added",
+          "value": "{io_domestic_va_share_industry_accommodation_food}"
+        },
+        {
+          "label": "Wages",
+          "value": "{io_compensation_share_industry_accommodation_food}"
+        },
+        {
+          "label": "Jobs supported",
+          "value": "{io_jobs_per_million_industry_accommodation_food}",
+          "note": "head counts, 2024 prices"
+        },
+        {
+          "label": "Output multiplier",
+          "value": "{io_output_multiplier_industry_accommodation_food}"
+        },
+        {
+          "label": "Years of pay for an average home",
+          "value": "{mortgage_years_pay_accommodation_food}",
+          "note": "gross pay per employee"
+        }
+      ],
+      "effectsNote": "Per euro of final demand for this industry's output. Ratios from Eurostat's FIGARO input-output table for 2024 (industry by industry; Ireland publishes no table of its own at Eurostat), including supply chains. Jobs are head counts, the self-employed and farmers included, at 2024 prices. Home: average 2025 market price of a home (CSO, {home_avg_price_2025}) ÷ a year of average gross pay per employee here.",
+      "people": "{emp_accommodation_food} employed · {wage_accommodation_food}",
+      "stats": [
+        {
+          "label": "Employed (incl. self-employed)",
+          "value": "{emp_accommodation_food}"
+        },
+        {
+          "label": "Employees",
+          "value": "{empjobs_accommodation_food}"
+        },
+        {
+          "label": "Average monthly pay per employee",
+          "value": "{wage_accommodation_food}"
+        },
+        {
+          "label": "Value added per worker",
+          "value": "{va_per_worker_accommodation_food}"
+        }
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "i-agriculture",
+      "variant": "item",
+      "group": "industries",
+      "tone": "green",
+      "icon": "wheat",
+      "title": "Agriculture",
+      "x": 2730,
+      "y": 691,
+      "value": "{va_agriculture}",
+      "summary": "Grass-fed beef and dairy farms",
+      "share": "va_agriculture/va_total",
+      "body": [
+        "{emp_agriculture} people work in farming, forestry and fishing, but only {empjobs_agriculture} are employees: most are farmers and their families. EU farm payments of {eu_subsidies} support farm incomes. Beef and dairy are the main exports, processed by the food industry."
+      ],
+      "effects": [
+        {
+          "label": "Import content",
+          "value": "{io_import_content_industry_agriculture}"
+        },
+        {
+          "label": "Irish value added",
+          "value": "{io_domestic_va_share_industry_agriculture}"
+        },
+        {
+          "label": "Wages",
+          "value": "{io_compensation_share_industry_agriculture}"
+        },
+        {
+          "label": "Jobs supported",
+          "value": "{io_jobs_per_million_industry_agriculture}",
+          "note": "head counts, 2024 prices"
+        },
+        {
+          "label": "Output multiplier",
+          "value": "{io_output_multiplier_industry_agriculture}"
+        },
+        {
+          "label": "Years of pay for an average home",
+          "value": "{mortgage_years_pay_agriculture}",
+          "note": "gross pay per employee"
+        }
+      ],
+      "effectsNote": "Per euro of final demand for this industry's output. Ratios from Eurostat's FIGARO input-output table for 2024 (industry by industry; Ireland publishes no table of its own at Eurostat), including supply chains. Jobs are head counts, the self-employed and farmers included, at 2024 prices. Home: average 2025 market price of a home (CSO, {home_avg_price_2025}) ÷ a year of average gross pay per employee here.",
+      "people": "{emp_agriculture} employed · {wage_agriculture}",
+      "stats": [
+        {
+          "label": "Employed (incl. self-employed)",
+          "value": "{emp_agriculture}"
+        },
+        {
+          "label": "Employees",
+          "value": "{empjobs_agriculture}"
+        },
+        {
+          "label": "Average monthly pay per employee",
+          "value": "{wage_agriculture}"
+        },
+        {
+          "label": "Value added per worker",
+          "value": "{va_per_worker_agriculture}"
+        }
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "i-mining",
+      "variant": "item",
+      "group": "industries",
+      "tone": "green",
+      "icon": "flame",
+      "title": "Energy and mining",
+      "x": 2082,
+      "y": 911,
+      "value": "{va_mining_energy}",
+      "summary": "ESB, gas, wind farms, quarries",
+      "share": "va_mining_energy/va_total",
+      "body": [
+        "Electricity, gas and heat supply added {va_energy_supply}; mining {va_mining}. Data centres used {data_centers_electricity_share} of metered electricity in 2025."
+      ],
+      "effects": [
+        {
+          "label": "Years of pay for an average home",
+          "value": "{mortgage_years_pay_mining_energy}",
+          "note": "gross pay per employee"
+        }
+      ],
+      "effectsNote": "Home: average 2025 market price of a home (CSO, {home_avg_price_2025}) ÷ a year of average gross pay per employee here.",
+      "people": "{emp_mining_energy} employed · {wage_mining_energy}",
+      "stats": [
+        {
+          "label": "Employed (incl. self-employed)",
+          "value": "{emp_mining_energy}"
+        },
+        {
+          "label": "Employees",
+          "value": "{empjobs_mining_energy}"
+        },
+        {
+          "label": "Average monthly pay per employee",
+          "value": "{wage_mining_energy}"
+        },
+        {
+          "label": "Value added per worker",
+          "value": "{va_per_worker_mining_energy}"
+        }
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "i-other",
+      "variant": "item",
+      "group": "industries",
+      "tone": "green",
+      "icon": "layers",
+      "title": "Other industries",
+      "x": 2406,
+      "y": 911,
+      "value": "{va_other}",
+      "summary": "Water and waste, arts and recreation, repairs and personal services",
+      "share": "va_other/va_total",
+      "body": [
+        "Water and waste added {va_utilities_water_waste}; the rest is culture, sport, betting, associations, repairs and hairdressers."
+      ],
+      "effects": [
+        {
+          "label": "Years of pay for an average home",
+          "value": "{mortgage_years_pay_other}",
+          "note": "gross pay per employee"
+        }
+      ],
+      "effectsNote": "Home: average 2025 market price of a home (CSO, {home_avg_price_2025}) ÷ a year of average gross pay per employee here.",
+      "people": "{emp_other} employed · {wage_other}",
+      "stats": [
+        {
+          "label": "Employed (incl. self-employed)",
+          "value": "{emp_other}"
+        },
+        {
+          "label": "Employees",
+          "value": "{empjobs_other}"
+        },
+        {
+          "label": "Average monthly pay per employee",
+          "value": "{wage_other}"
+        },
+        {
+          "label": "Value added per worker",
+          "value": "{va_per_worker_other}"
+        }
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "i-leasing",
+      "variant": "item",
+      "group": "industries",
+      "tone": "amber",
+      "icon": "plane",
+      "title": "Aircraft leasing",
+      "x": 2730,
+      "y": 911,
+      "value": "{aircraft_leasing_income}",
+      "summary": "income of Irish-resident aircraft lessors in 2025; {aircraft_leasing_employment} staff",
+      "body": [
+        "Lessors based in Ireland own planes worth {aircraft_leasing_fleet_value} and rent them to airlines around the world: lease income was {aircraft_lease_income}, most of it from airlines in Asia and Europe. Profits were {aircraft_leasing_profits}.",
+        "It employs only {aircraft_leasing_employment} people, on average {aircraft_leasing_mean_earnings} a year. The aircraft count as Irish capital, so their depreciation ({aircraft_leasing_depreciation}) is removed from GNI*. Inside business services, not added to the total."
+      ],
+      "stats": [
+        {
+          "label": "Lease income",
+          "value": "{aircraft_lease_income}"
+        },
+        {
+          "label": "Aircraft owned",
+          "value": "{aircraft_leasing_fleet_value}"
+        },
+        {
+          "label": "Staff",
+          "value": "{aircraft_leasing_employment}"
+        },
+        {
+          "label": "Mean earnings",
+          "value": "{aircraft_leasing_mean_earnings}"
+        }
+      ],
+      "effects": [
+        {
+          "label": "Leasing: import content",
+          "value": "{io_import_content_industry_leasing}"
+        },
+        {
+          "label": "Leasing: wages per euro of demand",
+          "value": "{io_compensation_share_industry_leasing}"
+        }
+      ],
+      "effectsNote": "Rental and leasing (N77). Ratios from Eurostat's FIGARO input-output table for 2024 (industry by industry; Ireland publishes no table of its own at Eurostat), including supply chains. Jobs are head counts, the self-employed and farmers included, at 2024 prices.",
+      "people": "{aircraft_leasing_employment} people",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "x-goods",
+      "variant": "item",
+      "group": "exports",
+      "tone": "violet",
+      "icon": "package",
+      "title": "Goods",
+      "x": 203,
+      "y": 1350,
+      "value": "{exports_goods}",
+      "summary": "National accounts; goods crossing the border {exports_goods_customs_total}",
+      "share": "exports_goods/exports_goods_services",
+      "body": [
+        "The national accounts count goods by change of ownership, so they include goods made abroad under contract for Irish-based multinationals and sold without entering Ireland ({exports_merchanting} net merchanting). Trade statistics count {exports_goods_customs_total}.",
+        "The US takes {exports_goods_share_us}, the EU {exports_goods_share_eu}, the UK {exports_goods_share_uk}."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "x-pharma",
+      "variant": "item",
+      "group": "exports",
+      "tone": "violet",
+      "icon": "pill",
+      "title": "Medicines",
+      "x": 527,
+      "y": 1350,
+      "value": "{exports_pharma}",
+      "summary": "{exports_pharma%exports_goods_customs_total} of goods exports; {exports_pharma_to_us} to the US",
+      "share": "exports_pharma/exports_goods_customs_total",
+      "body": [
+        "Medicines and their active ingredients are made in the Irish plants of US and European drug makers, many around Cork and Dublin. Organic chemicals, mostly pharmaceutical ingredients, add {exports_organic_chemicals}."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "x-chemicals",
+      "variant": "item",
+      "group": "exports",
+      "tone": "violet",
+      "icon": "flask-conical",
+      "title": "Chemicals and concentrates",
+      "x": 851,
+      "y": 1350,
+      "value": "{exports_chemicals_other}",
+      "summary": "Including soft-drink concentrates and cosmetics",
+      "share": "exports_chemicals_other/exports_goods_customs_total",
+      "body": [],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "x-meddevices",
+      "variant": "item",
+      "group": "exports",
+      "tone": "violet",
+      "icon": "stethoscope",
+      "title": "Medical devices",
+      "x": 1175,
+      "y": 1350,
+      "value": "{exports_medical_devices}",
+      "summary": "Stents, implants, contact lenses, diagnostics",
+      "share": "exports_medical_devices/exports_goods_customs_total",
+      "body": [
+        "Ireland is one of the largest medical-technology clusters in Europe, around Galway, Limerick and Cork."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "x-electrical",
+      "variant": "item",
+      "group": "exports",
+      "tone": "violet",
+      "icon": "cpu",
+      "title": "Chips and electrical goods",
+      "x": 203,
+      "y": 1570,
+      "value": "{exports_electrical_machinery}",
+      "summary": "Integrated circuits and electrical machinery; computers {exports_computers}",
+      "share": "exports_electrical_machinery/exports_goods_customs_total",
+      "body": [],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "x-food",
+      "variant": "item",
+      "group": "exports",
+      "tone": "violet",
+      "icon": "wheat",
+      "title": "Food and drink",
+      "x": 527,
+      "y": 1570,
+      "value": "{exports_food_agri}",
+      "summary": "Beef, dairy, infant formula; drinks {exports_beverages}",
+      "share": "exports_food_agri/exports_goods_customs_total",
+      "body": [
+        "Mostly Irish-owned: dairy co-ops, meat processors and Kerry Group. Drinks include whiskey and stout."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "x-services",
+      "variant": "item",
+      "group": "exports",
+      "tone": "violet",
+      "icon": "cloud",
+      "title": "Services",
+      "x": 851,
+      "y": 1570,
+      "value": "{exports_services}",
+      "summary": "Computer services, business services, finance, leasing",
+      "share": "exports_services/exports_goods_services",
+      "body": [],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "x-ict",
+      "variant": "item",
+      "group": "exports",
+      "tone": "violet",
+      "icon": "network",
+      "title": "Computer and digital services",
+      "x": 1175,
+      "y": 1570,
+      "value": "{svc_exp_ict}",
+      "summary": "Sold by the European headquarters of US tech firms",
+      "share": "svc_exp_ict/exports_services",
+      "body": [
+        "Advertising, cloud and software sold to customers across Europe, the Middle East and Africa are invoiced from Dublin. It is the single largest export of Ireland."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "x-business",
+      "variant": "item",
+      "group": "exports",
+      "tone": "violet",
+      "icon": "briefcase",
+      "title": "Business services",
+      "x": 203,
+      "y": 1790,
+      "value": "{svc_exp_business}",
+      "summary": "Consulting {svc_exp_consulting}, R&D {svc_exp_rnd}, technical and leasing services",
+      "share": "svc_exp_business/exports_services",
+      "body": [],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "x-leasing",
+      "variant": "item",
+      "group": "exports",
+      "tone": "violet",
+      "icon": "plane",
+      "title": "Aircraft leasing",
+      "x": 527,
+      "y": 1790,
+      "value": "{aircraft_lease_exports}",
+      "summary": "Rent paid by airlines abroad to Irish-based lessors",
+      "body": [
+        "Operating lease income of Irish aircraft lessors (CSO). It sits inside business services and items CSO keeps confidential, so it is not added on top."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "x-finance",
+      "variant": "item",
+      "group": "exports",
+      "tone": "violet",
+      "icon": "landmark",
+      "title": "Finance and insurance",
+      "x": 851,
+      "y": 1790,
+      "value": "{exp_finance}",
+      "summary": "Fund administration, insurance and reinsurance from the IFSC",
+      "share": "exp_finance/exports_services",
+      "body": [],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "x-tourism",
+      "variant": "item",
+      "group": "exports",
+      "tone": "violet",
+      "icon": "luggage",
+      "title": "Tourism",
+      "x": 1175,
+      "y": 1790,
+      "value": "{exports_tourism}",
+      "summary": "Spending by foreign visitors",
+      "share": "exports_tourism/exports_services",
+      "body": [
+        "Air fares paid to Irish airlines are counted in transport services ({svc_exp_transport})."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "m-goods",
+      "variant": "item",
+      "group": "imports",
+      "tone": "violet",
+      "icon": "package",
+      "title": "Goods",
+      "x": 1587,
+      "y": 1350,
+      "value": "{imports_goods}",
+      "summary": "National accounts; goods crossing the border {imports_goods_customs_total}",
+      "share": "imports_goods/imports_goods_services",
+      "body": [
+        "The UK supplies {imports_goods_share_uk} of goods imports, the US {imports_goods_share_us}, Germany {imports_goods_share_germany}, China {imports_goods_share_china}. By use: materials for production {imports_raw_materials}, consumer goods {imports_consumer_goods}, capital goods {imports_investment_goods}."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "m-ip",
+      "variant": "item",
+      "group": "imports",
+      "tone": "violet",
+      "icon": "key-round",
+      "title": "Royalties and licences",
+      "x": 1911,
+      "y": 1350,
+      "value": "{svc_imp_ip_charges}",
+      "summary": "Paid for patents, software and brands owned abroad; exports only {svc_exp_ip_charges}",
+      "share": "svc_imp_ip_charges/imports_services",
+      "body": [
+        "Irish subsidiaries of US groups pay their parents for the right to use technology and brands. It moves profit out of Ireland and is the main reason services imports are so large."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "m-rnd",
+      "variant": "item",
+      "group": "imports",
+      "tone": "violet",
+      "icon": "flask-conical",
+      "title": "R&D services",
+      "x": 2235,
+      "y": 1350,
+      "value": "{svc_imp_rnd}",
+      "summary": "Mostly cost-sharing payments to parents' research labs",
+      "share": "svc_imp_rnd/imports_services",
+      "body": [
+        "When an Irish subsidiary owns a patent, it pays its share of the group's research costs, recorded as an import of R&D services."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "m-business",
+      "variant": "item",
+      "group": "imports",
+      "tone": "violet",
+      "icon": "building-2",
+      "title": "Other business services",
+      "x": 2559,
+      "y": 1350,
+      "value": "{svc_imp_consulting}",
+      "summary": "Consulting and management fees; technical services {svc_imp_technical_trade}",
+      "share": "svc_imp_consulting/imports_services",
+      "body": [],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "m-aircraft",
+      "variant": "item",
+      "group": "imports",
+      "tone": "violet",
+      "icon": "plane",
+      "title": "Aircraft",
+      "x": 1587,
+      "y": 1570,
+      "value": "{imports_aircraft}",
+      "summary": "New planes bought by Irish-based lessors",
+      "share": "imports_aircraft/imports_goods_customs_total",
+      "body": [],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "m-chips",
+      "variant": "item",
+      "group": "imports",
+      "tone": "violet",
+      "icon": "cpu",
+      "title": "Computers, phones and chips",
+      "x": 1911,
+      "y": 1570,
+      "value": "{hightech_goods_imports}",
+      "summary": "Including servers for data centres",
+      "share": "hightech_goods_imports/imports_goods_customs_total",
+      "body": [
+        "Computers {imports_computers}, electrical machinery and chips {imports_electrical_machinery}."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "m-pharma",
+      "variant": "item",
+      "group": "imports",
+      "tone": "violet",
+      "icon": "pill",
+      "title": "Medicines and chemicals",
+      "x": 2235,
+      "y": 1570,
+      "value": "{imports_pharma}",
+      "summary": "Medicines; organic chemicals {imports_organic_chemicals} as ingredients",
+      "share": "imports_pharma/imports_goods_customs_total",
+      "body": [],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "m-energy",
+      "variant": "item",
+      "group": "imports",
+      "tone": "violet",
+      "icon": "fuel",
+      "title": "Oil, gas and electricity",
+      "x": 2559,
+      "y": 1570,
+      "value": "{imports_fuel}",
+      "summary": "Oil products, gas by pipeline from Britain, electricity",
+      "share": "imports_fuel/imports_goods_customs_total",
+      "body": [
+        "Ireland produces little oil or gas; most gas comes from Britain through subsea pipelines."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "m-cars",
+      "variant": "item",
+      "group": "imports",
+      "tone": "violet",
+      "icon": "car",
+      "title": "Cars and vans",
+      "x": 1587,
+      "y": 1790,
+      "value": "{imports_road_vehicles}",
+      "summary": "All cars are imported",
+      "share": "imports_road_vehicles/imports_goods_customs_total",
+      "body": [],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "m-food",
+      "variant": "item",
+      "group": "imports",
+      "tone": "violet",
+      "icon": "shopping-basket",
+      "title": "Food",
+      "x": 1911,
+      "y": 1790,
+      "value": "{imports_food_agri}",
+      "summary": "Groceries, much of it from Britain; feed and grain",
+      "share": "imports_food_agri/imports_goods_customs_total",
+      "body": [],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "m-services",
+      "variant": "item",
+      "group": "imports",
+      "tone": "violet",
+      "icon": "cloud",
+      "title": "Services",
+      "x": 2235,
+      "y": 1790,
+      "value": "{imports_services}",
+      "summary": "Royalties, R&D, business services, leasing, travel",
+      "share": "imports_services/imports_goods_services",
+      "body": [],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "m-travel",
+      "variant": "item",
+      "group": "imports",
+      "tone": "violet",
+      "icon": "luggage",
+      "title": "Travel abroad",
+      "x": 2559,
+      "y": 1790,
+      "value": "{svc_imp_travel}",
+      "summary": "Spending by Irish travellers abroad",
+      "share": "svc_imp_travel/imports_services",
+      "body": [],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-housing",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "house",
+      "title": "Housing",
+      "x": -1160,
+      "y": -189,
+      "value": "{cons_housing}",
+      "summary": "Rent, the rent owners would pay themselves, repairs",
+      "share": "cons_housing/private_consumption",
+      "body": [
+        "Owners' imputed rent is {cons_housing_imputed_rent}; rent paid by tenants is {cons_housing_rent_paid}. Mortgage interest is not consumption."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-restaurants",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "utensils-crossed",
+      "title": "Pubs, restaurants and hotels",
+      "x": -836,
+      "y": -189,
+      "value": "{cons_restaurants_hotels}",
+      "summary": "Eating and drinking out",
+      "share": "cons_restaurants_hotels/private_consumption",
+      "body": [
+        "A larger share than in most of Europe: drinks in pubs are counted here, not with alcohol."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-food",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "shopping-basket",
+      "title": "Food, drink, tobacco",
+      "x": -512,
+      "y": -189,
+      "value": "{cons_food_bev_tobacco}",
+      "summary": "Groceries, alcohol ({cons_alcohol}) and cigarettes",
+      "share": "cons_food_bev_tobacco/private_consumption",
+      "body": [],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-finance",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "shield-check",
+      "title": "Insurance and finance",
+      "x": -1160,
+      "y": 31,
+      "value": "{cons_finance_insurance}",
+      "summary": "Bank charges and margins, insurance",
+      "share": "cons_finance_insurance/private_consumption",
+      "body": [],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-recreation",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "ticket",
+      "title": "Recreation and holidays",
+      "x": -836,
+      "y": 31,
+      "value": "{cons_recreation_services}",
+      "summary": "Sport, culture, betting, package holidays",
+      "share": "cons_recreation_services/private_consumption",
+      "body": [],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-health",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "stethoscope",
+      "title": "Health, out of pocket",
+      "x": -512,
+      "y": 31,
+      "value": "{cons_health}",
+      "summary": "GP fees, private hospitals, medicines",
+      "share": "cons_health/private_consumption",
+      "body": [
+        "Most people without a medical card pay for GP visits; private health insurance is counted under insurance."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-car-running",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "fuel",
+      "title": "Running a car",
+      "x": -1160,
+      "y": 251,
+      "value": "{cons_vehicle_running}",
+      "summary": "Fuel, repairs, tolls",
+      "share": "cons_vehicle_running/private_consumption",
+      "body": [],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-energy",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "zap",
+      "title": "Energy",
+      "x": -836,
+      "y": 251,
+      "value": "{cons_fuel_electricity_water}",
+      "summary": "Electricity, gas and heating oil",
+      "share": "cons_fuel_electricity_water/private_consumption",
+      "body": [
+        "Electricity, gas and heating oil: {cons_household_energy}. Most households pay no water charges."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-clothing",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "shirt",
+      "title": "Clothing and footwear",
+      "x": -512,
+      "y": 251,
+      "value": "{cons_clothing_footwear}",
+      "summary": "Almost all imported",
+      "share": "cons_clothing_footwear/private_consumption",
+      "body": [],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-personal",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "sparkles",
+      "title": "Personal care and effects",
+      "x": -1160,
+      "y": 471,
+      "value": "{cons_personal_care}",
+      "summary": "Hairdressers, cosmetics, jewellery",
+      "share": "cons_personal_care/private_consumption",
+      "body": [],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-vehicles",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "car",
+      "title": "Buying cars",
+      "x": -836,
+      "y": 471,
+      "value": "{cons_vehicles}",
+      "summary": "New and imported second-hand cars",
+      "share": "cons_vehicles/private_consumption",
+      "body": [],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-communications",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "smartphone",
+      "title": "Phone and internet",
+      "x": -512,
+      "y": 471,
+      "value": "{cons_communications}",
+      "summary": "Mobile, broadband, streaming",
+      "share": "cons_communications/private_consumption",
+      "body": [],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-transport",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "train-front",
+      "title": "Public transport and travel",
+      "x": -1160,
+      "y": 691,
+      "value": "{cons_transport_services}",
+      "summary": "Buses, trains, taxis, flights",
+      "share": "cons_transport_services/private_consumption",
+      "body": [],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-furniture",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "sofa",
+      "title": "Furniture and furnishings",
+      "x": -836,
+      "y": 691,
+      "value": "{cons_furniture}",
+      "summary": "Furniture, carpets, textiles",
+      "share": "cons_furniture/private_consumption",
+      "body": [],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-household",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "wrench",
+      "title": "Household goods and services",
+      "x": -512,
+      "y": 691,
+      "value": "{cons_other_semidurables}",
+      "summary": "Tableware, tools, cleaning",
+      "share": "cons_other_semidurables/private_consumption",
+      "body": [],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-hobbies",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "bike",
+      "title": "Recreation goods",
+      "x": -1160,
+      "y": 911,
+      "value": "{cons_recreation_goods}",
+      "summary": "Toys, sports gear, books, pets",
+      "share": "cons_recreation_goods/private_consumption",
+      "body": [],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-education",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "book-open",
+      "title": "Education",
+      "x": -836,
+      "y": 911,
+      "value": "{cons_education}",
+      "summary": "Mostly college fees",
+      "share": "cons_education/private_consumption",
+      "body": [],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-appliances",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "washing-machine",
+      "title": "Appliances and electronics",
+      "x": -512,
+      "y": 911,
+      "value": "{cons_appliances}",
+      "summary": "Appliances, computers, phones, TVs",
+      "share": "cons_appliances/private_consumption",
+      "body": [],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-care",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "baby",
+      "title": "Childcare and care homes",
+      "x": -1160,
+      "y": 1131,
+      "value": "{cons_social_work}",
+      "summary": "Fees after State subsidies",
+      "share": "cons_social_work/private_consumption",
+      "body": [],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-other",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "layers",
+      "title": "Other services",
+      "x": -836,
+      "y": 1131,
+      "value": "{cons_other_services}",
+      "summary": "Funerals, legal and other services",
+      "share": "cons_other_services/private_consumption",
+      "body": [],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-abroad",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "plane",
+      "title": "Spending abroad",
+      "x": -512,
+      "y": 1131,
+      "value": "{cons_abroad}",
+      "summary": "Holidays and travel abroad",
+      "share": "cons_abroad/private_consumption",
+      "body": [
+        "Irish households spent {cons_abroad} abroad; foreign visitors spent {exports_tourism} in Ireland."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "h-builds",
+      "variant": "item",
+      "group": "mortgages",
+      "tone": "amber",
+      "icon": "hammer",
+      "title": "New homes",
+      "x": -1256,
+      "y": 1555,
+      "value": "{dwellings_completed_2025}",
+      "summary": "completed in 2025, up a fifth on 2024 but short of demand",
+      "body": [
+        "Ireland's population has grown fast through immigration and a young age structure, while building collapsed after 2008 and recovered slowly. The shortage shows up in prices, rents and young adults living with their parents."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "h-prices",
+      "variant": "item",
+      "group": "mortgages",
+      "tone": "amber",
+      "icon": "tag",
+      "title": "Home prices",
+      "x": -932,
+      "y": 1555,
+      "value": "{home_avg_price_2025}",
+      "summary": "average home sold in 2025; median {home_median_price_2025}",
+      "body": [
+        "Prices rose {home_price_growth_2025} in 2025. {home_sales_2025} homes were sold at market prices; the average home costs about {mortgage_years_pay_total} years of average pay."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "h-rents",
+      "variant": "item",
+      "group": "mortgages",
+      "tone": "amber",
+      "icon": "building-2",
+      "title": "Rents",
+      "x": -608,
+      "y": 1555,
+      "value": "{rent_new_tenancies_q4_2025}",
+      "summary": "a month for a new tenancy (Q4 2025), up {rent_increase_2025} in a year",
+      "body": [
+        "Existing tenancies pay {rent_existing_tenancies_q4_2025} on average (RTB). In Dublin the average registered rent in 2025 was {rent_dublin_2025} a month."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "h-renters",
+      "variant": "item",
+      "group": "mortgages",
+      "tone": "amber",
+      "icon": "users",
+      "title": "Renters",
+      "x": -1256,
+      "y": 1775,
+      "value": "{renter_share_2025}",
+      "summary": "of people rent; {market_renter_share_2025} at market rents",
+      "body": [
+        "{social_renter_share_2025} live in social housing or pay reduced rents, from local authorities and approved housing bodies or with State rent support (HAP)."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "h-owners",
+      "variant": "item",
+      "group": "mortgages",
+      "tone": "amber",
+      "icon": "key-round",
+      "title": "Homeowners",
+      "x": -932,
+      "y": 1775,
+      "value": "{owner_households_share_2025}",
+      "summary": "of people live in a home their household owns",
+      "body": [
+        "{owner_outright_share_2025} own it outright and {mortgage_households_share_2025} have a mortgage."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "h-rules",
+      "variant": "item",
+      "group": "mortgages",
+      "tone": "amber",
+      "icon": "scale",
+      "title": "Borrowing rules",
+      "x": -608,
+      "y": 1775,
+      "value": "{lti_limit_ftb}",
+      "summary": "gross income: the most a first-time buyer can borrow",
+      "body": [
+        "The Central Bank's mortgage measures, introduced after the crash, limit loans to {lti_limit_ftb} gross income for first-time buyers and {lti_limit_ssb} for movers, and to {max_ltv_rule} of the home's value ({ltv_limit_btl} for buy-to-let). Lenders can exceed the limits for a slice of their lending."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "h-new",
+      "variant": "item",
+      "group": "mortgages",
+      "tone": "amber",
+      "icon": "file-signature",
+      "title": "New mortgages",
+      "x": -1256,
+      "y": 1995,
+      "value": "{new_mortgages_volume_2025}",
+      "summary": "{new_mortgages_count_2025} mortgages drawn down in 2025; average {new_mortgage_avg_size_2025}",
+      "body": [
+        "The most since 2008. First-time buyers took {new_mortgages_ftb_count_2025} of them (BPFI, industry data; switching included)."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "h-debt",
+      "variant": "item",
+      "group": "mortgages",
+      "tone": "amber",
+      "icon": "banknote",
+      "title": "Mortgage debt",
+      "x": -932,
+      "y": 1995,
+      "value": "{household_mortgage_debt_banks}",
+      "summary": "owed to Irish banks at the end of 2025",
+      "body": [
+        "{mortgage_fixed_share_stock_2025} of owner-occupier bank mortgages are fixed-rate; trackers from before 2008 still total {mortgage_tracker_stock_2025}. Mortgages sold to loan buyers and non-bank lenders come on top."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "h-mortgaged",
+      "variant": "item",
+      "group": "mortgages",
+      "tone": "amber",
+      "icon": "users",
+      "title": "Mortgage accounts",
+      "x": -608,
+      "y": 1995,
+      "value": "{mortgage_households_count_2025}",
+      "summary": "owner-occupier mortgages outstanding, plus {btl_mortgage_accounts_2025} buy-to-let",
+      "body": [
+        "{mortgage_arrears_accounts_2025} owner-occupier mortgages were in arrears at the end of 2025, {mortgage_arrears_over_2y_2025} of them by more than two years: the long tail of the 2008 crash."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "h-investors",
+      "variant": "item",
+      "group": "mortgages",
+      "tone": "amber",
+      "icon": "briefcase",
+      "title": "Non-household buyers",
+      "x": -1256,
+      "y": 2215,
+      "value": "{investor_home_purchases_2025}",
+      "summary": "homes bought by funds, companies, councils and housing bodies; {investor_share_purchases_2025} of purchases",
+      "body": [],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "h-rate",
+      "variant": "item",
+      "group": "mortgages",
+      "tone": "amber",
+      "icon": "gauge",
+      "title": "Interest rates",
+      "x": -932,
+      "y": 2215,
+      "value": "{mortgage_rate_new_dec_2025}",
+      "summary": "on new fixed-rate owner-occupier mortgages, December 2025",
+      "body": [
+        "The ECB deposit rate fell to {policy_rate_year_end} in 2025. Outstanding owner-occupier fixed loans average {mortgage_rate_outstanding_2025}."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "ai-itservices",
+      "lens": "ai",
+      "variant": "item",
+      "tone": "blue",
+      "icon": "laptop",
+      "title": "Big Tech's European base",
+      "eyebrow": "AI impact · money in",
+      "x": 2082,
+      "y": -330,
+      "value": "{svc_exp_ict}",
+      "summary": "of computer and digital services sold abroad from Ireland in 2025",
+      "body": [
+        "The AI boom reaches Ireland first through the European headquarters of Google, Microsoft, Meta, Apple and the AI labs that followed them: cloud, advertising and AI services sold across Europe are invoiced from Dublin.",
+        "{ai_firms_using_hightech_services} of IT-services firms already use AI, against {ai_firms_using_2025} of all firms. Corporation tax on these profits pays for much of the State."
+      ],
+      "stats": [
+        {
+          "label": "Computer services exports",
+          "value": "{svc_exp_ict}"
+        },
+        {
+          "label": "IT services workers",
+          "value": "{emp_it_services}"
+        },
+        {
+          "label": "IT firms using AI",
+          "value": "{ai_firms_using_hightech_services}"
+        },
+        {
+          "label": "Corporation tax",
+          "value": "{corporate_tax}"
+        }
+      ]
+    },
+    {
+      "id": "ai-abroad",
+      "lens": "ai",
+      "variant": "item",
+      "tone": "violet",
+      "icon": "server",
+      "title": "Data centres and royalties",
+      "eyebrow": "AI impact · money out",
+      "x": 2406,
+      "y": -330,
+      "value": "{data_centers_electricity_share}",
+      "summary": "of metered electricity went to data centres in 2025; {svc_imp_ip_charges} of royalties paid abroad",
+      "body": [
+        "Data centres used {data_centers_electricity_gwh} gigawatt hours in 2025. AI hardware is imported ({hightech_goods_imports} of computers, phones and chips) and the technology is licensed from parents abroad.",
+        "Most of the profit belongs to foreign owners: {fdi_income_payments} went to foreign direct investors in 2025."
+      ],
+      "stats": [
+        {
+          "label": "Data centres' share of electricity",
+          "value": "{data_centers_electricity_share}"
+        },
+        {
+          "label": "Royalties paid abroad",
+          "value": "{svc_imp_ip_charges}"
+        },
+        {
+          "label": "Computer and chip imports",
+          "value": "{hightech_goods_imports}"
+        },
+        {
+          "label": "Firms using AI",
+          "value": "{ai_firms_using_2025}"
+        }
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "id": "benefits",
+      "from": "government:left@0.25",
+      "to": "households:top@0.3",
+      "labelAt": 0.3,
+      "label": [
+        "benefits {social_transfers_to_households};",
+        "public pay {compensation_of_employees_general_government}"
+      ],
+      "value": [
+        "social_transfers_to_households",
+        "compensation_of_employees_general_government"
+      ],
+      "note": "Cash benefits in 2025: the State Pension, jobseeker's, illness and disability payments, Child Benefit, carer's payments, public-service pensions. Care and rent the State buys for people go to GPs, pharmacies and landlords and are on the flow to businesses. Public pay is general-government compensation of employees."
+    },
+    {
+      "id": "household-taxes",
+      "from": "households:top@0.75",
+      "to": "government:left@0.75",
+      "labelAt": 0.3,
+      "label": [
+        "income tax, USC,",
+        "PRSI {household_direct_taxes_and_contributions}"
+      ],
+      "value": "household_direct_taxes_and_contributions",
+      "note": "Income tax ({income_tax_only}) and the Universal Social Charge ({universal_social_charge}), withheld through PAYE or paid by the self-employed, plus employees' and self-employed PRSI and public servants' pension contributions. Employers' PRSI ({employers_social_contributions_received}) is in the pay flow from businesses."
+    },
+    {
+      "id": "purchases",
+      "from": "government:right@0.25",
+      "to": "businesses:top@0.7",
+      "labelAt": 0.7,
+      "label": [
+        "buys {government_purchases_from_businesses};",
+        "care and rent for people {social_transfers_in_kind_purchased}"
+      ],
+      "value": [
+        "government_purchases_from_businesses",
+        "social_transfers_in_kind_purchased"
+      ],
+      "note": "Goods and services used by government plus public investment ({government_investment}). Care and rent for people is what the State pays GPs, pharmacies and private landlords (HAP) on behalf of households."
+    },
+    {
+      "id": "business-taxes",
+      "from": "businesses:top@0.25",
+      "to": "government:right@0.75",
+      "labelAt": 0.7,
+      "label": [
+        "corporation tax {corporate_tax};",
+        "VAT {vat}"
+      ],
+      "value": [
+        "corporate_tax",
+        "vat"
+      ],
+      "note": "Corporation tax, mostly from foreign-owned multinationals, is the State's second-largest tax; {excess_corporation_tax_2025} of it is reckoned a windfall. Businesses hand over VAT, but their customers pay it. Excise ({excise_duties}), commercial rates ({commercial_rates}) and other taxes on production bring taxes on production and imports to {taxes_on_production_and_imports}."
+    },
+    {
+      "id": "spending",
+      "from": "households:right@0.25",
+      "to": "businesses:left@0.25",
+      "labelAt": 0.32,
+      "label": [
+        "spending",
+        "{private_consumption}"
+      ],
+      "value": "private_consumption"
+    },
+    {
+      "id": "wages",
+      "from": "businesses:left@0.75",
+      "to": "households:right@0.75",
+      "labelAt": 0.32,
+      "label": [
+        "pay {compensation_of_employees_business_sector};",
+        "profits and rent"
+      ],
+      "value": "compensation_of_employees_business_sector",
+      "note": "Compensation of employees paid by businesses in 2025, including employers' PRSI and pension contributions. Most business profit belongs to foreign owners and leaves the country (see the flow to the rest of the world). The minimum wage was 13.50 euro an hour in 2025."
+    },
+    {
+      "id": "interest",
+      "from": "households:bottom@0.75",
+      "to": "banks:left@0.3",
+      "both": true,
+      "labelAt": 0.45,
+      "label": [
+        "interest paid {household_interest_paid};",
+        "received {household_interest_received}"
+      ],
+      "value": "household_interest_paid",
+      "valueBack": "household_interest_received",
+      "note": "Interest households paid on mortgages and other loans in 2025, and interest they received on deposits and savings. Households hold {household_deposits} in deposits and cash."
+    },
+    {
+      "id": "loans",
+      "from": "banks:left@0.75",
+      "to": "households:bottom@0.3",
+      "labelAt": 0.55,
+      "label": [
+        "new mortgages",
+        "{new_mortgages}"
+      ],
+      "value": "new_mortgages",
+      "note": "Mortgages drawn down in 2025 (BPFI, all lenders, switching included). Irish banks held {household_mortgage_debt_banks} of mortgages at the end of 2025."
+    },
+    {
+      "id": "public-debt",
+      "from": "government:bottom@0.7",
+      "to": "banks:top@0.7",
+      "both": true,
+      "labelAt": 0.75,
+      "label": [
+        "interest {government_interest_payments_total};",
+        "saves in funds {future_ireland_fund_contribution_2025}"
+      ],
+      "value": "government_interest_payments_total",
+      "valueBack": "future_ireland_fund_contribution_2025",
+      "note": "Interest on the public debt in 2025 (gross debt {gross_public_debt}), most of it on bonds sold by the NTMA to investors at home and abroad. In the other direction, the State put {future_ireland_fund_contribution_2025} into the Future Ireland Fund and {icnf_contribution_2025} into the Infrastructure, Climate and Nature Fund, both managed by the NTMA."
+    },
+    {
+      "id": "business-credit",
+      "from": "banks:right@0.2",
+      "to": "businesses:bottom@0.25",
+      "both": true,
+      "labelAt": 0.4,
+      "label": [
+        "loans and bonds {business_debt};",
+        "interest, dividends"
+      ],
+      "labelOffset": [
+        10,
+        -46
+      ],
+      "note": "Debt of non-financial companies at the end of 2025, a stock rather than a yearly flow. Most of it is lending within multinational groups; Irish SMEs owe a small fraction."
+    },
+    {
+      "id": "trade",
+      "from": "businesses:bottom@0.7",
+      "to": "rest-of-world:top@0.7",
+      "both": true,
+      "tone": "violet",
+      "labelAt": 0.5,
+      "label": [
+        "exports {exports_goods_services};",
+        "imports {imports_goods_services}"
+      ],
+      "value": "imports_goods_services",
+      "valueBack": "exports_goods_services",
+      "note": "Money flows the opposite way to goods: the world pays Irish-based firms for exports, and Irish buyers pay foreign sellers for imports. National-accounts basis, including goods made abroad under contract."
+    },
+    {
+      "id": "income-abroad",
+      "from": "businesses:right@0.85",
+      "to": "rest-of-world:right@0.3",
+      "tone": "violet",
+      "bend": 150,
+      "labelAt": 0.5,
+      "label": [
+        "profits to foreign owners",
+        "{fdi_income_payments}"
+      ],
+      "value": "fdi_income_payments",
+      "note": "Income paid to foreign direct investors in 2025: dividends {fdi_dividends_paid}, profits kept in Ireland {fdi_reinvested_earnings} and interest on loans from parent companies. With fund income ({fund_income_paid_abroad}) and other income, {primary_income_paid_abroad} was paid abroad and {primary_income_received_abroad} received; net, {net_income_account_gdp} of GDP left the country. This is the gap between GDP and GNI."
+    },
+    {
+      "id": "royalties",
+      "from": "businesses:right@0.6",
+      "to": "rest-of-world:right@0.15",
+      "tone": "violet",
+      "bend": 260,
+      "labelAt": 0.5,
+      "label": [
+        "royalties and R&D",
+        "{ip_charges_paid_abroad}"
+      ],
+      "value": "ip_charges_paid_abroad",
+      "note": "Charges for the use of intellectual property paid abroad in 2025, plus {rnd_services_imports} of R&D services. Counted as imports of services, so they are inside the imports flow too."
+    },
+    {
+      "id": "fdi",
+      "from": "rest-of-world:left@0.5",
+      "to": "banks:right@0.6",
+      "tone": "violet",
+      "labelAt": 0.5,
+      "label": [
+        "direct investment",
+        "{fdi_into_country}"
+      ],
+      "value": "fdi_into_country",
+      "note": "Foreign direct investment into Ireland in 2025, of which {fdi_reinvested_earnings} was profit foreign owners kept in their Irish firms. Irish-based firms invested {country_fdi_abroad} abroad. These flows mostly pass through holding companies."
+    },
+    {
+      "id": "eu-funds",
+      "from": "rest-of-world:right@0.7",
+      "to": "government:right@0.5",
+      "both": true,
+      "tone": "violet",
+      "bend": 520,
+      "labelAt": 0.35,
+      "label": [
+        "EU farm payments {eu_subsidies};",
+        "paid to the EU {eu_contributions_paid}"
+      ],
+      "value": "eu_subsidies",
+      "valueBack": "eu_contributions_paid",
+      "note": "EU subsidies, mostly Common Agricultural Policy payments, go straight to farmers. Ireland paid {eu_contributions_paid} to the EU budget (VAT- and GNI-based contributions); because GNI is inflated by multinationals, Ireland pays more than its domestic economy suggests and is a net contributor."
+    },
+    {
+      "id": "budget-detail",
+      "from": "government:top",
+      "to": "budget:bottom",
+      "kind": "detail",
+      "label": "spent {budget_total} in 2024",
+      "note": "General-government spending in 2024 by function (COFOG), the latest year published for Ireland. 2025 spending was {general_government_total_expenditure}. Interest on the public debt is shown on its own; the windfall and savings-fund cards are 2025."
+    },
+    {
+      "id": "industries-detail",
+      "from": "businesses:right",
+      "to": "industries:left",
+      "kind": "detail",
+      "label": "value added {va_total}",
+      "note": "Gross value added by industry, 2025."
+    },
+    {
+      "id": "exports-detail",
+      "from": "rest-of-world:bottom@0.3",
+      "to": "exports:top@0.75",
+      "kind": "detail",
+      "label": "exports {exports_goods_services}"
+    },
+    {
+      "id": "imports-detail",
+      "from": "rest-of-world:bottom@0.7",
+      "to": "imports:top@0.25",
+      "kind": "detail",
+      "label": "imports {imports_goods_services}"
+    },
+    {
+      "id": "mg-hh",
+      "from": "households:bottom@0.12",
+      "to": "mortgages:right@0.12",
+      "kind": "detail",
+      "label": "homes and mortgages"
+    },
+    {
+      "id": "mg-hh-spend",
+      "from": "households:left@0.5",
+      "to": "spending:right@0.45",
+      "kind": "detail",
+      "label": "spends {private_consumption}"
+    },
+    {
+      "id": "b-pensions-to-households",
+      "from": "b-pensions:bottom@0.25",
+      "to": "households:top@0.5",
+      "reveal": true,
+      "value": [
+        "split_pensions_wages",
+        "split_pensions_transfers_households"
+      ],
+      "label": [
+        "wages {split_pensions_wages} + benefits {split_pensions_transfers_households}"
+      ],
+      "note": "Wages of public employees in this function, and cash benefits and care paid for households (2024)."
+    },
+    {
+      "id": "b-pensions-to-businesses",
+      "from": "b-pensions:bottom@0.6",
+      "to": "businesses:top@0.45",
+      "reveal": true,
+      "value": [
+        "split_pensions_purchases"
+      ],
+      "label": [
+        "buys {split_pensions_purchases}"
+      ],
+      "note": "Goods, services and investment bought from businesses, and subsidies (2024)."
+    },
+    {
+      "id": "b-family-to-households",
+      "from": "b-family:bottom@0.25",
+      "to": "households:top@0.5",
+      "reveal": true,
+      "value": [
+        "split_family_wages",
+        "split_family_transfers_households"
+      ],
+      "label": [
+        "wages {split_family_wages} + benefits {split_family_transfers_households}"
+      ],
+      "note": "Wages of public employees in this function, and cash benefits and care paid for households (2024)."
+    },
+    {
+      "id": "b-family-to-businesses",
+      "from": "b-family:bottom@0.6",
+      "to": "businesses:top@0.45",
+      "reveal": true,
+      "value": [
+        "split_family_purchases"
+      ],
+      "label": [
+        "buys {split_family_purchases}"
+      ],
+      "note": "Goods, services and investment bought from businesses, and subsidies (2024)."
+    },
+    {
+      "id": "b-health-to-households",
+      "from": "b-health:bottom@0.25",
+      "to": "households:top@0.5",
+      "reveal": true,
+      "value": [
+        "split_health_wages",
+        "split_health_transfers_households"
+      ],
+      "label": [
+        "wages {split_health_wages} + benefits {split_health_transfers_households}"
+      ],
+      "note": "Wages of public employees in this function, and cash benefits and care paid for households (2024)."
+    },
+    {
+      "id": "b-health-to-businesses",
+      "from": "b-health:bottom@0.6",
+      "to": "businesses:top@0.45",
+      "reveal": true,
+      "value": [
+        "split_health_purchases",
+        "split_health_transfers_business"
+      ],
+      "label": [
+        "buys {split_health_purchases} + subsidies {split_health_transfers_business}"
+      ],
+      "note": "Goods, services and investment bought from businesses, and subsidies (2024)."
+    },
+    {
+      "id": "b-education-to-households",
+      "from": "b-education:bottom@0.25",
+      "to": "households:top@0.5",
+      "reveal": true,
+      "value": [
+        "split_education_wages",
+        "split_education_transfers_households"
+      ],
+      "label": [
+        "wages {split_education_wages} + benefits {split_education_transfers_households}"
+      ],
+      "note": "Wages of public employees in this function, and cash benefits and care paid for households (2024)."
+    },
+    {
+      "id": "b-education-to-businesses",
+      "from": "b-education:bottom@0.6",
+      "to": "businesses:top@0.45",
+      "reveal": true,
+      "value": [
+        "split_education_purchases",
+        "split_education_transfers_business"
+      ],
+      "label": [
+        "buys {split_education_purchases} + subsidies {split_education_transfers_business}"
+      ],
+      "note": "Goods, services and investment bought from businesses, and subsidies (2024)."
+    },
+    {
+      "id": "b-welfare-to-households",
+      "from": "b-welfare:bottom@0.25",
+      "to": "households:top@0.5",
+      "reveal": true,
+      "value": [
+        "split_welfare_wages",
+        "split_welfare_transfers_households"
+      ],
+      "label": [
+        "wages {split_welfare_wages} + benefits {split_welfare_transfers_households}"
+      ],
+      "note": "Wages of public employees in this function, and cash benefits and care paid for households (2024)."
+    },
+    {
+      "id": "b-welfare-to-businesses",
+      "from": "b-welfare:bottom@0.6",
+      "to": "businesses:top@0.45",
+      "reveal": true,
+      "value": [
+        "split_welfare_purchases"
+      ],
+      "label": [
+        "buys {split_welfare_purchases}"
+      ],
+      "note": "Goods, services and investment bought from businesses, and subsidies (2024)."
+    },
+    {
+      "id": "b-admin-to-households",
+      "from": "b-admin:bottom@0.25",
+      "to": "households:top@0.5",
+      "reveal": true,
+      "value": [
+        "split_public_order_wages"
+      ],
+      "label": [
+        "wages {split_public_order_wages}"
+      ],
+      "note": "Wages of public employees in this function, and cash benefits and care paid for households (2024)."
+    },
+    {
+      "id": "b-admin-to-businesses",
+      "from": "b-admin:bottom@0.6",
+      "to": "businesses:top@0.45",
+      "reveal": true,
+      "value": [
+        "split_public_order_purchases",
+        "split_public_order_transfers_business"
+      ],
+      "label": [
+        "buys {split_public_order_purchases} + subsidies {split_public_order_transfers_business}"
+      ],
+      "note": "Goods, services and investment bought from businesses, and subsidies (2024)."
+    },
+    {
+      "id": "b-economic-to-households",
+      "from": "b-economic:bottom@0.25",
+      "to": "households:top@0.5",
+      "reveal": true,
+      "value": [
+        "split_infrastructure_wages"
+      ],
+      "label": [
+        "wages {split_infrastructure_wages}"
+      ],
+      "note": "Wages of public employees in this function, and cash benefits and care paid for households (2024)."
+    },
+    {
+      "id": "b-economic-to-businesses",
+      "from": "b-economic:bottom@0.6",
+      "to": "businesses:top@0.45",
+      "reveal": true,
+      "value": [
+        "split_infrastructure_purchases",
+        "split_infrastructure_transfers_business"
+      ],
+      "label": [
+        "buys {split_infrastructure_purchases} + subsidies {split_infrastructure_transfers_business}"
+      ],
+      "note": "Goods, services and investment bought from businesses, and subsidies (2024)."
+    },
+    {
+      "id": "b-housing-to-households",
+      "from": "b-housing:bottom@0.25",
+      "to": "households:top@0.5",
+      "reveal": true,
+      "value": [
+        "split_housing_wages"
+      ],
+      "label": [
+        "wages {split_housing_wages}"
+      ],
+      "note": "Wages of public employees in this function, and cash benefits and care paid for households (2024)."
+    },
+    {
+      "id": "b-housing-to-businesses",
+      "from": "b-housing:bottom@0.6",
+      "to": "businesses:top@0.45",
+      "reveal": true,
+      "value": [
+        "split_housing_purchases"
+      ],
+      "label": [
+        "buys {split_housing_purchases}"
+      ],
+      "note": "Goods, services and investment bought from businesses, and subsidies (2024)."
+    },
+    {
+      "id": "b-defense-to-households",
+      "from": "b-defense:bottom@0.25",
+      "to": "households:top@0.5",
+      "reveal": true,
+      "value": [
+        "split_defense_wages"
+      ],
+      "label": [
+        "wages {split_defense_wages}"
+      ],
+      "note": "Wages of public employees in this function, and cash benefits and care paid for households (2024)."
+    },
+    {
+      "id": "b-defense-to-businesses",
+      "from": "b-defense:bottom@0.6",
+      "to": "businesses:top@0.45",
+      "reveal": true,
+      "value": [
+        "split_defense_purchases"
+      ],
+      "label": [
+        "buys {split_defense_purchases}"
+      ],
+      "note": "Goods, services and investment bought from businesses, and subsidies (2024)."
+    },
+    {
+      "id": "b-other-to-households",
+      "from": "b-other:bottom@0.25",
+      "to": "households:top@0.5",
+      "reveal": true,
+      "value": [
+        "split_other_wages"
+      ],
+      "label": [
+        "wages {split_other_wages}"
+      ],
+      "note": "Wages of public employees in this function, and cash benefits and care paid for households (2024)."
+    },
+    {
+      "id": "b-other-to-businesses",
+      "from": "b-other:bottom@0.6",
+      "to": "businesses:top@0.45",
+      "reveal": true,
+      "value": [
+        "split_other_purchases",
+        "split_other_transfers_business"
+      ],
+      "label": [
+        "buys {split_other_purchases} + subsidies {split_other_transfers_business}"
+      ],
+      "note": "Goods, services and investment bought from businesses, and subsidies (2024)."
+    },
+    {
+      "id": "b-health-care",
+      "from": "b-health:bottom@0.85",
+      "to": "i-public",
+      "reveal": true,
+      "value": "split_health_in_kind_care",
+      "label": [
+        "care bought {split_health_in_kind_care}"
+      ],
+      "note": "Care and medicines the HSE buys from GPs, pharmacies and private providers for patients (social transfers in kind, 2024)."
+    },
+    {
+      "id": "b-interest-to-banks",
+      "from": "b-interest:bottom@0.45",
+      "to": "banks:top@0.5",
+      "reveal": true,
+      "value": "split_interest_interest",
+      "label": [
+        "interest {split_interest_interest}"
+      ],
+      "note": "Interest paid to bondholders, 2024."
+    },
+    {
+      "id": "b-funds-banks",
+      "from": "b-funds:bottom@0.5",
+      "to": "banks:top@0.3",
+      "reveal": true,
+      "value": "future_ireland_fund_contribution_2025",
+      "label": [
+        "saved {future_ireland_fund_contribution_2025}"
+      ],
+      "note": "Exchequer contribution to the Future Ireland Fund in 2025 (0.8% of GDP), invested by the NTMA in euro government bonds and cash during 2025. The ICNF received {icnf_contribution_2025}."
+    },
+    {
+      "id": "b-windfall-funds",
+      "from": "b-windfall",
+      "to": "b-funds",
+      "kind": "detail",
+      "reveal": true,
+      "label": [
+        "part of it saved"
+      ],
+      "note": "The funds were set up so that part of the windfall is not spent on permanent commitments."
+    },
+    {
+      "id": "wb-i-manufacturing",
+      "from": "i-manufacturing",
+      "to": "households",
+      "reveal": true,
+      "showFor": "from",
+      "value": "wagebill_manufacturing",
+      "label": [
+        "wages {wagebill_manufacturing}",
+        "{empjobs_manufacturing} employees"
+      ],
+      "note": "Wages and salaries in this industry, 2025 (national accounts): gross pay before tax, USC and PRSI, without employers' contributions. Farmers and the self-employed are not included."
+    },
+    {
+      "id": "wb-i-wholesale",
+      "from": "i-wholesale",
+      "to": "households",
+      "reveal": true,
+      "showFor": "from",
+      "value": "wagebill_wholesale_retail",
+      "label": [
+        "wages {wagebill_wholesale_retail}",
+        "{empjobs_wholesale_retail} employees"
+      ],
+      "note": "Wages and salaries in this industry, 2025 (national accounts): gross pay before tax, USC and PRSI, without employers' contributions. Farmers and the self-employed are not included."
+    },
+    {
+      "id": "wb-i-business",
+      "from": "i-business",
+      "to": "households",
+      "reveal": true,
+      "showFor": "from",
+      "value": "wagebill_business_services",
+      "label": [
+        "wages {wagebill_business_services}",
+        "{empjobs_business_services} employees"
+      ],
+      "note": "Wages and salaries in this industry, 2025 (national accounts): gross pay before tax, USC and PRSI, without employers' contributions. Farmers and the self-employed are not included."
+    },
+    {
+      "id": "wb-i-public",
+      "from": "i-public",
+      "to": "households",
+      "reveal": true,
+      "showFor": "from",
+      "value": "wagebill_public_services",
+      "label": [
+        "wages {wagebill_public_services}",
+        "{empjobs_public_services} employees"
+      ],
+      "note": "Wages and salaries in this industry, 2025 (national accounts): gross pay before tax, USC and PRSI, without employers' contributions. Farmers and the self-employed are not included."
+    },
+    {
+      "id": "wb-i-realestate",
+      "from": "i-realestate",
+      "to": "households",
+      "reveal": true,
+      "showFor": "from",
+      "value": "wagebill_real_estate",
+      "label": [
+        "wages {wagebill_real_estate}",
+        "{empjobs_real_estate} employees"
+      ],
+      "note": "Wages and salaries in this industry, 2025 (national accounts): gross pay before tax, USC and PRSI, without employers' contributions. Farmers and the self-employed are not included."
+    },
+    {
+      "id": "wb-i-construction",
+      "from": "i-construction",
+      "to": "households",
+      "reveal": true,
+      "showFor": "from",
+      "value": "wagebill_construction",
+      "label": [
+        "wages {wagebill_construction}",
+        "{empjobs_construction} employees"
+      ],
+      "note": "Wages and salaries in this industry, 2025 (national accounts): gross pay before tax, USC and PRSI, without employers' contributions. Farmers and the self-employed are not included."
+    },
+    {
+      "id": "wb-i-finance",
+      "from": "i-finance",
+      "to": "households",
+      "reveal": true,
+      "showFor": "from",
+      "value": "wagebill_finance",
+      "label": [
+        "wages {wagebill_finance}",
+        "{empjobs_finance} employees"
+      ],
+      "note": "Wages and salaries in this industry, 2025 (national accounts): gross pay before tax, USC and PRSI, without employers' contributions. Farmers and the self-employed are not included."
+    },
+    {
+      "id": "wb-i-infocomm",
+      "from": "i-infocomm",
+      "to": "households",
+      "reveal": true,
+      "showFor": "from",
+      "value": "wagebill_info_comm",
+      "label": [
+        "wages {wagebill_info_comm}",
+        "{empjobs_info_comm} employees"
+      ],
+      "note": "Wages and salaries in this industry, 2025 (national accounts): gross pay before tax, USC and PRSI, without employers' contributions. Farmers and the self-employed are not included."
+    },
+    {
+      "id": "wb-i-transport",
+      "from": "i-transport",
+      "to": "households",
+      "reveal": true,
+      "showFor": "from",
+      "value": "wagebill_transport",
+      "label": [
+        "wages {wagebill_transport}",
+        "{empjobs_transport} employees"
+      ],
+      "note": "Wages and salaries in this industry, 2025 (national accounts): gross pay before tax, USC and PRSI, without employers' contributions. Farmers and the self-employed are not included."
+    },
+    {
+      "id": "wb-i-mining",
+      "from": "i-mining",
+      "to": "households",
+      "reveal": true,
+      "showFor": "from",
+      "value": "wagebill_mining_energy",
+      "label": [
+        "wages {wagebill_mining_energy}",
+        "{empjobs_mining_energy} employees"
+      ],
+      "note": "Wages and salaries in this industry, 2025 (national accounts): gross pay before tax, USC and PRSI, without employers' contributions. Farmers and the self-employed are not included."
+    },
+    {
+      "id": "wb-i-other",
+      "from": "i-other",
+      "to": "households",
+      "reveal": true,
+      "showFor": "from",
+      "value": "wagebill_other",
+      "label": [
+        "wages {wagebill_other}",
+        "{empjobs_other} employees"
+      ],
+      "note": "Wages and salaries in this industry, 2025 (national accounts): gross pay before tax, USC and PRSI, without employers' contributions. Farmers and the self-employed are not included."
+    },
+    {
+      "id": "wb-i-accommodation",
+      "from": "i-accommodation",
+      "to": "households",
+      "reveal": true,
+      "showFor": "from",
+      "value": "wagebill_accommodation_food",
+      "label": [
+        "wages {wagebill_accommodation_food}",
+        "{empjobs_accommodation_food} employees"
+      ],
+      "note": "Wages and salaries in this industry, 2025 (national accounts): gross pay before tax, USC and PRSI, without employers' contributions. Farmers and the self-employed are not included."
+    },
+    {
+      "id": "wb-i-agriculture",
+      "from": "i-agriculture",
+      "to": "households",
+      "reveal": true,
+      "showFor": "from",
+      "value": "wagebill_agriculture",
+      "label": [
+        "wages {wagebill_agriculture}",
+        "{empjobs_agriculture} employees"
+      ],
+      "note": "Wages and salaries in this industry, 2025 (national accounts): gross pay before tax, USC and PRSI, without employers' contributions. Farmers and the self-employed are not included."
+    },
+    {
+      "id": "link-gov-public",
+      "from": "government",
+      "to": "i-public",
+      "kind": "detail",
+      "reveal": true,
+      "label": [
+        "pays for most public services"
+      ],
+      "note": "Public administration, defence, schools and HSE hospitals are government."
+    },
+    {
+      "id": "link-banks-finance",
+      "from": "banks",
+      "to": "i-finance",
+      "kind": "detail",
+      "reveal": true,
+      "label": [
+        "banks, funds and insurers"
+      ]
+    },
+    {
+      "id": "link-economic-construction",
+      "from": "b-economic:bottom@0.8",
+      "to": "i-construction",
+      "kind": "detail",
+      "reveal": true,
+      "label": [
+        "roads, rail, water"
+      ],
+      "note": "Public investment goes to construction firms."
+    },
+    {
+      "id": "link-housing-construction",
+      "from": "b-housing:bottom@0.8",
+      "to": "i-construction",
+      "kind": "detail",
+      "reveal": true,
+      "label": [
+        "social housing"
+      ],
+      "note": "Local authorities and housing bodies commission social homes from builders."
+    },
+    {
+      "id": "link-manufacturing-hightech",
+      "from": "i-manufacturing",
+      "to": "i-hightech",
+      "kind": "detail",
+      "reveal": true,
+      "label": [
+        "pharma and devices are multinational"
+      ]
+    },
+    {
+      "id": "link-infocomm-hightech",
+      "from": "i-infocomm",
+      "to": "i-hightech",
+      "kind": "detail",
+      "reveal": true,
+      "label": [
+        "software and digital are multinational"
+      ]
+    },
+    {
+      "id": "link-business-leasing",
+      "from": "i-business",
+      "to": "i-leasing",
+      "kind": "detail",
+      "reveal": true,
+      "label": [
+        "leasing is inside business services"
+      ]
+    },
+    {
+      "id": "link-leasing-exports",
+      "from": "i-leasing",
+      "to": "x-leasing",
+      "kind": "detail",
+      "reveal": true,
+      "label": [
+        "rent from airlines abroad"
+      ]
+    },
+    {
+      "id": "link-leasing-aircraft",
+      "from": "m-aircraft",
+      "to": "i-leasing",
+      "kind": "detail",
+      "reveal": true,
+      "label": [
+        "new planes for lessors"
+      ]
+    },
+    {
+      "id": "link-accommodation-tourism",
+      "from": "i-accommodation",
+      "to": "x-tourism",
+      "kind": "detail",
+      "reveal": true,
+      "label": [
+        "foreign visitors"
+      ]
+    },
+    {
+      "id": "link-agriculture-food",
+      "from": "i-agriculture",
+      "to": "x-food",
+      "kind": "detail",
+      "reveal": true,
+      "label": [
+        "beef and dairy"
+      ],
+      "note": "Farm products are processed by the food industry and exported."
+    },
+    {
+      "id": "link-hightech-ip",
+      "from": "i-hightech",
+      "to": "m-ip",
+      "kind": "detail",
+      "reveal": true,
+      "label": [
+        "pays for the technology it uses"
+      ],
+      "note": "Irish subsidiaries pay royalties to parents that own patents and software abroad."
+    },
+    {
+      "id": "link-hightech-rnd",
+      "from": "i-hightech",
+      "to": "m-rnd",
+      "kind": "detail",
+      "reveal": true,
+      "label": [
+        "shares research costs"
+      ]
+    },
+    {
+      "id": "link-pharma-ingredients",
+      "from": "m-pharma",
+      "to": "x-pharma",
+      "kind": "detail",
+      "reveal": true,
+      "label": [
+        "ingredients in, medicines out"
+      ]
+    },
+    {
+      "id": "link-chips-datacentres",
+      "from": "m-chips",
+      "to": "i-infocomm",
+      "kind": "detail",
+      "reveal": true,
+      "label": [
+        "servers for data centres"
+      ]
+    },
+    {
+      "id": "sp-s-clothing",
+      "from": "s-clothing",
+      "to": "m-goods",
+      "kind": "detail",
+      "reveal": true,
+      "label": [
+        "mostly imported"
+      ]
+    },
+    {
+      "id": "sp-s-vehicles",
+      "from": "s-vehicles",
+      "to": "m-cars",
+      "kind": "detail",
+      "reveal": true,
+      "label": [
+        "all cars imported"
+      ]
+    },
+    {
+      "id": "sp-s-abroad-travel",
+      "from": "s-abroad",
+      "to": "m-travel",
+      "kind": "detail",
+      "reveal": true,
+      "label": [
+        "counted as imports of travel"
+      ]
+    },
+    {
+      "id": "mg-new-builders",
+      "from": "h-new",
+      "to": "i-construction",
+      "kind": "detail",
+      "reveal": true,
+      "label": [
+        "pays for new homes"
+      ]
+    },
+    {
+      "id": "mg-rules-banks",
+      "from": "h-rules",
+      "to": "banks",
+      "kind": "detail",
+      "reveal": true,
+      "label": [
+        "caps what banks can lend"
+      ],
+      "note": "The Central Bank sets the loan-to-income and loan-to-value limits."
+    },
+    {
+      "id": "mg-rate-banks",
+      "from": "h-rate",
+      "to": "banks",
+      "kind": "detail",
+      "reveal": true,
+      "label": [
+        "set by the ECB, passed on by banks"
+      ]
+    },
+    {
+      "id": "mg-builds-construction",
+      "from": "h-builds",
+      "to": "i-construction",
+      "kind": "detail",
+      "reveal": true,
+      "label": [
+        "built by developers and councils"
+      ]
+    },
+    {
+      "id": "mg-rents-spend",
+      "from": "h-rents",
+      "to": "s-housing",
+      "kind": "detail",
+      "reveal": true,
+      "label": [
+        "rent paid by tenants"
+      ]
+    },
+    {
+      "id": "trade-link-i-manufacturing-x-pharma",
+      "from": "i-manufacturing",
+      "to": "x-pharma",
+      "reveal": true,
+      "tone": "violet",
+      "labelAt": 0.86,
+      "value": "exports_pharma",
+      "label": [
+        "{exports_pharma} of medicines"
+      ],
+      "note": "Merchandise exports of SITC 54 (CSO)."
+    },
+    {
+      "id": "trade-link-i-manufacturing-x-meddevices",
+      "from": "i-manufacturing",
+      "to": "x-meddevices",
+      "reveal": true,
+      "tone": "violet",
+      "labelAt": 0.86,
+      "value": "exports_medical_devices",
+      "label": [
+        "{exports_medical_devices} of devices"
+      ],
+      "note": "Merchandise exports of SITC 87 and 89 (CSO)."
+    },
+    {
+      "id": "trade-link-i-manufacturing-x-electrical",
+      "from": "i-manufacturing",
+      "to": "x-electrical",
+      "reveal": true,
+      "tone": "violet",
+      "labelAt": 0.86,
+      "value": "exports_electrical_machinery",
+      "label": [
+        "{exports_electrical_machinery} of electrical goods"
+      ],
+      "note": "Merchandise exports of SITC 77 (CSO)."
+    },
+    {
+      "id": "trade-link-i-business-x-business",
+      "from": "i-business",
+      "to": "x-business",
+      "reveal": true,
+      "tone": "violet",
+      "labelAt": 0.86,
+      "value": "svc_exp_business",
+      "label": [
+        "{svc_exp_business} of services"
+      ],
+      "note": "Other business services sold abroad (balance of payments)."
+    },
+    {
+      "id": "trade-link-i-finance-x-finance",
+      "from": "i-finance",
+      "to": "x-finance",
+      "reveal": true,
+      "tone": "violet",
+      "labelAt": 0.86,
+      "value": "exp_finance",
+      "label": [
+        "{exp_finance} of services"
+      ],
+      "note": "Financial and insurance services sold abroad (balance of payments)."
+    },
+    {
+      "id": "trade-link-i-infocomm-x-ict",
+      "from": "i-infocomm",
+      "to": "x-ict",
+      "reveal": true,
+      "tone": "violet",
+      "labelAt": 0.86,
+      "value": "svc_exp_ict",
+      "label": [
+        "{svc_exp_ict} of services"
+      ],
+      "note": "Telecom, computer and information services sold abroad (balance of payments)."
+    },
+    {
+      "id": "sp-s-housing",
+      "from": "s-housing",
+      "to": "i-realestate",
+      "reveal": true,
+      "showFor": "from",
+      "value": "cons_housing",
+      "label": [
+        "{cons_housing}"
+      ],
+      "note": "Household spending on this product goes mainly to this industry. Spending is classified by product, so the match to industries is approximate."
+    },
+    {
+      "id": "sp-s-food",
+      "from": "s-food",
+      "to": "i-wholesale",
+      "reveal": true,
+      "showFor": "from",
+      "value": "cons_food_bev_tobacco",
+      "label": [
+        "{cons_food_bev_tobacco}"
+      ],
+      "note": "Household spending on this product goes mainly to this industry. Spending is classified by product, so the match to industries is approximate."
+    },
+    {
+      "id": "sp-s-restaurants",
+      "from": "s-restaurants",
+      "to": "i-accommodation",
+      "reveal": true,
+      "showFor": "from",
+      "value": "cons_restaurants_hotels",
+      "label": [
+        "{cons_restaurants_hotels}"
+      ],
+      "note": "Household spending on this product goes mainly to this industry. Spending is classified by product, so the match to industries is approximate."
+    },
+    {
+      "id": "sp-s-finance",
+      "from": "s-finance",
+      "to": "i-finance",
+      "reveal": true,
+      "showFor": "from",
+      "value": "cons_finance_insurance",
+      "label": [
+        "{cons_finance_insurance}"
+      ],
+      "note": "Household spending on this product goes mainly to this industry. Spending is classified by product, so the match to industries is approximate."
+    },
+    {
+      "id": "sp-s-recreation",
+      "from": "s-recreation",
+      "to": "i-other",
+      "reveal": true,
+      "showFor": "from",
+      "value": "cons_recreation_services",
+      "label": [
+        "{cons_recreation_services}"
+      ],
+      "note": "Household spending on this product goes mainly to this industry. Spending is classified by product, so the match to industries is approximate."
+    },
+    {
+      "id": "sp-s-energy",
+      "from": "s-energy",
+      "to": "i-mining",
+      "reveal": true,
+      "showFor": "from",
+      "value": "cons_fuel_electricity_water",
+      "label": [
+        "{cons_fuel_electricity_water}"
+      ],
+      "note": "Household spending on this product goes mainly to this industry. Spending is classified by product, so the match to industries is approximate."
+    },
+    {
+      "id": "sp-s-hobbies",
+      "from": "s-hobbies",
+      "to": "i-wholesale",
+      "reveal": true,
+      "showFor": "from",
+      "value": "cons_recreation_goods",
+      "label": [
+        "{cons_recreation_goods}"
+      ],
+      "note": "Household spending on this product goes mainly to this industry. Spending is classified by product, so the match to industries is approximate."
+    },
+    {
+      "id": "sp-s-health",
+      "from": "s-health",
+      "to": "i-public",
+      "reveal": true,
+      "showFor": "from",
+      "value": "cons_health",
+      "label": [
+        "{cons_health}"
+      ],
+      "note": "Household spending on this product goes mainly to this industry. Spending is classified by product, so the match to industries is approximate."
+    },
+    {
+      "id": "sp-s-furniture",
+      "from": "s-furniture",
+      "to": "i-wholesale",
+      "reveal": true,
+      "showFor": "from",
+      "value": "cons_furniture",
+      "label": [
+        "{cons_furniture}"
+      ],
+      "note": "Household spending on this product goes mainly to this industry. Spending is classified by product, so the match to industries is approximate."
+    },
+    {
+      "id": "sp-s-transport",
+      "from": "s-transport",
+      "to": "i-transport",
+      "reveal": true,
+      "showFor": "from",
+      "value": "cons_transport_services",
+      "label": [
+        "{cons_transport_services}"
+      ],
+      "note": "Household spending on this product goes mainly to this industry. Spending is classified by product, so the match to industries is approximate."
+    },
+    {
+      "id": "sp-s-personal",
+      "from": "s-personal",
+      "to": "i-other",
+      "reveal": true,
+      "showFor": "from",
+      "value": "cons_personal_care",
+      "label": [
+        "{cons_personal_care}"
+      ],
+      "note": "Household spending on this product goes mainly to this industry. Spending is classified by product, so the match to industries is approximate."
+    },
+    {
+      "id": "sp-s-communications",
+      "from": "s-communications",
+      "to": "i-infocomm",
+      "reveal": true,
+      "showFor": "from",
+      "value": "cons_communications",
+      "label": [
+        "{cons_communications}"
+      ],
+      "note": "Household spending on this product goes mainly to this industry. Spending is classified by product, so the match to industries is approximate."
+    },
+    {
+      "id": "sp-s-care",
+      "from": "s-care",
+      "to": "i-public",
+      "reveal": true,
+      "showFor": "from",
+      "value": "cons_social_work",
+      "label": [
+        "{cons_social_work}"
+      ],
+      "note": "Household spending on this product goes mainly to this industry. Spending is classified by product, so the match to industries is approximate."
+    },
+    {
+      "id": "sp-s-education",
+      "from": "s-education",
+      "to": "i-public",
+      "reveal": true,
+      "showFor": "from",
+      "value": "cons_education",
+      "label": [
+        "{cons_education}"
+      ],
+      "note": "Household spending on this product goes mainly to this industry. Spending is classified by product, so the match to industries is approximate."
+    },
+    {
+      "id": "sp-s-abroad",
+      "from": "s-abroad",
+      "to": "rest-of-world",
+      "reveal": true,
+      "showFor": "from",
+      "value": "cons_abroad",
+      "label": [
+        "{cons_abroad}"
+      ],
+      "note": "Household spending on this product goes mainly to this industry. Spending is classified by product, so the match to industries is approximate."
+    },
+    {
+      "id": "sp-s-car-running",
+      "from": "s-car-running",
+      "to": "i-wholesale",
+      "reveal": true,
+      "showFor": "from",
+      "value": "cons_vehicle_running",
+      "label": [
+        "{cons_vehicle_running}"
+      ],
+      "note": "Household spending on this product goes mainly to this industry. Spending is classified by product, so the match to industries is approximate."
+    },
+    {
+      "id": "sp-s-appliances",
+      "from": "s-appliances",
+      "to": "i-wholesale",
+      "reveal": true,
+      "showFor": "from",
+      "value": "cons_appliances",
+      "label": [
+        "{cons_appliances}"
+      ],
+      "note": "Household spending on this product goes mainly to this industry. Spending is classified by product, so the match to industries is approximate."
+    },
+    {
+      "id": "mg-banks-new",
+      "from": "banks",
+      "to": "h-new",
+      "reveal": true,
+      "value": "new_mortgages_volume_2025",
+      "label": [
+        "lends {new_mortgages_volume_2025}"
+      ],
+      "note": "Mortgages drawn down in 2025 (BPFI), switching included."
+    },
+    {
+      "id": "ai-it-exports",
+      "from": "ai-itservices:bottom@0.3",
+      "to": "i-infocomm:top@0.75",
+      "lens": "ai",
+      "tone": "blue",
+      "label": "digital services sold abroad {svc_exp_ict}",
+      "value": "svc_exp_ict",
+      "labelAt": 0.15,
+      "note": "Customers across Europe and beyond pay the Dublin subsidiaries of US tech firms for cloud, advertising and software (balance of payments)."
+    },
+    {
+      "id": "ai-leak",
+      "from": "i-hightech:top@0.95",
+      "to": "ai-abroad:bottom@0.15",
+      "lens": "ai",
+      "tone": "violet",
+      "label": "royalties, hardware and profits abroad",
+      "labelAt": 0.5,
+      "note": "Technology is licensed from parents abroad, hardware is imported, and foreign owners take most of the profit."
+    }
+  ],
+  "groups": [
+    {
+      "id": "budget",
+      "title": "Budget",
+      "subtitle": "Where government money goes · 2024 by function; windfall and funds 2025",
+      "tone": "blue",
+      "x": 105,
+      "y": -948,
+      "w": 1660,
+      "h": 768,
+      "layout": {
+        "side": "top",
+        "cols": 5,
+        "order": [
+          "b-health",
+          "b-pensions",
+          "b-welfare",
+          "b-education",
+          "b-family",
+          "b-admin",
+          "b-economic",
+          "b-housing",
+          "b-other",
+          "b-defense",
+          "b-interest",
+          "b-windfall",
+          "b-funds"
+        ]
+      }
+    },
+    {
+      "id": "industries",
+      "title": "Industries",
+      "subtitle": "Value added by industry · 2025",
+      "tone": "green",
+      "x": 2050,
+      "y": -69,
+      "w": 1012,
+      "h": 1208,
+      "layout": {
+        "side": "right",
+        "cols": 3,
+        "order": [
+          "i-hightech",
+          "i-manufacturing",
+          "i-infocomm",
+          "i-public",
+          "i-business",
+          "i-wholesale",
+          "i-realestate",
+          "i-finance",
+          "i-construction",
+          "i-transport",
+          "i-accommodation",
+          "i-agriculture",
+          "i-mining",
+          "i-other",
+          "i-leasing"
+        ]
+      }
+    },
+    {
+      "id": "exports",
+      "title": "Exports",
+      "subtitle": "What Ireland sells abroad · 2025",
+      "tone": "violet",
+      "x": 171,
+      "y": 1250,
+      "w": 1336,
+      "h": 768,
+      "layout": {
+        "side": "bottom",
+        "cols": 4,
+        "order": [
+          "x-goods",
+          "x-pharma",
+          "x-chemicals",
+          "x-meddevices",
+          "x-electrical",
+          "x-food",
+          "x-services",
+          "x-ict",
+          "x-business",
+          "x-leasing",
+          "x-finance",
+          "x-tourism"
+        ]
+      }
+    },
+    {
+      "id": "imports",
+      "title": "Imports",
+      "subtitle": "What Ireland buys abroad · 2025",
+      "tone": "violet",
+      "x": 1555,
+      "y": 1250,
+      "w": 1336,
+      "h": 768,
+      "layout": {
+        "side": "bottom",
+        "cols": 4,
+        "order": [
+          "m-goods",
+          "m-ip",
+          "m-rnd",
+          "m-business",
+          "m-aircraft",
+          "m-chips",
+          "m-pharma",
+          "m-energy",
+          "m-cars",
+          "m-food",
+          "m-services",
+          "m-travel"
+        ]
+      }
+    },
+    {
+      "id": "spending",
+      "title": "Household spending",
+      "subtitle": "What households buy · 2025",
+      "tone": "blue",
+      "x": -1192,
+      "y": -289,
+      "w": 1012,
+      "h": 1648,
+      "layout": {
+        "side": "left",
+        "cols": 3
+      }
+    },
+    {
+      "id": "mortgages",
+      "title": "Homes and mortgages",
+      "subtitle": "Shortage, rents and lending rules · 2025",
+      "tone": "amber",
+      "x": -1288,
+      "y": 1455,
+      "w": 1012,
+      "h": 988,
+      "layout": {
+        "side": "left",
+        "cols": 3,
+        "order": [
+          "h-builds",
+          "h-prices",
+          "h-rents",
+          "h-renters",
+          "h-owners",
+          "h-rules",
+          "h-new",
+          "h-debt",
+          "h-mortgaged",
+          "h-investors",
+          "h-rate"
+        ]
+      }
+    }
+  ],
+  "about": {
+    "intro": [
+      "A map of how money moves through the Irish economy: between households, businesses, government, banks and funds, and the rest of the world, and down into the budget, industries, trade, household spending and homes.",
+      "Figures are for 2025 and come from official open data: the CSO (Central Statistics Office) through PxStat and Eurostat, the Central Bank of Ireland, the NTMA, the Irish Fiscal Advisory Council and the ECB. Click any box or flow to see its sources."
+    ],
+    "sources": [
+      {
+        "name": "CSO · Modified GNI (NA001) and National Income and Expenditure 2025",
+        "url": "https://ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/NA001/JSON-stat/2.0/en",
+        "what": "GDP, GNI and GNI*, the measure of the domestic economy"
+      },
+      {
+        "name": "CSO · Gross value added of foreign-owned multinationals (NA018)",
+        "url": "https://ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/NA018/JSON-stat/2.0/en",
+        "what": "The two economies: multinational and domestic"
+      },
+      {
+        "name": "Eurostat · National accounts by industry (nama_10_a64), Ireland",
+        "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_a64?geo=IE&time=2025&unit=CP_MEUR&na_item=B1G",
+        "what": "Value added, employment and wages by industry, as sent by the CSO"
+      },
+      {
+        "name": "Eurostat · Government finance (gov_10a_main, gov_10a_taxag)",
+        "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10a_main?geo=IE&time=2025&unit=MIO_NAC&sector=S13",
+        "what": "Revenue, spending, surplus, taxes and contributions, 2025"
+      },
+      {
+        "name": "Eurostat · Government spending by function (gov_10a_exp), 2024",
+        "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10a_exp?geo=IE&time=2024&unit=MIO_NAC&sector=S13",
+        "what": "Budget by function, split into wages, purchases, benefits and subsidies"
+      },
+      {
+        "name": "CSO · Ireland's Tax Statistics (ITXS01)",
+        "url": "https://ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/ITXS01/JSON-stat/2.0/en",
+        "what": "Income tax, USC, PRSI, carbon tax, property taxes"
+      },
+      {
+        "name": "Irish Fiscal Advisory Council · Fiscal Assessment Report, June 2026",
+        "url": "https://www.fiscalcouncil.ie/wp-content/uploads/2026/06/Fiscal-Assessment-Report-June-2026-pdf.pdf",
+        "what": "Windfall corporation tax and the underlying budget balance"
+      },
+      {
+        "name": "NTMA · Annual Report 2025, Future Ireland Funds",
+        "url": "https://www.ntma.ie/annualreport-2025/documents/Future-Ireland-Funds.pdf",
+        "what": "Future Ireland Fund and Infrastructure, Climate and Nature Fund"
+      },
+      {
+        "name": "Comptroller and Auditor General · Winding up of the Ireland Apple escrow fund",
+        "url": "https://www.audit.gov.ie/media/g2dov2fj/26-winding-up-of-the-ireland-apple-escrow-fund.pdf",
+        "what": "The Apple state-aid money"
+      },
+      {
+        "name": "Eurostat · Balance of payments (bop_c6_a), Ireland",
+        "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/bop_c6_a?geo=IE&time=2025&currency=MIO_NAC&partner=WRL_REST&sector10=S1&sectpart=S1",
+        "what": "Current account, profits and royalties paid abroad, services trade"
+      },
+      {
+        "name": "CSO · Merchandise trade (TSA06, TSA09, TSA10)",
+        "url": "https://ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/TSA06/JSON-stat/2.0/en",
+        "what": "Goods trade by product and partner"
+      },
+      {
+        "name": "CSO · Aircraft Leasing Statistics (ALIA01-ALIA08)",
+        "url": "https://ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/ALIA03/JSON-stat/2.0/en",
+        "what": "Income, assets and staff of aircraft lessors"
+      },
+      {
+        "name": "Eurostat · FIGARO input-output table 2024 (naio_10_fcp_ii4)",
+        "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/naio_10_fcp_ii4?time=2024&c_dest=IE&unit=MIO_EUR",
+        "what": "Ripple effects: import content, value added, wages, jobs"
+      },
+      {
+        "name": "Central Bank of Ireland · Mortgage measures, interest-rate and arrears statistics",
+        "url": "https://www.centralbank.ie/financial-system/financial-stability/macro-prudential-policy/mortgage-measures",
+        "what": "Lending rules, mortgage balances and rates, arrears"
+      },
+      {
+        "name": "CSO · Residential property prices and new dwelling completions (HPA02, NDA01)",
+        "url": "https://ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/HPA02/JSON-stat/2.0/en",
+        "what": "Home prices, sales and building"
+      },
+      {
+        "name": "RTB Rent Index Q4 2025 (ESRI)",
+        "url": "https://esri.ie/publications/the-rtb-rent-index-q4-2025",
+        "what": "Rents"
+      },
+      {
+        "name": "ECB · Euro reference exchange rates",
+        "url": "https://data-api.ecb.europa.eu/service/data/EXR/D.USD.EUR.SP00.A?startPeriod=2025-01-01&endPeriod=2025-12-31&format=csvdata",
+        "what": "Euro-dollar rate"
+      }
+    ],
+    "caveats": [
+      "Irish GDP is inflated by the profits of multinationals booked in Ireland, intellectual property moved here and aircraft owned by Irish lessors. Ratios are shown on GDP like other countries, and on GNI* (the CSO's measure of the domestic economy, 55% of GDP) where it matters.",
+      "The budget by function is for 2024, the latest year published for Ireland; everything else on the Government card is 2025. The budget cards add up to 2024 spending; the windfall and savings-fund cards are 2025 and not part of that total.",
+      "Corporation tax has two numbers: the national accounts (accrual, without the Apple money, which was booked in 2024) and Exchequer cash receipts (with the last of the Apple money). The windfall is a Department of Finance estimate used by the Fiscal Council.",
+      "Exports, imports and income flows are dominated by multinationals: computer services sold from Dublin, royalties and R&D paid to parents, and profits paid to foreign owners. They say little about the domestic economy.",
+      "Value added for pharma, electronics and software is confidential, so the multinational card uses the CSO's foreign-owned sector instead of a high-tech total.",
+      "Ripple effects come from Eurostat's FIGARO table for 2024, because Ireland's own input-output table is not published at Eurostat. Irish value added in multinational industries is mostly profit that goes abroad.",
+      "Mortgage numbers come from the Central Bank (bank balances and arrears), BPFI (new lending, industry data) and the EU-SILC survey of people; they count different things.",
+      "Some numbers are calculated here from published data, and a few come from industry sources; they are marked Estimate or Industry data."
+    ]
+  },
+  "lenses": [
+    {
+      "id": "ai",
+      "button": "AI impact",
+      "buttonShort": "AI",
+      "icon": "trending-up-down",
+      "title": "AI in the Irish economy",
+      "intro": [
+        "Where AI money comes in, where it spreads, where it leaks abroad, and whose jobs it reaches.",
+        "The cards and flows that carry the story stay lit, and the two cards marked AI exist only here. Industry cards show the share of jobs highly exposed to AI."
+      ],
+      "highlight": {
+        "nodes": [
+          "rest-of-world",
+          "businesses",
+          "households",
+          "government",
+          "industries",
+          "x-ict",
+          "m-chips",
+          "m-ip"
+        ],
+        "edges": [
+          "trade",
+          "income-abroad",
+          "royalties",
+          "wages",
+          "household-taxes",
+          "business-taxes",
+          "industries-detail",
+          "exports-detail",
+          "imports-detail",
+          "trade-link-i-infocomm-x-ict",
+          "wb-i-infocomm",
+          "wb-i-business",
+          "link-infocomm-hightech",
+          "link-hightech-ip"
+        ]
+      },
+      "steps": [
+        {
+          "id": "in",
+          "title": "Money in: Big Tech books Europe in Dublin",
+          "focus": [
+            "ai-itservices",
+            "i-infocomm",
+            "i-hightech"
+          ],
+          "body": [
+            "Ireland sold {svc_exp_ict} of computer and digital services abroad in 2025, mostly through the European headquarters of US tech firms. As AI products grow, more of this revenue is AI.",
+            "The profits are taxed here at 12.5-15%: corporation tax brought {corporate_tax}, and {excess_corporation_tax_2025} of it is reckoned a windfall."
+          ],
+          "stats": [
+            {
+              "label": "Computer services exports",
+              "value": "{svc_exp_ict}"
+            },
+            {
+              "label": "IT services workers",
+              "value": "{emp_it_services}"
+            },
+            {
+              "label": "Corporation tax",
+              "value": "{corporate_tax}"
+            },
+            {
+              "label": "Windfall",
+              "value": "{excess_corporation_tax_2025}"
+            }
+          ]
+        },
+        {
+          "id": "spread",
+          "title": "Spreads: unevenly, through firms",
+          "focus": [
+            "industries",
+            "households",
+            "government"
+          ],
+          "body": [
+            "{ai_firms_using_2025} of Irish firms with ten or more staff used AI in 2025, close to the EU average ({ai_firms_using_eu_2025}). IT firms ({ai_firms_using_hightech_services}) and pharma ({ai_firms_using_pharma}) lead; builders barely use it ({ai_firms_using_construction}).",
+            "Wages come back as income tax, USC and PRSI; profits as corporation tax."
+          ],
+          "stats": [
+            {
+              "label": "Firms using AI, 2025",
+              "value": "{ai_firms_using_2025}"
+            },
+            {
+              "label": "EU average",
+              "value": "{ai_firms_using_eu_2025}"
+            },
+            {
+              "label": "IT firms",
+              "value": "{ai_firms_using_hightech_services}"
+            },
+            {
+              "label": "Manufacturing",
+              "value": "{ai_firms_using_manufacturing}"
+            }
+          ]
+        },
+        {
+          "id": "leak",
+          "title": "Leaks: royalties, data centres and owners abroad",
+          "focus": [
+            "ai-abroad",
+            "m-chips",
+            "m-ip",
+            "rest-of-world"
+          ],
+          "body": [
+            "The technology is owned abroad: Irish subsidiaries paid {svc_imp_ip_charges} in royalties and {svc_imp_rnd} for R&D. Data centres took {data_centers_electricity_share} of metered electricity, and computers, phones and chips worth {hightech_goods_imports} were imported.",
+            "Foreign owners received {fdi_income_payments} in 2025. Most of any AI gain booked here would leave the same way."
+          ],
+          "stats": [
+            {
+              "label": "Royalties paid abroad",
+              "value": "{svc_imp_ip_charges}"
+            },
+            {
+              "label": "Data centres' share of electricity",
+              "value": "{data_centers_electricity_share}"
+            },
+            {
+              "label": "Hardware imports",
+              "value": "{hightech_goods_imports}"
+            },
+            {
+              "label": "Income to foreign investors",
+              "value": "{fdi_income_payments}"
+            }
+          ]
+        },
+        {
+          "id": "jobs",
+          "title": "Jobs: who is exposed",
+          "focus": [
+            "industries"
+          ],
+          "body": [
+            "By our estimate {ai_exposed_share_total} of workers, about {ai_exposed_persons_total} people, are in jobs highly exposed to AI. {ai_helped_share_total} of all workers are likely helped and {ai_replace_share_total}, about {ai_replace_persons_total}, are exposed with a real risk of replacement.",
+            "Exposure is highest in information and communication, finance and business services ({ai_exposure_business_services}), lowest in construction ({ai_exposure_construction}). Public services ({ai_exposure_public_services}) are highly exposed but mostly teachers and health staff, whom AI is more likely to help."
+          ],
+          "stats": [
+            {
+              "label": "Workers in exposed jobs",
+              "value": "{ai_exposed_persons_total}",
+              "note": "estimate"
+            },
+            {
+              "label": "Likely helped",
+              "value": "{ai_helped_persons_total}",
+              "note": "estimate"
+            },
+            {
+              "label": "At risk of replacement",
+              "value": "{ai_replace_persons_total}",
+              "note": "estimate"
+            },
+            {
+              "label": "Women in exposed jobs",
+              "value": "{ai_exposed_share_women}"
+            }
+          ]
+        }
+      ],
+      "scenario": {
+        "title": "What if AI pays off",
+        "label": "Output gain in AI-exposed jobs",
+        "max": 5,
+        "step": 0.25,
+        "body": [
+          "Suppose AI lets people in exposed jobs produce more in the same hours. For comparison, international reviews put AI's boost to labour productivity growth between {ai_productivity_low} and {ai_productivity_high}; the OECD's range is {ai_productivity_oecd_low} to {ai_productivity_oecd_high}. None of these is a forecast for Ireland."
+        ],
+        "sectors": [
+          {
+            "node": "i-manufacturing",
+            "va": "va_manufacturing",
+            "exposure": "ai_exposure_manufacturing",
+            "wagebill": "wagebill_manufacturing"
+          },
+          {
+            "node": "i-construction",
+            "va": "va_construction",
+            "exposure": "ai_exposure_construction",
+            "wagebill": "wagebill_construction"
+          },
+          {
+            "node": "i-wholesale",
+            "va": "va_wholesale_retail",
+            "exposure": "ai_exposure_trade",
+            "wagebill": "wagebill_wholesale_retail"
+          },
+          {
+            "node": "i-accommodation",
+            "va": "va_accommodation_food",
+            "exposure": "ai_exposure_trade",
+            "wagebill": "wagebill_accommodation_food"
+          },
+          {
+            "node": "i-infocomm",
+            "va": "va_info_comm",
+            "exposure": "ai_exposure_info_comm",
+            "wagebill": "wagebill_info_comm"
+          },
+          {
+            "node": "i-finance",
+            "va": "va_finance",
+            "exposure": "ai_exposure_finance",
+            "wagebill": "wagebill_finance"
+          },
+          {
+            "node": "i-business",
+            "va": "va_business_services",
+            "exposure": "ai_exposure_business_services",
+            "wagebill": "wagebill_business_services"
+          },
+          {
+            "node": "i-transport",
+            "va": "va_transport",
+            "exposure": "ai_exposure_transport",
+            "wagebill": "wagebill_transport"
+          },
+          {
+            "node": "i-mining",
+            "va": "va_mining_energy",
+            "exposure": "ai_exposure_mining_energy",
+            "wagebill": "wagebill_mining_energy"
+          },
+          {
+            "node": "i-other",
+            "va": "va_other",
+            "exposure": "ai_exposure_other",
+            "wagebill": "wagebill_other"
+          },
+          {
+            "node": "i-agriculture",
+            "va": "va_agriculture",
+            "exposure": "ai_exposure_agriculture",
+            "wagebill": "wagebill_agriculture"
+          }
+        ],
+        "incomeTaxRate": [
+          "income_tax_on_wages",
+          "compensation_of_employees_total"
+        ],
+        "corporateTaxRate": [
+          "corporate_tax",
+          "gross_operating_surplus_and_mixed_income"
+        ],
+        "importContent": "io_import_content_industry_ict",
+        "domesticValueAdded": "io_domestic_va_share_industry_ict",
+        "targets": {
+          "wages": "households",
+          "tax": "government",
+          "profits": "businesses",
+          "imports": "ai-abroad"
+        },
+        "note": "A scenario, not a forecast: one year, first round only. It leaves out job losses, prices and who captures the gain. In Ireland most extra profit in manufacturing and ICT would belong to foreign owners. Trade shares one exposure estimate with hotels and restaurants; ICT and finance exposure are overstated and agriculture understated by suppressed survey cells. Real estate (inside other), public services, the multinational sector and leasing are left out of the totals."
+      },
+      "method": [
+        "Exposure: our estimate. No IMF, OECD or Irish official study publishing AI exposure by industry was found, so we apply the IMF's occupation framework (managers, professionals, technicians and clerks are highly exposed; clerks, business and ICT professionals and ICT technicians are at risk of replacement) to Eurostat's 2025 Labour Force Survey by industry and occupation: {ai_exposed_share_total} of workers in all. Some cells are suppressed for Ireland, so industry shares are rough.",
+        "Exposure measures what AI could technically do, not what it will do to jobs.",
+        "Firms using AI: Eurostat's survey of ICT use in enterprises with ten or more staff (CSO for Ireland), 2025. Data centres: CSO metered electricity consumption, 2025.",
+        "What-if: extra value added = gain × exposed share × the industry's 2025 value added. The wage part follows each industry's wages and salaries ÷ value added; the rest is profit. Taxes use average rates (income tax and USC ÷ compensation of employees; corporation tax ÷ operating surplus). Extra imports use the import content of information and communication (FIGARO input-output table 2024).",
+        "Figures marked Estimate are derived here; Industry data comes from non-official sources. Everything else is official."
+      ],
+      "overlays": {
+        "i-manufacturing": {
+          "bar": "ai_exposure_manufacturing",
+          "barText": "{ai_exposure_manufacturing} of jobs highly exposed",
+          "stats": [
+            {
+              "label": "Workers in highly exposed jobs",
+              "value": "{ai_exposed_persons_manufacturing}",
+              "note": "estimate"
+            },
+            {
+              "label": "Exposed and at risk of replacement",
+              "value": "{ai_replace_manufacturing}",
+              "note": "share of all jobs, estimate"
+            },
+            {
+              "label": "Firms using AI, 2025",
+              "value": "{ai_firms_using_manufacturing}",
+              "note": "Eurostat"
+            }
+          ],
+          "body": [
+            "Pharma and electronics makers use AI more ({ai_firms_using_pharma} and {ai_firms_using_electronics} of firms) than medical-device and other makers ({ai_firms_using_medical_devices})."
+          ]
+        },
+        "i-construction": {
+          "bar": "ai_exposure_construction",
+          "barText": "{ai_exposure_construction} of jobs highly exposed",
+          "stats": [
+            {
+              "label": "Workers in highly exposed jobs",
+              "value": "{ai_exposed_persons_construction}",
+              "note": "estimate"
+            },
+            {
+              "label": "Exposed and at risk of replacement",
+              "value": "{ai_replace_construction}",
+              "note": "share of all jobs, estimate"
+            },
+            {
+              "label": "Firms using AI, 2025",
+              "value": "{ai_firms_using_construction}",
+              "note": "Eurostat"
+            }
+          ],
+          "body": []
+        },
+        "i-wholesale": {
+          "bar": "ai_exposure_trade",
+          "barText": "{ai_exposure_trade} of jobs highly exposed (shared estimate)",
+          "stats": [
+            {
+              "label": "Workers in highly exposed jobs",
+              "value": "{ai_exposed_persons_trade}",
+              "note": "estimate"
+            },
+            {
+              "label": "Exposed and at risk of replacement",
+              "value": "{ai_replace_trade}",
+              "note": "share of all jobs, estimate"
+            },
+            {
+              "label": "Firms using AI, 2025",
+              "value": "{ai_firms_using_wholesale_retail}",
+              "note": "Eurostat"
+            }
+          ],
+          "body": [
+            "One estimate covers trade, hotels and restaurants together. Shop and sales workers are counted as not exposed, so trade is understated."
+          ]
+        },
+        "i-accommodation": {
+          "bar": "ai_exposure_trade",
+          "barText": "{ai_exposure_trade} of jobs highly exposed (shared estimate)",
+          "stats": [
+            {
+              "label": "Workers in highly exposed jobs",
+              "value": "{ai_exposed_persons_trade}",
+              "note": "estimate"
+            },
+            {
+              "label": "Exposed and at risk of replacement",
+              "value": "{ai_replace_trade}",
+              "note": "share of all jobs, estimate"
+            },
+            {
+              "label": "Firms using AI, 2025",
+              "value": "{ai_firms_using_accommodation_food}",
+              "note": "Eurostat"
+            }
+          ],
+          "body": [
+            "One estimate covers trade, hotels and restaurants together."
+          ]
+        },
+        "i-infocomm": {
+          "bar": "ai_exposure_info_comm",
+          "barText": "{ai_exposure_info_comm} of jobs highly exposed",
+          "stats": [
+            {
+              "label": "Workers in highly exposed jobs",
+              "value": "{ai_exposed_persons_info_comm}",
+              "note": "estimate"
+            },
+            {
+              "label": "Exposed and at risk of replacement",
+              "value": "{ai_replace_info_comm}",
+              "note": "share of all jobs, estimate"
+            },
+            {
+              "label": "Firms using AI, 2025",
+              "value": "{ai_firms_using_information_communication}",
+              "note": "Eurostat"
+            }
+          ],
+          "body": [
+            "The survey publishes only office occupations for this industry in Ireland, so exposure shows as 100%; the real share is a little lower. IT services firms using AI: {ai_firms_using_hightech_services}."
+          ]
+        },
+        "i-finance": {
+          "bar": "ai_exposure_finance",
+          "barText": "{ai_exposure_finance} of jobs highly exposed",
+          "stats": [
+            {
+              "label": "Workers in highly exposed jobs",
+              "value": "{ai_exposed_persons_finance}",
+              "note": "estimate"
+            },
+            {
+              "label": "Exposed and at risk of replacement",
+              "value": "{ai_replace_finance}",
+              "note": "share of all jobs, estimate"
+            }
+          ],
+          "body": [
+            "Shows 100% because the survey publishes only office occupations here. The EU survey of AI use in firms leaves out finance."
+          ]
+        },
+        "i-business": {
+          "bar": "ai_exposure_business_services",
+          "barText": "{ai_exposure_business_services} of jobs highly exposed",
+          "stats": [
+            {
+              "label": "Workers in highly exposed jobs",
+              "value": "{ai_exposed_persons_business_services}",
+              "note": "estimate"
+            },
+            {
+              "label": "Exposed and at risk of replacement",
+              "value": "{ai_replace_business_services}",
+              "note": "share of all jobs, estimate"
+            },
+            {
+              "label": "Firms using AI, 2025",
+              "value": "{ai_firms_using_professional}",
+              "note": "Eurostat"
+            }
+          ],
+          "body": [
+            "Lawyers, accountants and consultants do much of the work AI tools are good at."
+          ]
+        },
+        "i-transport": {
+          "bar": "ai_exposure_transport",
+          "barText": "{ai_exposure_transport} of jobs highly exposed",
+          "stats": [
+            {
+              "label": "Workers in highly exposed jobs",
+              "value": "{ai_exposed_persons_transport}",
+              "note": "estimate"
+            },
+            {
+              "label": "Exposed and at risk of replacement",
+              "value": "{ai_replace_transport}",
+              "note": "share of all jobs, estimate"
+            },
+            {
+              "label": "Firms using AI, 2025",
+              "value": "{ai_firms_using_transport}",
+              "note": "Eurostat"
+            }
+          ],
+          "body": []
+        },
+        "i-mining": {
+          "bar": "ai_exposure_mining_energy",
+          "barText": "{ai_exposure_mining_energy} of jobs highly exposed",
+          "stats": [
+            {
+              "label": "Workers in highly exposed jobs",
+              "value": "{ai_exposed_persons_mining_energy}",
+              "note": "estimate"
+            },
+            {
+              "label": "Exposed and at risk of replacement",
+              "value": "{ai_replace_mining_energy}",
+              "note": "share of all jobs, estimate"
+            },
+            {
+              "label": "Firms using AI, 2025",
+              "value": "{ai_firms_using_energy}",
+              "note": "Eurostat"
+            }
+          ],
+          "body": []
+        },
+        "i-other": {
+          "bar": "ai_exposure_other",
+          "barText": "{ai_exposure_other} of jobs highly exposed",
+          "stats": [
+            {
+              "label": "Workers in highly exposed jobs",
+              "value": "{ai_exposed_persons_other}",
+              "note": "estimate"
+            },
+            {
+              "label": "Exposed and at risk of replacement",
+              "value": "{ai_replace_other}",
+              "note": "share of all jobs, estimate"
+            }
+          ],
+          "body": [
+            "Includes real estate."
+          ]
+        },
+        "i-agriculture": {
+          "bar": "ai_exposure_agriculture",
+          "barText": "{ai_exposure_agriculture} of jobs highly exposed",
+          "stats": [
+            {
+              "label": "Workers in highly exposed jobs",
+              "value": "{ai_exposed_persons_agriculture}",
+              "note": "estimate"
+            },
+            {
+              "label": "Exposed and at risk of replacement",
+              "value": "{ai_replace_agriculture}",
+              "note": "share of all jobs, estimate"
+            }
+          ],
+          "body": [
+            "Shows 0% because the survey sample of office jobs in Irish farming is too small to publish."
+          ]
+        },
+        "i-public": {
+          "bar": "ai_exposure_public_services",
+          "barText": "{ai_exposure_public_services} of jobs highly exposed",
+          "stats": [
+            {
+              "label": "Workers in highly exposed jobs",
+              "value": "{ai_exposed_persons_public_services}",
+              "note": "estimate"
+            },
+            {
+              "label": "Exposed and at risk of replacement",
+              "value": "{ai_replace_public_services}",
+              "note": "share of all jobs, estimate"
+            }
+          ],
+          "body": [
+            "Most exposed jobs here are teachers, doctors and nurses, whom AI is more likely to help than replace. Left out of the what-if totals: public services are measured by what they cost, so time saved does not show up as GDP."
+          ]
+        },
+        "i-hightech": {
+          "bar": "ai_exposure_info_comm",
+          "barText": "{ai_exposure_info_comm} exposed (information and communication)",
+          "stats": [
+            {
+              "label": "IT firms using AI",
+              "value": "{ai_firms_using_hightech_services}"
+            },
+            {
+              "label": "Pharma firms using AI",
+              "value": "{ai_firms_using_pharma}"
+            }
+          ],
+          "body": [
+            "No separate estimate: the bar shows information and communication. Left out of the what-if totals because it overlaps other industries."
+          ]
+        },
+        "households": {
+          "bar": "ai_exposed_share_total",
+          "barText": "{ai_exposed_persons_total} workers in AI-exposed jobs · {ai_exposed_share_total}",
+          "body": [
+            "By our estimate, following the IMF's method, {ai_exposed_share_total} of workers are in jobs highly exposed to AI. {ai_helped_share_total} of all workers are likely helped and {ai_replace_share_total} are exposed with a real risk of replacement.",
+            "Women are more exposed than men ({ai_exposed_share_women} against {ai_exposed_share_men}): they hold more of the office, teaching and health jobs, men more of the building and farm jobs."
+          ],
+          "stats": [
+            {
+              "label": "Workers in exposed jobs",
+              "value": "{ai_exposed_persons_total}",
+              "note": "estimate"
+            },
+            {
+              "label": "Likely helped",
+              "value": "{ai_helped_persons_total}",
+              "note": "estimate"
+            },
+            {
+              "label": "At risk of replacement",
+              "value": "{ai_replace_persons_total}",
+              "note": "estimate"
+            },
+            {
+              "label": "Wages in exposed jobs",
+              "value": "{ai_exposed_wagebill_total}",
+              "note": "estimate"
+            }
+          ]
+        },
+        "government": {
+          "body": [
+            "Workers in AI-exposed jobs pay about {ai_income_tax_exposed} of income tax and USC (estimate). Corporation tax depends even more on AI: much of it is paid by the tech firms selling AI services from Dublin."
+          ],
+          "stats": [
+            {
+              "label": "Income tax and USC from exposed jobs",
+              "value": "{ai_income_tax_exposed}",
+              "note": "estimate"
+            },
+            {
+              "label": "Corporation tax",
+              "value": "{corporate_tax}"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}
