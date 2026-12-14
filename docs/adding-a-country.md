@@ -7,10 +7,22 @@ Israel is the reference: `src/data/datasets/israel-2025.json`, `src/data/canvase
 `research/`. Reuse its figure keys wherever the concept is the same, so the canvas text can be copied and edited
 instead of rewritten.
 
+## Accounting conventions
+
+Use positive deficits and surpluses. Store the signed surplus less borrowing as `government_net_lending`.
+Separate current spending from total expenditure. A balance does not identify a lender or recipient.
+Only direct money to a counterparty supported by the source. Mark annual amounts with `measure: "flow"`,
+and outstanding positions with `measure: "stock"`. Stock connections use `kind: "stock"` and no amounts.
+Use `kind: "detail"` for breakdowns. Do not include suppressed survey cells as measured zeros or full
+exposure. Omit unreliable sectors from the scenario and explain the omission on their cards.
+
 ## Rules for the data
 
 1. **One reference year.** Pick the latest year with complete *annual* national accounts and general-government
-   fiscal data (usually the year before last). Every figure is for that year. A new year is a new dataset file.
+   fiscal data (usually the year before last). Record each figure’s observation period in `period`. Use `Multiple periods` for mixed periods and
+   `Unspecified` only when the date cannot be established. Give the fiscal range in `referencePeriod`
+   for non-calendar editions. Record known release status as `preliminary`, `revised` or `final`.
+   Omit status if unknown. A new year is a new dataset file.
 2. **Official open data first.** National statistics office, central bank, finance ministry, tax authority.
    International bodies (IMF, OECD, World Bank, Eurostat) are fine where they publish country data.
    Industry sources (VC reports, press) only when nothing official exists, marked `"tier": "industry"`.

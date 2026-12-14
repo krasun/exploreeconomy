@@ -47,6 +47,7 @@ const flowLine = (e: (typeof edges)[number]) =>
   ))}
 
   <h3>Sources</h3>
+  <p><a href="/methodology">Methodology and corrections</a></p>
   <ul>
     {(canvas.about?.sources ?? []).map((s) => <li><a href={s.url}>{s.name}</a>{s.what && `: ${s.what}`}</li>)}
   </ul>

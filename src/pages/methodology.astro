@@ -1,0 +1,44 @@
+---
+import Base from '../layouts/Base.astro';
+import '../styles/home.css';
+---
+<Base title="How to read the maps · Explore Economies" canonical="/methodology" bodyClass="page"
+  description="How Explore Economies selects sources, represents money flows, converts currencies and calculates AI scenarios.">
+  <main class="home">
+    <nav><a href="/">← Explore Economies</a></nav>
+    <h1>How to read the maps</h1>
+    <p>Start with a sector, such as households. Select it to see where money comes from and where it goes. Open a connection to see the figures behind it. Each country’s About panel lists sources and caveats.</p>
+    <h2>What the arrows count</h2>
+    <p>Solid arrows show the direction of transactions. The amounts on two-way connections are calculated separately. A share uses the selected sector’s mapped inflows or outflows. For a budget item the denominator includes its full allocation when the displayed parts cover only part of it.</p>
+    <p>These are selected relationships. A household’s spending can become a business’s sales and then wages. Adding all arrows would count money repeatedly. The totals are neither GDP nor a complete set of accounts.</p>
+    <p>Dashed lines connect breakdowns or show outstanding balances, such as loans at year end. A balance is a snapshot. New lending is measured over a period. Where only a change in debt is available, it may include repayments and other adjustments. Check the connection’s note before comparing it with new loans.</p>
+    <p>Public deficits are shown as positive borrowing requirements and surpluses as positive amounts saved. The signed balance is positive for a surplus. A deficit alone cannot identify the lenders. Government interest and borrowing totals are excluded from bank flows where the recipients are unknown.</p>
+    <h2>Sources and dates</h2>
+    <p>We select countries with enough published national accounts, government finances and sector statistics to build a map. Each edition uses a reference year or financial year. Individual tables can lag, cover a different period or be revised. Australia’s FY 2024–25 runs from July 2024 through June 2025.</p>
+    <p>Source entries give the observation period where identified. “Multiple periods” means the entry refers to several dates. “Period unspecified” means we could not assign one confidently. Read the basis and notes for exact dates, coverage and differences between releases. A missing release label does not imply final data.</p>
+    <ul>
+      <li>We prefer national statistical offices, central banks, ministries and international statistical agencies.</li>
+      <li><strong>Industry / secondary</strong> includes company disclosures and reporting about published statistics.</li>
+      <li><strong>Derived</strong> identifies a calculation from other figures or a source table. The note explains the calculation.</li>
+      <li><strong>Estimate</strong> identifies additional assumptions, such as applying older survey shares to a newer total.</li>
+    </ul>
+    <p>Dollar amounts use the exchange rate documented in About. Divide local amounts by local currency units per US dollar. For jobs per unit of spending, multiply by the rate and adjust the spending unit. Currency conversion does not adjust for local living costs or inflation. Rounded components may differ from their total.</p>
+    <h2>Ripple effects</h2>
+    <p>Input-output tables describe purchases between industries. Where available, we trace a unit of final demand through direct suppliers and their suppliers using the table’s production coefficients. Output includes intermediate sales. Value added excludes them. Jobs supported are associated with the demand in the model, with no guarantee of new hiring.</p>
+    <h2>AI exposure and scenarios</h2>
+    <p>Adoption measures reported AI use. Exposure estimates which jobs involve tasks AI could affect. Automation risk is a narrower classification. None measures actual job losses. Occupation definitions and survey coverage vary by country.</p>
+    <p>The slider multiplies the assumed productivity gain by each included industry’s exposure share and value added. Wage gains follow the wage bill’s share of value added, capped at 100%. The remainder goes to operating income. Tax estimates apply average rates to those gains. Imports use the stated import content divided by domestic value added. Taxes are part of the gains, not an additional gain.</p>
+    <p>Coverage is included industry value added divided by the map’s total value added. Overlapping groups do not add to totals. When suppressed survey cells make exposure unreliable, the affected industry is excluded. The slider is a first-round illustration and does not predict changes to employment, prices or demand.</p>
+    <h2>Corrections</h2>
+    <p><a href="https://github.com/krasun/exploreeconomy/issues/new">Report a correction on GitHub</a> with the country, card, figure, observation period and a link to the source table or release.</p>
+  </main>
+</Base>
+<style>
+  main.home { max-width: 740px; padding-top: 3rem; line-height: 1.65; }
+  h1, h2 { line-height: 1.2; letter-spacing: -.025em; margin: 1.6em 0 .35em; }
+  h1 { font-size: clamp(2rem, 6vw, 2.8rem); }
+  h2 { font-size: 1.45rem; }
+  p, ul { margin: .55em 0; }
+  ul { padding-left: 1.4em; list-style: disc; }
+  a { text-decoration: underline; text-underline-offset: .2em; }
+</style>

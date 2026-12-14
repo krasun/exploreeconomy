@@ -16,6 +16,7 @@ function lastmod(files: string[]): string | undefined {
 export const GET: APIRoute = ({ site }) => {
   const pages = [
     { path: '/', files: ['src/data', 'src/pages/index.astro'] },
+    { path: '/methodology', files: ['src/pages/methodology.astro'] },
     ...canvases.map((c) => ({
       path: `/${c.canvas.slug}`,
       files: [`src/data/canvases/${c.canvas.slug}.json`, `src/data/datasets/${c.canvas.dataset}.json`],
