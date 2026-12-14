@@ -1,0 +1,4501 @@
+{
+  "slug": "poland",
+  "title": "Poland",
+  "description": "Sectors of the Polish economy and the money flowing between them, from official 2025 data.",
+  "dataset": "poland-2025",
+  "caption": "2025 · GDP {gdp_nominal}",
+  "nodes": [
+    {
+      "id": "government",
+      "title": "Government",
+      "icon": "landmark",
+      "x": 700,
+      "y": 0,
+      "w": 470,
+      "h": 210,
+      "summary": "Central government, voivodeships, counties and municipalities, plus ZUS (social insurance) and the NFZ (health fund). Collects taxes and contributions, pays pensions and 800+",
+      "body": [
+        "In 2025 general government took in {general_government_total_revenue} and spent {general_government_total_expenditure}, a deficit of {general_government_deficit} ({general_government_deficit_pct_gdp} of GDP), one of the largest in the EU; Poland is under the EU's excessive deficit procedure. Gross debt reached {gross_public_debt}, {gross_public_debt_pct_gdp} of GDP.",
+        "Taxes and contributions came to {total_tax_revenue}; the tax burden is {tax_burden_pct_gdp} of GDP. The largest items are social and health contributions ({social_security_and_health_contributions}, mostly to ZUS), VAT ({vat}), personal income tax ({income_tax_on_wages}, about half of it kept by local governments), excise duties ({excise_duties}) and corporate tax ({corporate_tax}).",
+        "Three things drive spending up: pensions (ZUS paid {zus_pensions_paid} in old-age and disability pensions), the 800+ child benefit ({benefit_800_plus}) and defence, which NATO puts at {defense_expenditure}, {defense_pct_gdp_nato} of GDP, the highest share in the alliance.",
+        "EU money is a large source of investment: government received {eu_transfers_to_government} from EU institutions in 2025, and Poland as a whole {eu_funds_total_in} (see the flow from the rest of the world)."
+      ],
+      "stats": [
+        {
+          "label": "Spending",
+          "value": "{general_government_total_expenditure}"
+        },
+        {
+          "label": "Revenue",
+          "value": "{general_government_total_revenue}"
+        },
+        {
+          "label": "Deficit",
+          "value": "{general_government_deficit_pct_gdp} of GDP"
+        },
+        {
+          "label": "Tax burden",
+          "value": "{tax_burden_pct_gdp} of GDP"
+        },
+        {
+          "label": "Gross debt",
+          "value": "{gross_public_debt_pct_gdp} of GDP"
+        },
+        {
+          "label": "Defence, NATO definition",
+          "value": "{defense_pct_gdp_nato} of GDP"
+        }
+      ],
+      "effects": [
+        {
+          "label": "Leaks abroad as imports",
+          "value": "{io_import_content_government_consumption}"
+        },
+        {
+          "label": "Stays as Polish value added",
+          "value": "{io_domestic_va_share_government_consumption}"
+        },
+        {
+          "label": "Ends up as wages",
+          "value": "{io_compensation_share_government_consumption}"
+        },
+        {
+          "label": "Jobs supported",
+          "value": "{io_jobs_per_million_government_consumption}",
+          "note": "head counts, 2024 prices"
+        },
+        {
+          "label": "zł1 more spending → GDP",
+          "value": "{multiplier_gov_spending_hls2022}",
+          "note": "peak after one year; Haug, Łyziak, Sznajderska (2022)"
+        }
+      ],
+      "effectsNote": "Per złoty of government consumption. Ratios from Eurostat's FIGARO input-output table for 2024 (industry by industry; Poland publishes no table of its own at Eurostat), including supply chains. Jobs are head counts, the self-employed and farmers included, at 2024 prices. The multiplier is a statistical estimate on Polish data, not a model forecast.",
+      "people": "{public_sector_employees_opq} work in public administration, schools and health care"
+    },
+    {
+      "id": "households",
+      "title": "Households",
+      "icon": "users",
+      "x": 0,
+      "y": 420,
+      "w": 470,
+      "h": 220,
+      "summary": "They earn, spend, pay taxes and contributions, and own their homes, mostly without a mortgage",
+      "body": [
+        "{population_mean} people live in Poland and {employed_persons} work, {self_employed_persons} of them self-employed, including small farmers and sole traders on business-to-business contracts. The population is shrinking; about a million Ukrainians who fled the war live here.",
+        "Households and non-profits spent {private_consumption}, {private_consumption%gdp_nominal} of GDP. They saved {household_saving_rate} of disposable income. They hold {household_deposits} in bank deposits.",
+        "They owe {household_debt}, {household_debt%gdp_nominal} of GDP, low for the EU: {household_housing_debt} of it is mortgages. {owner_households_share_2025} of people live in a home their household owns, but only {mortgage_households_share_2025} in one with a mortgage.",
+        "Pensioners are a large group: ZUS pays {zus_pensioners_count} old-age and disability pensions, on average {zus_avg_benefit}. Families get 800+, {benefit_800_plus_monthly} złoty a month for every child, paid for {benefit_800_plus_children} children."
+      ],
+      "stats": [
+        {
+          "label": "Population",
+          "value": "{population_mean}"
+        },
+        {
+          "label": "Employed",
+          "value": "{employed_persons}"
+        },
+        {
+          "label": "Consumption",
+          "value": "{private_consumption}"
+        },
+        {
+          "label": "GDP per person",
+          "value": "{gdp_per_capita}"
+        },
+        {
+          "label": "Saving rate",
+          "value": "{household_saving_rate}"
+        },
+        {
+          "label": "Household debt",
+          "value": "{household_debt}"
+        },
+        {
+          "label": "Bank deposits",
+          "value": "{household_deposits}"
+        },
+        {
+          "label": "Average monthly pay per employee",
+          "value": "{wage_total}"
+        }
+      ],
+      "effects": [
+        {
+          "label": "Leaks abroad as imports",
+          "value": "{io_import_content_private_consumption}"
+        },
+        {
+          "label": "Stays as Polish value added",
+          "value": "{io_domestic_va_share_private_consumption}"
+        },
+        {
+          "label": "Ends up as wages",
+          "value": "{io_compensation_share_private_consumption}"
+        },
+        {
+          "label": "Jobs supported",
+          "value": "{io_jobs_per_million_private_consumption}",
+          "note": "head counts, 2024 prices"
+        },
+        {
+          "label": "their spending → imports",
+          "value": "{private_consumption*io_import_content_private_consumption}"
+        }
+      ],
+      "effectsNote": "Per złoty households spend. Ratios from Eurostat's FIGARO input-output table for 2024 (industry by industry; Poland publishes no table of its own at Eurostat), including supply chains. Jobs are head counts, the self-employed and farmers included, at 2024 prices. Taxes on imported products count as taxes here, not imports.",
+      "people": "{population_mean} people · {employed_persons} at work"
+    },
+    {
+      "id": "businesses",
+      "title": "Businesses",
+      "icon": "factory",
+      "x": 1400,
+      "y": 420,
+      "w": 470,
+      "h": 220,
+      "summary": "From family farms and furniture workshops to car-parts plants, Orlen, PKO and IT firms; many owned from abroad",
+      "body": [
+        "Businesses paid {compensation_of_employees_business_sector} to employees, including employers' social contributions. Their operating surplus, which includes the income of farmers and the self-employed, was {gross_operating_surplus_and_mixed_income}.",
+        "Much of industry is foreign-owned: foreign-controlled firms made {foreign_controlled_va_share} of business value added and employed {foreign_controlled_emp_share} of its workers (2020), and {foreign_controlled_va_share_motor_vehicles} of value added in the car industry. Poland is a workshop for German and other European supply chains: car parts, batteries, appliances, furniture.",
+        "Their owners abroad earned {fdi_income_payments} in 2025, as dividends ({fdi_dividends_paid}), profits kept in Poland ({fdi_reinvested_earnings}) and interest."
+      ],
+      "stats": [
+        {
+          "label": "Pay to employees",
+          "value": "{compensation_of_employees_business_sector}"
+        },
+        {
+          "label": "Operating surplus",
+          "value": "{gross_operating_surplus_and_mixed_income}"
+        },
+        {
+          "label": "Exports",
+          "value": "{exports_goods_services}"
+        },
+        {
+          "label": "Bank credit",
+          "value": "{business_bank_credit}"
+        },
+        {
+          "label": "Debt (loans and bonds)",
+          "value": "{business_debt}"
+        },
+        {
+          "label": "Foreign-controlled share of value added",
+          "value": "{foreign_controlled_va_share} (2020)"
+        }
+      ],
+      "effects": [
+        {
+          "label": "Leaks abroad as imports",
+          "value": "{io_import_content_investment}"
+        },
+        {
+          "label": "Stays as Polish value added",
+          "value": "{io_domestic_va_share_investment}"
+        },
+        {
+          "label": "Ends up as wages",
+          "value": "{io_compensation_share_investment}"
+        },
+        {
+          "label": "Jobs supported",
+          "value": "{io_jobs_per_million_investment}",
+          "note": "head counts, 2024 prices"
+        }
+      ],
+      "effectsNote": "Per złoty of investment. Ratios from Eurostat's FIGARO input-output table for 2024 (industry by industry; Poland publishes no table of its own at Eurostat), including supply chains. Jobs are head counts, the self-employed and farmers included, at 2024 prices.",
+      "people": "{employed_persons} at work in all industries, {self_employed_persons} self-employed"
+    },
+    {
+      "id": "banks",
+      "title": "Banks and markets",
+      "icon": "vault",
+      "x": 700,
+      "y": 860,
+      "w": 470,
+      "h": 210,
+      "summary": "Banks hold {bank_assets} of assets and lend for homes and firms; the NBP sets the złoty interest rate",
+      "body": [
+        "Narodowy Bank Polski (NBP) cut its reference rate six times in 2025, from {policy_rate_start_2025} to {policy_rate_year_end}. Most mortgages follow it quickly: {mortgage_variable_share_stock_2025} of mortgage debt has a variable rate tied to WIBOR, reset every three or six months, so rate changes reach households' budgets within months.",
+        "Banks lent {bank_household_claims} to households, {household_housing_debt} of it as mortgages, and {business_bank_credit} to companies. They made a record {bank_net_profit} of net profit in 2025, after paying the bank levy and setting aside {fx_legal_risk_provisions} in total for court cases over old Swiss-franc loans.",
+        "Funded pension savings are small: households hold {household_pension_entitlements} in pension funds (OFE, PPK) and life insurance. The main pension is the pay-as-you-go ZUS system, on the Government card."
+      ],
+      "stats": [
+        {
+          "label": "NBP reference rate, end-2025",
+          "value": "{policy_rate_year_end}"
+        },
+        {
+          "label": "Bank assets",
+          "value": "{bank_assets}"
+        },
+        {
+          "label": "Mortgage debt",
+          "value": "{household_housing_debt}"
+        },
+        {
+          "label": "New housing loans",
+          "value": "{new_mortgages}"
+        },
+        {
+          "label": "Bank credit to firms",
+          "value": "{business_bank_credit}"
+        },
+        {
+          "label": "Banks' net profit",
+          "value": "{bank_net_profit}"
+        }
+      ],
+      "people": "{mortgage_borrowers_bik_2025} people repaying a housing loan"
+    },
+    {
+      "id": "rest-of-world",
+      "title": "Rest of the world",
+      "icon": "globe",
+      "x": 1400,
+      "y": 860,
+      "w": 470,
+      "h": 210,
+      "tone": "violet",
+      "summary": "Buys {exports_goods_services} of Polish goods and services, {exports_goods_services%gdp_nominal} of GDP, and sells {imports_goods_services}; EU funds flow in, profits flow out",
+      "body": [
+        "Germany is by far the largest partner: it buys {exports_goods_share_germany} of Polish goods exports and sells {imports_goods_share_germany} of imports. {exports_goods_share_eu} of goods exports go to the EU. China sells {imports_goods_share_china} of goods imports but buys only {exports_goods_share_china} of exports.",
+        "Poland runs a trade surplus ({trade_balance_goods_services}), but the current account was in deficit ({current_account_balance}) because foreign owners of Polish firms earn more than Poles earn abroad: {net_primary_income_paid} of net primary income went abroad, {net_income_account_gdp} of GDP.",
+        "The EU budget sent {eu_funds_total_in}: {eu_funds_capital_in} of investment grants (cohesion funds and the recovery plan, KPO) and {eu_funds_current_in} of current transfers; Poland paid {eu_contributions_paid} in. Farm subsidies come on top, in other primary income ({other_primary_income_in}).",
+        "People move too: Poles working abroad for short spells earned {comp_employees_received_abroad}, and short-term foreign workers in Poland {comp_employees_paid_abroad}. Foreign direct investment brought {fdi_into_country}, mostly profits that foreign owners kept in their Polish firms."
+      ],
+      "stats": [
+        {
+          "label": "Exports",
+          "value": "{exports_goods_services}"
+        },
+        {
+          "label": "Imports",
+          "value": "{imports_goods_services}"
+        },
+        {
+          "label": "Current account",
+          "value": "{current_account_balance}"
+        },
+        {
+          "label": "Net income paid abroad",
+          "value": "{net_income_account_gdp} of GDP"
+        },
+        {
+          "label": "From the EU budget",
+          "value": "{eu_funds_total_in}"
+        },
+        {
+          "label": "FDI into Poland",
+          "value": "{fdi_into_country}"
+        }
+      ],
+      "effects": [
+        {
+          "label": "Leaks abroad as imports",
+          "value": "{io_import_content_exports}"
+        },
+        {
+          "label": "Stays as Polish value added",
+          "value": "{io_domestic_va_share_exports}"
+        },
+        {
+          "label": "Ends up as wages",
+          "value": "{io_compensation_share_exports}"
+        },
+        {
+          "label": "Jobs supported",
+          "value": "{io_jobs_per_million_exports}",
+          "note": "head counts, 2024 prices"
+        },
+        {
+          "label": "exports → imports used to make them",
+          "value": "{exports_goods_services*io_import_content_exports}"
+        }
+      ],
+      "effectsNote": "Per złoty of exports. Ratios from Eurostat's FIGARO input-output table for 2024 (industry by industry; Poland publishes no table of its own at Eurostat), including supply chains. Jobs are head counts, the self-employed and farmers included, at 2024 prices."
+    },
+    {
+      "id": "b-pensions",
+      "variant": "item",
+      "group": "budget",
+      "tone": "blue",
+      "icon": "hand-heart",
+      "title": "Pensions",
+      "x": 137,
+      "y": -628,
+      "value": "{budget_pensions}",
+      "summary": "ZUS and KRUS old-age and survivors' pensions, plus the 13th and 14th pensions",
+      "share": "budget_pensions/budget_total",
+      "body": [
+        "Old age alone took {budget_old_age} in 2024. In 2025 the ZUS fund (FUS) paid {zus_pensions_paid} in old-age and disability pensions to {zus_pensioners_count} people, on average {zus_avg_benefit}.",
+        "Pensions are paid from current contributions (pay as you go), topped up from the state budget. Farmers have their own heavily subsidised fund, KRUS; soldiers and police have theirs."
+      ],
+      "flowsOf": "budget_pensions",
+      "effects": [
+        {
+          "label": "benefits spent by pensioners → imports",
+          "value": "{split_pensions_transfers_households*io_import_content_private_consumption}",
+          "note": "if all spent"
+        }
+      ],
+      "effectsNote": "Split by type of spending: Eurostat COFOG by transaction, 2024, the latest year published for Poland.",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "b-family",
+      "variant": "item",
+      "group": "budget",
+      "tone": "blue",
+      "icon": "baby",
+      "title": "Family and children",
+      "x": 461,
+      "y": -628,
+      "value": "{budget_family}",
+      "summary": "800+ child benefit for every child, family benefits, parental leave",
+      "share": "budget_family/budget_total",
+      "body": [
+        "The Rodzina 800+ programme alone paid {benefit_800_plus} in 2025: {benefit_800_plus_monthly} złoty a month per child, regardless of income, for {benefit_800_plus_children} children. Other family benefits took {family_benefits_other}.",
+        "It began as 500+ in 2016 and was raised to 800 złoty in January 2024; it is not indexed to prices."
+      ],
+      "flowsOf": "budget_family",
+      "effects": [
+        {
+          "label": "benefits spent by families → imports",
+          "value": "{split_family_transfers_households*io_import_content_private_consumption}",
+          "note": "if all spent"
+        }
+      ],
+      "effectsNote": "Split by type of spending: Eurostat COFOG by transaction, 2024, the latest year published for Poland.",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "b-health",
+      "variant": "item",
+      "group": "budget",
+      "tone": "blue",
+      "icon": "heart-pulse",
+      "title": "Health",
+      "x": 785,
+      "y": -628,
+      "value": "{budget_health}",
+      "summary": "Public hospitals, the NFZ health fund, reimbursed medicines",
+      "share": "budget_health/budget_total",
+      "body": [
+        "Most public hospitals are inside government, so their staff ({split_health_wages}) and supplies count here. The NFZ also buys {split_health_in_kind_care} of care and medicines from private clinics and pharmacies for patients.",
+        "Health is funded by the 9% health contribution, collected with ZUS contributions, plus state subsidies."
+      ],
+      "flowsOf": "budget_health",
+      "effects": [
+        {
+          "label": "wages spent by households → imports",
+          "value": "{split_health_wages*io_import_content_private_consumption}",
+          "note": "if all spent"
+        }
+      ],
+      "effectsNote": "Split by type of spending: Eurostat COFOG by transaction, 2024, the latest year published for Poland.",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "b-education",
+      "variant": "item",
+      "group": "budget",
+      "tone": "blue",
+      "icon": "graduation-cap",
+      "title": "Education",
+      "x": 1109,
+      "y": -628,
+      "value": "{budget_education}",
+      "summary": "Schools run by municipalities, universities",
+      "share": "budget_education/budget_total",
+      "body": [
+        "Teachers' and lecturers' pay is most of it: {split_education_wages}. Municipalities run schools, paid largely by a subsidy from the state budget."
+      ],
+      "flowsOf": "budget_education",
+      "effects": [
+        {
+          "label": "wages spent by households → imports",
+          "value": "{split_education_wages*io_import_content_private_consumption}",
+          "note": "if all spent"
+        }
+      ],
+      "effectsNote": "Split by type of spending: Eurostat COFOG by transaction, 2024, the latest year published for Poland.",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "b-welfare",
+      "variant": "item",
+      "group": "budget",
+      "tone": "blue",
+      "icon": "hand-helping",
+      "title": "Other social protection",
+      "x": 1433,
+      "y": -628,
+      "value": "{budget_welfare}",
+      "summary": "Sickness, disability and unemployment benefits, social assistance, housing",
+      "share": "budget_welfare/budget_total",
+      "body": [
+        "Sickness and disability took {budget_sickness_disability} in 2024. Unemployment is low, so unemployment benefits are small. The carers' support benefit for disabled people cost {carer_support_benefit} in 2025."
+      ],
+      "flowsOf": "budget_welfare",
+      "effects": [
+        {
+          "label": "wages spent by households → imports",
+          "value": "{split_welfare_wages*io_import_content_private_consumption}",
+          "note": "if all spent"
+        }
+      ],
+      "effectsNote": "Split by type of spending: Eurostat COFOG by transaction, 2024, the latest year published for Poland.",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "b-admin",
+      "variant": "item",
+      "group": "budget",
+      "tone": "blue",
+      "icon": "scale",
+      "title": "Administration and public order",
+      "x": 137,
+      "y": -408,
+      "value": "{budget_public_order}",
+      "summary": "Ministries, local administration, courts, police, fire service",
+      "share": "budget_public_order/budget_total",
+      "body": [
+        "Police cost {budget_police}. Includes transfers between levels of government and Poland's contribution to the EU budget."
+      ],
+      "flowsOf": "budget_public_order",
+      "effects": [
+        {
+          "label": "wages spent by households → imports",
+          "value": "{split_public_order_wages*io_import_content_private_consumption}",
+          "note": "if all spent"
+        }
+      ],
+      "effectsNote": "Split by type of spending: Eurostat COFOG by transaction, 2024, the latest year published for Poland.",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "b-economic",
+      "variant": "item",
+      "group": "budget",
+      "tone": "blue",
+      "icon": "train-front",
+      "title": "Economy and transport",
+      "x": 461,
+      "y": -408,
+      "value": "{budget_infrastructure}",
+      "summary": "Roads, railways, energy, farming support",
+      "share": "budget_infrastructure/budget_total",
+      "body": [
+        "Transport took {budget_transport}, of which {budget_transport_infrastructure} was investment in roads and railways, much of it co-financed by EU funds. Also subsidies such as compensation for frozen energy prices."
+      ],
+      "flowsOf": "budget_infrastructure",
+      "effects": [
+        {
+          "label": "wages spent by households → imports",
+          "value": "{split_infrastructure_wages*io_import_content_private_consumption}",
+          "note": "if all spent"
+        }
+      ],
+      "effectsNote": "Split by type of spending: Eurostat COFOG by transaction, 2024, the latest year published for Poland.",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "b-defense",
+      "variant": "item",
+      "group": "budget",
+      "tone": "red",
+      "icon": "shield",
+      "title": "Defence",
+      "x": 785,
+      "y": -408,
+      "value": "{budget_defense}",
+      "summary": "Soldiers, weapons and bases; NATO counts {defense_expenditure} for 2025",
+      "share": "budget_defense/budget_total",
+      "body": [
+        "COFOG counted {budget_defense} in 2024 ({defense_pct_gdp_cofog_2024} of GDP). NATO's wider definition, which includes the off-budget Armed Forces Support Fund at BGK, military pensions and equipment when paid for, puts 2025 at {defense_expenditure}, {defense_pct_gdp_nato} of GDP, the highest share of any NATO member.",
+        "{defense_equipment_share} of it goes on equipment: tanks and howitzers from South Korea and the US, HIMARS and Patriot systems, F-35 jets. Much of it is imported. The army has grown to {military_personnel} people."
+      ],
+      "flowsOf": "budget_defense",
+      "effects": [
+        {
+          "label": "equipment spending (NATO)",
+          "value": "{defense_equipment_spending}",
+          "note": "2025 estimate"
+        },
+        {
+          "label": "wages spent by soldiers → imports",
+          "value": "{split_defense_wages*io_import_content_private_consumption}",
+          "note": "if all spent"
+        }
+      ],
+      "effectsNote": "Split by type of spending: Eurostat COFOG by transaction, 2024, the latest year published for Poland.",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "b-other",
+      "variant": "item",
+      "group": "budget",
+      "tone": "blue",
+      "icon": "trees",
+      "title": "Environment, housing, culture",
+      "x": 1109,
+      "y": -408,
+      "value": "{budget_other}",
+      "summary": "Waste, water, housing, sport, culture, churches",
+      "share": "budget_other/budget_total",
+      "body": [
+        "Environment, housing and community amenities, recreation, culture and religion."
+      ],
+      "flowsOf": "budget_other",
+      "effects": [
+        {
+          "label": "wages spent by households → imports",
+          "value": "{split_other_wages*io_import_content_private_consumption}",
+          "note": "if all spent"
+        }
+      ],
+      "effectsNote": "Split by type of spending: Eurostat COFOG by transaction, 2024, the latest year published for Poland.",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "b-interest",
+      "variant": "item",
+      "group": "budget",
+      "tone": "blue",
+      "icon": "percent",
+      "title": "Interest",
+      "x": 1433,
+      "y": -408,
+      "value": "{budget_interest}",
+      "summary": "Interest on the public debt, 2024; {government_interest_payments_total} in 2025",
+      "share": "budget_interest/budget_total",
+      "body": [
+        "Interest is rising with the debt: {government_interest_payments_total} in 2025 on an ESA basis. Most bonds are held by Polish banks, insurers and households, who also buy retail savings bonds."
+      ],
+      "flowsOf": "budget_interest",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "i-hightech",
+      "variant": "item",
+      "group": "industries",
+      "tone": "amber",
+      "icon": "cpu",
+      "title": "High-tech",
+      "x": 2082,
+      "y": 31,
+      "value": "{va_hightech}",
+      "summary": "Pharma, electronics, telecoms, IT and R&D; {va_hightech_share_pct} of GDP",
+      "share": "va_hightech/va_total",
+      "body": [
+        "Poland has no official high-tech series. This estimate applies the OECD list of high-tech industries (pharmaceuticals, electronics, telecoms, IT services and scientific R&D) to national-accounts data: 2024 detail scaled to 2025. It cuts across the other cards and is not added to the total.",
+        "Most of it is IT services: software houses and the IT hubs of foreign banks and tech firms in Kraków, Warsaw, Wrocław and Gdańsk. {employees_hightech} employees earn on average {wage_hightech}, against {wage_total} across all industries; many more specialists work as self-employed contractors ({emp_hightech} in all)."
+      ],
+      "effects": [
+        {
+          "label": "Closest proxy: IT services import content",
+          "value": "{io_import_content_industry_it_services}"
+        },
+        {
+          "label": "Closest proxy: IT services Polish value added",
+          "value": "{io_domestic_va_share_industry_it_services}"
+        },
+        {
+          "label": "Years of pay for an average flat",
+          "value": "{mortgage_years_pay_hightech}",
+          "note": "gross pay per employee"
+        }
+      ],
+      "effectsNote": "High-tech is not separate in the input-output table; IT services (J62-63) are shown. Ratios from Eurostat's FIGARO input-output table for 2024 (industry by industry; Poland publishes no table of its own at Eurostat), including supply chains. Jobs are head counts, the self-employed and farmers included, at 2024 prices.",
+      "people": "{employees_hightech} employees · {wage_hightech}",
+      "stats": [
+        {
+          "label": "Employees",
+          "value": "{employees_hightech}"
+        },
+        {
+          "label": "With the self-employed",
+          "value": "{emp_hightech}"
+        },
+        {
+          "label": "Average monthly pay per employee",
+          "value": "{wage_hightech}"
+        },
+        {
+          "label": "Wage bill",
+          "value": "{wagebill_hightech}"
+        }
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "i-public",
+      "variant": "item",
+      "group": "industries",
+      "tone": "green",
+      "icon": "graduation-cap",
+      "title": "Public services",
+      "x": 2406,
+      "y": 31,
+      "value": "{va_public_services}",
+      "summary": "Public administration, defence, schools, hospitals and care",
+      "share": "va_public_services/va_total",
+      "body": [
+        "Administration and defence added {va_public_admin_defence}, education {va_education}, health and social work {va_health_social}. Most of it is paid for by government and the NFZ; output is measured by cost, mostly wages."
+      ],
+      "effects": [
+        {
+          "label": "Years of pay for an average flat",
+          "value": "{mortgage_years_pay_public_services}",
+          "note": "gross pay per employee"
+        }
+      ],
+      "effectsNote": "Flat: average 2025 market price of a flat (GUS, {home_avg_price_2025}) ÷ a year of average gross pay per employee here.",
+      "people": "{emp_public_services} employed · {wage_public_services}",
+      "stats": [
+        {
+          "label": "Employed (incl. self-employed)",
+          "value": "{emp_public_services}"
+        },
+        {
+          "label": "Employees",
+          "value": "{empjobs_public_services}"
+        },
+        {
+          "label": "Average monthly pay per employee",
+          "value": "{wage_public_services}"
+        },
+        {
+          "label": "Wages and salaries",
+          "value": "{wagebill_public_services}"
+        }
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "i-manufacturing",
+      "variant": "item",
+      "group": "industries",
+      "tone": "green",
+      "icon": "factory",
+      "title": "Manufacturing",
+      "x": 2730,
+      "y": 31,
+      "value": "{va_manufacturing}",
+      "summary": "Cars and parts, food, metals, furniture, batteries and appliances",
+      "share": "va_manufacturing/va_total",
+      "body": [
+        "Manufacturing is a larger share of the economy than in most of the EU. Food and drink added {va_mfg_food_2024} in 2024, metals and metal products {va_mfg_metals_2024}, rubber and plastics {va_mfg_rubber_plastics_2024}, motor vehicles and parts {va_mfg_motor_vehicles_2024}, furniture and other goods {va_mfg_furniture_2024}, electrical equipment such as batteries {va_mfg_electrical_2024}.",
+        "The car industry employs {emp_mfg_motor_vehicles} people and furniture {emp_mfg_furniture}. Most car and parts plants belong to foreign groups ({foreign_controlled_va_share_motor_vehicles} of the car industry's value added in 2020) and deliver to assembly lines in Germany and elsewhere."
+      ],
+      "effects": [
+        {
+          "label": "Import content",
+          "value": "{io_import_content_industry_manufacturing}"
+        },
+        {
+          "label": "Polish value added",
+          "value": "{io_domestic_va_share_industry_manufacturing}"
+        },
+        {
+          "label": "Wages",
+          "value": "{io_compensation_share_industry_manufacturing}"
+        },
+        {
+          "label": "Jobs supported",
+          "value": "{io_jobs_per_million_industry_manufacturing}",
+          "note": "head counts, 2024 prices"
+        },
+        {
+          "label": "Output multiplier",
+          "value": "{io_output_multiplier_industry_manufacturing}"
+        },
+        {
+          "label": "Years of pay for an average flat",
+          "value": "{mortgage_years_pay_manufacturing}",
+          "note": "gross pay per employee"
+        }
+      ],
+      "effectsNote": "Per złoty of final demand for this industry's output. Ratios from Eurostat's FIGARO input-output table for 2024 (industry by industry; Poland publishes no table of its own at Eurostat), including supply chains. Jobs are head counts, the self-employed and farmers included, at 2024 prices. Flat: average 2025 market price of a flat (GUS, {home_avg_price_2025}) ÷ a year of average gross pay per employee here.",
+      "people": "{emp_manufacturing} employed · {wage_manufacturing}",
+      "stats": [
+        {
+          "label": "Employed (incl. self-employed)",
+          "value": "{emp_manufacturing}"
+        },
+        {
+          "label": "Employees",
+          "value": "{empjobs_manufacturing}"
+        },
+        {
+          "label": "Average monthly pay per employee",
+          "value": "{wage_manufacturing}"
+        },
+        {
+          "label": "Wages and salaries",
+          "value": "{wagebill_manufacturing}"
+        }
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "i-wholesale",
+      "variant": "item",
+      "group": "industries",
+      "tone": "green",
+      "icon": "store",
+      "title": "Wholesale and retail",
+      "x": 2082,
+      "y": 251,
+      "value": "{va_wholesale_retail}",
+      "summary": "Shops, wholesalers and car dealers",
+      "share": "va_wholesale_retail/va_total",
+      "body": [
+        "Retail added {va_retail_2024} in 2024 and wholesale {va_wholesale_2024}. Discount chains (Biedronka, Lidl), Żabka convenience stores and online sellers such as Allegro dominate."
+      ],
+      "effects": [
+        {
+          "label": "Import content",
+          "value": "{io_import_content_industry_wholesale}"
+        },
+        {
+          "label": "Polish value added",
+          "value": "{io_domestic_va_share_industry_wholesale}"
+        },
+        {
+          "label": "Wages",
+          "value": "{io_compensation_share_industry_wholesale}"
+        },
+        {
+          "label": "Jobs supported",
+          "value": "{io_jobs_per_million_industry_wholesale}",
+          "note": "head counts, 2024 prices"
+        },
+        {
+          "label": "Output multiplier",
+          "value": "{io_output_multiplier_industry_wholesale}"
+        },
+        {
+          "label": "Years of pay for an average flat",
+          "value": "{mortgage_years_pay_wholesale_retail}",
+          "note": "gross pay per employee"
+        }
+      ],
+      "effectsNote": "Per złoty of final demand for this industry's output. Ratios from Eurostat's FIGARO input-output table for 2024 (industry by industry; Poland publishes no table of its own at Eurostat), including supply chains. Jobs are head counts, the self-employed and farmers included, at 2024 prices. Flat: average 2025 market price of a flat (GUS, {home_avg_price_2025}) ÷ a year of average gross pay per employee here.",
+      "people": "{emp_wholesale_retail} employed · {wage_wholesale_retail}",
+      "stats": [
+        {
+          "label": "Employed (incl. self-employed)",
+          "value": "{emp_wholesale_retail}"
+        },
+        {
+          "label": "Employees",
+          "value": "{empjobs_wholesale_retail}"
+        },
+        {
+          "label": "Average monthly pay per employee",
+          "value": "{wage_wholesale_retail}"
+        },
+        {
+          "label": "Wages and salaries",
+          "value": "{wagebill_wholesale_retail}"
+        }
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "i-business",
+      "variant": "item",
+      "group": "industries",
+      "tone": "green",
+      "icon": "briefcase",
+      "title": "Business services",
+      "x": 2406,
+      "y": 251,
+      "value": "{va_business_services}",
+      "summary": "Law, accounting, engineering, consulting and service centres",
+      "share": "va_business_services/va_total",
+      "body": [
+        "Professional and technical services added {va_professional}, administrative and support services {va_admin_support}. Poland hosts many shared-service and business-service centres that do accounting, HR and IT work for foreign parent companies; they sold {exp_prof_admin_services} of business services abroad."
+      ],
+      "effects": [
+        {
+          "label": "Import content",
+          "value": "{io_import_content_industry_professional_scientific}"
+        },
+        {
+          "label": "Polish value added",
+          "value": "{io_domestic_va_share_industry_professional_scientific}"
+        },
+        {
+          "label": "Wages",
+          "value": "{io_compensation_share_industry_professional_scientific}"
+        },
+        {
+          "label": "Jobs supported",
+          "value": "{io_jobs_per_million_industry_professional_scientific}",
+          "note": "head counts, 2024 prices"
+        },
+        {
+          "label": "Output multiplier",
+          "value": "{io_output_multiplier_industry_professional_scientific}"
+        },
+        {
+          "label": "Years of pay for an average flat",
+          "value": "{mortgage_years_pay_business_services}",
+          "note": "gross pay per employee"
+        }
+      ],
+      "effectsNote": "Per złoty of final demand for this industry's output. Ratios from Eurostat's FIGARO input-output table for 2024 (industry by industry; Poland publishes no table of its own at Eurostat), including supply chains. Jobs are head counts, the self-employed and farmers included, at 2024 prices. Flat: average 2025 market price of a flat (GUS, {home_avg_price_2025}) ÷ a year of average gross pay per employee here.",
+      "people": "{emp_business_services} employed · {wage_business_services}",
+      "stats": [
+        {
+          "label": "Employed (incl. self-employed)",
+          "value": "{emp_business_services}"
+        },
+        {
+          "label": "Employees",
+          "value": "{empjobs_business_services}"
+        },
+        {
+          "label": "Average monthly pay per employee",
+          "value": "{wage_business_services}"
+        },
+        {
+          "label": "Wages and salaries",
+          "value": "{wagebill_business_services}"
+        }
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "i-transport",
+      "variant": "item",
+      "group": "industries",
+      "tone": "green",
+      "icon": "truck",
+      "title": "Transport and logistics",
+      "x": 2730,
+      "y": 251,
+      "value": "{va_transport}",
+      "summary": "Road haulage, rail, warehouses, post",
+      "share": "va_transport/va_total",
+      "body": [
+        "Polish trucking firms run the EU's largest international road-haulage fleet: transport services exports were {svc_exp_transport}. Land transport employs {emp_land_transport} people and added {va_land_transport_2024} in 2024; warehousing employs {emp_warehousing_logistics}."
+      ],
+      "effects": [
+        {
+          "label": "Import content",
+          "value": "{io_import_content_industry_transport}"
+        },
+        {
+          "label": "Polish value added",
+          "value": "{io_domestic_va_share_industry_transport}"
+        },
+        {
+          "label": "Wages",
+          "value": "{io_compensation_share_industry_transport}"
+        },
+        {
+          "label": "Jobs supported",
+          "value": "{io_jobs_per_million_industry_transport}",
+          "note": "head counts, 2024 prices"
+        },
+        {
+          "label": "Output multiplier",
+          "value": "{io_output_multiplier_industry_transport}"
+        },
+        {
+          "label": "Years of pay for an average flat",
+          "value": "{mortgage_years_pay_transport}",
+          "note": "gross pay per employee"
+        }
+      ],
+      "effectsNote": "Per złoty of final demand for this industry's output. Ratios from Eurostat's FIGARO input-output table for 2024 (industry by industry; Poland publishes no table of its own at Eurostat), including supply chains. Jobs are head counts, the self-employed and farmers included, at 2024 prices. Flat: average 2025 market price of a flat (GUS, {home_avg_price_2025}) ÷ a year of average gross pay per employee here.",
+      "people": "{emp_transport} employed · {wage_transport}",
+      "stats": [
+        {
+          "label": "Employed (incl. self-employed)",
+          "value": "{emp_transport}"
+        },
+        {
+          "label": "Employees",
+          "value": "{empjobs_transport}"
+        },
+        {
+          "label": "Average monthly pay per employee",
+          "value": "{wage_transport}"
+        },
+        {
+          "label": "Wages and salaries",
+          "value": "{wagebill_transport}"
+        }
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "i-construction",
+      "variant": "item",
+      "group": "industries",
+      "tone": "green",
+      "icon": "hard-hat",
+      "title": "Construction",
+      "x": 2082,
+      "y": 471,
+      "value": "{va_construction}",
+      "summary": "Homes, roads and railways, much of it EU-funded",
+      "share": "va_construction/va_total",
+      "body": [
+        "Builders completed {dwellings_completed_2025} homes in 2025. Infrastructure follows the EU funding cycle and the recovery plan (KPO)."
+      ],
+      "effects": [
+        {
+          "label": "Import content",
+          "value": "{io_import_content_industry_construction}"
+        },
+        {
+          "label": "Polish value added",
+          "value": "{io_domestic_va_share_industry_construction}"
+        },
+        {
+          "label": "Wages",
+          "value": "{io_compensation_share_industry_construction}"
+        },
+        {
+          "label": "Jobs supported",
+          "value": "{io_jobs_per_million_industry_construction}",
+          "note": "head counts, 2024 prices"
+        },
+        {
+          "label": "Output multiplier",
+          "value": "{io_output_multiplier_industry_construction}"
+        },
+        {
+          "label": "Years of pay for an average flat",
+          "value": "{mortgage_years_pay_construction}",
+          "note": "gross pay per employee"
+        }
+      ],
+      "effectsNote": "Per złoty of final demand for this industry's output. Ratios from Eurostat's FIGARO input-output table for 2024 (industry by industry; Poland publishes no table of its own at Eurostat), including supply chains. Jobs are head counts, the self-employed and farmers included, at 2024 prices. Flat: average 2025 market price of a flat (GUS, {home_avg_price_2025}) ÷ a year of average gross pay per employee here.",
+      "people": "{emp_construction} employed · {wage_construction}",
+      "stats": [
+        {
+          "label": "Employed (incl. self-employed)",
+          "value": "{emp_construction}"
+        },
+        {
+          "label": "Employees",
+          "value": "{empjobs_construction}"
+        },
+        {
+          "label": "Average monthly pay per employee",
+          "value": "{wage_construction}"
+        },
+        {
+          "label": "Wages and salaries",
+          "value": "{wagebill_construction}"
+        }
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "i-realestate",
+      "variant": "item",
+      "group": "industries",
+      "tone": "green",
+      "icon": "building",
+      "title": "Real estate",
+      "x": 2406,
+      "y": 471,
+      "value": "{va_real_estate}",
+      "summary": "Mostly the rent owners would pay themselves",
+      "share": "va_real_estate/va_total",
+      "body": [
+        "Most of it is imputed rent of owner-occupiers ({va_ownership_dwellings_2024} in 2024), not a business. Few people work here."
+      ],
+      "effects": [
+        {
+          "label": "Years of pay for an average flat",
+          "value": "{mortgage_years_pay_real_estate}",
+          "note": "gross pay per employee"
+        }
+      ],
+      "effectsNote": "Flat: average 2025 market price of a flat (GUS, {home_avg_price_2025}) ÷ a year of average gross pay per employee here.",
+      "people": "{emp_real_estate} employed · {wage_real_estate}",
+      "stats": [
+        {
+          "label": "Employed (incl. self-employed)",
+          "value": "{emp_real_estate}"
+        },
+        {
+          "label": "Employees",
+          "value": "{empjobs_real_estate}"
+        },
+        {
+          "label": "Average monthly pay per employee",
+          "value": "{wage_real_estate}"
+        },
+        {
+          "label": "Wages and salaries",
+          "value": "{wagebill_real_estate}"
+        }
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "i-infocomm",
+      "variant": "item",
+      "group": "industries",
+      "tone": "green",
+      "icon": "network",
+      "title": "Information and communication",
+      "x": 2730,
+      "y": 471,
+      "value": "{va_info_comm}",
+      "summary": "IT services, telecoms, media",
+      "share": "va_info_comm/va_total",
+      "body": [
+        "IT services added {va_it_services_2024} in 2024 and employ {emp_it_services} people, many as contractors. Poland sold {svc_exp_ict} of IT and telecom services abroad in 2025."
+      ],
+      "effects": [
+        {
+          "label": "Import content",
+          "value": "{io_import_content_industry_ict}"
+        },
+        {
+          "label": "Polish value added",
+          "value": "{io_domestic_va_share_industry_ict}"
+        },
+        {
+          "label": "Wages",
+          "value": "{io_compensation_share_industry_ict}"
+        },
+        {
+          "label": "Jobs supported",
+          "value": "{io_jobs_per_million_industry_ict}",
+          "note": "head counts, 2024 prices"
+        },
+        {
+          "label": "Output multiplier",
+          "value": "{io_output_multiplier_industry_ict}"
+        },
+        {
+          "label": "Years of pay for an average flat",
+          "value": "{mortgage_years_pay_info_comm}",
+          "note": "gross pay per employee"
+        }
+      ],
+      "effectsNote": "Per złoty of final demand for this industry's output. Ratios from Eurostat's FIGARO input-output table for 2024 (industry by industry; Poland publishes no table of its own at Eurostat), including supply chains. Jobs are head counts, the self-employed and farmers included, at 2024 prices. Flat: average 2025 market price of a flat (GUS, {home_avg_price_2025}) ÷ a year of average gross pay per employee here.",
+      "people": "{emp_info_comm} employed · {wage_info_comm}",
+      "stats": [
+        {
+          "label": "Employed (incl. self-employed)",
+          "value": "{emp_info_comm}"
+        },
+        {
+          "label": "Employees",
+          "value": "{empjobs_info_comm}"
+        },
+        {
+          "label": "Average monthly pay per employee",
+          "value": "{wage_info_comm}"
+        },
+        {
+          "label": "Wages and salaries",
+          "value": "{wagebill_info_comm}"
+        }
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "i-finance",
+      "variant": "item",
+      "group": "industries",
+      "tone": "green",
+      "icon": "landmark",
+      "title": "Finance and insurance",
+      "x": 2082,
+      "y": 691,
+      "value": "{va_finance}",
+      "summary": "Banks (PKO BP, Pekao, Santander), insurers (PZU)",
+      "share": "va_finance/va_total",
+      "body": [
+        "The state controls the two largest banks (PKO BP, Pekao) and the largest insurer (PZU). Banks earned a record {bank_net_profit} in 2025."
+      ],
+      "effects": [
+        {
+          "label": "Import content",
+          "value": "{io_import_content_industry_finance}"
+        },
+        {
+          "label": "Polish value added",
+          "value": "{io_domestic_va_share_industry_finance}"
+        },
+        {
+          "label": "Wages",
+          "value": "{io_compensation_share_industry_finance}"
+        },
+        {
+          "label": "Jobs supported",
+          "value": "{io_jobs_per_million_industry_finance}",
+          "note": "head counts, 2024 prices"
+        },
+        {
+          "label": "Output multiplier",
+          "value": "{io_output_multiplier_industry_finance}"
+        },
+        {
+          "label": "Years of pay for an average flat",
+          "value": "{mortgage_years_pay_finance}",
+          "note": "gross pay per employee"
+        }
+      ],
+      "effectsNote": "Per złoty of final demand for this industry's output. Ratios from Eurostat's FIGARO input-output table for 2024 (industry by industry; Poland publishes no table of its own at Eurostat), including supply chains. Jobs are head counts, the self-employed and farmers included, at 2024 prices. Flat: average 2025 market price of a flat (GUS, {home_avg_price_2025}) ÷ a year of average gross pay per employee here.",
+      "people": "{emp_finance} employed · {wage_finance}",
+      "stats": [
+        {
+          "label": "Employed (incl. self-employed)",
+          "value": "{emp_finance}"
+        },
+        {
+          "label": "Employees",
+          "value": "{empjobs_finance}"
+        },
+        {
+          "label": "Average monthly pay per employee",
+          "value": "{wage_finance}"
+        },
+        {
+          "label": "Wages and salaries",
+          "value": "{wagebill_finance}"
+        }
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "i-mining",
+      "variant": "item",
+      "group": "industries",
+      "tone": "green",
+      "icon": "flame",
+      "title": "Mining and energy",
+      "x": 2406,
+      "y": 691,
+      "value": "{va_mining_energy}",
+      "summary": "Coal mines, copper, power and heat",
+      "share": "va_mining_energy/va_total",
+      "body": [
+        "Mining added {va_mining} and employs {emp_mining} people, many in state-owned Silesian coal mines that survive on subsidies and are due to close by 2049. KGHM mines copper and silver. Electricity, gas and heat supply added {va_energy_supply}; coal still makes most of Poland's power, though wind and solar are growing fast."
+      ],
+      "effects": [
+        {
+          "label": "Import content",
+          "value": "{io_import_content_industry_mining_energy}"
+        },
+        {
+          "label": "Polish value added",
+          "value": "{io_domestic_va_share_industry_mining_energy}"
+        },
+        {
+          "label": "Wages",
+          "value": "{io_compensation_share_industry_mining_energy}"
+        },
+        {
+          "label": "Jobs supported",
+          "value": "{io_jobs_per_million_industry_mining_energy}",
+          "note": "head counts, 2024 prices"
+        },
+        {
+          "label": "Output multiplier",
+          "value": "{io_output_multiplier_industry_mining_energy}"
+        },
+        {
+          "label": "Years of pay for an average flat",
+          "value": "{mortgage_years_pay_mining_energy}",
+          "note": "gross pay per employee"
+        }
+      ],
+      "effectsNote": "Per złoty of final demand for this industry's output. Ratios from Eurostat's FIGARO input-output table for 2024 (industry by industry; Poland publishes no table of its own at Eurostat), including supply chains. Jobs are head counts, the self-employed and farmers included, at 2024 prices. Flat: average 2025 market price of a flat (GUS, {home_avg_price_2025}) ÷ a year of average gross pay per employee here.",
+      "people": "{emp_mining_energy} employed · {wage_mining_energy}",
+      "stats": [
+        {
+          "label": "Employed (incl. self-employed)",
+          "value": "{emp_mining_energy}"
+        },
+        {
+          "label": "Employees",
+          "value": "{empjobs_mining_energy}"
+        },
+        {
+          "label": "Average monthly pay per employee",
+          "value": "{wage_mining_energy}"
+        },
+        {
+          "label": "Wages and salaries",
+          "value": "{wagebill_mining_energy}"
+        }
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "i-other",
+      "variant": "item",
+      "group": "industries",
+      "tone": "green",
+      "icon": "layers",
+      "title": "Other industries",
+      "x": 2730,
+      "y": 691,
+      "value": "{va_other}",
+      "summary": "Water and waste, arts and recreation, repairs and personal services",
+      "share": "va_other/va_total",
+      "body": [
+        "Water and waste added {va_utilities_water_waste}; the rest is culture, sport, gambling, associations, repairs, hairdressers and household staff."
+      ],
+      "effects": [
+        {
+          "label": "Years of pay for an average flat",
+          "value": "{mortgage_years_pay_other}",
+          "note": "gross pay per employee"
+        }
+      ],
+      "effectsNote": "Flat: average 2025 market price of a flat (GUS, {home_avg_price_2025}) ÷ a year of average gross pay per employee here.",
+      "people": "{emp_other} employed · {wage_other}",
+      "stats": [
+        {
+          "label": "Employed (incl. self-employed)",
+          "value": "{emp_other}"
+        },
+        {
+          "label": "Employees",
+          "value": "{empjobs_other}"
+        },
+        {
+          "label": "Average monthly pay per employee",
+          "value": "{wage_other}"
+        },
+        {
+          "label": "Wages and salaries",
+          "value": "{wagebill_other}"
+        }
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "i-accommodation",
+      "variant": "item",
+      "group": "industries",
+      "tone": "green",
+      "icon": "utensils-crossed",
+      "title": "Hotels and restaurants",
+      "x": 2082,
+      "y": 911,
+      "value": "{va_accommodation_food}",
+      "summary": "Hotels, restaurants and catering",
+      "share": "va_accommodation_food/va_total",
+      "body": [
+        "Foreign visitors spent {exports_tourism} in Poland, including shoppers from Germany and Czechia and Ukrainians."
+      ],
+      "effects": [
+        {
+          "label": "Years of pay for an average flat",
+          "value": "{mortgage_years_pay_accommodation_food}",
+          "note": "gross pay per employee"
+        }
+      ],
+      "effectsNote": "Flat: average 2025 market price of a flat (GUS, {home_avg_price_2025}) ÷ a year of average gross pay per employee here.",
+      "people": "{emp_accommodation_food} employed · {wage_accommodation_food}",
+      "stats": [
+        {
+          "label": "Employed (incl. self-employed)",
+          "value": "{emp_accommodation_food}"
+        },
+        {
+          "label": "Employees",
+          "value": "{empjobs_accommodation_food}"
+        },
+        {
+          "label": "Average monthly pay per employee",
+          "value": "{wage_accommodation_food}"
+        },
+        {
+          "label": "Wages and salaries",
+          "value": "{wagebill_accommodation_food}"
+        }
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "i-agriculture",
+      "variant": "item",
+      "group": "industries",
+      "tone": "green",
+      "icon": "wheat",
+      "title": "Agriculture",
+      "x": 2406,
+      "y": 911,
+      "value": "{va_agriculture}",
+      "summary": "About 1.3 million small family farms; poultry, grain, dairy, fruit",
+      "share": "va_agriculture/va_total",
+      "body": [
+        "{emp_agriculture} people work in farming, forestry and fishing, but only {empjobs_agriculture} are employees: most are farmers and their families, insured in KRUS rather than ZUS. Poland is the EU's largest poultry producer. EU farm subsidies are a large part of farm income.",
+        "Pay per employee looks high because seasonal and foreign workers are in the wage bill but few in the employee count; treat it with care."
+      ],
+      "effects": [
+        {
+          "label": "Import content",
+          "value": "{io_import_content_industry_agriculture}"
+        },
+        {
+          "label": "Polish value added",
+          "value": "{io_domestic_va_share_industry_agriculture}"
+        },
+        {
+          "label": "Wages",
+          "value": "{io_compensation_share_industry_agriculture}"
+        },
+        {
+          "label": "Jobs supported",
+          "value": "{io_jobs_per_million_industry_agriculture}",
+          "note": "head counts, 2024 prices"
+        },
+        {
+          "label": "Output multiplier",
+          "value": "{io_output_multiplier_industry_agriculture}"
+        },
+        {
+          "label": "Years of pay for an average flat",
+          "value": "{mortgage_years_pay_agriculture}",
+          "note": "gross pay per employee"
+        }
+      ],
+      "effectsNote": "Per złoty of final demand for this industry's output. Ratios from Eurostat's FIGARO input-output table for 2024 (industry by industry; Poland publishes no table of its own at Eurostat), including supply chains. Jobs are head counts, the self-employed and farmers included, at 2024 prices. Flat: average 2025 market price of a flat (GUS, {home_avg_price_2025}) ÷ a year of average gross pay per employee here.",
+      "people": "{emp_agriculture} employed · {wage_agriculture}",
+      "stats": [
+        {
+          "label": "Employed (incl. self-employed)",
+          "value": "{emp_agriculture}"
+        },
+        {
+          "label": "Employees",
+          "value": "{empjobs_agriculture}"
+        },
+        {
+          "label": "Average monthly pay per employee",
+          "value": "{wage_agriculture}"
+        },
+        {
+          "label": "Wages and salaries",
+          "value": "{wagebill_agriculture}"
+        }
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "x-goods",
+      "variant": "item",
+      "group": "exports",
+      "tone": "violet",
+      "icon": "package",
+      "title": "Goods",
+      "x": 203,
+      "y": 1350,
+      "value": "{exports_goods}",
+      "summary": "National accounts; trade statistics count {exports_goods_customs_total}",
+      "share": "exports_goods/exports_goods_services",
+      "body": [
+        "Trade statistics (Eurostat Comext, converted from euros) count goods crossing the border; the national accounts count changes of ownership. Germany takes {exports_goods_share_germany}, Czechia {exports_goods_share_czechia}, France {exports_goods_share_france}, the UK {exports_goods_share_uk}."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "x-cars",
+      "variant": "item",
+      "group": "exports",
+      "tone": "violet",
+      "icon": "car",
+      "title": "Cars and car parts",
+      "x": 527,
+      "y": 1350,
+      "value": "{exports_cars_parts}",
+      "summary": "Parts {exports_car_parts}, cars {exports_cars}, vans and trucks {exports_trucks_vans}",
+      "share": "exports_cars_parts/exports_goods_customs_total",
+      "body": [
+        "Parts outweigh finished cars: seats, axles, gearboxes, engines and wiring go to assembly plants in Germany, France and Czechia. Car plants include Stellantis in Tychy, Volkswagen vans in Poznań and Września, and Toyota engines and gearboxes."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "x-electrical",
+      "variant": "item",
+      "group": "exports",
+      "tone": "violet",
+      "icon": "battery-charging",
+      "title": "Batteries, TVs and appliances",
+      "x": 851,
+      "y": 1350,
+      "value": "{exports_electrical_machinery}",
+      "summary": "Batteries {exports_batteries}, TVs and monitors {exports_tvs_monitors}",
+      "share": "exports_electrical_machinery/exports_goods_customs_total",
+      "body": [
+        "Electrical machinery (HS 85). LG Energy Solution near Wrocław is one of Europe's largest electric-car battery plants. Poland also makes TVs, washing machines ({exports_washing_machines}) and fridges ({exports_fridges}) for European brands."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "x-machinery",
+      "variant": "item",
+      "group": "exports",
+      "tone": "violet",
+      "icon": "cog",
+      "title": "Machinery and computers",
+      "x": 1175,
+      "y": 1350,
+      "value": "{exports_machinery}",
+      "summary": "Engines, pumps, machines; computers {exports_computers}",
+      "share": "exports_machinery/exports_goods_customs_total",
+      "body": [],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "x-furniture",
+      "variant": "item",
+      "group": "exports",
+      "tone": "violet",
+      "icon": "sofa",
+      "title": "Furniture",
+      "x": 203,
+      "y": 1570,
+      "value": "{exports_furniture}",
+      "summary": "Sofas, seats, beds and fittings; much of it for IKEA",
+      "share": "exports_furniture/exports_goods_customs_total",
+      "body": [
+        "Poland is one of the world's largest furniture exporters; the industry employs {emp_mfg_furniture} people with other manufacturing. Includes seats for cars."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "x-food",
+      "variant": "item",
+      "group": "exports",
+      "tone": "violet",
+      "icon": "wheat",
+      "title": "Food and farm products",
+      "x": 527,
+      "y": 1570,
+      "value": "{exports_food_agri}",
+      "summary": "Poultry {exports_poultry}, cigarettes {exports_cigarettes}, dairy, fruit, confectionery",
+      "share": "exports_food_agri/exports_goods_customs_total",
+      "body": [],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "x-metals",
+      "variant": "item",
+      "group": "exports",
+      "tone": "violet",
+      "icon": "anvil",
+      "title": "Metals and metal products",
+      "x": 851,
+      "y": 1570,
+      "value": "{exports_metals}",
+      "summary": "Steel, copper from KGHM, aluminium, metal structures",
+      "share": "exports_metals/exports_goods_customs_total",
+      "body": [],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "x-services",
+      "variant": "item",
+      "group": "exports",
+      "tone": "violet",
+      "icon": "cloud",
+      "title": "Services",
+      "x": 1175,
+      "y": 1570,
+      "value": "{exports_services}",
+      "summary": "Transport, business services, IT, travel",
+      "share": "exports_services/exports_goods_services",
+      "body": [],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "x-transport",
+      "variant": "item",
+      "group": "exports",
+      "tone": "violet",
+      "icon": "truck",
+      "title": "Transport services",
+      "x": 203,
+      "y": 1790,
+      "value": "{svc_exp_transport}",
+      "summary": "Road haulage across Europe",
+      "share": "svc_exp_transport/exports_services",
+      "body": [
+        "Polish hauliers carry goods between other EU countries as well as to and from Poland."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "x-business",
+      "variant": "item",
+      "group": "exports",
+      "tone": "violet",
+      "icon": "briefcase",
+      "title": "Business services",
+      "x": 527,
+      "y": 1790,
+      "value": "{svc_exp_business}",
+      "summary": "Consulting {svc_exp_consulting}, R&D {svc_exp_rnd}, technical services",
+      "share": "svc_exp_business/exports_services",
+      "body": [
+        "Much of it is work by service centres for foreign parent companies: accounting, HR, procurement and engineering."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "x-ict",
+      "variant": "item",
+      "group": "exports",
+      "tone": "violet",
+      "icon": "network",
+      "title": "IT and telecoms",
+      "x": 851,
+      "y": 1790,
+      "value": "{svc_exp_ict}",
+      "summary": "Software development and IT outsourcing",
+      "share": "svc_exp_ict/exports_services",
+      "body": [],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "x-tourism",
+      "variant": "item",
+      "group": "exports",
+      "tone": "violet",
+      "icon": "plane",
+      "title": "Tourism",
+      "x": 1175,
+      "y": 1790,
+      "value": "{exports_tourism}",
+      "summary": "Spending by foreign visitors",
+      "share": "exports_tourism/exports_services",
+      "body": [
+        "Includes cross-border shopping, students and short-term foreign workers."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "m-goods",
+      "variant": "item",
+      "group": "imports",
+      "tone": "violet",
+      "icon": "package",
+      "title": "Goods",
+      "x": 1587,
+      "y": 1350,
+      "value": "{imports_goods}",
+      "summary": "National accounts; trade statistics count {imports_goods_customs_total}",
+      "share": "imports_goods/imports_goods_services",
+      "body": [
+        "Germany sells {imports_goods_share_germany} of Poland's goods imports, China {imports_goods_share_china} ({imports_from_china}), the Netherlands {imports_goods_share_netherlands}. Much Asian product enters through German and Dutch ports, so China's real share is larger."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "m-energy",
+      "variant": "item",
+      "group": "imports",
+      "tone": "violet",
+      "icon": "fuel",
+      "title": "Oil, gas and coal",
+      "x": 1911,
+      "y": 1350,
+      "value": "{imports_energy_total}",
+      "summary": "Crude oil {imports_crude_oil}, refined fuels {imports_refined_fuels}, coal {imports_coal}",
+      "share": "imports_energy_total/imports_goods_customs_total",
+      "body": [
+        "Crude oil for Orlen's refineries at Płock and Gdańsk now comes from Saudi Arabia, Norway and the US instead of Russia. Gas arrives through the Baltic Pipe from Norway and the LNG terminal at Świnoujście; trade statistics record only {imports_natural_gas}, likely too low. Poland still mines most of the coal it burns, and imports the rest since Russian coal was banned in 2022."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "m-cars",
+      "variant": "item",
+      "group": "imports",
+      "tone": "violet",
+      "icon": "car",
+      "title": "Cars and car parts",
+      "x": 2235,
+      "y": 1350,
+      "value": "{imports_cars_parts}",
+      "summary": "Cars {imports_cars} (many used, from Germany), parts {imports_car_parts}",
+      "share": "imports_cars_parts/imports_goods_customs_total",
+      "body": [],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "m-electrical",
+      "variant": "item",
+      "group": "imports",
+      "tone": "violet",
+      "icon": "plug",
+      "title": "Electrical machinery",
+      "x": 2559,
+      "y": 1350,
+      "value": "{imports_electrical_machinery}",
+      "summary": "Phones {imports_phones}, chips, components and batteries",
+      "share": "imports_electrical_machinery/imports_goods_customs_total",
+      "body": [],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "m-machinery",
+      "variant": "item",
+      "group": "imports",
+      "tone": "violet",
+      "icon": "cog",
+      "title": "Machinery",
+      "x": 1587,
+      "y": 1570,
+      "value": "{imports_machinery}",
+      "summary": "Machines for factories, computers {imports_computers}",
+      "share": "imports_machinery/imports_goods_customs_total",
+      "body": [],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "m-chips",
+      "variant": "item",
+      "group": "imports",
+      "tone": "violet",
+      "icon": "cpu",
+      "title": "Computers and chips",
+      "x": 1911,
+      "y": 1570,
+      "value": "{hightech_goods_imports}",
+      "summary": "Computers {imports_computers} and chips {imports_chips}",
+      "body": [
+        "Chips feed electronics and car-parts plants; computers serve offices and are partly re-exported from distribution centres. Inside the two cards above, not on top of them."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "m-chemicals",
+      "variant": "item",
+      "group": "imports",
+      "tone": "violet",
+      "icon": "flask-conical",
+      "title": "Chemicals and plastics",
+      "x": 2235,
+      "y": 1570,
+      "value": "{imports_chemicals}",
+      "summary": "Chemicals and medicines; plastics and rubber {imports_plastics_rubber}",
+      "share": "imports_chemicals/imports_goods_customs_total",
+      "body": [],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "m-food",
+      "variant": "item",
+      "group": "imports",
+      "tone": "violet",
+      "icon": "shopping-basket",
+      "title": "Food and farm products",
+      "x": 2559,
+      "y": 1570,
+      "value": "{imports_food_agri}",
+      "summary": "Fruit, coffee, fish, feed",
+      "share": "imports_food_agri/imports_goods_customs_total",
+      "body": [],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "m-services",
+      "variant": "item",
+      "group": "imports",
+      "tone": "violet",
+      "icon": "cloud",
+      "title": "Services",
+      "x": 1587,
+      "y": 1790,
+      "value": "{imports_services}",
+      "summary": "Business services, transport, travel, IT, licences",
+      "share": "imports_services/imports_goods_services",
+      "body": [],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "m-business",
+      "variant": "item",
+      "group": "imports",
+      "tone": "violet",
+      "icon": "building-2",
+      "title": "Business services",
+      "x": 1911,
+      "y": 1790,
+      "value": "{svc_imp_business}",
+      "summary": "Consulting, management fees, R&D",
+      "share": "svc_imp_business/imports_services",
+      "body": [
+        "Includes management fees paid to foreign parent companies."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "m-ip",
+      "variant": "item",
+      "group": "imports",
+      "tone": "violet",
+      "icon": "key-round",
+      "title": "Licences and royalties",
+      "x": 2235,
+      "y": 1790,
+      "value": "{svc_imp_ip_charges}",
+      "summary": "Paid for brands, patents and software; exports only {svc_exp_ip_charges}",
+      "share": "svc_imp_ip_charges/imports_services",
+      "body": [
+        "Foreign-owned firms pay their parents for the use of brands and technology, another channel through which income leaves Poland."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "m-travel",
+      "variant": "item",
+      "group": "imports",
+      "tone": "violet",
+      "icon": "luggage",
+      "title": "Travel abroad",
+      "x": 2559,
+      "y": 1790,
+      "value": "{svc_imp_travel}",
+      "summary": "Spending by Poles abroad",
+      "share": "svc_imp_travel/imports_services",
+      "body": [],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-food",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "shopping-basket",
+      "title": "Food, drink, tobacco",
+      "x": -1160,
+      "y": -189,
+      "value": "{cons_food_bev_tobacco}",
+      "summary": "The largest item: a quarter of household spending",
+      "share": "cons_food_bev_tobacco/private_consumption",
+      "body": [],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-energy",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "zap",
+      "title": "Energy and water",
+      "x": -836,
+      "y": -189,
+      "value": "{cons_fuel_electricity_water}",
+      "summary": "Electricity, gas, coal, district heat, water",
+      "share": "cons_fuel_electricity_water/private_consumption",
+      "body": [
+        "Electricity, gas, coal and heat alone: {cons_household_energy}. Many houses are still heated with coal. Household electricity prices were frozen by the state through most of 2025."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-housing",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "house",
+      "title": "Housing",
+      "x": -512,
+      "y": -189,
+      "value": "{cons_housing}",
+      "summary": "Rent, the rent owners would pay themselves, repairs",
+      "share": "cons_housing/private_consumption",
+      "body": [
+        "Owners' imputed rent is {cons_housing_imputed_rent}; rent actually paid is only {cons_housing_rent_paid}, as few Poles rent. Mortgage interest is not consumption."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-car-running",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "fuel",
+      "title": "Running a car",
+      "x": -1160,
+      "y": 31,
+      "value": "{cons_vehicle_running}",
+      "summary": "Fuel, repairs, parts",
+      "share": "cons_vehicle_running/private_consumption",
+      "body": [],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-finance",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "shield-check",
+      "title": "Insurance and finance",
+      "x": -836,
+      "y": 31,
+      "value": "{cons_finance_insurance}",
+      "summary": "Bank fees and margins, insurance",
+      "share": "cons_finance_insurance/private_consumption",
+      "body": [],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-health",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "stethoscope",
+      "title": "Health, out of pocket",
+      "x": -512,
+      "y": 31,
+      "value": "{cons_health}",
+      "summary": "Medicines and private doctors",
+      "share": "cons_health/private_consumption",
+      "body": [
+        "Many Poles pay for private specialists and clinics to avoid NFZ waiting lists."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-clothing",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "shirt",
+      "title": "Clothing and footwear",
+      "x": -1160,
+      "y": 251,
+      "value": "{cons_clothing_footwear}",
+      "summary": "Includes LPP, CCC and foreign chains",
+      "share": "cons_clothing_footwear/private_consumption",
+      "body": [],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-vehicles",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "car",
+      "title": "Buying cars",
+      "x": -836,
+      "y": 251,
+      "value": "{cons_vehicles}",
+      "summary": "New and many used cars, often imported from Germany",
+      "share": "cons_vehicles/private_consumption",
+      "body": [],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-restaurants",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "utensils-crossed",
+      "title": "Restaurants and hotels",
+      "x": -512,
+      "y": 251,
+      "value": "{cons_restaurants_hotels}",
+      "summary": "Eating out, canteens, holidays at home",
+      "share": "cons_restaurants_hotels/private_consumption",
+      "body": [],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-recreation",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "ticket",
+      "title": "Recreation and holidays",
+      "x": -1160,
+      "y": 471,
+      "value": "{cons_recreation_services}",
+      "summary": "Culture, sport, package holidays",
+      "share": "cons_recreation_services/private_consumption",
+      "body": [],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-other",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "layers",
+      "title": "Other goods and services",
+      "x": -836,
+      "y": 471,
+      "value": "{cons_other_services}",
+      "summary": "Jewellery, watches, bags, other services",
+      "share": "cons_other_services/private_consumption",
+      "body": [],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-personal",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "sparkles",
+      "title": "Personal care",
+      "x": -512,
+      "y": 471,
+      "value": "{cons_personal_care}",
+      "summary": "Hairdressers, cosmetics",
+      "share": "cons_personal_care/private_consumption",
+      "body": [],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-furniture",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "sofa",
+      "title": "Furniture and furnishings",
+      "x": -1160,
+      "y": 691,
+      "value": "{cons_furniture}",
+      "summary": "Furniture, carpets, textiles",
+      "share": "cons_furniture/private_consumption",
+      "body": [],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-appliances",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "washing-machine",
+      "title": "Appliances and electronics",
+      "x": -836,
+      "y": 691,
+      "value": "{cons_appliances}",
+      "summary": "Appliances, computers, phones, TVs",
+      "share": "cons_appliances/private_consumption",
+      "body": [],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-household",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "wrench",
+      "title": "Household goods and services",
+      "x": -512,
+      "y": 691,
+      "value": "{cons_other_semidurables}",
+      "summary": "Tableware, tools, cleaning, domestic help",
+      "share": "cons_other_semidurables/private_consumption",
+      "body": [],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-communications",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "smartphone",
+      "title": "Phone and internet",
+      "x": -1160,
+      "y": 911,
+      "value": "{cons_communications}",
+      "summary": "Mobile and broadband",
+      "share": "cons_communications/private_consumption",
+      "body": [],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-hobbies",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "bike",
+      "title": "Recreation goods",
+      "x": -836,
+      "y": 911,
+      "value": "{cons_recreation_goods}",
+      "summary": "Gardens, pets, books, sports gear",
+      "share": "cons_recreation_goods/private_consumption",
+      "body": [],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-transport",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "train-front",
+      "title": "Public transport and travel",
+      "x": -512,
+      "y": 911,
+      "value": "{cons_transport_services}",
+      "summary": "Trains, buses, flights, taxis",
+      "share": "cons_transport_services/private_consumption",
+      "body": [],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-education",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "book-open",
+      "title": "Education",
+      "x": -1160,
+      "y": 1131,
+      "value": "{cons_education}",
+      "summary": "Private schools, courses, tutoring",
+      "share": "cons_education/private_consumption",
+      "body": [],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-care",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "baby",
+      "title": "Childcare and care homes",
+      "x": -836,
+      "y": 1131,
+      "value": "{cons_social_work}",
+      "summary": "Fees for nurseries and care",
+      "share": "cons_social_work/private_consumption",
+      "body": [],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-abroad",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "luggage",
+      "title": "Spending abroad",
+      "x": -512,
+      "y": 1131,
+      "value": "{cons_abroad}",
+      "summary": "Holidays and travel abroad",
+      "share": "cons_abroad/private_consumption",
+      "body": [
+        "Foreign visitors spent {exports_tourism} in Poland, more than Poles spent abroad. Measured from the balance of payments, so business travel is included."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "h-owners",
+      "variant": "item",
+      "group": "mortgages",
+      "tone": "amber",
+      "icon": "key-round",
+      "title": "Homeowners",
+      "x": -1256,
+      "y": 1555,
+      "value": "{owner_households_share_2025}",
+      "summary": "of people live in a home their household owns; most own it outright",
+      "body": [
+        "Only {mortgage_households_share_2025} live in a mortgaged home, against about a quarter across the EU. Many flats were privatised from state and cooperative housing after 1990 for a fraction of their value, so they came without a mortgage.",
+        "Even among people at risk of poverty, {owner_share_poor_2025} own their home (EU-SILC 2025)."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "h-mortgaged",
+      "variant": "item",
+      "group": "mortgages",
+      "tone": "amber",
+      "icon": "users",
+      "title": "Housing loans",
+      "x": -932,
+      "y": 1555,
+      "value": "{mortgage_contracts_2025}",
+      "summary": "housing-loan contracts at banks; {mortgage_borrowers_bik_2025} people repaying them",
+      "body": [
+        "The average balance is about {mortgage_avg_debt_payers_2025}. Borrowers are counted in the BIK credit register; one loan often has two borrowers."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "h-debt",
+      "variant": "item",
+      "group": "mortgages",
+      "tone": "amber",
+      "icon": "banknote",
+      "title": "Mortgage debt",
+      "x": -608,
+      "y": 1555,
+      "value": "{household_housing_debt}",
+      "summary": "owed to banks at the end of 2025, {household_housing_debt%gdp_nominal} of GDP",
+      "body": [
+        "Złoty loans {household_mortgage_debt_pln}, Swiss-franc loans {household_mortgage_debt_chf}, euro and other loans {household_mortgage_debt_other_fx}."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "h-variable",
+      "variant": "item",
+      "group": "mortgages",
+      "tone": "amber",
+      "icon": "activity",
+      "title": "Variable rates",
+      "x": -1256,
+      "y": 1775,
+      "value": "{mortgage_variable_share_stock_2025}",
+      "summary": "of mortgage debt has a floating rate tied to WIBOR",
+      "body": [
+        "When the NBP raised rates from 0.1% to 6.75% in 2021-22, monthly payments on many loans doubled; the government paid for \"credit holidays\" letting borrowers skip instalments.",
+        "New loans now mostly have a rate fixed for five or seven years ({mortgage_fixed_share_new_2025} of new loans in 2025), so the fixed share of debt has risen to {mortgage_fixed_share_stock_2025}. After the fixed period they reset. WIBOR is being replaced by a new index, WIRON (POLSTR)."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "h-chf",
+      "variant": "item",
+      "group": "mortgages",
+      "tone": "amber",
+      "icon": "swiss-franc",
+      "title": "Swiss-franc loans",
+      "x": -932,
+      "y": 1775,
+      "value": "{household_mortgage_debt_chf}",
+      "summary": "left of the franc mortgages of the 2000s; {fx_mortgages_in_court} loans in court",
+      "body": [
+        "Before 2009 banks sold hundreds of thousands of mortgages indexed to the Swiss franc. When the franc soared, borrowers sued; courts have mostly annulled the contracts. Banks have set aside {fx_legal_risk_provisions} and settle with borrowers, so the stock is shrinking fast."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "h-new",
+      "variant": "item",
+      "group": "mortgages",
+      "tone": "amber",
+      "icon": "file-signature",
+      "title": "New housing loans",
+      "x": -608,
+      "y": 1775,
+      "value": "{new_mortgages_volume_2025}",
+      "summary": "{new_mortgage_borrowers_2025} borrowers; average loan about {new_mortgage_avg_size_dec_2025} in December",
+      "body": [
+        "Up a fifth on 2024 as rates fell (BIK, banks and credit unions, refinancing included). NBP's new-business data, without renegotiations, show {new_mortgages_nbp_2025}. Foreigners, mostly Ukrainians, took {new_mortgages_foreigners_2025}."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "h-prices",
+      "variant": "item",
+      "group": "mortgages",
+      "tone": "amber",
+      "icon": "tag",
+      "title": "Home prices",
+      "x": -1256,
+      "y": 1995,
+      "value": "{home_avg_price_2025}",
+      "summary": "average flat sold in 2025; {home_price_per_m2_2025} złoty per m²",
+      "body": [
+        "New flats from developers averaged {home_avg_price_primary_2025}, second-hand ones {home_avg_price_secondary_2025}. {home_sales_2025} flats changed hands. Prices rose {home_price_growth_2025} in 2025 after {home_price_growth_2024} in 2024."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "h-safe2",
+      "variant": "item",
+      "group": "mortgages",
+      "tone": "amber",
+      "icon": "percent",
+      "title": "Safe Mortgage 2%",
+      "x": -932,
+      "y": 1995,
+      "value": "{safe_mortgage_value}",
+      "summary": "lent in 2023 at a state-subsidised 2% rate to {safe_mortgage_loans_count} first-time buyers",
+      "body": [
+        "Bezpieczny Kredyt 2% (July-December 2023): the state pays banks the difference between the market rate and 2% for ten years. Demand pushed prices up, helping the 15% rise of 2024; the programme closed in January 2024, and the state keeps paying the subsidies."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "h-rate",
+      "variant": "item",
+      "group": "mortgages",
+      "tone": "amber",
+      "icon": "gauge",
+      "title": "NBP reference rate",
+      "x": -608,
+      "y": 1995,
+      "value": "{policy_rate_year_end}",
+      "summary": "at the end of 2025, after six cuts from {policy_rate_start_2025}",
+      "body": [
+        "Variable mortgage rates are WIBOR plus a bank margin, so cuts lower monthly payments within months."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "h-builds",
+      "variant": "item",
+      "group": "mortgages",
+      "tone": "amber",
+      "icon": "hammer",
+      "title": "New homes",
+      "x": -1256,
+      "y": 2215,
+      "value": "{dwellings_completed_2025}",
+      "summary": "completed in 2025; {dwellings_by_developers_2025} by developers",
+      "body": [
+        "Individual builders completed {dwellings_individual_2025}, mostly houses for their own use. Social, municipal and cooperative housing is a small part."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "h-renters",
+      "variant": "item",
+      "group": "mortgages",
+      "tone": "amber",
+      "icon": "building-2",
+      "title": "Renters",
+      "x": -932,
+      "y": 2215,
+      "value": "{renter_share_2025}",
+      "summary": "of people rent; only {market_renter_share_2025} at market rents",
+      "body": [
+        "{social_renter_share_2025} rent at reduced rents or live rent-free, mostly in municipal (komunalne) and social (TBS) flats."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "h-rules",
+      "variant": "item",
+      "group": "mortgages",
+      "tone": "amber",
+      "icon": "scale",
+      "title": "Borrowing rules",
+      "x": -608,
+      "y": 2215,
+      "value": "{max_ltv_rule}",
+      "summary": "maximum loan-to-value with extra insurance; 80% without",
+      "body": [
+        "KNF Recommendation S limits loan-to-value and debt service. {mortgage_new_ltv_below80_2025} of 2025 lending had a loan-to-value below 80%, and {mortgage_new_dsti_below50_2025} had debt service under half of income. State guarantee schemes let first-time buyers borrow with little or no deposit."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "ai-itservices",
+      "lens": "ai",
+      "variant": "item",
+      "tone": "blue",
+      "icon": "laptop",
+      "title": "IT services and service centres",
+      "eyebrow": "AI impact · money in",
+      "x": 2082,
+      "y": -330,
+      "value": "{svc_exp_ict}",
+      "summary": "of IT services sold abroad in 2025, plus {svc_exp_business} of business services",
+      "body": [
+        "Poland earns money from the AI boom mostly by selling skilled work: software development, IT support and back-office services for foreign firms. Information and communication jobs are almost all highly exposed to AI ({ai_exposure_info_comm}), about half of them at risk of replacement ({ai_replace_info_comm}).",
+        "{ai_firms_using_hightech_services} of IT-services firms already use AI, against {ai_firms_using_2025} of all firms. Foreign-controlled firms make {foreign_controlled_va_share_info_comm} of value added in information and communication (2020)."
+      ],
+      "stats": [
+        {
+          "label": "IT and telecom services exports",
+          "value": "{svc_exp_ict}"
+        },
+        {
+          "label": "Business services exports",
+          "value": "{svc_exp_business}"
+        },
+        {
+          "label": "IT services workers",
+          "value": "{emp_it_services}"
+        },
+        {
+          "label": "IT firms using AI",
+          "value": "{ai_firms_using_hightech_services}"
+        }
+      ]
+    },
+    {
+      "id": "ai-abroad",
+      "lens": "ai",
+      "variant": "item",
+      "tone": "violet",
+      "icon": "server",
+      "title": "Chips in, profits out",
+      "eyebrow": "AI impact · money out",
+      "x": 2406,
+      "y": -330,
+      "value": "{hightech_goods_imports}",
+      "summary": "of computers and chips imported; foreign owners earned {fdi_income_payments}",
+      "body": [
+        "AI runs on imported hardware: Poland bought {imports_computers} of computers and {imports_chips} of chips in 2025. Cloud computing is sold mainly by US firms.",
+        "Foreign-controlled firms make {foreign_controlled_va_share} of business value added (2020), so part of any productivity gain from AI would flow abroad as profit, as {fdi_income_payments} of income to direct investors did in 2025.",
+        "Polish firms are slow adopters: {ai_firms_using_2025} used AI in 2025, against {ai_firms_using_eu_2025} across the EU."
+      ],
+      "stats": [
+        {
+          "label": "Computer and chip imports",
+          "value": "{hightech_goods_imports}"
+        },
+        {
+          "label": "Income to foreign direct investors",
+          "value": "{fdi_income_payments}"
+        },
+        {
+          "label": "Foreign-controlled share of value added",
+          "value": "{foreign_controlled_va_share}"
+        },
+        {
+          "label": "Firms using AI",
+          "value": "{ai_firms_using_2025}"
+        }
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "id": "benefits",
+      "from": "government:left@0.25",
+      "to": "households:top@0.3",
+      "labelAt": 0.3,
+      "label": [
+        "benefits {social_transfers_to_households};",
+        "public pay {compensation_of_employees_general_government}"
+      ],
+      "value": [
+        "social_transfers_to_households",
+        "compensation_of_employees_general_government"
+      ],
+      "note": "Cash benefits in 2025: ZUS and KRUS pensions, disability pensions, 800+ ({benefit_800_plus}), sickness and maternity pay, family and unemployment benefits. Care paid by the NFZ goes to providers and is on the flow to businesses. Public pay is general-government compensation of employees, including teachers and staff of public hospitals."
+    },
+    {
+      "id": "household-taxes",
+      "from": "households:top@0.75",
+      "to": "government:left@0.75",
+      "labelAt": 0.3,
+      "label": [
+        "income tax,",
+        "contributions {household_direct_taxes_and_contributions}"
+      ],
+      "value": "household_direct_taxes_and_contributions",
+      "note": "Personal income tax ({income_tax_on_wages}, withheld from wages and pensions and paid by the self-employed) plus the social and health contributions households pay themselves. Employers' contributions ({employers_social_contributions_received}) are counted in the pay flow from businesses."
+    },
+    {
+      "id": "purchases",
+      "from": "government:right@0.25",
+      "to": "businesses:top@0.7",
+      "labelAt": 0.7,
+      "label": [
+        "buys {government_purchases_from_businesses};",
+        "care for patients {social_transfers_in_kind_purchased}"
+      ],
+      "value": [
+        "government_purchases_from_businesses",
+        "social_transfers_in_kind_purchased"
+      ],
+      "note": "Goods and services used by government plus public investment ({government_investment}), weapons and other imports included. Care for patients is what the NFZ pays private clinics, GPs and pharmacies; it is booked as a benefit in kind to households, but the money goes to the providers."
+    },
+    {
+      "id": "business-taxes",
+      "from": "businesses:top@0.25",
+      "to": "government:right@0.75",
+      "labelAt": 0.7,
+      "label": [
+        "corporate tax {corporate_tax};",
+        "VAT {vat}"
+      ],
+      "value": [
+        "corporate_tax",
+        "vat"
+      ],
+      "note": "Businesses hand over VAT, but their customers pay it. They also collect excise duties ({excise_duties}) and pay property tax ({property_tax}), the bank levy and other taxes on production. All taxes on production and imports came to {taxes_on_production_and_imports}."
+    },
+    {
+      "id": "spending",
+      "from": "households:right@0.25",
+      "to": "businesses:left@0.25",
+      "labelAt": 0.32,
+      "label": [
+        "spending",
+        "{private_consumption}"
+      ],
+      "value": "private_consumption"
+    },
+    {
+      "id": "wages",
+      "from": "businesses:left@0.75",
+      "to": "households:right@0.75",
+      "labelAt": 0.32,
+      "label": [
+        "pay {compensation_of_employees_business_sector};",
+        "profits and rent"
+      ],
+      "value": "compensation_of_employees_business_sector",
+      "note": "Compensation of employees paid by businesses in 2025, including employers' social contributions. Farmers and the self-employed earn profits, not wages: their income is in the operating surplus ({gross_operating_surplus_and_mixed_income}), with company profits, interest and rent. The minimum wage was {minimum_wage_2025}."
+    },
+    {
+      "id": "interest",
+      "from": "households:bottom@0.75",
+      "to": "banks:left@0.3",
+      "both": true,
+      "labelAt": 0.45,
+      "label": [
+        "interest paid {household_interest_paid};",
+        "received {household_interest_received}"
+      ],
+      "value": "household_interest_paid",
+      "valueBack": "household_interest_received",
+      "note": "Interest households paid on mortgages and consumer loans in 2025, and interest they received on deposits and retail government bonds. With high rates, households earned more interest than they paid. They hold {household_deposits} in bank deposits."
+    },
+    {
+      "id": "loans",
+      "from": "banks:left@0.75",
+      "to": "households:bottom@0.3",
+      "labelAt": 0.55,
+      "label": [
+        "new housing loans",
+        "{new_mortgages}"
+      ],
+      "value": "new_mortgages",
+      "note": "Housing loans granted in 2025 by banks and credit unions (BIK), refinancing of existing loans included. Households owed {household_housing_debt} on mortgages at the end of 2025."
+    },
+    {
+      "id": "public-debt",
+      "from": "government:bottom@0.7",
+      "to": "banks:top@0.7",
+      "both": true,
+      "labelAt": 0.75,
+      "label": [
+        "interest {government_interest_payments_total};",
+        "borrows {general_government_deficit}"
+      ],
+      "value": "government_interest_payments_total",
+      "valueBack": "general_government_deficit",
+      "note": "Interest on the public debt in 2025, and the deficit borrowed, mostly by selling treasury bonds to Polish banks, insurers and households, and bonds of the state development bank BGK (which also finance the Armed Forces Support Fund). Some bonds are held abroad; no split of the interest by creditor is published."
+    },
+    {
+      "id": "business-credit",
+      "from": "banks:right@0.2",
+      "to": "businesses:bottom@0.25",
+      "both": true,
+      "labelAt": 0.4,
+      "label": [
+        "bank credit {business_bank_credit};",
+        "bonds, shares, interest"
+      ],
+      "labelOffset": [
+        10,
+        -46
+      ],
+      "note": "Bank loans to non-financial companies outstanding at the end of 2025, a stock rather than a yearly flow. Companies owe {business_debt} in all (loans, including from foreign parents, and bonds)."
+    },
+    {
+      "id": "trade",
+      "from": "businesses:bottom@0.7",
+      "to": "rest-of-world:top@0.7",
+      "both": true,
+      "tone": "violet",
+      "labelAt": 0.5,
+      "label": [
+        "exports {exports_goods_services};",
+        "imports {imports_goods_services}"
+      ],
+      "value": "imports_goods_services",
+      "valueBack": "exports_goods_services",
+      "note": "Money flows the opposite way to goods: the world pays Polish firms for exports, and Polish buyers pay foreign sellers for imports. National-accounts basis."
+    },
+    {
+      "id": "income-abroad",
+      "from": "businesses:right@0.85",
+      "to": "rest-of-world:right@0.3",
+      "tone": "violet",
+      "bend": 150,
+      "labelAt": 0.5,
+      "label": [
+        "profits to foreign owners",
+        "{fdi_income_payments}"
+      ],
+      "value": "fdi_income_payments",
+      "note": "Income paid to foreign direct investors in 2025: dividends {fdi_dividends_paid}, profits kept in Poland {fdi_reinvested_earnings} and interest on loans from parent companies. With interest on bonds and other income, {primary_income_paid_abroad} of primary income was paid abroad and {primary_income_received_abroad} received; net, {net_income_account_gdp} of GDP left the country."
+    },
+    {
+      "id": "fdi",
+      "from": "rest-of-world:left@0.5",
+      "to": "banks:right@0.6",
+      "tone": "violet",
+      "labelAt": 0.5,
+      "label": [
+        "direct investment",
+        "{fdi_into_country}"
+      ],
+      "value": "fdi_into_country",
+      "note": "Foreign direct investment into Poland in 2025, of which most was profits foreign owners reinvested in their Polish firms rather than new money. Polish firms invested {country_fdi_abroad} abroad."
+    },
+    {
+      "id": "eu-funds",
+      "from": "rest-of-world:right@0.7",
+      "to": "government:right@0.5",
+      "both": true,
+      "tone": "violet",
+      "bend": 520,
+      "labelAt": 0.35,
+      "label": [
+        "EU funds {eu_funds_total_in};",
+        "paid to the EU {eu_contributions_paid}"
+      ],
+      "value": "eu_funds_total_in",
+      "valueBack": "eu_contributions_paid",
+      "note": "Money from EU institutions in 2025 (balance of payments): {eu_funds_capital_in} of investment grants from cohesion funds and the recovery plan (KPO), and {eu_funds_current_in} of current transfers. Part goes straight to firms, farmers and local governments; government itself booked {eu_transfers_to_government}. Farm direct payments are on top. Poland paid {eu_contributions_paid} into the EU budget (VAT- and GNI-based contributions, customs duties). Net, Poland received {eu_net_balance}."
+    },
+    {
+      "id": "work-abroad",
+      "from": "rest-of-world:left@0.85",
+      "to": "households:bottom@0.5",
+      "both": true,
+      "tone": "violet",
+      "bend": 200,
+      "labelAt": 0.4,
+      "label": [
+        "pay from work abroad {comp_employees_received_abroad};",
+        "paid to foreign workers {comp_employees_paid_abroad}"
+      ],
+      "value": "comp_employees_received_abroad",
+      "valueBack": "comp_employees_paid_abroad",
+      "note": "Wages of Polish residents who work abroad for less than a year (seasonal work in Germany, the Netherlands, Scandinavia), and of short-term foreign workers in Poland, mostly from Ukraine and Asia. Transfers home by Poles settled abroad and by migrants in Poland are in miscellaneous transfers: {misc_transfers_in} received, {misc_transfers_out} sent."
+    },
+    {
+      "id": "budget-detail",
+      "from": "government:top",
+      "to": "budget:bottom",
+      "kind": "detail",
+      "label": "spent {budget_total} in 2024",
+      "note": "General-government spending in 2024 by function (COFOG), the latest year Eurostat publishes for Poland. 2025 spending was {general_government_total_expenditure}. Interest on the public debt is shown on its own."
+    },
+    {
+      "id": "industries-detail",
+      "from": "businesses:right",
+      "to": "industries:left",
+      "kind": "detail",
+      "label": "value added {va_total}",
+      "note": "Gross value added by industry, 2025."
+    },
+    {
+      "id": "exports-detail",
+      "from": "rest-of-world:bottom@0.3",
+      "to": "exports:top@0.75",
+      "kind": "detail",
+      "label": "exports {exports_goods_services}"
+    },
+    {
+      "id": "imports-detail",
+      "from": "rest-of-world:bottom@0.7",
+      "to": "imports:top@0.25",
+      "kind": "detail",
+      "label": "imports {imports_goods_services}"
+    },
+    {
+      "id": "mg-hh",
+      "from": "households:bottom@0.12",
+      "to": "mortgages:right@0.12",
+      "kind": "detail",
+      "label": "homes and mortgages"
+    },
+    {
+      "id": "mg-hh-spend",
+      "from": "households:left@0.5",
+      "to": "spending:right@0.45",
+      "kind": "detail",
+      "label": "spends {private_consumption}"
+    },
+    {
+      "id": "b-pensions-to-households",
+      "from": "b-pensions:bottom@0.25",
+      "to": "households:top@0.5",
+      "reveal": true,
+      "value": [
+        "split_pensions_wages",
+        "split_pensions_transfers_households"
+      ],
+      "label": [
+        "wages {split_pensions_wages} + benefits {split_pensions_transfers_households}"
+      ],
+      "note": "Wages of public employees in this function, and cash benefits and care paid for households (2024)."
+    },
+    {
+      "id": "b-pensions-to-businesses",
+      "from": "b-pensions:bottom@0.6",
+      "to": "businesses:top@0.45",
+      "reveal": true,
+      "value": [
+        "split_pensions_purchases"
+      ],
+      "label": [
+        "buys {split_pensions_purchases}"
+      ],
+      "note": "Goods, services and investment bought from businesses, and subsidies (2024)."
+    },
+    {
+      "id": "b-family-to-households",
+      "from": "b-family:bottom@0.25",
+      "to": "households:top@0.5",
+      "reveal": true,
+      "value": [
+        "split_family_wages",
+        "split_family_transfers_households"
+      ],
+      "label": [
+        "wages {split_family_wages} + benefits {split_family_transfers_households}"
+      ],
+      "note": "Wages of public employees in this function, and cash benefits and care paid for households (2024)."
+    },
+    {
+      "id": "b-family-to-businesses",
+      "from": "b-family:bottom@0.6",
+      "to": "businesses:top@0.45",
+      "reveal": true,
+      "value": [
+        "split_family_purchases"
+      ],
+      "label": [
+        "buys {split_family_purchases}"
+      ],
+      "note": "Goods, services and investment bought from businesses, and subsidies (2024)."
+    },
+    {
+      "id": "b-health-to-households",
+      "from": "b-health:bottom@0.25",
+      "to": "households:top@0.5",
+      "reveal": true,
+      "value": [
+        "split_health_wages",
+        "split_health_transfers_households"
+      ],
+      "label": [
+        "wages {split_health_wages} + benefits {split_health_transfers_households}"
+      ],
+      "note": "Wages of public employees in this function, and cash benefits and care paid for households (2024)."
+    },
+    {
+      "id": "b-health-to-businesses",
+      "from": "b-health:bottom@0.6",
+      "to": "businesses:top@0.45",
+      "reveal": true,
+      "value": [
+        "split_health_purchases"
+      ],
+      "label": [
+        "buys {split_health_purchases}"
+      ],
+      "note": "Goods, services and investment bought from businesses, and subsidies (2024)."
+    },
+    {
+      "id": "b-education-to-households",
+      "from": "b-education:bottom@0.25",
+      "to": "households:top@0.5",
+      "reveal": true,
+      "value": [
+        "split_education_wages",
+        "split_education_transfers_households"
+      ],
+      "label": [
+        "wages {split_education_wages} + benefits {split_education_transfers_households}"
+      ],
+      "note": "Wages of public employees in this function, and cash benefits and care paid for households (2024)."
+    },
+    {
+      "id": "b-education-to-businesses",
+      "from": "b-education:bottom@0.6",
+      "to": "businesses:top@0.45",
+      "reveal": true,
+      "value": [
+        "split_education_purchases",
+        "split_education_transfers_business"
+      ],
+      "label": [
+        "buys {split_education_purchases} + subsidies {split_education_transfers_business}"
+      ],
+      "note": "Goods, services and investment bought from businesses, and subsidies (2024)."
+    },
+    {
+      "id": "b-welfare-to-households",
+      "from": "b-welfare:bottom@0.25",
+      "to": "households:top@0.5",
+      "reveal": true,
+      "value": [
+        "split_welfare_wages",
+        "split_welfare_transfers_households"
+      ],
+      "label": [
+        "wages {split_welfare_wages} + benefits {split_welfare_transfers_households}"
+      ],
+      "note": "Wages of public employees in this function, and cash benefits and care paid for households (2024)."
+    },
+    {
+      "id": "b-welfare-to-businesses",
+      "from": "b-welfare:bottom@0.6",
+      "to": "businesses:top@0.45",
+      "reveal": true,
+      "value": [
+        "split_welfare_purchases"
+      ],
+      "label": [
+        "buys {split_welfare_purchases}"
+      ],
+      "note": "Goods, services and investment bought from businesses, and subsidies (2024)."
+    },
+    {
+      "id": "b-admin-to-households",
+      "from": "b-admin:bottom@0.25",
+      "to": "households:top@0.5",
+      "reveal": true,
+      "value": [
+        "split_public_order_wages"
+      ],
+      "label": [
+        "wages {split_public_order_wages}"
+      ],
+      "note": "Wages of public employees in this function, and cash benefits and care paid for households (2024)."
+    },
+    {
+      "id": "b-admin-to-businesses",
+      "from": "b-admin:bottom@0.6",
+      "to": "businesses:top@0.45",
+      "reveal": true,
+      "value": [
+        "split_public_order_purchases",
+        "split_public_order_transfers_business"
+      ],
+      "label": [
+        "buys {split_public_order_purchases} + subsidies {split_public_order_transfers_business}"
+      ],
+      "note": "Goods, services and investment bought from businesses, and subsidies (2024)."
+    },
+    {
+      "id": "b-economic-to-households",
+      "from": "b-economic:bottom@0.25",
+      "to": "households:top@0.5",
+      "reveal": true,
+      "value": [
+        "split_infrastructure_wages"
+      ],
+      "label": [
+        "wages {split_infrastructure_wages}"
+      ],
+      "note": "Wages of public employees in this function, and cash benefits and care paid for households (2024)."
+    },
+    {
+      "id": "b-economic-to-businesses",
+      "from": "b-economic:bottom@0.6",
+      "to": "businesses:top@0.45",
+      "reveal": true,
+      "value": [
+        "split_infrastructure_purchases",
+        "split_infrastructure_transfers_business"
+      ],
+      "label": [
+        "buys {split_infrastructure_purchases} + subsidies {split_infrastructure_transfers_business}"
+      ],
+      "note": "Goods, services and investment bought from businesses, and subsidies (2024)."
+    },
+    {
+      "id": "b-defense-to-households",
+      "from": "b-defense:bottom@0.25",
+      "to": "households:top@0.5",
+      "reveal": true,
+      "value": [
+        "split_defense_wages"
+      ],
+      "label": [
+        "wages {split_defense_wages}"
+      ],
+      "note": "Wages of public employees in this function, and cash benefits and care paid for households (2024)."
+    },
+    {
+      "id": "b-defense-to-businesses",
+      "from": "b-defense:bottom@0.6",
+      "to": "businesses:top@0.45",
+      "reveal": true,
+      "value": [
+        "split_defense_purchases"
+      ],
+      "label": [
+        "buys {split_defense_purchases}"
+      ],
+      "note": "Goods, services and investment bought from businesses, and subsidies (2024)."
+    },
+    {
+      "id": "b-other-to-households",
+      "from": "b-other:bottom@0.25",
+      "to": "households:top@0.5",
+      "reveal": true,
+      "value": [
+        "split_other_wages",
+        "split_other_transfers_households"
+      ],
+      "label": [
+        "wages {split_other_wages} + benefits {split_other_transfers_households}"
+      ],
+      "note": "Wages of public employees in this function, and cash benefits and care paid for households (2024)."
+    },
+    {
+      "id": "b-other-to-businesses",
+      "from": "b-other:bottom@0.6",
+      "to": "businesses:top@0.45",
+      "reveal": true,
+      "value": [
+        "split_other_purchases",
+        "split_other_transfers_business"
+      ],
+      "label": [
+        "buys {split_other_purchases} + subsidies {split_other_transfers_business}"
+      ],
+      "note": "Goods, services and investment bought from businesses, and subsidies (2024)."
+    },
+    {
+      "id": "b-health-care",
+      "from": "b-health:bottom@0.85",
+      "to": "i-public",
+      "reveal": true,
+      "value": "split_health_in_kind_care",
+      "label": [
+        "care bought {split_health_in_kind_care}"
+      ],
+      "note": "Care and medicines the NFZ buys from private providers for patients (social transfers in kind, 2024)."
+    },
+    {
+      "id": "b-interest-to-banks",
+      "from": "b-interest:bottom@0.45",
+      "to": "banks:top@0.5",
+      "reveal": true,
+      "value": "split_interest_interest",
+      "label": [
+        "interest {split_interest_interest}"
+      ],
+      "note": "Interest paid to bondholders, 2024."
+    },
+    {
+      "id": "wb-i-hightech",
+      "from": "i-hightech",
+      "to": "households",
+      "reveal": true,
+      "showFor": "from",
+      "value": "wagebill_hightech",
+      "label": [
+        "wages {wagebill_hightech}",
+        "{employees_hightech} employees"
+      ],
+      "note": "Wages and salaries in this industry, 2025 (national accounts): gross pay before tax and employee contributions, without employers' contributions. Farmers and the self-employed are not included."
+    },
+    {
+      "id": "wb-i-manufacturing",
+      "from": "i-manufacturing",
+      "to": "households",
+      "reveal": true,
+      "showFor": "from",
+      "value": "wagebill_manufacturing",
+      "label": [
+        "wages {wagebill_manufacturing}",
+        "{empjobs_manufacturing} employees"
+      ],
+      "note": "Wages and salaries in this industry, 2025 (national accounts): gross pay before tax and employee contributions, without employers' contributions. Farmers and the self-employed are not included."
+    },
+    {
+      "id": "wb-i-wholesale",
+      "from": "i-wholesale",
+      "to": "households",
+      "reveal": true,
+      "showFor": "from",
+      "value": "wagebill_wholesale_retail",
+      "label": [
+        "wages {wagebill_wholesale_retail}",
+        "{empjobs_wholesale_retail} employees"
+      ],
+      "note": "Wages and salaries in this industry, 2025 (national accounts): gross pay before tax and employee contributions, without employers' contributions. Farmers and the self-employed are not included."
+    },
+    {
+      "id": "wb-i-business",
+      "from": "i-business",
+      "to": "households",
+      "reveal": true,
+      "showFor": "from",
+      "value": "wagebill_business_services",
+      "label": [
+        "wages {wagebill_business_services}",
+        "{empjobs_business_services} employees"
+      ],
+      "note": "Wages and salaries in this industry, 2025 (national accounts): gross pay before tax and employee contributions, without employers' contributions. Farmers and the self-employed are not included."
+    },
+    {
+      "id": "wb-i-public",
+      "from": "i-public",
+      "to": "households",
+      "reveal": true,
+      "showFor": "from",
+      "value": "wagebill_public_services",
+      "label": [
+        "wages {wagebill_public_services}",
+        "{empjobs_public_services} employees"
+      ],
+      "note": "Wages and salaries in this industry, 2025 (national accounts): gross pay before tax and employee contributions, without employers' contributions. Farmers and the self-employed are not included."
+    },
+    {
+      "id": "wb-i-realestate",
+      "from": "i-realestate",
+      "to": "households",
+      "reveal": true,
+      "showFor": "from",
+      "value": "wagebill_real_estate",
+      "label": [
+        "wages {wagebill_real_estate}",
+        "{empjobs_real_estate} employees"
+      ],
+      "note": "Wages and salaries in this industry, 2025 (national accounts): gross pay before tax and employee contributions, without employers' contributions. Farmers and the self-employed are not included."
+    },
+    {
+      "id": "wb-i-construction",
+      "from": "i-construction",
+      "to": "households",
+      "reveal": true,
+      "showFor": "from",
+      "value": "wagebill_construction",
+      "label": [
+        "wages {wagebill_construction}",
+        "{empjobs_construction} employees"
+      ],
+      "note": "Wages and salaries in this industry, 2025 (national accounts): gross pay before tax and employee contributions, without employers' contributions. Farmers and the self-employed are not included."
+    },
+    {
+      "id": "wb-i-finance",
+      "from": "i-finance",
+      "to": "households",
+      "reveal": true,
+      "showFor": "from",
+      "value": "wagebill_finance",
+      "label": [
+        "wages {wagebill_finance}",
+        "{empjobs_finance} employees"
+      ],
+      "note": "Wages and salaries in this industry, 2025 (national accounts): gross pay before tax and employee contributions, without employers' contributions. Farmers and the self-employed are not included."
+    },
+    {
+      "id": "wb-i-infocomm",
+      "from": "i-infocomm",
+      "to": "households",
+      "reveal": true,
+      "showFor": "from",
+      "value": "wagebill_info_comm",
+      "label": [
+        "wages {wagebill_info_comm}",
+        "{empjobs_info_comm} employees"
+      ],
+      "note": "Wages and salaries in this industry, 2025 (national accounts): gross pay before tax and employee contributions, without employers' contributions. Farmers and the self-employed are not included."
+    },
+    {
+      "id": "wb-i-transport",
+      "from": "i-transport",
+      "to": "households",
+      "reveal": true,
+      "showFor": "from",
+      "value": "wagebill_transport",
+      "label": [
+        "wages {wagebill_transport}",
+        "{empjobs_transport} employees"
+      ],
+      "note": "Wages and salaries in this industry, 2025 (national accounts): gross pay before tax and employee contributions, without employers' contributions. Farmers and the self-employed are not included."
+    },
+    {
+      "id": "wb-i-mining",
+      "from": "i-mining",
+      "to": "households",
+      "reveal": true,
+      "showFor": "from",
+      "value": "wagebill_mining_energy",
+      "label": [
+        "wages {wagebill_mining_energy}",
+        "{empjobs_mining_energy} employees"
+      ],
+      "note": "Wages and salaries in this industry, 2025 (national accounts): gross pay before tax and employee contributions, without employers' contributions. Farmers and the self-employed are not included."
+    },
+    {
+      "id": "wb-i-other",
+      "from": "i-other",
+      "to": "households",
+      "reveal": true,
+      "showFor": "from",
+      "value": "wagebill_other",
+      "label": [
+        "wages {wagebill_other}",
+        "{empjobs_other} employees"
+      ],
+      "note": "Wages and salaries in this industry, 2025 (national accounts): gross pay before tax and employee contributions, without employers' contributions. Farmers and the self-employed are not included."
+    },
+    {
+      "id": "wb-i-accommodation",
+      "from": "i-accommodation",
+      "to": "households",
+      "reveal": true,
+      "showFor": "from",
+      "value": "wagebill_accommodation_food",
+      "label": [
+        "wages {wagebill_accommodation_food}",
+        "{empjobs_accommodation_food} employees"
+      ],
+      "note": "Wages and salaries in this industry, 2025 (national accounts): gross pay before tax and employee contributions, without employers' contributions. Farmers and the self-employed are not included."
+    },
+    {
+      "id": "wb-i-agriculture",
+      "from": "i-agriculture",
+      "to": "households",
+      "reveal": true,
+      "showFor": "from",
+      "value": "wagebill_agriculture",
+      "label": [
+        "wages {wagebill_agriculture}",
+        "{empjobs_agriculture} employees"
+      ],
+      "note": "Wages and salaries in this industry, 2025 (national accounts): gross pay before tax and employee contributions, without employers' contributions. Farmers and the self-employed are not included."
+    },
+    {
+      "id": "link-gov-public",
+      "from": "government",
+      "to": "i-public",
+      "kind": "detail",
+      "reveal": true,
+      "label": [
+        "pays for most public services"
+      ],
+      "note": "Public administration, defence, public schools and most hospitals are government; the NFZ also pays private clinics."
+    },
+    {
+      "id": "link-banks-finance",
+      "from": "banks",
+      "to": "i-finance",
+      "kind": "detail",
+      "reveal": true,
+      "label": [
+        "banks and insurers"
+      ]
+    },
+    {
+      "id": "link-economic-construction",
+      "from": "b-economic:bottom@0.8",
+      "to": "i-construction",
+      "kind": "detail",
+      "reveal": true,
+      "label": [
+        "roads and railways"
+      ],
+      "note": "Public investment in transport goes to construction firms."
+    },
+    {
+      "id": "link-infocomm-hightech",
+      "from": "i-infocomm",
+      "to": "i-hightech",
+      "kind": "detail",
+      "reveal": true,
+      "label": [
+        "IT services are most of high-tech"
+      ]
+    },
+    {
+      "id": "link-accommodation-tourism",
+      "from": "i-accommodation",
+      "to": "x-tourism",
+      "kind": "detail",
+      "reveal": true,
+      "label": [
+        "foreign visitors"
+      ]
+    },
+    {
+      "id": "link-agriculture-food",
+      "from": "i-agriculture",
+      "to": "x-food",
+      "kind": "detail",
+      "reveal": true,
+      "label": [
+        "poultry, grain, fruit"
+      ],
+      "note": "Farm products are exported raw and processed by the food industry."
+    },
+    {
+      "id": "link-mining-energy",
+      "from": "i-mining",
+      "to": "m-energy",
+      "kind": "detail",
+      "reveal": true,
+      "label": [
+        "oil and gas for refineries and power"
+      ],
+      "note": "Imported crude oil feeds Orlen's refineries; imported gas and coal top up domestic supply."
+    },
+    {
+      "id": "link-cars-parts",
+      "from": "m-cars",
+      "to": "x-cars",
+      "kind": "detail",
+      "reveal": true,
+      "label": [
+        "parts in, parts and cars out"
+      ],
+      "note": "Car plants import parts and engines and export finished cars and components."
+    },
+    {
+      "id": "link-chips-electrical",
+      "from": "m-chips",
+      "to": "x-electrical",
+      "kind": "detail",
+      "reveal": true,
+      "label": [
+        "chips into electronics"
+      ]
+    },
+    {
+      "id": "sp-s-clothing",
+      "from": "s-clothing",
+      "to": "m-goods",
+      "kind": "detail",
+      "reveal": true,
+      "label": [
+        "mostly imported"
+      ]
+    },
+    {
+      "id": "sp-s-vehicles",
+      "from": "s-vehicles",
+      "to": "m-cars",
+      "kind": "detail",
+      "reveal": true,
+      "label": [
+        "many cars imported, often used"
+      ]
+    },
+    {
+      "id": "sp-s-abroad-travel",
+      "from": "s-abroad",
+      "to": "m-travel",
+      "kind": "detail",
+      "reveal": true,
+      "label": [
+        "counted as imports of travel"
+      ]
+    },
+    {
+      "id": "mg-new-builders",
+      "from": "h-new",
+      "to": "i-construction",
+      "kind": "detail",
+      "reveal": true,
+      "label": [
+        "pays for new homes"
+      ]
+    },
+    {
+      "id": "mg-gov-safe2",
+      "from": "government",
+      "to": "h-safe2",
+      "kind": "detail",
+      "reveal": true,
+      "label": [
+        "pays the 2% subsidy for ten years"
+      ],
+      "note": "The state budget pays banks the difference between the market rate and 2% on Safe Mortgage loans."
+    },
+    {
+      "id": "mg-rate-banks",
+      "from": "h-rate",
+      "to": "banks",
+      "kind": "detail",
+      "reveal": true,
+      "label": [
+        "sets the cost of variable-rate loans"
+      ]
+    },
+    {
+      "id": "mg-variable-banks",
+      "from": "h-variable",
+      "to": "banks",
+      "kind": "detail",
+      "reveal": true,
+      "label": [
+        "rate risk sits with borrowers"
+      ]
+    },
+    {
+      "id": "mg-builds-construction",
+      "from": "h-builds",
+      "to": "i-construction",
+      "kind": "detail",
+      "reveal": true,
+      "label": [
+        "built by developers and builders"
+      ]
+    },
+    {
+      "id": "trade-link-i-manufacturing-x-cars",
+      "from": "i-manufacturing",
+      "to": "x-cars",
+      "reveal": true,
+      "tone": "violet",
+      "labelAt": 0.86,
+      "value": "exports_cars_parts",
+      "label": [
+        "{exports_cars_parts} of cars and parts"
+      ],
+      "note": "Goods exports of HS chapter 87 (Comext)."
+    },
+    {
+      "id": "trade-link-i-manufacturing-x-furniture",
+      "from": "i-manufacturing",
+      "to": "x-furniture",
+      "reveal": true,
+      "tone": "violet",
+      "labelAt": 0.86,
+      "value": "exports_furniture",
+      "label": [
+        "{exports_furniture} of furniture"
+      ],
+      "note": "Goods exports of HS chapter 94 (Comext)."
+    },
+    {
+      "id": "trade-link-i-manufacturing-x-electrical",
+      "from": "i-manufacturing",
+      "to": "x-electrical",
+      "reveal": true,
+      "tone": "violet",
+      "labelAt": 0.86,
+      "value": "exports_electrical_machinery",
+      "label": [
+        "{exports_electrical_machinery} of electrical goods"
+      ],
+      "note": "Goods exports of HS chapter 85 (Comext)."
+    },
+    {
+      "id": "trade-link-i-transport-x-transport",
+      "from": "i-transport",
+      "to": "x-transport",
+      "reveal": true,
+      "tone": "violet",
+      "labelAt": 0.86,
+      "value": "svc_exp_transport",
+      "label": [
+        "{svc_exp_transport} of services"
+      ],
+      "note": "Transport services sold abroad (balance of payments)."
+    },
+    {
+      "id": "trade-link-i-business-x-business",
+      "from": "i-business",
+      "to": "x-business",
+      "reveal": true,
+      "tone": "violet",
+      "labelAt": 0.86,
+      "value": "svc_exp_business",
+      "label": [
+        "{svc_exp_business} of services"
+      ],
+      "note": "Other business services sold abroad (balance of payments)."
+    },
+    {
+      "id": "trade-link-i-infocomm-x-ict",
+      "from": "i-infocomm",
+      "to": "x-ict",
+      "reveal": true,
+      "tone": "violet",
+      "labelAt": 0.86,
+      "value": "svc_exp_ict",
+      "label": [
+        "{svc_exp_ict} of services"
+      ],
+      "note": "Telecom, computer and information services sold abroad (balance of payments)."
+    },
+    {
+      "id": "sp-s-housing",
+      "from": "s-housing",
+      "to": "i-realestate",
+      "reveal": true,
+      "showFor": "from",
+      "value": "cons_housing",
+      "label": [
+        "{cons_housing}"
+      ],
+      "note": "Household spending on this product goes mainly to this industry. Spending is classified by product, so the match to industries is approximate."
+    },
+    {
+      "id": "sp-s-food",
+      "from": "s-food",
+      "to": "i-wholesale",
+      "reveal": true,
+      "showFor": "from",
+      "value": "cons_food_bev_tobacco",
+      "label": [
+        "{cons_food_bev_tobacco}"
+      ],
+      "note": "Household spending on this product goes mainly to this industry. Spending is classified by product, so the match to industries is approximate."
+    },
+    {
+      "id": "sp-s-restaurants",
+      "from": "s-restaurants",
+      "to": "i-accommodation",
+      "reveal": true,
+      "showFor": "from",
+      "value": "cons_restaurants_hotels",
+      "label": [
+        "{cons_restaurants_hotels}"
+      ],
+      "note": "Household spending on this product goes mainly to this industry. Spending is classified by product, so the match to industries is approximate."
+    },
+    {
+      "id": "sp-s-finance",
+      "from": "s-finance",
+      "to": "i-finance",
+      "reveal": true,
+      "showFor": "from",
+      "value": "cons_finance_insurance",
+      "label": [
+        "{cons_finance_insurance}"
+      ],
+      "note": "Household spending on this product goes mainly to this industry. Spending is classified by product, so the match to industries is approximate."
+    },
+    {
+      "id": "sp-s-recreation",
+      "from": "s-recreation",
+      "to": "i-other",
+      "reveal": true,
+      "showFor": "from",
+      "value": "cons_recreation_services",
+      "label": [
+        "{cons_recreation_services}"
+      ],
+      "note": "Household spending on this product goes mainly to this industry. Spending is classified by product, so the match to industries is approximate."
+    },
+    {
+      "id": "sp-s-energy",
+      "from": "s-energy",
+      "to": "i-mining",
+      "reveal": true,
+      "showFor": "from",
+      "value": "cons_fuel_electricity_water",
+      "label": [
+        "{cons_fuel_electricity_water}"
+      ],
+      "note": "Household spending on this product goes mainly to this industry. Spending is classified by product, so the match to industries is approximate."
+    },
+    {
+      "id": "sp-s-hobbies",
+      "from": "s-hobbies",
+      "to": "i-wholesale",
+      "reveal": true,
+      "showFor": "from",
+      "value": "cons_recreation_goods",
+      "label": [
+        "{cons_recreation_goods}"
+      ],
+      "note": "Household spending on this product goes mainly to this industry. Spending is classified by product, so the match to industries is approximate."
+    },
+    {
+      "id": "sp-s-health",
+      "from": "s-health",
+      "to": "i-public",
+      "reveal": true,
+      "showFor": "from",
+      "value": "cons_health",
+      "label": [
+        "{cons_health}"
+      ],
+      "note": "Household spending on this product goes mainly to this industry. Spending is classified by product, so the match to industries is approximate."
+    },
+    {
+      "id": "sp-s-furniture",
+      "from": "s-furniture",
+      "to": "i-wholesale",
+      "reveal": true,
+      "showFor": "from",
+      "value": "cons_furniture",
+      "label": [
+        "{cons_furniture}"
+      ],
+      "note": "Household spending on this product goes mainly to this industry. Spending is classified by product, so the match to industries is approximate."
+    },
+    {
+      "id": "sp-s-transport",
+      "from": "s-transport",
+      "to": "i-transport",
+      "reveal": true,
+      "showFor": "from",
+      "value": "cons_transport_services",
+      "label": [
+        "{cons_transport_services}"
+      ],
+      "note": "Household spending on this product goes mainly to this industry. Spending is classified by product, so the match to industries is approximate."
+    },
+    {
+      "id": "sp-s-personal",
+      "from": "s-personal",
+      "to": "i-other",
+      "reveal": true,
+      "showFor": "from",
+      "value": "cons_personal_care",
+      "label": [
+        "{cons_personal_care}"
+      ],
+      "note": "Household spending on this product goes mainly to this industry. Spending is classified by product, so the match to industries is approximate."
+    },
+    {
+      "id": "sp-s-communications",
+      "from": "s-communications",
+      "to": "i-infocomm",
+      "reveal": true,
+      "showFor": "from",
+      "value": "cons_communications",
+      "label": [
+        "{cons_communications}"
+      ],
+      "note": "Household spending on this product goes mainly to this industry. Spending is classified by product, so the match to industries is approximate."
+    },
+    {
+      "id": "sp-s-care",
+      "from": "s-care",
+      "to": "i-public",
+      "reveal": true,
+      "showFor": "from",
+      "value": "cons_social_work",
+      "label": [
+        "{cons_social_work}"
+      ],
+      "note": "Household spending on this product goes mainly to this industry. Spending is classified by product, so the match to industries is approximate."
+    },
+    {
+      "id": "sp-s-education",
+      "from": "s-education",
+      "to": "i-public",
+      "reveal": true,
+      "showFor": "from",
+      "value": "cons_education",
+      "label": [
+        "{cons_education}"
+      ],
+      "note": "Household spending on this product goes mainly to this industry. Spending is classified by product, so the match to industries is approximate."
+    },
+    {
+      "id": "sp-s-abroad",
+      "from": "s-abroad",
+      "to": "rest-of-world",
+      "reveal": true,
+      "showFor": "from",
+      "value": "cons_abroad",
+      "label": [
+        "{cons_abroad}"
+      ],
+      "note": "Household spending on this product goes mainly to this industry. Spending is classified by product, so the match to industries is approximate."
+    },
+    {
+      "id": "sp-s-car-running",
+      "from": "s-car-running",
+      "to": "i-wholesale",
+      "reveal": true,
+      "showFor": "from",
+      "value": "cons_vehicle_running",
+      "label": [
+        "{cons_vehicle_running}"
+      ],
+      "note": "Household spending on this product goes mainly to this industry. Spending is classified by product, so the match to industries is approximate."
+    },
+    {
+      "id": "sp-s-appliances",
+      "from": "s-appliances",
+      "to": "i-wholesale",
+      "reveal": true,
+      "showFor": "from",
+      "value": "cons_appliances",
+      "label": [
+        "{cons_appliances}"
+      ],
+      "note": "Household spending on this product goes mainly to this industry. Spending is classified by product, so the match to industries is approximate."
+    },
+    {
+      "id": "mg-banks-new",
+      "from": "banks",
+      "to": "h-new",
+      "reveal": true,
+      "value": "new_mortgages_volume_2025",
+      "label": [
+        "lends {new_mortgages_volume_2025}"
+      ],
+      "note": "Housing loans granted in 2025 by banks and credit unions, refinancing included (BIK)."
+    },
+    {
+      "id": "ai-it-exports",
+      "from": "ai-itservices:bottom@0.3",
+      "to": "i-infocomm:top@0.75",
+      "lens": "ai",
+      "tone": "blue",
+      "label": "IT services sold abroad {svc_exp_ict}",
+      "value": "svc_exp_ict",
+      "labelAt": 0.15,
+      "note": "Foreign clients pay Polish IT firms and the IT centres of foreign groups for software and IT services (balance of payments)."
+    },
+    {
+      "id": "ai-leak",
+      "from": "i-hightech:top@0.95",
+      "to": "ai-abroad:bottom@0.15",
+      "lens": "ai",
+      "tone": "violet",
+      "label": "hardware and profits abroad",
+      "labelAt": 0.5,
+      "note": "Computers and chips are imported, cloud services are bought from US firms, and foreign owners take a share of the profits."
+    }
+  ],
+  "groups": [
+    {
+      "id": "budget",
+      "title": "Budget",
+      "subtitle": "Where government money goes · 2024, the latest by function",
+      "tone": "blue",
+      "x": 105,
+      "y": -728,
+      "w": 1660,
+      "h": 548,
+      "layout": {
+        "side": "top",
+        "cols": 5,
+        "order": [
+          "b-pensions",
+          "b-family",
+          "b-health",
+          "b-education",
+          "b-welfare",
+          "b-admin",
+          "b-economic",
+          "b-defense",
+          "b-other",
+          "b-interest"
+        ]
+      }
+    },
+    {
+      "id": "industries",
+      "title": "Industries",
+      "subtitle": "Value added by industry · 2025",
+      "tone": "green",
+      "x": 2050,
+      "y": -69,
+      "w": 1012,
+      "h": 1208,
+      "layout": {
+        "side": "right",
+        "cols": 3,
+        "order": [
+          "i-hightech",
+          "i-public",
+          "i-manufacturing",
+          "i-wholesale",
+          "i-business",
+          "i-transport",
+          "i-construction",
+          "i-realestate",
+          "i-infocomm",
+          "i-finance",
+          "i-mining",
+          "i-other",
+          "i-accommodation",
+          "i-agriculture"
+        ]
+      }
+    },
+    {
+      "id": "exports",
+      "title": "Exports",
+      "subtitle": "What Poland sells abroad · 2025",
+      "tone": "violet",
+      "x": 171,
+      "y": 1250,
+      "w": 1336,
+      "h": 768,
+      "layout": {
+        "side": "bottom",
+        "cols": 4,
+        "order": [
+          "x-goods",
+          "x-cars",
+          "x-electrical",
+          "x-machinery",
+          "x-furniture",
+          "x-food",
+          "x-metals",
+          "x-services",
+          "x-transport",
+          "x-business",
+          "x-ict",
+          "x-tourism"
+        ]
+      }
+    },
+    {
+      "id": "imports",
+      "title": "Imports",
+      "subtitle": "What Poland buys abroad · 2025",
+      "tone": "violet",
+      "x": 1555,
+      "y": 1250,
+      "w": 1336,
+      "h": 768,
+      "layout": {
+        "side": "bottom",
+        "cols": 4,
+        "order": [
+          "m-goods",
+          "m-energy",
+          "m-cars",
+          "m-electrical",
+          "m-machinery",
+          "m-chips",
+          "m-chemicals",
+          "m-food",
+          "m-services",
+          "m-business",
+          "m-ip",
+          "m-travel"
+        ]
+      }
+    },
+    {
+      "id": "spending",
+      "title": "Household spending",
+      "subtitle": "What households buy · 2025, by 2023 shares",
+      "tone": "blue",
+      "x": -1192,
+      "y": -289,
+      "w": 1012,
+      "h": 1648,
+      "layout": {
+        "side": "left",
+        "cols": 3
+      }
+    },
+    {
+      "id": "mortgages",
+      "title": "Homes and mortgages",
+      "subtitle": "Who owns, who lends · 2025 unless marked",
+      "tone": "amber",
+      "x": -1288,
+      "y": 1455,
+      "w": 1012,
+      "h": 988,
+      "layout": {
+        "side": "left",
+        "cols": 3,
+        "order": [
+          "h-owners",
+          "h-mortgaged",
+          "h-debt",
+          "h-variable",
+          "h-chf",
+          "h-new",
+          "h-prices",
+          "h-safe2",
+          "h-rate",
+          "h-builds",
+          "h-renters",
+          "h-rules"
+        ]
+      }
+    }
+  ],
+  "about": {
+    "intro": [
+      "A map of how money moves through the Polish economy: between households, businesses, government, banks and the rest of the world, and down into the budget, industries, trade, household spending and homes.",
+      "Figures are for 2025 and come from official open data: GUS (Statistics Poland) and NBP data as published by Eurostat, the KNF banking report, ZUS, GUS releases and NATO. Click any box or flow to see its sources."
+    ],
+    "sources": [
+      {
+        "name": "Eurostat · National accounts by industry (nama_10_a64), Poland",
+        "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_a64?geo=PL&time=2025&unit=CP_MNAC&na_item=B1G",
+        "what": "Value added, employment and wages by industry, as sent by GUS"
+      },
+      {
+        "name": "Eurostat · Government finance (gov_10a_main, gov_10a_taxag)",
+        "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10a_main?geo=PL&time=2025&unit=MIO_NAC&sector=S13",
+        "what": "Revenue, spending, deficit, taxes and contributions, 2025"
+      },
+      {
+        "name": "Eurostat · Government spending by function (gov_10a_exp), 2024",
+        "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10a_exp?geo=PL&time=2024&unit=MIO_NAC&sector=S13",
+        "what": "Budget by function, split into wages, purchases, benefits and subsidies"
+      },
+      {
+        "name": "Eurostat · Balance of payments (bop_c6_a), Poland",
+        "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/bop_c6_a?geo=PL&time=2025&currency=MIO_NAC&partner=WRL_REST&sector10=S1&sectpart=S1",
+        "what": "Current account, income paid to foreign owners, EU funds, services trade"
+      },
+      {
+        "name": "Eurostat · Comext international trade (DS-045409)",
+        "url": "https://ec.europa.eu/eurostat/api/comext/dissemination/statistics/1.0/data/DS-045409?reporter=PL&partner=WORLD&product=TOTAL&flow=1&flow=2&indicators=VALUE_IN_EUROS&time=2025&freq=A",
+        "what": "Goods trade by product and partner"
+      },
+      {
+        "name": "Eurostat · FIGARO input-output table 2024 (naio_10_fcp_ii4)",
+        "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/naio_10_fcp_ii4?time=2024&c_dest=PL&unit=MIO_EUR",
+        "what": "Ripple effects: import content, value added, wages, jobs"
+      },
+      {
+        "name": "KNF · Informacja o sytuacji sektora bankowego w 2025 r.",
+        "url": "https://intranet.knf.gov.pl/knf/pl/komponenty/img/Informacja_o_sytuacji_sektora_bankowego_2025_99526.pdf",
+        "what": "Bank lending, mortgages by currency and rate type, Swiss-franc loans"
+      },
+      {
+        "name": "NBP · Exchange rates (table A) and interest rates",
+        "url": "https://api.nbp.pl/api/exchangerates/rates/a/usd/2025-01-01/2025-12-31/?format=json",
+        "what": "Złoty-dollar rate and the reference rate"
+      },
+      {
+        "name": "GUS · Obrót nieruchomościami w 2025 r.",
+        "url": "https://stat.gov.pl/obszary-tematyczne/infrastruktura-komunalna-nieruchomosci/nieruchomosci-budynki-infrastruktura-komunalna/obrot-nieruchomosciami-w-2025-r-,4,23.html",
+        "what": "Home sales and prices"
+      },
+      {
+        "name": "ZUS · FUS w 2025 r.",
+        "url": "https://www.zus.pl/-/fus-w-2025-r.-stabilne-finanse-i-mniejsze-zapotrzebowanie-na-dotacj%C4%99",
+        "what": "Pension spending and pensioners"
+      },
+      {
+        "name": "GUS · Świadczenia na rzecz rodziny w 2025 r.",
+        "url": "https://stat.gov.pl/obszary-tematyczne/dzieci-i-rodzina/rodzina/swiadczenia-na-rzecz-rodziny-w-2025-r-,4,9.html",
+        "what": "800+ child benefit"
+      },
+      {
+        "name": "NATO · Defence Expenditure of NATO Countries (2014-2025)",
+        "url": "https://nato.int/content/dam/nato/webready/documents/finance/def-exp-2025-en.pdf",
+        "what": "Defence spending and personnel"
+      }
+    ],
+    "caveats": [
+      "The budget by function is for 2024, the latest year Eurostat publishes for Poland; everything else on the Government card is 2025. The budget cards add up to 2024 spending.",
+      "Defence is counted two ways: NATO's figure (2025, includes the off-budget Armed Forces Support Fund and military pensions) and the budget card (COFOG 2024, equipment counted on delivery).",
+      "Foreign-owned firms earn large profits in Poland, so although Poland sells more than it buys abroad, the current account is in deficit. Most inward direct investment is these profits reinvested.",
+      "Household spending by category uses the 2023 structure (the latest published) applied to 2025 totals.",
+      "Ripple effects come from Eurostat's FIGARO table for 2024, because Poland's own input-output table is not published at Eurostat.",
+      "Goods trade by product and partner comes from trade statistics in euros, converted at the 2025 average rate; the big flows use the national accounts.",
+      "Average pay is national-accounts wages per employee, lower than GUS's headline average wage (firms with ten or more staff). Pay per employee in agriculture is overstated.",
+      "Mortgage numbers come from three sources (KNF bank data, the BIK credit register, and the EU-SILC survey of people), which count loans, borrowers and people differently. New loans include refinancing.",
+      "Some numbers are calculated here from published data, and a few come from industry sources; they are marked Estimate or Industry data."
+    ]
+  },
+  "lenses": [
+    {
+      "id": "ai",
+      "button": "AI impact",
+      "buttonShort": "AI",
+      "icon": "trending-up-down",
+      "title": "AI in the Polish economy",
+      "intro": [
+        "Where AI money comes in, where it spreads, where it leaks abroad, and whose jobs it reaches.",
+        "The cards and flows that carry the story stay lit, and the two cards marked AI exist only here. Industry cards show the share of jobs highly exposed to AI."
+      ],
+      "highlight": {
+        "nodes": [
+          "rest-of-world",
+          "businesses",
+          "households",
+          "government",
+          "industries",
+          "x-ict",
+          "x-business",
+          "m-chips",
+          "m-ip"
+        ],
+        "edges": [
+          "trade",
+          "income-abroad",
+          "wages",
+          "household-taxes",
+          "business-taxes",
+          "industries-detail",
+          "exports-detail",
+          "imports-detail",
+          "trade-link-i-infocomm-x-ict",
+          "trade-link-i-business-x-business",
+          "wb-i-hightech",
+          "wb-i-infocomm",
+          "wb-i-business",
+          "link-infocomm-hightech"
+        ]
+      },
+      "steps": [
+        {
+          "id": "in",
+          "title": "Money in: selling skilled work",
+          "focus": [
+            "ai-itservices",
+            "i-infocomm",
+            "i-business",
+            "i-hightech"
+          ],
+          "body": [
+            "Poland is not a maker of AI chips or models. It earns from the AI economy by selling skilled work: {svc_exp_ict} of IT and telecom services and {svc_exp_business} of business services were sold abroad in 2025, much of it by the Polish centres of foreign groups.",
+            "High-tech industries added {va_hightech} by our estimate; their {employees_hightech} employees earn on average {wage_hightech}, against {wage_total} across the economy."
+          ],
+          "stats": [
+            {
+              "label": "IT services exports",
+              "value": "{svc_exp_ict}"
+            },
+            {
+              "label": "Business services exports",
+              "value": "{svc_exp_business}"
+            },
+            {
+              "label": "High-tech value added",
+              "value": "{va_hightech}",
+              "note": "estimate"
+            },
+            {
+              "label": "High-tech employees",
+              "value": "{employees_hightech}"
+            }
+          ]
+        },
+        {
+          "id": "spread",
+          "title": "Spreads: slowly, through firms",
+          "focus": [
+            "industries",
+            "households",
+            "government"
+          ],
+          "body": [
+            "Only {ai_firms_using_2025} of Polish firms with ten or more staff used AI in 2025, among the lowest in the EU (average {ai_firms_using_eu_2025}). IT firms are the exception: {ai_firms_using_hightech_services}. Professional services follow ({ai_firms_using_professional}); builders and hauliers barely use it ({ai_firms_using_construction}, {ai_firms_using_transport}).",
+            "Wages come back as income tax and contributions, profits as corporate tax."
+          ],
+          "stats": [
+            {
+              "label": "Firms using AI, 2025",
+              "value": "{ai_firms_using_2025}"
+            },
+            {
+              "label": "EU average",
+              "value": "{ai_firms_using_eu_2025}"
+            },
+            {
+              "label": "IT firms",
+              "value": "{ai_firms_using_hightech_services}"
+            },
+            {
+              "label": "Manufacturing",
+              "value": "{ai_firms_using_manufacturing}"
+            }
+          ]
+        },
+        {
+          "id": "leak",
+          "title": "Leaks: hardware, licences and owners abroad",
+          "focus": [
+            "ai-abroad",
+            "m-chips",
+            "m-ip",
+            "rest-of-world"
+          ],
+          "body": [
+            "Computers and chips worth {hightech_goods_imports} were imported, and Poland paid {svc_imp_ip_charges} for licences and royalties, earning only {svc_exp_ip_charges}.",
+            "Foreign-controlled firms make {foreign_controlled_va_share} of business value added (2020) and {foreign_controlled_va_share_info_comm} in information and communication; their owners earned {fdi_income_payments} in 2025. Part of any AI gain would flow out the same way."
+          ],
+          "stats": [
+            {
+              "label": "Computer and chip imports",
+              "value": "{hightech_goods_imports}"
+            },
+            {
+              "label": "Licence fees paid abroad",
+              "value": "{svc_imp_ip_charges}"
+            },
+            {
+              "label": "Foreign-controlled share of value added",
+              "value": "{foreign_controlled_va_share}",
+              "note": "2020"
+            },
+            {
+              "label": "Income to foreign investors",
+              "value": "{fdi_income_payments}"
+            }
+          ]
+        },
+        {
+          "id": "jobs",
+          "title": "Jobs: who is exposed",
+          "focus": [
+            "industries"
+          ],
+          "body": [
+            "By our estimate {ai_exposed_share_total} of workers, about {ai_exposed_persons_total} people, are in jobs highly exposed to AI. {ai_helped_share_total} of all workers are likely helped and {ai_replace_share_total}, about {ai_replace_persons_total}, are exposed with a real risk of replacement.",
+            "Exposure is highest in information and communication ({ai_exposure_info_comm}) and finance ({ai_exposure_finance}), lowest in agriculture ({ai_exposure_agriculture}) and construction ({ai_exposure_construction}). Public services ({ai_exposure_public_services}) are highly exposed but mostly teachers and health staff, whom AI is more likely to help."
+          ],
+          "stats": [
+            {
+              "label": "Workers in exposed jobs",
+              "value": "{ai_exposed_persons_total}",
+              "note": "estimate"
+            },
+            {
+              "label": "Likely helped",
+              "value": "{ai_helped_persons_total}",
+              "note": "estimate"
+            },
+            {
+              "label": "At risk of replacement",
+              "value": "{ai_replace_persons_total}",
+              "note": "estimate"
+            },
+            {
+              "label": "Women in exposed jobs",
+              "value": "{ai_exposed_share_women}"
+            }
+          ]
+        }
+      ],
+      "scenario": {
+        "title": "What if AI pays off",
+        "label": "Output gain in AI-exposed jobs",
+        "max": 5,
+        "step": 0.25,
+        "body": [
+          "Suppose AI lets people in exposed jobs produce more in the same hours. For comparison, international reviews put AI's boost to labour productivity growth between {ai_productivity_low} and {ai_productivity_high}; the OECD's range is {ai_productivity_oecd_low} to {ai_productivity_oecd_high}. None of these is a forecast for Poland."
+        ],
+        "sectors": [
+          {
+            "node": "i-manufacturing",
+            "va": "va_manufacturing",
+            "exposure": "ai_exposure_manufacturing",
+            "wagebill": "wagebill_manufacturing"
+          },
+          {
+            "node": "i-construction",
+            "va": "va_construction",
+            "exposure": "ai_exposure_construction",
+            "wagebill": "wagebill_construction"
+          },
+          {
+            "node": "i-wholesale",
+            "va": "va_wholesale_retail",
+            "exposure": "ai_exposure_trade",
+            "wagebill": "wagebill_wholesale_retail"
+          },
+          {
+            "node": "i-accommodation",
+            "va": "va_accommodation_food",
+            "exposure": "ai_exposure_trade",
+            "wagebill": "wagebill_accommodation_food"
+          },
+          {
+            "node": "i-infocomm",
+            "va": "va_info_comm",
+            "exposure": "ai_exposure_info_comm",
+            "wagebill": "wagebill_info_comm"
+          },
+          {
+            "node": "i-finance",
+            "va": "va_finance",
+            "exposure": "ai_exposure_finance",
+            "wagebill": "wagebill_finance"
+          },
+          {
+            "node": "i-business",
+            "va": "va_business_services",
+            "exposure": "ai_exposure_business_services",
+            "wagebill": "wagebill_business_services"
+          },
+          {
+            "node": "i-transport",
+            "va": "va_transport",
+            "exposure": "ai_exposure_transport",
+            "wagebill": "wagebill_transport"
+          },
+          {
+            "node": "i-mining",
+            "va": "va_mining_energy",
+            "exposure": "ai_exposure_mining_energy",
+            "wagebill": "wagebill_mining_energy"
+          },
+          {
+            "node": "i-other",
+            "va": "va_other",
+            "exposure": "ai_exposure_other",
+            "wagebill": "wagebill_other"
+          },
+          {
+            "node": "i-agriculture",
+            "va": "va_agriculture",
+            "exposure": "ai_exposure_agriculture",
+            "wagebill": "wagebill_agriculture"
+          }
+        ],
+        "incomeTaxRate": [
+          "income_tax_on_wages",
+          "compensation_of_employees_total"
+        ],
+        "corporateTaxRate": [
+          "corporate_tax",
+          "gross_operating_surplus_and_mixed_income"
+        ],
+        "importContent": "io_import_content_industry_ict",
+        "domesticValueAdded": "io_domestic_va_share_industry_ict",
+        "targets": {
+          "wages": "households",
+          "tax": "government",
+          "profits": "businesses",
+          "imports": "ai-abroad"
+        },
+        "note": "A scenario, not a forecast: one year, first round only. It leaves out job losses, prices and who captures the gain. Trade shares one exposure estimate with hotels and restaurants. The wage part uses wages and salaries without employers' contributions, and the operating surplus includes farmers and the self-employed. Real estate, public services and high-tech are left out of the totals (see their cards)."
+      },
+      "method": [
+        "Exposure: our estimate. No IMF, OECD or NBP study publishes AI exposure by industry for Poland, so we apply the IMF's occupation framework (managers, professionals, technicians and clerks are highly exposed; clerks, business and ICT professionals and ICT technicians are at risk of replacement) to Eurostat's 2025 Labour Force Survey by industry and occupation: {ai_exposed_share_total} of workers in all. Industry at-risk shares assume the national mix of professionals, so they are rough.",
+        "Exposure measures what AI could technically do, not what it will do to jobs.",
+        "Firms using AI: Eurostat's survey of ICT use in enterprises with ten or more staff (GUS for Poland), 2025. Foreign control: Eurostat inward FATS, 2020.",
+        "What-if: extra value added = gain × exposed share × the industry's 2025 value added. The wage part follows each industry's wages and salaries ÷ value added; the rest is profit. Taxes use average rates (personal income tax ÷ compensation of employees; corporate tax ÷ operating surplus). Extra imports use the import content of information and communication (FIGARO input-output table 2024).",
+        "Figures marked Estimate are derived here; Industry data comes from non-official sources. Everything else is official."
+      ],
+      "overlays": {
+        "i-manufacturing": {
+          "bar": "ai_exposure_manufacturing",
+          "barText": "{ai_exposure_manufacturing} of jobs highly exposed",
+          "stats": [
+            {
+              "label": "Workers in highly exposed jobs",
+              "value": "{ai_exposed_persons_manufacturing}",
+              "note": "estimate"
+            },
+            {
+              "label": "Exposed and at risk of replacement",
+              "value": "{ai_replace_manufacturing}",
+              "note": "share of all jobs, estimate"
+            },
+            {
+              "label": "Firms using AI, 2025",
+              "value": "{ai_firms_using_manufacturing}",
+              "note": "Eurostat"
+            }
+          ],
+          "body": [
+            "Car and electronics makers use AI more ({ai_firms_using_motor_vehicles} and {ai_firms_using_electronics} of firms) than furniture makers ({ai_firms_using_furniture})."
+          ]
+        },
+        "i-construction": {
+          "bar": "ai_exposure_construction",
+          "barText": "{ai_exposure_construction} of jobs highly exposed",
+          "stats": [
+            {
+              "label": "Workers in highly exposed jobs",
+              "value": "{ai_exposed_persons_construction}",
+              "note": "estimate"
+            },
+            {
+              "label": "Exposed and at risk of replacement",
+              "value": "{ai_replace_construction}",
+              "note": "share of all jobs, estimate"
+            },
+            {
+              "label": "Firms using AI, 2025",
+              "value": "{ai_firms_using_construction}",
+              "note": "Eurostat"
+            }
+          ],
+          "body": []
+        },
+        "i-wholesale": {
+          "bar": "ai_exposure_trade",
+          "barText": "{ai_exposure_trade} of jobs highly exposed (shared estimate)",
+          "stats": [
+            {
+              "label": "Workers in highly exposed jobs",
+              "value": "{ai_exposed_persons_trade}",
+              "note": "estimate"
+            },
+            {
+              "label": "Exposed and at risk of replacement",
+              "value": "{ai_replace_trade}",
+              "note": "share of all jobs, estimate"
+            },
+            {
+              "label": "Firms using AI, 2025",
+              "value": "{ai_firms_using_wholesale_retail}",
+              "note": "Eurostat"
+            }
+          ],
+          "body": [
+            "One estimate covers trade, hotels and restaurants together. Shop and sales workers are counted as not exposed, so trade is understated."
+          ]
+        },
+        "i-accommodation": {
+          "bar": "ai_exposure_trade",
+          "barText": "{ai_exposure_trade} of jobs highly exposed (shared estimate)",
+          "stats": [
+            {
+              "label": "Workers in highly exposed jobs",
+              "value": "{ai_exposed_persons_trade}",
+              "note": "estimate"
+            },
+            {
+              "label": "Exposed and at risk of replacement",
+              "value": "{ai_replace_trade}",
+              "note": "share of all jobs, estimate"
+            },
+            {
+              "label": "Firms using AI, 2025",
+              "value": "{ai_firms_using_accommodation_food}",
+              "note": "Eurostat"
+            }
+          ],
+          "body": [
+            "One estimate covers trade, hotels and restaurants together."
+          ]
+        },
+        "i-infocomm": {
+          "bar": "ai_exposure_info_comm",
+          "barText": "{ai_exposure_info_comm} of jobs highly exposed",
+          "stats": [
+            {
+              "label": "Workers in highly exposed jobs",
+              "value": "{ai_exposed_persons_info_comm}",
+              "note": "estimate"
+            },
+            {
+              "label": "Exposed and at risk of replacement",
+              "value": "{ai_replace_info_comm}",
+              "note": "share of all jobs, estimate"
+            },
+            {
+              "label": "Firms using AI, 2025",
+              "value": "{ai_firms_using_information_communication}",
+              "note": "Eurostat"
+            }
+          ],
+          "body": [
+            "Programmers and IT support staff are both the most exposed and the most likely to be replaced in part: coding and help-desk work is what AI tools do best. IT services firms using AI: {ai_firms_using_hightech_services}."
+          ]
+        },
+        "i-finance": {
+          "bar": "ai_exposure_finance",
+          "barText": "{ai_exposure_finance} of jobs highly exposed",
+          "stats": [
+            {
+              "label": "Workers in highly exposed jobs",
+              "value": "{ai_exposed_persons_finance}",
+              "note": "estimate"
+            },
+            {
+              "label": "Exposed and at risk of replacement",
+              "value": "{ai_replace_finance}",
+              "note": "share of all jobs, estimate"
+            }
+          ],
+          "body": [
+            "The EU survey of AI use leaves out finance."
+          ]
+        },
+        "i-business": {
+          "bar": "ai_exposure_business_services",
+          "barText": "{ai_exposure_business_services} of jobs highly exposed",
+          "stats": [
+            {
+              "label": "Workers in highly exposed jobs",
+              "value": "{ai_exposed_persons_business_services}",
+              "note": "estimate"
+            },
+            {
+              "label": "Exposed and at risk of replacement",
+              "value": "{ai_replace_business_services}",
+              "note": "share of all jobs, estimate"
+            },
+            {
+              "label": "Firms using AI, 2025",
+              "value": "{ai_firms_using_professional}",
+              "note": "Eurostat"
+            }
+          ],
+          "body": [
+            "Service centres doing accounting, HR and procurement for foreign parents are exposed: much of their routine work can be automated."
+          ]
+        },
+        "i-transport": {
+          "bar": "ai_exposure_transport",
+          "barText": "{ai_exposure_transport} of jobs highly exposed",
+          "stats": [
+            {
+              "label": "Workers in highly exposed jobs",
+              "value": "{ai_exposed_persons_transport}",
+              "note": "estimate"
+            },
+            {
+              "label": "Exposed and at risk of replacement",
+              "value": "{ai_replace_transport}",
+              "note": "share of all jobs, estimate"
+            },
+            {
+              "label": "Firms using AI, 2025",
+              "value": "{ai_firms_using_transport}",
+              "note": "Eurostat"
+            }
+          ],
+          "body": []
+        },
+        "i-mining": {
+          "bar": "ai_exposure_mining_energy",
+          "barText": "{ai_exposure_mining_energy} of jobs highly exposed",
+          "stats": [
+            {
+              "label": "Workers in highly exposed jobs",
+              "value": "{ai_exposed_persons_mining_energy}",
+              "note": "estimate"
+            },
+            {
+              "label": "Exposed and at risk of replacement",
+              "value": "{ai_replace_mining_energy}",
+              "note": "share of all jobs, estimate"
+            },
+            {
+              "label": "Firms using AI, 2025",
+              "value": "{ai_firms_using_energy}",
+              "note": "Eurostat"
+            }
+          ],
+          "body": []
+        },
+        "i-other": {
+          "bar": "ai_exposure_other",
+          "barText": "{ai_exposure_other} of jobs highly exposed",
+          "stats": [
+            {
+              "label": "Workers in highly exposed jobs",
+              "value": "{ai_exposed_persons_other}",
+              "note": "estimate"
+            },
+            {
+              "label": "Exposed and at risk of replacement",
+              "value": "{ai_replace_other}",
+              "note": "share of all jobs, estimate"
+            }
+          ],
+          "body": []
+        },
+        "i-agriculture": {
+          "bar": "ai_exposure_agriculture",
+          "barText": "{ai_exposure_agriculture} of jobs highly exposed",
+          "stats": [
+            {
+              "label": "Workers in highly exposed jobs",
+              "value": "{ai_exposed_persons_agriculture}",
+              "note": "estimate"
+            },
+            {
+              "label": "Exposed and at risk of replacement",
+              "value": "{ai_replace_agriculture}",
+              "note": "share of all jobs, estimate"
+            }
+          ],
+          "body": [
+            "Farm work is almost untouched by AI as measured here."
+          ]
+        },
+        "i-realestate": {
+          "bar": "ai_exposure_real_estate",
+          "barText": "{ai_exposure_real_estate} of jobs highly exposed",
+          "stats": [
+            {
+              "label": "Workers in highly exposed jobs",
+              "value": "{ai_exposed_persons_real_estate}",
+              "note": "estimate"
+            },
+            {
+              "label": "Exposed and at risk of replacement",
+              "value": "{ai_replace_real_estate}",
+              "note": "share of all jobs, estimate"
+            },
+            {
+              "label": "Firms using AI, 2025",
+              "value": "{ai_firms_using_real_estate}",
+              "note": "Eurostat"
+            }
+          ],
+          "body": [
+            "Left out of the what-if totals: most of this industry is the imputed rent of owner-occupiers."
+          ]
+        },
+        "i-public": {
+          "bar": "ai_exposure_public_services",
+          "barText": "{ai_exposure_public_services} of jobs highly exposed",
+          "stats": [
+            {
+              "label": "Workers in highly exposed jobs",
+              "value": "{ai_exposed_persons_public_services}",
+              "note": "estimate"
+            },
+            {
+              "label": "Exposed and at risk of replacement",
+              "value": "{ai_replace_public_services}",
+              "note": "share of all jobs, estimate"
+            }
+          ],
+          "body": [
+            "Most exposed jobs here are teachers, doctors and nurses, whom AI is more likely to help than replace. Left out of the what-if totals: public services are measured by what they cost, so time saved does not show up as GDP."
+          ]
+        },
+        "i-hightech": {
+          "bar": "ai_exposure_info_comm",
+          "barText": "{ai_exposure_info_comm} exposed (information and communication)",
+          "stats": [
+            {
+              "label": "IT firms using AI",
+              "value": "{ai_firms_using_hightech_services}"
+            },
+            {
+              "label": "High-tech value added",
+              "value": "{va_hightech}",
+              "note": "estimate"
+            }
+          ],
+          "body": [
+            "No separate estimate: the bar shows information and communication. Left out of the what-if totals because it overlaps other industries."
+          ]
+        },
+        "households": {
+          "bar": "ai_exposed_share_total",
+          "barText": "{ai_exposed_persons_total} workers in AI-exposed jobs · {ai_exposed_share_total}",
+          "body": [
+            "By our estimate, following the IMF's method, {ai_exposed_share_total} of workers are in jobs highly exposed to AI, fewer than in western Europe because more Poles work in factories, farms and construction. {ai_helped_share_total} of all workers are likely helped and {ai_replace_share_total} are exposed with a real risk of replacement.",
+            "Women are far more exposed than men ({ai_exposed_share_women} against {ai_exposed_share_men}): they hold more of the office, teaching and health jobs, men more of the factory and building jobs."
+          ],
+          "stats": [
+            {
+              "label": "Workers in exposed jobs",
+              "value": "{ai_exposed_persons_total}",
+              "note": "estimate"
+            },
+            {
+              "label": "Likely helped",
+              "value": "{ai_helped_persons_total}",
+              "note": "estimate"
+            },
+            {
+              "label": "At risk of replacement",
+              "value": "{ai_replace_persons_total}",
+              "note": "estimate"
+            },
+            {
+              "label": "Wages in exposed jobs",
+              "value": "{ai_exposed_wagebill_total}",
+              "note": "estimate"
+            }
+          ]
+        },
+        "government": {
+          "body": [
+            "Workers in AI-exposed jobs pay about {ai_income_tax_exposed} of personal income tax (estimate), so changes in their pay matter for the budget, and for local governments, which get about half of PIT."
+          ],
+          "stats": [
+            {
+              "label": "PIT from exposed jobs",
+              "value": "{ai_income_tax_exposed}",
+              "note": "estimate"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

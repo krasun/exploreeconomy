@@ -1,0 +1,1067 @@
+{
+  "area": "ai",
+  "figures": {
+    "ai_exposed_share_total": {
+      "label": "Jobs highly exposed to AI",
+      "value": 53.5,
+      "unit": "percent",
+      "basis": "Share of employed persons (15+, 2025) in highly AI-exposed occupations (ISCO 1-4)",
+      "source": "Derived: Eurostat lfsa_eisn2 and lfsa_egai2d (EU-LFS 2025) with the IMF occupation mapping",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_eisn2?geo=PL&time=2025&sex=T&unit=THS_PER&age=Y_GE15",
+      "note": "Own estimate from Eurostat EU-LFS 2025 for Poland (employed persons 15+, NACE section x ISCO-08 major group, lfsa_eisn2), using the IMF exposure/complementarity framework (Felten et al. AIOE; Pizzinelli et al. 2023), the same method as the Dutch estimate on this site: highly exposed = ISCO 1-4 (managers, professionals, technicians, clerical). At risk (high exposure, low complementarity) = clerical (ISCO 4) + business/administration and ICT professionals (ISCO 24+25: 62.2% of professionals outside health and teaching, national 2-digit mix, lfsa_egai2d) + ICT technicians (ISCO 35: 3.5% of ISCO 3). Health professionals (ISCO 22) placed in Q, teaching professionals (ISCO 23) in P. Likely helped = exposed minus at risk. Sales workers (ISCO 52) are left in low exposure. No IMF, OECD or NBP paper publishes these shares for Poland. IMF puts emerging markets at about 40% and advanced economies at 60% (Cazzaniga et al. 2024). Total employed over NACE A-U: 16,857.2k.",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_replace_share_total": {
+      "label": "Exposed, at risk of replacement",
+      "value": 18.0,
+      "unit": "percent",
+      "basis": "High exposure, low complementarity, share of employed 2025",
+      "source": "Derived: Eurostat lfsa_eisn2, lfsa_egai2d",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_egai2d?geo=PL&time=2025&sex=T&unit=THS_PER&age=Y_GE15",
+      "note": "Own estimate from Eurostat EU-LFS 2025 for Poland (employed persons 15+, NACE section x ISCO-08 major group, lfsa_eisn2), using the IMF exposure/complementarity framework (Felten et al. AIOE; Pizzinelli et al. 2023), the same method as the Dutch estimate on this site: highly exposed = ISCO 1-4 (managers, professionals, technicians, clerical). At risk (high exposure, low complementarity) = clerical (ISCO 4) + business/administration and ICT professionals (ISCO 24+25: 62.2% of professionals outside health and teaching, national 2-digit mix, lfsa_egai2d) + ICT technicians (ISCO 35: 3.5% of ISCO 3). Health professionals (ISCO 22) placed in Q, teaching professionals (ISCO 23) in P. Likely helped = exposed minus at risk. Sales workers (ISCO 52) are left in low exposure. No IMF, OECD or NBP paper publishes these shares for Poland. IMF puts emerging markets at about 40% and advanced economies at 60% (Cazzaniga et al. 2024).",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_helped_share_total": {
+      "label": "Exposed, likely helped by AI",
+      "value": 35.5,
+      "unit": "percent",
+      "basis": "High exposure, high complementarity, share of employed 2025",
+      "source": "Derived",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_eisn2?geo=PL&time=2025&sex=T&unit=THS_PER&age=Y_GE15",
+      "note": "Own estimate from Eurostat EU-LFS 2025 for Poland (employed persons 15+, NACE section x ISCO-08 major group, lfsa_eisn2), using the IMF exposure/complementarity framework (Felten et al. AIOE; Pizzinelli et al. 2023), the same method as the Dutch estimate on this site: highly exposed = ISCO 1-4 (managers, professionals, technicians, clerical). At risk (high exposure, low complementarity) = clerical (ISCO 4) + business/administration and ICT professionals (ISCO 24+25: 62.2% of professionals outside health and teaching, national 2-digit mix, lfsa_egai2d) + ICT technicians (ISCO 35: 3.5% of ISCO 3). Health professionals (ISCO 22) placed in Q, teaching professionals (ISCO 23) in P. Likely helped = exposed minus at risk. Sales workers (ISCO 52) are left in low exposure. No IMF, OECD or NBP paper publishes these shares for Poland. IMF puts emerging markets at about 40% and advanced economies at 60% (Cazzaniga et al. 2024).",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_low_share_total": {
+      "label": "Low exposure to AI",
+      "value": 46.5,
+      "unit": "percent",
+      "basis": "ISCO 5-9 and armed forces, share of employed 2025",
+      "source": "Derived",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_eisn2?geo=PL&time=2025&sex=T&unit=THS_PER&age=Y_GE15",
+      "note": "Own estimate from Eurostat EU-LFS 2025 for Poland (employed persons 15+, NACE section x ISCO-08 major group, lfsa_eisn2), using the IMF exposure/complementarity framework (Felten et al. AIOE; Pizzinelli et al. 2023), the same method as the Dutch estimate on this site: highly exposed = ISCO 1-4 (managers, professionals, technicians, clerical). At risk (high exposure, low complementarity) = clerical (ISCO 4) + business/administration and ICT professionals (ISCO 24+25: 62.2% of professionals outside health and teaching, national 2-digit mix, lfsa_egai2d) + ICT technicians (ISCO 35: 3.5% of ISCO 3). Health professionals (ISCO 22) placed in Q, teaching professionals (ISCO 23) in P. Likely helped = exposed minus at risk. Sales workers (ISCO 52) are left in low exposure. No IMF, OECD or NBP paper publishes these shares for Poland. IMF puts emerging markets at about 40% and advanced economies at 60% (Cazzaniga et al. 2024).",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_exposed_share_men": {
+      "label": "Men in highly exposed jobs",
+      "value": 43.6,
+      "unit": "percent",
+      "basis": "Share of employed men in ISCO 1-4, 2025",
+      "source": "Derived: Eurostat lfsa_eisn2",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_eisn2?geo=PL&time=2025&sex=M&unit=THS_PER&age=Y_GE15&nace_r2=TOTAL",
+      "note": "",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_exposed_share_women": {
+      "label": "Women in highly exposed jobs",
+      "value": 64.3,
+      "unit": "percent",
+      "basis": "Share of employed women in ISCO 1-4, 2025",
+      "source": "Derived: Eurostat lfsa_eisn2",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_eisn2?geo=PL&time=2025&sex=F&unit=THS_PER&age=Y_GE15&nace_r2=TOTAL",
+      "note": "",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_exposure_manufacturing": {
+      "label": "Jobs highly exposed to AI: manufacturing",
+      "value": 41.6,
+      "unit": "percent",
+      "basis": "Share of employed in ISCO 1-4, EU-LFS 2025",
+      "source": "Derived: Eurostat lfsa_eisn2",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_eisn2?geo=PL&time=2025&sex=T&unit=THS_PER&age=Y_GE15&nace_r2=C",
+      "note": "Own estimate from Eurostat EU-LFS 2025 for Poland (employed persons 15+, NACE section x ISCO-08 major group, lfsa_eisn2), using the IMF exposure/complementarity framework (Felten et al. AIOE; Pizzinelli et al. 2023), the same method as the Dutch estimate on this site: highly exposed = ISCO 1-4 (managers, professionals, technicians, clerical). At risk (high exposure, low complementarity) = clerical (ISCO 4) + business/administration and ICT professionals (ISCO 24+25: 62.2% of professionals outside health and teaching, national 2-digit mix, lfsa_egai2d) + ICT technicians (ISCO 35: 3.5% of ISCO 3). Health professionals (ISCO 22) placed in Q, teaching professionals (ISCO 23) in P. Likely helped = exposed minus at risk. Sales workers (ISCO 52) are left in low exposure. No IMF, OECD or NBP paper publishes these shares for Poland. IMF puts emerging markets at about 40% and advanced economies at 60% (Cazzaniga et al. 2024).",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_replace_manufacturing": {
+      "label": "Exposed and at risk of replacement: manufacturing",
+      "value": 15.7,
+      "unit": "percent",
+      "basis": "Share of employed, EU-LFS 2025",
+      "source": "Derived: Eurostat lfsa_eisn2, lfsa_egai2d",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_eisn2?geo=PL&time=2025&sex=T&unit=THS_PER&age=Y_GE15&nace_r2=C",
+      "note": "Own estimate from Eurostat EU-LFS 2025 for Poland (employed persons 15+, NACE section x ISCO-08 major group, lfsa_eisn2), using the IMF exposure/complementarity framework (Felten et al. AIOE; Pizzinelli et al. 2023), the same method as the Dutch estimate on this site: highly exposed = ISCO 1-4 (managers, professionals, technicians, clerical). At risk (high exposure, low complementarity) = clerical (ISCO 4) + business/administration and ICT professionals (ISCO 24+25: 62.2% of professionals outside health and teaching, national 2-digit mix, lfsa_egai2d) + ICT technicians (ISCO 35: 3.5% of ISCO 3). Health professionals (ISCO 22) placed in Q, teaching professionals (ISCO 23) in P. Likely helped = exposed minus at risk. Sales workers (ISCO 52) are left in low exposure. No IMF, OECD or NBP paper publishes these shares for Poland. IMF puts emerging markets at about 40% and advanced economies at 60% (Cazzaniga et al. 2024).",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_exposed_persons_manufacturing": {
+      "label": "Workers in AI-exposed jobs: manufacturing",
+      "value": 1372.9,
+      "unit": "persons_thousands",
+      "basis": "Employed in ISCO 1-4, EU-LFS 2025",
+      "source": "Derived: Eurostat lfsa_eisn2",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_eisn2?geo=PL&time=2025&sex=T&unit=THS_PER&age=Y_GE15&nace_r2=C",
+      "note": "LFS persons (residents), not national-accounts jobs.",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_exposed_wagebill_manufacturing": {
+      "label": "Wages in AI-exposed jobs: manufacturing",
+      "value": 113.326,
+      "unit": "LCU_bn",
+      "basis": "Exposure share x wages and salaries (D11) 2025",
+      "source": "Derived from Eurostat lfsa_eisn2 and nama_10_a64",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_a64?geo=PL&time=2025&unit=CP_MNAC&na_item=D11&nace_r2=C",
+      "note": "272.5 bn x 41.6%. Assumes exposed workers earn the industry average (they likely earn more, so this understates).",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_exposure_construction": {
+      "label": "Jobs highly exposed to AI: construction",
+      "value": 30.3,
+      "unit": "percent",
+      "basis": "Share of employed in ISCO 1-4, EU-LFS 2025",
+      "source": "Derived: Eurostat lfsa_eisn2",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_eisn2?geo=PL&time=2025&sex=T&unit=THS_PER&age=Y_GE15&nace_r2=F",
+      "note": "Own estimate from Eurostat EU-LFS 2025 for Poland (employed persons 15+, NACE section x ISCO-08 major group, lfsa_eisn2), using the IMF exposure/complementarity framework (Felten et al. AIOE; Pizzinelli et al. 2023), the same method as the Dutch estimate on this site: highly exposed = ISCO 1-4 (managers, professionals, technicians, clerical). At risk (high exposure, low complementarity) = clerical (ISCO 4) + business/administration and ICT professionals (ISCO 24+25: 62.2% of professionals outside health and teaching, national 2-digit mix, lfsa_egai2d) + ICT technicians (ISCO 35: 3.5% of ISCO 3). Health professionals (ISCO 22) placed in Q, teaching professionals (ISCO 23) in P. Likely helped = exposed minus at risk. Sales workers (ISCO 52) are left in low exposure. No IMF, OECD or NBP paper publishes these shares for Poland. IMF puts emerging markets at about 40% and advanced economies at 60% (Cazzaniga et al. 2024).",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_replace_construction": {
+      "label": "Exposed and at risk of replacement: construction",
+      "value": 8.8,
+      "unit": "percent",
+      "basis": "Share of employed, EU-LFS 2025",
+      "source": "Derived: Eurostat lfsa_eisn2, lfsa_egai2d",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_eisn2?geo=PL&time=2025&sex=T&unit=THS_PER&age=Y_GE15&nace_r2=F",
+      "note": "Own estimate from Eurostat EU-LFS 2025 for Poland (employed persons 15+, NACE section x ISCO-08 major group, lfsa_eisn2), using the IMF exposure/complementarity framework (Felten et al. AIOE; Pizzinelli et al. 2023), the same method as the Dutch estimate on this site: highly exposed = ISCO 1-4 (managers, professionals, technicians, clerical). At risk (high exposure, low complementarity) = clerical (ISCO 4) + business/administration and ICT professionals (ISCO 24+25: 62.2% of professionals outside health and teaching, national 2-digit mix, lfsa_egai2d) + ICT technicians (ISCO 35: 3.5% of ISCO 3). Health professionals (ISCO 22) placed in Q, teaching professionals (ISCO 23) in P. Likely helped = exposed minus at risk. Sales workers (ISCO 52) are left in low exposure. No IMF, OECD or NBP paper publishes these shares for Poland. IMF puts emerging markets at about 40% and advanced economies at 60% (Cazzaniga et al. 2024).",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_exposed_persons_construction": {
+      "label": "Workers in AI-exposed jobs: construction",
+      "value": 397.5,
+      "unit": "persons_thousands",
+      "basis": "Employed in ISCO 1-4, EU-LFS 2025",
+      "source": "Derived: Eurostat lfsa_eisn2",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_eisn2?geo=PL&time=2025&sex=T&unit=THS_PER&age=Y_GE15&nace_r2=F",
+      "note": "LFS persons (residents), not national-accounts jobs.",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_exposed_wagebill_construction": {
+      "label": "Wages in AI-exposed jobs: construction",
+      "value": 21.946,
+      "unit": "LCU_bn",
+      "basis": "Exposure share x wages and salaries (D11) 2025",
+      "source": "Derived from Eurostat lfsa_eisn2 and nama_10_a64",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_a64?geo=PL&time=2025&unit=CP_MNAC&na_item=D11&nace_r2=F",
+      "note": "72.3 bn x 30.3%. Assumes exposed workers earn the industry average (they likely earn more, so this understates).",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_exposure_trade": {
+      "label": "Jobs highly exposed to AI: trade (wholesale, retail, hotels and restaurants)",
+      "value": 36.7,
+      "unit": "percent",
+      "basis": "Share of employed in ISCO 1-4, EU-LFS 2025",
+      "source": "Derived: Eurostat lfsa_eisn2",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_eisn2?geo=PL&time=2025&sex=T&unit=THS_PER&age=Y_GE15&nace_r2=G&nace_r2=I",
+      "note": "Own estimate from Eurostat EU-LFS 2025 for Poland (employed persons 15+, NACE section x ISCO-08 major group, lfsa_eisn2), using the IMF exposure/complementarity framework (Felten et al. AIOE; Pizzinelli et al. 2023), the same method as the Dutch estimate on this site: highly exposed = ISCO 1-4 (managers, professionals, technicians, clerical). At risk (high exposure, low complementarity) = clerical (ISCO 4) + business/administration and ICT professionals (ISCO 24+25: 62.2% of professionals outside health and teaching, national 2-digit mix, lfsa_egai2d) + ICT technicians (ISCO 35: 3.5% of ISCO 3). Health professionals (ISCO 22) placed in Q, teaching professionals (ISCO 23) in P. Likely helped = exposed minus at risk. Sales workers (ISCO 52) are left in low exposure. No IMF, OECD or NBP paper publishes these shares for Poland. IMF puts emerging markets at about 40% and advanced economies at 60% (Cazzaniga et al. 2024).",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_replace_trade": {
+      "label": "Exposed and at risk of replacement: trade (wholesale, retail, hotels and restaurants)",
+      "value": 13.3,
+      "unit": "percent",
+      "basis": "Share of employed, EU-LFS 2025",
+      "source": "Derived: Eurostat lfsa_eisn2, lfsa_egai2d",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_eisn2?geo=PL&time=2025&sex=T&unit=THS_PER&age=Y_GE15&nace_r2=G&nace_r2=I",
+      "note": "Own estimate from Eurostat EU-LFS 2025 for Poland (employed persons 15+, NACE section x ISCO-08 major group, lfsa_eisn2), using the IMF exposure/complementarity framework (Felten et al. AIOE; Pizzinelli et al. 2023), the same method as the Dutch estimate on this site: highly exposed = ISCO 1-4 (managers, professionals, technicians, clerical). At risk (high exposure, low complementarity) = clerical (ISCO 4) + business/administration and ICT professionals (ISCO 24+25: 62.2% of professionals outside health and teaching, national 2-digit mix, lfsa_egai2d) + ICT technicians (ISCO 35: 3.5% of ISCO 3). Health professionals (ISCO 22) placed in Q, teaching professionals (ISCO 23) in P. Likely helped = exposed minus at risk. Sales workers (ISCO 52) are left in low exposure. No IMF, OECD or NBP paper publishes these shares for Poland. IMF puts emerging markets at about 40% and advanced economies at 60% (Cazzaniga et al. 2024).",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_exposed_persons_trade": {
+      "label": "Workers in AI-exposed jobs: trade (wholesale, retail, hotels and restaurants)",
+      "value": 946.5,
+      "unit": "persons_thousands",
+      "basis": "Employed in ISCO 1-4, EU-LFS 2025",
+      "source": "Derived: Eurostat lfsa_eisn2",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_eisn2?geo=PL&time=2025&sex=T&unit=THS_PER&age=Y_GE15&nace_r2=G&nace_r2=I",
+      "note": "LFS persons (residents), not national-accounts jobs.",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_exposed_wagebill_trade": {
+      "label": "Wages in AI-exposed jobs: trade (wholesale, retail, hotels and restaurants)",
+      "value": 71.696,
+      "unit": "LCU_bn",
+      "basis": "Exposure share x wages and salaries (D11) 2025",
+      "source": "Derived from Eurostat lfsa_eisn2 and nama_10_a64",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_a64?geo=PL&time=2025&unit=CP_MNAC&na_item=D11&nace_r2=G&nace_r2=I",
+      "note": "195.1 bn x 36.7%. Assumes exposed workers earn the industry average (they likely earn more, so this understates).",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_exposure_transport": {
+      "label": "Jobs highly exposed to AI: transport and storage",
+      "value": 41.0,
+      "unit": "percent",
+      "basis": "Share of employed in ISCO 1-4, EU-LFS 2025",
+      "source": "Derived: Eurostat lfsa_eisn2",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_eisn2?geo=PL&time=2025&sex=T&unit=THS_PER&age=Y_GE15&nace_r2=H",
+      "note": "Own estimate from Eurostat EU-LFS 2025 for Poland (employed persons 15+, NACE section x ISCO-08 major group, lfsa_eisn2), using the IMF exposure/complementarity framework (Felten et al. AIOE; Pizzinelli et al. 2023), the same method as the Dutch estimate on this site: highly exposed = ISCO 1-4 (managers, professionals, technicians, clerical). At risk (high exposure, low complementarity) = clerical (ISCO 4) + business/administration and ICT professionals (ISCO 24+25: 62.2% of professionals outside health and teaching, national 2-digit mix, lfsa_egai2d) + ICT technicians (ISCO 35: 3.5% of ISCO 3). Health professionals (ISCO 22) placed in Q, teaching professionals (ISCO 23) in P. Likely helped = exposed minus at risk. Sales workers (ISCO 52) are left in low exposure. No IMF, OECD or NBP paper publishes these shares for Poland. IMF puts emerging markets at about 40% and advanced economies at 60% (Cazzaniga et al. 2024).",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_replace_transport": {
+      "label": "Exposed and at risk of replacement: transport and storage",
+      "value": 23.8,
+      "unit": "percent",
+      "basis": "Share of employed, EU-LFS 2025",
+      "source": "Derived: Eurostat lfsa_eisn2, lfsa_egai2d",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_eisn2?geo=PL&time=2025&sex=T&unit=THS_PER&age=Y_GE15&nace_r2=H",
+      "note": "Own estimate from Eurostat EU-LFS 2025 for Poland (employed persons 15+, NACE section x ISCO-08 major group, lfsa_eisn2), using the IMF exposure/complementarity framework (Felten et al. AIOE; Pizzinelli et al. 2023), the same method as the Dutch estimate on this site: highly exposed = ISCO 1-4 (managers, professionals, technicians, clerical). At risk (high exposure, low complementarity) = clerical (ISCO 4) + business/administration and ICT professionals (ISCO 24+25: 62.2% of professionals outside health and teaching, national 2-digit mix, lfsa_egai2d) + ICT technicians (ISCO 35: 3.5% of ISCO 3). Health professionals (ISCO 22) placed in Q, teaching professionals (ISCO 23) in P. Likely helped = exposed minus at risk. Sales workers (ISCO 52) are left in low exposure. No IMF, OECD or NBP paper publishes these shares for Poland. IMF puts emerging markets at about 40% and advanced economies at 60% (Cazzaniga et al. 2024).",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_exposed_persons_transport": {
+      "label": "Workers in AI-exposed jobs: transport and storage",
+      "value": 482.0,
+      "unit": "persons_thousands",
+      "basis": "Employed in ISCO 1-4, EU-LFS 2025",
+      "source": "Derived: Eurostat lfsa_eisn2",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_eisn2?geo=PL&time=2025&sex=T&unit=THS_PER&age=Y_GE15&nace_r2=H",
+      "note": "LFS persons (residents), not national-accounts jobs.",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_exposed_wagebill_transport": {
+      "label": "Wages in AI-exposed jobs: transport and storage",
+      "value": 38.775,
+      "unit": "LCU_bn",
+      "basis": "Exposure share x wages and salaries (D11) 2025",
+      "source": "Derived from Eurostat lfsa_eisn2 and nama_10_a64",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_a64?geo=PL&time=2025&unit=CP_MNAC&na_item=D11&nace_r2=H",
+      "note": "94.5 bn x 41.0%. Assumes exposed workers earn the industry average (they likely earn more, so this understates).",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_exposure_info_comm": {
+      "label": "Jobs highly exposed to AI: information and communication",
+      "value": 97.7,
+      "unit": "percent",
+      "basis": "Share of employed in ISCO 1-4, EU-LFS 2025",
+      "source": "Derived: Eurostat lfsa_eisn2",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_eisn2?geo=PL&time=2025&sex=T&unit=THS_PER&age=Y_GE15&nace_r2=J",
+      "note": "Own estimate from Eurostat EU-LFS 2025 for Poland (employed persons 15+, NACE section x ISCO-08 major group, lfsa_eisn2), using the IMF exposure/complementarity framework (Felten et al. AIOE; Pizzinelli et al. 2023), the same method as the Dutch estimate on this site: highly exposed = ISCO 1-4 (managers, professionals, technicians, clerical). At risk (high exposure, low complementarity) = clerical (ISCO 4) + business/administration and ICT professionals (ISCO 24+25: 62.2% of professionals outside health and teaching, national 2-digit mix, lfsa_egai2d) + ICT technicians (ISCO 35: 3.5% of ISCO 3). Health professionals (ISCO 22) placed in Q, teaching professionals (ISCO 23) in P. Likely helped = exposed minus at risk. Sales workers (ISCO 52) are left in low exposure. No IMF, OECD or NBP paper publishes these shares for Poland. IMF puts emerging markets at about 40% and advanced economies at 60% (Cazzaniga et al. 2024).",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_replace_info_comm": {
+      "label": "Exposed and at risk of replacement: information and communication",
+      "value": 50.5,
+      "unit": "percent",
+      "basis": "Share of employed, EU-LFS 2025",
+      "source": "Derived: Eurostat lfsa_eisn2, lfsa_egai2d",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_eisn2?geo=PL&time=2025&sex=T&unit=THS_PER&age=Y_GE15&nace_r2=J",
+      "note": "Own estimate from Eurostat EU-LFS 2025 for Poland (employed persons 15+, NACE section x ISCO-08 major group, lfsa_eisn2), using the IMF exposure/complementarity framework (Felten et al. AIOE; Pizzinelli et al. 2023), the same method as the Dutch estimate on this site: highly exposed = ISCO 1-4 (managers, professionals, technicians, clerical). At risk (high exposure, low complementarity) = clerical (ISCO 4) + business/administration and ICT professionals (ISCO 24+25: 62.2% of professionals outside health and teaching, national 2-digit mix, lfsa_egai2d) + ICT technicians (ISCO 35: 3.5% of ISCO 3). Health professionals (ISCO 22) placed in Q, teaching professionals (ISCO 23) in P. Likely helped = exposed minus at risk. Sales workers (ISCO 52) are left in low exposure. No IMF, OECD or NBP paper publishes these shares for Poland. IMF puts emerging markets at about 40% and advanced economies at 60% (Cazzaniga et al. 2024).",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_exposed_persons_info_comm": {
+      "label": "Workers in AI-exposed jobs: information and communication",
+      "value": 657.9,
+      "unit": "persons_thousands",
+      "basis": "Employed in ISCO 1-4, EU-LFS 2025",
+      "source": "Derived: Eurostat lfsa_eisn2",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_eisn2?geo=PL&time=2025&sex=T&unit=THS_PER&age=Y_GE15&nace_r2=J",
+      "note": "LFS persons (residents), not national-accounts jobs.",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_exposed_wagebill_info_comm": {
+      "label": "Wages in AI-exposed jobs: information and communication",
+      "value": 68.85,
+      "unit": "LCU_bn",
+      "basis": "Exposure share x wages and salaries (D11) 2025",
+      "source": "Derived from Eurostat lfsa_eisn2 and nama_10_a64",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_a64?geo=PL&time=2025&unit=CP_MNAC&na_item=D11&nace_r2=J",
+      "note": "70.5 bn x 97.7%. Assumes exposed workers earn the industry average (they likely earn more, so this understates).",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_exposure_finance": {
+      "label": "Jobs highly exposed to AI: finance and insurance",
+      "value": 97.5,
+      "unit": "percent",
+      "basis": "Share of employed in ISCO 1-4, EU-LFS 2025",
+      "source": "Derived: Eurostat lfsa_eisn2",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_eisn2?geo=PL&time=2025&sex=T&unit=THS_PER&age=Y_GE15&nace_r2=K",
+      "note": "Own estimate from Eurostat EU-LFS 2025 for Poland (employed persons 15+, NACE section x ISCO-08 major group, lfsa_eisn2), using the IMF exposure/complementarity framework (Felten et al. AIOE; Pizzinelli et al. 2023), the same method as the Dutch estimate on this site: highly exposed = ISCO 1-4 (managers, professionals, technicians, clerical). At risk (high exposure, low complementarity) = clerical (ISCO 4) + business/administration and ICT professionals (ISCO 24+25: 62.2% of professionals outside health and teaching, national 2-digit mix, lfsa_egai2d) + ICT technicians (ISCO 35: 3.5% of ISCO 3). Health professionals (ISCO 22) placed in Q, teaching professionals (ISCO 23) in P. Likely helped = exposed minus at risk. Sales workers (ISCO 52) are left in low exposure. No IMF, OECD or NBP paper publishes these shares for Poland. IMF puts emerging markets at about 40% and advanced economies at 60% (Cazzaniga et al. 2024).",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_replace_finance": {
+      "label": "Exposed and at risk of replacement: finance and insurance",
+      "value": 45.3,
+      "unit": "percent",
+      "basis": "Share of employed, EU-LFS 2025",
+      "source": "Derived: Eurostat lfsa_eisn2, lfsa_egai2d",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_eisn2?geo=PL&time=2025&sex=T&unit=THS_PER&age=Y_GE15&nace_r2=K",
+      "note": "Own estimate from Eurostat EU-LFS 2025 for Poland (employed persons 15+, NACE section x ISCO-08 major group, lfsa_eisn2), using the IMF exposure/complementarity framework (Felten et al. AIOE; Pizzinelli et al. 2023), the same method as the Dutch estimate on this site: highly exposed = ISCO 1-4 (managers, professionals, technicians, clerical). At risk (high exposure, low complementarity) = clerical (ISCO 4) + business/administration and ICT professionals (ISCO 24+25: 62.2% of professionals outside health and teaching, national 2-digit mix, lfsa_egai2d) + ICT technicians (ISCO 35: 3.5% of ISCO 3). Health professionals (ISCO 22) placed in Q, teaching professionals (ISCO 23) in P. Likely helped = exposed minus at risk. Sales workers (ISCO 52) are left in low exposure. No IMF, OECD or NBP paper publishes these shares for Poland. IMF puts emerging markets at about 40% and advanced economies at 60% (Cazzaniga et al. 2024).",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_exposed_persons_finance": {
+      "label": "Workers in AI-exposed jobs: finance and insurance",
+      "value": 458.2,
+      "unit": "persons_thousands",
+      "basis": "Employed in ISCO 1-4, EU-LFS 2025",
+      "source": "Derived: Eurostat lfsa_eisn2",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_eisn2?geo=PL&time=2025&sex=T&unit=THS_PER&age=Y_GE15&nace_r2=K",
+      "note": "LFS persons (residents), not national-accounts jobs.",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_exposed_wagebill_finance": {
+      "label": "Wages in AI-exposed jobs: finance and insurance",
+      "value": 50.44,
+      "unit": "LCU_bn",
+      "basis": "Exposure share x wages and salaries (D11) 2025",
+      "source": "Derived from Eurostat lfsa_eisn2 and nama_10_a64",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_a64?geo=PL&time=2025&unit=CP_MNAC&na_item=D11&nace_r2=K",
+      "note": "51.7 bn x 97.5%. Assumes exposed workers earn the industry average (they likely earn more, so this understates).",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_exposure_real_estate": {
+      "label": "Jobs highly exposed to AI: real estate",
+      "value": 82.9,
+      "unit": "percent",
+      "basis": "Share of employed in ISCO 1-4, EU-LFS 2025",
+      "source": "Derived: Eurostat lfsa_eisn2",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_eisn2?geo=PL&time=2025&sex=T&unit=THS_PER&age=Y_GE15&nace_r2=L",
+      "note": "Own estimate from Eurostat EU-LFS 2025 for Poland (employed persons 15+, NACE section x ISCO-08 major group, lfsa_eisn2), using the IMF exposure/complementarity framework (Felten et al. AIOE; Pizzinelli et al. 2023), the same method as the Dutch estimate on this site: highly exposed = ISCO 1-4 (managers, professionals, technicians, clerical). At risk (high exposure, low complementarity) = clerical (ISCO 4) + business/administration and ICT professionals (ISCO 24+25: 62.2% of professionals outside health and teaching, national 2-digit mix, lfsa_egai2d) + ICT technicians (ISCO 35: 3.5% of ISCO 3). Health professionals (ISCO 22) placed in Q, teaching professionals (ISCO 23) in P. Likely helped = exposed minus at risk. Sales workers (ISCO 52) are left in low exposure. No IMF, OECD or NBP paper publishes these shares for Poland. IMF puts emerging markets at about 40% and advanced economies at 60% (Cazzaniga et al. 2024).",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_replace_real_estate": {
+      "label": "Exposed and at risk of replacement: real estate",
+      "value": 20.9,
+      "unit": "percent",
+      "basis": "Share of employed, EU-LFS 2025",
+      "source": "Derived: Eurostat lfsa_eisn2, lfsa_egai2d",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_eisn2?geo=PL&time=2025&sex=T&unit=THS_PER&age=Y_GE15&nace_r2=L",
+      "note": "Own estimate from Eurostat EU-LFS 2025 for Poland (employed persons 15+, NACE section x ISCO-08 major group, lfsa_eisn2), using the IMF exposure/complementarity framework (Felten et al. AIOE; Pizzinelli et al. 2023), the same method as the Dutch estimate on this site: highly exposed = ISCO 1-4 (managers, professionals, technicians, clerical). At risk (high exposure, low complementarity) = clerical (ISCO 4) + business/administration and ICT professionals (ISCO 24+25: 62.2% of professionals outside health and teaching, national 2-digit mix, lfsa_egai2d) + ICT technicians (ISCO 35: 3.5% of ISCO 3). Health professionals (ISCO 22) placed in Q, teaching professionals (ISCO 23) in P. Likely helped = exposed minus at risk. Sales workers (ISCO 52) are left in low exposure. No IMF, OECD or NBP paper publishes these shares for Poland. IMF puts emerging markets at about 40% and advanced economies at 60% (Cazzaniga et al. 2024).",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_exposed_persons_real_estate": {
+      "label": "Workers in AI-exposed jobs: real estate",
+      "value": 128.6,
+      "unit": "persons_thousands",
+      "basis": "Employed in ISCO 1-4, EU-LFS 2025",
+      "source": "Derived: Eurostat lfsa_eisn2",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_eisn2?geo=PL&time=2025&sex=T&unit=THS_PER&age=Y_GE15&nace_r2=L",
+      "note": "LFS persons (residents), not national-accounts jobs.",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_exposed_wagebill_real_estate": {
+      "label": "Wages in AI-exposed jobs: real estate",
+      "value": 13.751,
+      "unit": "LCU_bn",
+      "basis": "Exposure share x wages and salaries (D11) 2025",
+      "source": "Derived from Eurostat lfsa_eisn2 and nama_10_a64",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_a64?geo=PL&time=2025&unit=CP_MNAC&na_item=D11&nace_r2=L",
+      "note": "16.6 bn x 82.9%. Assumes exposed workers earn the industry average (they likely earn more, so this understates).",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_exposure_business_services": {
+      "label": "Jobs highly exposed to AI: professional and business services",
+      "value": 76.1,
+      "unit": "percent",
+      "basis": "Share of employed in ISCO 1-4, EU-LFS 2025",
+      "source": "Derived: Eurostat lfsa_eisn2",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_eisn2?geo=PL&time=2025&sex=T&unit=THS_PER&age=Y_GE15&nace_r2=M&nace_r2=N",
+      "note": "Own estimate from Eurostat EU-LFS 2025 for Poland (employed persons 15+, NACE section x ISCO-08 major group, lfsa_eisn2), using the IMF exposure/complementarity framework (Felten et al. AIOE; Pizzinelli et al. 2023), the same method as the Dutch estimate on this site: highly exposed = ISCO 1-4 (managers, professionals, technicians, clerical). At risk (high exposure, low complementarity) = clerical (ISCO 4) + business/administration and ICT professionals (ISCO 24+25: 62.2% of professionals outside health and teaching, national 2-digit mix, lfsa_egai2d) + ICT technicians (ISCO 35: 3.5% of ISCO 3). Health professionals (ISCO 22) placed in Q, teaching professionals (ISCO 23) in P. Likely helped = exposed minus at risk. Sales workers (ISCO 52) are left in low exposure. No IMF, OECD or NBP paper publishes these shares for Poland. IMF puts emerging markets at about 40% and advanced economies at 60% (Cazzaniga et al. 2024).",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_replace_business_services": {
+      "label": "Exposed and at risk of replacement: professional and business services",
+      "value": 34.6,
+      "unit": "percent",
+      "basis": "Share of employed, EU-LFS 2025",
+      "source": "Derived: Eurostat lfsa_eisn2, lfsa_egai2d",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_eisn2?geo=PL&time=2025&sex=T&unit=THS_PER&age=Y_GE15&nace_r2=M&nace_r2=N",
+      "note": "Own estimate from Eurostat EU-LFS 2025 for Poland (employed persons 15+, NACE section x ISCO-08 major group, lfsa_eisn2), using the IMF exposure/complementarity framework (Felten et al. AIOE; Pizzinelli et al. 2023), the same method as the Dutch estimate on this site: highly exposed = ISCO 1-4 (managers, professionals, technicians, clerical). At risk (high exposure, low complementarity) = clerical (ISCO 4) + business/administration and ICT professionals (ISCO 24+25: 62.2% of professionals outside health and teaching, national 2-digit mix, lfsa_egai2d) + ICT technicians (ISCO 35: 3.5% of ISCO 3). Health professionals (ISCO 22) placed in Q, teaching professionals (ISCO 23) in P. Likely helped = exposed minus at risk. Sales workers (ISCO 52) are left in low exposure. No IMF, OECD or NBP paper publishes these shares for Poland. IMF puts emerging markets at about 40% and advanced economies at 60% (Cazzaniga et al. 2024).",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_exposed_persons_business_services": {
+      "label": "Workers in AI-exposed jobs: professional and business services",
+      "value": 954.1,
+      "unit": "persons_thousands",
+      "basis": "Employed in ISCO 1-4, EU-LFS 2025",
+      "source": "Derived: Eurostat lfsa_eisn2",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_eisn2?geo=PL&time=2025&sex=T&unit=THS_PER&age=Y_GE15&nace_r2=M&nace_r2=N",
+      "note": "LFS persons (residents), not national-accounts jobs.",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_exposed_wagebill_business_services": {
+      "label": "Wages in AI-exposed jobs: professional and business services",
+      "value": 97.667,
+      "unit": "LCU_bn",
+      "basis": "Exposure share x wages and salaries (D11) 2025",
+      "source": "Derived from Eurostat lfsa_eisn2 and nama_10_a64",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_a64?geo=PL&time=2025&unit=CP_MNAC&na_item=D11&nace_r2=M&nace_r2=N",
+      "note": "128.4 bn x 76.1%. Assumes exposed workers earn the industry average (they likely earn more, so this understates).",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_exposure_mining_energy": {
+      "label": "Jobs highly exposed to AI: mining and energy",
+      "value": 47.8,
+      "unit": "percent",
+      "basis": "Share of employed in ISCO 1-4, EU-LFS 2025",
+      "source": "Derived: Eurostat lfsa_eisn2",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_eisn2?geo=PL&time=2025&sex=T&unit=THS_PER&age=Y_GE15&nace_r2=B&nace_r2=D",
+      "note": "Own estimate from Eurostat EU-LFS 2025 for Poland (employed persons 15+, NACE section x ISCO-08 major group, lfsa_eisn2), using the IMF exposure/complementarity framework (Felten et al. AIOE; Pizzinelli et al. 2023), the same method as the Dutch estimate on this site: highly exposed = ISCO 1-4 (managers, professionals, technicians, clerical). At risk (high exposure, low complementarity) = clerical (ISCO 4) + business/administration and ICT professionals (ISCO 24+25: 62.2% of professionals outside health and teaching, national 2-digit mix, lfsa_egai2d) + ICT technicians (ISCO 35: 3.5% of ISCO 3). Health professionals (ISCO 22) placed in Q, teaching professionals (ISCO 23) in P. Likely helped = exposed minus at risk. Sales workers (ISCO 52) are left in low exposure. No IMF, OECD or NBP paper publishes these shares for Poland. IMF puts emerging markets at about 40% and advanced economies at 60% (Cazzaniga et al. 2024).",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_replace_mining_energy": {
+      "label": "Exposed and at risk of replacement: mining and energy",
+      "value": 19.4,
+      "unit": "percent",
+      "basis": "Share of employed, EU-LFS 2025",
+      "source": "Derived: Eurostat lfsa_eisn2, lfsa_egai2d",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_eisn2?geo=PL&time=2025&sex=T&unit=THS_PER&age=Y_GE15&nace_r2=B&nace_r2=D",
+      "note": "Own estimate from Eurostat EU-LFS 2025 for Poland (employed persons 15+, NACE section x ISCO-08 major group, lfsa_eisn2), using the IMF exposure/complementarity framework (Felten et al. AIOE; Pizzinelli et al. 2023), the same method as the Dutch estimate on this site: highly exposed = ISCO 1-4 (managers, professionals, technicians, clerical). At risk (high exposure, low complementarity) = clerical (ISCO 4) + business/administration and ICT professionals (ISCO 24+25: 62.2% of professionals outside health and teaching, national 2-digit mix, lfsa_egai2d) + ICT technicians (ISCO 35: 3.5% of ISCO 3). Health professionals (ISCO 22) placed in Q, teaching professionals (ISCO 23) in P. Likely helped = exposed minus at risk. Sales workers (ISCO 52) are left in low exposure. No IMF, OECD or NBP paper publishes these shares for Poland. IMF puts emerging markets at about 40% and advanced economies at 60% (Cazzaniga et al. 2024).",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_exposed_persons_mining_energy": {
+      "label": "Workers in AI-exposed jobs: mining and energy",
+      "value": 162.8,
+      "unit": "persons_thousands",
+      "basis": "Employed in ISCO 1-4, EU-LFS 2025",
+      "source": "Derived: Eurostat lfsa_eisn2",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_eisn2?geo=PL&time=2025&sex=T&unit=THS_PER&age=Y_GE15&nace_r2=B&nace_r2=D",
+      "note": "LFS persons (residents), not national-accounts jobs.",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_exposed_wagebill_mining_energy": {
+      "label": "Wages in AI-exposed jobs: mining and energy",
+      "value": 21.136,
+      "unit": "LCU_bn",
+      "basis": "Exposure share x wages and salaries (D11) 2025",
+      "source": "Derived from Eurostat lfsa_eisn2 and nama_10_a64",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_a64?geo=PL&time=2025&unit=CP_MNAC&na_item=D11&nace_r2=B&nace_r2=D",
+      "note": "44.2 bn x 47.8%. Assumes exposed workers earn the industry average (they likely earn more, so this understates).",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_exposure_public_services": {
+      "label": "Jobs highly exposed to AI: public administration, education, health",
+      "value": 80.7,
+      "unit": "percent",
+      "basis": "Share of employed in ISCO 1-4, EU-LFS 2025",
+      "source": "Derived: Eurostat lfsa_eisn2",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_eisn2?geo=PL&time=2025&sex=T&unit=THS_PER&age=Y_GE15&nace_r2=O&nace_r2=P&nace_r2=Q",
+      "note": "Own estimate from Eurostat EU-LFS 2025 for Poland (employed persons 15+, NACE section x ISCO-08 major group, lfsa_eisn2), using the IMF exposure/complementarity framework (Felten et al. AIOE; Pizzinelli et al. 2023), the same method as the Dutch estimate on this site: highly exposed = ISCO 1-4 (managers, professionals, technicians, clerical). At risk (high exposure, low complementarity) = clerical (ISCO 4) + business/administration and ICT professionals (ISCO 24+25: 62.2% of professionals outside health and teaching, national 2-digit mix, lfsa_egai2d) + ICT technicians (ISCO 35: 3.5% of ISCO 3). Health professionals (ISCO 22) placed in Q, teaching professionals (ISCO 23) in P. Likely helped = exposed minus at risk. Sales workers (ISCO 52) are left in low exposure. No IMF, OECD or NBP paper publishes these shares for Poland. IMF puts emerging markets at about 40% and advanced economies at 60% (Cazzaniga et al. 2024).",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_replace_public_services": {
+      "label": "Exposed and at risk of replacement: public administration, education, health",
+      "value": 14.8,
+      "unit": "percent",
+      "basis": "Share of employed, EU-LFS 2025",
+      "source": "Derived: Eurostat lfsa_eisn2, lfsa_egai2d",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_eisn2?geo=PL&time=2025&sex=T&unit=THS_PER&age=Y_GE15&nace_r2=O&nace_r2=P&nace_r2=Q",
+      "note": "Own estimate from Eurostat EU-LFS 2025 for Poland (employed persons 15+, NACE section x ISCO-08 major group, lfsa_eisn2), using the IMF exposure/complementarity framework (Felten et al. AIOE; Pizzinelli et al. 2023), the same method as the Dutch estimate on this site: highly exposed = ISCO 1-4 (managers, professionals, technicians, clerical). At risk (high exposure, low complementarity) = clerical (ISCO 4) + business/administration and ICT professionals (ISCO 24+25: 62.2% of professionals outside health and teaching, national 2-digit mix, lfsa_egai2d) + ICT technicians (ISCO 35: 3.5% of ISCO 3). Health professionals (ISCO 22) placed in Q, teaching professionals (ISCO 23) in P. Likely helped = exposed minus at risk. Sales workers (ISCO 52) are left in low exposure. No IMF, OECD or NBP paper publishes these shares for Poland. IMF puts emerging markets at about 40% and advanced economies at 60% (Cazzaniga et al. 2024).",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_exposed_persons_public_services": {
+      "label": "Workers in AI-exposed jobs: public administration, education, health",
+      "value": 3054.9,
+      "unit": "persons_thousands",
+      "basis": "Employed in ISCO 1-4, EU-LFS 2025",
+      "source": "Derived: Eurostat lfsa_eisn2",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_eisn2?geo=PL&time=2025&sex=T&unit=THS_PER&age=Y_GE15&nace_r2=O&nace_r2=P&nace_r2=Q",
+      "note": "LFS persons (residents), not national-accounts jobs.",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_exposed_wagebill_public_services": {
+      "label": "Wages in AI-exposed jobs: public administration, education, health",
+      "value": 299.301,
+      "unit": "LCU_bn",
+      "basis": "Exposure share x wages and salaries (D11) 2025",
+      "source": "Derived from Eurostat lfsa_eisn2 and nama_10_a64",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_a64?geo=PL&time=2025&unit=CP_MNAC&na_item=D11&nace_r2=O&nace_r2=P&nace_r2=Q",
+      "note": "370.7 bn x 80.7%. Assumes exposed workers earn the industry average (they likely earn more, so this understates).",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_exposure_agriculture": {
+      "label": "Jobs highly exposed to AI: agriculture",
+      "value": 3.5,
+      "unit": "percent",
+      "basis": "Share of employed in ISCO 1-4, EU-LFS 2025",
+      "source": "Derived: Eurostat lfsa_eisn2",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_eisn2?geo=PL&time=2025&sex=T&unit=THS_PER&age=Y_GE15&nace_r2=A",
+      "note": "Own estimate from Eurostat EU-LFS 2025 for Poland (employed persons 15+, NACE section x ISCO-08 major group, lfsa_eisn2), using the IMF exposure/complementarity framework (Felten et al. AIOE; Pizzinelli et al. 2023), the same method as the Dutch estimate on this site: highly exposed = ISCO 1-4 (managers, professionals, technicians, clerical). At risk (high exposure, low complementarity) = clerical (ISCO 4) + business/administration and ICT professionals (ISCO 24+25: 62.2% of professionals outside health and teaching, national 2-digit mix, lfsa_egai2d) + ICT technicians (ISCO 35: 3.5% of ISCO 3). Health professionals (ISCO 22) placed in Q, teaching professionals (ISCO 23) in P. Likely helped = exposed minus at risk. Sales workers (ISCO 52) are left in low exposure. No IMF, OECD or NBP paper publishes these shares for Poland. IMF puts emerging markets at about 40% and advanced economies at 60% (Cazzaniga et al. 2024).",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_replace_agriculture": {
+      "label": "Exposed and at risk of replacement: agriculture",
+      "value": 0.1,
+      "unit": "percent",
+      "basis": "Share of employed, EU-LFS 2025",
+      "source": "Derived: Eurostat lfsa_eisn2, lfsa_egai2d",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_eisn2?geo=PL&time=2025&sex=T&unit=THS_PER&age=Y_GE15&nace_r2=A",
+      "note": "Own estimate from Eurostat EU-LFS 2025 for Poland (employed persons 15+, NACE section x ISCO-08 major group, lfsa_eisn2), using the IMF exposure/complementarity framework (Felten et al. AIOE; Pizzinelli et al. 2023), the same method as the Dutch estimate on this site: highly exposed = ISCO 1-4 (managers, professionals, technicians, clerical). At risk (high exposure, low complementarity) = clerical (ISCO 4) + business/administration and ICT professionals (ISCO 24+25: 62.2% of professionals outside health and teaching, national 2-digit mix, lfsa_egai2d) + ICT technicians (ISCO 35: 3.5% of ISCO 3). Health professionals (ISCO 22) placed in Q, teaching professionals (ISCO 23) in P. Likely helped = exposed minus at risk. Sales workers (ISCO 52) are left in low exposure. No IMF, OECD or NBP paper publishes these shares for Poland. IMF puts emerging markets at about 40% and advanced economies at 60% (Cazzaniga et al. 2024).",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_exposed_persons_agriculture": {
+      "label": "Workers in AI-exposed jobs: agriculture",
+      "value": 36.0,
+      "unit": "persons_thousands",
+      "basis": "Employed in ISCO 1-4, EU-LFS 2025",
+      "source": "Derived: Eurostat lfsa_eisn2",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_eisn2?geo=PL&time=2025&sex=T&unit=THS_PER&age=Y_GE15&nace_r2=A",
+      "note": "LFS persons (residents), not national-accounts jobs.",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_exposed_wagebill_agriculture": {
+      "label": "Wages in AI-exposed jobs: agriculture",
+      "value": 0.604,
+      "unit": "LCU_bn",
+      "basis": "Exposure share x wages and salaries (D11) 2025",
+      "source": "Derived from Eurostat lfsa_eisn2 and nama_10_a64",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_a64?geo=PL&time=2025&unit=CP_MNAC&na_item=D11&nace_r2=A",
+      "note": "17.4 bn x 3.5%. Assumes exposed workers earn the industry average (they likely earn more, so this understates).",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_exposure_other": {
+      "label": "Jobs highly exposed to AI: other services",
+      "value": 46.9,
+      "unit": "percent",
+      "basis": "Share of employed in ISCO 1-4, EU-LFS 2025",
+      "source": "Derived: Eurostat lfsa_eisn2",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_eisn2?geo=PL&time=2025&sex=T&unit=THS_PER&age=Y_GE15&nace_r2=E&nace_r2=R&nace_r2=S&nace_r2=T&nace_r2=U",
+      "note": "Own estimate from Eurostat EU-LFS 2025 for Poland (employed persons 15+, NACE section x ISCO-08 major group, lfsa_eisn2), using the IMF exposure/complementarity framework (Felten et al. AIOE; Pizzinelli et al. 2023), the same method as the Dutch estimate on this site: highly exposed = ISCO 1-4 (managers, professionals, technicians, clerical). At risk (high exposure, low complementarity) = clerical (ISCO 4) + business/administration and ICT professionals (ISCO 24+25: 62.2% of professionals outside health and teaching, national 2-digit mix, lfsa_egai2d) + ICT technicians (ISCO 35: 3.5% of ISCO 3). Health professionals (ISCO 22) placed in Q, teaching professionals (ISCO 23) in P. Likely helped = exposed minus at risk. Sales workers (ISCO 52) are left in low exposure. No IMF, OECD or NBP paper publishes these shares for Poland. IMF puts emerging markets at about 40% and advanced economies at 60% (Cazzaniga et al. 2024).",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_replace_other": {
+      "label": "Exposed and at risk of replacement: other services",
+      "value": 17.1,
+      "unit": "percent",
+      "basis": "Share of employed, EU-LFS 2025",
+      "source": "Derived: Eurostat lfsa_eisn2, lfsa_egai2d",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_eisn2?geo=PL&time=2025&sex=T&unit=THS_PER&age=Y_GE15&nace_r2=E&nace_r2=R&nace_r2=S&nace_r2=T&nace_r2=U",
+      "note": "Own estimate from Eurostat EU-LFS 2025 for Poland (employed persons 15+, NACE section x ISCO-08 major group, lfsa_eisn2), using the IMF exposure/complementarity framework (Felten et al. AIOE; Pizzinelli et al. 2023), the same method as the Dutch estimate on this site: highly exposed = ISCO 1-4 (managers, professionals, technicians, clerical). At risk (high exposure, low complementarity) = clerical (ISCO 4) + business/administration and ICT professionals (ISCO 24+25: 62.2% of professionals outside health and teaching, national 2-digit mix, lfsa_egai2d) + ICT technicians (ISCO 35: 3.5% of ISCO 3). Health professionals (ISCO 22) placed in Q, teaching professionals (ISCO 23) in P. Likely helped = exposed minus at risk. Sales workers (ISCO 52) are left in low exposure. No IMF, OECD or NBP paper publishes these shares for Poland. IMF puts emerging markets at about 40% and advanced economies at 60% (Cazzaniga et al. 2024).",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_exposed_persons_other": {
+      "label": "Workers in AI-exposed jobs: other services",
+      "value": 366.9,
+      "unit": "persons_thousands",
+      "basis": "Employed in ISCO 1-4, EU-LFS 2025",
+      "source": "Derived: Eurostat lfsa_eisn2",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_eisn2?geo=PL&time=2025&sex=T&unit=THS_PER&age=Y_GE15&nace_r2=E&nace_r2=R&nace_r2=S&nace_r2=T&nace_r2=U",
+      "note": "LFS persons (residents), not national-accounts jobs.",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_exposed_wagebill_other": {
+      "label": "Wages in AI-exposed jobs: other services",
+      "value": 24.386,
+      "unit": "LCU_bn",
+      "basis": "Exposure share x wages and salaries (D11) 2025",
+      "source": "Derived from Eurostat lfsa_eisn2 and nama_10_a64",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_a64?geo=PL&time=2025&unit=CP_MNAC&na_item=D11&nace_r2=E&nace_r2=R&nace_r2=S&nace_r2=T&nace_r2=U",
+      "note": "52.0 bn x 46.9%. Assumes exposed workers earn the industry average (they likely earn more, so this understates).",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_exposed_persons_total": {
+      "label": "Workers in AI-exposed jobs",
+      "value": 9018.3,
+      "unit": "persons_thousands",
+      "basis": "Sum over industries, EU-LFS 2025",
+      "source": "Derived",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_eisn2?geo=PL&time=2025&sex=T&unit=THS_PER&age=Y_GE15",
+      "note": "",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_replace_persons_total": {
+      "label": "Workers exposed and at risk of replacement",
+      "value": 3033.6,
+      "unit": "persons_thousands",
+      "basis": "Sum over industries",
+      "source": "Derived",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_eisn2?geo=PL&time=2025&sex=T&unit=THS_PER&age=Y_GE15",
+      "note": "",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_helped_persons_total": {
+      "label": "Workers exposed and likely helped",
+      "value": 5984.7,
+      "unit": "persons_thousands",
+      "basis": "Sum over industries",
+      "source": "Derived",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_eisn2?geo=PL&time=2025&sex=T&unit=THS_PER&age=Y_GE15",
+      "note": "",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_exposed_wagebill_total": {
+      "label": "Wages in AI-exposed jobs",
+      "value": 821.879,
+      "unit": "LCU_bn",
+      "basis": "Sum over industries",
+      "source": "Derived",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_a64?geo=PL&time=2025&unit=CP_MNAC&na_item=D11",
+      "note": "",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_income_tax_exposed": {
+      "label": "Income tax on wages in AI-exposed jobs",
+      "value": 122.797,
+      "unit": "LCU_bn",
+      "basis": "Exposed wages x average PIT rate on wages (PIT / D11 = 14.9%), 2025",
+      "source": "Derived from Eurostat gov_10a_taxag D51A and nama_10_a64 D11",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_a64?geo=PL&time=2025&unit=CP_MNAC&na_item=D11",
+      "note": "PIT includes tax on pensions and self-employment, so the rate is an approximation. Social contributions not included.",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_firms_using_2025": {
+      "label": "Firms using AI, 2025",
+      "value": 8.36,
+      "unit": "percent",
+      "basis": "Enterprises with 10+ staff using at least one AI technology, 2025",
+      "source": "Eurostat isoc_eb_ain2 (GUS ICT usage survey)",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_eb_ain2?geo=PL&time=2025&indic_is=E_AI_TANY&unit=PC_ENT&size_emp=GE10&nace_r2=C10-S951_X_K",
+      "note": "Excl. agriculture, mining and finance. One of the lowest rates in the EU.",
+      "derived": false,
+      "tier": "official"
+    },
+    "ai_firms_using_eu_2025": {
+      "label": "Firms using AI, 2025, EU-27",
+      "value": 19.95,
+      "unit": "percent",
+      "basis": "EU-27 enterprises 10+",
+      "source": "Eurostat isoc_eb_ai",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_eb_ai?geo=EU27_2020&time=2025&size_emp=GE10&indic_is=E_AI_TANY&unit=PC_ENT",
+      "note": "",
+      "derived": false,
+      "tier": "official"
+    },
+    "ai_firms_using_manufacturing": {
+      "label": "Firms using AI, 2025 (manufacturing)",
+      "value": 7.7,
+      "unit": "percent",
+      "basis": "Enterprises 10+ in NACE C using AI, 2025",
+      "source": "Eurostat isoc_eb_ain2",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_eb_ain2?geo=PL&time=2025&indic_is=E_AI_TANY&unit=PC_ENT&size_emp=GE10&nace_r2=C",
+      "note": "",
+      "derived": false,
+      "tier": "official"
+    },
+    "ai_firms_using_construction": {
+      "label": "Firms using AI, 2025 (construction)",
+      "value": 2.35,
+      "unit": "percent",
+      "basis": "Enterprises 10+ in NACE F using AI, 2025",
+      "source": "Eurostat isoc_eb_ain2",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_eb_ain2?geo=PL&time=2025&indic_is=E_AI_TANY&unit=PC_ENT&size_emp=GE10&nace_r2=F",
+      "note": "",
+      "derived": false,
+      "tier": "official"
+    },
+    "ai_firms_using_wholesale_retail": {
+      "label": "Firms using AI, 2025 (wholesale and retail)",
+      "value": 8.88,
+      "unit": "percent",
+      "basis": "Enterprises 10+ in NACE G using AI, 2025",
+      "source": "Eurostat isoc_eb_ain2",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_eb_ain2?geo=PL&time=2025&indic_is=E_AI_TANY&unit=PC_ENT&size_emp=GE10&nace_r2=G",
+      "note": "",
+      "derived": false,
+      "tier": "official"
+    },
+    "ai_firms_using_information_communication": {
+      "label": "Firms using AI, 2025 (information and communication)",
+      "value": 38.09,
+      "unit": "percent",
+      "basis": "Enterprises 10+ in NACE J using AI, 2025",
+      "source": "Eurostat isoc_eb_ain2",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_eb_ain2?geo=PL&time=2025&indic_is=E_AI_TANY&unit=PC_ENT&size_emp=GE10&nace_r2=J",
+      "note": "",
+      "derived": false,
+      "tier": "official"
+    },
+    "ai_firms_using_hightech_services": {
+      "label": "Firms using AI, 2025 (IT services)",
+      "value": 41.98,
+      "unit": "percent",
+      "basis": "Enterprises 10+ in NACE J62_J63 using AI, 2025",
+      "source": "Eurostat isoc_eb_ain2",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_eb_ain2?geo=PL&time=2025&indic_is=E_AI_TANY&unit=PC_ENT&size_emp=GE10&nace_r2=J62_J63",
+      "note": "",
+      "derived": false,
+      "tier": "official"
+    },
+    "ai_firms_using_professional": {
+      "label": "Firms using AI, 2025 (professional services)",
+      "value": 22.16,
+      "unit": "percent",
+      "basis": "Enterprises 10+ in NACE M using AI, 2025",
+      "source": "Eurostat isoc_eb_ain2",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_eb_ain2?geo=PL&time=2025&indic_is=E_AI_TANY&unit=PC_ENT&size_emp=GE10&nace_r2=M",
+      "note": "",
+      "derived": false,
+      "tier": "official"
+    },
+    "ai_firms_using_transport": {
+      "label": "Firms using AI, 2025 (transport)",
+      "value": 2.97,
+      "unit": "percent",
+      "basis": "Enterprises 10+ in NACE H using AI, 2025",
+      "source": "Eurostat isoc_eb_ain2",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_eb_ain2?geo=PL&time=2025&indic_is=E_AI_TANY&unit=PC_ENT&size_emp=GE10&nace_r2=H",
+      "note": "",
+      "derived": false,
+      "tier": "official"
+    },
+    "ai_firms_using_accommodation_food": {
+      "label": "Firms using AI, 2025 (hotels and restaurants)",
+      "value": 5.57,
+      "unit": "percent",
+      "basis": "Enterprises 10+ in NACE I using AI, 2025",
+      "source": "Eurostat isoc_eb_ain2",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_eb_ain2?geo=PL&time=2025&indic_is=E_AI_TANY&unit=PC_ENT&size_emp=GE10&nace_r2=I",
+      "note": "",
+      "derived": false,
+      "tier": "official"
+    },
+    "ai_firms_using_admin_support": {
+      "label": "Firms using AI, 2025 (administrative and support services)",
+      "value": 10.47,
+      "unit": "percent",
+      "basis": "Enterprises 10+ in NACE N using AI, 2025",
+      "source": "Eurostat isoc_eb_ain2",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_eb_ain2?geo=PL&time=2025&indic_is=E_AI_TANY&unit=PC_ENT&size_emp=GE10&nace_r2=N",
+      "note": "",
+      "derived": false,
+      "tier": "official"
+    },
+    "ai_firms_using_energy_water": {
+      "label": "Firms using AI, 2025 (energy, water, waste)",
+      "value": 7.6,
+      "unit": "percent",
+      "basis": "Enterprises 10+ in NACE D_E using AI, 2025",
+      "source": "Eurostat isoc_eb_ain2",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_eb_ain2?geo=PL&time=2025&indic_is=E_AI_TANY&unit=PC_ENT&size_emp=GE10&nace_r2=D_E",
+      "note": "",
+      "derived": false,
+      "tier": "official"
+    },
+    "ai_firms_using_real_estate": {
+      "label": "Firms using AI, 2025 (real estate)",
+      "value": 4.09,
+      "unit": "percent",
+      "basis": "Enterprises 10+ in NACE L using AI, 2025",
+      "source": "Eurostat isoc_eb_ain2",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_eb_ain2?geo=PL&time=2025&indic_is=E_AI_TANY&unit=PC_ENT&size_emp=GE10&nace_r2=L",
+      "note": "",
+      "derived": false,
+      "tier": "official"
+    },
+    "ai_firms_using_motor_vehicles": {
+      "label": "Firms using AI, 2025 (vehicles and transport equipment)",
+      "value": 13.96,
+      "unit": "percent",
+      "basis": "Enterprises 10+ in NACE C29_C30 using AI, 2025",
+      "source": "Eurostat isoc_eb_ain2",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_eb_ain2?geo=PL&time=2025&indic_is=E_AI_TANY&unit=PC_ENT&size_emp=GE10&nace_r2=C29_C30",
+      "note": "",
+      "derived": false,
+      "tier": "official"
+    },
+    "ai_firms_using_electronics": {
+      "label": "Firms using AI, 2025 (electronics)",
+      "value": 20.37,
+      "unit": "percent",
+      "basis": "Enterprises 10+ in NACE C26 using AI, 2025",
+      "source": "Eurostat isoc_eb_ain2",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_eb_ain2?geo=PL&time=2025&indic_is=E_AI_TANY&unit=PC_ENT&size_emp=GE10&nace_r2=C26",
+      "note": "",
+      "derived": false,
+      "tier": "official"
+    },
+    "ai_firms_using_furniture": {
+      "label": "Firms using AI, 2025 (furniture and other manufacturing)",
+      "value": 7.48,
+      "unit": "percent",
+      "basis": "Enterprises 10+ in NACE C31-C33 using AI, 2025",
+      "source": "Eurostat isoc_eb_ain2",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_eb_ain2?geo=PL&time=2025&indic_is=E_AI_TANY&unit=PC_ENT&size_emp=GE10&nace_r2=C31-C33",
+      "note": "",
+      "derived": false,
+      "tier": "official"
+    },
+    "ai_firms_using_energy": {
+      "label": "Firms using AI, 2025 (electricity and gas)",
+      "value": 16.17,
+      "unit": "percent",
+      "basis": "Enterprises 10+ in NACE D using AI, 2025",
+      "source": "Eurostat isoc_eb_ain2",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_eb_ain2?geo=PL&time=2025&indic_is=E_AI_TANY&unit=PC_ENT&size_emp=GE10&nace_r2=D",
+      "note": "",
+      "derived": false,
+      "tier": "official"
+    },
+    "foreign_controlled_va_share": {
+      "label": "Value added by foreign-controlled firms (2020)",
+      "value": 37.2,
+      "unit": "percent",
+      "basis": "Foreign-controlled share of value added at factor cost, business economy excl. finance, 2020",
+      "source": "Derived from Eurostat fats_g1a_08 (inward FATS)",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/fats_g1a_08?geo=PL&time=2020&indic_sb=V12150&indic_sb=V16110&c_ctrl=WRL_X_REP&c_ctrl=WORLD&nace_r2=B-N_S95_X_K",
+      "note": "Latest year published (2020). German-controlled 7.6%, US 5.5%.",
+      "derived": true,
+      "tier": "official"
+    },
+    "foreign_controlled_emp_share": {
+      "label": "Workers at foreign-controlled firms (2020)",
+      "value": 30.9,
+      "unit": "percent",
+      "basis": "Persons employed, business economy excl. finance, 2020",
+      "source": "Derived from Eurostat fats_g1a_08",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/fats_g1a_08?geo=PL&time=2020&indic_sb=V12150&indic_sb=V16110&c_ctrl=WRL_X_REP&c_ctrl=WORLD&nace_r2=B-N_S95_X_K",
+      "note": "2,012,226 people.",
+      "derived": true,
+      "tier": "official"
+    },
+    "foreign_controlled_va_share_manufacturing": {
+      "label": "Manufacturing value added by foreign-controlled firms (2020)",
+      "value": 46.3,
+      "unit": "percent",
+      "basis": "2020",
+      "source": "Derived from Eurostat fats_g1a_08",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/fats_g1a_08?geo=PL&time=2020&indic_sb=V12150&indic_sb=V16110&c_ctrl=WRL_X_REP&c_ctrl=WORLD&nace_r2=C",
+      "note": "",
+      "derived": true,
+      "tier": "official"
+    },
+    "foreign_controlled_va_share_motor_vehicles": {
+      "label": "Car-industry value added by foreign-controlled firms (2020)",
+      "value": 87.9,
+      "unit": "percent",
+      "basis": "NACE C29, 2020",
+      "source": "Derived from Eurostat fats_g1a_08",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/fats_g1a_08?geo=PL&time=2020&indic_sb=V12150&indic_sb=V16110&c_ctrl=WRL_X_REP&c_ctrl=WORLD&nace_r2=C29",
+      "note": "Stellantis, Toyota, VW, Mercedes-Benz, Bosch, ZF, Aptiv and other foreign groups.",
+      "derived": true,
+      "tier": "official"
+    },
+    "foreign_controlled_va_share_info_comm": {
+      "label": "IT and telecoms value added by foreign-controlled firms (2020)",
+      "value": 60.0,
+      "unit": "percent",
+      "basis": "NACE J, 2020",
+      "source": "Derived from Eurostat fats_g1a_08",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/fats_g1a_08?geo=PL&time=2020&indic_sb=V12150&indic_sb=V16110&c_ctrl=WRL_X_REP&c_ctrl=WORLD&nace_r2=J",
+      "note": "",
+      "derived": true,
+      "tier": "official"
+    },
+    "ai_productivity_low": {
+      "label": "AI productivity boost, low estimate",
+      "value": 0.1,
+      "unit": "pp_per_year",
+      "basis": "Extra labour-productivity growth per year from AI, low end of studies reviewed",
+      "source": "SER (Dutch Social and Economic Council) 'AI en werk' (2025), p.61, summarising Filippucci et al. (OECD, 2024)",
+      "url": "https://www.ser.nl/-/media/ser/downloads/adviezen/2025/ai-en-werk.pdf",
+      "note": "Not Poland-specific: a review of international studies. No NBP or Polish government estimate found.",
+      "derived": false,
+      "tier": "estimate"
+    },
+    "ai_productivity_high": {
+      "label": "AI productivity boost, high estimate",
+      "value": 2.5,
+      "unit": "pp_per_year",
+      "basis": "High end (\"more than 2.5\")",
+      "source": "SER 'AI en werk' (2025), p.61",
+      "url": "https://www.ser.nl/-/media/ser/downloads/adviezen/2025/ai-en-werk.pdf",
+      "note": "See ai_productivity_low.",
+      "derived": false,
+      "tier": "estimate"
+    },
+    "ai_productivity_oecd_low": {
+      "label": "AI productivity boost, OECD low",
+      "value": 0.25,
+      "unit": "pp_per_year",
+      "basis": "OECD (Filippucci et al. 2025) range for G7-type economies",
+      "source": "Inklaar, ESB 2 Jul 2026, citing OECD",
+      "url": "https://esb.nu/productiviteitswinst-door-ai-op-microniveau-levert-nog-geen-macrowonder-op/",
+      "note": "Not Poland-specific; Poland's low AI adoption suggests the lower end.",
+      "derived": false,
+      "tier": "estimate"
+    },
+    "ai_productivity_oecd_high": {
+      "label": "AI productivity boost, OECD high",
+      "value": 0.6,
+      "unit": "pp_per_year",
+      "basis": "See ai_productivity_oecd_low",
+      "source": "Inklaar, ESB 2026, citing OECD",
+      "url": "https://esb.nu/productiviteitswinst-door-ai-op-microniveau-levert-nog-geen-macrowonder-op/",
+      "note": "",
+      "derived": false,
+      "tier": "estimate"
+    }
+  },
+  "industry_breakdowns": {
+    "ai_exposure_by_group_lfs_2025": {
+      "manufacturing": {
+        "lfs_emp": 3301.7,
+        "exposed": 41.6,
+        "replace": 15.7,
+        "helped": 25.9,
+        "clerical": 8.0
+      },
+      "construction": {
+        "lfs_emp": 1310.3,
+        "exposed": 30.3,
+        "replace": 8.8,
+        "helped": 21.5,
+        "clerical": 2.9
+      },
+      "trade": {
+        "lfs_emp": 2576.0,
+        "exposed": 36.7,
+        "replace": 13.3,
+        "helped": 23.5,
+        "clerical": 8.1
+      },
+      "transport": {
+        "lfs_emp": 1174.7,
+        "exposed": 41.0,
+        "replace": 23.8,
+        "helped": 17.2,
+        "clerical": 19.8
+      },
+      "info_comm": {
+        "lfs_emp": 673.2,
+        "exposed": 97.7,
+        "replace": 50.5,
+        "helped": 47.2,
+        "clerical": 3.7
+      },
+      "finance": {
+        "lfs_emp": 469.8,
+        "exposed": 97.5,
+        "replace": 45.3,
+        "helped": 52.2,
+        "clerical": 10.7
+      },
+      "real_estate": {
+        "lfs_emp": 155.2,
+        "exposed": 82.9,
+        "replace": 20.9,
+        "helped": 62.0,
+        "clerical": 12.2
+      },
+      "business_services": {
+        "lfs_emp": 1254.1,
+        "exposed": 76.1,
+        "replace": 34.6,
+        "helped": 41.5,
+        "clerical": 8.4
+      },
+      "mining_energy": {
+        "lfs_emp": 340.4,
+        "exposed": 47.8,
+        "replace": 19.4,
+        "helped": 28.4,
+        "clerical": 5.0
+      },
+      "public_services": {
+        "lfs_emp": 3783.6,
+        "exposed": 80.7,
+        "replace": 14.8,
+        "helped": 66.0,
+        "clerical": 8.2
+      },
+      "agriculture": {
+        "lfs_emp": 1036.2,
+        "exposed": 3.5,
+        "replace": 0.1,
+        "helped": 3.4,
+        "clerical": 0.0
+      },
+      "other": {
+        "lfs_emp": 782.0,
+        "exposed": 46.9,
+        "replace": 17.1,
+        "helped": 29.8,
+        "clerical": 6.4
+      }
+    },
+    "s2425": 0.6218996456737914,
+    "s35": 0.03548428370367212
+  },
+  "lens_cards": [
+    {
+      "id": "ai-itservices",
+      "title": "IT services and service centres",
+      "keys": [
+        "svc_exp_ict",
+        "svc_exp_business",
+        "emp_it_services",
+        "ai_exposure_info_comm",
+        "ai_firms_using_hightech_services",
+        "foreign_controlled_va_share_info_comm"
+      ],
+      "body": "Poland sells programming, IT support and back-office work to foreign firms. These are the jobs most exposed to AI, and four in ten Polish IT firms already use it."
+    },
+    {
+      "id": "ai-abroad",
+      "title": "Chips in, profits out",
+      "keys": [
+        "hightech_goods_imports",
+        "fdi_income_payments",
+        "foreign_controlled_va_share",
+        "ai_firms_using_2025",
+        "ai_firms_using_eu_2025"
+      ],
+      "body": "AI hardware is imported and much of Polish industry is foreign-owned, so part of any AI gain flows abroad as profit. Few Polish firms use AI yet: 8% against 20% in the EU."
+    }
+  ],
+  "caveats": [
+    "AI exposure by industry for Poland is our estimate from EU-LFS 2025 with the IMF occupation framework, the same method as for the Netherlands; no official Polish estimate exists.",
+    "Foreign-control shares are 2020, the latest year Eurostat publishes inward FATS for Poland.",
+    "The productivity range is from international reviews, not Polish studies."
+  ],
+  "gaps": [
+    "Polish VC and AI start-up funding (PFR Ventures / Inovo reports) not pulled: industry source, web search budget exhausted; the AI-capital flow is left out of the Polish lens.",
+    "Data-centre electricity use and AI factory (PIAST, Gaia) funding not sourced.",
+    "High-tech AI exposure by NACE 2-digit not possible from LFS (sections only)."
+  ]
+}
