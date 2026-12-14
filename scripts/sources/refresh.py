@@ -27,10 +27,26 @@ urls = {
     for k, (t, p) in eu.items()
 }
 
+import wealth
+
+extra = [
+    l.split("|")
+    for l in pathlib.Path(__file__).with_name("metrics.txt").read_text().splitlines()
+]
+wb.extend(k for k, *_ in extra)
 jobs = {
     k: f"https://api.worldbank.org/v2/en/indicator/{k}?downloadformat=csv" for k in wb
 }
 jobs.update(urls)
+jobs.update(
+    {
+        "housing": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/ilc_lvho07a?age=TOTAL&sex=T&rskpovth=TOTAL&unit=PC",
+        "property": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/ilc_lvho02?rskpovth=TOTAL&hhcomp=TOTAL&tenure=OWN_L&unit=PC",
+        "bis": "https://data.bis.org/static/bulk/WS_TC_csv_flat.zip",
+        "idd": "https://sdmx.oecd.org/public/rest/data/OECD.WISE.INE,DSD_WISE_IDD@DF_IDD,/.A.INC_DISP.MEDIAN.XDC_HH_EQ._T.METH2012.D_CUR.?startPeriod=2010&format=csvfile",
+        "icp21": "https://api.worldbank.org/v2/sources/90/country/all/series/9020000/time/yr2021/classification/PCAP.PP/data?format=json&per_page=500",
+    }
+)
 jobs["reporters"] = "https://comtradeapi.un.org/files/v1/app/reference/Reporters.json"
 for k, code in [("hours", "GDP_2HRW_NOC_NB"), ("labour", "SDG_1041_NOC_RT")]:
     jobs[k] = f"https://rplumber.ilo.org/data/indicator/?id={code}_A&format=.csv"
@@ -267,6 +283,106 @@ for k, t, u, g, code in [
     for row in csv.DictReader(open(base / k)):
         if row["source"].startswith("XA:") and row["obs_value"]:
             D[k].setdefault(row["ref_area"], {})[row["time"]] = float(row["obs_value"])
+regions = json.loads((data / "regions.json").read_text())
+for k, t, u, g in extra:
+    add(k, t, u, int(g), titles[k], dates[k], jobs[k])
+for k, title, group, definition in [
+    (
+        "housing",
+        "Housing cost overburden",
+        2,
+        "Eurostat · People in households spending over 40% of disposable income on housing, after housing allowances",
+    ),
+    (
+        "property",
+        "Owners with a mortgage or loan",
+        2,
+        "Eurostat · People living in owner-occupied housing with an outstanding mortgage or housing loan",
+    ),
+]:
+    x = json.load(open(base / k))
+    assert all(v == 1 for v in x["size"][:-2])
+    add(k, title, "% of people", group, definition, x["updated"][:10], jobs[k])
+    D[k] = {}
+    for i, cc in regions.items():
+        n = x["dimension"]["geo"]["category"]["index"].get(
+            {"GR": "EL", "GB": "UK"}.get(cc, cc)
+        )
+        if n != None:
+            D[k][i] = {
+                y: x["value"].get(str(n * x["size"][-1] + j))
+                for y, j in x["dimension"]["time"]["category"]["index"].items()
+            }
+add(
+    "wealth",
+    "Top tenth wealth share",
+    "% of net wealth",
+    2,
+    "WID estimates · net personal wealth of the top 10% of equal-split adults, including extrapolated years. shweal992j, p90p100.",
+    str(date.today()),
+    "https://wid.world/bulk_download/",
+)
+D["wealth"] = {
+    i: {y: v[0] for y, v in json.load(open(base / ("wealth-" + cc))).items()}
+    for i, cc in regions.items()
+}
+add(
+    "debt",
+    "Household and nonprofit debt",
+    "% of GDP",
+    2,
+    "BIS · total credit from all lenders to households and nonprofits, market value, adjusted for breaks, Q4",
+    str(date.today()),
+    jobs["bis"],
+)
+D["debt"] = {}
+with zipfile.ZipFile(base / "bis") as z:
+    for r in csv.reader(
+        io.TextIOWrapper(z.open("WS_TC_csv_flat.csv"), encoding="utf8")
+    ):
+        if (
+            len(r) > 11
+            and [a.split(":")[0] for a in r[5:10]] == ["H", "A", "M", "770", "A"]
+            and r[10].endswith("Q4")
+            and r[11]
+        ):
+            for i, cc in regions.items():
+                if r[4].startswith(cc + ":"):
+                    D["debt"].setdefault(i, {})[r[10][:4]] = float(r[11])
+add(
+    "oecd",
+    "Median disposable income (OECD)",
+    "USD/person",
+    2,
+    "OECD IDD · median annual equivalised disposable income. Converted from national currency using World Bank local and USD GDP ratio. Nominal, not purchasing power adjusted.",
+    str(date.today()),
+    jobs["idd"],
+)
+D["oecd"] = {}
+for r in csv.DictReader(open(base / "idd")):
+    i = r["REF_AREA"]
+    y = r["TIME_PERIOD"]
+    local = D["NY.GDP.MKTP.CN"].get(i, {}).get(y)
+    if local and r["OBS_VALUE"] and r["CURRENCY"] and r["UNIT_MULT"] in ("", "0"):
+        D["oecd"].setdefault(i, {})[y] = (
+            float(r["OBS_VALUE"]) * D["NY.GDP.MKTP.CD"][i][y] / local
+        )
+x = json.load(open(base / "icp21"))
+add(
+    "icp",
+    "Actual individual consumption (ICP)",
+    "PPP $/person",
+    2,
+    "World Bank ICP 2021 · individual consumption including publicly funded services at purchasing power parity",
+    x["lastupdated"],
+    jobs["icp21"],
+)
+D["icp"] = {
+    r["variable"][0]["id"]: {"2021": float(r["value"])}
+    for r in x["source"]["data"]
+    if r["value"] != None
+}
+
 save(data / "indicators.json", series)
 imf = {
     "NY.GDP.MKTP.CD": ("NGDPD", 1e9),
@@ -277,7 +393,7 @@ imf = {
 }
 for s, i in countries.items():
     years = {}
-    for year in map(str, range(2020, 2026)):
+    for year in map(str, range(2010, 2026)):
         row = {k: D.get(k, {}).get(i, {}).get(year) for k in series}
         if i == "TWN":
             for k, (code, scale) in imf.items():

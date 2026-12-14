@@ -3,13 +3,13 @@ import { canvasSchema, datasetSchema } from './schema';
 import { resolve } from './load';
 
 const sectors = [
-  ['households','Residents and work','users','green',0,0,['SP.POP.TOTL','SL.UEM.TOTL.ZS','NE.CON.PRVT.ZS','labour','disposable','median','earn_ses_pub2s','aic','BM.TRF.PWKR.CD.DT','BX.TRF.PWKR.CD.DT']],
+  ['households','Residents and work','users','green',0,0,['SP.POP.TOTL','SL.UEM.TOTL.ZS','NE.CON.PRVT.ZS','labour','disposable','median','oecd','wealth','housing','property','icp','SI.POV.GINI','NE.CON.PRVT.PC.KD.ZG','earn_ses_pub2s','aic','BM.TRF.PWKR.CD.DT','BX.TRF.PWKR.CD.DT']],
   ['output','Domestic economy','factory','blue',780,0,['NY.GDP.MKTP.CD','NY.GDP.PCAP.CD','NY.GDP.MKTP.KD.ZG','NY.GDP.PCAP.PP.CD','NY.GNP.MKTP.CD','gni','NY.GNP.PCAP.PP.CD','NY.ADJ.NNTY.PC.CD','net','NY.GSR.NFCY.CD','BX.GSR.FCTY.CD','BM.GSR.FCTY.CD']],
   ['rest-of-world','International trade','globe','violet',1630,0,['BX.GSR.GNFS.CD','BM.GSR.GNFS.CD','NE.EXP.GNFS.ZS','NE.IMP.GNFS.ZS']],
-  ['government','Government consumption','landmark','blue',0,410,['NE.CON.GOVT.ZS']],
+  ['government','Government consumption','landmark','blue',0,410,['NE.CON.GOVT.ZS',...metrics.filter(([k])=>k.startsWith('GC.')).map(([k])=>k),'SE.XPD.TOTL.GD.ZS','SH.XPD.GHED.GD.ZS']],
   ['industries','Industries and investment','factory','green',780,410,['NV.SRV.TOTL.CD','NV.AGR.TOTL.CD','NV.IND.TOTL.CD','NV.IND.MANF.CD','NE.GDI.FTOT.ZS','hours','SL.GDP.PCAP.EM.KD','BX.KLT.DINV.CD.WD','BM.KLT.DINV.CD.WD']],
   ['exports','Composition of goods exports','globe','violet',1630,410,metrics.filter(([k])=>k.startsWith('TX.')).map(([k])=>k)],
-  ['banks','Credit, money and prices','vault','amber',0,820,['FD.AST.PRVT.GD.ZS','FM.LBL.BMNY.GD.ZS','FP.CPI.TOTL.ZG']],
+  ['banks','Credit, money and prices','vault','amber',0,820,['debt','FB.AST.NPER.ZS','FR.INR.LEND','FR.INR.DPST','FD.AST.PRVT.GD.ZS','FM.LBL.BMNY.GD.ZS','FP.CPI.TOTL.ZG']],
   ['receipts','Service exports','globe','green',780,820,metrics.filter(([k])=>k.startsWith('BX.GSR.')&&!/FCTY|GNFS/.test(k)).map(([k])=>k)],
   ['payments','Service imports','globe','amber',1630,820,metrics.filter(([k])=>k.startsWith('BM.GSR.')&&!/FCTY|GNFS/.test(k)).map(([k])=>k)],
 ] as const;
@@ -18,11 +18,11 @@ export function edition(slug:string,title:string,year:string){
   const {iso,years}=annual(slug), row=years[year];
   const figures=Object.fromEntries(metrics.filter(([k])=>row[k]!=null).map(([k,m])=>{
     const usd=m.unit==='USD';
-    const source=iso==='TWN'?'IMF WEO, October 2026':m.url.includes('worldbank')?'World Bank WDI':m.url.includes('eurostat')?'Eurostat':'ILOSTAT';
+    const source=k==='wealth'?'World Inequality Database':k==='icp'?'World Bank ICP':k==='oecd'?'OECD IDD':k==='debt'?'BIS':iso==='TWN'?'IMF WEO, October 2026':m.url.includes('worldbank')?'World Bank WDI':m.url.includes('eurostat')?'Eurostat':'ILOSTAT';
     return [id(k),{label:m.title+' · '+m.unit, value:row[k]!/(usd?1e9:1),
       unit:usd?'USD_bn':m.unit.includes('%')?'percent':m.unit==='people'?'count':m.unit,
-      measure:usd?'flow':'other',period:year,source,url:seriesURL(iso,k,year),
-      derived:k==='gni',note:iso==='TWN'?m.title+' · IMF data can include estimates.':m.definition+' · '+m.vintage}];
+      measure:['FI.RES.TOTL.CD','DT.DOD.DECT.CD'].includes(k)?'stock':usd?'flow':'other',period:year,source,url:seriesURL(iso,k,year),
+      derived:k==='gni'||k==='oecd',tier:k==='wealth'?'estimate':'official',note:source.startsWith('IMF')?m.title+' · IMF data can include estimates.':m.definition+' · '+m.vintage}];
   }));
   const ds=datasetSchema.parse({year:+year,currency:{code:'USD',name:'USD',symbol:'$'},usdRate:1,figures});
   const nodes=sectors.map(([key,name,icon,tone,x,y,keys])=>{

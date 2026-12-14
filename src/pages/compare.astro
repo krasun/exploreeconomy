@@ -31,7 +31,7 @@ const defaults = ['germany','france'].map(slug=>options.find(c=>c.slug===slug)!)
       <div class="dual">{defaults.map(c=><iframe loading="lazy" title={c.title}></iframe>)}</div>
     </details>
     <div class="paper" aria-live="polite">
-      <table>
+      <span id="load"></span><table>
         <thead><tr><th>Indicator</th>{defaults.map(c=><th><a data-name href={`/${c.slug}/history/${years[0]}`}>{c.title}</a></th>)}</tr></thead>
         <tbody>{metrics.map(([key,m])=><tr>
           <th scope="row" title={m.definition}>{m.title}<small>{m.unit}</small></th>
@@ -42,7 +42,7 @@ const defaults = ['germany','france'].map(slug=>options.find(c=>c.slug===slug)!)
     <p><a id="trade" href="/trade/germany#france">Explore 2025 goods trade between these countries →</a></p>
     <p>Bars compare magnitudes within each row. Negative changes are red. A dash indicates missing data. GDP and GDP per person use current US dollars, without a cost-of-living adjustment. PPS is Eurostat’s purchasing power standard. Survey years can refer to earlier earnings. Taiwan uses IMF national figures including estimates. Elsewhere unemployment uses ILO estimates.</p>
     <p>These annual series share a reporting framework. National map editions can differ in timing, definitions and revisions. Open either country heading for series definitions and release dates.</p>
-    <script type="application/json" id="annual" is:inline set:html={JSON.stringify(options).replaceAll('<','\\u003c')} />
+    <script type="application/json" id="annual" is:inline set:html={JSON.stringify(options.map(({slug,title,iso})=>({slug,title,iso}))).replaceAll('<','\\u003c')} />
   </main>
 </Base>
 <style>
@@ -66,7 +66,17 @@ const defaults = ['germany','france'].map(slug=>options.find(c=>c.slug===slug)!)
     const val = url.searchParams.get(input.name);
     if (val && [...input.options].some(o => o.value===val)) input.value = val;
   }
-  function update(changed?: EventTarget|null) {
+  const cache=new Map<string,Promise<Annual>>();
+  function load(slug:string){
+    if(!cache.has(slug))cache.set(slug,fetch('/'+slug+'/annual.json').then(r=>{
+      if(!r.ok)throw Error(r.statusText);
+      return r.json();
+    }).catch(e=>{cache.delete(slug);throw e}));
+    return cache.get(slug)!;
+  }
+  let generation=0;
+  async function update(changed?: EventTarget|null) {
+    const current=++generation;
     if (left.value === right.value) {
       const other = changed===right ? left : right;
       other.value = countries.find(c=>c.slug!==left.value)!.slug;
@@ -92,6 +102,20 @@ const defaults = ['germany','france'].map(slug=>options.find(c=>c.slug===slug)!)
       a.textContent=pair[i].title;
       a.href='/'+pair[i].slug+'/history/'+y;
     });
+    for (const input of [left,right,year,focus]) url.searchParams.set(input.name,input.value);
+    history.replaceState(null,'',url);
+    const table=document.querySelector('table')!, message=document.getElementById('load')!;
+    message.textContent='Loading indicators…';
+    table.hidden=true;
+    try{
+      const data=await Promise.all(pair.map(c=>load(c.slug)));
+      if(current!==generation)return;
+      pair.forEach((c,i)=>c.years=data[i].years);
+    }catch{
+      if(current===generation)message.textContent='Unable to load both series. Try another selection or reload.';
+      return;
+    }
+    table.hidden=false;message.textContent='';
     document.querySelectorAll('tbody tr').forEach((tr,i)=>{
       const [code,m]=metrics[i];
       tr.toggleAttribute("hidden",focus.value!=="all" && focus.value!==m.group);
@@ -105,8 +129,6 @@ const defaults = ['germany','france'].map(slug=>options.find(c=>c.slug===slug)!)
         bar.style.backgroundColor=v!=null && v<0?'var(--tone-red)':'';
       });
     });
-    for (const input of [left,right,year,focus]) url.searchParams.set(input.name,input.value);
-    history.replaceState(null,'',url);
   }
   document.querySelector('form')!.onchange=e=>update(e.target);
   update();

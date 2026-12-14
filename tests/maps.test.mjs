@@ -44,7 +44,7 @@ test('directional trade shares and amounts differ in the UK business panel', () 
 
 test('every public page has a canonical URL and a sitemap entry', () => {
   const sitemap = read('dist/sitemap.xml');
-  assert.equal(sitemap.match(/<loc>/g).length, countries.length * 16 + 4 + 8*(countries.length+1) + 46);
+  assert.equal(sitemap.match(/<loc>/g).length, countries.length * 36 + 4 + 8*(countries.length+1) + 46);
   for (const slug of ['index', 'methodology', ...countries]) {
     const page = html(slug);
     const url = 'https://exploreeconomy.com/' + (slug === 'index' ? '' : slug);
@@ -97,7 +97,7 @@ test('each edition has comparable series and downloadable map data', () => {
   for (const key of ['gni','hours','labour','median','net','aic','disposable','earn_ses_pub2s']) assert.ok(indicators.includes(key));
   for (const country of countries) {
     const history = JSON.parse(read('src/data/history/'+country+'.json'));
-    assert.deepEqual(Object.keys(history.years), ['2020','2021','2022','2023','2024','2025']);
+    assert.deepEqual(Object.keys(history.years), Array.from({length:16},(_,i)=>String(2010+i)));
     for (const row of Object.values(history.years)) {
       assert.deepEqual(Object.keys(row), indicators);
       assert.ok(Object.values(row).every(v=>v===null || Number.isFinite(v)));
@@ -162,7 +162,7 @@ test('each regional directory and localized profile has a language and direction
       const page=html(lang+slug);
       assert.ok(page.includes('lang="'+lang+'" dir="'+dir+'"'));
       assert.equal(page.match(/rel="alternate"/g)?.length,8);
-      if(slug) assert.equal(page.match(/<dt[ >]/g)?.length,72);
+      if(slug) assert.equal(page.match(/<dt[ >]/g)?.length,192);
       assert.doesNotMatch(page,/\bundefined\b|\bNaN\b/);
     }
   }
