@@ -80,7 +80,7 @@ try {
   assert.match(await page.locator('#coverage').innerText(), /Partner reports only/);
   assert.equal(await page.locator('#routes path').count(),10);
   await page.selectOption('#economy','taiwan');
-  assert.equal(await page.locator('tbody tr').count(),3);
+  assert.equal(await page.locator('tbody tr').count(),4);
   await page.locator('input[type=range]').press('End');
   assert.equal(await page.locator('#pct').innerText(),'100%');
   await visit('/ar/united-arab-emirates');

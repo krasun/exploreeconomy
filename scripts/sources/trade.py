@@ -41,6 +41,8 @@ for s, n in sorted(codes.items()):
             ("united-states", 48.2, 198.3),
             ("japan", 54.8, 30),
             ("south-korea", 63.7, 26.6),
+            # International Trade Administration, p. 5. Units are USD 100 million.
+            ("indonesia", 6.550, 4.715),
         ]:
             flows[p] = dict(M=m * 1e9, X=x * 1e9)
         sources = {"M": tw, "X": tw}
@@ -72,6 +74,10 @@ for s, n in sorted(codes.items()):
                     assert flows[partner][flow] is None
                     flows[partner][flow] = r["primaryValue"]
     out[s] = dict(code=n, flows=flows, sources=sources)
+    if s == "taiwan":
+        out[s]["partnerSources"] = {
+            "indonesia": "https://www.trade.gov.tw/Files/PageFile/725481/72548134f1i20261117103639.pdf#page=5"
+        }
 print(
     sum(
         v is not None

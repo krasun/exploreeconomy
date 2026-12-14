@@ -23,7 +23,7 @@ if(live){
   urls.add(read('src/data/products.json').url);
   for(const url of Object.values(read('src/data/transfers.json').sources))urls.add(url);
   for(const f of Object.values(read('src/data/supply.json')))urls.add(f.url);
-  for(const f of Object.values(read('src/data/trade.json')))for(const url of Object.values(f.sources))urls.add(url);
+  for(const f of Object.values(read('src/data/trade.json')))for(const url of Object.values({...f.sources,...f.partnerSources}))urls.add(url);
 }
 const queue=[...urls].sort().filter((_,i)=>slice===null||i%30===slice);
 const total=queue.length;

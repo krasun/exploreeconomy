@@ -29,7 +29,9 @@ test('keep product chapters, IMF stocks and reporting gaps distinct',()=>{
    if(observations.every(v=>v==null))missing++;
   }
  }
- assert.ok(missing<=7);
+ assert.ok(missing<=6);
+ assert.deepEqual(un.taiwan.flows.indonesia,{M:6550000000,X:4715000000});
+ assert.equal(new URL(un.taiwan.partnerSources.indonesia).hostname,'www.trade.gov.tw');
  assert.ok(!un.qatar);
 });
 test('localized tools and preview images cover every language',()=>{
