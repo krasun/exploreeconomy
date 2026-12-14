@@ -198,10 +198,15 @@ export function initCanvas(root: HTMLElement) {
     const pad = Math.min(56, w * 0.06);
     const top = headerH(); // room for the header
     const bottom = 68;
-    const k = clamp(Math.min((w - pad * 2) / box.w, (h - top - bottom) / box.h), minZoom(), maxZoom);
+    let k = clamp(Math.min((w - pad * 2) / box.w, (h - top - bottom) / box.h), minZoom(), maxZoom);
+    // phones: the sector overview would shrink to unreadable cards; keep them legible, centred, and let the
+    // reader pan (Fit still shows everything)
+    const phoneOverview = box === overview && w < 600;
+    if (phoneOverview) k = Math.max(k, Math.min(0.62, maxZoom));
     view = {
       k,
-      x: (w - box.w * k) / 2 - box.x * k,
+      // phones start at the left edge of the sectors (Households and Government), not cut through the middle
+      x: phoneOverview && box.w * k > w ? pad - box.x * k : (w - box.w * k) / 2 - box.x * k,
       y: top + (h - top - bottom - box.h * k) / 2 - box.y * k,
     };
     apply(box);
