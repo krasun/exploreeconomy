@@ -8,6 +8,7 @@ and every figure links to its source.
 Countries, each an interactive map of sectors and money flows:
 
 - **Australia, 2025**: [ExploreEconomy.com/australia](https://ExploreEconomy.com/australia)
+- **Canada, 2025**: [ExploreEconomy.com/canada](https://ExploreEconomy.com/canada)
 - **Denmark, 2025**: [ExploreEconomy.com/denmark](https://ExploreEconomy.com/denmark)
 - **Estonia, 2025**: [ExploreEconomy.com/estonia](https://ExploreEconomy.com/estonia)
 - **France, 2025**: [ExploreEconomy.com/france](https://ExploreEconomy.com/france)

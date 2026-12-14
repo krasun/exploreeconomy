@@ -1,0 +1,4498 @@
+{
+  "slug": "canada",
+  "title": "Canada",
+  "description": "Sectors of the Canadian economy and the money flowing between them, from official 2025 data.",
+  "dataset": "canada-2025",
+  "caption": "2025 · GDP {gdp_nominal}",
+  "nodes": [
+    {
+      "id": "government",
+      "title": "Government",
+      "icon": "landmark",
+      "x": 700,
+      "y": 0,
+      "w": 470,
+      "h": 210,
+      "summary": "Ottawa, ten provinces, three territories, municipalities, Indigenous governments and the CPP and QPP. Provinces spend most of the money",
+      "body": [
+        "In 2025 all levels of government together took in {general_government_total_revenue} and spent {general_government_total_expenditure} on current spending; after investment they borrowed {general_government_deficit}, {general_government_deficit_pct_gdp} of GDP (national accounts, calendar year).",
+        "Canada is one of the most decentralised federations. Provinces, territories and local governments do {provincial_local_share_of_spending} of all government spending, including {provincial_share_health} of health and {provincial_share_education} of education (fiscal year 2025/26). Ottawa collects more tax than it spends on its own programs and sends the difference to the provinces: the Canada Health Transfer ({cht_2025_26}), the Canada Social Transfer ({cst_2025_26}) and Equalization ({equalization_2025_26}) for poorer provinces, {major_transfers_2025_26} in 2025-26.",
+        "Taxes and social contributions came to {total_tax_revenue}, {tax_burden_pct_gdp} of GDP. Personal income tax ({income_tax_on_wages}) is the largest, then sales taxes ({vat}: GST, HST and provincial sales taxes) and corporate income tax ({corporate_tax}).",
+        "The federal government ran a deficit of {federal_deficit_2025_26} in fiscal 2025-26 (preliminary). Gross debt of all governments is {gross_public_debt_pct_gdp} of GDP, but net of the assets that the CPP, QPP and other public funds hold it is only {net_public_debt_pct_gdp}."
+      ],
+      "stats": [
+        {
+          "label": "Revenue",
+          "value": "{general_government_total_revenue}"
+        },
+        {
+          "label": "Current spending",
+          "value": "{general_government_total_expenditure}"
+        },
+        {
+          "label": "Net borrowing",
+          "value": "{general_government_deficit}"
+        },
+        {
+          "label": "Tax burden",
+          "value": "{tax_burden_pct_gdp} of GDP"
+        },
+        {
+          "label": "Federal transfers to provinces, 2025-26",
+          "value": "{major_transfers_2025_26}"
+        },
+        {
+          "label": "Net debt",
+          "value": "{net_public_debt_pct_gdp} of GDP"
+        }
+      ],
+      "effects": [
+        {
+          "label": "Leaks abroad as imports",
+          "value": "{io_import_content_government_consumption}"
+        },
+        {
+          "label": "Stays as Canadian value added",
+          "value": "{io_domestic_va_share_government_consumption}"
+        },
+        {
+          "label": "Ends up as wages",
+          "value": "{io_compensation_share_government_consumption}"
+        },
+        {
+          "label": "Jobs supported",
+          "value": "{io_jobs_per_million_government_consumption}",
+          "note": "estimate, 2024 prices"
+        },
+        {
+          "label": "C$1 more infrastructure → GDP",
+          "value": "{multiplier_infrastructure_fin}",
+          "note": "Finance Canada model, 2009"
+        },
+        {
+          "label": "C$1 more for low-income households → GDP",
+          "value": "{multiplier_low_income_fin}",
+          "note": "Finance Canada model, 2009"
+        },
+        {
+          "label": "C$1 income-tax cut → GDP",
+          "value": "{multiplier_income_tax_fin}",
+          "note": "Finance Canada model, 2009"
+        }
+      ],
+      "effectsNote": "Per dollar of government consumption. Ratios computed from Statistics Canada's 2024 input-output table (the latest), including supply chains. Jobs use StatCan's 2023 job coefficients and count part-time jobs and the self-employed. Multipliers are the second-year effects in the Department of Finance's Budget 2009 table, the latest it has published; model estimates, not measured effects.",
+      "people": "{public_sector_employees} public-sector employees"
+    },
+    {
+      "id": "households",
+      "title": "Households",
+      "icon": "users",
+      "x": 0,
+      "y": 420,
+      "w": 470,
+      "h": 220,
+      "summary": "They earn, spend, pay income tax and CPP contributions, and carry some of the world's highest mortgage debt",
+      "body": [
+        "{population_mean} people lived in Canada in mid-2025. The population grew by {population_added_2023} in 2023 ({population_growth_2023}), driven by temporary residents (international students and workers), and by only {population_added_2025} in 2025 ({population_growth_2025}) after Ottawa cut immigration and study-permit targets.",
+        "{employed_persons} people work, {self_employed_persons} of them self-employed; unemployment averaged {unemployment_rate}. Households spent {private_consumption}, {private_consumption%gdp_nominal} of GDP, and saved {household_saving_rate} of their disposable income.",
+        "They owe {household_debt}, {household_debt_to_income} of disposable income, {household_housing_debt} of it on mortgages. Their net worth is {household_net_worth}, much of it in homes and land ({household_real_estate})."
+      ],
+      "stats": [
+        {
+          "label": "Population",
+          "value": "{population_mean}"
+        },
+        {
+          "label": "Employed",
+          "value": "{employed_persons}"
+        },
+        {
+          "label": "Consumption",
+          "value": "{private_consumption}"
+        },
+        {
+          "label": "GDP per person",
+          "value": "{gdp_per_capita}"
+        },
+        {
+          "label": "Saving rate",
+          "value": "{household_saving_rate}"
+        },
+        {
+          "label": "Household debt",
+          "value": "{household_debt}"
+        },
+        {
+          "label": "Debt to disposable income",
+          "value": "{household_debt_to_income}"
+        },
+        {
+          "label": "Debt service ratio",
+          "value": "{household_debt_service_ratio}"
+        }
+      ],
+      "effects": [
+        {
+          "label": "Leaks abroad as imports",
+          "value": "{io_import_content_private_consumption}"
+        },
+        {
+          "label": "Stays as Canadian value added",
+          "value": "{io_domestic_va_share_private_consumption}"
+        },
+        {
+          "label": "Ends up as wages",
+          "value": "{io_compensation_share_private_consumption}"
+        },
+        {
+          "label": "Jobs supported",
+          "value": "{io_jobs_per_million_private_consumption}",
+          "note": "estimate, 2024 prices"
+        },
+        {
+          "label": "their spending → imports",
+          "value": "{private_consumption*io_import_content_private_consumption}"
+        }
+      ],
+      "effectsNote": "Per dollar households spend. Ratios computed from Statistics Canada's 2024 input-output table (the latest), including supply chains. Jobs use StatCan's 2023 job coefficients and count part-time jobs and the self-employed. Taxes on imported products count as taxes here, not imports.",
+      "people": "{employed_persons} employed of {population_mean} people"
+    },
+    {
+      "id": "businesses",
+      "title": "Businesses",
+      "icon": "factory",
+      "x": 1400,
+      "y": 420,
+      "w": 470,
+      "h": 220,
+      "summary": "From oil sands and car plants to banks, miners and grocers; most sell into one market, the United States",
+      "body": [
+        "Businesses and the self-employed earned an operating surplus and mixed income of {gross_operating_surplus_and_mixed_income}; employees were paid {compensation_of_employees_total} in all, including employers' contributions.",
+        "Business investment was {business_investment}: {residential_investment} in housing (including renovations and transaction costs), {nonres_investment} in plants, machinery and equipment and only {ipp_investment} in software and R&D. Low investment in machinery and ideas is a large part of Canada's productivity gap with the US.",
+        "In 2025 the US put tariffs on Canadian steel, aluminum, cars and other goods not covered by the free-trade agreement (CUSMA), and Canada answered with counter-tariffs: customs duties brought in {customs_import_duties}. Goods exports to the US fell {exports_goods_us_change}."
+      ],
+      "stats": [
+        {
+          "label": "Operating surplus and mixed income",
+          "value": "{gross_operating_surplus_and_mixed_income}"
+        },
+        {
+          "label": "Business investment",
+          "value": "{business_investment}"
+        },
+        {
+          "label": "Exports",
+          "value": "{exports_goods_services}"
+        },
+        {
+          "label": "Bank loans",
+          "value": "{business_bank_credit}"
+        },
+        {
+          "label": "Debt (loans and bonds)",
+          "value": "{business_debt}"
+        }
+      ],
+      "effects": [
+        {
+          "label": "Leaks abroad as imports",
+          "value": "{io_import_content_investment}"
+        },
+        {
+          "label": "Stays as Canadian value added",
+          "value": "{io_domestic_va_share_investment}"
+        },
+        {
+          "label": "Ends up as wages",
+          "value": "{io_compensation_share_investment}"
+        },
+        {
+          "label": "Jobs supported",
+          "value": "{io_jobs_per_million_investment}",
+          "note": "estimate, 2024 prices"
+        }
+      ],
+      "effectsNote": "Per dollar of investment. Ratios computed from Statistics Canada's 2024 input-output table (the latest), including supply chains. Jobs use StatCan's 2023 job coefficients and count part-time jobs and the self-employed.",
+      "people": "{emp_total} jobs in all industries, {self_employed_persons} self-employed"
+    },
+    {
+      "id": "banks",
+      "title": "Banks, pensions and markets",
+      "icon": "vault",
+      "x": 700,
+      "y": 860,
+      "w": 470,
+      "h": 210,
+      "summary": "Six big banks hold most mortgages; the CPP fund and the big public pension plans invest worldwide",
+      "body": [
+        "The Bank of Canada cut its policy rate from {policy_rate_start_2025} to {policy_rate_year_end} during 2025 as tariffs hit the economy.",
+        "Banking is dominated by the Big Six (RBC, TD, Scotiabank, BMO, CIBC and National Bank). Chartered banks hold {household_mortgage_debt_banks} of residential mortgages, {mortgage_bank_share} of the total; credit unions such as Desjardins hold {household_mortgage_debt_credit_unions}. Banks lent {business_bank_credit} to companies.",
+        "Retirement savings are large and mostly managed by public pension funds. CPP Investments, which invests the Canada Pension Plan, had {cpp_investments_assets_2026} in March 2026; employer pension plans held in trust, led by the big public-sector funds (the 'Maple 8' such as the Ontario Teachers' plan and OMERS), had {pension_fund_assets}. Much of it is invested abroad."
+      ],
+      "stats": [
+        {
+          "label": "Policy rate, end-2025",
+          "value": "{policy_rate_year_end}"
+        },
+        {
+          "label": "Mortgage debt",
+          "value": "{household_housing_debt}"
+        },
+        {
+          "label": "Mortgage money advanced by banks",
+          "value": "{new_mortgages}"
+        },
+        {
+          "label": "Chartered banks' assets",
+          "value": "{chartered_banks_assets}"
+        },
+        {
+          "label": "CPP Investments, March 2026",
+          "value": "{cpp_investments_assets_2026}"
+        },
+        {
+          "label": "Trusteed pension funds",
+          "value": "{pension_fund_assets}"
+        }
+      ],
+      "people": "{mortgage_households_count_2023} families with a mortgage (2023)"
+    },
+    {
+      "id": "rest-of-world",
+      "title": "Rest of the world",
+      "icon": "globe",
+      "tone": "violet",
+      "x": 1400,
+      "y": 860,
+      "w": 470,
+      "h": 210,
+      "summary": "Buys {exports_goods_services} of Canadian goods and services, {exports_goods_services%gdp_nominal} of GDP; {exports_goods_share_us} of goods go to the US",
+      "body": [
+        "The United States bought {exports_goods_us} of Canadian goods, {exports_goods_share_us} of goods exports, and Canada ran a {goods_trade_balance_us} goods surplus with it. Crude oil ({exports_crude_oil}) is the biggest export, almost all of it piped south; since 2024 the expanded Trans Mountain pipeline also carries oil to the Pacific coast for Asian buyers.",
+        "Tariffs and uncertainty cut goods exports to the US by {exports_goods_us_change} in 2025. Gold exports ({exports_gold}) jumped with the gold price, much of it to the UK, which now buys {exports_goods_share_uk} of goods exports.",
+        "Income flows almost balance: Canadian companies and pension funds earned {fdi_income_received} on direct investment abroad, more than foreign owners took out of Canada ({fdi_income_payments}), but interest and dividends on Canadian bonds and shares held abroad ({portfolio_income_payments}) offset it. The current account had a deficit of {current_account_balance}, {current_account_pct_gdp} of GDP."
+      ],
+      "stats": [
+        {
+          "label": "Exports",
+          "value": "{exports_goods_services}"
+        },
+        {
+          "label": "Imports",
+          "value": "{imports_goods_services}"
+        },
+        {
+          "label": "Goods to the US",
+          "value": "{exports_goods_share_us}"
+        },
+        {
+          "label": "Current account",
+          "value": "{current_account_balance}"
+        },
+        {
+          "label": "FDI into Canada",
+          "value": "{fdi_into_country}"
+        },
+        {
+          "label": "Canadian FDI abroad",
+          "value": "{country_fdi_abroad}"
+        }
+      ],
+      "effects": [
+        {
+          "label": "Leaks abroad as imports",
+          "value": "{io_import_content_exports}"
+        },
+        {
+          "label": "Stays as Canadian value added",
+          "value": "{io_domestic_va_share_exports}"
+        },
+        {
+          "label": "Ends up as wages",
+          "value": "{io_compensation_share_exports}"
+        },
+        {
+          "label": "Jobs supported",
+          "value": "{io_jobs_per_million_exports}",
+          "note": "estimate, 2024 prices"
+        },
+        {
+          "label": "exports → imports used to make them",
+          "value": "{exports_goods_services*io_import_content_exports}"
+        }
+      ],
+      "effectsNote": "Per dollar of exports. Ratios computed from Statistics Canada's 2024 input-output table (the latest), including supply chains. Jobs use StatCan's 2023 job coefficients and count part-time jobs and the self-employed. Re-exports (goods imported and sent on) are left out."
+    },
+    {
+      "id": "b-welfare",
+      "variant": "item",
+      "group": "budget",
+      "tone": "blue",
+      "icon": "hand-heart",
+      "title": "Social protection",
+      "value": "{budget_welfare}",
+      "summary": "Old Age Security, CPP pensions, the Canada Child Benefit, EI, social assistance",
+      "share": "budget_welfare/budget_total",
+      "body": [
+        "Old age took {budget_old_age}: Old Age Security and the Guaranteed Income Supplement (paid by Ottawa from taxes) and CPP and QPP pensions (paid from contributions). Families and children {budget_family_children}, mostly the Canada Child Benefit and subsidised childcare; unemployment (EI) {budget_unemployment}; sickness and disability {budget_sickness_disability}; social assistance {budget_social_exclusion}.",
+        "This is the one area where Ottawa spends more than the provinces: {split_welfare_federal} federal and CPP/QPP against {split_welfare_provincial_local} provincial and local."
+      ],
+      "flowsOf": "budget_welfare",
+      "effects": [
+        {
+          "label": "C$1 more for low-income households → GDP",
+          "value": "{multiplier_low_income_fin}",
+          "note": "Finance Canada model"
+        }
+      ],
+      "effectsNote": "Multipliers are Department of Finance model estimates (Budget 2009, second year), for the whole economy, not measured effects.",
+      "x": 299,
+      "y": -628,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "b-health",
+      "variant": "item",
+      "group": "budget",
+      "tone": "blue",
+      "icon": "heart-pulse",
+      "title": "Health",
+      "value": "{budget_health}",
+      "summary": "Medicare: hospitals and doctors, run by the provinces",
+      "share": "budget_health/budget_total",
+      "body": [
+        "Health care is a provincial job: provinces and local bodies spend {split_health_provincial_local}, Ottawa directly only {split_health_federal}. Ottawa's share comes as the Canada Health Transfer ({cht_2025_26} in 2025-26), which is counted here where it is spent.",
+        "Hospitals took {budget_hospitals}, doctors and other outpatient care {budget_outpatient}, drugs and medical products {budget_medical_products}. Hospitals are part of government in Canada; most doctors are private businesses billing the provincial plans. Households also pay {cons_health} out of pocket, mostly for drugs and dental care."
+      ],
+      "flowsOf": "budget_health",
+      "x": 623,
+      "y": -628,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "b-education",
+      "variant": "item",
+      "group": "budget",
+      "tone": "blue",
+      "icon": "graduation-cap",
+      "title": "Education",
+      "value": "{budget_education}",
+      "summary": "Public schools, colleges and universities, run by the provinces",
+      "share": "budget_education/budget_total",
+      "body": [
+        "Schools took {budget_primary_secondary}, universities {budget_university} and colleges {budget_college}. Provinces and school boards spend {split_education_provincial_local} of it; Ottawa {split_education_federal}.",
+        "Universities and colleges also earned {gfs_tuition} from tuition and fees, much of it from international students."
+      ],
+      "flowsOf": "budget_education",
+      "x": 947,
+      "y": -628,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "b-admin",
+      "variant": "item",
+      "group": "budget",
+      "tone": "blue",
+      "icon": "scale",
+      "title": "Administration and public order",
+      "value": "{budget_public_order}",
+      "summary": "Police, courts, prisons, tax collection, foreign aid",
+      "share": "budget_public_order/budget_total",
+      "body": [
+        "Police cost {budget_police}, courts {budget_law_courts} and prisons {budget_prisons}. General public services without debt interest took {budget_public_admin}. Official statistics put interest on the public debt under general services; here it is shown on its own."
+      ],
+      "flowsOf": "budget_public_order",
+      "x": 1271,
+      "y": -628,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "b-economic",
+      "variant": "item",
+      "group": "budget",
+      "tone": "blue",
+      "icon": "train-front",
+      "title": "Economic affairs",
+      "value": "{budget_infrastructure}",
+      "summary": "Roads and transit, energy, farm support, business programs",
+      "share": "budget_infrastructure/budget_total",
+      "body": [
+        "Transport took {budget_transport}, agriculture, forestry and fishing {budget_agriculture}, fuel and energy {budget_fuel_energy}, and general economic and labour programs {budget_economic_general}. Provinces and municipalities spend {split_infrastructure_provincial_local} of the total."
+      ],
+      "flowsOf": "budget_infrastructure",
+      "effects": [
+        {
+          "label": "C$1 more infrastructure → GDP",
+          "value": "{multiplier_infrastructure_fin}",
+          "note": "Finance Canada model"
+        }
+      ],
+      "effectsNote": "Multipliers are Department of Finance model estimates (Budget 2009, second year), for the whole economy, not measured effects.",
+      "x": 299,
+      "y": -408,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "b-other",
+      "variant": "item",
+      "group": "budget",
+      "tone": "blue",
+      "icon": "trees",
+      "title": "Environment, housing, culture",
+      "value": "{budget_other}",
+      "summary": "Water, waste, parks, housing programs, recreation and culture",
+      "share": "budget_other/budget_total",
+      "body": [
+        "Environmental protection took {budget_environment_all}, housing and community amenities {budget_housing_amenities_all} and recreation and culture {budget_recreation_all}, mostly through municipalities."
+      ],
+      "flowsOf": "budget_other",
+      "x": 623,
+      "y": -408,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "b-defense",
+      "variant": "item",
+      "group": "budget",
+      "tone": "blue",
+      "icon": "shield",
+      "title": "Defence",
+      "value": "{budget_defense}",
+      "summary": "Armed forces and equipment; all federal",
+      "share": "budget_defense/budget_total",
+      "body": [
+        "Defence is entirely federal: {budget_military_defence} for the military and {budget_foreign_military_aid} of military aid, mostly to Ukraine. In 2025 Ottawa raised spending to reach NATO's target of 2% of GDP, which counts more items (pensions, the Coast Guard) than this national-accounts measure."
+      ],
+      "flowsOf": "budget_defense",
+      "x": 1271,
+      "y": -408,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "b-interest",
+      "variant": "item",
+      "group": "budget",
+      "tone": "blue",
+      "icon": "percent",
+      "title": "Interest",
+      "value": "{budget_interest}",
+      "summary": "On federal and provincial bonds",
+      "share": "budget_interest/budget_total",
+      "body": [
+        "All governments together. Ottawa paid {federal_interest} and the provinces {provincial_interest} in calendar 2025 (national accounts)."
+      ],
+      "flowsOf": "budget_interest",
+      "x": 947,
+      "y": -408,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "i-hightech",
+      "variant": "item",
+      "group": "industries",
+      "tone": "amber",
+      "icon": "cpu",
+      "title": "Tech (ICT sector)",
+      "value": "{va_hightech}",
+      "share": "va_hightech/va_total",
+      "summary": "Software, IT services, telecoms and electronics; {va_hightech_share_pct} of value added (2023)",
+      "body": [
+        "Statistics Canada's own ICT sector: IT services ({va_it_services}), telecoms ({va_telecom}), software publishing ({va_software_publishers}), data hosting ({va_data_hosting}) and electronics manufacturing ({va_mfg_electronics}). It cuts across the other cards and is not added to the total.",
+        "{employees_hightech} employees in electronics, telecoms and IT services earn on average {wage_hightech} a month, against {wage_total} across all industries."
+      ],
+      "effects": [
+        {
+          "label": "Closest proxy: information and culture, import content",
+          "value": "{io_import_content_industry_ict}"
+        },
+        {
+          "label": "Canadian value added",
+          "value": "{io_domestic_va_share_industry_ict}"
+        },
+        {
+          "label": "Years of pay for an average home",
+          "value": "{mortgage_years_pay_hightech}",
+          "note": "pay per employee"
+        }
+      ],
+      "effectsNote": "The ICT sector is not separate in the multipliers; information and cultural industries are shown. Value added is 2023, the latest year at current prices; jobs (national accounts, employees and self-employed) and pay (payroll survey) are 2025. Home: CREA average price, December 2025 ÷ a year of average pay here.",
+      "people": "{employees_hightech} employees · {wage_hightech}",
+      "stats": [
+        {
+          "label": "Employees (334, 517, 5415)",
+          "value": "{employees_hightech}"
+        },
+        {
+          "label": "Average pay",
+          "value": "{wage_hightech}"
+        },
+        {
+          "label": "Wage bill",
+          "value": "{wagebill_hightech}"
+        },
+        {
+          "label": "Share of value added",
+          "value": "{va_hightech_share_pct}"
+        }
+      ],
+      "x": 2082,
+      "y": 31,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "i-public",
+      "variant": "item",
+      "group": "industries",
+      "tone": "green",
+      "icon": "graduation-cap",
+      "title": "Public services",
+      "value": "{va_public_services}",
+      "summary": "Hospitals, schools, universities and public administration",
+      "share": "va_public_services/va_total",
+      "body": [
+        "Health care and social assistance added {va_health_social}, education {va_education} and public administration {va_public_admin_defence}. It is the biggest employer: {emp_public_services} jobs, {emp_hospitals} of them on hospital payrolls and {emp_schools} in schools.",
+        "Provinces run most of it: provincial administration employs {emp_provincial_admin} and local governments {emp_local_admin}, against {emp_federal_admin} in federal administration."
+      ],
+      "effects": [
+        {
+          "label": "Years of pay for an average home",
+          "value": "{mortgage_years_pay_public_services}",
+          "note": "pay per employee"
+        }
+      ],
+      "effectsNote": "No input-output ratios for this industry on its own. Value added is 2023, the latest year at current prices; jobs (national accounts, employees and self-employed) and pay (payroll survey) are 2025. Home: CREA average price, December 2025 ÷ a year of average pay here.",
+      "people": "{emp_public_services} jobs · {wage_public_services}",
+      "stats": [
+        {
+          "label": "Jobs (incl. self-employed)",
+          "value": "{emp_public_services}"
+        },
+        {
+          "label": "Payroll employees",
+          "value": "{empjobs_public_services}"
+        },
+        {
+          "label": "Average pay",
+          "value": "{wage_public_services}"
+        },
+        {
+          "label": "Wage bill",
+          "value": "{wagebill_public_services}"
+        }
+      ],
+      "x": 2406,
+      "y": 31,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "i-realestate",
+      "variant": "item",
+      "group": "industries",
+      "tone": "green",
+      "icon": "building",
+      "title": "Real estate",
+      "value": "{va_real_estate}",
+      "summary": "Landlords, agents, and the rent owners would pay themselves",
+      "share": "va_real_estate/va_total",
+      "body": [
+        "Most of it, {va_ownership_dwellings}, is the imputed rent of owner-occupied homes, which nobody actually pays.",
+        "Banks lent {credit_real_estate_2025q4} to real estate firms and {credit_construction_2025q4} to builders, developers and contractors (end-2025)."
+      ],
+      "effects": [
+        {
+          "label": "Years of pay for an average home",
+          "value": "{mortgage_years_pay_real_estate}",
+          "note": "pay per employee"
+        }
+      ],
+      "effectsNote": "No input-output ratios for this industry on its own. Value added is 2023, the latest year at current prices; jobs (national accounts, employees and self-employed) and pay (payroll survey) are 2025. Home: CREA average price, December 2025 ÷ a year of average pay here.",
+      "people": "{emp_real_estate} jobs · {wage_real_estate}",
+      "stats": [
+        {
+          "label": "Jobs (incl. self-employed)",
+          "value": "{emp_real_estate}"
+        },
+        {
+          "label": "Payroll employees",
+          "value": "{empjobs_real_estate}"
+        },
+        {
+          "label": "Average pay",
+          "value": "{wage_real_estate}"
+        },
+        {
+          "label": "Wage bill",
+          "value": "{wagebill_real_estate}"
+        },
+        {
+          "label": "Bank loans, end-2025",
+          "value": "{credit_real_estate_2025q4}"
+        }
+      ],
+      "x": 2730,
+      "y": 31,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "i-manufacturing",
+      "variant": "item",
+      "group": "industries",
+      "tone": "green",
+      "icon": "factory",
+      "title": "Manufacturing",
+      "value": "{va_manufacturing}",
+      "summary": "Cars and parts, food, refineries, chemicals, metals, aerospace",
+      "share": "va_manufacturing/va_total",
+      "body": [
+        "Food added {va_mfg_food}, chemicals {va_mfg_chemicals}, oil refining {va_mfg_refining}, machinery {va_mfg_machinery}, primary metals {va_mfg_primary_metals}, aerospace {va_mfg_aerospace} and cars and parts {va_mfg_auto} (2023).",
+        "The car industry in southern Ontario (assembly plants of Toyota, Honda, GM, Ford and Stellantis, and parts makers) employs {emp_auto}. It is tightly bound to US plants: parts cross the border several times, so a dollar of car output uses {io_import_content_industry_auto} of imports. US tariffs on non-US content hit it hard in 2025."
+      ],
+      "effects": [
+        {
+          "label": "Import content",
+          "value": "{io_import_content_industry_manufacturing}"
+        },
+        {
+          "label": "Canadian value added",
+          "value": "{io_domestic_va_share_industry_manufacturing}"
+        },
+        {
+          "label": "Wages",
+          "value": "{io_compensation_share_industry_manufacturing}"
+        },
+        {
+          "label": "Jobs supported",
+          "value": "{io_jobs_per_million_industry_manufacturing}",
+          "note": "per C$1m of output, 2023"
+        },
+        {
+          "label": "Output multiplier",
+          "value": "{io_output_multiplier_industry_manufacturing}"
+        },
+        {
+          "label": "Years of pay for an average home",
+          "value": "{mortgage_years_pay_manufacturing}",
+          "note": "pay per employee"
+        }
+      ],
+      "effectsNote": "Per dollar of this industry's output: Statistics Canada's 2023 input-output multipliers (direct + indirect), averaged over its detail industries. Value added is 2023, the latest year at current prices; jobs (national accounts, employees and self-employed) and pay (payroll survey) are 2025. Home: CREA average price, December 2025 ÷ a year of average pay here.",
+      "people": "{emp_manufacturing} jobs · {wage_manufacturing}",
+      "stats": [
+        {
+          "label": "Jobs (incl. self-employed)",
+          "value": "{emp_manufacturing}"
+        },
+        {
+          "label": "Payroll employees",
+          "value": "{empjobs_manufacturing}"
+        },
+        {
+          "label": "Average pay",
+          "value": "{wage_manufacturing}"
+        },
+        {
+          "label": "Wage bill",
+          "value": "{wagebill_manufacturing}"
+        },
+        {
+          "label": "Bank loans, end-2025",
+          "value": "{credit_manufacturing_2025q4}"
+        }
+      ],
+      "x": 2082,
+      "y": 251,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "i-wholesale",
+      "variant": "item",
+      "group": "industries",
+      "tone": "green",
+      "icon": "store",
+      "title": "Wholesale and retail",
+      "value": "{va_wholesale_retail}",
+      "summary": "Wholesalers, car dealers, grocers and other shops",
+      "share": "va_wholesale_retail/va_total",
+      "body": [
+        "Wholesale added {va_wholesale} and retail {va_retail}. Retail employs {emp_retail}, many part-time, which pulls down average pay.",
+        "Ripple effects are for wholesale trade."
+      ],
+      "effects": [
+        {
+          "label": "Import content",
+          "value": "{io_import_content_industry_wholesale}"
+        },
+        {
+          "label": "Canadian value added",
+          "value": "{io_domestic_va_share_industry_wholesale}"
+        },
+        {
+          "label": "Wages",
+          "value": "{io_compensation_share_industry_wholesale}"
+        },
+        {
+          "label": "Jobs supported",
+          "value": "{io_jobs_per_million_industry_wholesale}",
+          "note": "per C$1m of output, 2023"
+        },
+        {
+          "label": "Output multiplier",
+          "value": "{io_output_multiplier_industry_wholesale}"
+        },
+        {
+          "label": "Years of pay for an average home",
+          "value": "{mortgage_years_pay_wholesale_retail}",
+          "note": "pay per employee"
+        }
+      ],
+      "effectsNote": "Per dollar of this industry's output: Statistics Canada's 2023 input-output multipliers (direct + indirect), averaged over its detail industries. Value added is 2023, the latest year at current prices; jobs (national accounts, employees and self-employed) and pay (payroll survey) are 2025. Home: CREA average price, December 2025 ÷ a year of average pay here.",
+      "people": "{emp_wholesale_retail} jobs · {wage_wholesale_retail}",
+      "stats": [
+        {
+          "label": "Jobs (incl. self-employed)",
+          "value": "{emp_wholesale_retail}"
+        },
+        {
+          "label": "Payroll employees",
+          "value": "{empjobs_wholesale_retail}"
+        },
+        {
+          "label": "Average pay",
+          "value": "{wage_wholesale_retail}"
+        },
+        {
+          "label": "Wage bill",
+          "value": "{wagebill_wholesale_retail}"
+        },
+        {
+          "label": "Bank loans, end-2025",
+          "value": "{credit_wholesale_retail_2025q4}"
+        }
+      ],
+      "x": 2406,
+      "y": 251,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "i-business",
+      "variant": "item",
+      "group": "industries",
+      "tone": "green",
+      "icon": "briefcase",
+      "title": "Business services",
+      "value": "{va_business_services}",
+      "summary": "Law, accounting, engineering, IT consulting, R&D, staffing",
+      "share": "va_business_services/va_total",
+      "body": [
+        "Professional, scientific and technical services added {va_professional}, including computer systems design ({va_it_services}, {emp_it_services} employees). Administrative and support services added {va_admin_support}, staffing agencies {va_temp_agencies}.",
+        "Ripple effects are for professional, scientific and technical services."
+      ],
+      "effects": [
+        {
+          "label": "Import content",
+          "value": "{io_import_content_industry_professional_scientific}"
+        },
+        {
+          "label": "Canadian value added",
+          "value": "{io_domestic_va_share_industry_professional_scientific}"
+        },
+        {
+          "label": "Wages",
+          "value": "{io_compensation_share_industry_professional_scientific}"
+        },
+        {
+          "label": "Jobs supported",
+          "value": "{io_jobs_per_million_industry_professional_scientific}",
+          "note": "per C$1m of output, 2023"
+        },
+        {
+          "label": "Output multiplier",
+          "value": "{io_output_multiplier_industry_professional_scientific}"
+        },
+        {
+          "label": "Years of pay for an average home",
+          "value": "{mortgage_years_pay_business_services}",
+          "note": "pay per employee"
+        }
+      ],
+      "effectsNote": "Per dollar of this industry's output: Statistics Canada's 2023 input-output multipliers (direct + indirect), averaged over its detail industries. Value added is 2023, the latest year at current prices; jobs (national accounts, employees and self-employed) and pay (payroll survey) are 2025. Home: CREA average price, December 2025 ÷ a year of average pay here.",
+      "people": "{emp_business_services} jobs · {wage_business_services}",
+      "stats": [
+        {
+          "label": "Jobs (incl. self-employed)",
+          "value": "{emp_business_services}"
+        },
+        {
+          "label": "Payroll employees",
+          "value": "{empjobs_business_services}"
+        },
+        {
+          "label": "Average pay",
+          "value": "{wage_business_services}"
+        },
+        {
+          "label": "Wage bill",
+          "value": "{wagebill_business_services}"
+        },
+        {
+          "label": "Bank loans, end-2025",
+          "value": "{credit_services_2025q4}"
+        }
+      ],
+      "x": 2730,
+      "y": 251,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "i-mining",
+      "variant": "item",
+      "group": "industries",
+      "tone": "green",
+      "icon": "flame",
+      "title": "Oil, gas, mining and utilities",
+      "value": "{va_mining_energy}",
+      "summary": "Oil sands, conventional oil and gas, potash, gold, hydro power",
+      "share": "va_mining_energy/va_total",
+      "body": [
+        "Oil and gas extraction added {va_oil_gas} in 2023, {va_oil_sands} of it from the Alberta oil sands; mining {va_mining}, support services {va_mining_support} and utilities {va_utilities}, mostly hydro power. Statistics Canada's wider energy sector, with pipelines and refining, was {va_energy_share_pct} of value added.",
+        "It is capital-heavy and pays the highest wages, {wage_mining_energy} a month on average; oil and gas extraction pays {wage_oil_gas}. Provinces collect royalties on the resources: oil and gas royalties came to {oil_gas_royalties} (2025/26)."
+      ],
+      "effects": [
+        {
+          "label": "Import content",
+          "value": "{io_import_content_industry_mining_oil_gas}"
+        },
+        {
+          "label": "Canadian value added",
+          "value": "{io_domestic_va_share_industry_mining_oil_gas}"
+        },
+        {
+          "label": "Wages",
+          "value": "{io_compensation_share_industry_mining_oil_gas}"
+        },
+        {
+          "label": "Jobs supported",
+          "value": "{io_jobs_per_million_industry_mining_oil_gas}",
+          "note": "per C$1m of output, 2023"
+        },
+        {
+          "label": "Output multiplier",
+          "value": "{io_output_multiplier_industry_mining_oil_gas}"
+        },
+        {
+          "label": "Years of pay for an average home",
+          "value": "{mortgage_years_pay_mining_energy}",
+          "note": "pay per employee"
+        }
+      ],
+      "effectsNote": "Per dollar of this industry's output: Statistics Canada's 2023 input-output multipliers (direct + indirect), averaged over its detail industries. Value added is 2023, the latest year at current prices; jobs (national accounts, employees and self-employed) and pay (payroll survey) are 2025. Home: CREA average price, December 2025 ÷ a year of average pay here.",
+      "people": "{emp_mining_energy} jobs · {wage_mining_energy}",
+      "stats": [
+        {
+          "label": "Jobs (incl. self-employed)",
+          "value": "{emp_mining_energy}"
+        },
+        {
+          "label": "Payroll employees",
+          "value": "{empjobs_mining_energy}"
+        },
+        {
+          "label": "Average pay",
+          "value": "{wage_mining_energy}"
+        },
+        {
+          "label": "Wage bill",
+          "value": "{wagebill_mining_energy}"
+        },
+        {
+          "label": "Bank loans, end-2025",
+          "value": "{credit_oil_gas_2025q4}"
+        }
+      ],
+      "x": 2082,
+      "y": 471,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "i-construction",
+      "variant": "item",
+      "group": "industries",
+      "tone": "green",
+      "icon": "hard-hat",
+      "title": "Construction",
+      "value": "{va_construction}",
+      "summary": "Homes, roads and transit, pipelines and plants",
+      "share": "va_construction/va_total",
+      "body": [
+        "{emp_construction} jobs, many self-employed contractors. Housing is the biggest part: builders started {housing_starts_2025} homes in 2025, {housing_starts_apartments_2025} of them apartments."
+      ],
+      "effects": [
+        {
+          "label": "Import content",
+          "value": "{io_import_content_industry_construction}"
+        },
+        {
+          "label": "Canadian value added",
+          "value": "{io_domestic_va_share_industry_construction}"
+        },
+        {
+          "label": "Wages",
+          "value": "{io_compensation_share_industry_construction}"
+        },
+        {
+          "label": "Jobs supported",
+          "value": "{io_jobs_per_million_industry_construction}",
+          "note": "per C$1m of output, 2023"
+        },
+        {
+          "label": "Output multiplier",
+          "value": "{io_output_multiplier_industry_construction}"
+        },
+        {
+          "label": "Years of pay for an average home",
+          "value": "{mortgage_years_pay_construction}",
+          "note": "pay per employee"
+        }
+      ],
+      "effectsNote": "Per dollar of this industry's output: Statistics Canada's 2023 input-output multipliers (direct + indirect), averaged over its detail industries. Value added is 2023, the latest year at current prices; jobs (national accounts, employees and self-employed) and pay (payroll survey) are 2025. Home: CREA average price, December 2025 ÷ a year of average pay here.",
+      "people": "{emp_construction} jobs · {wage_construction}",
+      "stats": [
+        {
+          "label": "Jobs (incl. self-employed)",
+          "value": "{emp_construction}"
+        },
+        {
+          "label": "Payroll employees",
+          "value": "{empjobs_construction}"
+        },
+        {
+          "label": "Average pay",
+          "value": "{wage_construction}"
+        },
+        {
+          "label": "Wage bill",
+          "value": "{wagebill_construction}"
+        },
+        {
+          "label": "Bank loans, end-2025",
+          "value": "{credit_construction_2025q4}"
+        }
+      ],
+      "x": 2406,
+      "y": 471,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "i-finance",
+      "variant": "item",
+      "group": "industries",
+      "tone": "green",
+      "icon": "landmark",
+      "title": "Finance and insurance",
+      "value": "{va_finance}",
+      "summary": "The Big Six banks, insurers, asset and pension managers",
+      "share": "va_finance/va_total",
+      "body": [
+        "Banking and other deposit-taking added {va_banking}, insurers {va_insurance} and asset managers, brokers and other financial auxiliaries {va_financial_auxiliaries} (2023). Banks and credit unions employ {emp_banking}.",
+        "The savings pension funds manage are on the Banks, pensions and markets card."
+      ],
+      "effects": [
+        {
+          "label": "Import content",
+          "value": "{io_import_content_industry_finance}"
+        },
+        {
+          "label": "Canadian value added",
+          "value": "{io_domestic_va_share_industry_finance}"
+        },
+        {
+          "label": "Wages",
+          "value": "{io_compensation_share_industry_finance}"
+        },
+        {
+          "label": "Jobs supported",
+          "value": "{io_jobs_per_million_industry_finance}",
+          "note": "per C$1m of output, 2023"
+        },
+        {
+          "label": "Output multiplier",
+          "value": "{io_output_multiplier_industry_finance}"
+        },
+        {
+          "label": "Years of pay for an average home",
+          "value": "{mortgage_years_pay_finance}",
+          "note": "pay per employee"
+        }
+      ],
+      "effectsNote": "Per dollar of this industry's output: Statistics Canada's 2023 input-output multipliers (direct + indirect), averaged over its detail industries. Value added is 2023, the latest year at current prices; jobs (national accounts, employees and self-employed) and pay (payroll survey) are 2025. Home: CREA average price, December 2025 ÷ a year of average pay here.",
+      "people": "{emp_finance} jobs · {wage_finance}",
+      "stats": [
+        {
+          "label": "Jobs (incl. self-employed)",
+          "value": "{emp_finance}"
+        },
+        {
+          "label": "Payroll employees",
+          "value": "{empjobs_finance}"
+        },
+        {
+          "label": "Average pay",
+          "value": "{wage_finance}"
+        },
+        {
+          "label": "Wage bill",
+          "value": "{wagebill_finance}"
+        }
+      ],
+      "x": 2730,
+      "y": 471,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "i-transport",
+      "variant": "item",
+      "group": "industries",
+      "tone": "green",
+      "icon": "ship",
+      "title": "Transport and logistics",
+      "value": "{va_transport}",
+      "summary": "Rail, trucking, pipelines, airlines, ports",
+      "share": "va_transport/va_total",
+      "body": [
+        "Trucking added {va_trucking}, airlines {va_air_transport}, rail (CN and CPKC) {va_rail} and pipelines {va_pipelines} (2023). Most trade with the US moves by truck, rail and pipeline."
+      ],
+      "effects": [
+        {
+          "label": "Import content",
+          "value": "{io_import_content_industry_transport}"
+        },
+        {
+          "label": "Canadian value added",
+          "value": "{io_domestic_va_share_industry_transport}"
+        },
+        {
+          "label": "Wages",
+          "value": "{io_compensation_share_industry_transport}"
+        },
+        {
+          "label": "Jobs supported",
+          "value": "{io_jobs_per_million_industry_transport}",
+          "note": "per C$1m of output, 2023"
+        },
+        {
+          "label": "Output multiplier",
+          "value": "{io_output_multiplier_industry_transport}"
+        },
+        {
+          "label": "Years of pay for an average home",
+          "value": "{mortgage_years_pay_transport}",
+          "note": "pay per employee"
+        }
+      ],
+      "effectsNote": "Per dollar of this industry's output: Statistics Canada's 2023 input-output multipliers (direct + indirect), averaged over its detail industries. Value added is 2023, the latest year at current prices; jobs (national accounts, employees and self-employed) and pay (payroll survey) are 2025. Home: CREA average price, December 2025 ÷ a year of average pay here.",
+      "people": "{emp_transport} jobs · {wage_transport}",
+      "stats": [
+        {
+          "label": "Jobs (incl. self-employed)",
+          "value": "{emp_transport}"
+        },
+        {
+          "label": "Payroll employees",
+          "value": "{empjobs_transport}"
+        },
+        {
+          "label": "Average pay",
+          "value": "{wage_transport}"
+        },
+        {
+          "label": "Wage bill",
+          "value": "{wagebill_transport}"
+        },
+        {
+          "label": "Bank loans, end-2025",
+          "value": "{credit_transport_utilities_2025q4}"
+        }
+      ],
+      "x": 2082,
+      "y": 691,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "i-infocomm",
+      "variant": "item",
+      "group": "industries",
+      "tone": "green",
+      "icon": "network",
+      "title": "Information and culture",
+      "value": "{va_info_comm}",
+      "summary": "Telecoms, software publishers, media, data centres",
+      "share": "va_info_comm/va_total",
+      "body": [
+        "Telecoms added {va_telecom}, software publishers {va_software_publishers} and data processing and hosting {va_data_hosting} (2023). Three national carriers (Bell, Rogers, Telus) dominate telecoms. IT consulting is counted in business services."
+      ],
+      "effects": [
+        {
+          "label": "Import content",
+          "value": "{io_import_content_industry_ict}"
+        },
+        {
+          "label": "Canadian value added",
+          "value": "{io_domestic_va_share_industry_ict}"
+        },
+        {
+          "label": "Wages",
+          "value": "{io_compensation_share_industry_ict}"
+        },
+        {
+          "label": "Jobs supported",
+          "value": "{io_jobs_per_million_industry_ict}",
+          "note": "per C$1m of output, 2023"
+        },
+        {
+          "label": "Output multiplier",
+          "value": "{io_output_multiplier_industry_ict}"
+        },
+        {
+          "label": "Years of pay for an average home",
+          "value": "{mortgage_years_pay_info_comm}",
+          "note": "pay per employee"
+        }
+      ],
+      "effectsNote": "Per dollar of this industry's output: Statistics Canada's 2023 input-output multipliers (direct + indirect), averaged over its detail industries. Value added is 2023, the latest year at current prices; jobs (national accounts, employees and self-employed) and pay (payroll survey) are 2025. Home: CREA average price, December 2025 ÷ a year of average pay here.",
+      "people": "{emp_info_comm} jobs · {wage_info_comm}",
+      "stats": [
+        {
+          "label": "Jobs (incl. self-employed)",
+          "value": "{emp_info_comm}"
+        },
+        {
+          "label": "Payroll employees",
+          "value": "{empjobs_info_comm}"
+        },
+        {
+          "label": "Average pay",
+          "value": "{wage_info_comm}"
+        },
+        {
+          "label": "Wage bill",
+          "value": "{wagebill_info_comm}"
+        }
+      ],
+      "x": 2406,
+      "y": 691,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "i-other",
+      "variant": "item",
+      "group": "industries",
+      "tone": "green",
+      "icon": "layers",
+      "title": "Other services",
+      "value": "{va_other}",
+      "summary": "Arts, recreation, repairs, personal services, non-profits",
+      "share": "va_other/va_total",
+      "body": [],
+      "effects": [
+        {
+          "label": "Years of pay for an average home",
+          "value": "{mortgage_years_pay_other}",
+          "note": "pay per employee"
+        }
+      ],
+      "effectsNote": "No input-output ratios for this industry on its own. Value added is 2023, the latest year at current prices; jobs (national accounts, employees and self-employed) and pay (payroll survey) are 2025. Home: CREA average price, December 2025 ÷ a year of average pay here.",
+      "people": "{emp_other} jobs · {wage_other}",
+      "stats": [
+        {
+          "label": "Jobs (incl. self-employed)",
+          "value": "{emp_other}"
+        },
+        {
+          "label": "Payroll employees",
+          "value": "{empjobs_other}"
+        },
+        {
+          "label": "Average pay",
+          "value": "{wage_other}"
+        },
+        {
+          "label": "Wage bill",
+          "value": "{wagebill_other}"
+        }
+      ],
+      "x": 2730,
+      "y": 691,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "i-accommodation",
+      "variant": "item",
+      "group": "industries",
+      "tone": "green",
+      "icon": "utensils-crossed",
+      "title": "Hotels and restaurants",
+      "value": "{va_accommodation_food}",
+      "summary": "Restaurants, cafés and hotels; many short part-time jobs",
+      "share": "va_accommodation_food/va_total",
+      "body": [
+        "Pay is the lowest of any industry, {wage_accommodation_food} a month, mostly because many jobs are part-time.",
+        "Foreign visitors and international students spent {exports_tourism} in Canada, a service export."
+      ],
+      "effects": [
+        {
+          "label": "Import content",
+          "value": "{io_import_content_industry_accommodation_food}"
+        },
+        {
+          "label": "Canadian value added",
+          "value": "{io_domestic_va_share_industry_accommodation_food}"
+        },
+        {
+          "label": "Wages",
+          "value": "{io_compensation_share_industry_accommodation_food}"
+        },
+        {
+          "label": "Jobs supported",
+          "value": "{io_jobs_per_million_industry_accommodation_food}",
+          "note": "per C$1m of output, 2023"
+        },
+        {
+          "label": "Output multiplier",
+          "value": "{io_output_multiplier_industry_accommodation_food}"
+        },
+        {
+          "label": "Years of pay for an average home",
+          "value": "{mortgage_years_pay_accommodation_food}",
+          "note": "pay per employee"
+        }
+      ],
+      "effectsNote": "Per dollar of this industry's output: Statistics Canada's 2023 input-output multipliers (direct + indirect), averaged over its detail industries. Value added is 2023, the latest year at current prices; jobs (national accounts, employees and self-employed) and pay (payroll survey) are 2025. Home: CREA average price, December 2025 ÷ a year of average pay here.",
+      "people": "{emp_accommodation_food} jobs · {wage_accommodation_food}",
+      "stats": [
+        {
+          "label": "Jobs (incl. self-employed)",
+          "value": "{emp_accommodation_food}"
+        },
+        {
+          "label": "Payroll employees",
+          "value": "{empjobs_accommodation_food}"
+        },
+        {
+          "label": "Average pay",
+          "value": "{wage_accommodation_food}"
+        },
+        {
+          "label": "Wage bill",
+          "value": "{wagebill_accommodation_food}"
+        }
+      ],
+      "x": 2082,
+      "y": 911,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "i-agriculture",
+      "variant": "item",
+      "group": "industries",
+      "tone": "green",
+      "icon": "wheat",
+      "title": "Agriculture, forestry, fishing",
+      "value": "{va_agriculture}",
+      "summary": "Grain and canola on the Prairies, livestock, forestry, fisheries",
+      "share": "va_agriculture/va_total",
+      "body": [
+        "Crops added {va_crops}, livestock {va_animal}, forestry {va_forestry} and fishing {va_fishing} (2023). Canada exported {exports_wheat} of wheat and {exports_canola} of canola seed in 2025.",
+        "Farmers borrowed {credit_agriculture_2025q4} from banks (end-2025). Pay is from the Labour Force Survey because the payroll survey leaves out farms."
+      ],
+      "effects": [
+        {
+          "label": "Import content",
+          "value": "{io_import_content_industry_agriculture}"
+        },
+        {
+          "label": "Canadian value added",
+          "value": "{io_domestic_va_share_industry_agriculture}"
+        },
+        {
+          "label": "Wages",
+          "value": "{io_compensation_share_industry_agriculture}"
+        },
+        {
+          "label": "Jobs supported",
+          "value": "{io_jobs_per_million_industry_agriculture}",
+          "note": "per C$1m of output, 2023"
+        },
+        {
+          "label": "Output multiplier",
+          "value": "{io_output_multiplier_industry_agriculture}"
+        },
+        {
+          "label": "Years of pay for an average home",
+          "value": "{mortgage_years_pay_agriculture}",
+          "note": "pay per employee"
+        }
+      ],
+      "effectsNote": "Per dollar of this industry's output: Statistics Canada's 2023 input-output multipliers (direct + indirect), averaged over its detail industries. Value added is 2023, the latest year at current prices; jobs (national accounts, employees and self-employed) and pay (payroll survey) are 2025. Home: CREA average price, December 2025 ÷ a year of average pay here.",
+      "people": "{emp_agriculture} jobs · {wage_agriculture}",
+      "stats": [
+        {
+          "label": "Jobs (incl. self-employed)",
+          "value": "{emp_agriculture}"
+        },
+        {
+          "label": "Payroll employees",
+          "value": "{empjobs_agriculture}"
+        },
+        {
+          "label": "Average pay",
+          "value": "{wage_agriculture}"
+        },
+        {
+          "label": "Wage bill",
+          "value": "{wagebill_agriculture}"
+        },
+        {
+          "label": "Bank loans, end-2025",
+          "value": "{credit_agriculture_2025q4}"
+        }
+      ],
+      "x": 2406,
+      "y": 911,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "x-goods",
+      "variant": "item",
+      "group": "exports",
+      "tone": "violet",
+      "icon": "package",
+      "title": "Goods",
+      "value": "{exports_goods}",
+      "summary": "National accounts; {exports_goods_share_us} went to the US",
+      "share": "exports_goods/exports_goods_services",
+      "x": 203,
+      "y": 1350,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "x-oil",
+      "variant": "item",
+      "group": "exports",
+      "tone": "violet",
+      "icon": "droplet",
+      "title": "Crude oil",
+      "value": "{exports_crude_oil}",
+      "summary": "Mostly oil-sands bitumen piped to US refineries",
+      "share": "exports_crude_oil/exports_goods_trade_stats",
+      "body": [
+        "Crude oil and bitumen, the largest single export. Most goes by pipeline to refineries in the US Midwest and Gulf Coast, which pay a discount for heavy Canadian crude; the Trans Mountain expansion, opened in 2024, lets more reach Pacific ports. Energy as a whole earned {exports_energy}."
+      ],
+      "x": 527,
+      "y": 1350,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "x-gas",
+      "variant": "item",
+      "group": "exports",
+      "tone": "violet",
+      "icon": "flame",
+      "title": "Gas, fuels and power",
+      "value": "{exports_natural_gas}",
+      "summary": "Natural gas and liquids; plus refined fuels {exports_refined_petroleum} and electricity {exports_electricity}",
+      "share": "exports_natural_gas/exports_goods_trade_stats",
+      "x": 851,
+      "y": 1350,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "x-autos",
+      "variant": "item",
+      "group": "exports",
+      "tone": "violet",
+      "icon": "car",
+      "title": "Cars and parts",
+      "value": "{exports_motor_vehicles_parts}",
+      "summary": "Passenger cars and light trucks {exports_cars_light_trucks}, parts {exports_auto_parts}",
+      "share": "exports_motor_vehicles_parts/exports_goods_trade_stats",
+      "body": [
+        "Built in Ontario and sold almost entirely to the US, under CUSMA rules. From April 2025 the US charged 25% on the non-US content of Canadian-built cars."
+      ],
+      "x": 1175,
+      "y": 1350,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "x-metals",
+      "variant": "item",
+      "group": "exports",
+      "tone": "violet",
+      "icon": "gem",
+      "title": "Gold, metals and minerals",
+      "value": "{exports_metals_minerals}",
+      "summary": "Gold {exports_gold}, aluminum {exports_aluminum}, steel {exports_steel}; ores and potash {exports_ores_minerals}",
+      "share": "exports_metals_minerals/exports_goods_trade_stats",
+      "body": [
+        "Gold exports soared with the gold price. Steel and aluminum faced US tariffs of 25% from March 2025, raised to 50% in June."
+      ],
+      "x": 203,
+      "y": 1570,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "x-machinery",
+      "variant": "item",
+      "group": "exports",
+      "tone": "violet",
+      "icon": "cog",
+      "title": "Machinery and electronics",
+      "value": "{exports_machinery}",
+      "summary": "Industrial machinery; electronics {exports_electronics}",
+      "share": "exports_machinery/exports_goods_trade_stats",
+      "x": 527,
+      "y": 1570,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "x-aircraft",
+      "variant": "item",
+      "group": "exports",
+      "tone": "violet",
+      "icon": "plane",
+      "title": "Aircraft and parts",
+      "value": "{exports_aircraft}",
+      "summary": "Business jets, engines, simulators and parts",
+      "share": "exports_aircraft/exports_goods_trade_stats",
+      "x": 851,
+      "y": 1570,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "x-forest",
+      "variant": "item",
+      "group": "exports",
+      "tone": "violet",
+      "icon": "trees",
+      "title": "Forest products",
+      "value": "{exports_forestry}",
+      "summary": "Lumber and building materials {exports_lumber_etc}, pulp and paper {exports_pulp_paper}",
+      "share": "exports_forestry/exports_goods_trade_stats",
+      "x": 1175,
+      "y": 1570,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "x-food",
+      "variant": "item",
+      "group": "exports",
+      "tone": "violet",
+      "icon": "wheat",
+      "title": "Farm, fish and food",
+      "value": "{exports_farm_fish}",
+      "summary": "Wheat {exports_wheat}, canola, pulses, seafood; processed food {exports_food_bev}",
+      "share": "exports_farm_fish/exports_goods_trade_stats",
+      "x": 203,
+      "y": 1790,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "x-services",
+      "variant": "item",
+      "group": "exports",
+      "tone": "violet",
+      "icon": "cloud",
+      "title": "Services",
+      "value": "{exports_services}",
+      "summary": "Travel, business services, IT, transport",
+      "share": "exports_services/exports_goods_services",
+      "x": 527,
+      "y": 1790,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "x-business",
+      "variant": "item",
+      "group": "exports",
+      "tone": "violet",
+      "icon": "briefcase",
+      "title": "Business services",
+      "value": "{svc_exp_business}",
+      "summary": "Consulting, engineering, R&D, technical services",
+      "share": "svc_exp_business/svc_exp_total_its",
+      "body": [
+        "Services by type come from StatCan's trade-in-services statistics. R&D services alone earned {svc_exp_rnd}."
+      ],
+      "x": 851,
+      "y": 1790,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "x-ict",
+      "variant": "item",
+      "group": "exports",
+      "tone": "violet",
+      "icon": "network",
+      "title": "IT and telecom services",
+      "value": "{svc_exp_ict}",
+      "summary": "Software, IT and telecom services",
+      "share": "svc_exp_ict/svc_exp_total_its",
+      "body": [
+        "Services by type come from StatCan's trade-in-services statistics."
+      ],
+      "x": 1175,
+      "y": 1790,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "x-tourism",
+      "variant": "item",
+      "group": "exports",
+      "tone": "violet",
+      "icon": "luggage",
+      "title": "Tourism and students",
+      "value": "{exports_tourism}",
+      "summary": "What foreign visitors and international students spent in Canada",
+      "share": "exports_tourism/svc_exp_total_its",
+      "body": [
+        "Travel exports include the tuition and living costs of international students, which fell as Ottawa capped study permits in 2024-25."
+      ],
+      "x": 203,
+      "y": 2010,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "m-goods",
+      "variant": "item",
+      "group": "imports",
+      "tone": "violet",
+      "icon": "package",
+      "title": "Goods",
+      "value": "{imports_goods}",
+      "summary": "National accounts; {imports_goods_share_us} came from the US",
+      "share": "imports_goods/imports_goods_services",
+      "x": 1587,
+      "y": 1350,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "m-autos",
+      "variant": "item",
+      "group": "imports",
+      "tone": "violet",
+      "icon": "car",
+      "title": "Cars and parts",
+      "value": "{imports_motor_vehicles_parts}",
+      "summary": "Cars and light trucks {imports_cars_light_trucks}, parts {imports_auto_parts}",
+      "share": "imports_motor_vehicles_parts/imports_goods_trade_stats",
+      "body": [
+        "The biggest import: parts for Ontario's assembly plants and finished vehicles, mostly from the US, Mexico and Japan."
+      ],
+      "x": 1911,
+      "y": 1350,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "m-machinery",
+      "variant": "item",
+      "group": "imports",
+      "tone": "violet",
+      "icon": "cog",
+      "title": "Machinery",
+      "value": "{imports_machinery}",
+      "summary": "Industrial machinery, equipment and parts",
+      "share": "imports_machinery/imports_goods_trade_stats",
+      "x": 2559,
+      "y": 1350,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "m-electronics",
+      "variant": "item",
+      "group": "imports",
+      "tone": "violet",
+      "icon": "cpu",
+      "title": "Electronics",
+      "value": "{imports_electronics}",
+      "summary": "Computers {imports_computers}, phones and AV {imports_phones_av}",
+      "share": "imports_electronics/imports_goods_trade_stats",
+      "x": 2235,
+      "y": 1350,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "m-consumer",
+      "variant": "item",
+      "group": "imports",
+      "tone": "violet",
+      "icon": "shopping-bag",
+      "title": "Consumer goods",
+      "value": "{imports_consumer_goods}",
+      "summary": "Clothing {imports_clothing}, medicines {imports_pharma}, household goods",
+      "share": "imports_consumer_goods/imports_goods_trade_stats",
+      "x": 1587,
+      "y": 1570,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "m-food",
+      "variant": "item",
+      "group": "imports",
+      "tone": "violet",
+      "icon": "shopping-basket",
+      "title": "Food and farm products",
+      "value": "{imports_food_agri}",
+      "summary": "Fruit, vegetables and processed food, much from the US",
+      "share": "imports_food_agri/imports_goods_trade_stats",
+      "x": 1911,
+      "y": 1570,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "m-chemicals",
+      "variant": "item",
+      "group": "imports",
+      "tone": "violet",
+      "icon": "flask-conical",
+      "title": "Chemicals and plastics",
+      "value": "{imports_chemicals_plastics}",
+      "summary": "Industrial chemicals, plastics, rubber",
+      "share": "imports_chemicals_plastics/imports_goods_trade_stats",
+      "x": 2235,
+      "y": 1570,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "m-energy",
+      "variant": "item",
+      "group": "imports",
+      "tone": "violet",
+      "icon": "fuel",
+      "title": "Oil and fuels",
+      "value": "{imports_energy}",
+      "summary": "Crude oil {imports_crude_oil} for eastern refineries, refined fuels {imports_refined_petroleum}",
+      "share": "imports_energy/imports_goods_trade_stats",
+      "body": [
+        "A big oil exporter still imports crude: refineries in Quebec and Atlantic Canada are far from western pipelines."
+      ],
+      "x": 2559,
+      "y": 1570,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "m-services",
+      "variant": "item",
+      "group": "imports",
+      "tone": "violet",
+      "icon": "cloud",
+      "title": "Services",
+      "value": "{imports_services}",
+      "summary": "Travel, transport, business services, licences",
+      "share": "imports_services/imports_goods_services",
+      "x": 1587,
+      "y": 1790,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "m-business",
+      "variant": "item",
+      "group": "imports",
+      "tone": "violet",
+      "icon": "building-2",
+      "title": "Business services",
+      "value": "{svc_imp_business}",
+      "summary": "Consulting, management and technical services",
+      "share": "svc_imp_business/svc_imp_total_its",
+      "body": [
+        "Services by type come from StatCan's trade-in-services statistics."
+      ],
+      "x": 1911,
+      "y": 1790,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "m-ip",
+      "variant": "item",
+      "group": "imports",
+      "tone": "violet",
+      "icon": "key-round",
+      "title": "Licences and royalties",
+      "value": "{svc_imp_ip_charges}",
+      "summary": "Software, patents and brands; {svc_exp_ip_charges} earned the other way",
+      "share": "svc_imp_ip_charges/svc_imp_total_its",
+      "body": [
+        "Services by type come from StatCan's trade-in-services statistics."
+      ],
+      "x": 2235,
+      "y": 1790,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "m-ict",
+      "variant": "item",
+      "group": "imports",
+      "tone": "violet",
+      "icon": "server",
+      "title": "IT services and cloud",
+      "value": "{svc_imp_ict}",
+      "summary": "Cloud, software and IT services bought abroad",
+      "share": "svc_imp_ict/svc_imp_total_its",
+      "body": [
+        "Services by type come from StatCan's trade-in-services statistics."
+      ],
+      "x": 2559,
+      "y": 1790,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "m-travel",
+      "variant": "item",
+      "group": "imports",
+      "tone": "violet",
+      "icon": "plane",
+      "title": "Travel abroad",
+      "value": "{svc_imp_travel}",
+      "summary": "Canadians' spending on trips, mostly to the US",
+      "share": "svc_imp_travel/svc_imp_total_its",
+      "body": [
+        "Services by type come from StatCan's trade-in-services statistics."
+      ],
+      "x": 1587,
+      "y": 2010,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-housing",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "house",
+      "title": "Rent",
+      "value": "{cons_housing}",
+      "summary": "Rent paid and the rent owners would pay themselves",
+      "share": "cons_housing/private_consumption",
+      "body": [
+        "Owners' imputed rent is {cons_housing_imputed_rent}; tenants paid {cons_housing_rent_paid}. Mortgage interest is not consumption; it is on the Homes and mortgages cards."
+      ],
+      "x": -1160,
+      "y": -79,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-food",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "shopping-basket",
+      "title": "Food and drink",
+      "value": "{cons_food_bev_tobacco}",
+      "summary": "Groceries for home",
+      "share": "cons_food_bev_tobacco/private_consumption",
+      "x": -836,
+      "y": -79,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-finance",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "shield-check",
+      "title": "Insurance and finance",
+      "value": "{cons_finance_insurance}",
+      "summary": "Bank and fund fees, insurance",
+      "share": "cons_finance_insurance/private_consumption",
+      "x": -512,
+      "y": -79,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-recreation",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "ticket",
+      "title": "Recreation and culture",
+      "value": "{cons_recreation}",
+      "summary": "Sport, pets, streaming, lotteries ({cons_gambling})",
+      "share": "cons_recreation/private_consumption",
+      "x": -1160,
+      "y": 141,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-restaurants",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "utensils-crossed",
+      "title": "Restaurants and hotels",
+      "value": "{cons_restaurants_hotels}",
+      "summary": "Eating out, cafés, hotels",
+      "share": "cons_restaurants_hotels/private_consumption",
+      "x": -836,
+      "y": 141,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-vehicles",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "car",
+      "title": "Buying vehicles",
+      "value": "{cons_vehicles}",
+      "summary": "New trucks, vans and SUVs alone {cons_new_trucks_suvs}",
+      "share": "cons_vehicles/private_consumption",
+      "body": [
+        "Canadians buy far more pickups and SUVs than cars: new passenger cars were only {cons_new_cars}."
+      ],
+      "x": -512,
+      "y": 141,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-car-running",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "fuel",
+      "title": "Running a vehicle",
+      "value": "{cons_vehicle_running}",
+      "summary": "Gasoline {cons_fuel_gasoline}, parts, repairs, parking",
+      "share": "cons_vehicle_running/private_consumption",
+      "x": -1160,
+      "y": 361,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-furniture",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "sofa",
+      "title": "Furnishings and household goods",
+      "value": "{cons_furniture}",
+      "summary": "Furniture, appliances, tools, cleaning",
+      "share": "cons_furniture/private_consumption",
+      "x": -836,
+      "y": 361,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-health",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "stethoscope",
+      "title": "Health, out of pocket",
+      "value": "{cons_health}",
+      "summary": "Drugs, dental and eye care that medicare does not cover",
+      "share": "cons_health/private_consumption",
+      "body": [
+        "Doctor and hospital care is paid by provincial plans (see the Health card); households pay for most prescription drugs, dental and vision care themselves or through workplace insurance."
+      ],
+      "x": -512,
+      "y": 361,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-abroad",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "luggage",
+      "title": "Spending abroad",
+      "value": "{cons_abroad}",
+      "summary": "Trips and shopping outside Canada",
+      "share": "cons_abroad/private_consumption",
+      "body": [
+        "Household spending counts what residents buy anywhere, so spending abroad is added and visitors' spending in Canada ({cons_less_nonresidents}) is taken out."
+      ],
+      "x": -1160,
+      "y": 581,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-clothing",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "shirt",
+      "title": "Clothing and footwear",
+      "value": "{cons_clothing_footwear}",
+      "summary": "Mostly imported",
+      "share": "cons_clothing_footwear/private_consumption",
+      "x": -836,
+      "y": 581,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-alcohol",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "wine",
+      "title": "Alcohol, tobacco, cannabis",
+      "value": "{cons_alcohol_tobacco}",
+      "summary": "Including legal cannabis",
+      "share": "cons_alcohol_tobacco/private_consumption",
+      "x": -512,
+      "y": 581,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-energy",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "zap",
+      "title": "Energy and water",
+      "value": "{cons_fuel_electricity_water}",
+      "summary": "Electricity, natural gas, water, home repairs",
+      "share": "cons_fuel_electricity_water/private_consumption",
+      "body": [
+        "Household energy (electricity, gas and heating oil) was {cons_household_energy}."
+      ],
+      "x": -1160,
+      "y": 801,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-communications",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "smartphone",
+      "title": "Phone and internet",
+      "value": "{cons_communications}",
+      "summary": "Mobile, internet, postage",
+      "share": "cons_communications/private_consumption",
+      "x": -836,
+      "y": 801,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-transport",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "train-front",
+      "title": "Flights, transit, taxis",
+      "value": "{cons_transport_services}",
+      "summary": "Air travel, urban transit, taxis and ride-hailing",
+      "share": "cons_transport_services/private_consumption",
+      "x": -512,
+      "y": 801,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-personal",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "sparkles",
+      "title": "Personal care",
+      "value": "{cons_personal_care}",
+      "summary": "Hairdressers, cosmetics, jewellery",
+      "share": "cons_personal_care/private_consumption",
+      "x": -1160,
+      "y": 1021,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-education",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "book-open",
+      "title": "Education",
+      "value": "{cons_education}",
+      "summary": "Tuition and course fees",
+      "share": "cons_education/private_consumption",
+      "x": -836,
+      "y": 1021,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-care",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "baby",
+      "title": "Childcare and social services",
+      "value": "{cons_social_work}",
+      "summary": "Own payments for childcare {cons_childcare} and care",
+      "share": "cons_social_work/private_consumption",
+      "body": [
+        "Most childcare is now subsidised under the federal-provincial $10-a-day program, so parents' own payments are small."
+      ],
+      "x": -512,
+      "y": 1021,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "h-owners",
+      "variant": "item",
+      "group": "mortgages",
+      "tone": "amber",
+      "icon": "key-round",
+      "title": "Homeowners",
+      "value": "{owner_households_share_2023}",
+      "summary": "of families own their home (2023); {mortgage_payers_share_of_owners_2023} of owners still have a mortgage",
+      "body": [
+        "Survey of Financial Security 2023. The 2021 Census put the homeownership rate at {owner_households_share_2021}, down from 69% in 2011 as prices outran incomes."
+      ],
+      "x": -1256,
+      "y": 1445,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "h-mortgaged",
+      "variant": "item",
+      "group": "mortgages",
+      "tone": "amber",
+      "icon": "users",
+      "title": "Families with a mortgage",
+      "value": "{mortgage_households_count_2023}",
+      "summary": "{mortgage_households_share_2023} of all families; {mortgage_avg_debt_2023} owed on average (2023)",
+      "x": -932,
+      "y": 1445,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "h-debt",
+      "variant": "item",
+      "group": "mortgages",
+      "tone": "amber",
+      "icon": "banknote",
+      "title": "Mortgage debt",
+      "value": "{household_housing_debt}",
+      "summary": "owed at the end of 2025; plus {household_heloc} on home equity lines of credit",
+      "body": [
+        "Households owe {household_debt_to_income} of their disposable income, among the highest ratios in the G7."
+      ],
+      "x": -608,
+      "y": 1445,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "h-banks",
+      "variant": "item",
+      "group": "mortgages",
+      "tone": "amber",
+      "icon": "landmark",
+      "title": "Owed to banks",
+      "value": "{household_mortgage_debt_banks}",
+      "summary": "{mortgage_bank_share} of mortgages; mostly the Big Six",
+      "body": [
+        "Mortgages with less than 20% down must be insured, mostly by the federal Crown corporation CMHC, so the government carries much of the default risk."
+      ],
+      "x": -1256,
+      "y": 1665,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "h-nonbanks",
+      "variant": "item",
+      "group": "mortgages",
+      "tone": "amber",
+      "icon": "piggy-bank",
+      "title": "Owed to credit unions and others",
+      "value": "{household_mortgage_debt_nonbanks}",
+      "summary": "Credit unions and caisses {household_mortgage_debt_credit_unions}, mortgage companies, pension funds",
+      "x": -932,
+      "y": 1665,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "h-new",
+      "variant": "item",
+      "group": "mortgages",
+      "tone": "amber",
+      "icon": "file-signature",
+      "title": "Mortgage money advanced",
+      "value": "{new_mortgages}",
+      "summary": "by chartered banks in 2025, renewals included; {new_mortgages_variable_share} at variable rates",
+      "body": [
+        "Only {new_mortgages_insured_share} of it was insured. The figure counts renewals and refinancings, so it is much larger than lending for home purchases."
+      ],
+      "x": -608,
+      "y": 1665,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "h-renewals",
+      "variant": "item",
+      "group": "mortgages",
+      "tone": "amber",
+      "icon": "refresh-cw",
+      "title": "The renewal wave",
+      "value": "{renewals_facing_higher_payments}",
+      "summary": "of mortgages renewing in 2025-26 face higher payments (Bank of Canada)",
+      "body": [
+        "Canadian mortgages are usually fixed for five years but paid off over 25 or 30, so they renew at the going rate. Many were taken out at record-low rates in 2020-21; the Bank of Canada expected payments on renewal to rise {renewal_payment_increase_2025} on average in 2025, and about 15-20% for five-year fixed loans. Mortgage payments took {mortgage_debt_service_ratio} of disposable income."
+      ],
+      "x": -1256,
+      "y": 1885,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "h-rules",
+      "variant": "item",
+      "group": "mortgages",
+      "tone": "amber",
+      "icon": "gauge",
+      "title": "Borrowing rules",
+      "value": "{stress_test_floor}",
+      "summary": "stress-test floor: buyers must qualify at 5.25% or their rate plus 2 points",
+      "body": [
+        "Buyers can put down as little as {min_down_payment} on homes up to {insured_mortgage_price_cap} with insurance; above {max_ltv_rule} loan-to-value, insurance is required. Since December 2024 first-time buyers can stretch insured mortgages to {max_amortization_first_buyers}."
+      ],
+      "x": -932,
+      "y": 1885,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "h-prices",
+      "variant": "item",
+      "group": "mortgages",
+      "tone": "amber",
+      "icon": "tag",
+      "title": "Home prices",
+      "value": "{home_avg_price_2025}",
+      "summary": "average sale price, December 2025 (CREA); {home_sales_2025} homes sold in 2025",
+      "body": [
+        "An average home costs {mortgage_years_pay_total} of average pay, from {mortgage_years_pay_mining_energy} in oil, gas and mining to {mortgage_years_pay_accommodation_food} in hotels and restaurants. CREA's price index was down 4% over 2025."
+      ],
+      "x": -608,
+      "y": 1885,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "h-costs",
+      "variant": "item",
+      "group": "mortgages",
+      "tone": "amber",
+      "icon": "wallet",
+      "title": "Debt payments",
+      "value": "{household_debt_service_ratio}",
+      "summary": "of disposable income goes on debt payments; mortgages {mortgage_debt_service_ratio}",
+      "body": [
+        "Households paid {mortgage_payments} on mortgages in 2025, {mortgage_interest_paid} of it interest."
+      ],
+      "x": -1256,
+      "y": 2105,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "h-build",
+      "variant": "item",
+      "group": "mortgages",
+      "tone": "amber",
+      "icon": "hammer",
+      "title": "New homes",
+      "value": "{housing_starts_2025}",
+      "summary": "homes started in 2025, {housing_starts_apartments_2025} of them apartments",
+      "body": [
+        "Most new homes are now rental and condo apartments; single-detached starts were {housing_starts_single_2025}. Population growth after 2022 outpaced building, pushing up rents."
+      ],
+      "x": -932,
+      "y": 2105,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "h-heloc",
+      "variant": "item",
+      "group": "mortgages",
+      "tone": "amber",
+      "icon": "credit-card",
+      "title": "Consumer debt",
+      "value": "{household_nonhousing_debt}",
+      "summary": "credit cards {household_credit_cards}, auto loans {household_auto_loans}, lines of credit",
+      "x": -608,
+      "y": 2105,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "ai-money-in",
+      "lens": "ai",
+      "variant": "item",
+      "tone": "blue",
+      "icon": "brain-circuit",
+      "title": "AI start-ups and public compute",
+      "eyebrow": "AI impact · money in",
+      "x": 2082,
+      "y": -330,
+      "value": "{ai_core_capital_2025}",
+      "summary": "estimated venture money for Canadian AI companies in 2025; Ottawa pledged {ai_compute_strategy} for computing power",
+      "body": [
+        "Canada helped invent modern AI: deep-learning pioneers worked in Toronto and Montreal, and the Vector, Mila and Amii institutes train researchers. Turning that into companies is harder.",
+        "Venture investors put {vc_invested_2025} into Canadian start-ups in 2025 (CVCA, industry data). In one law firm's sample of deals, AI companies took {ai_core_share_of_capital} of the dollars, so roughly {ai_core_capital_2025} may have gone to AI; our estimate.",
+        "Budget 2024 set aside {ai_budget_2024_package} for AI over several years, {ai_compute_strategy} of it for computing power, including {cohere_compute_support} for the Toronto model maker Cohere. It is not 2025 spending."
+      ],
+      "stats": [
+        {
+          "label": "Venture capital, all sectors",
+          "value": "{vc_invested_2025}",
+          "note": "industry data"
+        },
+        {
+          "label": "AI share of deal dollars (sample)",
+          "value": "{ai_core_share_of_capital}",
+          "note": "industry data"
+        },
+        {
+          "label": "Federal AI package, multi-year",
+          "value": "{ai_budget_2024_package}"
+        },
+        {
+          "label": "Businesses using AI, 2025",
+          "value": "{ai_firms_using_2025}"
+        }
+      ]
+    },
+    {
+      "id": "ai-leak",
+      "lens": "ai",
+      "variant": "item",
+      "tone": "violet",
+      "icon": "server",
+      "title": "Cloud, licences and profits abroad",
+      "eyebrow": "AI impact · money out",
+      "x": 2406,
+      "y": -330,
+      "value": "{svc_imp_ict}",
+      "summary": "of IT, cloud and information services bought abroad in 2025; licence payments {svc_imp_ip_charges}",
+      "body": [
+        "Most AI tools Canadian firms use run on US clouds and models. Imports of IT and information services were {svc_imp_ict} in 2025, though Canada also sells more of them abroad ({svc_exp_ict}).",
+        "Canada pays {svc_imp_ip_charges} a year for licences and royalties and earns only {svc_exp_ip_charges}. Computers, phones and electronic equipment worth {imports_electronics} were imported.",
+        "Foreign owners of companies in Canada earned {fdi_income_payments} in 2025."
+      ],
+      "stats": [
+        {
+          "label": "IT and information services imports",
+          "value": "{svc_imp_ict}"
+        },
+        {
+          "label": "Licence payments abroad",
+          "value": "{svc_imp_ip_charges}"
+        },
+        {
+          "label": "Electronics imports",
+          "value": "{imports_electronics}"
+        },
+        {
+          "label": "Income of foreign direct investors",
+          "value": "{fdi_income_payments}"
+        }
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "id": "benefits",
+      "from": "government:left@0.25",
+      "to": "households:top@0.3",
+      "labelAt": 0.3,
+      "label": [
+        "benefits {social_transfers_to_households};",
+        "public pay {split_total_wages}"
+      ],
+      "value": [
+        "social_transfers_to_households",
+        "split_total_wages"
+      ],
+      "note": "Benefits paid to households in calendar 2025: Old Age Security ({oas_benefits}), CPP and QPP pensions, Employment Insurance ({ei_benefits}), the Canada Child Benefit ({canada_child_benefit}), the GST credit, provincial social assistance and other transfers. Public pay is compensation of all government employees, including teachers, nurses in public hospitals and university staff (fiscal year 2025/26)."
+    },
+    {
+      "id": "household-taxes",
+      "from": "households:top@0.75",
+      "to": "government:left@0.75",
+      "labelAt": 0.3,
+      "label": [
+        "income tax, CPP and EI",
+        "contributions {household_direct_taxes_and_contributions}"
+      ],
+      "value": "household_direct_taxes_and_contributions",
+      "note": "Personal income tax ({personal_income_tax_households}, federal and provincial, withheld at source and settled on the annual return) and contributions to the Canada and Quebec Pension Plans, Employment Insurance and workers' compensation ({contributions_social_insurance_households}), employers' and employees' shares, calendar 2025. Sales taxes are paid through prices and appear on the business flow."
+    },
+    {
+      "id": "purchases",
+      "from": "government:right@0.25",
+      "to": "businesses:top@0.7",
+      "labelAt": 0.7,
+      "label": [
+        "buys {split_total_purchases};",
+        "invests {government_investment}"
+      ],
+      "value": [
+        "split_total_purchases",
+        "government_investment"
+      ],
+      "note": "Goods and services used by all governments (fiscal year 2025/26, GFS) and government investment in roads, transit, schools and hospitals (calendar 2025, national accounts), imports included. Subsidies to business were {government_subsidies}."
+    },
+    {
+      "id": "business-taxes",
+      "from": "businesses:top@0.25",
+      "to": "government:right@0.75",
+      "labelAt": 0.7,
+      "label": [
+        "corporate tax {corporate_tax};",
+        "sales taxes {vat}"
+      ],
+      "value": [
+        "corporate_tax",
+        "vat"
+      ],
+      "note": "Corporate income tax, federal and provincial (calendar 2025). Businesses hand over sales taxes (GST, HST and provincial sales taxes; fiscal year 2025/26), but their customers pay them. All taxes on production and imports, including property and fuel taxes and customs duties, came to {taxes_on_production_and_imports}. Provinces also collect royalties on oil, gas and minerals ({oil_gas_royalties} from oil and gas)."
+    },
+    {
+      "id": "spending",
+      "from": "households:right@0.25",
+      "to": "businesses:left@0.25",
+      "labelAt": 0.32,
+      "label": [
+        "spending",
+        "{private_consumption}"
+      ],
+      "value": "private_consumption"
+    },
+    {
+      "id": "wages",
+      "from": "businesses:left@0.75",
+      "to": "households:right@0.75",
+      "labelAt": 0.32,
+      "label": [
+        "pay {compensation_of_employees_business_sector};",
+        "profits and rent"
+      ],
+      "value": "compensation_of_employees_business_sector",
+      "note": "Compensation of employees outside general government (businesses, Crown corporations and non-profits), including employers' contributions: the 2025 national-accounts total ({compensation_of_employees_total}) less government pay (fiscal year 2025/26); an estimate. The self-employed earn profits, not wages: their income is in mixed income ({gross_mixed_income})."
+    },
+    {
+      "id": "pensions",
+      "from": "households:bottom@0.75",
+      "to": "banks:left@0.3",
+      "labelAt": 0.45,
+      "label": [
+        "pension savings",
+        "{pension_entitlements_change}"
+      ],
+      "value": "pension_entitlements_change",
+      "note": "Contributions to employer pension plans less pensions paid, credited to households in 2025. The Canada Pension Plan is government: its contributions are on the tax flow, and CPP Investments received {cpp_transfers_fy2026} of contributions not needed for current pensions in fiscal 2026."
+    },
+    {
+      "id": "loans",
+      "from": "banks:left@0.75",
+      "to": "households:bottom@0.3",
+      "labelAt": 0.55,
+      "label": [
+        "mortgage money",
+        "{new_mortgages}"
+      ],
+      "value": "new_mortgages",
+      "note": "Residential mortgage funds advanced by chartered banks in 2025, including renewals and refinancings, so it is much more than lending for home purchases. Households owed {household_housing_debt} on mortgages at the end of 2025."
+    },
+    {
+      "id": "public-debt",
+      "from": "government:bottom@0.7",
+      "to": "banks:top@0.7",
+      "both": true,
+      "labelAt": 0.75,
+      "label": [
+        "interest {government_interest_payments_total};",
+        "borrows {general_government_deficit}"
+      ],
+      "value": "government_interest_payments_total",
+      "valueBack": "general_government_deficit",
+      "note": "Interest paid by all governments in calendar 2025 and their net borrowing. Federal and provincial bonds are held by banks, pension funds, insurers, the Bank of Canada and investors abroad."
+    },
+    {
+      "id": "business-credit",
+      "from": "banks:right@0.2",
+      "to": "businesses:bottom@0.25",
+      "both": true,
+      "labelAt": 0.4,
+      "label": [
+        "bank loans {business_bank_credit};",
+        "bonds, shares, interest"
+      ],
+      "labelOffset": [
+        10,
+        -46
+      ],
+      "note": "Chartered-bank loans to private non-financial companies outstanding at the end of 2025, a stock rather than a yearly flow. Companies owe {business_debt} in all, including {business_bonds} of bonds."
+    },
+    {
+      "id": "trade",
+      "from": "businesses:bottom@0.7",
+      "to": "rest-of-world:top@0.7",
+      "both": true,
+      "tone": "violet",
+      "labelAt": 0.5,
+      "label": [
+        "exports {exports_goods_services};",
+        "imports {imports_goods_services}"
+      ],
+      "value": "imports_goods_services",
+      "valueBack": "exports_goods_services",
+      "note": "Money flows the opposite way to goods: the world pays Canadian firms for exports and Canadian buyers pay foreign sellers for imports. National accounts, 2025. {exports_gs_share_us} of exports of goods and services went to the US."
+    },
+    {
+      "id": "income-abroad",
+      "from": "businesses:right@0.85",
+      "to": "rest-of-world:right@0.3",
+      "tone": "violet",
+      "bend": 150,
+      "both": true,
+      "labelAt": 0.5,
+      "label": [
+        "income paid {primary_income_paid_abroad};",
+        "received {primary_income_received_abroad}"
+      ],
+      "value": "primary_income_paid_abroad",
+      "valueBack": "primary_income_received_abroad",
+      "note": "Profits, dividends, interest and pay crossing the border in 2025. Foreign owners of Canadian companies earned {fdi_income_payments}; Canadian firms and pension funds earned {fdi_income_received} on their investments abroad. Holders of Canadian bonds and shares abroad received {portfolio_income_payments}."
+    },
+    {
+      "id": "fdi",
+      "from": "rest-of-world:left@0.5",
+      "to": "banks:right@0.6",
+      "tone": "violet",
+      "labelAt": 0.5,
+      "label": [
+        "direct investment in",
+        "{fdi_into_country}"
+      ],
+      "value": "fdi_into_country",
+      "note": "Foreign direct investment into Canada in 2025, mostly reinvested earnings and takeovers. Canadian firms invested {country_fdi_abroad} abroad, {country_fdi_abroad_us} of it in the US."
+    },
+    {
+      "id": "pensions-abroad",
+      "from": "banks:bottom@0.5",
+      "to": "rest-of-world:bottom@0.5",
+      "tone": "violet",
+      "bend": 420,
+      "kind": "detail",
+      "reveal": true,
+      "labelAt": 0.5,
+      "label": [
+        "pension money invested abroad"
+      ],
+      "note": "CPP Investments ({cpp_investments_assets_2026}) and the big public pension funds invest most of their money outside Canada, in shares, infrastructure and real estate; their foreign earnings are part of direct investment income received ({fdi_income_received})."
+    },
+    {
+      "id": "budget-detail",
+      "from": "government:top",
+      "to": "budget:bottom",
+      "kind": "detail",
+      "label": "spends {budget_total}",
+      "note": "All governments' spending by function (COFOG), fiscal year 2025/26, consolidated so transfers between governments are counted once. Interest is shown on its own."
+    },
+    {
+      "id": "industries-detail",
+      "from": "businesses:right",
+      "to": "industries:left",
+      "kind": "detail",
+      "label": [
+        "value added",
+        "{va_total} (2023)"
+      ],
+      "note": "Gross value added at basic prices, 2023, the latest year at current prices. Adding taxes on products less subsidies gives GDP ({gdp_nominal_2023} in 2023; {gdp_nominal} in 2025)."
+    },
+    {
+      "id": "exports-detail",
+      "from": "rest-of-world:bottom@0.3",
+      "to": "exports:top@0.75",
+      "kind": "detail",
+      "label": [
+        "buys from Canada",
+        "{exports_goods_services}"
+      ]
+    },
+    {
+      "id": "imports-detail",
+      "from": "rest-of-world:bottom@0.7",
+      "to": "imports:top@0.25",
+      "kind": "detail",
+      "label": [
+        "sells to Canada",
+        "{imports_goods_services}"
+      ]
+    },
+    {
+      "id": "cr-detail",
+      "from": "banks:right@0.85",
+      "to": "industries:bottom@0.3",
+      "kind": "detail",
+      "labelAt": 0.82,
+      "label": [
+        "bank loans to firms {credit_total_business_2025q4}"
+      ],
+      "note": "Chartered banks' non-mortgage loans to private businesses by industry, end of 2025; shown when you select an industry."
+    },
+    {
+      "id": "mg-hh",
+      "from": "households:bottom@0.12",
+      "to": "mortgages:right@0.12",
+      "kind": "detail",
+      "label": [
+        "homes and mortgages"
+      ]
+    },
+    {
+      "id": "mg-hh-spend",
+      "from": "households:left@0.5",
+      "to": "spending:right@0.45",
+      "kind": "detail",
+      "label": [
+        "spends {private_consumption}"
+      ]
+    },
+    {
+      "id": "b-welfare-to-households",
+      "from": "b-welfare:bottom@0.25",
+      "to": "households:top@0.5",
+      "reveal": true,
+      "value": [
+        "budget_old_age",
+        "budget_family_children",
+        "budget_unemployment"
+      ],
+      "label": [
+        "old age {budget_old_age}; families {budget_family_children}; EI {budget_unemployment}"
+      ],
+      "labelAt": 0.42,
+      "note": "Fiscal year 2025/26, all governments consolidated (COFOG subfunctions). The subfunction totals include the programs' own staff and administration. Mostly cash: OAS and GIS, CPP and QPP pensions, the Canada Child Benefit and EI; family spending also includes subsidised childcare."
+    },
+    {
+      "id": "b-welfare-to-businesses",
+      "from": "b-welfare:bottom@0.6",
+      "to": "businesses:top@0.45",
+      "reveal": true,
+      "value": [
+        "budget_social_exclusion",
+        "budget_social_housing"
+      ],
+      "label": [
+        "social assistance {budget_social_exclusion}; housing {budget_social_housing}"
+      ],
+      "labelAt": 0.42,
+      "note": "Fiscal year 2025/26, all governments consolidated (COFOG subfunctions). The subfunction totals include the programs' own staff and administration. Provincial welfare and housing support, paid to households and to landlords and non-profit providers."
+    },
+    {
+      "id": "b-health-care",
+      "from": "b-health:bottom@0.85",
+      "to": "i-public",
+      "reveal": true,
+      "labelAt": 0.3,
+      "value": [
+        "budget_hospitals",
+        "budget_public_health"
+      ],
+      "label": [
+        "hospitals {budget_hospitals}; public health {budget_public_health}"
+      ],
+      "note": "Fiscal year 2025/26, all governments consolidated (COFOG subfunctions). The subfunction totals include the programs' own staff and administration. Hospitals are publicly funded and counted as government; their staff are in public services."
+    },
+    {
+      "id": "b-health-to-businesses",
+      "from": "b-health:bottom@0.6",
+      "to": "businesses:top@0.45",
+      "reveal": true,
+      "value": [
+        "budget_outpatient",
+        "budget_medical_products"
+      ],
+      "label": [
+        "doctors and clinics {budget_outpatient}; drugs {budget_medical_products}"
+      ],
+      "labelAt": 0.42,
+      "note": "Fiscal year 2025/26, all governments consolidated (COFOG subfunctions). The subfunction totals include the programs' own staff and administration. Most doctors are self-employed and bill provincial health plans; drugs and devices are bought from pharmacies and manufacturers."
+    },
+    {
+      "id": "b-education-schools",
+      "from": "b-education:bottom@0.85",
+      "to": "i-public",
+      "reveal": true,
+      "labelAt": 0.3,
+      "value": [
+        "budget_primary_secondary",
+        "budget_university",
+        "budget_college"
+      ],
+      "label": [
+        "schools {budget_primary_secondary}; universities {budget_university}; colleges {budget_college}"
+      ],
+      "note": "Fiscal year 2025/26, all governments consolidated (COFOG subfunctions). The subfunction totals include the programs' own staff and administration. Public schools, colleges and universities, mostly provincial."
+    },
+    {
+      "id": "b-admin-to-households",
+      "from": "b-admin:bottom@0.25",
+      "to": "i-public",
+      "reveal": true,
+      "value": [
+        "budget_police",
+        "budget_law_courts",
+        "budget_prisons"
+      ],
+      "label": [
+        "police {budget_police}; courts {budget_law_courts}; prisons {budget_prisons}"
+      ],
+      "labelAt": 0.42,
+      "note": "Fiscal year 2025/26, all governments consolidated (COFOG subfunctions). The subfunction totals include the programs' own staff and administration. Mostly the pay of police officers, court and prison staff."
+    },
+    {
+      "id": "b-economic-to-businesses",
+      "from": "b-economic:bottom@0.6",
+      "to": "businesses:top@0.45",
+      "reveal": true,
+      "value": [
+        "budget_transport",
+        "budget_agriculture",
+        "budget_fuel_energy"
+      ],
+      "label": [
+        "transport {budget_transport}; farms {budget_agriculture}; energy {budget_fuel_energy}"
+      ],
+      "labelAt": 0.42,
+      "note": "Fiscal year 2025/26, all governments consolidated (COFOG subfunctions). The subfunction totals include the programs' own staff and administration. Roads, transit and ports, farm income support and energy programs."
+    },
+    {
+      "id": "link-economic-construction",
+      "from": "b-economic:bottom@0.8",
+      "to": "i-construction",
+      "kind": "detail",
+      "reveal": true,
+      "label": [
+        "roads and transit built by contractors"
+      ],
+      "note": "Transport infrastructure ({budget_transport}) is built mostly by construction firms."
+    },
+    {
+      "id": "b-other-to-businesses",
+      "from": "b-other:bottom@0.6",
+      "to": "businesses:top@0.45",
+      "reveal": true,
+      "value": [
+        "budget_waste",
+        "budget_water",
+        "budget_culture"
+      ],
+      "label": [
+        "waste {budget_waste}; water {budget_water}; culture {budget_culture}"
+      ],
+      "labelAt": 0.42,
+      "note": "Fiscal year 2025/26, all governments consolidated (COFOG subfunctions). The subfunction totals include the programs' own staff and administration. Mostly municipal services."
+    },
+    {
+      "id": "b-defense-to-businesses",
+      "from": "b-defense:bottom@0.6",
+      "to": "businesses:top@0.45",
+      "reveal": true,
+      "value": [
+        "budget_military_defence"
+      ],
+      "label": [
+        "armed forces {budget_military_defence}"
+      ],
+      "labelAt": 0.42,
+      "note": "Fiscal year 2025/26, all governments consolidated (COFOG subfunctions). The subfunction totals include the programs' own staff and administration. Pay of the Canadian Armed Forces and purchases of equipment, fuel and services."
+    },
+    {
+      "id": "b-interest-to-banks",
+      "from": "b-interest:bottom@0.45",
+      "to": "banks:top@0.5",
+      "reveal": true,
+      "value": "budget_interest",
+      "label": [
+        "interest {budget_interest}"
+      ],
+      "labelAt": 0.42,
+      "note": "Interest on federal and provincial debt, fiscal year 2025/26, paid to bondholders in Canada and abroad."
+    },
+    {
+      "id": "link-gov-public",
+      "from": "government",
+      "to": "i-public",
+      "kind": "detail",
+      "reveal": true,
+      "label": [
+        "pays for public services"
+      ],
+      "note": "Public administration, public schools, universities and hospitals are funded by government, mostly provinces."
+    },
+    {
+      "id": "link-banks-finance",
+      "from": "banks",
+      "to": "i-finance",
+      "kind": "detail",
+      "reveal": true,
+      "label": [
+        "the industry behind it"
+      ],
+      "note": "Banks, insurers and asset managers are the finance industry: value added {va_finance} (2023)."
+    },
+    {
+      "id": "link-infocomm-hightech",
+      "from": "i-infocomm",
+      "to": "i-hightech",
+      "kind": "detail",
+      "reveal": true,
+      "label": [
+        "part of tech"
+      ],
+      "note": "Telecoms, software publishing and data hosting are part of the ICT sector, with IT services and electronics."
+    },
+    {
+      "id": "wb-i-hightech",
+      "from": "i-hightech",
+      "to": "households",
+      "reveal": true,
+      "showFor": "from",
+      "value": "wagebill_hightech",
+      "label": [
+        "wages {wagebill_hightech}",
+        "{employees_hightech} employees"
+      ],
+      "note": "Electronics, telecoms and IT services employees; overlaps the industries it cuts across."
+    },
+    {
+      "id": "wb-i-manufacturing",
+      "from": "i-manufacturing",
+      "to": "households",
+      "reveal": true,
+      "showFor": "from",
+      "value": "wagebill_manufacturing",
+      "label": [
+        "wages {wagebill_manufacturing}",
+        "{empjobs_manufacturing} employees"
+      ],
+      "note": "Payroll employees × average weekly earnings, 2025 (SEPH): gross pay before tax, without employers' contributions. The self-employed are not included."
+    },
+    {
+      "id": "wb-i-wholesale",
+      "from": "i-wholesale",
+      "to": "households",
+      "reveal": true,
+      "showFor": "from",
+      "value": "wagebill_wholesale_retail",
+      "label": [
+        "wages {wagebill_wholesale_retail}",
+        "{empjobs_wholesale_retail} employees"
+      ],
+      "note": "Payroll employees × average weekly earnings, 2025 (SEPH): gross pay before tax, without employers' contributions. The self-employed are not included."
+    },
+    {
+      "id": "wb-i-business",
+      "from": "i-business",
+      "to": "households",
+      "reveal": true,
+      "showFor": "from",
+      "value": "wagebill_business_services",
+      "label": [
+        "wages {wagebill_business_services}",
+        "{empjobs_business_services} employees"
+      ],
+      "note": "Payroll employees × average weekly earnings, 2025 (SEPH): gross pay before tax, without employers' contributions. The self-employed are not included."
+    },
+    {
+      "id": "wb-i-public",
+      "from": "i-public",
+      "to": "households",
+      "reveal": true,
+      "showFor": "from",
+      "value": "wagebill_public_services",
+      "label": [
+        "wages {wagebill_public_services}",
+        "{empjobs_public_services} employees"
+      ],
+      "note": "Payroll employees × average weekly earnings, 2025 (SEPH): gross pay before tax, without employers' contributions. The self-employed are not included."
+    },
+    {
+      "id": "wb-i-realestate",
+      "from": "i-realestate",
+      "to": "households",
+      "reveal": true,
+      "showFor": "from",
+      "value": "wagebill_real_estate",
+      "label": [
+        "wages {wagebill_real_estate}",
+        "{empjobs_real_estate} employees"
+      ],
+      "note": "Payroll employees × average weekly earnings, 2025 (SEPH): gross pay before tax, without employers' contributions. The self-employed are not included."
+    },
+    {
+      "id": "wb-i-construction",
+      "from": "i-construction",
+      "to": "households",
+      "reveal": true,
+      "showFor": "from",
+      "value": "wagebill_construction",
+      "label": [
+        "wages {wagebill_construction}",
+        "{empjobs_construction} employees"
+      ],
+      "note": "Payroll employees × average weekly earnings, 2025 (SEPH): gross pay before tax, without employers' contributions. The self-employed are not included."
+    },
+    {
+      "id": "wb-i-finance",
+      "from": "i-finance",
+      "to": "households",
+      "reveal": true,
+      "showFor": "from",
+      "value": "wagebill_finance",
+      "label": [
+        "wages {wagebill_finance}",
+        "{empjobs_finance} employees"
+      ],
+      "note": "Payroll employees × average weekly earnings, 2025 (SEPH): gross pay before tax, without employers' contributions. The self-employed are not included."
+    },
+    {
+      "id": "wb-i-infocomm",
+      "from": "i-infocomm",
+      "to": "households",
+      "reveal": true,
+      "showFor": "from",
+      "value": "wagebill_info_comm",
+      "label": [
+        "wages {wagebill_info_comm}",
+        "{empjobs_info_comm} employees"
+      ],
+      "note": "Payroll employees × average weekly earnings, 2025 (SEPH): gross pay before tax, without employers' contributions. The self-employed are not included."
+    },
+    {
+      "id": "wb-i-transport",
+      "from": "i-transport",
+      "to": "households",
+      "reveal": true,
+      "showFor": "from",
+      "value": "wagebill_transport",
+      "label": [
+        "wages {wagebill_transport}",
+        "{empjobs_transport} employees"
+      ],
+      "note": "Payroll employees × average weekly earnings, 2025 (SEPH): gross pay before tax, without employers' contributions. The self-employed are not included."
+    },
+    {
+      "id": "wb-i-mining",
+      "from": "i-mining",
+      "to": "households",
+      "reveal": true,
+      "showFor": "from",
+      "value": "wagebill_mining_energy",
+      "label": [
+        "wages {wagebill_mining_energy}",
+        "{empjobs_mining_energy} employees"
+      ],
+      "note": "Payroll employees × average weekly earnings, 2025 (SEPH): gross pay before tax, without employers' contributions. The self-employed are not included."
+    },
+    {
+      "id": "wb-i-other",
+      "from": "i-other",
+      "to": "households",
+      "reveal": true,
+      "showFor": "from",
+      "value": "wagebill_other",
+      "label": [
+        "wages {wagebill_other}",
+        "{empjobs_other} employees"
+      ],
+      "note": "Payroll employees × average weekly earnings, 2025 (SEPH): gross pay before tax, without employers' contributions. The self-employed are not included."
+    },
+    {
+      "id": "wb-i-accommodation",
+      "from": "i-accommodation",
+      "to": "households",
+      "reveal": true,
+      "showFor": "from",
+      "value": "wagebill_accommodation_food",
+      "label": [
+        "wages {wagebill_accommodation_food}",
+        "{empjobs_accommodation_food} employees"
+      ],
+      "note": "Payroll employees × average weekly earnings, 2025 (SEPH): gross pay before tax, without employers' contributions. The self-employed are not included."
+    },
+    {
+      "id": "wb-i-agriculture",
+      "from": "i-agriculture",
+      "to": "households",
+      "reveal": true,
+      "showFor": "from",
+      "value": "wagebill_agriculture",
+      "label": [
+        "wages {wagebill_agriculture}",
+        "{empjobs_agriculture} employees"
+      ],
+      "note": "Farm employees × average weekly wage, 2025 (Labour Force Survey)."
+    },
+    {
+      "id": "cr-i-manufacturing",
+      "from": "banks",
+      "to": "i-manufacturing",
+      "reveal": true,
+      "showFor": "to",
+      "kind": "detail",
+      "tone": "gray",
+      "label": [
+        "bank loans {credit_manufacturing_2025q4}, end-2025"
+      ],
+      "note": "Non-mortgage loans of chartered banks to businesses in this industry at the end of 2025 (Bank of Canada classification of loans); a stock, not a yearly flow."
+    },
+    {
+      "id": "cr-i-wholesale",
+      "from": "banks",
+      "to": "i-wholesale",
+      "reveal": true,
+      "showFor": "to",
+      "kind": "detail",
+      "tone": "gray",
+      "label": [
+        "bank loans {credit_wholesale_retail_2025q4}, end-2025"
+      ],
+      "note": "Non-mortgage loans of chartered banks to businesses in this industry at the end of 2025 (Bank of Canada classification of loans); a stock, not a yearly flow."
+    },
+    {
+      "id": "cr-i-business",
+      "from": "banks",
+      "to": "i-business",
+      "reveal": true,
+      "showFor": "to",
+      "kind": "detail",
+      "tone": "gray",
+      "label": [
+        "bank loans {credit_services_2025q4}, end-2025"
+      ],
+      "note": "Non-mortgage loans of chartered banks to businesses in this industry at the end of 2025 (Bank of Canada classification of loans); a stock, not a yearly flow. Services other than real estate."
+    },
+    {
+      "id": "cr-i-realestate",
+      "from": "banks",
+      "to": "i-realestate",
+      "reveal": true,
+      "showFor": "to",
+      "kind": "detail",
+      "tone": "gray",
+      "label": [
+        "bank loans {credit_real_estate_2025q4}, end-2025"
+      ],
+      "note": "Non-mortgage loans of chartered banks to businesses in this industry at the end of 2025 (Bank of Canada classification of loans); a stock, not a yearly flow."
+    },
+    {
+      "id": "cr-i-construction",
+      "from": "banks",
+      "to": "i-construction",
+      "reveal": true,
+      "showFor": "to",
+      "kind": "detail",
+      "tone": "gray",
+      "label": [
+        "bank loans {credit_construction_2025q4}, end-2025"
+      ],
+      "note": "Non-mortgage loans of chartered banks to businesses in this industry at the end of 2025 (Bank of Canada classification of loans); a stock, not a yearly flow."
+    },
+    {
+      "id": "cr-i-transport",
+      "from": "banks",
+      "to": "i-transport",
+      "reveal": true,
+      "showFor": "to",
+      "kind": "detail",
+      "tone": "gray",
+      "label": [
+        "bank loans {credit_transport_utilities_2025q4}, end-2025"
+      ],
+      "note": "Non-mortgage loans of chartered banks to businesses in this industry at the end of 2025 (Bank of Canada classification of loans); a stock, not a yearly flow. Transport, communication and utilities."
+    },
+    {
+      "id": "cr-i-mining",
+      "from": "banks",
+      "to": "i-mining",
+      "reveal": true,
+      "showFor": "to",
+      "kind": "detail",
+      "tone": "gray",
+      "label": [
+        "bank loans {credit_oil_gas_2025q4}, end-2025"
+      ],
+      "note": "Non-mortgage loans of chartered banks to businesses in this industry at the end of 2025 (Bank of Canada classification of loans); a stock, not a yearly flow. Oil and gas only."
+    },
+    {
+      "id": "cr-i-agriculture",
+      "from": "banks",
+      "to": "i-agriculture",
+      "reveal": true,
+      "showFor": "to",
+      "kind": "detail",
+      "tone": "gray",
+      "label": [
+        "bank loans {credit_agriculture_2025q4}, end-2025"
+      ],
+      "note": "Non-mortgage loans of chartered banks to businesses in this industry at the end of 2025 (Bank of Canada classification of loans); a stock, not a yearly flow."
+    },
+    {
+      "id": "trade-link-i-mining-x-oil",
+      "from": "i-mining",
+      "to": "x-oil",
+      "reveal": true,
+      "tone": "violet",
+      "labelAt": 0.86,
+      "value": "exports_crude_oil",
+      "label": [
+        "crude {exports_crude_oil}"
+      ],
+      "note": "Crude oil and bitumen exports, 2025 (trade statistics, BOP basis)."
+    },
+    {
+      "id": "trade-link-i-mining-x-gas",
+      "from": "i-mining",
+      "to": "x-gas",
+      "reveal": true,
+      "tone": "violet",
+      "labelAt": 0.86,
+      "value": "exports_natural_gas",
+      "label": [
+        "gas {exports_natural_gas}"
+      ],
+      "note": "Natural gas and gas liquids exports, 2025."
+    },
+    {
+      "id": "trade-link-i-manufacturing-x-autos",
+      "from": "i-manufacturing",
+      "to": "x-autos",
+      "reveal": true,
+      "tone": "violet",
+      "labelAt": 0.86,
+      "value": "exports_motor_vehicles_parts",
+      "label": [
+        "cars and parts {exports_motor_vehicles_parts}"
+      ],
+      "note": "Motor vehicle and parts exports, 2025."
+    },
+    {
+      "id": "trade-link-i-manufacturing-x-aircraft",
+      "from": "i-manufacturing",
+      "to": "x-aircraft",
+      "reveal": true,
+      "tone": "violet",
+      "labelAt": 0.86,
+      "value": "exports_aircraft",
+      "label": [
+        "aircraft {exports_aircraft}"
+      ],
+      "note": "Aircraft, engines and parts exports, 2025."
+    },
+    {
+      "id": "trade-link-i-manufacturing-x-machinery",
+      "from": "i-manufacturing",
+      "to": "x-machinery",
+      "reveal": true,
+      "tone": "violet",
+      "labelAt": 0.86,
+      "value": "exports_machinery",
+      "label": [
+        "machinery {exports_machinery}"
+      ],
+      "note": "Industrial machinery exports, 2025."
+    },
+    {
+      "id": "trade-link-i-mining-x-metals",
+      "from": "i-mining",
+      "to": "x-metals",
+      "reveal": true,
+      "tone": "violet",
+      "labelAt": 0.86,
+      "value": "exports_ores_minerals",
+      "label": [
+        "ores and potash {exports_ores_minerals}"
+      ],
+      "note": "Metal ores and non-metallic minerals; refined gold, aluminum and steel come from smelters and refineries in manufacturing."
+    },
+    {
+      "id": "trade-link-i-agriculture-x-food",
+      "from": "i-agriculture",
+      "to": "x-food",
+      "reveal": true,
+      "tone": "violet",
+      "labelAt": 0.86,
+      "value": "exports_farm_fish",
+      "label": [
+        "farm and fish {exports_farm_fish}"
+      ],
+      "note": "Farm, fishing and intermediate food products, 2025."
+    },
+    {
+      "id": "trade-link-i-agriculture-x-forest",
+      "from": "i-agriculture",
+      "to": "x-forest",
+      "reveal": true,
+      "tone": "violet",
+      "labelAt": 0.86,
+      "value": "exports_forestry",
+      "label": [
+        "forest products {exports_forestry}"
+      ],
+      "note": "Lumber, pulp, paper and building materials, 2025; sawmills and paper mills are in manufacturing."
+    },
+    {
+      "id": "trade-link-i-business-x-business",
+      "from": "i-business",
+      "to": "x-business",
+      "reveal": true,
+      "tone": "violet",
+      "labelAt": 0.86,
+      "value": "svc_exp_business",
+      "label": [
+        "{svc_exp_business} of services"
+      ],
+      "note": "Business services exports, 2025 (trade in services)."
+    },
+    {
+      "id": "trade-link-i-infocomm-x-ict",
+      "from": "i-infocomm",
+      "to": "x-ict",
+      "reveal": true,
+      "tone": "violet",
+      "labelAt": 0.86,
+      "value": "svc_exp_ict",
+      "label": [
+        "{svc_exp_ict} of services"
+      ],
+      "note": "IT, telecom and information services exports, 2025."
+    },
+    {
+      "id": "link-accommodation-tourism",
+      "from": "i-accommodation",
+      "to": "x-tourism",
+      "kind": "detail",
+      "reveal": true,
+      "label": [
+        "visitors pay"
+      ],
+      "note": "Spending by foreign visitors and students in hotels, restaurants, shops and colleges counts as a service export ({exports_tourism})."
+    },
+    {
+      "id": "link-autos-parts",
+      "from": "m-autos",
+      "to": "x-autos",
+      "kind": "detail",
+      "reveal": true,
+      "label": [
+        "parts in, cars out"
+      ],
+      "note": "Parts are imported for Ontario's assembly plants ({imports_auto_parts}) and finished cars sent back to the US; a dollar of car output uses {io_import_content_industry_auto} of imports."
+    },
+    {
+      "id": "link-energy-oil",
+      "from": "m-energy",
+      "to": "x-oil",
+      "kind": "detail",
+      "reveal": true,
+      "label": [
+        "east imports, west exports"
+      ],
+      "note": "Eastern refineries import crude ({imports_crude_oil}) while western crude is exported ({exports_crude_oil})."
+    },
+    {
+      "id": "trade-link-households-m-travel",
+      "from": "s-abroad",
+      "to": "m-travel",
+      "kind": "detail",
+      "reveal": true,
+      "label": [
+        "the same trips, counted as imports"
+      ],
+      "note": "Residents' spending abroad is part of household consumption ({cons_abroad}) and appears in trade in services as travel imports ({svc_imp_travel}); the two measures differ."
+    },
+    {
+      "id": "sp-s-housing",
+      "from": "s-housing",
+      "to": "i-realestate",
+      "reveal": true,
+      "showFor": "from",
+      "value": "cons_housing",
+      "label": [
+        "{cons_housing}"
+      ],
+      "note": "Household spending on this product goes mainly to this industry. Spending is classified by product, so the match to industries is approximate."
+    },
+    {
+      "id": "sp-s-food",
+      "from": "s-food",
+      "to": "i-wholesale",
+      "reveal": true,
+      "showFor": "from",
+      "value": "cons_food_bev_tobacco",
+      "label": [
+        "{cons_food_bev_tobacco}"
+      ],
+      "note": "Household spending on this product goes mainly to this industry. Spending is classified by product, so the match to industries is approximate."
+    },
+    {
+      "id": "sp-s-restaurants",
+      "from": "s-restaurants",
+      "to": "i-accommodation",
+      "reveal": true,
+      "showFor": "from",
+      "value": "cons_restaurants_hotels",
+      "label": [
+        "{cons_restaurants_hotels}"
+      ],
+      "note": "Household spending on this product goes mainly to this industry. Spending is classified by product, so the match to industries is approximate."
+    },
+    {
+      "id": "sp-s-finance",
+      "from": "s-finance",
+      "to": "i-finance",
+      "reveal": true,
+      "showFor": "from",
+      "value": "cons_finance_insurance",
+      "label": [
+        "{cons_finance_insurance}"
+      ],
+      "note": "Household spending on this product goes mainly to this industry. Spending is classified by product, so the match to industries is approximate."
+    },
+    {
+      "id": "sp-s-recreation",
+      "from": "s-recreation",
+      "to": "i-other",
+      "reveal": true,
+      "showFor": "from",
+      "value": "cons_recreation",
+      "label": [
+        "{cons_recreation}"
+      ],
+      "note": "Household spending on this product goes mainly to this industry. Spending is classified by product, so the match to industries is approximate."
+    },
+    {
+      "id": "sp-s-energy",
+      "from": "s-energy",
+      "to": "i-mining",
+      "reveal": true,
+      "showFor": "from",
+      "value": "cons_fuel_electricity_water",
+      "label": [
+        "{cons_fuel_electricity_water}"
+      ],
+      "note": "Household spending on this product goes mainly to this industry. Spending is classified by product, so the match to industries is approximate."
+    },
+    {
+      "id": "sp-s-health",
+      "from": "s-health",
+      "to": "i-public",
+      "reveal": true,
+      "showFor": "from",
+      "value": "cons_health",
+      "label": [
+        "{cons_health}"
+      ],
+      "note": "Household spending on this product goes mainly to this industry. Spending is classified by product, so the match to industries is approximate."
+    },
+    {
+      "id": "sp-s-furniture",
+      "from": "s-furniture",
+      "to": "i-wholesale",
+      "reveal": true,
+      "showFor": "from",
+      "value": "cons_furniture",
+      "label": [
+        "{cons_furniture}"
+      ],
+      "note": "Household spending on this product goes mainly to this industry. Spending is classified by product, so the match to industries is approximate."
+    },
+    {
+      "id": "sp-s-transport",
+      "from": "s-transport",
+      "to": "i-transport",
+      "reveal": true,
+      "showFor": "from",
+      "value": "cons_transport_services",
+      "label": [
+        "{cons_transport_services}"
+      ],
+      "note": "Household spending on this product goes mainly to this industry. Spending is classified by product, so the match to industries is approximate."
+    },
+    {
+      "id": "sp-s-personal",
+      "from": "s-personal",
+      "to": "i-other",
+      "reveal": true,
+      "showFor": "from",
+      "value": "cons_personal_care",
+      "label": [
+        "{cons_personal_care}"
+      ],
+      "note": "Household spending on this product goes mainly to this industry. Spending is classified by product, so the match to industries is approximate."
+    },
+    {
+      "id": "sp-s-communications",
+      "from": "s-communications",
+      "to": "i-infocomm",
+      "reveal": true,
+      "showFor": "from",
+      "value": "cons_communications",
+      "label": [
+        "{cons_communications}"
+      ],
+      "note": "Household spending on this product goes mainly to this industry. Spending is classified by product, so the match to industries is approximate."
+    },
+    {
+      "id": "sp-s-care",
+      "from": "s-care",
+      "to": "i-public",
+      "reveal": true,
+      "showFor": "from",
+      "value": "cons_social_work",
+      "label": [
+        "{cons_social_work}"
+      ],
+      "note": "Household spending on this product goes mainly to this industry. Spending is classified by product, so the match to industries is approximate."
+    },
+    {
+      "id": "sp-s-education",
+      "from": "s-education",
+      "to": "i-public",
+      "reveal": true,
+      "showFor": "from",
+      "value": "cons_education",
+      "label": [
+        "{cons_education}"
+      ],
+      "note": "Household spending on this product goes mainly to this industry. Spending is classified by product, so the match to industries is approximate."
+    },
+    {
+      "id": "sp-s-vehicles",
+      "from": "s-vehicles",
+      "to": "i-wholesale",
+      "reveal": true,
+      "showFor": "from",
+      "value": "cons_vehicles",
+      "label": [
+        "{cons_vehicles}"
+      ],
+      "note": "Household spending on this product goes mainly to this industry. Spending is classified by product, so the match to industries is approximate."
+    },
+    {
+      "id": "sp-s-car-running",
+      "from": "s-car-running",
+      "to": "i-wholesale",
+      "reveal": true,
+      "showFor": "from",
+      "value": "cons_vehicle_running",
+      "label": [
+        "{cons_vehicle_running}"
+      ],
+      "note": "Household spending on this product goes mainly to this industry. Spending is classified by product, so the match to industries is approximate."
+    },
+    {
+      "id": "sp-s-alcohol",
+      "from": "s-alcohol",
+      "to": "i-wholesale",
+      "reveal": true,
+      "showFor": "from",
+      "value": "cons_alcohol_tobacco",
+      "label": [
+        "{cons_alcohol_tobacco}"
+      ],
+      "note": "Household spending on this product goes mainly to this industry. Spending is classified by product, so the match to industries is approximate."
+    },
+    {
+      "id": "sp-s-abroad",
+      "from": "s-abroad",
+      "to": "rest-of-world",
+      "reveal": true,
+      "showFor": "from",
+      "tone": "violet",
+      "value": "cons_abroad",
+      "label": [
+        "{cons_abroad}"
+      ],
+      "note": "Spent abroad by Canadian residents: it goes straight to the rest of the world."
+    },
+    {
+      "id": "sp-s-clothing",
+      "from": "s-clothing",
+      "to": "m-consumer",
+      "reveal": true,
+      "showFor": "from",
+      "kind": "detail",
+      "tone": "violet",
+      "label": [
+        "mostly imported"
+      ],
+      "note": "Most clothing and footwear is imported ({imports_clothing} in 2025) and sold through Canadian shops."
+    },
+    {
+      "id": "sp-s-vehicles-imports",
+      "from": "s-vehicles",
+      "to": "m-autos",
+      "reveal": true,
+      "showFor": "from",
+      "kind": "detail",
+      "tone": "violet",
+      "label": [
+        "many imported"
+      ],
+      "note": "Canada imported {imports_cars_light_trucks} of cars and light trucks in 2025 while exporting {exports_cars_light_trucks} built in Ontario."
+    },
+    {
+      "id": "mg-banks-new",
+      "from": "banks",
+      "to": "h-new",
+      "reveal": true,
+      "value": "new_mortgages",
+      "label": [
+        "advances {new_mortgages}"
+      ],
+      "note": "Residential mortgage funds advanced by chartered banks in 2025, renewals included (Bank of Canada)."
+    },
+    {
+      "id": "mg-banks-debt",
+      "from": "h-banks",
+      "to": "banks",
+      "kind": "detail",
+      "reveal": true,
+      "label": [
+        "the Big Six lend"
+      ],
+      "note": "Chartered banks held {household_mortgage_debt_banks} of residential mortgages at the end of 2025."
+    },
+    {
+      "id": "mg-renewals-banks",
+      "from": "banks",
+      "to": "h-renewals",
+      "kind": "detail",
+      "reveal": true,
+      "label": [
+        "renew at today's rates"
+      ],
+      "note": "{mortgages_3to5y_fixed_share} of bank mortgages outstanding are on 3-to-5-year fixed terms; the Bank of Canada cut its rate to {policy_rate_year_end}, which softened the payment shock."
+    },
+    {
+      "id": "mg-gov-rules",
+      "from": "government",
+      "to": "h-rules",
+      "kind": "detail",
+      "reveal": true,
+      "label": [
+        "sets the rules, insures through CMHC"
+      ],
+      "note": "OSFI sets the stress test for federally regulated lenders; the Department of Finance sets mortgage-insurance rules, and CMHC, a Crown corporation, is the main insurer."
+    },
+    {
+      "id": "mg-build-construction",
+      "from": "h-build",
+      "to": "i-construction",
+      "kind": "detail",
+      "reveal": true,
+      "label": [
+        "builders"
+      ],
+      "note": "Housing investment was {residential_investment} in 2025, including renovations and ownership transfer costs."
+    },
+    {
+      "id": "ai-vc",
+      "from": "rest-of-world:right@0.7",
+      "to": "i-hightech:left@0.6",
+      "lens": "ai",
+      "tone": "blue",
+      "labelAt": 0.5,
+      "bend": 260,
+      "label": [
+        "AI venture money {ai_core_capital_2025}",
+        "estimate"
+      ],
+      "value": "ai_core_capital_2025",
+      "note": "Rough estimate: CVCA's 2025 venture total ({vc_invested_2025}) times the AI share in Osler's deal sample ({ai_core_share_of_capital}). Much of the money comes from US investors."
+    },
+    {
+      "id": "ai-money-in-link",
+      "from": "ai-money-in:bottom@0.5",
+      "to": "i-hightech:top@0.5",
+      "lens": "ai",
+      "tone": "blue",
+      "label": "start-ups and compute",
+      "note": "AI start-ups are counted in the tech industries; federal compute money ({ai_compute_strategy} over five years) supports them."
+    },
+    {
+      "id": "ai-leak-link",
+      "from": "i-hightech:top@0.95",
+      "to": "ai-leak:bottom@0.15",
+      "lens": "ai",
+      "tone": "violet",
+      "labelAt": 0.7,
+      "labelOffset": [
+        120,
+        0
+      ],
+      "label": "cloud, licences, profits abroad",
+      "value": "svc_imp_ict",
+      "note": "IT and information services bought abroad ({svc_imp_ict}) and licence fees ({svc_imp_ip_charges}) leave the economy."
+    }
+  ],
+  "groups": [
+    {
+      "id": "budget",
+      "title": "Budget",
+      "subtitle": "Where government money goes · fiscal year 2025/26",
+      "tone": "blue",
+      "x": 267,
+      "y": -728,
+      "w": 1336,
+      "h": 548,
+      "layout": {
+        "side": "top",
+        "cols": 4,
+        "order": [
+          "b-welfare",
+          "b-health",
+          "b-education",
+          "b-admin",
+          "b-economic",
+          "b-other",
+          "b-interest",
+          "b-defense"
+        ]
+      }
+    },
+    {
+      "id": "industries",
+      "title": "Industries",
+      "subtitle": "Value added 2023 · jobs and pay 2025",
+      "tone": "green",
+      "x": 2050,
+      "y": -69,
+      "w": 1012,
+      "h": 1208,
+      "layout": {
+        "side": "right",
+        "cols": 3,
+        "order": [
+          "i-hightech",
+          "i-public",
+          "i-realestate",
+          "i-manufacturing",
+          "i-wholesale",
+          "i-business",
+          "i-mining",
+          "i-construction",
+          "i-finance",
+          "i-transport",
+          "i-infocomm",
+          "i-other",
+          "i-accommodation",
+          "i-agriculture"
+        ]
+      }
+    },
+    {
+      "id": "exports",
+      "title": "Exports",
+      "subtitle": "What Canada sells abroad · 2025",
+      "tone": "violet",
+      "x": 171,
+      "y": 1250,
+      "w": 1336,
+      "h": 988,
+      "layout": {
+        "side": "bottom",
+        "cols": 4,
+        "order": [
+          "x-goods",
+          "x-oil",
+          "x-gas",
+          "x-autos",
+          "x-metals",
+          "x-machinery",
+          "x-aircraft",
+          "x-forest",
+          "x-food",
+          "x-services",
+          "x-business",
+          "x-ict",
+          "x-tourism"
+        ]
+      }
+    },
+    {
+      "id": "imports",
+      "title": "Imports",
+      "subtitle": "What Canada buys abroad · 2025",
+      "tone": "violet",
+      "x": 1555,
+      "y": 1250,
+      "w": 1336,
+      "h": 988,
+      "layout": {
+        "side": "bottom",
+        "cols": 4,
+        "order": [
+          "m-goods",
+          "m-autos",
+          "m-electronics",
+          "m-machinery",
+          "m-consumer",
+          "m-food",
+          "m-chemicals",
+          "m-energy",
+          "m-services",
+          "m-business",
+          "m-ip",
+          "m-ict",
+          "m-travel"
+        ]
+      }
+    },
+    {
+      "id": "spending",
+      "title": "Household spending",
+      "subtitle": "What households buy · 2025",
+      "tone": "blue",
+      "x": -1192,
+      "y": -179,
+      "w": 1012,
+      "h": 1428,
+      "layout": {
+        "side": "left",
+        "cols": 3
+      }
+    },
+    {
+      "id": "mortgages",
+      "title": "Homes and mortgages",
+      "subtitle": "Who owns, who lends, who renews · 2025 unless marked",
+      "tone": "amber",
+      "x": -1288,
+      "y": 1345,
+      "w": 1012,
+      "h": 988,
+      "layout": {
+        "side": "left",
+        "cols": 3,
+        "order": [
+          "h-owners",
+          "h-mortgaged",
+          "h-debt",
+          "h-banks",
+          "h-nonbanks",
+          "h-new",
+          "h-renewals",
+          "h-rules",
+          "h-prices",
+          "h-costs",
+          "h-build",
+          "h-heloc"
+        ]
+      }
+    }
+  ],
+  "about": {
+    "intro": [
+      "A map of how money moves through the Canadian economy: between households, businesses, governments, banks and pension funds, and the rest of the world, and down into the budget, industries, trade, household spending and homes.",
+      "Figures are for 2025 unless marked and come from official open data, mostly Statistics Canada and the Bank of Canada. Government spending by function is for fiscal year 2025/26 (April to March) and value added by industry for 2023. Click any box or flow to see its sources."
+    ],
+    "sources": [
+      {
+        "name": "Statistics Canada · GDP, expenditure and income based (36-10-0699, 36-10-0221)",
+        "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3610069901",
+        "what": "GDP, consumption, investment, exports and imports, wages and profits"
+      },
+      {
+        "name": "Statistics Canada · Government revenue and expenditure (36-10-0477)",
+        "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3610047701",
+        "what": "Revenue, spending, taxes, transfers and deficits by level of government, calendar 2025"
+      },
+      {
+        "name": "Statistics Canada · Government finance statistics and COFOG (10-10-0147, 10-10-0005)",
+        "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1010000501",
+        "what": "Spending by function and level of government, fiscal year 2025/26"
+      },
+      {
+        "name": "Department of Finance Canada · Major federal transfers; Fiscal Monitor",
+        "url": "https://www.canada.ca/en/department-finance/programs/federal-transfers/major-federal-transfers.html",
+        "what": "Canada Health Transfer, Canada Social Transfer, Equalization; federal 2025-26 results"
+      },
+      {
+        "name": "Statistics Canada · GDP by industry (36-10-0710), jobs (36-10-0713), payrolls (14-10-0202, 14-10-0204)",
+        "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3610071001",
+        "what": "Value added (2023), jobs and pay by industry (2025)"
+      },
+      {
+        "name": "Statistics Canada · Input-output tables 2024 and multipliers 2023 (36-10-0001, 36-10-0594)",
+        "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3610000101",
+        "what": "Ripple effects: import content, value added, wages, jobs"
+      },
+      {
+        "name": "Statistics Canada · Merchandise trade, services and balance of payments (12-10-0163, 12-10-0011, 36-10-0021, 36-10-0014)",
+        "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1210016301",
+        "what": "Exports and imports by product and partner, services, income, investment"
+      },
+      {
+        "name": "Statistics Canada · Household consumption (36-10-0225)",
+        "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3610022501",
+        "what": "Household spending, 2025"
+      },
+      {
+        "name": "Bank of Canada / Statistics Canada · Credit and balance sheets (36-10-0639, 36-10-0580, 11-10-0065, 10-10-0006)",
+        "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3610063901",
+        "what": "Household and business debt, mortgages, debt service, net worth, pension assets"
+      },
+      {
+        "name": "Bank of Canada · Valet API",
+        "url": "https://www.bankofcanada.ca/valet/observations/FXUSDCAD/json?start_date=2025-01-01&end_date=2025-12-31",
+        "what": "Exchange rate and policy rate"
+      },
+      {
+        "name": "Statistics Canada · Survey of Financial Security 2023 (11-10-0016)",
+        "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1110001601",
+        "what": "Homeownership and mortgages"
+      },
+      {
+        "name": "Bank of Canada · Staff Analytical Note 2025-21",
+        "url": "https://www.bankofcanada.ca/2025/07/staff-analytical-note-2025-21/",
+        "what": "Mortgage renewals"
+      },
+      {
+        "name": "CPP Investments · Fiscal 2026 results",
+        "url": "https://www.newswire.ca/news-releases/cpp-investments-net-assets-total-793-3-billion-at-2026-fiscal-year-end-814459989.html",
+        "what": "Canada Pension Plan fund"
+      },
+      {
+        "name": "CREA · Home sales, December 2025",
+        "url": "https://www.crea.ca/media-hub/news/home-sales-in-canada-end-2025-quietly/",
+        "what": "Home prices and sales (industry data)"
+      },
+      {
+        "name": "Statistics Canada · AI exposure (The Daily, 3 Sept 2024) and business AI use (33-10-1004)",
+        "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/240903/dq240903b-eng.htm",
+        "what": "AI exposure of jobs and AI use by businesses"
+      }
+    ],
+    "caveats": [
+      "Canada's federal and provincial fiscal years run from April to March. Government revenue, spending and deficits on the main flows are calendar-2025 national accounts; the budget by function is fiscal year 2025/26.",
+      "Spending by function is consolidated: money Ottawa transfers to the provinces, such as the Canada Health Transfer, is counted where the provinces spend it. That is why provinces show most of health and education.",
+      "The Canada and Quebec Pension Plans are government: their contributions are on the tax flow and their pensions in benefits. Employer pension plans, including the big public-sector funds, are on the Banks, pensions and markets card.",
+      "Value added by industry is for 2023, the latest year published at current prices; jobs and pay are 2025. Pay is gross average weekly earnings from payrolls (farm pay from the Labour Force Survey).",
+      "Mortgage money advanced by banks includes renewals and refinancings. Home prices come from CREA, a realtor association.",
+      "Some numbers are calculated here from published ones, such as ripple effects, AI exposure by industry and AI venture money. They are marked as derived or Estimate in the source list.",
+      "Flows are gross amounts from different accounts and dates, so they do not add up to a balanced total."
+    ]
+  },
+  "lenses": [
+    {
+      "id": "ai",
+      "button": "AI impact",
+      "buttonShort": "AI",
+      "icon": "trending-up-down",
+      "title": "AI in the Canadian economy",
+      "intro": [
+        "Where AI money comes in, where it spreads, where it leaks abroad, and whose jobs it reaches.",
+        "The cards and flows that carry the story stay lit, and the two cards marked AI exist only here. Industry cards show the share of jobs highly exposed to AI."
+      ],
+      "highlight": {
+        "nodes": [
+          "rest-of-world",
+          "businesses",
+          "households",
+          "government",
+          "banks",
+          "industries",
+          "m-ict",
+          "m-ip",
+          "x-ict",
+          "m-electronics"
+        ],
+        "edges": [
+          "fdi",
+          "trade",
+          "income-abroad",
+          "wages",
+          "household-taxes",
+          "business-taxes",
+          "industries-detail",
+          "exports-detail",
+          "imports-detail",
+          "wb-i-hightech",
+          "wb-i-infocomm",
+          "link-infocomm-hightech",
+          "trade-link-i-infocomm-x-ict"
+        ]
+      },
+      "overlays": {
+        "i-manufacturing": {
+          "bar": "ai_exposure_manufacturing",
+          "barText": "{ai_exposure_manufacturing} of jobs highly exposed",
+          "stats": [
+            {
+              "label": "Jobs in highly exposed occupations",
+              "value": "{ai_exposed_persons_manufacturing}",
+              "note": "estimate"
+            },
+            {
+              "label": "Exposed and at risk of replacement",
+              "value": "{ai_replace_manufacturing}",
+              "note": "share of all jobs, estimate"
+            },
+            {
+              "label": "Businesses using AI, 2025",
+              "value": "{ai_firms_using_manufacturing}",
+              "note": "StatCan"
+            }
+          ],
+          "body": []
+        },
+        "i-construction": {
+          "bar": "ai_exposure_construction",
+          "barText": "{ai_exposure_construction} of jobs highly exposed",
+          "stats": [
+            {
+              "label": "Jobs in highly exposed occupations",
+              "value": "{ai_exposed_persons_construction}",
+              "note": "estimate"
+            },
+            {
+              "label": "Exposed and at risk of replacement",
+              "value": "{ai_replace_construction}",
+              "note": "share of all jobs, estimate"
+            },
+            {
+              "label": "Businesses using AI, 2025",
+              "value": "{ai_firms_using_construction}",
+              "note": "StatCan"
+            }
+          ],
+          "body": [
+            "Many builders are self-employed; exposure covers all jobs, but the what-if wage part covers employees only."
+          ]
+        },
+        "i-wholesale": {
+          "bar": "ai_exposure_trade",
+          "barText": "{ai_exposure_trade} of jobs highly exposed",
+          "stats": [
+            {
+              "label": "Jobs in highly exposed occupations",
+              "value": "{ai_exposed_persons_trade}",
+              "note": "estimate"
+            },
+            {
+              "label": "Exposed and at risk of replacement",
+              "value": "{ai_replace_trade}",
+              "note": "share of all jobs, estimate"
+            },
+            {
+              "label": "Wholesalers using AI, 2025",
+              "value": "{ai_firms_using_wholesale}",
+              "note": "StatCan"
+            },
+            {
+              "label": "Retailers using AI, 2025",
+              "value": "{ai_firms_using_retail}",
+              "note": "StatCan"
+            }
+          ],
+          "body": [
+            "Customer-service and sales-support occupations count as exposed, which lifts trade."
+          ]
+        },
+        "i-accommodation": {
+          "bar": "ai_exposure_accommodation_food",
+          "barText": "{ai_exposure_accommodation_food} of jobs highly exposed",
+          "stats": [
+            {
+              "label": "Jobs in highly exposed occupations",
+              "value": "{ai_exposed_persons_accommodation_food}",
+              "note": "estimate"
+            },
+            {
+              "label": "Exposed and at risk of replacement",
+              "value": "{ai_replace_accommodation_food}",
+              "note": "share of all jobs, estimate"
+            },
+            {
+              "label": "Businesses using AI, 2025",
+              "value": "{ai_firms_using_accommodation_food}",
+              "note": "StatCan"
+            }
+          ],
+          "body": []
+        },
+        "i-infocomm": {
+          "bar": "ai_exposure_info_comm",
+          "barText": "{ai_exposure_info_comm} of jobs highly exposed",
+          "stats": [
+            {
+              "label": "Jobs in highly exposed occupations",
+              "value": "{ai_exposed_persons_info_comm}",
+              "note": "estimate"
+            },
+            {
+              "label": "Exposed and at risk of replacement",
+              "value": "{ai_replace_info_comm}",
+              "note": "share of all jobs, estimate"
+            },
+            {
+              "label": "Businesses using AI, 2025",
+              "value": "{ai_firms_using_information_communication}",
+              "note": "StatCan"
+            }
+          ],
+          "body": []
+        },
+        "i-finance": {
+          "bar": "ai_exposure_finance",
+          "barText": "{ai_exposure_finance} of jobs highly exposed",
+          "stats": [
+            {
+              "label": "Jobs in highly exposed occupations",
+              "value": "{ai_exposed_persons_finance}",
+              "note": "estimate"
+            },
+            {
+              "label": "Exposed and at risk of replacement",
+              "value": "{ai_replace_finance}",
+              "note": "share of all jobs, estimate"
+            },
+            {
+              "label": "Businesses using AI, 2025",
+              "value": "{ai_firms_using_financial_services}",
+              "note": "StatCan"
+            }
+          ],
+          "body": []
+        },
+        "i-business": {
+          "bar": "ai_exposure_business_services",
+          "barText": "{ai_exposure_business_services} of jobs highly exposed",
+          "stats": [
+            {
+              "label": "Jobs in highly exposed occupations",
+              "value": "{ai_exposed_persons_business_services}",
+              "note": "estimate"
+            },
+            {
+              "label": "Exposed and at risk of replacement",
+              "value": "{ai_replace_business_services}",
+              "note": "share of all jobs, estimate"
+            },
+            {
+              "label": "Professional services using AI, 2025",
+              "value": "{ai_firms_using_professional}",
+              "note": "StatCan"
+            },
+            {
+              "label": "Support services using AI, 2025",
+              "value": "{ai_firms_using_admin_support}",
+              "note": "StatCan"
+            }
+          ],
+          "body": []
+        },
+        "i-transport": {
+          "bar": "ai_exposure_transport",
+          "barText": "{ai_exposure_transport} of jobs highly exposed",
+          "stats": [
+            {
+              "label": "Jobs in highly exposed occupations",
+              "value": "{ai_exposed_persons_transport}",
+              "note": "estimate"
+            },
+            {
+              "label": "Exposed and at risk of replacement",
+              "value": "{ai_replace_transport}",
+              "note": "share of all jobs, estimate"
+            },
+            {
+              "label": "Businesses using AI, 2025",
+              "value": "{ai_firms_using_transport}",
+              "note": "StatCan"
+            }
+          ],
+          "body": []
+        },
+        "i-mining": {
+          "bar": "ai_exposure_mining_energy",
+          "barText": "{ai_exposure_mining_energy} of jobs highly exposed",
+          "stats": [
+            {
+              "label": "Jobs in highly exposed occupations",
+              "value": "{ai_exposed_persons_mining_energy}",
+              "note": "estimate"
+            },
+            {
+              "label": "Exposed and at risk of replacement",
+              "value": "{ai_replace_mining_energy}",
+              "note": "share of all jobs, estimate"
+            },
+            {
+              "label": "Businesses using AI, 2025",
+              "value": "{ai_firms_using_mining}",
+              "note": "StatCan"
+            }
+          ],
+          "body": []
+        },
+        "i-other": {
+          "bar": "ai_exposure_other",
+          "barText": "{ai_exposure_other} of jobs highly exposed",
+          "stats": [
+            {
+              "label": "Jobs in highly exposed occupations",
+              "value": "{ai_exposed_persons_other}",
+              "note": "estimate"
+            },
+            {
+              "label": "Exposed and at risk of replacement",
+              "value": "{ai_replace_other}",
+              "note": "share of all jobs, estimate"
+            },
+            {
+              "label": "Businesses using AI, 2025",
+              "value": "{ai_firms_using_other}",
+              "note": "StatCan"
+            }
+          ],
+          "body": []
+        },
+        "i-agriculture": {
+          "bar": "ai_exposure_agriculture",
+          "barText": "{ai_exposure_agriculture} of jobs highly exposed",
+          "stats": [
+            {
+              "label": "Jobs in highly exposed occupations",
+              "value": "{ai_exposed_persons_agriculture}",
+              "note": "estimate"
+            },
+            {
+              "label": "Exposed and at risk of replacement",
+              "value": "{ai_replace_agriculture}",
+              "note": "share of all jobs, estimate"
+            },
+            {
+              "label": "Businesses using AI, 2025",
+              "value": "{ai_firms_using_agriculture}",
+              "note": "StatCan"
+            }
+          ],
+          "body": [
+            "Many farm managers are counted as exposed managers, which lifts the share."
+          ]
+        },
+        "i-realestate": {
+          "bar": "ai_exposure_real_estate",
+          "barText": "{ai_exposure_real_estate} of jobs highly exposed",
+          "stats": [
+            {
+              "label": "Jobs in highly exposed occupations",
+              "value": "{ai_exposed_persons_real_estate}",
+              "note": "estimate"
+            },
+            {
+              "label": "Exposed and at risk of replacement",
+              "value": "{ai_replace_real_estate}",
+              "note": "share of all jobs, estimate"
+            },
+            {
+              "label": "Businesses using AI, 2025",
+              "value": "{ai_firms_using_real_estate}",
+              "note": "StatCan"
+            }
+          ],
+          "body": [
+            "Left out of the what-if totals: most of this industry's value added is the rent owners would pay themselves, which AI does not change."
+          ]
+        },
+        "i-public": {
+          "bar": "ai_exposure_public_services",
+          "barText": "{ai_exposure_public_services} of jobs highly exposed",
+          "stats": [
+            {
+              "label": "Jobs in highly exposed occupations",
+              "value": "{ai_exposed_persons_public_services}",
+              "note": "estimate"
+            },
+            {
+              "label": "Exposed and at risk of replacement",
+              "value": "{ai_replace_public_services}",
+              "note": "share of all jobs, estimate"
+            },
+            {
+              "label": "Health and social care using AI, 2025",
+              "value": "{ai_firms_using_health_social}",
+              "note": "StatCan"
+            }
+          ],
+          "body": [
+            "Most exposed jobs here are teachers, nurses, doctors and managers, whom AI is more likely to help than replace. Left out of the what-if totals: public services are measured by what they cost, so time AI saves does not show up as GDP."
+          ]
+        },
+        "i-hightech": {
+          "barText": "{employees_hightech} employees · {wage_hightech} per month",
+          "stats": [
+            {
+              "label": "Venture capital, all sectors",
+              "value": "{vc_invested_2025}",
+              "note": "industry data"
+            },
+            {
+              "label": "Of it, AI (estimate)",
+              "value": "{ai_core_capital_2025}"
+            },
+            {
+              "label": "Information firms using AI, 2025",
+              "value": "{ai_firms_using_information_communication}",
+              "note": "StatCan"
+            }
+          ],
+          "body": [
+            "There is no exposure estimate for the ICT sector as such; information and culture is {ai_exposure_info_comm} exposed. It overlaps the other industries and is left out of the what-if totals."
+          ]
+        },
+        "households": {
+          "bar": "ai_exposed_share_total",
+          "barText": "{ai_exposed_share_total} of workers in AI-exposed jobs (StatCan)",
+          "body": [
+            "Statistics Canada estimates that {ai_exposed_share_total} of workers are in jobs highly exposed to AI: {statcan_ai_high_exposure_high_complementarity} in jobs where AI is more likely to help and {statcan_ai_high_exposure_low_complementarity} in jobs where it could replace tasks (2021). Only {statcan_ai_low_exposure} are little exposed.",
+            "Exposure rises with education: {statcan_ai_exposed_bachelor} of workers with a bachelor's degree are highly exposed, against {statcan_ai_exposed_hs} of those with high school or less."
+          ],
+          "stats": [
+            {
+              "label": "Jobs in exposed occupations",
+              "value": "{ai_exposed_persons_total}",
+              "note": "estimate"
+            },
+            {
+              "label": "Likely helped",
+              "value": "{ai_helped_persons_total}",
+              "note": "estimate"
+            },
+            {
+              "label": "At risk of replacement",
+              "value": "{ai_replace_persons_total}",
+              "note": "estimate"
+            },
+            {
+              "label": "Pay in exposed jobs",
+              "value": "{ai_exposed_wagebill_total}",
+              "note": "estimate"
+            }
+          ]
+        },
+        "government": {
+          "barText": "AI package: {ai_budget_2024_package}, multi-year",
+          "body": [
+            "Budget 2024 set aside {ai_budget_2024_package} for AI over several years, {ai_compute_strategy} of it for computing capacity. Workers in AI-exposed jobs pay about {ai_income_tax_exposed} of income tax (estimate), so changes in their pay matter for the budget, mostly through the provinces' and Ottawa's shared income-tax base."
+          ],
+          "stats": [
+            {
+              "label": "Federal AI package",
+              "value": "{ai_budget_2024_package}",
+              "note": "multi-year"
+            },
+            {
+              "label": "AI compute",
+              "value": "{ai_compute_strategy}",
+              "note": "five years"
+            },
+            {
+              "label": "Income tax from exposed jobs",
+              "value": "{ai_income_tax_exposed}",
+              "note": "estimate"
+            }
+          ]
+        }
+      },
+      "steps": [
+        {
+          "id": "in",
+          "title": "Money in: start-ups and compute",
+          "focus": [
+            "ai-money-in",
+            "i-hightech"
+          ],
+          "body": [
+            "Canadian start-ups raised {vc_invested_2025} of venture capital in 2025, and AI companies took a large share; roughly {ai_core_capital_2025} by our estimate. Ottawa pledged {ai_compute_strategy} over five years for computing power.",
+            "Canada's tech sector added {va_hightech} in 2023, {va_hightech_share_pct} of value added."
+          ],
+          "stats": [
+            {
+              "label": "Venture capital",
+              "value": "{vc_invested_2025}",
+              "note": "industry data"
+            },
+            {
+              "label": "Of it, AI",
+              "value": "{ai_core_capital_2025}",
+              "note": "estimate"
+            },
+            {
+              "label": "Federal AI compute",
+              "value": "{ai_compute_strategy}",
+              "note": "five years"
+            }
+          ]
+        },
+        {
+          "id": "spread",
+          "title": "Spreads: wages, taxes and AI use",
+          "focus": [
+            "i-hightech",
+            "i-infocomm",
+            "households",
+            "government"
+          ],
+          "body": [
+            "{employees_hightech} tech employees earn on average {wage_hightech} a month, against {wage_total} across the economy.",
+            "Only {ai_firms_using_2025} of Canadian businesses used AI to make goods or deliver services in the year to mid-2025, rising to {ai_firms_using_2026} a year later; {ai_firms_using_information_communication} of information firms and {ai_firms_using_professional} of professional-services firms did."
+          ],
+          "stats": [
+            {
+              "label": "Businesses using AI, 2025",
+              "value": "{ai_firms_using_2025}"
+            },
+            {
+              "label": "2026",
+              "value": "{ai_firms_using_2026}"
+            },
+            {
+              "label": "Tech pay",
+              "value": "{wage_hightech}"
+            }
+          ]
+        },
+        {
+          "id": "leak",
+          "title": "Leaks: cloud, licences and owners abroad",
+          "focus": [
+            "ai-leak",
+            "m-ict",
+            "rest-of-world"
+          ],
+          "body": [
+            "Canada imported {svc_imp_ict} of IT and information services and paid {svc_imp_ip_charges} in licence fees in 2025. Foreign direct investors earned {fdi_income_payments}."
+          ],
+          "stats": [
+            {
+              "label": "IT services imports",
+              "value": "{svc_imp_ict}"
+            },
+            {
+              "label": "Licence fees paid",
+              "value": "{svc_imp_ip_charges}"
+            },
+            {
+              "label": "Income of foreign investors",
+              "value": "{fdi_income_payments}"
+            }
+          ]
+        },
+        {
+          "id": "jobs",
+          "title": "Jobs: who is exposed",
+          "focus": [
+            "industries"
+          ],
+          "body": [
+            "Statistics Canada finds {ai_exposed_share_total} of workers in jobs highly exposed to AI, {statcan_ai_high_exposure_low_complementarity} of them in jobs where it could replace tasks. Applied to 2025 jobs, our estimate is about {ai_exposed_persons_total} exposed jobs, {ai_replace_persons_total} with a risk of replacement.",
+            "Exposure is highest in information and culture ({ai_exposure_info_comm}), finance ({ai_exposure_finance}) and business services ({ai_exposure_business_services}), lowest in transport ({ai_exposure_transport}) and construction ({ai_exposure_construction})."
+          ],
+          "stats": [
+            {
+              "label": "Exposed (StatCan)",
+              "value": "{ai_exposed_share_total}"
+            },
+            {
+              "label": "Exposed jobs",
+              "value": "{ai_exposed_persons_total}",
+              "note": "estimate"
+            },
+            {
+              "label": "At risk",
+              "value": "{ai_replace_persons_total}",
+              "note": "estimate"
+            }
+          ]
+        }
+      ],
+      "scenario": {
+        "title": "What if AI pays off",
+        "label": "Output gain in AI-exposed jobs",
+        "max": 5,
+        "step": 0.25,
+        "body": [
+          "Suppose AI lets people in exposed jobs produce more in the same hours. For comparison, the OECD puts AI's likely boost to annual productivity growth in G7 economies at {ai_productivity_oecd_low} to {ai_productivity_oecd_high} over the next decade. Not a Canadian forecast."
+        ],
+        "sectors": [
+          {
+            "node": "i-manufacturing",
+            "va": "va_manufacturing",
+            "exposure": "ai_exposure_manufacturing",
+            "wagebill": "wagebill_manufacturing"
+          },
+          {
+            "node": "i-construction",
+            "va": "va_construction",
+            "exposure": "ai_exposure_construction",
+            "wagebill": "wagebill_construction"
+          },
+          {
+            "node": "i-wholesale",
+            "va": "va_wholesale_retail",
+            "exposure": "ai_exposure_trade",
+            "wagebill": "wagebill_wholesale_retail"
+          },
+          {
+            "node": "i-accommodation",
+            "va": "va_accommodation_food",
+            "exposure": "ai_exposure_accommodation_food",
+            "wagebill": "wagebill_accommodation_food"
+          },
+          {
+            "node": "i-infocomm",
+            "va": "va_info_comm",
+            "exposure": "ai_exposure_info_comm",
+            "wagebill": "wagebill_info_comm"
+          },
+          {
+            "node": "i-finance",
+            "va": "va_finance",
+            "exposure": "ai_exposure_finance",
+            "wagebill": "wagebill_finance"
+          },
+          {
+            "node": "i-business",
+            "va": "va_business_services",
+            "exposure": "ai_exposure_business_services",
+            "wagebill": "wagebill_business_services"
+          },
+          {
+            "node": "i-transport",
+            "va": "va_transport",
+            "exposure": "ai_exposure_transport",
+            "wagebill": "wagebill_transport"
+          },
+          {
+            "node": "i-mining",
+            "va": "va_mining_energy",
+            "exposure": "ai_exposure_mining_energy",
+            "wagebill": "wagebill_mining_energy"
+          },
+          {
+            "node": "i-other",
+            "va": "va_other",
+            "exposure": "ai_exposure_other",
+            "wagebill": "wagebill_other"
+          },
+          {
+            "node": "i-agriculture",
+            "va": "va_agriculture",
+            "exposure": "ai_exposure_agriculture",
+            "wagebill": "wagebill_agriculture"
+          }
+        ],
+        "incomeTaxRate": [
+          "income_tax_on_wages",
+          "wages_and_salaries_total"
+        ],
+        "corporateTaxRate": [
+          "corporate_tax",
+          "gross_operating_surplus"
+        ],
+        "importContent": "io_import_content_industry_ict",
+        "domesticValueAdded": "io_domestic_va_share_industry_ict",
+        "targets": {
+          "wages": "households",
+          "tax": "government",
+          "profits": "businesses",
+          "imports": "ai-leak"
+        },
+        "note": "A scenario, not a forecast: one year, first round only. It leaves out job losses, prices and who captures the gain. Value added is 2023 (the latest at current prices) and wages 2025. The wage part uses gross payroll earnings; the operating surplus excludes the self-employed. Real estate, public services and tech are left out of the totals (see their cards)."
+      },
+      "method": [
+        "Exposure: Statistics Canada's national estimate (2021 Census, IMF complementarity-adjusted index): {ai_exposed_share_total} exposed, {statcan_ai_high_exposure_low_complementarity} at risk. By industry: our estimate, classing 2021 Census occupations (NOC major groups) by industry with the same approach; nationally it gives about 61% exposed and 33% at risk, close to StatCan's figures, but industry shares are rough.",
+        "Exposure measures what AI could technically do, not what it will do to jobs.",
+        "Funding: CVCA (venture capital) and Osler's deal sample (AI share), industry data; federal AI funding from Budget 2024.",
+        "Firms using AI: Statistics Canada's Canadian Survey on Business Conditions, second quarter of 2025 and 2026.",
+        "What-if: extra value added = gain × exposed share × the industry's value added. The wage part follows each industry's wage bill ÷ value added; the rest is profit. Taxes use average rates (personal income tax ÷ wages and salaries; corporate tax ÷ gross operating surplus). Extra imports use the import content of information and cultural industries (StatCan 2023 multipliers).",
+        "Figures marked Estimate are derived here; Industry data comes from non-official sources. Everything else is official."
+      ]
+    }
+  ]
+}
