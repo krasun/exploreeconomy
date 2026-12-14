@@ -141,7 +141,7 @@ const money = (bn: number) => dualMoney(bn, dataset);
 
   {lenses.map((l) => (
     <template data-tpl={`lens:${l.id}`}>
-      <p class="eyebrow">{l.button}</p>
+      <p class="eyebrow">{l.id === 'tour' ? 'Guided introduction' : l.id === 'ai' ? l.button : 'Guided view'}</p>
       <h2>{l.title}</h2>
       {l.id === 'trade' && <p class="credit"><a href={`/trade/${canvas.slug}`}>Trace goods between countries →</a></p>}
       {l.intro.map((t, i) => <p class={i === 0 ? 'lead' : undefined}><T t={t} /></p>)}

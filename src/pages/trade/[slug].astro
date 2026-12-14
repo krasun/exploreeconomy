@@ -29,8 +29,8 @@ const peak = Math.max(...partners.map(p=>p.total));
       {partners.map(({id,name,local,mirror})=>
         <details id={id}>
           <summary>
+            <span class="partner">{name}</span>
             <span class="numbers"><span class="out">{dollars(local.X)} →</span><span class="in">← {dollars(local.M)}</span></span>
-            {name}
             <span class="rail" aria-hidden="true"><i style={`width:${(local.X??0)/peak*100}%`}></i><i style={`width:${(local.M??0)/peak*100}%`}></i></span>
           </summary>
           {[[slug,title,id,name,local.X,mirror.M],[id,name,slug,title,mirror.X,local.M]].map(([a,from,b,to,x,m])=>
@@ -56,7 +56,7 @@ const peak = Math.max(...partners.map(p=>p.total));
   details { scroll-margin-top:20px; }
   details[open] { padding:8px 12px; background:#f6f9ff; }
   section { margin:18px 0; }
-  @media(max-width:540px){.numbers{float:none; font-size:13px; margin:5px 0}}
+  @media(max-width:540px){.numbers{float:none; font-size:13px; margin:5px 0}.partner{display:inline}}
 </style>
 <script>
   const entries = [...document.querySelectorAll('details')];

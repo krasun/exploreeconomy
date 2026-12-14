@@ -1009,4 +1009,6 @@ button, a, [role='button'], summary {
 .explore-menu button,.explore-menu a { display:block; width:100%; text-align:left; border:none; background:none; color:var(--ink); text-decoration:none; font:500 14px/1.4 var(--sans); padding:11px; border-radius:7px; cursor:pointer; }
 .explore-menu button:hover,.explore-menu a:hover { background:var(--hover); }
 .explore-menu button[aria-pressed=true] { color:var(--tone-blue); background:var(--hover); }
-@media(max-width:540px){.explore-menu > div{right:-50px}}
+.hud-top:has(.explore-menu[open]) { z-index: 12; }
+.explore-menu button[aria-pressed=true]::after { content: ' · Exit'; }
+@media(max-width:540px){.hud-actions:has(.lens-btn) .explore-menu > div{right:-50px}}
