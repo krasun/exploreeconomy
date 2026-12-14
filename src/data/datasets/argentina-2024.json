@@ -6,7 +6,7 @@
     "symbol": "ARS"
   },
   "usdRate": 914.6948830000006,
-  "usdRateSource": "World Bank 2024 GDP in local currency divided by GDP in US dollars, an implied conversion rate · https://data.worldbank.org/indicator/NY.GDP.MKTP.CN?locations=ARG",
+  "usdRateSource": "World Bank 2024 GDP in local currency divided by GDP in US dollars, an implied conversion rate · https://api.worldbank.org/v2/en/indicator/NY.GDP.MKTP.CN?downloadformat=csv",
   "usdRateBasis": "World Bank 2024 GDP in local currency divided by GDP in US dollars, an implied conversion rate",
   "figures": {
     "gdp_nominal": {
@@ -15,9 +15,9 @@
       "unit": "USD_bn",
       "period": "2024",
       "measure": "flow",
-      "url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=ARG&start=2024&end=2024",
+      "url": "https://api.worldbank.org/v2/en/indicator/NY.GDP.MKTP.CD?downloadformat=csv",
       "source": "World Bank WDI · 2026-11-11",
-      "note": "GDP (current US$)"
+      "note": "GDP (current US$) · World Bank CSV, row ARG, column 2024"
     },
     "gni": {
       "label": "Gross national income",
@@ -25,9 +25,9 @@
       "unit": "USD_bn",
       "period": "2024",
       "measure": "flow",
-      "url": "https://data.worldbank.org/indicator/NY.GNP.MKTP.CD?locations=ARG&start=2024&end=2024",
+      "url": "https://api.worldbank.org/v2/en/indicator/NY.GNP.MKTP.CD?downloadformat=csv",
       "source": "World Bank WDI · 2026-11-11",
-      "note": "GNI (current US$)"
+      "note": "GNI (current US$) · World Bank CSV, row ARG, column 2024"
     },
     "primary": {
       "label": "Net primary income from abroad",
@@ -35,9 +35,9 @@
       "unit": "USD_bn",
       "period": "2024",
       "measure": "balance",
-      "url": "https://data.worldbank.org/indicator/NY.GSR.NFCY.CD?locations=ARG&start=2024&end=2024",
+      "url": "https://api.worldbank.org/v2/en/indicator/NY.GSR.NFCY.CD?downloadformat=csv",
       "source": "World Bank WDI · 2026-11-11",
-      "note": "Net primary income (Net income from abroad) (current US$)"
+      "note": "Net primary income (Net income from abroad) (current US$) · World Bank CSV, row ARG, column 2024"
     },
     "private_consumption": {
       "label": "Households and nonprofits",
@@ -45,9 +45,9 @@
       "unit": "USD_bn",
       "period": "2024",
       "measure": "flow",
-      "url": "https://data.worldbank.org/indicator/NE.CON.PRVT.CD?locations=ARG&start=2024&end=2024",
+      "url": "https://api.worldbank.org/v2/en/indicator/NE.CON.PRVT.CD?downloadformat=csv",
       "source": "World Bank WDI · 2026-11-11",
-      "note": "Households and NPISHs Final consumption expenditure (current US$)"
+      "note": "Households and NPISHs Final consumption expenditure (current US$) · World Bank CSV, row ARG, column 2024"
     },
     "government_consumption": {
       "label": "Government consumption",
@@ -55,9 +55,9 @@
       "unit": "USD_bn",
       "period": "2024",
       "measure": "flow",
-      "url": "https://data.worldbank.org/indicator/NE.CON.GOVT.CD?locations=ARG&start=2024&end=2024",
+      "url": "https://api.worldbank.org/v2/en/indicator/NE.CON.GOVT.CD?downloadformat=csv",
       "source": "World Bank WDI · 2026-11-11",
-      "note": "General government final consumption expenditure (current US$)"
+      "note": "General government final consumption expenditure (current US$) · World Bank CSV, row ARG, column 2024"
     },
     "investment": {
       "label": "Fixed capital formation",
@@ -65,9 +65,9 @@
       "unit": "USD_bn",
       "period": "2024",
       "measure": "flow",
-      "url": "https://data.worldbank.org/indicator/NE.GDI.FTOT.CD?locations=ARG&start=2024&end=2024",
+      "url": "https://api.worldbank.org/v2/en/indicator/NE.GDI.FTOT.CD?downloadformat=csv",
       "source": "World Bank WDI · 2026-11-11",
-      "note": "Gross fixed capital formation (current US$)"
+      "note": "Gross fixed capital formation (current US$) · World Bank CSV, row ARG, column 2024"
     },
     "agriculture": {
       "label": "Agriculture, forestry and fishing",
@@ -75,9 +75,9 @@
       "unit": "USD_bn",
       "period": "2024",
       "measure": "flow",
-      "url": "https://data.worldbank.org/indicator/NV.AGR.TOTL.CD?locations=ARG&start=2024&end=2024",
+      "url": "https://api.worldbank.org/v2/en/indicator/NV.AGR.TOTL.CD?downloadformat=csv",
       "source": "World Bank WDI · 2026-11-11",
-      "note": "Agriculture, forestry, and fishing, value added (current US$)"
+      "note": "Agriculture, forestry, and fishing, value added (current US$) · World Bank CSV, row ARG, column 2024"
     },
     "industry": {
       "label": "Industry and construction",
@@ -85,9 +85,9 @@
       "unit": "USD_bn",
       "period": "2024",
       "measure": "flow",
-      "url": "https://data.worldbank.org/indicator/NV.IND.TOTL.CD?locations=ARG&start=2024&end=2024",
+      "url": "https://api.worldbank.org/v2/en/indicator/NV.IND.TOTL.CD?downloadformat=csv",
       "source": "World Bank WDI · 2026-11-11",
-      "note": "Industry (including construction), value added (current US$)"
+      "note": "Industry (including construction), value added (current US$) · World Bank CSV, row ARG, column 2024"
     },
     "services": {
       "label": "Services",
@@ -95,9 +95,9 @@
       "unit": "USD_bn",
       "period": "2024",
       "measure": "flow",
-      "url": "https://data.worldbank.org/indicator/NV.SRV.TOTL.CD?locations=ARG&start=2024&end=2024",
+      "url": "https://api.worldbank.org/v2/en/indicator/NV.SRV.TOTL.CD?downloadformat=csv",
       "source": "World Bank WDI · 2026-11-11",
-      "note": "Services, value added (current US$)"
+      "note": "Services, value added (current US$) · World Bank CSV, row ARG, column 2024"
     },
     "manufacturing": {
       "label": "Manufacturing",
@@ -105,9 +105,9 @@
       "unit": "USD_bn",
       "period": "2024",
       "measure": "flow",
-      "url": "https://data.worldbank.org/indicator/NV.IND.MANF.CD?locations=ARG&start=2024&end=2024",
+      "url": "https://api.worldbank.org/v2/en/indicator/NV.IND.MANF.CD?downloadformat=csv",
       "source": "World Bank WDI · 2026-11-11",
-      "note": "Manufacturing, value added (current US$)"
+      "note": "Manufacturing, value added (current US$) · World Bank CSV, row ARG, column 2024"
     },
     "exports": {
       "label": "Exports of goods and services",
@@ -115,9 +115,9 @@
       "unit": "USD_bn",
       "period": "2024",
       "measure": "flow",
-      "url": "https://data.worldbank.org/indicator/BX.GSR.GNFS.CD?locations=ARG&start=2024&end=2024",
+      "url": "https://api.worldbank.org/v2/en/indicator/BX.GSR.GNFS.CD?downloadformat=csv",
       "source": "World Bank WDI · 2026-11-11",
-      "note": "Exports of goods and services (BoP, current US$)"
+      "note": "Exports of goods and services (BoP, current US$) · World Bank CSV, row ARG, column 2024"
     },
     "imports": {
       "label": "Imports of goods and services",
@@ -125,9 +125,9 @@
       "unit": "USD_bn",
       "period": "2024",
       "measure": "flow",
-      "url": "https://data.worldbank.org/indicator/BM.GSR.GNFS.CD?locations=ARG&start=2024&end=2024",
+      "url": "https://api.worldbank.org/v2/en/indicator/BM.GSR.GNFS.CD?downloadformat=csv",
       "source": "World Bank WDI · 2026-11-11",
-      "note": "Imports of goods and services (BoP, current US$)"
+      "note": "Imports of goods and services (BoP, current US$) · World Bank CSV, row ARG, column 2024"
     },
     "x_services": {
       "label": "Services sold abroad",
@@ -135,9 +135,9 @@
       "unit": "USD_bn",
       "period": "2024",
       "measure": "flow",
-      "url": "https://data.worldbank.org/indicator/BX.GSR.NFSV.CD?locations=ARG&start=2024&end=2024",
+      "url": "https://api.worldbank.org/v2/en/indicator/BX.GSR.NFSV.CD?downloadformat=csv",
       "source": "World Bank WDI · 2026-11-11",
-      "note": "Service exports (BoP, current US$)"
+      "note": "Service exports (BoP, current US$) · World Bank CSV, row ARG, column 2024"
     },
     "m_services": {
       "label": "Services bought abroad",
@@ -145,9 +145,9 @@
       "unit": "USD_bn",
       "period": "2024",
       "measure": "flow",
-      "url": "https://data.worldbank.org/indicator/BM.GSR.NFSV.CD?locations=ARG&start=2024&end=2024",
+      "url": "https://api.worldbank.org/v2/en/indicator/BM.GSR.NFSV.CD?downloadformat=csv",
       "source": "World Bank WDI · 2026-11-11",
-      "note": "Service imports (BoP, current US$)"
+      "note": "Service imports (BoP, current US$) · World Bank CSV, row ARG, column 2024"
     },
     "x_goods": {
       "label": "Merchandise exports",
@@ -155,9 +155,9 @@
       "unit": "USD_bn",
       "period": "2024",
       "measure": "flow",
-      "url": "https://data.worldbank.org/indicator/TX.VAL.MRCH.CD.WT?locations=ARG&start=2024&end=2024",
+      "url": "https://api.worldbank.org/v2/en/indicator/TX.VAL.MRCH.CD.WT?downloadformat=csv",
       "source": "World Bank WDI · 2026-11-11",
-      "note": "Merchandise exports (current US$)"
+      "note": "Merchandise exports (current US$) · World Bank CSV, row ARG, column 2024"
     },
     "m_goods": {
       "label": "Merchandise imports",
@@ -165,9 +165,9 @@
       "unit": "USD_bn",
       "period": "2024",
       "measure": "flow",
-      "url": "https://data.worldbank.org/indicator/TM.VAL.MRCH.CD.WT?locations=ARG&start=2024&end=2024",
+      "url": "https://api.worldbank.org/v2/en/indicator/TM.VAL.MRCH.CD.WT?downloadformat=csv",
       "source": "World Bank WDI · 2026-11-11",
-      "note": "Merchandise imports (current US$)"
+      "note": "Merchandise imports (current US$) · World Bank CSV, row ARG, column 2024"
     },
     "sent": {
       "label": "Personal remittances sent",
@@ -175,9 +175,9 @@
       "unit": "USD_bn",
       "period": "2024",
       "measure": "flow",
-      "url": "https://data.worldbank.org/indicator/BM.TRF.PWKR.CD.DT?locations=ARG&start=2024&end=2024",
+      "url": "https://api.worldbank.org/v2/en/indicator/BM.TRF.PWKR.CD.DT?downloadformat=csv",
       "source": "World Bank WDI · 2026-11-11",
-      "note": "Personal remittances, paid (current US$)"
+      "note": "Personal remittances, paid (current US$) · World Bank CSV, row ARG, column 2024"
     },
     "received": {
       "label": "Personal remittances received",
@@ -185,9 +185,9 @@
       "unit": "USD_bn",
       "period": "2024",
       "measure": "flow",
-      "url": "https://data.worldbank.org/indicator/BX.TRF.PWKR.CD.DT?locations=ARG&start=2024&end=2024",
+      "url": "https://api.worldbank.org/v2/en/indicator/BX.TRF.PWKR.CD.DT?downloadformat=csv",
       "source": "World Bank WDI · 2026-11-11",
-      "note": "Personal remittances, received (current US$)"
+      "note": "Personal remittances, received (current US$) · World Bank CSV, row ARG, column 2024"
     },
     "inward": {
       "label": "Direct investment inflows, net",
@@ -195,9 +195,9 @@
       "unit": "USD_bn",
       "period": "2024",
       "measure": "flow",
-      "url": "https://data.worldbank.org/indicator/BX.KLT.DINV.CD.WD?locations=ARG&start=2024&end=2024",
+      "url": "https://api.worldbank.org/v2/en/indicator/BX.KLT.DINV.CD.WD?downloadformat=csv",
       "source": "World Bank WDI · 2026-11-11",
-      "note": "Foreign direct investment, net inflows (BoP, current US$)"
+      "note": "Foreign direct investment, net inflows (BoP, current US$) · World Bank CSV, row ARG, column 2024"
     },
     "outward": {
       "label": "Direct investment outflows, net",
@@ -205,9 +205,9 @@
       "unit": "USD_bn",
       "period": "2024",
       "measure": "flow",
-      "url": "https://data.worldbank.org/indicator/BM.KLT.DINV.CD.WD?locations=ARG&start=2024&end=2024",
+      "url": "https://api.worldbank.org/v2/en/indicator/BM.KLT.DINV.CD.WD?downloadformat=csv",
       "source": "World Bank WDI · 2026-11-11",
-      "note": "Foreign direct investment, net outflows (BoP, current US$)"
+      "note": "Foreign direct investment, net outflows (BoP, current US$) · World Bank CSV, row ARG, column 2024"
     },
     "credit": {
       "label": "Private credit by banks / GDP",
@@ -215,9 +215,9 @@
       "unit": "percent",
       "period": "2024",
       "measure": "ratio",
-      "url": "https://data.worldbank.org/indicator/FD.AST.PRVT.GD.ZS?locations=ARG&start=2024&end=2024",
+      "url": "https://api.worldbank.org/v2/en/indicator/FD.AST.PRVT.GD.ZS?downloadformat=csv",
       "source": "World Bank WDI · 2026-11-11",
-      "note": "Domestic credit to private sector by banks (% of GDP)"
+      "note": "Domestic credit to private sector by banks (% of GDP) · World Bank CSV, row ARG, column 2024"
     },
     "money": {
       "label": "Broad money / GDP",
@@ -225,9 +225,9 @@
       "unit": "percent",
       "period": "2024",
       "measure": "ratio",
-      "url": "https://data.worldbank.org/indicator/FM.LBL.BMNY.GD.ZS?locations=ARG&start=2024&end=2024",
+      "url": "https://api.worldbank.org/v2/en/indicator/FM.LBL.BMNY.GD.ZS?downloadformat=csv",
       "source": "World Bank WDI · 2026-11-11",
-      "note": "Broad money (% of GDP)"
+      "note": "Broad money (% of GDP) · World Bank CSV, row ARG, column 2024"
     },
     "inflation": {
       "label": "Consumer price inflation",
@@ -235,9 +235,9 @@
       "unit": "percent",
       "period": "2024",
       "measure": "ratio",
-      "url": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=ARG&start=2024&end=2024",
+      "url": "https://api.worldbank.org/v2/en/indicator/FP.CPI.TOTL.ZG?downloadformat=csv",
       "source": "World Bank WDI · 2026-11-11",
-      "note": "Inflation, consumer prices (annual %)"
+      "note": "Inflation, consumer prices (annual %) · World Bank CSV, row ARG, column 2024"
     },
     "growth": {
       "label": "Real GDP growth",
@@ -245,9 +245,9 @@
       "unit": "percent",
       "period": "2024",
       "measure": "ratio",
-      "url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=ARG&start=2024&end=2024",
+      "url": "https://api.worldbank.org/v2/en/indicator/NY.GDP.MKTP.KD.ZG?downloadformat=csv",
       "source": "World Bank WDI · 2026-11-11",
-      "note": "GDP growth (annual %)"
+      "note": "GDP growth (annual %) · World Bank CSV, row ARG, column 2024"
     },
     "unemployment": {
       "label": "Unemployment",
@@ -255,9 +255,9 @@
       "unit": "percent",
       "period": "2024",
       "measure": "ratio",
-      "url": "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=ARG&start=2024&end=2024",
+      "url": "https://api.worldbank.org/v2/en/indicator/SL.UEM.TOTL.ZS?downloadformat=csv",
       "source": "World Bank WDI · 2026-11-11",
-      "note": "Unemployment, total (% of total labor force) (modeled ILO estimate)"
+      "note": "Unemployment, total (% of total labor force) (modeled ILO estimate) · World Bank CSV, row ARG, column 2024"
     },
     "fuel": {
       "label": "Fuel share of goods exports",
@@ -265,9 +265,9 @@
       "unit": "percent",
       "period": "2024",
       "measure": "ratio",
-      "url": "https://data.worldbank.org/indicator/TX.VAL.FUEL.ZS.UN?locations=ARG&start=2024&end=2024",
+      "url": "https://api.worldbank.org/v2/en/indicator/TX.VAL.FUEL.ZS.UN?downloadformat=csv",
       "source": "World Bank WDI · 2026-11-11",
-      "note": "Fuel exports (% of merchandise exports)"
+      "note": "Fuel exports (% of merchandise exports) · World Bank CSV, row ARG, column 2024"
     },
     "food": {
       "label": "Food share of goods exports",
@@ -275,9 +275,9 @@
       "unit": "percent",
       "period": "2024",
       "measure": "ratio",
-      "url": "https://data.worldbank.org/indicator/TX.VAL.FOOD.ZS.UN?locations=ARG&start=2024&end=2024",
+      "url": "https://api.worldbank.org/v2/en/indicator/TX.VAL.FOOD.ZS.UN?downloadformat=csv",
       "source": "World Bank WDI · 2026-11-11",
-      "note": "Food exports (% of merchandise exports)"
+      "note": "Food exports (% of merchandise exports) · World Bank CSV, row ARG, column 2024"
     },
     "manufactures": {
       "label": "Manufactures share of goods exports",
@@ -285,9 +285,9 @@
       "unit": "percent",
       "period": "2024",
       "measure": "ratio",
-      "url": "https://data.worldbank.org/indicator/TX.VAL.MANF.ZS.UN?locations=ARG&start=2024&end=2024",
+      "url": "https://api.worldbank.org/v2/en/indicator/TX.VAL.MANF.ZS.UN?downloadformat=csv",
       "source": "World Bank WDI · 2026-11-11",
-      "note": "Manufactures exports (% of merchandise exports)"
+      "note": "Manufactures exports (% of merchandise exports) · World Bank CSV, row ARG, column 2024"
     },
     "debt": {
       "label": "Gross public debt / GDP",
@@ -325,9 +325,9 @@
       "unit": "persons_millions",
       "period": "2024",
       "measure": "other",
-      "url": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=ARG&start=2024&end=2024",
+      "url": "https://api.worldbank.org/v2/en/indicator/SP.POP.TOTL?downloadformat=csv",
       "source": "World Bank WDI · 2026-11-11",
-      "note": "Population, total"
+      "note": "Population, total · World Bank CSV, row ARG, column 2024"
     },
     "workers": {
       "label": "Labour force",
@@ -335,9 +335,9 @@
       "unit": "persons_millions",
       "period": "2024",
       "measure": "other",
-      "url": "https://data.worldbank.org/indicator/SL.TLF.TOTL.IN?locations=ARG&start=2024&end=2024",
+      "url": "https://api.worldbank.org/v2/en/indicator/SL.TLF.TOTL.IN?downloadformat=csv",
       "source": "World Bank WDI · 2026-11-11",
-      "note": "Labor force, total"
+      "note": "Labor force, total · World Bank CSV, row ARG, column 2024"
     },
     "current": {
       "label": "Current account balance",

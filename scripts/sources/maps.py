@@ -1,6 +1,7 @@
 """Regenerate the 2024 international editions after downloading the annual sources."""
 
 from refresh import (
+    jobs,
     base,
     new,
     D,
@@ -35,10 +36,14 @@ def generate(i, n, t, cur):
         url = (
             f"https://www.imf.org/external/datamapper/api/v1/{k}/{i}"
             if imf
-            else f"https://data.worldbank.org/indicator/{k}?locations={i}&start={year}&end={year}"
+            else jobs[k]
         )
         src = "IMF · " + meta[k]["source"] if imf else "World Bank WDI · " + dates[k]
-        note = meta[k]["label"] if imf else titles[k]
+        note = (
+            meta[k]["label"]
+            if imf
+            else f"{titles[k]} · World Bank CSV, row {i}, column {year}"
+        )
         raw[k] = dict(value=v, source=src, url=url, definition=note)
         f[key] = dict(
             label=label,
@@ -123,7 +128,7 @@ def generate(i, n, t, cur):
     else:
         local = D["NY.GDP.MKTP.CN"][i][year]
         rate = local / D["NY.GDP.MKTP.CD"][i][year]
-        rateurl = "https://data.worldbank.org/indicator/NY.GDP.MKTP.CN?locations=" + i
+        rateurl = jobs["NY.GDP.MKTP.CN"]
         basis = "World Bank 2024 GDP in local currency divided by GDP in US dollars, an implied conversion rate"
         raw["NY.GDP.MKTP.CN"] = dict(value=local, url=rateurl)
     for key, source, label in [

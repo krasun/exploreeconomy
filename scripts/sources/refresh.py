@@ -115,6 +115,7 @@ countries.update({slug(t): i for i, n, t in new})
 series = dict(list(json.load(open(data / "indicators.json")).items())[:10])
 for code, m in series.items():
     m["vintage"] = dates[code]
+    m["url"] = jobs[code]
 assert len(set(dates.values())) == 1, "World Bank release dates differ"
 groups = ["output", "income", "living", "trade"]
 
@@ -176,7 +177,7 @@ for k, t, u, g in [
     ("BM.TRF.PWKR.CD.DT", "Personal remittances paid", "USD", 1),
     ("BX.TRF.PWKR.CD.DT", "Personal remittances received", "USD", 1),
 ]:
-    add(k, t, u, g, titles[k], dates[k], f"https://data.worldbank.org/indicator/{k}")
+    add(k, t, u, g, titles[k], dates[k], jobs[k])
 add(
     "gni",
     "GNI per person",
