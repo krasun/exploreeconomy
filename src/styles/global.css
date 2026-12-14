@@ -809,7 +809,9 @@ button, a, [role='button'], summary {
 /* ---------- page changes ---------- */
 /* home ↔ a country cross-fades instead of swapping abruptly; browsers without cross-document
    view transitions just swap as before */
-@view-transition { navigation: auto; }
+@media (prefers-reduced-motion: no-preference) {
+  @view-transition { navigation: auto; }
+}
 ::view-transition-old(root),
 ::view-transition-new(root) { animation-duration: 200ms; animation-timing-function: var(--ease-out); }
 
