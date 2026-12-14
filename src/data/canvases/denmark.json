@@ -4323,22 +4323,9 @@
           ]
         },
         "i-agriculture": {
-          "bar": "ai_exposure_agriculture",
-          "barText": "{ai_exposure_agriculture} of jobs highly exposed",
-          "stats": [
-            {
-              "label": "Workers in highly exposed jobs",
-              "value": "{ai_exposed_persons_agriculture}",
-              "note": "estimate"
-            },
-            {
-              "label": "Exposed and at risk of replacement",
-              "value": "{ai_replace_agriculture}",
-              "note": "share of all jobs, estimate"
-            }
-          ],
+          "barText": "Insufficient exposure data",
           "body": [
-            "The survey suppresses the small farm cells for managers, professionals and clerks, so exposure shows as 0%."
+            "The labour survey withholds some occupation counts. We cannot estimate exposure reliably for this industry, so it is excluded from the scenario."
           ]
         },
         "i-realestate": {
@@ -4419,11 +4406,6 @@
               "label": "At risk of replacement",
               "value": "{ai_replace_persons_total}",
               "note": "estimate"
-            },
-            {
-              "label": "Wages in exposed jobs",
-              "value": "{ai_exposed_wagebill_total}",
-              "note": "estimate"
             }
           ]
         },
@@ -4436,11 +4418,6 @@
             {
               "label": "Income tax from exposed jobs",
               "value": "{ai_income_tax_exposed}",
-              "note": "estimate"
-            },
-            {
-              "label": "Wages in exposed jobs",
-              "value": "{ai_exposed_wagebill_total}",
               "note": "estimate"
             }
           ]
@@ -4654,12 +4631,6 @@
             "va": "va_other",
             "exposure": "ai_exposure_other",
             "wagebill": "wagebill_other"
-          },
-          {
-            "node": "i-agriculture",
-            "va": "va_agriculture",
-            "exposure": "ai_exposure_agriculture",
-            "wagebill": "wagebill_agriculture"
           }
         ],
         "incomeTaxRate": [
@@ -4678,7 +4649,7 @@
           "profits": "businesses",
           "imports": "ai-datacentres"
         },
-        "note": "A scenario, not a forecast: one year, first round only. It leaves out job losses, prices and who captures the gain. Several industries share one exposure estimate (trade with hotels and restaurants; transport, business services, energy and other services together). The wage part uses wages and salaries, and the operating surplus includes the self-employed. Real estate, public services, pharma and tech are left out of the totals (see their cards). The income-tax rate is personal income tax over pay, transfers and pensions."
+        "note": "A scenario, not a forecast: one year, first round only. It leaves out job losses, prices and who captures the gain. Several industries share one exposure estimate (trade with hotels and restaurants; transport, business services, energy and other services together). The wage part uses wages and salaries, and the operating surplus includes the self-employed. Real estate, public services, pharma and tech are left out of the totals (see their cards). The income-tax rate is personal income tax over pay, transfers and pensions. Agriculture is excluded because survey cells are suppressed."
       },
       "method": [
         "Exposure: our estimate. No Danish agency publishes AI exposure by industry, so we apply the IMF's occupation framework (managers, professionals, technicians and clerks are highly exposed; clerks, business and ICT professionals and ICT technicians are at risk of replacement) to Eurostat's 2025 Labour Force Survey for Denmark by industry and occupation: {ai_exposed_share_total} of workers in all. Small survey cells are suppressed and counted as zero.",

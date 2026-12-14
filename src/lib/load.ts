@@ -89,6 +89,7 @@ export interface ScenarioPayload {
   sectors: { node: string; va: number; exposure: number; wageShare: number; overlap: boolean }[];
   incomeTaxRate: number;
   corporateTaxRate: number;
+  coverage: number;
   importsPerVa: number;
   targets: { wages: string; tax: string; profits: string; imports: string };
   currency: { code: string; symbol: string; name: string };
@@ -350,6 +351,7 @@ function resolveLens(l: Lens, file: string, ds: Dataset, nodes: RenderNode[], ed
       payload: {
         max: sc.max,
         step: sc.step,
+        coverage: sc.sectors.filter((s) => !s.overlap).reduce((sum, s) => sum + bn(s.va), 0) / bn('va_total'),
         sectors: sc.sectors.map((s) => {
           checkNode(s.node, 'scenario sectors');
           const va = bn(s.va);

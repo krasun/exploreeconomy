@@ -7173,94 +7173,6 @@
       "derived": true,
       "tier": "estimate"
     },
-    "ai_exposure_info_comm": {
-      "label": "Jobs highly exposed to AI: information and communication",
-      "value": 100.0,
-      "unit": "percent",
-      "basis": "Share of employed in ISCO 1-4, EU-LFS 2025",
-      "source": "Derived: Eurostat lfsa_eisn2",
-      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_eisn2?geo=IE&time=2025&sex=T&unit=THS_PER&age=Y_GE15&nace_r2=J",
-      "note": "Overstated: the EU-LFS suppresses small cells for Ireland, and only managers, professionals, technicians and clerks are published for ICT, so the share shows 100%. Own estimate from Eurostat EU-LFS 2025 for Ireland (employed persons 15+, NACE section x ISCO-08 major group, lfsa_eisn2), using the IMF exposure/complementarity framework (Felten et al. AIOE; Pizzinelli et al. 2023), the same method as the Dutch estimate on this site: highly exposed = ISCO 1-4 (managers, professionals, technicians, clerical). At risk (high exposure, low complementarity) = clerical (ISCO 4) + business/administration and ICT professionals (ISCO 24+25: 61.0% of professionals outside health and teaching, national 2-digit mix, lfsa_egai2d) + ICT technicians (ISCO 35: 7.3% of ISCO 3). Health professionals (ISCO 22) placed in Q, teaching professionals (ISCO 23) in P. Likely helped = exposed minus at risk. Sales workers (ISCO 52) are left in low exposure. No IMF, OECD or Irish official paper publishing these industry shares was found. IMF puts advanced economies at about 60% (Cazzaniga et al. 2024).",
-      "derived": true,
-      "tier": "estimate"
-    },
-    "ai_replace_info_comm": {
-      "label": "Exposed and at risk of replacement: information and communication",
-      "value": 49.4,
-      "unit": "percent",
-      "basis": "Share of employed, EU-LFS 2025",
-      "source": "Derived: Eurostat lfsa_eisn2, lfsa_egai2d",
-      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_eisn2?geo=IE&time=2025&sex=T&unit=THS_PER&age=Y_GE15&nace_r2=J",
-      "note": "Overstated: the EU-LFS suppresses small cells for Ireland, and only managers, professionals, technicians and clerks are published for ICT, so the share shows 100%. Own estimate from Eurostat EU-LFS 2025 for Ireland (employed persons 15+, NACE section x ISCO-08 major group, lfsa_eisn2), using the IMF exposure/complementarity framework (Felten et al. AIOE; Pizzinelli et al. 2023), the same method as the Dutch estimate on this site: highly exposed = ISCO 1-4 (managers, professionals, technicians, clerical). At risk (high exposure, low complementarity) = clerical (ISCO 4) + business/administration and ICT professionals (ISCO 24+25: 61.0% of professionals outside health and teaching, national 2-digit mix, lfsa_egai2d) + ICT technicians (ISCO 35: 7.3% of ISCO 3). Health professionals (ISCO 22) placed in Q, teaching professionals (ISCO 23) in P. Likely helped = exposed minus at risk. Sales workers (ISCO 52) are left in low exposure. No IMF, OECD or Irish official paper publishing these industry shares was found. IMF puts advanced economies at about 60% (Cazzaniga et al. 2024).",
-      "derived": true,
-      "tier": "estimate"
-    },
-    "ai_exposed_persons_info_comm": {
-      "label": "Workers in AI-exposed jobs: information and communication",
-      "value": 170.5,
-      "unit": "persons_thousands",
-      "basis": "Employed in ISCO 1-4, EU-LFS 2025",
-      "source": "Derived: Eurostat lfsa_eisn2",
-      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_eisn2?geo=IE&time=2025&sex=T&unit=THS_PER&age=Y_GE15&nace_r2=J",
-      "note": "Overstated: the EU-LFS suppresses small cells for Ireland, and only managers, professionals, technicians and clerks are published for ICT, so the share shows 100%. LFS persons (residents), not national-accounts jobs.",
-      "derived": true,
-      "tier": "estimate"
-    },
-    "ai_exposed_wagebill_info_comm": {
-      "label": "Wages in AI-exposed jobs: information and communication",
-      "value": 13.867,
-      "unit": "LCU_bn",
-      "basis": "Exposure share x wages and salaries (D11) 2025",
-      "source": "Derived from Eurostat lfsa_eisn2 and nama_10_a64",
-      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_a64?geo=IE&time=2025&unit=CP_MEUR&na_item=D11&nace_r2=J",
-      "note": "Overstated: the EU-LFS suppresses small cells for Ireland, and only managers, professionals, technicians and clerks are published for ICT, so the share shows 100%. 13.9 bn x 100.0%. Assumes exposed workers earn the industry average (they likely earn more, so this understates).",
-      "derived": true,
-      "tier": "estimate"
-    },
-    "ai_exposure_finance": {
-      "label": "Jobs highly exposed to AI: finance and insurance",
-      "value": 100.0,
-      "unit": "percent",
-      "basis": "Share of employed in ISCO 1-4, EU-LFS 2025",
-      "source": "Derived: Eurostat lfsa_eisn2",
-      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_eisn2?geo=IE&time=2025&sex=T&unit=THS_PER&age=Y_GE15&nace_r2=K",
-      "note": "Overstated: small LFS cells for non-office occupations are suppressed for Ireland, so the share shows 100%. Own estimate from Eurostat EU-LFS 2025 for Ireland (employed persons 15+, NACE section x ISCO-08 major group, lfsa_eisn2), using the IMF exposure/complementarity framework (Felten et al. AIOE; Pizzinelli et al. 2023), the same method as the Dutch estimate on this site: highly exposed = ISCO 1-4 (managers, professionals, technicians, clerical). At risk (high exposure, low complementarity) = clerical (ISCO 4) + business/administration and ICT professionals (ISCO 24+25: 61.0% of professionals outside health and teaching, national 2-digit mix, lfsa_egai2d) + ICT technicians (ISCO 35: 7.3% of ISCO 3). Health professionals (ISCO 22) placed in Q, teaching professionals (ISCO 23) in P. Likely helped = exposed minus at risk. Sales workers (ISCO 52) are left in low exposure. No IMF, OECD or Irish official paper publishing these industry shares was found. IMF puts advanced economies at about 60% (Cazzaniga et al. 2024).",
-      "derived": true,
-      "tier": "estimate"
-    },
-    "ai_replace_finance": {
-      "label": "Exposed and at risk of replacement: finance and insurance",
-      "value": 50.0,
-      "unit": "percent",
-      "basis": "Share of employed, EU-LFS 2025",
-      "source": "Derived: Eurostat lfsa_eisn2, lfsa_egai2d",
-      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_eisn2?geo=IE&time=2025&sex=T&unit=THS_PER&age=Y_GE15&nace_r2=K",
-      "note": "Overstated: small LFS cells for non-office occupations are suppressed for Ireland, so the share shows 100%. Own estimate from Eurostat EU-LFS 2025 for Ireland (employed persons 15+, NACE section x ISCO-08 major group, lfsa_eisn2), using the IMF exposure/complementarity framework (Felten et al. AIOE; Pizzinelli et al. 2023), the same method as the Dutch estimate on this site: highly exposed = ISCO 1-4 (managers, professionals, technicians, clerical). At risk (high exposure, low complementarity) = clerical (ISCO 4) + business/administration and ICT professionals (ISCO 24+25: 61.0% of professionals outside health and teaching, national 2-digit mix, lfsa_egai2d) + ICT technicians (ISCO 35: 7.3% of ISCO 3). Health professionals (ISCO 22) placed in Q, teaching professionals (ISCO 23) in P. Likely helped = exposed minus at risk. Sales workers (ISCO 52) are left in low exposure. No IMF, OECD or Irish official paper publishing these industry shares was found. IMF puts advanced economies at about 60% (Cazzaniga et al. 2024).",
-      "derived": true,
-      "tier": "estimate"
-    },
-    "ai_exposed_persons_finance": {
-      "label": "Workers in AI-exposed jobs: finance and insurance",
-      "value": 130.3,
-      "unit": "persons_thousands",
-      "basis": "Employed in ISCO 1-4, EU-LFS 2025",
-      "source": "Derived: Eurostat lfsa_eisn2",
-      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_eisn2?geo=IE&time=2025&sex=T&unit=THS_PER&age=Y_GE15&nace_r2=K",
-      "note": "Overstated: small LFS cells for non-office occupations are suppressed for Ireland, so the share shows 100%. LFS persons (residents), not national-accounts jobs.",
-      "derived": true,
-      "tier": "estimate"
-    },
-    "ai_exposed_wagebill_finance": {
-      "label": "Wages in AI-exposed jobs: finance and insurance",
-      "value": 9.545,
-      "unit": "LCU_bn",
-      "basis": "Exposure share x wages and salaries (D11) 2025",
-      "source": "Derived from Eurostat lfsa_eisn2 and nama_10_a64",
-      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_a64?geo=IE&time=2025&unit=CP_MEUR&na_item=D11&nace_r2=K",
-      "note": "Overstated: small LFS cells for non-office occupations are suppressed for Ireland, so the share shows 100%. 9.5 bn x 100.0%. Assumes exposed workers earn the industry average (they likely earn more, so this understates).",
-      "derived": true,
-      "tier": "estimate"
-    },
     "ai_exposure_business_services": {
       "label": "Jobs highly exposed to AI: professional and business services",
       "value": 80.6,
@@ -7393,50 +7305,6 @@
       "derived": true,
       "tier": "estimate"
     },
-    "ai_exposure_agriculture": {
-      "label": "Jobs highly exposed to AI: agriculture",
-      "value": 0.0,
-      "unit": "percent",
-      "basis": "Share of employed in ISCO 1-4, EU-LFS 2025",
-      "source": "Derived: Eurostat lfsa_eisn2",
-      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_eisn2?geo=IE&time=2025&sex=T&unit=THS_PER&age=Y_GE15&nace_r2=A",
-      "note": "Not meaningful: LFS cells for managers, professionals, technicians and clerks in Irish agriculture are suppressed, so the share shows 0%. Own estimate from Eurostat EU-LFS 2025 for Ireland (employed persons 15+, NACE section x ISCO-08 major group, lfsa_eisn2), using the IMF exposure/complementarity framework (Felten et al. AIOE; Pizzinelli et al. 2023), the same method as the Dutch estimate on this site: highly exposed = ISCO 1-4 (managers, professionals, technicians, clerical). At risk (high exposure, low complementarity) = clerical (ISCO 4) + business/administration and ICT professionals (ISCO 24+25: 61.0% of professionals outside health and teaching, national 2-digit mix, lfsa_egai2d) + ICT technicians (ISCO 35: 7.3% of ISCO 3). Health professionals (ISCO 22) placed in Q, teaching professionals (ISCO 23) in P. Likely helped = exposed minus at risk. Sales workers (ISCO 52) are left in low exposure. No IMF, OECD or Irish official paper publishing these industry shares was found. IMF puts advanced economies at about 60% (Cazzaniga et al. 2024).",
-      "derived": true,
-      "tier": "estimate"
-    },
-    "ai_replace_agriculture": {
-      "label": "Exposed and at risk of replacement: agriculture",
-      "value": 0.0,
-      "unit": "percent",
-      "basis": "Share of employed, EU-LFS 2025",
-      "source": "Derived: Eurostat lfsa_eisn2, lfsa_egai2d",
-      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_eisn2?geo=IE&time=2025&sex=T&unit=THS_PER&age=Y_GE15&nace_r2=A",
-      "note": "Not meaningful: LFS cells for managers, professionals, technicians and clerks in Irish agriculture are suppressed, so the share shows 0%. Own estimate from Eurostat EU-LFS 2025 for Ireland (employed persons 15+, NACE section x ISCO-08 major group, lfsa_eisn2), using the IMF exposure/complementarity framework (Felten et al. AIOE; Pizzinelli et al. 2023), the same method as the Dutch estimate on this site: highly exposed = ISCO 1-4 (managers, professionals, technicians, clerical). At risk (high exposure, low complementarity) = clerical (ISCO 4) + business/administration and ICT professionals (ISCO 24+25: 61.0% of professionals outside health and teaching, national 2-digit mix, lfsa_egai2d) + ICT technicians (ISCO 35: 7.3% of ISCO 3). Health professionals (ISCO 22) placed in Q, teaching professionals (ISCO 23) in P. Likely helped = exposed minus at risk. Sales workers (ISCO 52) are left in low exposure. No IMF, OECD or Irish official paper publishing these industry shares was found. IMF puts advanced economies at about 60% (Cazzaniga et al. 2024).",
-      "derived": true,
-      "tier": "estimate"
-    },
-    "ai_exposed_persons_agriculture": {
-      "label": "Workers in AI-exposed jobs: agriculture",
-      "value": 0,
-      "unit": "persons_thousands",
-      "basis": "Employed in ISCO 1-4, EU-LFS 2025",
-      "source": "Derived: Eurostat lfsa_eisn2",
-      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_eisn2?geo=IE&time=2025&sex=T&unit=THS_PER&age=Y_GE15&nace_r2=A",
-      "note": "Not meaningful: LFS cells for managers, professionals, technicians and clerks in Irish agriculture are suppressed, so the share shows 0%. LFS persons (residents), not national-accounts jobs.",
-      "derived": true,
-      "tier": "estimate"
-    },
-    "ai_exposed_wagebill_agriculture": {
-      "label": "Wages in AI-exposed jobs: agriculture",
-      "value": 0.0,
-      "unit": "LCU_bn",
-      "basis": "Exposure share x wages and salaries (D11) 2025",
-      "source": "Derived from Eurostat lfsa_eisn2 and nama_10_a64",
-      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_a64?geo=IE&time=2025&unit=CP_MEUR&na_item=D11&nace_r2=A",
-      "note": "Not meaningful: LFS cells for managers, professionals, technicians and clerks in Irish agriculture are suppressed, so the share shows 0%. 1.3 bn x 0.0%. Assumes exposed workers earn the industry average (they likely earn more, so this understates).",
-      "derived": true,
-      "tier": "estimate"
-    },
     "ai_exposure_other": {
       "label": "Jobs highly exposed to AI: other services incl. real estate",
       "value": 55.0,
@@ -7508,16 +7376,6 @@
       "basis": "Sum over industries",
       "source": "Derived",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_eisn2?geo=IE&time=2025&sex=T&unit=THS_PER&age=Y_GE15",
-      "derived": true,
-      "tier": "estimate"
-    },
-    "ai_exposed_wagebill_total": {
-      "label": "Wages in AI-exposed jobs",
-      "value": 91.874,
-      "unit": "LCU_bn",
-      "basis": "Sum over industries",
-      "source": "Derived",
-      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_a64?geo=IE&time=2025&unit=CP_MEUR&na_item=D11",
       "derived": true,
       "tier": "estimate"
     },

@@ -4261,18 +4261,6 @@
             "wagebill": "wagebill_accommodation_food"
           },
           {
-            "node": "i-infocomm",
-            "va": "va_info_comm",
-            "exposure": "ai_exposure_info_comm",
-            "wagebill": "wagebill_info_comm"
-          },
-          {
-            "node": "i-finance",
-            "va": "va_finance",
-            "exposure": "ai_exposure_finance",
-            "wagebill": "wagebill_finance"
-          },
-          {
             "node": "i-business",
             "va": "va_business_services",
             "exposure": "ai_exposure_business_services",
@@ -4295,12 +4283,6 @@
             "va": "va_other",
             "exposure": "ai_exposure_other",
             "wagebill": "wagebill_other"
-          },
-          {
-            "node": "i-agriculture",
-            "va": "va_agriculture",
-            "exposure": "ai_exposure_agriculture",
-            "wagebill": "wagebill_agriculture"
           }
         ],
         "incomeTaxRate": [
@@ -4319,7 +4301,7 @@
           "profits": "businesses",
           "imports": "ai-abroad"
         },
-        "note": "A scenario, not a forecast: one year, first round only. It leaves out job losses, prices and who captures the gain. Trade shares one exposure estimate with hotels and restaurants; ICT and finance exposure are overstated and agriculture understated by suppressed survey cells. Real estate (inside other), public services, the multinational sector and leasing are left out of the totals."
+        "note": "A scenario, not a forecast: one year, first round only. It leaves out job losses, prices and who captures the gain. Trade shares one exposure estimate with hotels and restaurants; ICT, finance and agriculture are excluded because survey cells are suppressed. Real estate (inside other), public services, the multinational sector and leasing are left out of the totals."
       },
       "method": [
         "Exposure: our estimate. No IMF, OECD or Irish official study publishing AI exposure by industry was found, so we apply the IMF's occupation framework (managers, professionals, technicians and clerks are highly exposed; clerks, business and ICT professionals and ICT technicians are at risk of replacement) to Eurostat's 2025 Labour Force Survey by industry and occupation: {ai_exposed_share_total} of workers in all. Some cells are suppressed for Ireland, so industry shares are rough.",
@@ -4424,46 +4406,15 @@
           ]
         },
         "i-infocomm": {
-          "bar": "ai_exposure_info_comm",
-          "barText": "{ai_exposure_info_comm} of jobs highly exposed",
-          "stats": [
-            {
-              "label": "Workers in highly exposed jobs",
-              "value": "{ai_exposed_persons_info_comm}",
-              "note": "estimate"
-            },
-            {
-              "label": "Exposed and at risk of replacement",
-              "value": "{ai_replace_info_comm}",
-              "note": "share of all jobs, estimate"
-            },
-            {
-              "label": "Firms using AI, 2025",
-              "value": "{ai_firms_using_information_communication}",
-              "note": "Eurostat"
-            }
-          ],
+          "barText": "Insufficient exposure data",
           "body": [
-            "The survey publishes only office occupations for this industry in Ireland, so exposure shows as 100%; the real share is lower. IT services firms using AI: {ai_firms_using_hightech_services}."
+            "The labour survey withholds some occupation counts. We cannot estimate exposure reliably for this industry, so it is excluded from the scenario."
           ]
         },
         "i-finance": {
-          "bar": "ai_exposure_finance",
-          "barText": "{ai_exposure_finance} of jobs highly exposed",
-          "stats": [
-            {
-              "label": "Workers in highly exposed jobs",
-              "value": "{ai_exposed_persons_finance}",
-              "note": "estimate"
-            },
-            {
-              "label": "Exposed and at risk of replacement",
-              "value": "{ai_replace_finance}",
-              "note": "share of all jobs, estimate"
-            }
-          ],
+          "barText": "Insufficient exposure data",
           "body": [
-            "Shows 100% because the survey publishes only office occupations here. The EU survey of AI use in firms leaves out finance."
+            "The labour survey withholds some occupation counts. We cannot estimate exposure reliably for this industry, so it is excluded from the scenario."
           ]
         },
         "i-business": {
@@ -4554,22 +4505,9 @@
           ]
         },
         "i-agriculture": {
-          "bar": "ai_exposure_agriculture",
-          "barText": "{ai_exposure_agriculture} of jobs highly exposed",
-          "stats": [
-            {
-              "label": "Workers in highly exposed jobs",
-              "value": "{ai_exposed_persons_agriculture}",
-              "note": "estimate"
-            },
-            {
-              "label": "Exposed and at risk of replacement",
-              "value": "{ai_replace_agriculture}",
-              "note": "share of all jobs, estimate"
-            }
-          ],
+          "barText": "Insufficient exposure data",
           "body": [
-            "Shows 0% because the survey sample of office jobs in Irish farming is too small to publish."
+            "The labour survey withholds some occupation counts. We cannot estimate exposure reliably for this industry, so it is excluded from the scenario."
           ]
         },
         "i-public": {
@@ -4592,20 +4530,9 @@
           ]
         },
         "i-hightech": {
-          "bar": "ai_exposure_info_comm",
-          "barText": "{ai_exposure_info_comm} exposed (information and communication)",
-          "stats": [
-            {
-              "label": "IT firms using AI",
-              "value": "{ai_firms_using_hightech_services}"
-            },
-            {
-              "label": "Pharma firms using AI",
-              "value": "{ai_firms_using_pharma}"
-            }
-          ],
+          "barText": "Insufficient exposure data",
           "body": [
-            "No separate estimate: the bar shows information and communication. Left out of the what-if totals because it overlaps other industries."
+            "The labour survey withholds some occupation counts. We cannot estimate exposure reliably for this industry, so it is excluded from the scenario."
           ]
         },
         "households": {
@@ -4629,11 +4556,6 @@
             {
               "label": "At risk of replacement",
               "value": "{ai_replace_persons_total}",
-              "note": "estimate"
-            },
-            {
-              "label": "Wages in exposed jobs",
-              "value": "{ai_exposed_wagebill_total}",
               "note": "estimate"
             }
           ]

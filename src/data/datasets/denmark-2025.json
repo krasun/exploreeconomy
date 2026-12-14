@@ -7475,37 +7475,6 @@
       "derived": true,
       "tier": "estimate"
     },
-    "ai_exposure_agriculture": {
-      "label": "Jobs highly exposed to AI: agriculture, forestry & fishing",
-      "value": 0.0,
-      "unit": "percent",
-      "basis": "Share of employed in NACE A in ISCO 1-4, EU-LFS 2025",
-      "source": "Derived: Eurostat lfsa_eisn2 (EU-LFS 2025, NACE section x ISCO-08 major group, Denmark) and lfsa_egai2d (ISCO 2-digit), with the IMF exposure/complementarity occupation mapping",
-      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_eisn2?geo=DK&unit=THS_PER&age=Y_GE15&sex=T&time=2025",
-      "note": "LFS employed 50.7k. Clerical alone 0.0%. See ai_exposed_share_total for the rule. All ISCO 1-4 cells are suppressed for agriculture (each below the LFS publication threshold); 7.5k of the 50.7k employed are in suppressed cells, so the true share is between 0% and about 15%.",
-      "derived": true,
-      "tier": "estimate"
-    },
-    "ai_replace_agriculture": {
-      "label": "Exposed and at risk of replacement: agriculture, forestry & fishing",
-      "value": 0.0,
-      "unit": "percent",
-      "basis": "High exposure, low complementarity, share of employed, 2025",
-      "source": "Derived: Eurostat lfsa_eisn2 (EU-LFS 2025, NACE section x ISCO-08 major group, Denmark) and lfsa_egai2d (ISCO 2-digit), with the IMF exposure/complementarity occupation mapping",
-      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_eisn2?geo=DK&unit=THS_PER&age=Y_GE15&sex=T&time=2025",
-      "derived": true,
-      "tier": "estimate"
-    },
-    "ai_exposed_persons_agriculture": {
-      "label": "Workers in AI-exposed jobs: agriculture, forestry & fishing",
-      "value": 0.0,
-      "unit": "persons_thousands",
-      "basis": "Employed in ISCO 1-4, EU-LFS 2025",
-      "source": "Derived: Eurostat lfsa_eisn2 (EU-LFS 2025, NACE section x ISCO-08 major group, Denmark) and lfsa_egai2d (ISCO 2-digit), with the IMF exposure/complementarity occupation mapping",
-      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_eisn2?geo=DK&unit=THS_PER&age=Y_GE15&sex=T&time=2025",
-      "derived": true,
-      "tier": "estimate"
-    },
     "ai_exposure_other": {
       "label": "Jobs highly exposed to AI: transport, business services, energy, water and other services",
       "value": 61.9559,
@@ -7618,17 +7587,6 @@
       "source": "Derived: Eurostat lfsa_eisn2 (EU-LFS 2025, NACE section x ISCO-08 major group, Denmark) and lfsa_egai2d (ISCO 2-digit), with the IMF exposure/complementarity occupation mapping",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_eisn2?geo=DK&unit=THS_PER&age=Y_GE15&sex=M&sex=F&nace_r2=TOTAL&time=2025",
       "note": "892.6k of 1,454.6k.",
-      "derived": true,
-      "tier": "estimate"
-    },
-    "ai_exposed_wagebill_total": {
-      "label": "Wages in AI-exposed jobs",
-      "value": 825.403,
-      "unit": "LCU_bn",
-      "basis": "Sum of industry D11 x exposure",
-      "source": "Derived from Eurostat nama_10_a64 and the AI exposure estimate",
-      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_a64?geo=DK&unit=CP_MNAC&na_item=B1G&na_item=D11&na_item=D1&time=2025",
-      "note": "manufacturing 193.9 x 53.2%; construction 100.0 x 28.2%; wholesale_retail 213.5 x 33.6%; accommodation_food 32.7 x 33.6%; info_comm 72.2 x 92.5%; finance 55.0 x 96.4%; real_estate 21.7 x 51.4%; public_services 417.7 x 65.0%; agriculture 12.9 x 0.0%; business_services 192.4 x 62.0%; transport 73.2 x 62.0%; mining_energy 13.8 x 62.0%; other 57.7 x 62.0%.",
       "derived": true,
       "tier": "estimate"
     },

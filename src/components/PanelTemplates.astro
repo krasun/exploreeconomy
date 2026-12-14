@@ -156,6 +156,7 @@ const money = (bn: number) => dualMoney(bn, dataset);
             <span class="tier tier-scenario">Scenario</span>
           </div>
           {l.scenario.body.map((t) => <p><T t={t} /></p>)}
+          <p class="fine">The industries counted here represent {pct(l.scenario.payload.coverage)} of the map’s total value added. Overlapping industries are counted once.</p>
           <label class="scenario-label" for={`gain-${l.id}`}>
             <span>{l.scenario.label}</span>
             <output data-scenario-value>0%</output>
@@ -164,13 +165,13 @@ const money = (bn: number) => dualMoney(bn, dataset);
             step={l.scenario.payload.step} value="0" data-scenario-input />
           <div class="scenario-scale" aria-hidden="true"><span>0%</span><span>{l.scenario.payload.max}%</span></div>
           <dl class="stats scenario-out" data-scenario-out>
-            <div><dt>Extra value added (≈ GDP)</dt><dd data-out="gdp">—</dd></div>
+            <div><dt>Extra value added</dt><dd data-out="gdp">—</dd></div>
             <div><dt>Extra wages</dt><dd data-out="wages">—</dd></div>
             <div><dt>Extra tax revenue</dt><dd data-out="tax">—</dd></div>
             <div><dt>Extra imports</dt><dd data-out="imports">—</dd></div>
           </dl>
           <p class="scenario-hint" data-scenario-hint>Move the slider: the cards on the map show where the extra money lands.</p>
-          <button type="button" class="scenario-reset" data-scenario-reset hidden>Reset to 2025</button>
+          <button type="button" class="scenario-reset" data-scenario-reset hidden>Reset to {dataset.year}</button>
           {l.scenario.note && <p class="fine"><T t={l.scenario.note} /></p>}
         </section>
       )}
