@@ -16,9 +16,9 @@
       "summary": "Westminster, the devolved governments in Scotland, Wales and Northern Ireland, and councils. The NHS is the biggest service; the State Pension the biggest benefit",
       "body": [
         "In 2025 general government took in {general_government_total_revenue} and spent {general_government_total_expenditure}, a deficit of {general_government_deficit} ({general_government_deficit_pct_gdp} of GDP). Gross debt is {gross_public_debt_pct_gdp} of GDP. The Treasury's own fiscal year runs April to March: public sector net borrowing was {psnb_fy2025_26} in 2025-26 and net debt {public_sector_net_debt_pct_gdp} of GDP.",
-        "Taxes and National Insurance came to {total_tax_revenue}, {tax_burden_pct_gdp} of GDP. The biggest are income tax ({income_tax_on_wages}), VAT ({vat}) and National Insurance ({social_security_and_health_contributions}). Employer National Insurance rose to 15% in April 2025.",
-        "Spending is dominated by old age and health. The State Pension cost {state_pension_2025_26} in 2025-26 for {state_pension_caseload} pensioners and rises each April by the highest of earnings, prices or 2.5% (the triple lock). The NHS employs {nhs_employees} people, a third of everyone who works for the state.",
-        "Debt interest is unusually sensitive to inflation because many gilts are index-linked: their inflation uplift alone cost {index_linked_uplift_2025} in 2025. Councils raise {council_tax} in council tax and spend on social care, bins and local roads; Scotland, Wales and Northern Ireland get block grants and run their own health and schools."
+        "Taxes and National Insurance came to {total_tax_revenue}, {tax_burden_pct_gdp} of GDP. The biggest are income tax ({income_tax_on_wages}), VAT ({vat}) and National Insurance ({social_security_and_health_contributions}). The employer rate of National Insurance rose from {employer_nic_rate_2024_25} to {employer_nic_rate_2025_26} in April 2025.",
+        "The largest functions in 2024 were social protection ({budget_welfare}), of which old age {budget_old_age}, and health ({budget_health}). The State Pension cost {state_pension_2025_26} in 2025-26 for {state_pension_caseload} pensioners. The NHS employs {nhs_employees} people, {nhs_employees%general_government_employees} of everyone who works for government.",
+        "Index-linked gilts rise with inflation: their inflation uplift alone cost {index_linked_uplift_2025} in 2025. Councils raise {council_tax} in council tax and spend on social care, bins and local roads."
       ],
       "stats": [
         {
@@ -104,7 +104,7 @@
       "y": 420,
       "w": 470,
       "h": 220,
-      "summary": "They earn, spend, pay income tax and National Insurance, save in workplace pensions and carry large mortgages",
+      "summary": "They earn, spend, pay income tax and National Insurance, save in workplace pensions and borrow for homes",
       "body": [
         "{population_mean} people live in the UK and {employed_persons} of them work, {self_employed_persons} self-employed. Unemployment was {unemployment_rate}. Net migration fell to {net_migration_2025} in 2025 from a peak of {net_migration_peak_2023} in the year to March 2023, but {immigration_2025} people still moved to the UK.",
         "Households spent {private_consumption}, {private_consumption%gdp_nominal} of GDP, and saved {household_saving_rate} of disposable income.",
@@ -178,11 +178,11 @@
       "y": 420,
       "w": 470,
       "h": 220,
-      "summary": "From the City of London's banks and insurers to AstraZeneca, Rolls-Royce, BAE Systems, JLR and millions of small firms",
+      "summary": "From banks and insurers to manufacturers such as AstraZeneca, Rolls-Royce, BAE Systems and JLR, and small firms",
       "body": [
         "Businesses paid {compensation_of_employees_business_sector} to employees, including employer National Insurance and pension contributions. Their operating surplus, which includes the income of the self-employed and owner-occupiers' imputed rent, was {gross_operating_surplus_and_mixed_income}.",
-        "The UK is a services economy: services are {services_share_of_exports} of exports, led by finance, insurance, law, accounting and consulting, much of it in London. Real estate, finance and professional services add more value than all of manufacturing.",
-        "Companies owe {business_bank_credit} to UK banks in sterling, and much more in bonds and foreign loans. Foreign owners hold {fdi_inward_stock} of direct investment in UK firms."
+        "Services are {services_share_of_exports} of exports, led by business services such as law, accounting and consulting ({svc_exp_business}) and finance and insurance ({svc_exp_finance_insurance}). Real estate ({va_real_estate}) and professional and business services ({va_business_services}) each add more value than manufacturing ({va_manufacturing}).",
+        "Companies owe {business_bank_credit} to UK banks in sterling; they also borrow in bonds and abroad. Foreign owners hold {fdi_inward_stock} of direct investment in UK firms."
       ],
       "stats": [
         {
@@ -240,11 +240,11 @@
       "y": 860,
       "w": 470,
       "h": 210,
-      "summary": "The Bank of England sets Bank Rate and is shrinking its gilt holdings; banks lend for homes; pension funds invest workers' savings",
+      "summary": "The Bank of England sets Bank Rate and is reducing its gilt holdings; banks lend for homes; pension funds invest workers' savings",
       "body": [
-        "The Bank of England cut Bank Rate four times in 2025, to {policy_rate_year_end}. Most mortgages are fixed for two or five years ({mortgage_fixed_rate_share_stock_dec_2025} of balances), so rate changes reach households slowly: the Bank expects {mortgages_refix_higher_3y} mortgages to refix onto higher rates over the next three years.",
-        "Quantitative tightening continued: the Bank's gilt holdings fell by {qt_reduction_2025} in 2025 to {apf_gilts_end2025}, partly through sales. The interest it pays on the reserves created by quantitative easing ({apf_interest_payable_2025} in 2025) is a cost to the Treasury, which covers the losses.",
-        "Lenders advanced {new_mortgages} of new mortgages; {mortgage_balances_mlar_end2025} is outstanding. Workplace pensions, compulsory to offer since auto-enrolment began in 2012, received {pension_contributions_received} and hold {household_pension_entitlements} of savings."
+        "The Bank of England cut Bank Rate {policy_rate_cuts_2025} times in 2025, to {policy_rate_year_end}. {mortgage_fixed_rate_share_stock_dec_2025} of mortgage balances are on fixed rates, and the Bank expects {mortgages_refix_higher_3y} mortgages to refix onto higher rates over the next three years.",
+        "Quantitative tightening continued: the Bank's gilt holdings fell by {qt_reduction_2025} in 2025 to {apf_gilts_end2025}. It paid {apf_interest_payable_2025} of interest in 2025 on the reserves created by quantitative easing; the Treasury covers the losses of the Bank's gilt portfolio.",
+        "Lenders advanced {new_mortgages} of new mortgages; {mortgage_balances_mlar_end2025} is outstanding. Workplace and personal pensions received {pension_contributions_received} and hold {household_pension_entitlements} of savings."
       ],
       "stats": [
         {
@@ -286,8 +286,8 @@
       "summary": "Buys {exports_goods_services} of British goods and services, {exports_goods_services%gdp_nominal} of GDP, and sells {imports_goods_services} to the UK",
       "body": [
         "The UK sells services and buys goods. It ran a goods deficit of {trade_balance_goods} and a services surplus of {trade_balance_services}: financial and insurance services alone earned {svc_exp_finance_insurance}.",
-        "The current-account deficit was {current_account_balance}, {current_account_balance_pct_gdp} of GDP. Investment income no longer covers the gap: {primary_income_received_abroad} came in and {primary_income_paid_abroad} went out.",
-        "Since Brexit the EU still takes {exports_goods_share_eu} of goods exports and supplies {imports_goods_share_eu} of goods imports. The US is the biggest single market: {exports_goods_share_us} of goods exports and {svc_exp_us} of services."
+        "The current-account deficit was {current_account_balance}, {current_account_balance_pct_gdp} of GDP. Investment income did not cover the gap: {primary_income_received_abroad} came in and {primary_income_paid_abroad} went out.",
+        "The EU takes {exports_goods_share_eu} of goods exports and supplies {imports_goods_share_eu} of goods imports. The US takes {exports_goods_share_us} of goods exports and {svc_exp_us} of services exports."
       ],
       "stats": [
         {
@@ -355,7 +355,7 @@
       "share": "budget_welfare/budget_total",
       "body": [
         "Old age is most of it: {budget_old_age} in 2024, of which {budget_old_age_pensions} in pensions (the State Pension and pensions of retired public servants). In 2025-26 the State Pension alone cost {state_pension_2025_26}, Universal Credit {universal_credit_2025_26} and disability benefits {disability_benefits_2025_26}.",
-        "Almost all of it is cash paid to households ({split_welfare_transfers_households}). Councils also buy {split_welfare_in_kind_care} of care from private care homes and home-care firms."
+        "Most of it is cash paid to households ({split_welfare_transfers_households}). Councils also buy {split_welfare_in_kind_care} of care from private care homes and home-care firms."
       ],
       "flowsOf": "budget_welfare",
       "effects": [
@@ -387,8 +387,8 @@
       "summary": "The NHS: hospitals, GPs, community care and medicines",
       "share": "budget_health/budget_total",
       "body": [
-        "The NHS is the biggest public service and employer: {nhs_employees} people work for it. Staff pay was {split_health_wages} in 2024, {split_health_wages_share} of health spending; hospitals alone took {budget_hospitals}.",
-        "It also buys {split_health_purchases} of drugs, equipment and services, including from GP practices, which are private partnerships under contract, and pays private providers {split_health_in_kind_care} for care given free to patients. Households paid only {cons_health} out of their own pockets."
+        "Health is the biggest public service: {nhs_employees} people work for the NHS. Staff pay was {split_health_wages} in 2024, {split_health_wages_share} of health spending; hospitals alone took {budget_hospitals}.",
+        "It also buys {split_health_purchases} of drugs, equipment and services, including from GP practices, and pays private providers {split_health_in_kind_care} for care given free to patients. Households paid only {cons_health} out of their own pockets."
       ],
       "flowsOf": "budget_health",
       "effects": [
@@ -420,8 +420,8 @@
       "summary": "Schools, colleges and student-loan write-offs",
       "share": "budget_education/budget_total",
       "body": [
-        "Most of it is teachers' and support staff pay ({split_education_wages}). Secondary schools took {budget_secondary} and primary {budget_preprimary_primary} in 2024; many schools in England are academies funded directly by Whitehall.",
-        "Universities are outside government: they are paid by tuition fees financed with student loans. The cost to the state shows up as {budget_tertiary}, mostly the part of student loans expected never to be repaid."
+        "The largest part is teachers' and support staff pay ({split_education_wages}, {split_education_wages%budget_education}). Secondary schools took {budget_secondary} and primary {budget_preprimary_primary} in 2024.",
+        "Universities are outside government. Tertiary education cost government {budget_tertiary}, mainly capital transfers."
       ],
       "flowsOf": "budget_education",
       "effects": [
@@ -485,7 +485,7 @@
       "summary": "Roads, rail, HS2, energy support and farm payments",
       "share": "budget_infrastructure/budget_total",
       "body": [
-        "Transport took {budget_transport} in 2024: Network Rail, HS2, motorways and local roads. Subsidies to businesses were {split_infrastructure_transfers_business}, including rail franchises and energy schemes; investment and purchases from contractors {split_infrastructure_purchases}."
+        "Transport took {budget_transport} in 2024: Network Rail, HS2, motorways and local roads. Subsidies to businesses were {split_infrastructure_transfers_business}; investment and purchases from contractors {split_infrastructure_purchases}."
       ],
       "flowsOf": "budget_infrastructure",
       "effects": [
@@ -517,7 +517,7 @@
       "summary": "Waste, flood defences, social housing, libraries and sport",
       "share": "budget_other/budget_total",
       "body": [
-        "Mostly run by councils: bins and recycling, flood defences, affordable-housing grants, parks, libraries, museums and the BBC's public functions."
+        "Bins and recycling, flood defences, affordable-housing grants, parks, libraries, museums and the BBC's public functions."
       ],
       "flowsOf": "budget_other",
       "effects": [
@@ -546,11 +546,11 @@
       "x": 947,
       "y": -408,
       "value": "{budget_defense}",
-      "summary": "Armed forces, equipment and aid to Ukraine",
+      "summary": "Armed forces, equipment and military aid ({budget_foreign_military_aid})",
       "share": "budget_defense/budget_total",
       "body": [
-        "Equipment and supplies take most of the money ({split_defense_purchases}), much of it bought from BAE Systems, Rolls-Royce and Babcock. HM Forces number {military_personnel}.",
-        "On NATO's wider definition, which includes military pensions, defence cost {defense_expenditure} in 2025, {defense_pct_gdp_nato} of GDP; the government plans 2.6% from 2027."
+        "Equipment and supplies take most of the money ({split_defense_purchases}), bought from suppliers such as BAE Systems, Rolls-Royce and Babcock. HM Forces number {military_personnel}.",
+        "On NATO's wider definition, which includes military pensions, defence cost {defense_expenditure} in 2025, {defense_pct_gdp_nato} of GDP."
       ],
       "flowsOf": "budget_defense",
       "effects": [
@@ -579,11 +579,11 @@
       "x": 1271,
       "y": -408,
       "value": "{budget_interest}",
-      "summary": "Interest on gilts, many of them linked to inflation",
+      "summary": "Interest on gilts, including index-linked gilts",
       "share": "budget_interest/budget_total",
       "body": [
         "Debt interest was {budget_interest} in 2024 and {government_interest_payments_total} in 2025 in the national accounts. Index-linked gilts make it rise with RPI inflation: the uplift on them was {index_linked_uplift_2025} in 2025.",
-        "Interest the Bank of England pays on reserves created by quantitative easing ({apf_interest_payable_2025}) is extra: the Treasury indemnifies the Bank's gilt portfolio, so its losses also fall on taxpayers."
+        "Interest the Bank of England pays on reserves created by quantitative easing ({apf_interest_payable_2025}) is extra; the Treasury covers the losses of the Bank's gilt portfolio."
       ],
       "flowsOf": "budget_interest",
       "effects": [],
@@ -605,7 +605,7 @@
       "share": "va_hightech_2024/va_total",
       "body": [
         "By the OECD definition the tech industries added {va_hightech_2024} in 2024, {va_hightech_share_pct_2024} of the economy: IT and information services {va_it_services_2024}, telecoms {va_telecom_2024}, pharmaceuticals {va_pharma_2024}.",
-        "Google DeepMind, Arm and many AI start-ups are based in the UK. Our aggregate overlaps the other industry cards and is left out of their total."
+        "Our aggregate overlaps the other industry cards and is left out of their total."
       ],
       "effects": [
         {
@@ -671,7 +671,7 @@
       "summary": "Public administration, defence, schools, the NHS and social care",
       "share": "va_public_services/va_total",
       "body": [
-        "Health added {va_health_2024} in 2024, education {va_education_2024}, public administration and defence {va_public_admin_2024}, residential care and social work {va_social_care_2024}. Most of it is the NHS, state schools and councils; private schools, care homes and GP practices are here too."
+        "Health added {va_health_2024} in 2024, education {va_education_2024}, public administration and defence {va_public_admin_2024}, residential care and social work {va_social_care_2024}. Private schools, care homes and GP practices are here too."
       ],
       "effects": [
         {
@@ -803,7 +803,7 @@
       "summary": "Medicines, aerospace, cars, food and drink, defence",
       "share": "va_manufacturing/va_total",
       "body": [
-        "Food and drink, including Scotch whisky, added {va_food_drink_mfg_2024} in 2024; pharmaceuticals (AstraZeneca, GSK) {va_pharma_2024}; aircraft, ships and other transport equipment (Airbus wings, Rolls-Royce, BAE Systems) {va_aerospace_2024}; motor vehicles (JLR, Nissan, Toyota, BMW Mini) {va_motor_vehicles_2024}.",
+        "Food and drink, including Scotch whisky, added {va_food_drink_mfg_2024} in 2024; pharmaceuticals {va_pharma_2024}; aircraft, ships and other transport equipment {va_aerospace_2024}; motor vehicles {va_motor_vehicles_2024}. Makers include AstraZeneca, GSK, Rolls-Royce, BAE Systems, JLR and Nissan.",
         "Manufacturing is {va_manufacturing%va_total} of value added."
       ],
       "effects": [
@@ -870,7 +870,7 @@
       "summary": "Supermarkets, shops, online retail and distributors",
       "share": "va_wholesale_retail/va_total",
       "body": [
-        "Retail added {va_retail_2024} in 2024 and wholesale {va_wholesale_2024}. It is the biggest private employer, with many part-time and low-paid jobs."
+        "Retail added {va_retail_2024} in 2024 and wholesale {va_wholesale_2024}. Pay averages {wage_wholesale_retail} per employee, below the all-industry {wage_total_2025}."
       ],
       "effects": [
         {
@@ -1002,7 +1002,7 @@
       "summary": "Software, telecoms, publishing, film and TV",
       "share": "va_info_comm/va_total",
       "body": [
-        "IT and information services added {va_it_services_2024} in 2024 and telecoms {va_telecom_2024}. Film, TV, music and games make the UK a big exporter of creative services."
+        "IT and information services added {va_it_services_2024} in 2024 and telecoms {va_telecom_2024}. Exports of personal, cultural and recreational services, including film, TV and music, were {svc_exp_personal_cultural}."
       ],
       "effects": [
         {
@@ -1134,7 +1134,7 @@
       "summary": "Logistics, airlines, rail, ports and Royal Mail",
       "share": "va_transport/va_total",
       "body": [
-        "Heathrow, the ports of Felixstowe and Southampton, rail operators and parcel delivery. Transport services exports were {svc_exp_transport} in 2025."
+        "Airports such as Heathrow, ports such as Felixstowe and Southampton, rail operators and parcel delivery. Transport services exports were {svc_exp_transport} in 2025."
       ],
       "effects": [
         {
@@ -1200,7 +1200,7 @@
       "summary": "Banks, insurers, asset managers and the City of London",
       "share": "va_finance/va_total",
       "body": [
-        "Banking and financial services added {va_banking_2024} in 2024, insurance and pensions {va_insurance_2024}. Financial and insurance services exports were {svc_exp_finance_insurance} in 2025, the UK's biggest net export.",
+        "Banking and financial services added {va_banking_2024} in 2024, insurance and pensions {va_insurance_2024}. Financial and insurance services exports were {svc_exp_finance_insurance} in 2025.",
         "Pay is the highest of any industry, {wage_finance} on average including bonuses."
       ],
       "effects": [
@@ -1267,7 +1267,7 @@
       "summary": "Arts, sport, gambling, hairdressers, charities and domestic staff",
       "share": "va_other/va_total",
       "body": [
-        "Theatres, museums, football clubs, betting, gyms and membership organisations. Many jobs are part-time or self-employed."
+        "Theatres, museums, football clubs, betting, gyms and membership organisations. Jobs ({emp_other}) are well above employee jobs ({empjobs_other}) because many are self-employed."
       ],
       "effects": [
         {
@@ -1312,7 +1312,7 @@
       "summary": "North Sea oil and gas, electricity, gas and water utilities",
       "share": "va_mining_energy/va_total",
       "body": [
-        "North Sea oil and gas extraction added {va_oil_gas_2024} in 2024, far below its peak as fields deplete; crude oil exports were {exports_crude_oil} in 2025 and the Energy Profits Levy raised {energy_profits_levy}. Electricity and gas supply added {va_energy_supply_2024}."
+        "North Sea oil and gas extraction added {va_oil_gas_2024} in 2024; crude oil exports were {exports_crude_oil} in 2025 and the Energy Profits Levy raised {energy_profits_levy}. Electricity and gas supply added {va_energy_supply_2024}."
       ],
       "effects": [
         {
@@ -1378,7 +1378,7 @@
       "summary": "Pubs, restaurants, cafés and hotels",
       "share": "va_accommodation_food/va_total",
       "body": [
-        "The lowest-paid industry ({wage_accommodation_food} on average, many part-timers) and a big employer of young people and migrants. Visitors spent {exports_tourism} in the UK in 2025."
+        "The lowest-paid industry ({wage_accommodation_food} per employee on average, part-timers included). Visitors spent {exports_tourism} in the UK in 2025."
       ],
       "effects": [
         {
@@ -1444,7 +1444,7 @@
       "summary": "Farms, forestry and fishing",
       "share": "va_agriculture/va_total",
       "body": [
-        "A small part of the economy but most of the land. Farm support moved from EU payments to England's environmental land management schemes after Brexit."
+        "Farms, forestry and fishing added {va_agriculture} in 2024, {va_agriculture%va_total} of value added."
       ],
       "effects": [
         {
@@ -1525,7 +1525,7 @@
       "x": 527,
       "y": 1350,
       "value": "{exports_pharma}",
-      "summary": "AstraZeneca, GSK and contract manufacturers",
+      "summary": "From makers such as AstraZeneca and GSK",
       "share": "exports_pharma/exports_goods_customs_total",
       "body": [
         "Medicinal and pharmaceutical products. All chemicals, including medicines, came to {exports_chemicals}."
@@ -1543,7 +1543,7 @@
       "x": 851,
       "y": 1350,
       "value": "{exports_machinery}",
-      "summary": "Including Rolls-Royce aero engines and turbines",
+      "summary": "Including aero engines and turbines",
       "share": "exports_machinery/exports_goods_customs_total",
       "body": [
         "Mechanical machinery, power-generating equipment and industrial machines. Electrical machinery and electronics added {exports_electrical}."
@@ -1561,10 +1561,10 @@
       "x": 1175,
       "y": 1350,
       "value": "{exports_road_vehicles}",
-      "summary": "JLR, Nissan Sunderland, Toyota, BMW Mini",
+      "summary": "From makers such as JLR, Nissan, Toyota and BMW Mini",
       "share": "exports_road_vehicles/exports_goods_customs_total",
       "body": [
-        "Cars {exports_cars}, the rest vans and parts. Most UK car plants are foreign-owned; the US and the EU are the main markets."
+        "Cars {exports_cars}, the rest vans and parts."
       ],
       "w": 300,
       "h": 196
@@ -1579,7 +1579,7 @@
       "x": 203,
       "y": 1570,
       "value": "{exports_other_transport}",
-      "summary": "Airbus wings, aircraft parts, ships",
+      "summary": "Aircraft, aircraft parts, ships",
       "share": "exports_other_transport/exports_goods_customs_total",
       "body": [
         "Aircraft, ships and other transport equipment. Aero engines are counted in machinery."
@@ -1597,10 +1597,10 @@
       "x": 527,
       "y": 1570,
       "value": "{exports_fuels}",
-      "summary": "North Sea crude and refined products",
+      "summary": "Crude oil and refined products",
       "share": "exports_fuels/exports_goods_customs_total",
       "body": [
-        "Crude oil {exports_crude_oil}, refined products {exports_refined_petroleum}. The UK has been a net importer of oil and gas since the 2000s."
+        "Crude oil {exports_crude_oil}, refined products {exports_refined_petroleum}. Fuel imports were larger: {imports_fuel}."
       ],
       "w": 300,
       "h": 196
@@ -1618,7 +1618,7 @@
       "summary": "Scotch whisky, salmon, chocolate, cereals",
       "share": "exports_food_drink/exports_goods_customs_total",
       "body": [
-        "Drinks and tobacco {exports_beverages_tobacco}, most of it Scotch whisky."
+        "Drinks and tobacco {exports_beverages_tobacco}, including Scotch whisky."
       ],
       "w": 300,
       "h": 196
@@ -1633,10 +1633,10 @@
       "x": 1175,
       "y": 1570,
       "value": "{exports_services}",
-      "summary": "The UK's strength: {services_share_of_exports} of exports",
+      "summary": "{services_share_of_exports} of exports",
       "share": "exports_services/exports_goods_services",
       "body": [
-        "Services exports exceed goods exports, unusual for a large economy. The US takes {svc_exp_us} and Europe {svc_exp_europe}."
+        "Services exports exceed goods exports. The US takes {svc_exp_us} and Europe {svc_exp_europe}."
       ],
       "w": 300,
       "h": 196
@@ -1654,7 +1654,7 @@
       "summary": "Banking, asset management and Lloyd's of London",
       "share": "svc_exp_finance_insurance/svc_exp_total_its",
       "body": [
-        "Financial services {svc_exp_financial} and insurance and pensions {svc_exp_insurance}. London's trading, banking and insurance markets sell to clients worldwide."
+        "Financial services {svc_exp_financial} and insurance and pensions {svc_exp_insurance}."
       ],
       "w": 300,
       "h": 196
@@ -1708,7 +1708,7 @@
       "summary": "Patents, brands, software and media rights",
       "share": "svc_exp_ip_charges/svc_exp_total_its",
       "body": [
-        "Charges for the use of intellectual property: pharma patents, Arm chip designs, franchises, film and music rights."
+        "Charges for the use of intellectual property, such as patents, chip designs, franchises, and film and music rights."
       ],
       "w": 300,
       "h": 196
@@ -1762,7 +1762,7 @@
       "summary": "{imports_goods_share_eu} from the EU",
       "share": "imports_goods/imports_goods_services",
       "body": [
-        "Germany ({imports_goods_germany}), China ({imports_goods_china}) and the US are the biggest suppliers. Includes {imports_precious_metals} of gold and other precious metals."
+        "Imports from Germany were {imports_goods_germany} and from China {imports_goods_china}. Includes {imports_precious_metals} of gold and other precious metals."
       ],
       "w": 300,
       "h": 196
@@ -1777,10 +1777,10 @@
       "x": 2235,
       "y": 1350,
       "value": "{imports_road_vehicles}",
-      "summary": "Mostly from Germany, Spain and China",
+      "summary": "Cars, vans and parts",
       "share": "imports_road_vehicles/imports_goods_customs_total",
       "body": [
-        "Cars {imports_cars}, the rest vans and parts, many used by UK car plants."
+        "Cars {imports_cars}, the rest vans and parts."
       ],
       "w": 300,
       "h": 196
@@ -1831,10 +1831,10 @@
       "x": 2559,
       "y": 1570,
       "value": "{imports_fuel}",
-      "summary": "Crude oil, diesel, jet fuel and Norwegian gas",
+      "summary": "Crude oil, diesel, jet fuel and gas",
       "share": "imports_fuel/imports_goods_customs_total",
       "body": [
-        "Oil {imports_oil}, gas and other fuels {imports_gas}. Norway supplies most of the gas through North Sea pipelines ({imports_goods_norway} of goods in all)."
+        "Oil {imports_oil}, gas and other fuels {imports_gas}. Goods imports from Norway, a gas supplier, were {imports_goods_norway}."
       ],
       "w": 300,
       "h": 196
@@ -1852,7 +1852,7 @@
       "summary": "Fruit, vegetables, meat, wine",
       "share": "imports_food_agri/imports_goods_customs_total",
       "body": [
-        "Fruit, vegetables, meat, dairy and wine, much of it from the EU, which supplies {imports_goods_share_eu} of all goods imports."
+        "Fruit, vegetables, meat, dairy and wine. The EU supplies {imports_goods_share_eu} of all goods imports."
       ],
       "w": 300,
       "h": 196
@@ -1924,7 +1924,7 @@
       "summary": "Consulting, legal, R&D and trade services",
       "share": "svc_imp_business/svc_imp_total_its",
       "body": [
-        "Other business services bought from abroad, partly within multinationals."
+        "Other business services bought from abroad."
       ],
       "w": 300,
       "h": 196
@@ -1960,7 +1960,7 @@
       "summary": "Cloud, software and data services",
       "share": "svc_imp_ict/svc_imp_total_its",
       "body": [
-        "Telecoms, computer and information services, mostly from US firms and their Irish subsidiaries."
+        "Telecoms, computer and information services bought from abroad."
       ],
       "w": 300,
       "h": 196
@@ -1978,7 +1978,7 @@
       "summary": "Holidays and trips abroad",
       "share": "svc_imp_travel/svc_imp_total_its",
       "body": [
-        "What UK residents spend abroad, more than visitors spend in the UK."
+        "What UK residents spend abroad, more than visitors spend in the UK ({exports_tourism})."
       ],
       "w": 300,
       "h": 196
@@ -2080,7 +2080,7 @@
       "summary": "Bank charges, interest margins, insurance",
       "share": "cons_finance_insurance/private_consumption",
       "body": [
-        "Financial services {cons_financial_services}, mostly the margin banks earn on loans and deposits; insurance {cons_insurance}."
+        "Financial services {cons_financial_services}, including the margin banks earn on loans and deposits; insurance {cons_insurance}."
       ],
       "w": 300,
       "h": 196
@@ -2131,7 +2131,7 @@
       "x": -512,
       "y": 471,
       "value": "{cons_clothing_footwear}",
-      "summary": "Mostly imported",
+      "summary": "Clothes, shoes and their repair",
       "share": "cons_clothing_footwear/private_consumption",
       "body": [],
       "w": 300,
@@ -2166,7 +2166,7 @@
       "summary": "Drink bought in shops, tobacco",
       "share": "cons_alcohol_tobacco/private_consumption",
       "body": [
-        "Heavily taxed: alcohol and tobacco duties raised {alcohol_duty} and {tobacco_duty}."
+        "Alcohol and tobacco duties raised {alcohol_duty} and {tobacco_duty}."
       ],
       "w": 300,
       "h": 196
@@ -2184,7 +2184,7 @@
       "summary": "Tuition fees and private schools",
       "share": "cons_education/private_consumption",
       "body": [
-        "University fees (mostly paid with student loans) and private school fees, which have carried VAT since January 2025."
+        "University fees and private school fees."
       ],
       "w": 300,
       "h": 196
@@ -2202,7 +2202,7 @@
       "summary": "Prescriptions, dentists, opticians, private care",
       "share": "cons_health/private_consumption",
       "body": [
-        "The NHS is free at the point of use, so households pay little directly."
+        "Households paid {cons_health} directly; government health spending was {budget_health} in 2024."
       ],
       "w": 300,
       "h": 196
@@ -2235,7 +2235,7 @@
       "value": "{owner_households_share_2025}",
       "summary": "of households in England own their home",
       "body": [
-        "{owner_outright_share_2025} own outright, mostly older people, and {owner_mortgagor_share_2025} have a mortgage ({households_owner_count_2025} households, English Housing Survey 2024-25)."
+        "{owner_outright_share_2025} own outright and {owner_mortgagor_share_2025} have a mortgage ({households_owner_count_2025} households, English Housing Survey 2024-25)."
       ],
       "w": 300,
       "h": 196
@@ -2252,7 +2252,7 @@
       "value": "{households_private_rented_share_2025}",
       "summary": "of households rent from a private landlord",
       "body": [
-        "{households_private_rented_count_2025} households in England. The average UK rent was {avg_rent_per_dwelling_2025} in December 2025, up {rent_increase_2025} in a year; in London {avg_rent_london_dec_2025}. The Renters' Rights Act ends no-fault evictions from 2026."
+        "{households_private_rented_count_2025} households in England. The average UK rent was {avg_rent_per_dwelling_2025} in December 2025, up {rent_increase_2025} in a year; in London {avg_rent_london_dec_2025}."
       ],
       "w": 300,
       "h": 196
@@ -2269,7 +2269,7 @@
       "value": "{households_social_rented_share_2025}",
       "summary": "rent from councils and housing associations",
       "body": [
-        "About 4.1 million households in England pay below-market rents, set by law. Housing Benefit and the Universal Credit housing element ({budget_housing_benefit} in COFOG 10.6 in 2024) help tenants pay."
+        "Housing Benefit ({budget_housing_benefit} in 2024) and the Universal Credit housing element help tenants pay."
       ],
       "w": 300,
       "h": 196
@@ -2303,7 +2303,7 @@
       "value": "{mortgage_fixed_rate_share_stock_dec_2025}",
       "summary": "of mortgage balances are on fixed rates",
       "body": [
-        "Most fixes last two or five years. The Bank of England expects {mortgages_refix_higher_3y} mortgages ({mortgages_refix_higher_share}) to refix onto higher rates in the next three years; for a typical borrower payments rise by {mortgage_payment_rise_typical}. Those who do not refix pay the revert-to rate, {mortgage_rate_svr_dec_2025}."
+        "The Bank of England expects {mortgages_refix_higher_3y} mortgages ({mortgages_refix_higher_share}) to refix onto higher rates in the next three years; for a typical borrower payments rise by {mortgage_payment_rise_typical}. Those who do not refix pay the revert-to rate, {mortgage_rate_svr_dec_2025}."
       ],
       "w": 300,
       "h": 196
@@ -2320,7 +2320,7 @@
       "value": "{new_mortgages_volume_2025}",
       "summary": "lent in 2025",
       "body": [
-        "First-time buyers took {new_mortgage_ftb_share_2025} of new lending, remortgaging {new_mortgage_remortgage_share_2025} and buy-to-let {new_mortgage_btl_share_2025}. Many more borrowers refix with their own lender (product transfers), which is not counted here. {mortgage_approvals_2025} mortgages for house purchase were approved."
+        "First-time buyers took {new_mortgage_ftb_share_2025} of new lending, remortgaging {new_mortgage_remortgage_share_2025} and buy-to-let {new_mortgage_btl_share_2025}. Borrowers who refix with their own lender (product transfers) are not counted here. {mortgage_approvals_2025} mortgages for house purchase were approved."
       ],
       "w": 300,
       "h": 196
@@ -2337,7 +2337,7 @@
       "value": "{mortgage_rate_new_dec_2025}",
       "summary": "for a 2-year fix at 75% loan-to-value, Dec 2025",
       "body": [
-        "Down from {mortgage_rate_new_jan_2025} in January as Bank Rate fell. The average rate on all outstanding mortgages kept rising, to {mortgage_rate_stock_dec_2025}, as cheap fixes from 2020-21 expired."
+        "Down from {mortgage_rate_new_jan_2025} in January, while Bank Rate fell to {policy_rate_year_end}. The average rate on all outstanding mortgages rose from {mortgage_rate_stock_jan_2025} in January to {mortgage_rate_stock_dec_2025}."
       ],
       "w": 300,
       "h": 196
@@ -2354,7 +2354,7 @@
       "value": "{max_lti_rule_share}",
       "summary": "cap on new loans at 4.5 times income or more",
       "body": [
-        "The Bank of England's Financial Policy Committee limits lending at high loan-to-income ratios to 15% of new mortgages across the market."
+        "The Bank of England's Financial Policy Committee limits lending at 4.5 times income or more to {max_lti_rule_share} of new mortgages."
       ],
       "w": 300,
       "h": 196
@@ -2371,7 +2371,7 @@
       "value": "{home_avg_price_2025}",
       "summary": "average UK house price in 2025",
       "body": [
-        "The average hides big regional gaps, with London far above the rest. {home_sales_2025} sales were registered in 2025 (incomplete for the last months)."
+        "{home_sales_2025} sales were registered in 2025 (incomplete for the last months)."
       ],
       "w": 300,
       "h": 196
@@ -2388,7 +2388,7 @@
       "value": "{house_price_to_earnings_england_2025}",
       "summary": "median house price to median full-time pay, England",
       "body": [
-        "A typical home in England cost {house_price_to_earnings_england_2025} a typical full-time salary in 2025, and far more in London. Each industry card shows the same ratio for its average pay."
+        "A typical home in England cost {house_price_to_earnings_england_2025} a typical full-time salary in 2025. Each industry card shows the same ratio for its average pay."
       ],
       "w": 300,
       "h": 196
@@ -2405,7 +2405,7 @@
       "value": "{net_additional_dwellings_2025_26}",
       "summary": "net new homes in England, 2025-26",
       "body": [
-        "Down 2% on 2024-25. New builds were {dwellings_completed_2025}. The government's target is 1.5 million homes over this Parliament, about 300,000 a year."
+        "New builds were {dwellings_completed_2025}."
       ],
       "w": 300,
       "h": 196
@@ -2422,7 +2422,7 @@
       "value": "{btl_mortgages_end2025}",
       "summary": "of buy-to-let and other non-regulated mortgages",
       "body": [
-        "Private landlords borrow on buy-to-let mortgages; they were {new_mortgage_btl_share_2025} of new lending in 2025, after tax changes and higher rates pushed some landlords to sell."
+        "Private landlords borrow on buy-to-let mortgages; they were {new_mortgage_btl_share_2025} of new lending in 2025."
       ],
       "w": 300,
       "h": 196
@@ -2440,7 +2440,7 @@
       "value": "{ai_capital_raised_2025}",
       "summary": "raised by UK AI companies in 2025; the sector added {ai_sector_gva_2025} of value",
       "body": [
-        "AI money reaches the UK mostly through private investment in start-ups and through big US firms' labs here, such as Google DeepMind in London. Dedicated AI companies raised {ai_capital_raised_2025} in 2025, more than double 2024.",
+        "Dedicated AI companies raised {ai_capital_raised_2025} of private investment in 2025.",
         "The government's AI sector study counts {ai_sector_companies_2025} AI companies with {ai_sector_employment_2025} AI-related jobs, {ai_sector_revenue_2025} of revenue and {ai_sector_gva_2025} of value added in 2025. These are experimental, partly modelled estimates, not official statistics."
       ],
       "stats": [
@@ -2479,7 +2479,7 @@
       "value": "{ict_services_imports}",
       "summary": "of IT and cloud services bought abroad in 2025, plus {ip_charges_imports} of licence fees",
       "body": [
-        "AI tools mostly arrive as services from US cloud and software firms. The UK imported {ict_services_imports} of IT services and paid {ip_charges_imports} for licences and royalties in 2025, but it also exports more of both ({svc_exp_ict} and {svc_exp_ip_charges}).",
+        "The UK imported {ict_services_imports} of IT services and paid {ip_charges_imports} for licences and royalties in 2025, but it also exports more of both ({svc_exp_ict} and {svc_exp_ip_charges}).",
         "Profits of foreign-owned firms leave too: foreign owners earned {fdi_income_payments} on their direct investment in the UK in 2025. Electrical goods, computers and chips worth {hightech_goods_imports} were imported."
       ],
       "stats": [
@@ -2528,7 +2528,7 @@
         "Insurance {household_direct_taxes_and_contributions}"
       ],
       "value": "household_direct_taxes_and_contributions",
-      "note": "Income tax and capital gains tax ({income_tax_on_wages}), most of it deducted from pay and pensions through PAYE, plus all National Insurance ({social_security_and_health_contributions}), the employer part included as in the other countries. Households also pay council tax ({council_tax}) and stamp duty on homes ({stamp_duty_land})."
+      "note": "Income tax and capital gains tax ({income_tax_on_wages}), plus all National Insurance ({social_security_and_health_contributions}), the employer part included as in the other countries. Households also pay council tax ({council_tax}) and stamp duty on homes ({stamp_duty_land})."
     },
     {
       "id": "purchases",
@@ -2559,7 +2559,7 @@
         "corporate_tax",
         "business_rates"
       ],
-      "note": "Businesses hand over VAT (standard rate 20%), but their customers pay it. Corporation tax is 25% for larger firms. Business rates are a tax on commercial property. Excise duties on fuel, alcohol and tobacco brought another {excise_duties}; the North Sea Energy Profits Levy {energy_profits_levy}. Employer National Insurance is on the households flow."
+      "note": "Businesses hand over VAT (standard rate {vat_standard_rate}), charged on their sales. Corporation tax is {corporation_tax_main_rate} for larger firms. Business rates are a tax on commercial property. Excise duties on fuel, alcohol and tobacco brought another {excise_duties}; the North Sea Energy Profits Levy {energy_profits_levy}. Employer National Insurance is on the households flow."
     },
     {
       "id": "spending",
@@ -2595,7 +2595,7 @@
       ],
       "value": "pension_contributions_received",
       "valueBack": "pension_benefits_paid",
-      "note": "Contributions by employers and employees to workplace and personal pensions and insurers in 2025, and the pensions they paid. Since auto-enrolment, employers must pay in at least 3% of qualifying earnings and workers 5%. The State Pension is pay-as-you-go and runs through government, not here."
+      "note": "Contributions by employers and employees to workplace and personal pensions and insurers in 2025, and the pensions they paid. The State Pension runs through government, not here."
     },
     {
       "id": "loans",
@@ -2621,7 +2621,7 @@
       ],
       "value": "government_interest_payments_total",
       "valueBack": "general_government_deficit",
-      "note": "Interest on the public debt in 2025, including the inflation uplift on index-linked gilts, and the deficit borrowed by selling gilts through the Debt Management Office. Pension funds, insurers, banks, foreign investors and, until it sells them, the Bank of England hold the gilts."
+      "note": "Interest on the public debt in 2025, including the inflation uplift on index-linked gilts, and the deficit borrowed by selling gilts through the Debt Management Office. Gilts are held by pension funds, insurers, banks, foreign investors and the Bank of England ({apf_gilts_end2025})."
     },
     {
       "id": "business-credit",
@@ -2637,7 +2637,7 @@
         "bank loans {business_bank_credit};",
         "bonds, shares, interest"
       ],
-      "note": "UK banks' sterling lending to non-financial companies at the end of 2025, a stock rather than a yearly flow. Big companies borrow more in bond markets and abroad."
+      "note": "UK banks' sterling lending to non-financial companies at the end of 2025, a stock rather than a yearly flow."
     },
     {
       "id": "trade",
@@ -2665,7 +2665,7 @@
         "net investment income",
         "{net_primary_income}"
       ],
-      "note": "Investment income in 2025: {primary_income_received_abroad} received, including profits of UK firms' foreign subsidiaries ({fdi_income_received}), against {primary_income_paid_abroad} paid, {fdi_income_payments} of it to foreign owners of UK firms. Most of the gross flows are interest between banks in London. The flow has no width on the map because the gross amounts are much larger than the net."
+      "note": "Investment income in 2025: {primary_income_received_abroad} received, including profits of UK firms' foreign subsidiaries ({fdi_income_received}), against {primary_income_paid_abroad} paid, {fdi_income_payments} of it to foreign owners of UK firms. The flow has no width on the map because the gross amounts are much larger than the net."
     },
     {
       "id": "fdi",
@@ -2689,9 +2689,9 @@
       "reveal": true,
       "labelAt": 0.5,
       "label": [
-        "savings invested abroad"
+        "assets abroad {iip_assets_end2025}"
       ],
-      "note": "UK pension funds and insurers hold much of their money in foreign shares and bonds, and foreign investors hold many gilts. The UK's assets and liabilities abroad are huge and almost equal: the net position is {iip_net_end2025}."
+      "note": "Stocks at the end of 2025, not yearly flows: UK residents, including pension funds, insurers and banks, held {iip_assets_end2025} of foreign assets, and foreigners held {iip_liabilities_end2025} of UK assets. The net position is {iip_net_end2025}."
     },
     {
       "id": "budget-detail",
@@ -3162,9 +3162,9 @@
       "kind": "detail",
       "reveal": true,
       "label": [
-        "pays for most public services"
+        "public services"
       ],
-      "note": "The NHS, state schools and councils are funded by taxes, so almost all of this industry is paid for by government."
+      "note": "Government pays its staff ({compensation_of_employees_general_government}) and buys care from private providers; private schools, care homes and GP practices are also in this industry."
     },
     {
       "id": "link-banks-finance",
@@ -3338,7 +3338,7 @@
       "label": [
         "visitors"
       ],
-      "note": "Visitors' spending goes largely to hotels, restaurants and shops."
+      "note": "Visitors spent {exports_tourism} in the UK in 2025, in hotels, restaurants, shops and elsewhere."
     },
     {
       "id": "link-fuel-refining",
@@ -3349,7 +3349,7 @@
       "label": [
         "refined and re-exported"
       ],
-      "note": "Refineries such as Fawley and Stanlow process imported crude; some products are exported."
+      "note": "Refineries such as Fawley and Stanlow process crude oil; crude imports were {imports_crude_oil} and refined-product exports {exports_refined_petroleum}."
     },
     {
       "id": "trade-link-households-m-travel",
@@ -3371,7 +3371,7 @@
       "label": [
         "imported parts"
       ],
-      "note": "Car plants import engines and parts and export finished cars."
+      "note": "Cars, vans and parts imports were {imports_road_vehicles}, exports {exports_road_vehicles}."
     },
     {
       "id": "sp-s-housing",
@@ -3536,9 +3536,9 @@
       "kind": "detail",
       "reveal": true,
       "label": [
-        "mostly imported"
+        "imports {imports_clothing}"
       ],
-      "note": "Most clothing and footwear sold in the UK is imported."
+      "note": "Clothing and footwear imports were {imports_clothing} at import prices; households spent {cons_clothing_footwear} at retail prices."
     },
     {
       "id": "mg-banks-new",
@@ -3593,7 +3593,7 @@
       "label": [
         "fixed-rate deals"
       ],
-      "note": "Banks fund fixed-rate mortgages in the swap market, so new fixed rates follow expected Bank Rate."
+      "note": "Banks lend mostly at fixed rates: {mortgage_fixed_rate_share_stock_dec_2025} of balances."
     },
     {
       "id": "mg-gov-social",
@@ -3618,7 +3618,7 @@
         "AI start-ups raised {ai_capital_raised_2025}"
       ],
       "value": "ai_capital_raised_2025",
-      "note": "Private investment raised by dedicated UK AI companies in 2025 (DSIT AI sector study, Beauhurst data), much of it from investors abroad."
+      "note": "Private investment raised by dedicated UK AI companies in 2025 (DSIT AI sector study, Beauhurst data)."
     },
     {
       "id": "ai-sector-link",
@@ -3884,7 +3884,7 @@
     "caveats": [
       "UK public finances run April to March. Most figures here are calendar 2025; benefits from DWP and housing supply are for 2025-26 and marked.",
       "Spending by function (the budget group) is for 2024, and industry value added and pay for 2024, the latest years published; everything else on the main map is 2025 unless marked.",
-      "Social protection is a bigger function than health, but the NHS is the biggest single public service and employer.",
+      "Social protection is a bigger function than health, but health is the biggest single public service.",
       "Debt interest includes the inflation uplift on index-linked gilts. The cost of the Bank of England's quantitative easing (interest on reserves) falls on the Treasury but sits outside general government.",
       "Industry cards count jobs (workforce jobs), not people. Pay is ASHE mean gross pay per employee job, part-timers included, before tax.",
       "Household debt includes student loans owed to government. Tenure shares are for England.",
@@ -4129,7 +4129,7 @@
             }
           ],
           "body": [
-            "Highly exposed, but mostly doctors, nurses, teachers and managers, whom AI is more likely to help than replace."
+            "Highly exposed, but only {ai_replace_public_services} of jobs are at risk of replacement; the rest of the exposed jobs, such as doctors, nurses, teachers and managers, are counted as likely helped."
           ]
         },
         "i-mining": {
@@ -4201,7 +4201,7 @@
             }
           ],
           "body": [
-            "Much of the AI UK firms use is bought as a service from US cloud providers."
+            "The UK imported {ict_services_imports} of IT services in 2025."
           ]
         },
         "households": {
@@ -4209,7 +4209,7 @@
           "barText": "{ai_exposed_persons_total} jobs in AI-exposed occupations · {ai_exposed_share_total}",
           "body": [
             "By our estimate, following the IMF's method, {ai_exposed_share_total} of workers are in jobs highly exposed to AI, because so many work as managers, professionals and administrators. For most AI is more likely to help: {ai_helped_share_total} of all workers are likely helped and {ai_replace_share_total} are exposed with a real risk of replacement, mostly administrative and business jobs.",
-            "Women are more exposed than men ({ai_exposed_share_women} against {ai_exposed_share_men}), because more of them work in administrative, teaching and health jobs."
+            "Women are more exposed than men ({ai_exposed_share_women} against {ai_exposed_share_men})."
           ],
           "stats": [
             {
@@ -4257,7 +4257,7 @@
             "i-infocomm"
           ],
           "body": [
-            "AI money reaches the UK through investors in start-ups and through foreign firms' research labs. Dedicated AI companies raised {ai_capital_raised_2025} in 2025, more than double 2024, by the government's AI sector study.",
+            "Dedicated AI companies raised {ai_capital_raised_2025} in 2025, by the government's AI sector study.",
             "The study counts {ai_sector_companies_2025} AI companies employing {ai_sector_employment_2025} people in AI work. These are experimental estimates."
           ],
           "stats": [
@@ -4328,8 +4328,8 @@
             "rest-of-world"
           ],
           "body": [
-            "AI arrives mostly as a service. The UK bought {ict_services_imports} of IT services and paid {ip_charges_imports} of licence fees abroad in 2025; electronics and chips worth {hightech_goods_imports} were imported.",
-            "Unlike most countries, the UK sells more IT services and licences than it buys, but foreign owners of UK firms took {fdi_income_payments} of profits in 2025."
+            "The UK bought {ict_services_imports} of IT services and paid {ip_charges_imports} of licence fees abroad in 2025; electronics and chips worth {hightech_goods_imports} were imported.",
+            "The UK sells more IT services and licences than it buys, but foreign owners of UK firms took {fdi_income_payments} of profits in 2025."
           ],
           "stats": [
             {

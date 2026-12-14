@@ -4108,7 +4108,7 @@
    "basis": "Household final consumption by purpose (COICOP), domestic concept, current prices, 2025, NSA",
    "source": "ONS, Consumer trends time series (CT), series ADGP: \"06 Health CP NSA £m\"",
    "url": "https://www.ons.gov.uk/economy/nationalaccounts/satelliteaccounts/timeseries/adgp/ct",
-   "note": "36,129 m GBP (2025). Low because the NHS is free at the point of use.",
+   "note": "36,129 m GBP (2025).",
    "derived": false,
    "tier": "official"
   },
@@ -4482,7 +4482,7 @@
    "basis": "Effective rate on loans secured on dwellings, stock (CFMHSDE)",
    "source": "Bank of England Database, series CFMHSDE",
    "url": "https://www.bankofengland.co.uk/boeapps/database/_iadb-fromshowcolumns.asp?csv.x=yes&Datefrom=01/Jan/2025&Dateto=31/Dec/2025&SeriesCodes=IUMBV34,IUMBV37,LPMVTVX,LPMB4B3,LPQBC57,LPMBI2O,CFMHSDE,IUMTLMV&CSVF=TN&UsingCodes=Y&VPD=Y&VFD=N",
-   "note": "3.82% in Jan 2025: still rising as cheap 2020-21 fixes expire.",
+   "note": "3.82% in Jan 2025.",
    "derived": false,
    "tier": "official"
   },
@@ -6671,9 +6671,89 @@
    "basis": "Private investment raised by dedicated AI companies, 2025 (917 deals)",
    "source": "DSIT, Artificial Intelligence sector study 2025 (experimental, partly modelled; Beauhurst investment data), Section 4.1",
    "url": "https://www.gov.uk/government/publications/artificial-intelligence-sector-study-2025/artificial-intelligence-sector-study-2025-web-version",
-   "note": "More than doubled from 2.9 bn in 2024. Much of it from US investors.",
+   "note": "Industry data compiled for DSIT; experimental.",
    "derived": false,
    "tier": "industry"
+  },
+  "policy_rate_cuts_2025": {
+   "label": "Bank Rate cuts in 2025",
+   "value": 4,
+   "unit": "count",
+   "source": "Bank of England Database, series IUDBEDR (official Bank Rate), changes in 2025",
+   "url": "https://www.bankofengland.co.uk/boeapps/database/_iadb-fromshowcolumns.asp?csv.x=yes&Datefrom=01/Jan/2025&Dateto=31/Dec/2025&SeriesCodes=IUDBEDR,CFMHSDE&CSVF=TN&UsingCodes=Y&VPD=Y&VFD=N",
+   "note": "Cuts of 25 bp each on 6 February, 8 May, 7 August and 18 December 2025, from 4.75% to 3.75%.",
+   "derived": false,
+   "tier": "official"
+  },
+  "mortgage_rate_stock_jan_2025": {
+   "label": "Average rate on all outstanding mortgages, Jan 2025",
+   "value": 3.82,
+   "unit": "percent",
+   "source": "Bank of England Database, series CFMHSDE",
+   "url": "https://www.bankofengland.co.uk/boeapps/database/_iadb-fromshowcolumns.asp?csv.x=yes&Datefrom=01/Jan/2025&Dateto=31/Dec/2025&SeriesCodes=IUDBEDR,CFMHSDE&CSVF=TN&UsingCodes=Y&VPD=Y&VFD=N",
+   "note": "Effective rate on the stock of loans secured on dwellings, January 2025.",
+   "derived": false,
+   "tier": "official"
+  },
+  "employer_nic_rate_2025_26": {
+   "label": "Employer National Insurance rate, 2025-26",
+   "value": 15,
+   "unit": "percent",
+   "source": "HMRC, Rates and thresholds for employers 2025 to 2026, Class 1 National Insurance: employer rate above the secondary threshold",
+   "url": "https://www.gov.uk/guidance/rates-and-thresholds-for-employers-2025-to-2026",
+   "note": "Employer (secondary) Class 1 rate from 6 April 2025.",
+   "derived": false,
+   "tier": "official"
+  },
+  "employer_nic_rate_2024_25": {
+   "label": "Employer National Insurance rate, 2024-25",
+   "value": 13.8,
+   "unit": "percent",
+   "source": "HMRC, Rates and thresholds for employers 2024 to 2025, Class 1 National Insurance: employer rate above the secondary threshold",
+   "url": "https://www.gov.uk/guidance/rates-and-thresholds-for-employers-2024-to-2025",
+   "note": "Employer (secondary) Class 1 rate in 2024-25.",
+   "derived": false,
+   "tier": "official"
+  },
+  "vat_standard_rate": {
+   "label": "VAT standard rate",
+   "value": 20,
+   "unit": "percent",
+   "source": "GOV.UK, VAT rates",
+   "url": "https://www.gov.uk/vat-rates",
+   "note": "Standard rate, applies to most goods and services.",
+   "derived": false,
+   "tier": "official"
+  },
+  "corporation_tax_main_rate": {
+   "label": "Corporation tax main rate",
+   "value": 25,
+   "unit": "percent",
+   "source": "GOV.UK, Corporation Tax rates",
+   "url": "https://www.gov.uk/corporation-tax-rates",
+   "note": "Main rate on company profits.",
+   "derived": false,
+   "tier": "official"
+  },
+  "iip_assets_end2025": {
+   "label": "UK assets abroad (international investment position)",
+   "value": 14761.304,
+   "unit": "LCU_bn",
+   "source": "ONS, UK Balance of Payments, The Pink Book 2026 time series (PB), series HBQA: BoP IIP Asset level NSA",
+   "url": "https://www.ons.gov.uk/economy/nationalaccounts/balanceofpayments/timeseries/hbqa/pb",
+   "note": "14,761,304 m GBP at end-2025.",
+   "derived": false,
+   "tier": "official"
+  },
+  "iip_liabilities_end2025": {
+   "label": "UK liabilities to the rest of the world (international investment position)",
+   "value": 14821.958,
+   "unit": "LCU_bn",
+   "source": "ONS, UK Balance of Payments, The Pink Book 2026 time series (PB), series HBQB: BoP IIP Liability level NSA",
+   "url": "https://www.ons.gov.uk/economy/nationalaccounts/balanceofpayments/timeseries/hbqb/pb",
+   "note": "14,821,958 m GBP at end-2025.",
+   "derived": false,
+   "tier": "official"
   }
  },
  "caveats": [
