@@ -8,6 +8,8 @@ import PanelTemplates from './PanelTemplates.astro';
 interface Props { data: RenderCanvas; annualYear?:string }
 const { data, annualYear } = Astro.props;
 const { canvas, groups, nodes, edges, bounds, caption, lenses } = data;
+const {symbol, name} = data.dataset.currency;
+const localLabel = [...new Set([symbol.trim(), name.trim()])].join(' ');
 /** Lens attributes on a card or flow: which lenses keep it lit, and the lens it belongs to (hidden otherwise). */
 const lensAttrs = (x: { inLens: string[]; lens?: string }) => ({
   'data-in-lens': x.inLens.length ? x.inLens.join(' ') : undefined,
@@ -109,7 +111,7 @@ const payload = Object.fromEntries(nodes.map((n) => [n.id, impactPayload(n)]));
 
   {data.dataset.currency.code !== 'USD' && (
     <div class="cur-switch cur-float" role="group" aria-label="Currency">
-      <button type="button" data-currency="local" aria-pressed="true">{data.dataset.currency.symbol} {data.dataset.currency.name}</button>
+      <button type="button" data-currency="local" aria-pressed="true">{localLabel}</button>
       <button type="button" data-currency="usd" aria-pressed="false">$ USD</button>
     </div>
   )}
