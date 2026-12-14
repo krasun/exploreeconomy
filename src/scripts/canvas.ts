@@ -655,11 +655,26 @@ export function initCanvas(root: HTMLElement) {
 
   /* ---------- currency switch (local / USD), remembered per browser ---------- */
 
+  // Measure in world coordinates. Switching fonts or currency can add a line to a fixed-size card.
+  const cards = [...world.querySelectorAll<HTMLElement>('.node')];
+  function sizeCards() {
+    for (const card of cards) card.removeAttribute('data-density');
+    let pending = cards;
+    for (const density of ['compact', 'tight']) {
+      pending = pending.filter(card => {
+        const summary = card.querySelector<HTMLElement>('.node-summary')!;
+        return card.scrollWidth > card.clientWidth || summary.offsetTop + summary.offsetHeight > card.clientHeight - 6;
+      });
+      for (const card of pending) card.dataset.density = density;
+    }
+  }
+  document.fonts.ready.then(sizeCards);
   const CUR_KEY = 'canvas-currency';
   function setCurrency(cur: 'local' | 'usd') {
     document.documentElement.dataset.currency = cur;
     root.querySelectorAll<HTMLButtonElement>('[data-currency]').forEach((b) =>
       b.setAttribute('aria-pressed', String(b.dataset.currency === cur)));
+    if (!restoring) sizeCards();
     try { localStorage.setItem(CUR_KEY, cur); } catch { /* storage unavailable */ }
   }
   root.querySelectorAll<HTMLButtonElement>('[data-currency]').forEach((b) =>
@@ -675,6 +690,7 @@ export function initCanvas(root: HTMLElement) {
     document.documentElement.dataset.mode = mode;
     modeBtn?.setAttribute('aria-pressed', String(mode === 'game'));
     document.querySelector('meta[name="theme-color"]')?.setAttribute('content', mode === 'game' ? '#0a0f1c' : '#fafafa');
+    if (!restoring) sizeCards();
     try { localStorage.setItem(MODE_KEY, mode); } catch { /* storage unavailable */ }
   }
   modeBtn?.addEventListener('click', () => setMode(document.documentElement.dataset.mode === 'game' ? 'chart' : 'game'));

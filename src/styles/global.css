@@ -190,6 +190,16 @@ marker.tone-gray .arrowhead { fill: var(--tone-gray); }
 .node--item .node-summary { font-size: 14px; line-height: 1.45; color: var(--ink-faint); }
 .node-value { font: 600 30px/1.1 var(--sans); letter-spacing: -0.04em; font-variant-numeric: tabular-nums; }
 
+/* Preserve all text on dense cards, including the longer local-currency amounts. */
+.node[data-density] { gap: 6px; padding: 16px 18px; }
+.node[data-density] .node-value { font-size: 26px; }
+.node[data-density] .node-summary { line-height: 1.3; }
+.node--item[data-density] .node-summary { font-size: 13px; }
+.node[data-density="tight"] { gap: 4px; padding: 12px 14px; }
+.node[data-density="tight"] .node-value { font-size: 22px; overflow-wrap: anywhere; }
+.node[data-density="tight"] .node-summary { font-size: 13px; line-height: 1.25; }
+.node[data-density="tight"] .share-text { white-space: normal; }
+
 .share { display: flex; align-items: center; gap: 8px; }
 .share-bar { flex: 1; height: 4px; border-radius: 99px; background: var(--hover); overflow: hidden; }
 .share-bar > span { display: block; height: 100%; border-radius: inherit; background: var(--tone); }
@@ -528,7 +538,7 @@ marker.tone-gray .arrowhead { fill: var(--tone-gray); }
 
 /* people line: how many people stand behind a box */
 .node-people, .panel-people { display: flex; align-items: center; gap: 6px; font: 500 12.5px var(--mono); color: var(--ink-soft); }
-.node--item .node-people { font-size: 12.5px; letter-spacing: -0.02em; white-space: nowrap; }
+.node--item .node-people { font-size: 12.5px; letter-spacing: -0.02em; white-space: normal; }
 .node-people .icon, .panel-people .icon { padding: 0 !important; background: none !important; border: 0 !important; color: var(--ink-faint); }
 .panel .panel-people { margin: -2px 0 12px; font-size: 14px; color: var(--ink-soft); }
 
