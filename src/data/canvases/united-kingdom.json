@@ -1,0 +1,4490 @@
+{
+  "slug": "united-kingdom",
+  "title": "United Kingdom",
+  "description": "Sectors of the UK economy and the money flowing between them, from official 2025 data.",
+  "dataset": "united-kingdom-2025",
+  "caption": "2025 · GDP {gdp_nominal}",
+  "nodes": [
+    {
+      "id": "government",
+      "title": "Government",
+      "icon": "landmark",
+      "x": 700,
+      "y": 0,
+      "w": 470,
+      "h": 210,
+      "summary": "Westminster, the devolved governments in Scotland, Wales and Northern Ireland, and councils. The NHS is the biggest service; the State Pension the biggest benefit",
+      "body": [
+        "In 2025 general government took in {general_government_total_revenue} and spent {general_government_total_expenditure}, a deficit of {general_government_deficit} ({general_government_deficit_pct_gdp} of GDP). Gross debt is {gross_public_debt_pct_gdp} of GDP. The Treasury's own fiscal year runs April to March: public sector net borrowing was {psnb_fy2025_26} in 2025-26 and net debt {public_sector_net_debt_pct_gdp} of GDP.",
+        "Taxes and National Insurance came to {total_tax_revenue}, {tax_burden_pct_gdp} of GDP. The biggest are income tax ({income_tax_on_wages}), VAT ({vat}) and National Insurance ({social_security_and_health_contributions}). Employer National Insurance rose to 15% in April 2025.",
+        "Spending is dominated by old age and health. The State Pension cost {state_pension_2025_26} in 2025-26 for {state_pension_caseload} pensioners and rises each April by the highest of earnings, prices or 2.5% (the triple lock). The NHS employs {nhs_employees} people, a third of everyone who works for the state.",
+        "Debt interest is unusually sensitive to inflation because many gilts are index-linked: their inflation uplift alone cost {index_linked_uplift_2025} in 2025. Councils raise {council_tax} in council tax and spend on social care, bins and local roads; Scotland, Wales and Northern Ireland get block grants and run their own health and schools."
+      ],
+      "stats": [
+        {
+          "label": "Spending",
+          "value": "{general_government_total_expenditure}"
+        },
+        {
+          "label": "Revenue",
+          "value": "{general_government_total_revenue}"
+        },
+        {
+          "label": "Deficit",
+          "value": "{general_government_deficit}"
+        },
+        {
+          "label": "Tax burden",
+          "value": "{tax_burden_pct_gdp} of GDP"
+        },
+        {
+          "label": "Gross debt",
+          "value": "{gross_public_debt_pct_gdp} of GDP"
+        },
+        {
+          "label": "Net borrowing, 2025-26",
+          "value": "{psnb_fy2025_26}"
+        },
+        {
+          "label": "Interest paid",
+          "value": "{government_interest_payments_total}"
+        },
+        {
+          "label": "Defence, NATO definition",
+          "value": "{defense_expenditure}"
+        }
+      ],
+      "effects": [
+        {
+          "label": "Leaks abroad as imports",
+          "value": "{io_import_content_government_consumption}"
+        },
+        {
+          "label": "Stays as UK value added",
+          "value": "{io_domestic_va_share_government_consumption}"
+        },
+        {
+          "label": "Ends up as wages",
+          "value": "{io_compensation_share_government_consumption}"
+        },
+        {
+          "label": "Jobs supported",
+          "value": "{io_jobs_per_million_government_consumption}",
+          "note": "jobs, 2024 prices"
+        },
+        {
+          "label": "£1 more public investment → GDP",
+          "value": "{multiplier_public_investment_obr}",
+          "note": "OBR assumption, first year"
+        },
+        {
+          "label": "£1 more on public services → GDP",
+          "value": "{multiplier_government_consumption_obr}",
+          "note": "OBR assumption"
+        },
+        {
+          "label": "£1 more welfare → GDP",
+          "value": "{multiplier_transfers_households_obr}",
+          "note": "OBR assumption"
+        },
+        {
+          "label": "£1 more tax → less GDP",
+          "value": "{multiplier_tax_obr}",
+          "note": "OBR assumption"
+        }
+      ],
+      "effectsNote": "Per pound of government consumption. Ratios from the ONS 2024 input-output analytical tables (industry by industry), including supply chains. Jobs are workforce jobs (2024 prices). Multipliers are the OBR's first-year assumptions, not measured effects.",
+      "people": "{general_government_employees} people work for government"
+    },
+    {
+      "id": "households",
+      "title": "Households",
+      "icon": "users",
+      "x": 0,
+      "y": 420,
+      "w": 470,
+      "h": 220,
+      "summary": "They earn, spend, pay income tax and National Insurance, save in workplace pensions and carry large mortgages",
+      "body": [
+        "{population_mean} people live in the UK and {employed_persons} of them work, {self_employed_persons} self-employed. Unemployment was {unemployment_rate}. Net migration fell to {net_migration_2025} in 2025 from a peak of {net_migration_peak_2023} in the year to March 2023, but {immigration_2025} people still moved to the UK.",
+        "Households spent {private_consumption}, {private_consumption%gdp_nominal} of GDP, and saved {household_saving_rate} of disposable income.",
+        "They owe {household_debt}, {household_debt_to_income} of disposable income: {household_housing_debt} on mortgages and, in England alone, {household_student_loans_gov} of student loans to the government. Against that they hold {household_net_worth} of net worth, including {household_pension_entitlements} in workplace and personal pensions."
+      ],
+      "stats": [
+        {
+          "label": "Population",
+          "value": "{population_mean}"
+        },
+        {
+          "label": "In work",
+          "value": "{employed_persons}"
+        },
+        {
+          "label": "Spending",
+          "value": "{private_consumption}"
+        },
+        {
+          "label": "GDP per person",
+          "value": "{gdp_per_capita}"
+        },
+        {
+          "label": "Saving ratio",
+          "value": "{household_saving_rate}"
+        },
+        {
+          "label": "Household debt",
+          "value": "{household_debt}"
+        },
+        {
+          "label": "Debt to disposable income",
+          "value": "{household_debt_to_income}"
+        },
+        {
+          "label": "Net worth",
+          "value": "{household_net_worth}"
+        }
+      ],
+      "effects": [
+        {
+          "label": "Leaks abroad as imports",
+          "value": "{io_import_content_private_consumption}"
+        },
+        {
+          "label": "Stays as UK value added",
+          "value": "{io_domestic_va_share_private_consumption}"
+        },
+        {
+          "label": "Ends up as wages",
+          "value": "{io_compensation_share_private_consumption}"
+        },
+        {
+          "label": "Jobs supported",
+          "value": "{io_jobs_per_million_private_consumption}",
+          "note": "jobs, 2024 prices"
+        },
+        {
+          "label": "their spending → imports",
+          "value": "{private_consumption*io_import_content_private_consumption}"
+        }
+      ],
+      "effectsNote": "Per pound households spend. Ratios from the ONS 2024 input-output tables, including supply chains. Jobs are workforce jobs at 2024 prices. VAT and duties on imported goods count as taxes here, not imports.",
+      "people": "{employed_persons} in work of {population_mean} people"
+    },
+    {
+      "id": "businesses",
+      "title": "Businesses",
+      "icon": "factory",
+      "x": 1400,
+      "y": 420,
+      "w": 470,
+      "h": 220,
+      "summary": "From the City of London's banks and insurers to AstraZeneca, Rolls-Royce, BAE Systems, JLR and millions of small firms",
+      "body": [
+        "Businesses paid {compensation_of_employees_business_sector} to employees, including employer National Insurance and pension contributions. Their operating surplus, which includes the income of the self-employed and owner-occupiers' imputed rent, was {gross_operating_surplus_and_mixed_income}.",
+        "The UK is a services economy: services are {services_share_of_exports} of exports, led by finance, insurance, law, accounting and consulting, much of it in London. Real estate, finance and professional services add more value than all of manufacturing.",
+        "Companies owe {business_bank_credit} to UK banks in sterling, and much more in bonds and foreign loans. Foreign owners hold {fdi_inward_stock} of direct investment in UK firms."
+      ],
+      "stats": [
+        {
+          "label": "Pay to employees",
+          "value": "{compensation_of_employees_business_sector}"
+        },
+        {
+          "label": "Operating surplus",
+          "value": "{gross_operating_surplus_and_mixed_income}"
+        },
+        {
+          "label": "Exports",
+          "value": "{exports_goods_services}"
+        },
+        {
+          "label": "Bank lending to companies",
+          "value": "{business_bank_credit}"
+        },
+        {
+          "label": "Corporation tax",
+          "value": "{corporate_tax}"
+        },
+        {
+          "label": "Business rates",
+          "value": "{business_rates}"
+        }
+      ],
+      "effects": [
+        {
+          "label": "Leaks abroad as imports",
+          "value": "{io_import_content_investment}"
+        },
+        {
+          "label": "Stays as UK value added",
+          "value": "{io_domestic_va_share_investment}"
+        },
+        {
+          "label": "Ends up as wages",
+          "value": "{io_compensation_share_investment}"
+        },
+        {
+          "label": "Jobs supported",
+          "value": "{io_jobs_per_million_investment}",
+          "note": "jobs, 2024 prices"
+        }
+      ],
+      "effectsNote": "Per pound of investment. ONS 2024 input-output tables, including supply chains. Jobs are workforce jobs at 2024 prices.",
+      "people": "{employed_persons_domestic} jobs in all industries"
+    },
+    {
+      "id": "banks",
+      "title": "Banks, pensions and the Bank of England",
+      "icon": "vault",
+      "x": 700,
+      "y": 860,
+      "w": 470,
+      "h": 210,
+      "summary": "The Bank of England sets Bank Rate and is shrinking its gilt holdings; banks lend for homes; pension funds invest workers' savings",
+      "body": [
+        "The Bank of England cut Bank Rate four times in 2025, to {policy_rate_year_end}. Most mortgages are fixed for two or five years ({mortgage_fixed_rate_share_stock_dec_2025} of balances), so rate changes reach households slowly: the Bank expects {mortgages_refix_higher_3y} mortgages to refix onto higher rates over the next three years.",
+        "Quantitative tightening continued: the Bank's gilt holdings fell by {qt_reduction_2025} in 2025 to {apf_gilts_end2025}, partly through sales. The interest it pays on the reserves created by quantitative easing ({apf_interest_payable_2025} in 2025) is a cost to the Treasury, which covers the losses.",
+        "Lenders advanced {new_mortgages} of new mortgages; {mortgage_balances_mlar_end2025} is outstanding. Workplace pensions, compulsory to offer since auto-enrolment began in 2012, received {pension_contributions_received} and hold {household_pension_entitlements} of savings."
+      ],
+      "stats": [
+        {
+          "label": "Bank Rate, end-2025",
+          "value": "{policy_rate_year_end}"
+        },
+        {
+          "label": "Mortgages outstanding",
+          "value": "{mortgage_balances_mlar_end2025}"
+        },
+        {
+          "label": "New mortgages",
+          "value": "{new_mortgages}"
+        },
+        {
+          "label": "Lending to companies",
+          "value": "{business_bank_credit}"
+        },
+        {
+          "label": "Bank of England gilts",
+          "value": "{apf_gilts_end2025}"
+        },
+        {
+          "label": "Pension savings",
+          "value": "{household_pension_entitlements}"
+        }
+      ],
+      "people": "{state_pension_caseload} people receive the State Pension"
+    },
+    {
+      "id": "rest-of-world",
+      "title": "Rest of the world",
+      "icon": "globe",
+      "x": 1400,
+      "y": 860,
+      "w": 470,
+      "h": 210,
+      "tone": "violet",
+      "summary": "Buys {exports_goods_services} of British goods and services, {exports_goods_services%gdp_nominal} of GDP, and sells {imports_goods_services} to the UK",
+      "body": [
+        "The UK sells services and buys goods. It ran a goods deficit of {trade_balance_goods} and a services surplus of {trade_balance_services}: financial and insurance services alone earned {svc_exp_finance_insurance}.",
+        "The current-account deficit was {current_account_balance}, {current_account_balance_pct_gdp} of GDP. Investment income no longer covers the gap: {primary_income_received_abroad} came in and {primary_income_paid_abroad} went out.",
+        "Since Brexit the EU still takes {exports_goods_share_eu} of goods exports and supplies {imports_goods_share_eu} of goods imports. The US is the biggest single market: {exports_goods_share_us} of goods exports and {svc_exp_us} of services."
+      ],
+      "stats": [
+        {
+          "label": "Exports",
+          "value": "{exports_goods_services}"
+        },
+        {
+          "label": "Imports",
+          "value": "{imports_goods_services}"
+        },
+        {
+          "label": "Current account",
+          "value": "{current_account_balance}"
+        },
+        {
+          "label": "Net investment income",
+          "value": "{net_primary_income}"
+        },
+        {
+          "label": "FDI into the UK",
+          "value": "{fdi_into_country}"
+        },
+        {
+          "label": "UK FDI abroad",
+          "value": "{country_fdi_abroad}"
+        }
+      ],
+      "effects": [
+        {
+          "label": "Leaks abroad as imports",
+          "value": "{io_import_content_exports}"
+        },
+        {
+          "label": "Stays as UK value added",
+          "value": "{io_domestic_va_share_exports}"
+        },
+        {
+          "label": "Ends up as wages",
+          "value": "{io_compensation_share_exports}"
+        },
+        {
+          "label": "Jobs supported",
+          "value": "{io_jobs_per_million_exports}",
+          "note": "jobs, 2024 prices"
+        },
+        {
+          "label": "exports → imports used to make them",
+          "value": "{exports_goods_services*io_import_content_exports}"
+        }
+      ],
+      "effectsNote": "Per pound of exports. ONS 2024 input-output tables, including supply chains. Jobs are workforce jobs at 2024 prices.",
+      "people": "{immigration_2025} people moved to the UK in 2025, {emigration_2025} left"
+    },
+    {
+      "id": "b-welfare",
+      "variant": "item",
+      "group": "budget",
+      "tone": "blue",
+      "icon": "hand-heart",
+      "title": "Social protection",
+      "x": 299,
+      "y": -628,
+      "value": "{budget_welfare}",
+      "summary": "Pensions, Universal Credit, disability benefits and social care",
+      "share": "budget_welfare/budget_total",
+      "body": [
+        "Old age is most of it: {budget_old_age} in 2024, of which {budget_old_age_pensions} in pensions (the State Pension and pensions of retired public servants). In 2025-26 the State Pension alone cost {state_pension_2025_26}, Universal Credit {universal_credit_2025_26} and disability benefits {disability_benefits_2025_26}.",
+        "Almost all of it is cash paid to households ({split_welfare_transfers_households}). Councils also buy {split_welfare_in_kind_care} of care from private care homes and home-care firms."
+      ],
+      "flowsOf": "budget_welfare",
+      "effects": [
+        {
+          "label": "benefits spent by households → imports",
+          "value": "{split_welfare_transfers_households*io_import_content_private_consumption}",
+          "note": "if all spent"
+        },
+        {
+          "label": "£1 more welfare → GDP",
+          "value": "{multiplier_transfers_households_obr}",
+          "note": "OBR assumption"
+        }
+      ],
+      "effectsNote": "Split by type of spending: ONS COFOG via the OECD, calendar 2024 (the latest year). Multipliers are the OBR's first-year assumptions, not measured effects.",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "b-health",
+      "variant": "item",
+      "group": "budget",
+      "tone": "blue",
+      "icon": "heart-pulse",
+      "title": "Health",
+      "x": 623,
+      "y": -628,
+      "value": "{budget_health}",
+      "summary": "The NHS: hospitals, GPs, community care and medicines",
+      "share": "budget_health/budget_total",
+      "body": [
+        "The NHS is the biggest public service and employer: {nhs_employees} people work for it. Staff pay was {split_health_wages} in 2024, {split_health_wages_share} of health spending; hospitals alone took {budget_hospitals}.",
+        "It also buys {split_health_purchases} of drugs, equipment and services, including from GP practices, which are private partnerships under contract, and pays private providers {split_health_in_kind_care} for care given free to patients. Households paid only {cons_health} out of their own pockets."
+      ],
+      "flowsOf": "budget_health",
+      "effects": [
+        {
+          "label": "wages spent by households → imports",
+          "value": "{split_health_wages*io_import_content_private_consumption}",
+          "note": "if all spent"
+        },
+        {
+          "label": "£1 more on public services → GDP",
+          "value": "{multiplier_government_consumption_obr}",
+          "note": "OBR assumption"
+        }
+      ],
+      "effectsNote": "Split by type of spending: ONS COFOG via the OECD, calendar 2024 (the latest year). Multipliers are the OBR's first-year assumptions, not measured effects.",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "b-education",
+      "variant": "item",
+      "group": "budget",
+      "tone": "blue",
+      "icon": "graduation-cap",
+      "title": "Education",
+      "x": 947,
+      "y": -628,
+      "value": "{budget_education}",
+      "summary": "Schools, colleges and student-loan write-offs",
+      "share": "budget_education/budget_total",
+      "body": [
+        "Most of it is teachers' and support staff pay ({split_education_wages}). Secondary schools took {budget_secondary} and primary {budget_preprimary_primary} in 2024; many schools in England are academies funded directly by Whitehall.",
+        "Universities are outside government: they are paid by tuition fees financed with student loans. The cost to the state shows up as {budget_tertiary}, mostly the part of student loans expected never to be repaid."
+      ],
+      "flowsOf": "budget_education",
+      "effects": [
+        {
+          "label": "wages spent by households → imports",
+          "value": "{split_education_wages*io_import_content_private_consumption}",
+          "note": "if all spent"
+        },
+        {
+          "label": "£1 more on public services → GDP",
+          "value": "{multiplier_government_consumption_obr}",
+          "note": "OBR assumption"
+        }
+      ],
+      "effectsNote": "Split by type of spending: ONS COFOG via the OECD, calendar 2024 (the latest year). Multipliers are the OBR's first-year assumptions, not measured effects.",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "b-admin",
+      "variant": "item",
+      "group": "budget",
+      "tone": "blue",
+      "icon": "shield",
+      "title": "Administration and public order",
+      "x": 1271,
+      "y": -628,
+      "value": "{budget_public_order}",
+      "summary": "Police, courts, prisons, tax collection and aid",
+      "share": "budget_public_order/budget_total",
+      "body": [
+        "Police cost {budget_police} in 2024 and employ {police_employees} people. The rest pays for running government, the courts and prisons, international aid and transfers between levels of government."
+      ],
+      "flowsOf": "budget_public_order",
+      "effects": [
+        {
+          "label": "wages spent by households → imports",
+          "value": "{split_public_order_wages*io_import_content_private_consumption}",
+          "note": "if all spent"
+        },
+        {
+          "label": "£1 more on public services → GDP",
+          "value": "{multiplier_government_consumption_obr}",
+          "note": "OBR assumption"
+        }
+      ],
+      "effectsNote": "Split by type of spending: ONS COFOG via the OECD, calendar 2024 (the latest year). Multipliers are the OBR's first-year assumptions, not measured effects.",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "b-economic",
+      "variant": "item",
+      "group": "budget",
+      "tone": "blue",
+      "icon": "train-front",
+      "title": "Economy and transport",
+      "x": 299,
+      "y": -408,
+      "value": "{budget_infrastructure}",
+      "summary": "Roads, rail, HS2, energy support and farm payments",
+      "share": "budget_infrastructure/budget_total",
+      "body": [
+        "Transport took {budget_transport} in 2024: Network Rail, HS2, motorways and local roads. Subsidies to businesses were {split_infrastructure_transfers_business}, including rail franchises and energy schemes; investment and purchases from contractors {split_infrastructure_purchases}."
+      ],
+      "flowsOf": "budget_infrastructure",
+      "effects": [
+        {
+          "label": "wages spent by households → imports",
+          "value": "{split_infrastructure_wages*io_import_content_private_consumption}",
+          "note": "if all spent"
+        },
+        {
+          "label": "£1 more on public services → GDP",
+          "value": "{multiplier_government_consumption_obr}",
+          "note": "OBR assumption"
+        }
+      ],
+      "effectsNote": "Split by type of spending: ONS COFOG via the OECD, calendar 2024 (the latest year). Multipliers are the OBR's first-year assumptions, not measured effects.",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "b-other",
+      "variant": "item",
+      "group": "budget",
+      "tone": "blue",
+      "icon": "trees",
+      "title": "Environment, housing, culture",
+      "x": 623,
+      "y": -408,
+      "value": "{budget_other}",
+      "summary": "Waste, flood defences, social housing, libraries and sport",
+      "share": "budget_other/budget_total",
+      "body": [
+        "Mostly run by councils: bins and recycling, flood defences, affordable-housing grants, parks, libraries, museums and the BBC's public functions."
+      ],
+      "flowsOf": "budget_other",
+      "effects": [
+        {
+          "label": "wages spent by households → imports",
+          "value": "{split_other_wages*io_import_content_private_consumption}",
+          "note": "if all spent"
+        },
+        {
+          "label": "£1 more on public services → GDP",
+          "value": "{multiplier_government_consumption_obr}",
+          "note": "OBR assumption"
+        }
+      ],
+      "effectsNote": "Split by type of spending: ONS COFOG via the OECD, calendar 2024 (the latest year). Multipliers are the OBR's first-year assumptions, not measured effects.",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "b-defense",
+      "variant": "item",
+      "group": "budget",
+      "tone": "blue",
+      "icon": "shield-check",
+      "title": "Defence",
+      "x": 947,
+      "y": -408,
+      "value": "{budget_defense}",
+      "summary": "Armed forces, equipment and aid to Ukraine",
+      "share": "budget_defense/budget_total",
+      "body": [
+        "Equipment and supplies take most of the money ({split_defense_purchases}), much of it bought from BAE Systems, Rolls-Royce and Babcock. HM Forces number {military_personnel}.",
+        "On NATO's wider definition, which includes military pensions, defence cost {defense_expenditure} in 2025, {defense_pct_gdp_nato} of GDP; the government plans 2.6% from 2027."
+      ],
+      "flowsOf": "budget_defense",
+      "effects": [
+        {
+          "label": "wages spent by households → imports",
+          "value": "{split_defense_wages*io_import_content_private_consumption}",
+          "note": "if all spent"
+        },
+        {
+          "label": "£1 more on public services → GDP",
+          "value": "{multiplier_government_consumption_obr}",
+          "note": "OBR assumption"
+        }
+      ],
+      "effectsNote": "Split by type of spending: ONS COFOG via the OECD, calendar 2024 (the latest year). Multipliers are the OBR's first-year assumptions, not measured effects.",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "b-interest",
+      "variant": "item",
+      "group": "budget",
+      "tone": "blue",
+      "icon": "percent",
+      "title": "Interest",
+      "x": 1271,
+      "y": -408,
+      "value": "{budget_interest}",
+      "summary": "Interest on gilts, many of them linked to inflation",
+      "share": "budget_interest/budget_total",
+      "body": [
+        "Debt interest was {budget_interest} in 2024 and {government_interest_payments_total} in 2025 in the national accounts. Index-linked gilts make it rise with RPI inflation: the uplift on them was {index_linked_uplift_2025} in 2025.",
+        "Interest the Bank of England pays on reserves created by quantitative easing ({apf_interest_payable_2025}) is extra: the Treasury indemnifies the Bank's gilt portfolio, so its losses also fall on taxpayers."
+      ],
+      "flowsOf": "budget_interest",
+      "effects": [],
+      "effectsNote": "COFOG 2024 and national accounts 2025.",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "i-hightech",
+      "variant": "item",
+      "group": "industries",
+      "tone": "green",
+      "icon": "cpu",
+      "title": "Tech",
+      "x": 2082,
+      "y": 31,
+      "value": "{va_hightech_2024}",
+      "summary": "IT services, telecoms, pharma, electronics and R&D",
+      "share": "va_hightech_2024/va_total",
+      "body": [
+        "By the OECD definition the tech industries added {va_hightech_2024} in 2024, {va_hightech_share_pct_2024} of the economy: IT and information services {va_it_services_2024}, telecoms {va_telecom_2024}, pharmaceuticals {va_pharma_2024}.",
+        "Google DeepMind, Arm and many AI start-ups are based in the UK. Our aggregate overlaps the other industry cards and is left out of their total."
+      ],
+      "effects": [
+        {
+          "label": "Import content",
+          "value": "{io_import_content_industry_it_services}"
+        },
+        {
+          "label": "UK value added",
+          "value": "{io_domestic_va_share_industry_it_services}"
+        },
+        {
+          "label": "Wages",
+          "value": "{io_compensation_share_industry_it_services}"
+        },
+        {
+          "label": "Jobs supported",
+          "value": "{io_jobs_per_million_industry_it_services}",
+          "note": "jobs, 2024 prices"
+        },
+        {
+          "label": "Output multiplier",
+          "value": "{io_output_multiplier_industry_it_services}"
+        },
+        {
+          "label": "Years of pay for an average home",
+          "value": "{mortgage_years_pay_hightech}",
+          "note": "pay per employee"
+        }
+      ],
+      "effectsNote": "Per pound of final demand for this industry's output. ONS 2024 input-output tables, including supply chains; jobs are workforce jobs at 2024 prices. Home: average 2025 UK house price ÷ a year of average pay per employee here (ASHE 2025).",
+      "people": "{employees_hightech_2025} employees · {wage_hightech_2025}",
+      "stats": [
+        {
+          "label": "Employees",
+          "value": "{employees_hightech_2025}"
+        },
+        {
+          "label": "Average monthly pay",
+          "value": "{wage_hightech_2025}"
+        },
+        {
+          "label": "Pay to employees, 2024",
+          "value": "{wagebill_hightech_2024}"
+        },
+        {
+          "label": "Share of value added",
+          "value": "{va_hightech_share_pct_2024}"
+        }
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "i-public",
+      "variant": "item",
+      "group": "industries",
+      "tone": "green",
+      "icon": "school",
+      "title": "Public services",
+      "x": 2406,
+      "y": 31,
+      "value": "{va_public_services}",
+      "summary": "Public administration, defence, schools, the NHS and social care",
+      "share": "va_public_services/va_total",
+      "body": [
+        "Health added {va_health_2024} in 2024, education {va_education_2024}, public administration and defence {va_public_admin_2024}, residential care and social work {va_social_care_2024}. Most of it is the NHS, state schools and councils; private schools, care homes and GP practices are here too."
+      ],
+      "effects": [
+        {
+          "label": "Import content",
+          "value": "{io_import_content_industry_health_social}"
+        },
+        {
+          "label": "UK value added",
+          "value": "{io_domestic_va_share_industry_health_social}"
+        },
+        {
+          "label": "Wages",
+          "value": "{io_compensation_share_industry_health_social}"
+        },
+        {
+          "label": "Jobs supported",
+          "value": "{io_jobs_per_million_industry_health_social}",
+          "note": "jobs, 2024 prices"
+        },
+        {
+          "label": "Output multiplier",
+          "value": "{io_output_multiplier_industry_health_social}"
+        },
+        {
+          "label": "Years of pay for an average home",
+          "value": "{mortgage_years_pay_public_services}",
+          "note": "pay per employee"
+        }
+      ],
+      "effectsNote": "Per pound of final demand for this industry's output. ONS 2024 input-output tables, including supply chains; jobs are workforce jobs at 2024 prices. Home: average 2025 UK house price ÷ a year of average pay per employee here (ASHE 2025).",
+      "people": "{emp_public_services} jobs · {wage_public_services}",
+      "stats": [
+        {
+          "label": "Jobs (incl. self-employed)",
+          "value": "{emp_public_services}"
+        },
+        {
+          "label": "Employee jobs",
+          "value": "{empjobs_public_services}"
+        },
+        {
+          "label": "Average monthly pay per employee",
+          "value": "{wage_public_services}"
+        },
+        {
+          "label": "Pay to employees, 2024",
+          "value": "{wagebill_public_services}"
+        }
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "i-business",
+      "variant": "item",
+      "group": "industries",
+      "tone": "green",
+      "icon": "briefcase",
+      "title": "Professional and business services",
+      "x": 2730,
+      "y": 31,
+      "value": "{va_business_services}",
+      "summary": "Law, accounting, consulting, engineering, advertising, staffing",
+      "share": "va_business_services/va_total",
+      "body": [
+        "Legal and accounting firms alone added {va_legal_accounting_2024} in 2024. Much of this work is sold abroad: other business services exports were {svc_exp_business} in 2025."
+      ],
+      "effects": [
+        {
+          "label": "Import content",
+          "value": "{io_import_content_industry_professional_scientific}"
+        },
+        {
+          "label": "UK value added",
+          "value": "{io_domestic_va_share_industry_professional_scientific}"
+        },
+        {
+          "label": "Wages",
+          "value": "{io_compensation_share_industry_professional_scientific}"
+        },
+        {
+          "label": "Jobs supported",
+          "value": "{io_jobs_per_million_industry_professional_scientific}",
+          "note": "jobs, 2024 prices"
+        },
+        {
+          "label": "Output multiplier",
+          "value": "{io_output_multiplier_industry_professional_scientific}"
+        },
+        {
+          "label": "Years of pay for an average home",
+          "value": "{mortgage_years_pay_business_services}",
+          "note": "pay per employee"
+        }
+      ],
+      "effectsNote": "Per pound of final demand for this industry's output. ONS 2024 input-output tables, including supply chains; jobs are workforce jobs at 2024 prices. Home: average 2025 UK house price ÷ a year of average pay per employee here (ASHE 2025).",
+      "people": "{emp_business_services} jobs · {wage_business_services}",
+      "stats": [
+        {
+          "label": "Jobs (incl. self-employed)",
+          "value": "{emp_business_services}"
+        },
+        {
+          "label": "Employee jobs",
+          "value": "{empjobs_business_services}"
+        },
+        {
+          "label": "Average monthly pay per employee",
+          "value": "{wage_business_services}"
+        },
+        {
+          "label": "Pay to employees, 2024",
+          "value": "{wagebill_business_services}"
+        }
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "i-manufacturing",
+      "variant": "item",
+      "group": "industries",
+      "tone": "green",
+      "icon": "factory",
+      "title": "Manufacturing",
+      "x": 2730,
+      "y": 251,
+      "value": "{va_manufacturing}",
+      "summary": "Medicines, aerospace, cars, food and drink, defence",
+      "share": "va_manufacturing/va_total",
+      "body": [
+        "Food and drink, including Scotch whisky, added {va_food_drink_mfg_2024} in 2024; pharmaceuticals (AstraZeneca, GSK) {va_pharma_2024}; aircraft, ships and other transport equipment (Airbus wings, Rolls-Royce, BAE Systems) {va_aerospace_2024}; motor vehicles (JLR, Nissan, Toyota, BMW Mini) {va_motor_vehicles_2024}.",
+        "Manufacturing is {va_manufacturing%va_total} of value added."
+      ],
+      "effects": [
+        {
+          "label": "Import content",
+          "value": "{io_import_content_industry_manufacturing}"
+        },
+        {
+          "label": "UK value added",
+          "value": "{io_domestic_va_share_industry_manufacturing}"
+        },
+        {
+          "label": "Wages",
+          "value": "{io_compensation_share_industry_manufacturing}"
+        },
+        {
+          "label": "Jobs supported",
+          "value": "{io_jobs_per_million_industry_manufacturing}",
+          "note": "jobs, 2024 prices"
+        },
+        {
+          "label": "Output multiplier",
+          "value": "{io_output_multiplier_industry_manufacturing}"
+        },
+        {
+          "label": "Years of pay for an average home",
+          "value": "{mortgage_years_pay_manufacturing}",
+          "note": "pay per employee"
+        }
+      ],
+      "effectsNote": "Per pound of final demand for this industry's output. ONS 2024 input-output tables, including supply chains; jobs are workforce jobs at 2024 prices. Home: average 2025 UK house price ÷ a year of average pay per employee here (ASHE 2025).",
+      "people": "{emp_manufacturing} jobs · {wage_manufacturing}",
+      "stats": [
+        {
+          "label": "Jobs (incl. self-employed)",
+          "value": "{emp_manufacturing}"
+        },
+        {
+          "label": "Employee jobs",
+          "value": "{empjobs_manufacturing}"
+        },
+        {
+          "label": "Average monthly pay per employee",
+          "value": "{wage_manufacturing}"
+        },
+        {
+          "label": "Pay to employees, 2024",
+          "value": "{wagebill_manufacturing}"
+        }
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "i-wholesale",
+      "variant": "item",
+      "group": "industries",
+      "tone": "green",
+      "icon": "store",
+      "title": "Wholesale and retail",
+      "x": 2406,
+      "y": 251,
+      "value": "{va_wholesale_retail}",
+      "summary": "Supermarkets, shops, online retail and distributors",
+      "share": "va_wholesale_retail/va_total",
+      "body": [
+        "Retail added {va_retail_2024} in 2024 and wholesale {va_wholesale_2024}. It is the biggest private employer, with many part-time and low-paid jobs."
+      ],
+      "effects": [
+        {
+          "label": "Import content",
+          "value": "{io_import_content_industry_trade}"
+        },
+        {
+          "label": "UK value added",
+          "value": "{io_domestic_va_share_industry_trade}"
+        },
+        {
+          "label": "Wages",
+          "value": "{io_compensation_share_industry_trade}"
+        },
+        {
+          "label": "Jobs supported",
+          "value": "{io_jobs_per_million_industry_trade}",
+          "note": "jobs, 2024 prices"
+        },
+        {
+          "label": "Output multiplier",
+          "value": "{io_output_multiplier_industry_trade}"
+        },
+        {
+          "label": "Years of pay for an average home",
+          "value": "{mortgage_years_pay_wholesale_retail}",
+          "note": "pay per employee"
+        }
+      ],
+      "effectsNote": "Per pound of final demand for this industry's output. ONS 2024 input-output tables, including supply chains; jobs are workforce jobs at 2024 prices. Home: average 2025 UK house price ÷ a year of average pay per employee here (ASHE 2025).",
+      "people": "{emp_wholesale_retail} jobs · {wage_wholesale_retail}",
+      "stats": [
+        {
+          "label": "Jobs (incl. self-employed)",
+          "value": "{emp_wholesale_retail}"
+        },
+        {
+          "label": "Employee jobs",
+          "value": "{empjobs_wholesale_retail}"
+        },
+        {
+          "label": "Average monthly pay per employee",
+          "value": "{wage_wholesale_retail}"
+        },
+        {
+          "label": "Pay to employees, 2024",
+          "value": "{wagebill_wholesale_retail}"
+        }
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "i-realestate",
+      "variant": "item",
+      "group": "industries",
+      "tone": "green",
+      "icon": "building-2",
+      "title": "Real estate",
+      "x": 2082,
+      "y": 251,
+      "value": "{va_real_estate}",
+      "summary": "Mostly the rent owner-occupiers would pay themselves",
+      "share": "va_real_estate/va_total",
+      "body": [
+        "Of {va_real_estate}, {va_imputed_rent_2024} is the imputed rent of owner-occupiers: the national accounts treat owners as renting homes to themselves. The rest is landlords, letting agents and property firms."
+      ],
+      "effects": [
+        {
+          "label": "Import content",
+          "value": "{io_import_content_industry_real_estate}"
+        },
+        {
+          "label": "UK value added",
+          "value": "{io_domestic_va_share_industry_real_estate}"
+        },
+        {
+          "label": "Wages",
+          "value": "{io_compensation_share_industry_real_estate}"
+        },
+        {
+          "label": "Jobs supported",
+          "value": "{io_jobs_per_million_industry_real_estate}",
+          "note": "jobs, 2024 prices"
+        },
+        {
+          "label": "Output multiplier",
+          "value": "{io_output_multiplier_industry_real_estate}"
+        },
+        {
+          "label": "Years of pay for an average home",
+          "value": "{mortgage_years_pay_real_estate}",
+          "note": "pay per employee"
+        }
+      ],
+      "effectsNote": "Per pound of final demand for this industry's output. ONS 2024 input-output tables, including supply chains; jobs are workforce jobs at 2024 prices. Home: average 2025 UK house price ÷ a year of average pay per employee here (ASHE 2025).",
+      "people": "{emp_real_estate} jobs · {wage_real_estate}",
+      "stats": [
+        {
+          "label": "Jobs (incl. self-employed)",
+          "value": "{emp_real_estate}"
+        },
+        {
+          "label": "Employee jobs",
+          "value": "{empjobs_real_estate}"
+        },
+        {
+          "label": "Average monthly pay per employee",
+          "value": "{wage_real_estate}"
+        },
+        {
+          "label": "Pay to employees, 2024",
+          "value": "{wagebill_real_estate}"
+        }
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "i-infocomm",
+      "variant": "item",
+      "group": "industries",
+      "tone": "green",
+      "icon": "radio-tower",
+      "title": "Information and communication",
+      "x": 2406,
+      "y": 471,
+      "value": "{va_info_comm}",
+      "summary": "Software, telecoms, publishing, film and TV",
+      "share": "va_info_comm/va_total",
+      "body": [
+        "IT and information services added {va_it_services_2024} in 2024 and telecoms {va_telecom_2024}. Film, TV, music and games make the UK a big exporter of creative services."
+      ],
+      "effects": [
+        {
+          "label": "Import content",
+          "value": "{io_import_content_industry_ict}"
+        },
+        {
+          "label": "UK value added",
+          "value": "{io_domestic_va_share_industry_ict}"
+        },
+        {
+          "label": "Wages",
+          "value": "{io_compensation_share_industry_ict}"
+        },
+        {
+          "label": "Jobs supported",
+          "value": "{io_jobs_per_million_industry_ict}",
+          "note": "jobs, 2024 prices"
+        },
+        {
+          "label": "Output multiplier",
+          "value": "{io_output_multiplier_industry_ict}"
+        },
+        {
+          "label": "Years of pay for an average home",
+          "value": "{mortgage_years_pay_info_comm}",
+          "note": "pay per employee"
+        }
+      ],
+      "effectsNote": "Per pound of final demand for this industry's output. ONS 2024 input-output tables, including supply chains; jobs are workforce jobs at 2024 prices. Home: average 2025 UK house price ÷ a year of average pay per employee here (ASHE 2025).",
+      "people": "{emp_info_comm} jobs · {wage_info_comm}",
+      "stats": [
+        {
+          "label": "Jobs (incl. self-employed)",
+          "value": "{emp_info_comm}"
+        },
+        {
+          "label": "Employee jobs",
+          "value": "{empjobs_info_comm}"
+        },
+        {
+          "label": "Average monthly pay per employee",
+          "value": "{wage_info_comm}"
+        },
+        {
+          "label": "Pay to employees, 2024",
+          "value": "{wagebill_info_comm}"
+        }
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "i-construction",
+      "variant": "item",
+      "group": "industries",
+      "tone": "green",
+      "icon": "hard-hat",
+      "title": "Construction",
+      "x": 2730,
+      "y": 471,
+      "value": "{va_construction}",
+      "summary": "House building, infrastructure and repairs",
+      "share": "va_construction/va_total",
+      "body": [
+        "A large share of construction workers are self-employed, which is why jobs ({emp_construction}) are well above employee jobs ({empjobs_construction}). England added {net_additional_dwellings_2025_26} homes in 2025-26."
+      ],
+      "effects": [
+        {
+          "label": "Import content",
+          "value": "{io_import_content_industry_construction}"
+        },
+        {
+          "label": "UK value added",
+          "value": "{io_domestic_va_share_industry_construction}"
+        },
+        {
+          "label": "Wages",
+          "value": "{io_compensation_share_industry_construction}"
+        },
+        {
+          "label": "Jobs supported",
+          "value": "{io_jobs_per_million_industry_construction}",
+          "note": "jobs, 2024 prices"
+        },
+        {
+          "label": "Output multiplier",
+          "value": "{io_output_multiplier_industry_construction}"
+        },
+        {
+          "label": "Years of pay for an average home",
+          "value": "{mortgage_years_pay_construction}",
+          "note": "pay per employee"
+        }
+      ],
+      "effectsNote": "Per pound of final demand for this industry's output. ONS 2024 input-output tables, including supply chains; jobs are workforce jobs at 2024 prices. Home: average 2025 UK house price ÷ a year of average pay per employee here (ASHE 2025).",
+      "people": "{emp_construction} jobs · {wage_construction}",
+      "stats": [
+        {
+          "label": "Jobs (incl. self-employed)",
+          "value": "{emp_construction}"
+        },
+        {
+          "label": "Employee jobs",
+          "value": "{empjobs_construction}"
+        },
+        {
+          "label": "Average monthly pay per employee",
+          "value": "{wage_construction}"
+        },
+        {
+          "label": "Pay to employees, 2024",
+          "value": "{wagebill_construction}"
+        }
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "i-transport",
+      "variant": "item",
+      "group": "industries",
+      "tone": "green",
+      "icon": "truck",
+      "title": "Transport and storage",
+      "x": 2406,
+      "y": 691,
+      "value": "{va_transport}",
+      "summary": "Logistics, airlines, rail, ports and Royal Mail",
+      "share": "va_transport/va_total",
+      "body": [
+        "Heathrow, the ports of Felixstowe and Southampton, rail operators and parcel delivery. Transport services exports were {svc_exp_transport} in 2025."
+      ],
+      "effects": [
+        {
+          "label": "Import content",
+          "value": "{io_import_content_industry_transport}"
+        },
+        {
+          "label": "UK value added",
+          "value": "{io_domestic_va_share_industry_transport}"
+        },
+        {
+          "label": "Wages",
+          "value": "{io_compensation_share_industry_transport}"
+        },
+        {
+          "label": "Jobs supported",
+          "value": "{io_jobs_per_million_industry_transport}",
+          "note": "jobs, 2024 prices"
+        },
+        {
+          "label": "Output multiplier",
+          "value": "{io_output_multiplier_industry_transport}"
+        },
+        {
+          "label": "Years of pay for an average home",
+          "value": "{mortgage_years_pay_transport}",
+          "note": "pay per employee"
+        }
+      ],
+      "effectsNote": "Per pound of final demand for this industry's output. ONS 2024 input-output tables, including supply chains; jobs are workforce jobs at 2024 prices. Home: average 2025 UK house price ÷ a year of average pay per employee here (ASHE 2025).",
+      "people": "{emp_transport} jobs · {wage_transport}",
+      "stats": [
+        {
+          "label": "Jobs (incl. self-employed)",
+          "value": "{emp_transport}"
+        },
+        {
+          "label": "Employee jobs",
+          "value": "{empjobs_transport}"
+        },
+        {
+          "label": "Average monthly pay per employee",
+          "value": "{wage_transport}"
+        },
+        {
+          "label": "Pay to employees, 2024",
+          "value": "{wagebill_transport}"
+        }
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "i-finance",
+      "variant": "item",
+      "group": "industries",
+      "tone": "green",
+      "icon": "landmark",
+      "title": "Finance and insurance",
+      "x": 2082,
+      "y": 471,
+      "value": "{va_finance}",
+      "summary": "Banks, insurers, asset managers and the City of London",
+      "share": "va_finance/va_total",
+      "body": [
+        "Banking and financial services added {va_banking_2024} in 2024, insurance and pensions {va_insurance_2024}. Financial and insurance services exports were {svc_exp_finance_insurance} in 2025, the UK's biggest net export.",
+        "Pay is the highest of any industry, {wage_finance} a month on average including bonuses."
+      ],
+      "effects": [
+        {
+          "label": "Import content",
+          "value": "{io_import_content_industry_finance}"
+        },
+        {
+          "label": "UK value added",
+          "value": "{io_domestic_va_share_industry_finance}"
+        },
+        {
+          "label": "Wages",
+          "value": "{io_compensation_share_industry_finance}"
+        },
+        {
+          "label": "Jobs supported",
+          "value": "{io_jobs_per_million_industry_finance}",
+          "note": "jobs, 2024 prices"
+        },
+        {
+          "label": "Output multiplier",
+          "value": "{io_output_multiplier_industry_finance}"
+        },
+        {
+          "label": "Years of pay for an average home",
+          "value": "{mortgage_years_pay_finance}",
+          "note": "pay per employee"
+        }
+      ],
+      "effectsNote": "Per pound of final demand for this industry's output. ONS 2024 input-output tables, including supply chains; jobs are workforce jobs at 2024 prices. Home: average 2025 UK house price ÷ a year of average pay per employee here (ASHE 2025).",
+      "people": "{emp_finance} jobs · {wage_finance}",
+      "stats": [
+        {
+          "label": "Jobs (incl. self-employed)",
+          "value": "{emp_finance}"
+        },
+        {
+          "label": "Employee jobs",
+          "value": "{empjobs_finance}"
+        },
+        {
+          "label": "Average monthly pay per employee",
+          "value": "{wage_finance}"
+        },
+        {
+          "label": "Pay to employees, 2024",
+          "value": "{wagebill_finance}"
+        }
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "i-other",
+      "variant": "item",
+      "group": "industries",
+      "tone": "green",
+      "icon": "drama",
+      "title": "Other services",
+      "x": 2730,
+      "y": 691,
+      "value": "{va_other}",
+      "summary": "Arts, sport, gambling, hairdressers, charities and domestic staff",
+      "share": "va_other/va_total",
+      "body": [
+        "Theatres, museums, football clubs, betting, gyms and membership organisations. Many jobs are part-time or self-employed."
+      ],
+      "effects": [
+        {
+          "label": "Years of pay for an average home",
+          "value": "{mortgage_years_pay_other}",
+          "note": "pay per employee"
+        }
+      ],
+      "effectsNote": "Home: average 2025 UK house price ÷ a year of average pay per employee here (ASHE 2025).",
+      "people": "{emp_other} jobs · {wage_other}",
+      "stats": [
+        {
+          "label": "Jobs (incl. self-employed)",
+          "value": "{emp_other}"
+        },
+        {
+          "label": "Employee jobs",
+          "value": "{empjobs_other}"
+        },
+        {
+          "label": "Average monthly pay per employee",
+          "value": "{wage_other}"
+        },
+        {
+          "label": "Pay to employees, 2024",
+          "value": "{wagebill_other}"
+        }
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "i-mining",
+      "variant": "item",
+      "group": "industries",
+      "tone": "green",
+      "icon": "fuel",
+      "title": "Mining, energy and water",
+      "x": 2082,
+      "y": 691,
+      "value": "{va_mining_energy}",
+      "summary": "North Sea oil and gas, electricity, gas and water utilities",
+      "share": "va_mining_energy/va_total",
+      "body": [
+        "North Sea oil and gas extraction added {va_oil_gas_2024} in 2024, far below its peak as fields deplete; crude oil exports were {exports_crude_oil} in 2025 and the Energy Profits Levy raised {energy_profits_levy}. Electricity and gas supply added {va_energy_supply_2024}."
+      ],
+      "effects": [
+        {
+          "label": "Import content",
+          "value": "{io_import_content_industry_energy}"
+        },
+        {
+          "label": "UK value added",
+          "value": "{io_domestic_va_share_industry_energy}"
+        },
+        {
+          "label": "Wages",
+          "value": "{io_compensation_share_industry_energy}"
+        },
+        {
+          "label": "Jobs supported",
+          "value": "{io_jobs_per_million_industry_energy}",
+          "note": "jobs, 2024 prices"
+        },
+        {
+          "label": "Output multiplier",
+          "value": "{io_output_multiplier_industry_energy}"
+        },
+        {
+          "label": "Years of pay for an average home",
+          "value": "{mortgage_years_pay_mining_energy}",
+          "note": "pay per employee"
+        }
+      ],
+      "effectsNote": "Per pound of final demand for this industry's output. ONS 2024 input-output tables, including supply chains; jobs are workforce jobs at 2024 prices. Home: average 2025 UK house price ÷ a year of average pay per employee here (ASHE 2025).",
+      "people": "{emp_mining_energy} jobs · {wage_mining_energy}",
+      "stats": [
+        {
+          "label": "Jobs (incl. self-employed)",
+          "value": "{emp_mining_energy}"
+        },
+        {
+          "label": "Employee jobs",
+          "value": "{empjobs_mining_energy}"
+        },
+        {
+          "label": "Average monthly pay per employee",
+          "value": "{wage_mining_energy}"
+        },
+        {
+          "label": "Pay to employees, 2024",
+          "value": "{wagebill_mining_energy}"
+        }
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "i-accommodation",
+      "variant": "item",
+      "group": "industries",
+      "tone": "green",
+      "icon": "utensils",
+      "title": "Hotels and restaurants",
+      "x": 2082,
+      "y": 911,
+      "value": "{va_accommodation_food}",
+      "summary": "Pubs, restaurants, cafés and hotels",
+      "share": "va_accommodation_food/va_total",
+      "body": [
+        "The lowest-paid industry ({wage_accommodation_food} a month on average, many part-timers) and a big employer of young people and migrants. Visitors spent {exports_tourism} in the UK in 2025."
+      ],
+      "effects": [
+        {
+          "label": "Import content",
+          "value": "{io_import_content_industry_accommodation_food}"
+        },
+        {
+          "label": "UK value added",
+          "value": "{io_domestic_va_share_industry_accommodation_food}"
+        },
+        {
+          "label": "Wages",
+          "value": "{io_compensation_share_industry_accommodation_food}"
+        },
+        {
+          "label": "Jobs supported",
+          "value": "{io_jobs_per_million_industry_accommodation_food}",
+          "note": "jobs, 2024 prices"
+        },
+        {
+          "label": "Output multiplier",
+          "value": "{io_output_multiplier_industry_accommodation_food}"
+        },
+        {
+          "label": "Years of pay for an average home",
+          "value": "{mortgage_years_pay_accommodation_food}",
+          "note": "pay per employee"
+        }
+      ],
+      "effectsNote": "Per pound of final demand for this industry's output. ONS 2024 input-output tables, including supply chains; jobs are workforce jobs at 2024 prices. Home: average 2025 UK house price ÷ a year of average pay per employee here (ASHE 2025).",
+      "people": "{emp_accommodation_food} jobs · {wage_accommodation_food}",
+      "stats": [
+        {
+          "label": "Jobs (incl. self-employed)",
+          "value": "{emp_accommodation_food}"
+        },
+        {
+          "label": "Employee jobs",
+          "value": "{empjobs_accommodation_food}"
+        },
+        {
+          "label": "Average monthly pay per employee",
+          "value": "{wage_accommodation_food}"
+        },
+        {
+          "label": "Pay to employees, 2024",
+          "value": "{wagebill_accommodation_food}"
+        }
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "i-agriculture",
+      "variant": "item",
+      "group": "industries",
+      "tone": "green",
+      "icon": "wheat",
+      "title": "Agriculture, forestry and fishing",
+      "x": 2406,
+      "y": 911,
+      "value": "{va_agriculture}",
+      "summary": "Farms, forestry and fishing",
+      "share": "va_agriculture/va_total",
+      "body": [
+        "A small part of the economy but most of the land. Farm support moved from EU payments to England's environmental land management schemes after Brexit."
+      ],
+      "effects": [
+        {
+          "label": "Import content",
+          "value": "{io_import_content_industry_agriculture_forestry}"
+        },
+        {
+          "label": "UK value added",
+          "value": "{io_domestic_va_share_industry_agriculture_forestry}"
+        },
+        {
+          "label": "Wages",
+          "value": "{io_compensation_share_industry_agriculture_forestry}"
+        },
+        {
+          "label": "Jobs supported",
+          "value": "{io_jobs_per_million_industry_agriculture_forestry}",
+          "note": "jobs, 2024 prices"
+        },
+        {
+          "label": "Output multiplier",
+          "value": "{io_output_multiplier_industry_agriculture_forestry}"
+        },
+        {
+          "label": "Years of pay for an average home",
+          "value": "{mortgage_years_pay_agriculture}",
+          "note": "pay per employee"
+        }
+      ],
+      "effectsNote": "Per pound of final demand for this industry's output. ONS 2024 input-output tables, including supply chains; jobs are workforce jobs at 2024 prices. Home: average 2025 UK house price ÷ a year of average pay per employee here (ASHE 2025).",
+      "people": "{emp_agriculture} jobs · {wage_agriculture}",
+      "stats": [
+        {
+          "label": "Jobs (incl. self-employed)",
+          "value": "{emp_agriculture}"
+        },
+        {
+          "label": "Employee jobs",
+          "value": "{empjobs_agriculture}"
+        },
+        {
+          "label": "Average monthly pay per employee",
+          "value": "{wage_agriculture}"
+        },
+        {
+          "label": "Pay to employees, 2024",
+          "value": "{wagebill_agriculture}"
+        }
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "x-goods",
+      "variant": "item",
+      "group": "exports",
+      "tone": "violet",
+      "icon": "package",
+      "title": "Goods",
+      "x": 203,
+      "y": 1350,
+      "value": "{exports_goods}",
+      "summary": "{exports_goods_share_eu} to the EU",
+      "share": "exports_goods/exports_goods_services",
+      "body": [
+        "Goods are only {exports_goods%exports_goods_services} of exports. Balance-of-payments basis; the product cards use the same basis and include precious metals traded in London."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "x-pharma",
+      "variant": "item",
+      "group": "exports",
+      "tone": "violet",
+      "icon": "pill",
+      "title": "Medicines",
+      "x": 527,
+      "y": 1350,
+      "value": "{exports_pharma}",
+      "summary": "AstraZeneca, GSK and contract manufacturers",
+      "share": "exports_pharma/exports_goods_customs_total",
+      "body": [
+        "Medicinal and pharmaceutical products. All chemicals, including medicines, came to {exports_chemicals}."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "x-machinery",
+      "variant": "item",
+      "group": "exports",
+      "tone": "violet",
+      "icon": "cog",
+      "title": "Machinery and engines",
+      "x": 851,
+      "y": 1350,
+      "value": "{exports_machinery}",
+      "summary": "Including Rolls-Royce aero engines and turbines",
+      "share": "exports_machinery/exports_goods_customs_total",
+      "body": [
+        "Mechanical machinery, power-generating equipment and industrial machines. Electrical machinery and electronics added {exports_electrical}."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "x-vehicles",
+      "variant": "item",
+      "group": "exports",
+      "tone": "violet",
+      "icon": "car",
+      "title": "Cars and parts",
+      "x": 1175,
+      "y": 1350,
+      "value": "{exports_road_vehicles}",
+      "summary": "JLR, Nissan Sunderland, Toyota, BMW Mini",
+      "share": "exports_road_vehicles/exports_goods_customs_total",
+      "body": [
+        "Cars {exports_cars}, the rest vans and parts. Most UK car plants are foreign-owned; the US and the EU are the main markets."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "x-aerospace",
+      "variant": "item",
+      "group": "exports",
+      "tone": "violet",
+      "icon": "plane",
+      "title": "Aircraft and ships",
+      "x": 203,
+      "y": 1570,
+      "value": "{exports_other_transport}",
+      "summary": "Airbus wings, aircraft parts, ships",
+      "share": "exports_other_transport/exports_goods_customs_total",
+      "body": [
+        "Aircraft, ships and other transport equipment. Aero engines are counted in machinery."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "x-energy",
+      "variant": "item",
+      "group": "exports",
+      "tone": "violet",
+      "icon": "fuel",
+      "title": "Oil and fuels",
+      "x": 527,
+      "y": 1570,
+      "value": "{exports_fuels}",
+      "summary": "North Sea crude and refined products",
+      "share": "exports_fuels/exports_goods_customs_total",
+      "body": [
+        "Crude oil {exports_crude_oil}, refined products {exports_refined_petroleum}. The UK has been a net importer of oil and gas since the 2000s."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "x-drinks",
+      "variant": "item",
+      "group": "exports",
+      "tone": "violet",
+      "icon": "wine",
+      "title": "Food and drink",
+      "x": 851,
+      "y": 1570,
+      "value": "{exports_food_drink}",
+      "summary": "Scotch whisky, salmon, chocolate, cereals",
+      "share": "exports_food_drink/exports_goods_customs_total",
+      "body": [
+        "Drinks and tobacco {exports_beverages_tobacco}, most of it Scotch whisky."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "x-services",
+      "variant": "item",
+      "group": "exports",
+      "tone": "violet",
+      "icon": "briefcase",
+      "title": "Services",
+      "x": 1175,
+      "y": 1570,
+      "value": "{exports_services}",
+      "summary": "The UK's strength: {services_share_of_exports} of exports",
+      "share": "exports_services/exports_goods_services",
+      "body": [
+        "Services exports exceed goods exports, unusual for a large economy. The US takes {svc_exp_us} and Europe {svc_exp_europe}."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "x-finance",
+      "variant": "item",
+      "group": "exports",
+      "tone": "violet",
+      "icon": "landmark",
+      "title": "Finance and insurance",
+      "x": 203,
+      "y": 1790,
+      "value": "{svc_exp_finance_insurance}",
+      "summary": "Banking, asset management and Lloyd's of London",
+      "share": "svc_exp_finance_insurance/svc_exp_total_its",
+      "body": [
+        "Financial services {svc_exp_financial} and insurance and pensions {svc_exp_insurance}. London's trading, banking and insurance markets sell to clients worldwide."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "x-business",
+      "variant": "item",
+      "group": "exports",
+      "tone": "violet",
+      "icon": "scale",
+      "title": "Business services",
+      "x": 527,
+      "y": 1790,
+      "value": "{svc_exp_business}",
+      "summary": "Law, accounting, consulting, engineering, advertising",
+      "share": "svc_exp_business/svc_exp_total_its",
+      "body": [
+        "Other business services: professional and management consulting, legal and accounting, architecture and engineering, R&D, advertising and trade-related services. The biggest single services export."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "x-ict",
+      "variant": "item",
+      "group": "exports",
+      "tone": "violet",
+      "icon": "monitor",
+      "title": "IT and telecom services",
+      "x": 851,
+      "y": 1790,
+      "value": "{svc_exp_ict}",
+      "summary": "Software, IT services and data",
+      "share": "svc_exp_ict/svc_exp_total_its",
+      "body": [
+        "Telecoms, computer and information services."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "x-ip",
+      "variant": "item",
+      "group": "exports",
+      "tone": "violet",
+      "icon": "copyright",
+      "title": "Licences and royalties",
+      "x": 1175,
+      "y": 1790,
+      "value": "{svc_exp_ip_charges}",
+      "summary": "Patents, brands, software and media rights",
+      "share": "svc_exp_ip_charges/svc_exp_total_its",
+      "body": [
+        "Charges for the use of intellectual property: pharma patents, Arm chip designs, franchises, film and music rights."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "x-culture",
+      "variant": "item",
+      "group": "exports",
+      "tone": "violet",
+      "icon": "clapperboard",
+      "title": "Film, TV, music and education",
+      "x": 203,
+      "y": 2010,
+      "value": "{svc_exp_personal_cultural}",
+      "summary": "Audiovisual and other personal services",
+      "share": "svc_exp_personal_cultural/svc_exp_total_its",
+      "body": [
+        "Personal, cultural and recreational services. Foreign students' fees count as travel."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "x-tourism",
+      "variant": "item",
+      "group": "exports",
+      "tone": "violet",
+      "icon": "map",
+      "title": "Tourism and students",
+      "x": 527,
+      "y": 2010,
+      "value": "{exports_tourism}",
+      "summary": "Spending by visitors and foreign students in the UK",
+      "share": "exports_tourism/svc_exp_total_its",
+      "body": [
+        "Travel exports: what visitors, business travellers and international students spend in the UK."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "m-goods",
+      "variant": "item",
+      "group": "imports",
+      "tone": "violet",
+      "icon": "package",
+      "title": "Goods",
+      "x": 1587,
+      "y": 1350,
+      "value": "{imports_goods}",
+      "summary": "{imports_goods_share_eu} from the EU",
+      "share": "imports_goods/imports_goods_services",
+      "body": [
+        "Germany ({imports_goods_germany}), China ({imports_goods_china}) and the US are the biggest suppliers. Includes {imports_precious_metals} of gold and other precious metals."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "m-vehicles",
+      "variant": "item",
+      "group": "imports",
+      "tone": "violet",
+      "icon": "car",
+      "title": "Cars and parts",
+      "x": 2235,
+      "y": 1350,
+      "value": "{imports_road_vehicles}",
+      "summary": "Mostly from Germany, Spain and China",
+      "share": "imports_road_vehicles/imports_goods_customs_total",
+      "body": [
+        "Cars {imports_cars}, the rest vans and parts, many used by UK car plants."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "m-electronics",
+      "variant": "item",
+      "group": "imports",
+      "tone": "violet",
+      "icon": "cpu",
+      "title": "Computers, phones and electrical goods",
+      "x": 1911,
+      "y": 1350,
+      "value": "{hightech_goods_imports}",
+      "summary": "Electrical machinery and electronics",
+      "share": "hightech_goods_imports/imports_goods_customs_total",
+      "body": [
+        "Computers, phones, chips, batteries and electrical equipment."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "m-machinery",
+      "variant": "item",
+      "group": "imports",
+      "tone": "violet",
+      "icon": "cog",
+      "title": "Machinery",
+      "x": 1587,
+      "y": 1570,
+      "value": "{imports_machinery}",
+      "summary": "Industrial machinery and engines",
+      "share": "imports_machinery/imports_goods_customs_total",
+      "body": [
+        "Mechanical machinery and power-generating equipment."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "m-fuel",
+      "variant": "item",
+      "group": "imports",
+      "tone": "violet",
+      "icon": "fuel",
+      "title": "Oil and gas",
+      "x": 2559,
+      "y": 1570,
+      "value": "{imports_fuel}",
+      "summary": "Crude oil, diesel, jet fuel and Norwegian gas",
+      "share": "imports_fuel/imports_goods_customs_total",
+      "body": [
+        "Oil {imports_oil}, gas and other fuels {imports_gas}. Norway supplies most of the gas through North Sea pipelines ({imports_goods_norway} of goods in all)."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "m-food",
+      "variant": "item",
+      "group": "imports",
+      "tone": "violet",
+      "icon": "apple",
+      "title": "Food and drink",
+      "x": 2559,
+      "y": 1350,
+      "value": "{imports_food_agri}",
+      "summary": "Fruit, vegetables, meat, wine",
+      "share": "imports_food_agri/imports_goods_customs_total",
+      "body": [
+        "Fruit, vegetables, meat, dairy and wine, much of it from the EU, which supplies {imports_goods_share_eu} of all goods imports."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "m-chemicals",
+      "variant": "item",
+      "group": "imports",
+      "tone": "violet",
+      "icon": "flask-conical",
+      "title": "Chemicals and medicines",
+      "x": 1911,
+      "y": 1570,
+      "value": "{imports_chemicals_sitc5}",
+      "summary": "Including {imports_pharma} of medicines",
+      "share": "imports_chemicals_sitc5/imports_goods_customs_total",
+      "body": [
+        "Medicines, plastics and chemicals."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "m-consumer",
+      "variant": "item",
+      "group": "imports",
+      "tone": "violet",
+      "icon": "shirt",
+      "title": "Clothing and other manufactures",
+      "x": 2235,
+      "y": 1570,
+      "value": "{imports_misc_manufactures}",
+      "summary": "Clothing {imports_clothing}, furniture, toys",
+      "share": "imports_misc_manufactures/imports_goods_customs_total",
+      "body": [
+        "Clothing and footwear, furniture, toys, instruments and other finished goods."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "m-services",
+      "variant": "item",
+      "group": "imports",
+      "tone": "violet",
+      "icon": "briefcase",
+      "title": "Services",
+      "x": 1587,
+      "y": 1790,
+      "value": "{imports_services}",
+      "summary": "Travel, business services, royalties",
+      "share": "imports_services/imports_goods_services",
+      "body": [
+        "Services imports are smaller than exports, leaving a services surplus of {trade_balance_services}."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "m-business",
+      "variant": "item",
+      "group": "imports",
+      "tone": "violet",
+      "icon": "scale",
+      "title": "Business services",
+      "x": 1911,
+      "y": 1790,
+      "value": "{svc_imp_business}",
+      "summary": "Consulting, legal, R&D and trade services",
+      "share": "svc_imp_business/svc_imp_total_its",
+      "body": [
+        "Other business services bought from abroad, partly within multinationals."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "m-ip",
+      "variant": "item",
+      "group": "imports",
+      "tone": "violet",
+      "icon": "copyright",
+      "title": "Licences and royalties",
+      "x": 2559,
+      "y": 1790,
+      "value": "{svc_imp_ip_charges}",
+      "summary": "Software licences, brands and media rights",
+      "share": "svc_imp_ip_charges/svc_imp_total_its",
+      "body": [
+        "Charges for the use of intellectual property paid abroad."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "m-ict",
+      "variant": "item",
+      "group": "imports",
+      "tone": "violet",
+      "icon": "cloud",
+      "title": "IT services and cloud",
+      "x": 1587,
+      "y": 2010,
+      "value": "{svc_imp_ict}",
+      "summary": "Cloud, software and data services",
+      "share": "svc_imp_ict/svc_imp_total_its",
+      "body": [
+        "Telecoms, computer and information services, mostly from US firms and their Irish subsidiaries."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "m-travel",
+      "variant": "item",
+      "group": "imports",
+      "tone": "violet",
+      "icon": "plane",
+      "title": "Travel abroad",
+      "x": 2235,
+      "y": 1790,
+      "value": "{svc_imp_travel}",
+      "summary": "Holidays and trips abroad",
+      "share": "svc_imp_travel/svc_imp_total_its",
+      "body": [
+        "What UK residents spend abroad, more than visitors spend in the UK."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-housing",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "house",
+      "title": "Housing and energy",
+      "x": -1160,
+      "y": 31,
+      "value": "{cons_housing}",
+      "summary": "Rent, the rent owners would pay themselves, and energy",
+      "share": "cons_housing/private_consumption",
+      "body": [
+        "Owner-occupiers' imputed rent {cons_housing_imputed_rent}, rent paid by tenants {cons_housing_rent_paid}, electricity and gas {cons_household_energy}. Mortgage interest is not consumption."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-transport",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "car",
+      "title": "Transport",
+      "x": -836,
+      "y": 31,
+      "value": "{cons_transport}",
+      "summary": "Cars, fuel, trains and flights",
+      "share": "cons_transport/private_consumption",
+      "body": [
+        "Buying vehicles {cons_vehicles}, running them {cons_vehicle_running}, transport services {cons_transport_services}."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-restaurants",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "utensils",
+      "title": "Restaurants and hotels",
+      "x": -512,
+      "y": 31,
+      "value": "{cons_restaurants_hotels}",
+      "summary": "Pubs, restaurants, takeaways and hotels",
+      "share": "cons_restaurants_hotels/private_consumption",
+      "body": [],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-recreation",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "ticket",
+      "title": "Recreation and culture",
+      "x": -1160,
+      "y": 251,
+      "value": "{cons_recreation}",
+      "summary": "Games, sport, TV, pets, gambling",
+      "share": "cons_recreation/private_consumption",
+      "body": [],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-food",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "shopping-cart",
+      "title": "Food and drink",
+      "x": -836,
+      "y": 251,
+      "value": "{cons_food_bev}",
+      "summary": "Groceries, non-alcoholic drinks",
+      "share": "cons_food_bev/private_consumption",
+      "body": [],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-finance",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "landmark",
+      "title": "Insurance and finance",
+      "x": -512,
+      "y": 251,
+      "value": "{cons_finance_insurance}",
+      "summary": "Bank charges, interest margins, insurance",
+      "share": "cons_finance_insurance/private_consumption",
+      "body": [
+        "Financial services {cons_financial_services}, mostly the margin banks earn on loans and deposits; insurance {cons_insurance}."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-personal",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "sparkles",
+      "title": "Personal care and other",
+      "x": -1160,
+      "y": 471,
+      "value": "{cons_personal_care}",
+      "summary": "Hairdressers, toiletries, jewellery, care homes and childcare",
+      "share": "cons_personal_care/private_consumption",
+      "body": [
+        "Includes care homes and childcare paid by families ({cons_social_protection})."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-abroad",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "plane",
+      "title": "Spending abroad",
+      "x": -836,
+      "y": 471,
+      "value": "{cons_abroad}",
+      "summary": "Holidays and trips abroad",
+      "share": "cons_abroad/private_consumption",
+      "body": [
+        "Spending by UK residents abroad. Visitors' spending in the UK ({cons_less_nonresidents}) is deducted to get UK households' total."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-clothing",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "shirt",
+      "title": "Clothing and footwear",
+      "x": -512,
+      "y": 471,
+      "value": "{cons_clothing_footwear}",
+      "summary": "Mostly imported",
+      "share": "cons_clothing_footwear/private_consumption",
+      "body": [],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-furniture",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "sofa",
+      "title": "Home furnishings",
+      "x": -1160,
+      "y": 691,
+      "value": "{cons_furniture}",
+      "summary": "Furniture, appliances and household goods",
+      "share": "cons_furniture/private_consumption",
+      "body": [],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-alcohol",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "wine",
+      "title": "Alcohol and tobacco",
+      "x": -836,
+      "y": 691,
+      "value": "{cons_alcohol_tobacco}",
+      "summary": "Drink bought in shops, tobacco",
+      "share": "cons_alcohol_tobacco/private_consumption",
+      "body": [
+        "Heavily taxed: alcohol and tobacco duties raised {alcohol_duty} and {tobacco_duty}."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-education",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "book-open",
+      "title": "Education",
+      "x": -512,
+      "y": 691,
+      "value": "{cons_education}",
+      "summary": "Tuition fees and private schools",
+      "share": "cons_education/private_consumption",
+      "body": [
+        "University fees (mostly paid with student loans) and private school fees, which have carried VAT since January 2025."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-health",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "stethoscope",
+      "title": "Health, out of pocket",
+      "x": -1160,
+      "y": 911,
+      "value": "{cons_health}",
+      "summary": "Prescriptions, dentists, opticians, private care",
+      "share": "cons_health/private_consumption",
+      "body": [
+        "The NHS is free at the point of use, so households pay little directly."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-communications",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "smartphone",
+      "title": "Phones and internet",
+      "x": -836,
+      "y": 911,
+      "value": "{cons_communications}",
+      "summary": "Mobile, broadband and devices",
+      "share": "cons_communications/private_consumption",
+      "body": [],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "h-owners",
+      "variant": "item",
+      "group": "mortgages",
+      "tone": "amber",
+      "icon": "key-round",
+      "title": "Homeowners",
+      "x": -1256,
+      "y": 1335,
+      "value": "{owner_households_share_2025}",
+      "summary": "of households in England own their home",
+      "body": [
+        "{owner_outright_share_2025} own outright, mostly older people, and {owner_mortgagor_share_2025} have a mortgage ({households_owner_count_2025} households, English Housing Survey 2024-25)."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "h-rental",
+      "variant": "item",
+      "group": "mortgages",
+      "tone": "amber",
+      "icon": "door-open",
+      "title": "Private renters",
+      "x": -932,
+      "y": 1335,
+      "value": "{households_private_rented_share_2025}",
+      "summary": "of households rent from a private landlord",
+      "body": [
+        "{households_private_rented_count_2025} households in England. The average UK rent was {avg_rent_per_dwelling_2025} a month in December 2025, up {rent_increase_2025} in a year; in London {avg_rent_london_dec_2025}. The Renters' Rights Act ends no-fault evictions from 2026."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "h-social",
+      "variant": "item",
+      "group": "mortgages",
+      "tone": "amber",
+      "icon": "building",
+      "title": "Social renters",
+      "x": -608,
+      "y": 1335,
+      "value": "{households_social_rented_share_2025}",
+      "summary": "rent from councils and housing associations",
+      "body": [
+        "About 4.1 million households in England pay below-market rents, set by law. Housing Benefit and the Universal Credit housing element ({budget_housing_benefit} in COFOG 10.6 in 2024) help tenants pay."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "h-debt",
+      "variant": "item",
+      "group": "mortgages",
+      "tone": "amber",
+      "icon": "landmark",
+      "title": "Mortgage debt",
+      "x": -1256,
+      "y": 1555,
+      "value": "{mortgage_balances_mlar_end2025}",
+      "summary": "owed on homes at the end of 2025",
+      "body": [
+        "Lenders' books, including securitised loans and {btl_mortgages_end2025} of buy-to-let and other non-regulated mortgages. The sector accounts give {household_housing_debt} for households, {household_mortgage_debt_to_income} of disposable income."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "h-fixed",
+      "variant": "item",
+      "group": "mortgages",
+      "tone": "amber",
+      "icon": "lock",
+      "title": "Fixed rates",
+      "x": -932,
+      "y": 1555,
+      "value": "{mortgage_fixed_rate_share_stock_dec_2025}",
+      "summary": "of mortgage balances are on fixed rates",
+      "body": [
+        "Most fixes last two or five years. The Bank of England expects {mortgages_refix_higher_3y} mortgages ({mortgages_refix_higher_share}) to refix onto higher rates in the next three years; for a typical borrower payments rise by {mortgage_payment_rise_typical}. Those who do not refix pay the revert-to rate, {mortgage_rate_svr_dec_2025}."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "h-new",
+      "variant": "item",
+      "group": "mortgages",
+      "tone": "amber",
+      "icon": "hand-coins",
+      "title": "New mortgages",
+      "x": -608,
+      "y": 1555,
+      "value": "{new_mortgages_volume_2025}",
+      "summary": "lent in 2025",
+      "body": [
+        "First-time buyers took {new_mortgage_ftb_share_2025} of new lending, remortgaging {new_mortgage_remortgage_share_2025} and buy-to-let {new_mortgage_btl_share_2025}. Many more borrowers refix with their own lender (product transfers), which is not counted here. {mortgage_approvals_2025} mortgages for house purchase were approved."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "h-costs",
+      "variant": "item",
+      "group": "mortgages",
+      "tone": "amber",
+      "icon": "percent",
+      "title": "Mortgage rates",
+      "x": -1256,
+      "y": 1775,
+      "value": "{mortgage_rate_new_dec_2025}",
+      "summary": "for a 2-year fix at 75% loan-to-value, Dec 2025",
+      "body": [
+        "Down from {mortgage_rate_new_jan_2025} in January as Bank Rate fell. The average rate on all outstanding mortgages kept rising, to {mortgage_rate_stock_dec_2025}, as cheap fixes from 2020-21 expired."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "h-rules",
+      "variant": "item",
+      "group": "mortgages",
+      "tone": "amber",
+      "icon": "scale",
+      "title": "Borrowing rules",
+      "x": -932,
+      "y": 1775,
+      "value": "{max_lti_rule_share}",
+      "summary": "cap on new loans at 4.5 times income or more",
+      "body": [
+        "The Bank of England's Financial Policy Committee limits lending at high loan-to-income ratios to 15% of new mortgages across the market."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "h-prices",
+      "variant": "item",
+      "group": "mortgages",
+      "tone": "amber",
+      "icon": "tag",
+      "title": "Home prices",
+      "x": -608,
+      "y": 1775,
+      "value": "{home_avg_price_2025}",
+      "summary": "average UK house price in 2025",
+      "body": [
+        "The average hides big regional gaps, with London far above the rest. {home_sales_2025} sales were registered in 2025 (incomplete for the last months)."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "h-afford",
+      "variant": "item",
+      "group": "mortgages",
+      "tone": "amber",
+      "icon": "trending-up",
+      "title": "House prices vs pay",
+      "x": -1256,
+      "y": 1995,
+      "value": "{house_price_to_earnings_england_2025}",
+      "summary": "median house price to median full-time pay, England",
+      "body": [
+        "A typical home in England cost {house_price_to_earnings_england_2025} a typical full-time salary in 2025, and far more in London. Each industry card shows the same ratio for its average pay."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "h-build",
+      "variant": "item",
+      "group": "mortgages",
+      "tone": "amber",
+      "icon": "construction",
+      "title": "New homes",
+      "x": -932,
+      "y": 1995,
+      "value": "{net_additional_dwellings_2025_26}",
+      "summary": "net new homes in England, 2025-26",
+      "body": [
+        "Down 2% on 2024-25. New builds were {dwellings_completed_2025}. The government's target is 1.5 million homes over this Parliament, about 300,000 a year."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "h-btl",
+      "variant": "item",
+      "group": "mortgages",
+      "tone": "amber",
+      "icon": "building-2",
+      "title": "Buy-to-let",
+      "x": -608,
+      "y": 1995,
+      "value": "{btl_mortgages_end2025}",
+      "summary": "of buy-to-let and other non-regulated mortgages",
+      "body": [
+        "Private landlords borrow on buy-to-let mortgages; they were {new_mortgage_btl_share_2025} of new lending in 2025, after tax changes and higher rates pushed some landlords to sell."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "ai-sector",
+      "lens": "ai",
+      "variant": "item",
+      "tone": "blue",
+      "icon": "rocket",
+      "title": "The UK's AI sector",
+      "eyebrow": "AI impact · money in",
+      "x": 2082,
+      "y": -330,
+      "value": "{ai_capital_raised_2025}",
+      "summary": "raised by UK AI companies in 2025; the sector added {ai_sector_gva_2025} of value",
+      "body": [
+        "AI money reaches the UK mostly through private investment in start-ups and through big US firms' labs here, such as Google DeepMind in London. Dedicated AI companies raised {ai_capital_raised_2025} in 2025, more than double 2024.",
+        "The government's AI sector study counts {ai_sector_companies_2025} AI companies with {ai_sector_employment_2025} AI-related jobs, {ai_sector_revenue_2025} of revenue and {ai_sector_gva_2025} of value added in 2025. These are experimental, partly modelled estimates, not official statistics."
+      ],
+      "stats": [
+        {
+          "label": "Investment raised, 2025",
+          "value": "{ai_capital_raised_2025}"
+        },
+        {
+          "label": "AI companies",
+          "value": "{ai_sector_companies_2025}"
+        },
+        {
+          "label": "AI-related jobs",
+          "value": "{ai_sector_employment_2025}"
+        },
+        {
+          "label": "AI-related value added",
+          "value": "{ai_sector_gva_2025}"
+        },
+        {
+          "label": "AI-related revenue",
+          "value": "{ai_sector_revenue_2025}"
+        }
+      ]
+    },
+    {
+      "id": "ai-datacentres",
+      "lens": "ai",
+      "variant": "item",
+      "tone": "violet",
+      "icon": "server",
+      "title": "Cloud, licences and profits abroad",
+      "eyebrow": "AI impact · money out",
+      "x": 2406,
+      "y": -330,
+      "value": "{ict_services_imports}",
+      "summary": "of IT and cloud services bought abroad in 2025, plus {ip_charges_imports} of licence fees",
+      "body": [
+        "AI tools mostly arrive as services from US cloud and software firms. The UK imported {ict_services_imports} of IT services and paid {ip_charges_imports} for licences and royalties in 2025, but it also exports more of both ({svc_exp_ict} and {svc_exp_ip_charges}).",
+        "Profits of foreign-owned firms leave too: foreign owners earned {fdi_income_payments} on their direct investment in the UK in 2025. Electrical goods, computers and chips worth {hightech_goods_imports} were imported."
+      ],
+      "stats": [
+        {
+          "label": "IT services imported",
+          "value": "{ict_services_imports}"
+        },
+        {
+          "label": "Licence fees paid abroad",
+          "value": "{ip_charges_imports}"
+        },
+        {
+          "label": "Profits to foreign owners",
+          "value": "{fdi_income_payments}"
+        },
+        {
+          "label": "Electronics imports",
+          "value": "{hightech_goods_imports}"
+        }
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "id": "benefits",
+      "from": "government:left@0.25",
+      "to": "households:top@0.3",
+      "labelAt": 0.3,
+      "label": [
+        "benefits {social_transfers_to_households};",
+        "public pay {compensation_of_employees_general_government}"
+      ],
+      "value": [
+        "social_transfers_to_households",
+        "compensation_of_employees_general_government"
+      ],
+      "note": "Cash benefits in 2025: the State Pension, Universal Credit, disability benefits, Child Benefit and pensions of retired public servants. Public pay is general-government compensation of employees, including employer National Insurance and pension contributions: nurses, doctors, teachers, soldiers, police, civil servants and council staff."
+    },
+    {
+      "id": "household-taxes",
+      "from": "households:top@0.75",
+      "to": "government:left@0.75",
+      "labelAt": 0.3,
+      "label": [
+        "income tax and National",
+        "Insurance {household_direct_taxes_and_contributions}"
+      ],
+      "value": "household_direct_taxes_and_contributions",
+      "note": "Income tax and capital gains tax ({income_tax_on_wages}), most of it deducted from pay and pensions through PAYE, plus all National Insurance ({social_security_and_health_contributions}), the employer part included as in the other countries. Households also pay council tax ({council_tax}) and stamp duty on homes ({stamp_duty_land})."
+    },
+    {
+      "id": "purchases",
+      "from": "government:right@0.25",
+      "to": "businesses:top@0.7",
+      "labelAt": 0.7,
+      "label": [
+        "buys {government_purchases_from_businesses};",
+        "care bought {social_transfers_in_kind_purchased}"
+      ],
+      "value": [
+        "government_purchases_from_businesses",
+        "social_transfers_in_kind_purchased"
+      ],
+      "note": "Purchases are goods and services used by government plus public investment ({government_investment}), imports included: drugs and services for the NHS, defence equipment, PFI contracts, road and rail building. Care bought is what councils and the NHS pay private care homes and providers for care given free to people."
+    },
+    {
+      "id": "business-taxes",
+      "from": "businesses:top@0.25",
+      "to": "government:right@0.75",
+      "labelAt": 0.7,
+      "label": [
+        "VAT {vat}; corporation tax",
+        "{corporate_tax}; business rates {business_rates}"
+      ],
+      "value": [
+        "vat",
+        "corporate_tax",
+        "business_rates"
+      ],
+      "note": "Businesses hand over VAT (standard rate 20%), but their customers pay it. Corporation tax is 25% for larger firms. Business rates are a tax on commercial property. Excise duties on fuel, alcohol and tobacco brought another {excise_duties}; the North Sea Energy Profits Levy {energy_profits_levy}. Employer National Insurance is on the households flow."
+    },
+    {
+      "id": "spending",
+      "from": "households:right@0.25",
+      "to": "businesses:left@0.25",
+      "labelAt": 0.5,
+      "label": [
+        "spending {private_consumption}"
+      ],
+      "value": "private_consumption",
+      "note": "Household final consumption in 2025, including the imputed rent of owner-occupiers and spending abroad."
+    },
+    {
+      "id": "wages",
+      "from": "businesses:left@0.75",
+      "to": "households:right@0.75",
+      "labelAt": 0.5,
+      "label": [
+        "pay {compensation_of_employees_business_sector}"
+      ],
+      "value": "compensation_of_employees_business_sector",
+      "note": "Compensation of employees paid by businesses, non-profits and public corporations in 2025: wages and salaries plus employer National Insurance and pension contributions. The self-employed earn mixed income ({mixed_income}), part of the operating surplus."
+    },
+    {
+      "id": "pensions",
+      "from": "households:bottom@0.75",
+      "to": "banks:left@0.3",
+      "both": true,
+      "labelAt": 0.45,
+      "label": [
+        "pension saving {pension_contributions_received};",
+        "private pensions {pension_benefits_paid}"
+      ],
+      "value": "pension_contributions_received",
+      "valueBack": "pension_benefits_paid",
+      "note": "Contributions by employers and employees to workplace and personal pensions and insurers in 2025, and the pensions they paid. Since auto-enrolment, employers must pay in at least 3% of qualifying earnings and workers 5%. The State Pension is pay-as-you-go and runs through government, not here."
+    },
+    {
+      "id": "loans",
+      "from": "banks:left@0.75",
+      "to": "households:bottom@0.3",
+      "labelAt": 0.55,
+      "label": [
+        "new mortgages",
+        "{new_mortgages}"
+      ],
+      "value": "new_mortgages",
+      "note": "Gross mortgage advances by all lenders in 2025 (MLAR), including remortgaging with a new lender and buy-to-let to individuals. Households owed {household_housing_debt} on mortgages at the end of 2025."
+    },
+    {
+      "id": "public-debt",
+      "from": "government:bottom@0.7",
+      "to": "banks:top@0.7",
+      "both": true,
+      "labelAt": 0.75,
+      "label": [
+        "interest {government_interest_payments_total};",
+        "borrows {general_government_deficit}"
+      ],
+      "value": "government_interest_payments_total",
+      "valueBack": "general_government_deficit",
+      "note": "Interest on the public debt in 2025, including the inflation uplift on index-linked gilts, and the deficit borrowed by selling gilts through the Debt Management Office. Pension funds, insurers, banks, foreign investors and, until it sells them, the Bank of England hold the gilts."
+    },
+    {
+      "id": "business-credit",
+      "from": "banks:right@0.2",
+      "to": "businesses:bottom@0.25",
+      "both": true,
+      "labelAt": 0.4,
+      "labelOffset": [
+        10,
+        -46
+      ],
+      "label": [
+        "bank loans {business_bank_credit};",
+        "bonds, shares, interest"
+      ],
+      "note": "UK banks' sterling lending to non-financial companies at the end of 2025, a stock rather than a yearly flow. Big companies borrow more in bond markets and abroad."
+    },
+    {
+      "id": "trade",
+      "from": "businesses:bottom@0.7",
+      "to": "rest-of-world:top@0.7",
+      "both": true,
+      "tone": "violet",
+      "labelAt": 0.5,
+      "label": [
+        "exports {exports_goods_services};",
+        "imports {imports_goods_services}"
+      ],
+      "value": "imports_goods_services",
+      "valueBack": "exports_goods_services",
+      "note": "Money flows the opposite way to goods: the world pays UK firms for exports, and UK buyers pay foreign sellers for imports. Balance-of-payments basis. About {io_direct_import_share_exports} of exports are imports passed straight through."
+    },
+    {
+      "id": "income-abroad",
+      "from": "businesses:right@0.85",
+      "to": "rest-of-world:right@0.3",
+      "tone": "violet",
+      "bend": 150,
+      "labelAt": 0.5,
+      "label": [
+        "net investment income",
+        "{net_primary_income}"
+      ],
+      "note": "Investment income in 2025: {primary_income_received_abroad} received, including profits of UK firms' foreign subsidiaries ({fdi_income_received}), against {primary_income_paid_abroad} paid, {fdi_income_payments} of it to foreign owners of UK firms. Most of the gross flows are interest between banks in London. The flow has no width on the map because the gross amounts are much larger than the net."
+    },
+    {
+      "id": "fdi",
+      "from": "rest-of-world:left@0.5",
+      "to": "banks:right@0.6",
+      "tone": "violet",
+      "labelAt": 0.5,
+      "label": [
+        "direct investment",
+        "{fdi_into_country} in; {country_fdi_abroad} out"
+      ],
+      "note": "Direct investment into the UK in 2025 (new equity, reinvested profits and loans from foreign parents), and UK firms' direct investment abroad, which was negative: they brought money home."
+    },
+    {
+      "id": "pensions-abroad",
+      "from": "banks:bottom@0.5",
+      "to": "rest-of-world:bottom@0.5",
+      "tone": "violet",
+      "bend": 420,
+      "kind": "detail",
+      "reveal": true,
+      "labelAt": 0.5,
+      "label": [
+        "savings invested abroad"
+      ],
+      "note": "UK pension funds and insurers hold much of their money in foreign shares and bonds, and foreign investors hold many gilts. The UK's assets and liabilities abroad are huge and almost equal: the net position is {iip_net_end2025}."
+    },
+    {
+      "id": "budget-detail",
+      "kind": "detail",
+      "label": "spends {budget_total} (2024)",
+      "note": "General-government spending in 2024 by function (COFOG), the latest year published. Interest on the public debt is shown on its own.",
+      "from": "government:top",
+      "to": "budget:bottom"
+    },
+    {
+      "id": "industries-detail",
+      "kind": "detail",
+      "label": "value added {va_total} (2024)",
+      "note": "Gross value added by industry in 2024, the latest year at current prices.",
+      "from": "businesses:right",
+      "to": "industries:left"
+    },
+    {
+      "id": "exports-detail",
+      "kind": "detail",
+      "label": "exports by product",
+      "note": "Exports of goods and services by type, 2025.",
+      "from": "rest-of-world:bottom@0.3",
+      "to": "exports:top@0.75"
+    },
+    {
+      "id": "imports-detail",
+      "kind": "detail",
+      "label": "imports by product",
+      "note": "Imports of goods and services by type, 2025.",
+      "from": "rest-of-world:bottom@0.7",
+      "to": "imports:top@0.25"
+    },
+    {
+      "id": "cr-detail",
+      "kind": "detail",
+      "label": "bank loans to companies",
+      "note": "UK banks lent {business_bank_credit} in sterling to non-financial companies at the end of 2025. Lending by industry is not shown.",
+      "from": "banks:right@0.85",
+      "to": "industries:bottom@0.3",
+      "labelAt": 0.82
+    },
+    {
+      "id": "mg-hh",
+      "kind": "detail",
+      "label": "homes and mortgages",
+      "note": "How households own or rent their homes and borrow for them.",
+      "from": "households:bottom@0.12",
+      "to": "mortgages:right@0.12"
+    },
+    {
+      "id": "mg-hh-spend",
+      "kind": "detail",
+      "label": "what households buy",
+      "note": "Household spending by purpose, 2025.",
+      "from": "households:left@0.5",
+      "to": "spending:right@0.45"
+    },
+    {
+      "id": "b-welfare-to-households",
+      "from": "b-welfare:bottom@0.25",
+      "to": "households:top@0.5",
+      "reveal": true,
+      "value": [
+        "split_welfare_wages",
+        "split_welfare_transfers_households"
+      ],
+      "label": [
+        "wages {split_welfare_wages}",
+        "benefits {split_welfare_transfers_households}"
+      ],
+      "note": "To households: wages of public employees and cash benefits. COFOG 2024."
+    },
+    {
+      "id": "b-welfare-to-businesses",
+      "from": "b-welfare:bottom@0.6",
+      "to": "businesses:top@0.45",
+      "reveal": true,
+      "value": [
+        "split_welfare_purchases",
+        "split_welfare_transfers_business"
+      ],
+      "label": [
+        "purchases {split_welfare_purchases}",
+        "subsidies {split_welfare_transfers_business}"
+      ],
+      "note": "To businesses: goods, services and investment bought from them, and subsidies. COFOG 2024."
+    },
+    {
+      "id": "b-health-to-households",
+      "from": "b-health:bottom@0.25",
+      "to": "households:top@0.5",
+      "reveal": true,
+      "value": "split_health_wages",
+      "label": [
+        "wages {split_health_wages}"
+      ],
+      "note": "To households: wages of public employees. COFOG 2024."
+    },
+    {
+      "id": "b-health-to-businesses",
+      "from": "b-health:bottom@0.6",
+      "to": "businesses:top@0.45",
+      "reveal": true,
+      "value": [
+        "split_health_purchases",
+        "split_health_transfers_business"
+      ],
+      "label": [
+        "purchases {split_health_purchases}",
+        "subsidies {split_health_transfers_business}"
+      ],
+      "note": "To businesses: goods, services and investment bought from them, and subsidies. COFOG 2024."
+    },
+    {
+      "id": "b-education-to-households",
+      "from": "b-education:bottom@0.25",
+      "to": "households:top@0.5",
+      "reveal": true,
+      "value": [
+        "split_education_wages",
+        "split_education_transfers_households"
+      ],
+      "label": [
+        "wages {split_education_wages}",
+        "benefits {split_education_transfers_households}"
+      ],
+      "note": "To households: wages of public employees and cash benefits. COFOG 2024."
+    },
+    {
+      "id": "b-education-to-businesses",
+      "from": "b-education:bottom@0.6",
+      "to": "businesses:top@0.45",
+      "reveal": true,
+      "value": [
+        "split_education_purchases",
+        "split_education_transfers_business"
+      ],
+      "label": [
+        "purchases {split_education_purchases}",
+        "subsidies {split_education_transfers_business}"
+      ],
+      "note": "To businesses: goods, services and investment bought from them, and subsidies. COFOG 2024."
+    },
+    {
+      "id": "b-admin-to-households",
+      "from": "b-admin:bottom@0.25",
+      "to": "households:top@0.5",
+      "reveal": true,
+      "value": "split_public_order_wages",
+      "label": [
+        "wages {split_public_order_wages}"
+      ],
+      "note": "To households: wages of public employees. COFOG 2024."
+    },
+    {
+      "id": "b-admin-to-businesses",
+      "from": "b-admin:bottom@0.6",
+      "to": "businesses:top@0.45",
+      "reveal": true,
+      "value": [
+        "split_public_order_purchases",
+        "split_public_order_transfers_business"
+      ],
+      "label": [
+        "purchases {split_public_order_purchases}",
+        "subsidies {split_public_order_transfers_business}"
+      ],
+      "note": "To businesses: goods, services and investment bought from them, and subsidies. COFOG 2024."
+    },
+    {
+      "id": "b-economic-to-households",
+      "from": "b-economic:bottom@0.25",
+      "to": "households:top@0.5",
+      "reveal": true,
+      "value": "split_infrastructure_wages",
+      "label": [
+        "wages {split_infrastructure_wages}"
+      ],
+      "note": "To households: wages of public employees. COFOG 2024."
+    },
+    {
+      "id": "b-economic-to-businesses",
+      "from": "b-economic:bottom@0.6",
+      "to": "businesses:top@0.45",
+      "reveal": true,
+      "value": [
+        "split_infrastructure_purchases",
+        "split_infrastructure_transfers_business"
+      ],
+      "label": [
+        "purchases {split_infrastructure_purchases}",
+        "subsidies {split_infrastructure_transfers_business}"
+      ],
+      "note": "To businesses: goods, services and investment bought from them, and subsidies. COFOG 2024."
+    },
+    {
+      "id": "b-other-to-households",
+      "from": "b-other:bottom@0.25",
+      "to": "households:top@0.5",
+      "reveal": true,
+      "value": "split_other_wages",
+      "label": [
+        "wages {split_other_wages}"
+      ],
+      "note": "To households: wages of public employees. COFOG 2024."
+    },
+    {
+      "id": "b-other-to-businesses",
+      "from": "b-other:bottom@0.6",
+      "to": "businesses:top@0.45",
+      "reveal": true,
+      "value": [
+        "split_other_purchases",
+        "split_other_transfers_business"
+      ],
+      "label": [
+        "purchases {split_other_purchases}",
+        "subsidies {split_other_transfers_business}"
+      ],
+      "note": "To businesses: goods, services and investment bought from them, and subsidies. COFOG 2024."
+    },
+    {
+      "id": "b-defense-to-households",
+      "from": "b-defense:bottom@0.25",
+      "to": "households:top@0.5",
+      "reveal": true,
+      "value": "split_defense_wages",
+      "label": [
+        "wages {split_defense_wages}"
+      ],
+      "note": "To households: wages of public employees. COFOG 2024."
+    },
+    {
+      "id": "b-defense-to-businesses",
+      "from": "b-defense:bottom@0.6",
+      "to": "businesses:top@0.45",
+      "reveal": true,
+      "value": [
+        "split_defense_purchases",
+        "split_defense_transfers_business"
+      ],
+      "label": [
+        "purchases {split_defense_purchases}",
+        "subsidies {split_defense_transfers_business}"
+      ],
+      "note": "To businesses: goods, services and investment bought from them, and subsidies. COFOG 2024."
+    },
+    {
+      "id": "b-welfare-care",
+      "from": "b-welfare:bottom@0.85",
+      "to": "i-public",
+      "reveal": true,
+      "value": "split_welfare_in_kind_care",
+      "label": [
+        "care bought {split_welfare_in_kind_care}"
+      ],
+      "note": "Care homes and home care that councils buy from private providers for older and disabled people, 2024. Counted inside benefits on the flow to households."
+    },
+    {
+      "id": "b-health-care",
+      "from": "b-health:bottom@0.85",
+      "to": "i-public",
+      "reveal": true,
+      "value": "split_health_in_kind_care",
+      "label": [
+        "care bought {split_health_in_kind_care}"
+      ],
+      "note": "NHS-funded care from independent providers, and pharmacy and other services given free to patients, 2024."
+    },
+    {
+      "id": "b-interest-to-banks",
+      "from": "b-interest:bottom@0.45",
+      "to": "banks:top@0.5",
+      "reveal": true,
+      "value": "split_interest_interest",
+      "label": [
+        "interest {split_interest_interest}"
+      ],
+      "note": "Interest on gilts and other public debt in 2024 (COFOG 01.7), paid to holders of the debt."
+    },
+    {
+      "id": "wb-i-hightech",
+      "from": "i-hightech",
+      "to": "households",
+      "reveal": true,
+      "showFor": "from",
+      "value": "wagebill_hightech_2024",
+      "label": [
+        "pay {wagebill_hightech_2024}",
+        "{employees_hightech_2025} employees"
+      ],
+      "note": "Compensation of employees in this industry, 2024 (input-output tables): pay before tax plus employer National Insurance and pension contributions. The self-employed are not included."
+    },
+    {
+      "id": "wb-i-manufacturing",
+      "from": "i-manufacturing",
+      "to": "households",
+      "reveal": true,
+      "showFor": "from",
+      "value": "wagebill_manufacturing",
+      "label": [
+        "pay {wagebill_manufacturing}",
+        "{empjobs_manufacturing} employee jobs"
+      ],
+      "note": "Compensation of employees in this industry, 2024 (input-output tables): pay before tax plus employer National Insurance and pension contributions. The self-employed are not included."
+    },
+    {
+      "id": "wb-i-wholesale",
+      "from": "i-wholesale",
+      "to": "households",
+      "reveal": true,
+      "showFor": "from",
+      "value": "wagebill_wholesale_retail",
+      "label": [
+        "pay {wagebill_wholesale_retail}",
+        "{empjobs_wholesale_retail} employee jobs"
+      ],
+      "note": "Compensation of employees in this industry, 2024 (input-output tables): pay before tax plus employer National Insurance and pension contributions. The self-employed are not included."
+    },
+    {
+      "id": "wb-i-business",
+      "from": "i-business",
+      "to": "households",
+      "reveal": true,
+      "showFor": "from",
+      "value": "wagebill_business_services",
+      "label": [
+        "pay {wagebill_business_services}",
+        "{empjobs_business_services} employee jobs"
+      ],
+      "note": "Compensation of employees in this industry, 2024 (input-output tables): pay before tax plus employer National Insurance and pension contributions. The self-employed are not included."
+    },
+    {
+      "id": "wb-i-public",
+      "from": "i-public",
+      "to": "households",
+      "reveal": true,
+      "showFor": "from",
+      "value": "wagebill_public_services",
+      "label": [
+        "pay {wagebill_public_services}",
+        "{empjobs_public_services} employee jobs"
+      ],
+      "note": "Compensation of employees in this industry, 2024 (input-output tables): pay before tax plus employer National Insurance and pension contributions. The self-employed are not included."
+    },
+    {
+      "id": "wb-i-realestate",
+      "from": "i-realestate",
+      "to": "households",
+      "reveal": true,
+      "showFor": "from",
+      "value": "wagebill_real_estate",
+      "label": [
+        "pay {wagebill_real_estate}",
+        "{empjobs_real_estate} employee jobs"
+      ],
+      "note": "Compensation of employees in this industry, 2024 (input-output tables): pay before tax plus employer National Insurance and pension contributions. The self-employed are not included."
+    },
+    {
+      "id": "wb-i-construction",
+      "from": "i-construction",
+      "to": "households",
+      "reveal": true,
+      "showFor": "from",
+      "value": "wagebill_construction",
+      "label": [
+        "pay {wagebill_construction}",
+        "{empjobs_construction} employee jobs"
+      ],
+      "note": "Compensation of employees in this industry, 2024 (input-output tables): pay before tax plus employer National Insurance and pension contributions. The self-employed are not included."
+    },
+    {
+      "id": "wb-i-finance",
+      "from": "i-finance",
+      "to": "households",
+      "reveal": true,
+      "showFor": "from",
+      "value": "wagebill_finance",
+      "label": [
+        "pay {wagebill_finance}",
+        "{empjobs_finance} employee jobs"
+      ],
+      "note": "Compensation of employees in this industry, 2024 (input-output tables): pay before tax plus employer National Insurance and pension contributions. The self-employed are not included."
+    },
+    {
+      "id": "wb-i-infocomm",
+      "from": "i-infocomm",
+      "to": "households",
+      "reveal": true,
+      "showFor": "from",
+      "value": "wagebill_info_comm",
+      "label": [
+        "pay {wagebill_info_comm}",
+        "{empjobs_info_comm} employee jobs"
+      ],
+      "note": "Compensation of employees in this industry, 2024 (input-output tables): pay before tax plus employer National Insurance and pension contributions. The self-employed are not included."
+    },
+    {
+      "id": "wb-i-transport",
+      "from": "i-transport",
+      "to": "households",
+      "reveal": true,
+      "showFor": "from",
+      "value": "wagebill_transport",
+      "label": [
+        "pay {wagebill_transport}",
+        "{empjobs_transport} employee jobs"
+      ],
+      "note": "Compensation of employees in this industry, 2024 (input-output tables): pay before tax plus employer National Insurance and pension contributions. The self-employed are not included."
+    },
+    {
+      "id": "wb-i-mining",
+      "from": "i-mining",
+      "to": "households",
+      "reveal": true,
+      "showFor": "from",
+      "value": "wagebill_mining_energy",
+      "label": [
+        "pay {wagebill_mining_energy}",
+        "{empjobs_mining_energy} employee jobs"
+      ],
+      "note": "Compensation of employees in this industry, 2024 (input-output tables): pay before tax plus employer National Insurance and pension contributions. The self-employed are not included."
+    },
+    {
+      "id": "wb-i-other",
+      "from": "i-other",
+      "to": "households",
+      "reveal": true,
+      "showFor": "from",
+      "value": "wagebill_other",
+      "label": [
+        "pay {wagebill_other}",
+        "{empjobs_other} employee jobs"
+      ],
+      "note": "Compensation of employees in this industry, 2024 (input-output tables): pay before tax plus employer National Insurance and pension contributions. The self-employed are not included."
+    },
+    {
+      "id": "wb-i-accommodation",
+      "from": "i-accommodation",
+      "to": "households",
+      "reveal": true,
+      "showFor": "from",
+      "value": "wagebill_accommodation_food",
+      "label": [
+        "pay {wagebill_accommodation_food}",
+        "{empjobs_accommodation_food} employee jobs"
+      ],
+      "note": "Compensation of employees in this industry, 2024 (input-output tables): pay before tax plus employer National Insurance and pension contributions. The self-employed are not included."
+    },
+    {
+      "id": "wb-i-agriculture",
+      "from": "i-agriculture",
+      "to": "households",
+      "reveal": true,
+      "showFor": "from",
+      "value": "wagebill_agriculture",
+      "label": [
+        "pay {wagebill_agriculture}",
+        "{empjobs_agriculture} employee jobs"
+      ],
+      "note": "Compensation of employees in this industry, 2024 (input-output tables): pay before tax plus employer National Insurance and pension contributions. The self-employed are not included."
+    },
+    {
+      "id": "link-gov-public",
+      "from": "government",
+      "to": "i-public",
+      "kind": "detail",
+      "reveal": true,
+      "label": [
+        "pays for most public services"
+      ],
+      "note": "The NHS, state schools and councils are funded by taxes, so almost all of this industry is paid for by government."
+    },
+    {
+      "id": "link-banks-finance",
+      "from": "banks",
+      "to": "i-finance",
+      "kind": "detail",
+      "reveal": true,
+      "label": [
+        "banks and insurers are this industry"
+      ],
+      "note": "The banks, insurers and pension funds on the main map are the businesses in this industry."
+    },
+    {
+      "id": "link-economic-construction",
+      "from": "b-economic:bottom@0.8",
+      "to": "i-construction",
+      "kind": "detail",
+      "reveal": true,
+      "label": [
+        "roads, rail and HS2"
+      ],
+      "note": "Transport investment goes to construction firms."
+    },
+    {
+      "id": "link-infocomm-hightech",
+      "from": "i-infocomm",
+      "to": "i-hightech",
+      "kind": "detail",
+      "reveal": true,
+      "label": [
+        "IT and telecoms are tech"
+      ],
+      "note": "IT services and telecoms are part of both cards."
+    },
+    {
+      "id": "trade-link-i-manufacturing-x-pharma",
+      "from": "i-manufacturing",
+      "to": "x-pharma",
+      "reveal": true,
+      "tone": "violet",
+      "labelAt": 0.86,
+      "value": "exports_pharma",
+      "label": [
+        "medicines {exports_pharma}"
+      ],
+      "note": "Exports of this product (balance of payments), 2025. Products are not matched exactly to the industries that make them."
+    },
+    {
+      "id": "trade-link-i-manufacturing-x-machinery",
+      "from": "i-manufacturing",
+      "to": "x-machinery",
+      "reveal": true,
+      "tone": "violet",
+      "labelAt": 0.86,
+      "value": "exports_machinery",
+      "label": [
+        "machinery and engines {exports_machinery}"
+      ],
+      "note": "Exports of this product (balance of payments), 2025. Products are not matched exactly to the industries that make them."
+    },
+    {
+      "id": "trade-link-i-manufacturing-x-vehicles",
+      "from": "i-manufacturing",
+      "to": "x-vehicles",
+      "reveal": true,
+      "tone": "violet",
+      "labelAt": 0.86,
+      "value": "exports_road_vehicles",
+      "label": [
+        "cars and parts {exports_road_vehicles}"
+      ],
+      "note": "Exports of this product (balance of payments), 2025. Products are not matched exactly to the industries that make them."
+    },
+    {
+      "id": "trade-link-i-manufacturing-x-aerospace",
+      "from": "i-manufacturing",
+      "to": "x-aerospace",
+      "reveal": true,
+      "tone": "violet",
+      "labelAt": 0.86,
+      "value": "exports_other_transport",
+      "label": [
+        "aircraft and ships {exports_other_transport}"
+      ],
+      "note": "Exports of this product (balance of payments), 2025. Products are not matched exactly to the industries that make them."
+    },
+    {
+      "id": "trade-link-i-manufacturing-x-drinks",
+      "from": "i-manufacturing",
+      "to": "x-drinks",
+      "reveal": true,
+      "tone": "violet",
+      "labelAt": 0.86,
+      "value": "exports_food_drink",
+      "label": [
+        "food and drink {exports_food_drink}"
+      ],
+      "note": "Exports of this product (balance of payments), 2025. Products are not matched exactly to the industries that make them."
+    },
+    {
+      "id": "trade-link-i-mining-x-energy",
+      "from": "i-mining",
+      "to": "x-energy",
+      "reveal": true,
+      "tone": "violet",
+      "labelAt": 0.86,
+      "value": "exports_fuels",
+      "label": [
+        "oil and fuels {exports_fuels}"
+      ],
+      "note": "Exports of this product (balance of payments), 2025. Products are not matched exactly to the industries that make them."
+    },
+    {
+      "id": "trade-link-i-finance-x-finance",
+      "from": "i-finance",
+      "to": "x-finance",
+      "reveal": true,
+      "tone": "violet",
+      "labelAt": 0.86,
+      "value": "svc_exp_finance_insurance",
+      "label": [
+        "finance and insurance {svc_exp_finance_insurance}"
+      ],
+      "note": "Exports of this product (balance of payments), 2025. Products are not matched exactly to the industries that make them."
+    },
+    {
+      "id": "trade-link-i-business-x-business",
+      "from": "i-business",
+      "to": "x-business",
+      "reveal": true,
+      "tone": "violet",
+      "labelAt": 0.86,
+      "value": "svc_exp_business",
+      "label": [
+        "business services {svc_exp_business}"
+      ],
+      "note": "Exports of this product (balance of payments), 2025. Products are not matched exactly to the industries that make them."
+    },
+    {
+      "id": "trade-link-i-infocomm-x-ict",
+      "from": "i-infocomm",
+      "to": "x-ict",
+      "reveal": true,
+      "tone": "violet",
+      "labelAt": 0.86,
+      "value": "svc_exp_ict",
+      "label": [
+        "IT services {svc_exp_ict}"
+      ],
+      "note": "Exports of this product (balance of payments), 2025. Products are not matched exactly to the industries that make them."
+    },
+    {
+      "id": "trade-link-i-infocomm-x-culture",
+      "from": "i-infocomm",
+      "to": "x-culture",
+      "reveal": true,
+      "tone": "violet",
+      "labelAt": 0.86,
+      "value": "svc_exp_personal_cultural",
+      "label": [
+        "film, TV and music {svc_exp_personal_cultural}"
+      ],
+      "note": "Exports of this product (balance of payments), 2025. Products are not matched exactly to the industries that make them."
+    },
+    {
+      "id": "link-accommodation-tourism",
+      "from": "i-accommodation",
+      "to": "x-tourism",
+      "kind": "detail",
+      "reveal": true,
+      "label": [
+        "visitors"
+      ],
+      "note": "Visitors' spending goes largely to hotels, restaurants and shops."
+    },
+    {
+      "id": "link-fuel-refining",
+      "from": "m-fuel",
+      "to": "x-energy",
+      "kind": "detail",
+      "reveal": true,
+      "label": [
+        "refined and re-exported"
+      ],
+      "note": "Refineries such as Fawley and Stanlow process imported crude; some products are exported."
+    },
+    {
+      "id": "trade-link-households-m-travel",
+      "from": "s-abroad",
+      "to": "m-travel",
+      "kind": "detail",
+      "reveal": true,
+      "label": [
+        "holidays abroad"
+      ],
+      "note": "Spending abroad by UK residents is an import of travel services."
+    },
+    {
+      "id": "link-vehicles-parts",
+      "from": "m-vehicles",
+      "to": "x-vehicles",
+      "kind": "detail",
+      "reveal": true,
+      "label": [
+        "imported parts"
+      ],
+      "note": "Car plants import engines and parts and export finished cars."
+    },
+    {
+      "id": "sp-s-housing",
+      "from": "s-housing",
+      "to": "i-realestate",
+      "reveal": true,
+      "showFor": "from",
+      "value": "cons_housing",
+      "label": [
+        "{cons_housing}"
+      ],
+      "note": "Household spending on this product goes mainly to this industry. Spending is classified by product, so the match to industries is approximate."
+    },
+    {
+      "id": "sp-s-food",
+      "from": "s-food",
+      "to": "i-wholesale",
+      "reveal": true,
+      "showFor": "from",
+      "value": "cons_food_bev",
+      "label": [
+        "{cons_food_bev}"
+      ],
+      "note": "Household spending on this product goes mainly to this industry. Spending is classified by product, so the match to industries is approximate."
+    },
+    {
+      "id": "sp-s-restaurants",
+      "from": "s-restaurants",
+      "to": "i-accommodation",
+      "reveal": true,
+      "showFor": "from",
+      "value": "cons_restaurants_hotels",
+      "label": [
+        "{cons_restaurants_hotels}"
+      ],
+      "note": "Household spending on this product goes mainly to this industry. Spending is classified by product, so the match to industries is approximate."
+    },
+    {
+      "id": "sp-s-finance",
+      "from": "s-finance",
+      "to": "i-finance",
+      "reveal": true,
+      "showFor": "from",
+      "value": "cons_finance_insurance",
+      "label": [
+        "{cons_finance_insurance}"
+      ],
+      "note": "Household spending on this product goes mainly to this industry. Spending is classified by product, so the match to industries is approximate."
+    },
+    {
+      "id": "sp-s-recreation",
+      "from": "s-recreation",
+      "to": "i-other",
+      "reveal": true,
+      "showFor": "from",
+      "value": "cons_recreation",
+      "label": [
+        "{cons_recreation}"
+      ],
+      "note": "Household spending on this product goes mainly to this industry. Spending is classified by product, so the match to industries is approximate."
+    },
+    {
+      "id": "sp-s-health",
+      "from": "s-health",
+      "to": "i-public",
+      "reveal": true,
+      "showFor": "from",
+      "value": "cons_health",
+      "label": [
+        "{cons_health}"
+      ],
+      "note": "Household spending on this product goes mainly to this industry. Spending is classified by product, so the match to industries is approximate."
+    },
+    {
+      "id": "sp-s-furniture",
+      "from": "s-furniture",
+      "to": "i-wholesale",
+      "reveal": true,
+      "showFor": "from",
+      "value": "cons_furniture",
+      "label": [
+        "{cons_furniture}"
+      ],
+      "note": "Household spending on this product goes mainly to this industry. Spending is classified by product, so the match to industries is approximate."
+    },
+    {
+      "id": "sp-s-transport",
+      "from": "s-transport",
+      "to": "i-wholesale",
+      "reveal": true,
+      "showFor": "from",
+      "value": "cons_transport",
+      "label": [
+        "{cons_transport}"
+      ],
+      "note": "Household spending on this product goes mainly to this industry. Spending is classified by product, so the match to industries is approximate."
+    },
+    {
+      "id": "sp-s-personal",
+      "from": "s-personal",
+      "to": "i-other",
+      "reveal": true,
+      "showFor": "from",
+      "value": "cons_personal_care",
+      "label": [
+        "{cons_personal_care}"
+      ],
+      "note": "Household spending on this product goes mainly to this industry. Spending is classified by product, so the match to industries is approximate."
+    },
+    {
+      "id": "sp-s-communications",
+      "from": "s-communications",
+      "to": "i-infocomm",
+      "reveal": true,
+      "showFor": "from",
+      "value": "cons_communications",
+      "label": [
+        "{cons_communications}"
+      ],
+      "note": "Household spending on this product goes mainly to this industry. Spending is classified by product, so the match to industries is approximate."
+    },
+    {
+      "id": "sp-s-education",
+      "from": "s-education",
+      "to": "i-public",
+      "reveal": true,
+      "showFor": "from",
+      "value": "cons_education",
+      "label": [
+        "{cons_education}"
+      ],
+      "note": "Household spending on this product goes mainly to this industry. Spending is classified by product, so the match to industries is approximate."
+    },
+    {
+      "id": "sp-s-alcohol",
+      "from": "s-alcohol",
+      "to": "i-wholesale",
+      "reveal": true,
+      "showFor": "from",
+      "value": "cons_alcohol_tobacco",
+      "label": [
+        "{cons_alcohol_tobacco}"
+      ],
+      "note": "Household spending on this product goes mainly to this industry. Spending is classified by product, so the match to industries is approximate."
+    },
+    {
+      "id": "sp-s-abroad",
+      "from": "s-abroad",
+      "to": "rest-of-world",
+      "reveal": true,
+      "showFor": "from",
+      "value": "cons_abroad",
+      "label": [
+        "{cons_abroad}"
+      ],
+      "note": "Spending abroad goes to foreign businesses."
+    },
+    {
+      "id": "sp-s-clothing",
+      "from": "s-clothing",
+      "to": "m-consumer",
+      "kind": "detail",
+      "reveal": true,
+      "label": [
+        "mostly imported"
+      ],
+      "note": "Most clothing and footwear sold in the UK is imported."
+    },
+    {
+      "id": "mg-banks-new",
+      "from": "banks",
+      "to": "h-new",
+      "reveal": true,
+      "value": "new_mortgages_volume_2025",
+      "label": [
+        "lends {new_mortgages_volume_2025}"
+      ],
+      "note": "Gross mortgage advances in 2025 (MLAR)."
+    },
+    {
+      "id": "mg-build-construction",
+      "from": "h-build",
+      "to": "i-construction",
+      "kind": "detail",
+      "reveal": true,
+      "label": [
+        "house builders"
+      ],
+      "note": "New homes are built by construction firms such as Barratt Redrow, Persimmon and Taylor Wimpey and by smaller builders."
+    },
+    {
+      "id": "mg-rental-realestate",
+      "from": "h-rental",
+      "to": "i-realestate",
+      "kind": "detail",
+      "reveal": true,
+      "label": [
+        "rent {cons_housing_rent_paid}"
+      ],
+      "note": "Rent paid by tenants (private and social) goes to landlords, counted in real estate."
+    },
+    {
+      "id": "mg-btl-banks",
+      "from": "banks",
+      "to": "h-btl",
+      "kind": "detail",
+      "reveal": true,
+      "label": [
+        "buy-to-let loans"
+      ],
+      "note": "Buy-to-let mortgages are lent by banks and specialist lenders."
+    },
+    {
+      "id": "mg-fixed-banks",
+      "from": "banks",
+      "to": "h-fixed",
+      "kind": "detail",
+      "reveal": true,
+      "label": [
+        "fixed-rate deals"
+      ],
+      "note": "Banks fund fixed-rate mortgages in the swap market, so new fixed rates follow expected Bank Rate."
+    },
+    {
+      "id": "mg-gov-social",
+      "from": "government",
+      "to": "h-social",
+      "kind": "detail",
+      "reveal": true,
+      "label": [
+        "housing benefit and grants"
+      ],
+      "note": "Government grants fund new social housing, and Housing Benefit and the Universal Credit housing element help tenants pay rent."
+    },
+    {
+      "id": "ai-vc",
+      "from": "rest-of-world:right@0.7",
+      "to": "i-hightech:left@0.6",
+      "lens": "ai",
+      "tone": "blue",
+      "labelAt": 0.5,
+      "bend": 260,
+      "label": [
+        "AI start-ups raised {ai_capital_raised_2025}"
+      ],
+      "value": "ai_capital_raised_2025",
+      "note": "Private investment raised by dedicated UK AI companies in 2025 (DSIT AI sector study, Beauhurst data), much of it from investors abroad."
+    },
+    {
+      "id": "ai-sector-link",
+      "from": "ai-sector:bottom@0.5",
+      "to": "i-hightech:top@0.5",
+      "lens": "ai",
+      "tone": "blue",
+      "kind": "detail",
+      "label": [
+        "AI companies"
+      ],
+      "note": "DSIT experimental estimates, not official statistics."
+    },
+    {
+      "id": "ai-leak",
+      "from": "i-hightech:top@0.95",
+      "to": "ai-datacentres:bottom@0.15",
+      "lens": "ai",
+      "tone": "violet",
+      "labelAt": 0.7,
+      "labelOffset": [
+        120,
+        0
+      ],
+      "label": "cloud, licences, profits abroad",
+      "note": "Cloud and software services, licences and the profits of foreign-owned firms leave the economy: {ict_services_imports} of IT services and {ip_charges_imports} of licence fees in 2025."
+    }
+  ],
+  "groups": [
+    {
+      "id": "budget",
+      "title": "Budget",
+      "subtitle": "Where government money goes · 2024",
+      "tone": "blue",
+      "layout": {
+        "side": "top",
+        "cols": 4,
+        "order": [
+          "b-welfare",
+          "b-health",
+          "b-education",
+          "b-admin",
+          "b-economic",
+          "b-other",
+          "b-defense",
+          "b-interest"
+        ]
+      },
+      "x": 267,
+      "y": -728,
+      "w": 1336,
+      "h": 548
+    },
+    {
+      "id": "industries",
+      "title": "Industries",
+      "subtitle": "Value added by industry · 2024",
+      "tone": "green",
+      "layout": {
+        "side": "right",
+        "cols": 3,
+        "order": [
+          "i-hightech",
+          "i-public",
+          "i-business",
+          "i-realestate",
+          "i-wholesale",
+          "i-manufacturing",
+          "i-finance",
+          "i-infocomm",
+          "i-construction",
+          "i-mining",
+          "i-transport",
+          "i-other",
+          "i-accommodation",
+          "i-agriculture"
+        ]
+      },
+      "x": 2050,
+      "y": -69,
+      "w": 1012,
+      "h": 1208
+    },
+    {
+      "id": "exports",
+      "title": "Exports",
+      "subtitle": "What the UK sells abroad · 2025",
+      "tone": "violet",
+      "layout": {
+        "side": "bottom",
+        "cols": 4,
+        "order": [
+          "x-goods",
+          "x-pharma",
+          "x-machinery",
+          "x-vehicles",
+          "x-aerospace",
+          "x-energy",
+          "x-drinks",
+          "x-services",
+          "x-finance",
+          "x-business",
+          "x-ict",
+          "x-ip",
+          "x-culture",
+          "x-tourism"
+        ]
+      },
+      "x": 171,
+      "y": 1250,
+      "w": 1336,
+      "h": 988
+    },
+    {
+      "id": "imports",
+      "title": "Imports",
+      "subtitle": "What the UK buys abroad · 2025",
+      "tone": "violet",
+      "layout": {
+        "side": "bottom",
+        "cols": 4,
+        "order": [
+          "m-goods",
+          "m-electronics",
+          "m-vehicles",
+          "m-food",
+          "m-machinery",
+          "m-chemicals",
+          "m-consumer",
+          "m-fuel",
+          "m-services",
+          "m-business",
+          "m-travel",
+          "m-ip",
+          "m-ict"
+        ]
+      },
+      "x": 1555,
+      "y": 1250,
+      "w": 1336,
+      "h": 988
+    },
+    {
+      "id": "spending",
+      "title": "Household spending",
+      "subtitle": "What households buy · 2025",
+      "tone": "blue",
+      "layout": {
+        "side": "left",
+        "cols": 3
+      },
+      "x": -1192,
+      "y": -69,
+      "w": 1012,
+      "h": 1208
+    },
+    {
+      "id": "mortgages",
+      "title": "Homes and mortgages",
+      "subtitle": "Who owns, who rents, who lends · 2025 unless marked",
+      "tone": "amber",
+      "layout": {
+        "side": "left",
+        "cols": 3,
+        "order": [
+          "h-owners",
+          "h-rental",
+          "h-social",
+          "h-debt",
+          "h-fixed",
+          "h-new",
+          "h-costs",
+          "h-rules",
+          "h-prices",
+          "h-afford",
+          "h-build",
+          "h-btl"
+        ]
+      },
+      "x": -1288,
+      "y": 1235,
+      "w": 1012,
+      "h": 988
+    }
+  ],
+  "about": {
+    "intro": [
+      "A map of how money moves through the UK economy: between households, businesses, government, banks and pension funds, and the rest of the world, and down into the budget, industries, trade, household spending and homes.",
+      "Figures are for calendar 2025 unless marked and come from official open data, mostly the ONS (Blue Book 2026, Pink Book, public sector finances, labour market statistics), the Bank of England, DWP and the OBR. Click any box or flow to see its sources."
+    ],
+    "sources": [
+      {
+        "name": "ONS · UK National Accounts, The Blue Book 2026 time series",
+        "url": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/datasets/bluebook",
+        "what": "GDP, sector accounts, household income, saving, debt and net worth"
+      },
+      {
+        "name": "ONS · Public sector finances time series (PUSF)",
+        "url": "https://www.ons.gov.uk/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinances",
+        "what": "Taxes by type, net borrowing, net debt, debt interest, Bank of England APF"
+      },
+      {
+        "name": "ONS · Maastricht supplementary tables (EDP)",
+        "url": "https://www.ons.gov.uk/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/maastrichtsupplementarytablestimeseries",
+        "what": "General government revenue, spending, deficit and gross debt, calendar 2025"
+      },
+      {
+        "name": "OECD · Government expenditure by function (COFOG), United Kingdom, 2024",
+        "url": "https://sdmx.oecd.org/public/rest/data/OECD.SDD.NAD,DSD_NASEC10@DF_TABLE11,1.1/A.GBR.S13...........?startPeriod=2024&endPeriod=2024&format=csvfilewithlabels",
+        "what": "Budget by function, split into wages, purchases, benefits and subsidies (ONS data)"
+      },
+      {
+        "name": "ONS · Supply and use tables and input-output analytical tables 2024",
+        "url": "https://www.ons.gov.uk/economy/nationalaccounts/supplyandusetables/datasets/ukinputoutputanalyticaltablesindustrybyindustry",
+        "what": "Value added and pay by industry; ripple effects"
+      },
+      {
+        "name": "ONS · Workforce jobs (JOBS02), ASHE 2025, Labour Force Survey, Annual Population Survey",
+        "url": "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/datasets/workforcejobsbyindustryjobs02",
+        "what": "Jobs and pay by industry; employment; occupations for the AI lens"
+      },
+      {
+        "name": "ONS · UK trade (MRET) and Pink Book 2026",
+        "url": "https://www.ons.gov.uk/economy/nationalaccounts/balanceofpayments/datasets/tradeingoodsmretsallbopeu2013timeseriesspreadsheet",
+        "what": "Exports and imports by product and partner, current account, investment income, FDI"
+      },
+      {
+        "name": "ONS · Consumer trends",
+        "url": "https://www.ons.gov.uk/economy/nationalaccounts/satelliteaccounts/datasets/consumertrends",
+        "what": "Household spending by purpose"
+      },
+      {
+        "name": "Bank of England · Database and MLAR statistics",
+        "url": "https://www.bankofengland.co.uk/statistics/mortgage-lenders-and-administrators/2025/2025-q4",
+        "what": "Exchange rate, Bank Rate, mortgages, lending, Financial Stability Report"
+      },
+      {
+        "name": "DWP · Benefit expenditure and caseload tables, Autumn 2026",
+        "url": "https://www.gov.uk/government/publications/benefit-expenditure-and-caseload-tables-2026",
+        "what": "State Pension, Universal Credit, disability benefits (2025-26)"
+      },
+      {
+        "name": "MHCLG · English Housing Survey 2024-25 and housing supply",
+        "url": "https://www.gov.uk/government/statistics/chapters-for-english-housing-survey-2024-to-2025-headline-findings-on-demographics-and-household-resilience/chapter-1-profile-of-households-and-dwellings",
+        "what": "Tenure; net additional dwellings"
+      },
+      {
+        "name": "HM Land Registry · UK House Price Index; ONS private rents and affordability",
+        "url": "https://landregistry.data.gov.uk/app/ukhpi",
+        "what": "House prices, rents, price-to-earnings"
+      },
+      {
+        "name": "OBR · Fiscal multipliers",
+        "url": "https://articles.obr.uk/dynamic-scoring-of-policy-measures-in-obr-forecasts/index.html",
+        "what": "Multipliers"
+      },
+      {
+        "name": "NATO · Defence expenditure of NATO countries 2014-2025",
+        "url": "https://nato.int/content/dam/nato/webready/documents/finance/def-exp-2025-en.pdf",
+        "what": "Defence spending"
+      }
+    ],
+    "caveats": [
+      "UK public finances run April to March. Most figures here are calendar 2025; benefits from DWP and housing supply are for 2025-26 and marked.",
+      "Spending by function (the budget group) is for 2024, and industry value added and pay for 2024, the latest years published; everything else on the main map is 2025 unless marked.",
+      "Social protection is a bigger function than health, but the NHS is the biggest single public service and employer.",
+      "Debt interest includes the inflation uplift on index-linked gilts. The cost of the Bank of England's quantitative easing (interest on reserves) falls on the Treasury but sits outside general government.",
+      "Industry cards count jobs (workforce jobs), not people. Pay is ASHE mean gross pay per employee job, part-timers included, before tax.",
+      "Household debt includes student loans owed to government. Tenure shares are for England.",
+      "The tech sector, ripple effects and AI exposure are calculated here from published figures and marked as derived or Estimate.",
+      "Flows are gross amounts from different accounts and dates, so they do not add up to a balanced total."
+    ]
+  },
+  "lenses": [
+    {
+      "id": "ai",
+      "button": "AI impact",
+      "buttonShort": "AI",
+      "icon": "trending-up-down",
+      "title": "AI in the UK economy",
+      "intro": [
+        "Where AI money comes in, where it spreads, where it leaks abroad, and whose jobs it reaches.",
+        "The cards and flows that carry the story stay lit, and the two cards marked AI exist only here. Industry cards show the share of jobs highly exposed to AI."
+      ],
+      "highlight": {
+        "nodes": [
+          "rest-of-world",
+          "businesses",
+          "households",
+          "government",
+          "banks",
+          "industries",
+          "x-ict",
+          "x-ip",
+          "x-business",
+          "m-electronics",
+          "m-ict",
+          "m-ip"
+        ],
+        "edges": [
+          "fdi",
+          "trade",
+          "income-abroad",
+          "wages",
+          "household-taxes",
+          "business-taxes",
+          "industries-detail",
+          "exports-detail",
+          "imports-detail",
+          "wb-i-hightech",
+          "wb-i-infocomm",
+          "link-infocomm-hightech",
+          "trade-link-i-infocomm-x-ict",
+          "trade-link-i-business-x-business"
+        ]
+      },
+      "overlays": {
+        "i-manufacturing": {
+          "bar": "ai_exposure_manufacturing",
+          "barText": "{ai_exposure_manufacturing} of jobs highly exposed",
+          "stats": [
+            {
+              "label": "Jobs in highly exposed occupations",
+              "value": "{ai_exposed_persons_manufacturing}",
+              "note": "estimate"
+            },
+            {
+              "label": "Exposed and at risk of replacement",
+              "value": "{ai_replace_manufacturing}",
+              "note": "share of all jobs, estimate"
+            }
+          ],
+          "body": []
+        },
+        "i-construction": {
+          "bar": "ai_exposure_construction",
+          "barText": "{ai_exposure_construction} of jobs highly exposed",
+          "stats": [
+            {
+              "label": "Jobs in highly exposed occupations",
+              "value": "{ai_exposed_persons_construction}",
+              "note": "estimate"
+            },
+            {
+              "label": "Exposed and at risk of replacement",
+              "value": "{ai_replace_construction}",
+              "note": "share of all jobs, estimate"
+            },
+            {
+              "label": "Construction firms using AI, June 2026",
+              "value": "{ai_firms_using_construction}",
+              "note": "ONS BICS"
+            }
+          ],
+          "body": []
+        },
+        "i-wholesale": {
+          "bar": "ai_exposure_trade",
+          "barText": "{ai_exposure_trade} of jobs highly exposed (shared estimate)",
+          "stats": [
+            {
+              "label": "Jobs in highly exposed occupations",
+              "value": "{ai_exposed_persons_wholesale_retail}",
+              "note": "estimate"
+            },
+            {
+              "label": "Exposed and at risk of replacement",
+              "value": "{ai_replace_trade}",
+              "note": "share of all jobs, estimate"
+            }
+          ],
+          "body": [
+            "There is no separate estimate for this industry: the bar shows one estimate for trade, hotels and restaurants together."
+          ]
+        },
+        "i-accommodation": {
+          "bar": "ai_exposure_trade",
+          "barText": "{ai_exposure_trade} of jobs highly exposed (shared estimate)",
+          "stats": [
+            {
+              "label": "Jobs in highly exposed occupations",
+              "value": "{ai_exposed_persons_accommodation_food}",
+              "note": "estimate"
+            },
+            {
+              "label": "Exposed and at risk of replacement",
+              "value": "{ai_replace_trade}",
+              "note": "share of all jobs, estimate"
+            }
+          ],
+          "body": [
+            "There is no separate estimate for this industry: the bar shows one estimate for trade, hotels and restaurants together."
+          ]
+        },
+        "i-infocomm": {
+          "bar": "ai_exposure_info_comm",
+          "barText": "{ai_exposure_info_comm} of jobs highly exposed (shared estimate)",
+          "stats": [
+            {
+              "label": "Jobs in highly exposed occupations",
+              "value": "{ai_exposed_persons_info_comm}",
+              "note": "estimate"
+            },
+            {
+              "label": "Exposed and at risk of replacement",
+              "value": "{ai_replace_info_comm}",
+              "note": "share of all jobs, estimate"
+            },
+            {
+              "label": "Firms using AI, June 2026",
+              "value": "{ai_firms_using_information_communication}",
+              "note": "ONS BICS"
+            }
+          ],
+          "body": [
+            "There is no separate estimate for this industry: the bar shows one estimate for transport and communication together."
+          ]
+        },
+        "i-transport": {
+          "bar": "ai_exposure_transport",
+          "barText": "{ai_exposure_transport} of jobs highly exposed (shared estimate)",
+          "stats": [
+            {
+              "label": "Jobs in highly exposed occupations",
+              "value": "{ai_exposed_persons_transport}",
+              "note": "estimate"
+            },
+            {
+              "label": "Exposed and at risk of replacement",
+              "value": "{ai_replace_transport}",
+              "note": "share of all jobs, estimate"
+            }
+          ],
+          "body": [
+            "There is no separate estimate for this industry: the bar shows one estimate for transport and communication together."
+          ]
+        },
+        "i-finance": {
+          "bar": "ai_exposure_finance",
+          "barText": "{ai_exposure_finance} of jobs highly exposed (shared estimate)",
+          "stats": [
+            {
+              "label": "Jobs in highly exposed occupations",
+              "value": "{ai_exposed_persons_finance}",
+              "note": "estimate"
+            },
+            {
+              "label": "Exposed and at risk of replacement",
+              "value": "{ai_replace_finance}",
+              "note": "share of all jobs, estimate"
+            }
+          ],
+          "body": [
+            "There is no separate estimate for this industry: the bar shows one estimate for finance, real estate and business services together."
+          ]
+        },
+        "i-realestate": {
+          "bar": "ai_exposure_real_estate",
+          "barText": "{ai_exposure_real_estate} of jobs highly exposed (shared estimate)",
+          "stats": [
+            {
+              "label": "Jobs in highly exposed occupations",
+              "value": "{ai_exposed_persons_real_estate}",
+              "note": "estimate"
+            },
+            {
+              "label": "Exposed and at risk of replacement",
+              "value": "{ai_replace_real_estate}",
+              "note": "share of all jobs, estimate"
+            }
+          ],
+          "body": [
+            "There is no separate estimate for this industry: the bar shows one estimate for finance, real estate and business services together."
+          ]
+        },
+        "i-business": {
+          "bar": "ai_exposure_business_services",
+          "barText": "{ai_exposure_business_services} of jobs highly exposed (shared estimate)",
+          "stats": [
+            {
+              "label": "Jobs in highly exposed occupations",
+              "value": "{ai_exposed_persons_business_services}",
+              "note": "estimate"
+            },
+            {
+              "label": "Exposed and at risk of replacement",
+              "value": "{ai_replace_business_services}",
+              "note": "share of all jobs, estimate"
+            }
+          ],
+          "body": [
+            "There is no separate estimate for this industry: the bar shows one estimate for finance, real estate and business services together."
+          ]
+        },
+        "i-public": {
+          "bar": "ai_exposure_public_services",
+          "barText": "{ai_exposure_public_services} of jobs highly exposed (shared estimate)",
+          "stats": [
+            {
+              "label": "Jobs in highly exposed occupations",
+              "value": "{ai_exposed_persons_public_services}",
+              "note": "estimate"
+            },
+            {
+              "label": "Exposed and at risk of replacement",
+              "value": "{ai_replace_public_services}",
+              "note": "share of all jobs, estimate"
+            }
+          ],
+          "body": [
+            "Highly exposed, but mostly doctors, nurses, teachers and managers, whom AI is more likely to help than replace."
+          ]
+        },
+        "i-mining": {
+          "bar": "ai_exposure_mining_energy",
+          "barText": "{ai_exposure_mining_energy} of jobs highly exposed",
+          "stats": [
+            {
+              "label": "Jobs in highly exposed occupations",
+              "value": "{ai_exposed_persons_mining_energy}",
+              "note": "estimate"
+            },
+            {
+              "label": "Exposed and at risk of replacement",
+              "value": "{ai_replace_mining_energy}",
+              "note": "share of all jobs, estimate"
+            }
+          ],
+          "body": []
+        },
+        "i-other": {
+          "bar": "ai_exposure_other",
+          "barText": "{ai_exposure_other} of jobs highly exposed",
+          "stats": [
+            {
+              "label": "Jobs in highly exposed occupations",
+              "value": "{ai_exposed_persons_other}",
+              "note": "estimate"
+            },
+            {
+              "label": "Exposed and at risk of replacement",
+              "value": "{ai_replace_other}",
+              "note": "share of all jobs, estimate"
+            }
+          ],
+          "body": []
+        },
+        "i-agriculture": {
+          "bar": "ai_exposure_agriculture",
+          "barText": "{ai_exposure_agriculture} of jobs highly exposed",
+          "stats": [
+            {
+              "label": "Jobs in highly exposed occupations",
+              "value": "{ai_exposed_persons_agriculture}",
+              "note": "estimate"
+            },
+            {
+              "label": "Exposed and at risk of replacement",
+              "value": "{ai_replace_agriculture}",
+              "note": "share of all jobs, estimate"
+            }
+          ],
+          "body": []
+        },
+        "i-hightech": {
+          "stats": [
+            {
+              "label": "Tech value added, 2024",
+              "value": "{va_hightech_2024}"
+            },
+            {
+              "label": "AI companies' value added, 2025",
+              "value": "{ai_sector_gva_2025}",
+              "note": "DSIT, experimental"
+            },
+            {
+              "label": "AI start-up investment, 2025",
+              "value": "{ai_capital_raised_2025}",
+              "note": "DSIT/Beauhurst"
+            }
+          ],
+          "body": [
+            "Much of the AI UK firms use is bought as a service from US cloud providers."
+          ]
+        },
+        "households": {
+          "bar": "ai_exposed_share_total",
+          "barText": "{ai_exposed_persons_total} jobs in AI-exposed occupations · {ai_exposed_share_total}",
+          "body": [
+            "By our estimate, following the IMF's method, {ai_exposed_share_total} of workers are in jobs highly exposed to AI, because so many work as managers, professionals and administrators. For most AI is more likely to help: {ai_helped_share_total} of all workers are likely helped and {ai_replace_share_total} are exposed with a real risk of replacement, mostly administrative and business jobs.",
+            "Women are more exposed than men ({ai_exposed_share_women} against {ai_exposed_share_men}), because more of them work in administrative, teaching and health jobs."
+          ],
+          "stats": [
+            {
+              "label": "Jobs in exposed occupations",
+              "value": "{ai_exposed_persons_total}",
+              "note": "estimate"
+            },
+            {
+              "label": "Likely helped",
+              "value": "{ai_helped_persons_total}",
+              "note": "estimate"
+            },
+            {
+              "label": "At risk of replacement",
+              "value": "{ai_replace_persons_total}",
+              "note": "estimate"
+            },
+            {
+              "label": "Pay in exposed jobs",
+              "value": "{ai_exposed_wagebill_total}",
+              "note": "estimate, 2024 pay"
+            }
+          ]
+        },
+        "government": {
+          "body": [
+            "Income tax on pay in AI-exposed jobs is roughly {ai_income_tax_exposed} a year. If AI replaced some of those jobs and profits rose instead, more would come back as corporation tax and less as income tax and National Insurance."
+          ],
+          "stats": [
+            {
+              "label": "Income tax linked to exposed jobs",
+              "value": "{ai_income_tax_exposed}",
+              "note": "estimate"
+            }
+          ]
+        }
+      },
+      "steps": [
+        {
+          "id": "in",
+          "title": "Money in: start-ups and labs",
+          "focus": [
+            "ai-sector",
+            "i-hightech",
+            "i-infocomm"
+          ],
+          "body": [
+            "AI money reaches the UK through investors in start-ups and through foreign firms' research labs. Dedicated AI companies raised {ai_capital_raised_2025} in 2025, more than double 2024, by the government's AI sector study.",
+            "The study counts {ai_sector_companies_2025} AI companies employing {ai_sector_employment_2025} people in AI work. These are experimental estimates."
+          ],
+          "stats": [
+            {
+              "label": "AI investment raised",
+              "value": "{ai_capital_raised_2025}",
+              "note": "DSIT/Beauhurst"
+            },
+            {
+              "label": "AI-related value added",
+              "value": "{ai_sector_gva_2025}",
+              "note": "DSIT, experimental"
+            },
+            {
+              "label": "IT services exports",
+              "value": "{svc_exp_ict}"
+            },
+            {
+              "label": "Licence and royalty exports",
+              "value": "{svc_exp_ip_charges}"
+            }
+          ]
+        },
+        {
+          "id": "spread",
+          "title": "Spreads: wages, taxes and AI use",
+          "focus": [
+            "i-hightech",
+            "i-infocomm",
+            "households",
+            "government"
+          ],
+          "body": [
+            "Tech industries added {va_hightech_2024} in 2024; their {employees_hightech_2025} employees earned on average {wage_hightech_2025} a month, against {wage_total_2025} across the economy.",
+            "{ai_firms_using_2025} of UK businesses said they used AI in late 2025, and {ai_firms_using_2026} of firms with ten or more staff by mid-2026, {ai_firms_using_information_communication} in information and communication.",
+            "Wages come back as income tax and National Insurance, profits as corporation tax."
+          ],
+          "stats": [
+            {
+              "label": "Tech value added, 2024",
+              "value": "{va_hightech_2024}",
+              "note": "our aggregate"
+            },
+            {
+              "label": "Firms using AI, late 2025",
+              "value": "{ai_firms_using_2025}",
+              "note": "ONS BICS"
+            },
+            {
+              "label": "Firms using AI, mid-2026",
+              "value": "{ai_firms_using_2026}",
+              "note": "10+ staff"
+            },
+            {
+              "label": "Large firms using AI",
+              "value": "{ai_firms_using_large}",
+              "note": "mid-2026"
+            }
+          ]
+        },
+        {
+          "id": "leak",
+          "title": "Leaks: cloud, licences and owners abroad",
+          "focus": [
+            "ai-datacentres",
+            "m-ict",
+            "m-ip",
+            "rest-of-world"
+          ],
+          "body": [
+            "AI arrives mostly as a service. The UK bought {ict_services_imports} of IT services and paid {ip_charges_imports} of licence fees abroad in 2025; electronics and chips worth {hightech_goods_imports} were imported.",
+            "Unlike most countries, the UK sells more IT services and licences than it buys, but foreign owners of UK firms took {fdi_income_payments} of profits in 2025."
+          ],
+          "stats": [
+            {
+              "label": "IT services imported",
+              "value": "{ict_services_imports}"
+            },
+            {
+              "label": "Licence fees paid",
+              "value": "{ip_charges_imports}"
+            },
+            {
+              "label": "Electronics imports",
+              "value": "{hightech_goods_imports}"
+            },
+            {
+              "label": "Profits to foreign owners",
+              "value": "{fdi_income_payments}"
+            }
+          ]
+        },
+        {
+          "id": "jobs",
+          "title": "Jobs: who is exposed",
+          "focus": [
+            "industries"
+          ],
+          "body": [
+            "By our estimate {ai_exposed_share_total} of workers are in jobs highly exposed to AI, about {ai_exposed_persons_total} jobs. For most AI is more likely to help: {ai_helped_share_total} of all workers are likely helped and {ai_replace_share_total}, about {ai_replace_persons_total} jobs, are exposed with a real risk of replacement.",
+            "Exposure is highest in finance and business services ({ai_exposure_finance}) and public services ({ai_exposure_public_services}), lowest in agriculture ({ai_exposure_agriculture}) and in shops, hotels and restaurants ({ai_exposure_trade})."
+          ],
+          "stats": [
+            {
+              "label": "Jobs in exposed occupations",
+              "value": "{ai_exposed_persons_total}",
+              "note": "estimate"
+            },
+            {
+              "label": "Likely helped",
+              "value": "{ai_helped_persons_total}",
+              "note": "estimate"
+            },
+            {
+              "label": "At risk of replacement",
+              "value": "{ai_replace_persons_total}",
+              "note": "estimate"
+            },
+            {
+              "label": "Firms using AI",
+              "value": "{ai_firms_using_2025}"
+            }
+          ]
+        }
+      ],
+      "scenario": {
+        "title": "What if AI pays off",
+        "label": "Output gain in AI-exposed jobs",
+        "max": 5,
+        "step": 0.25,
+        "body": [
+          "Suppose AI lets people in exposed jobs produce more in the same hours. For comparison, the OECD puts AI's boost to annual labour-productivity growth in high-exposure G7 economies such as the UK between {ai_productivity_low} and {ai_productivity_high} over ten years. That is not a forecast for 2025."
+        ],
+        "sectors": [
+          {
+            "node": "i-manufacturing",
+            "va": "va_manufacturing",
+            "exposure": "ai_exposure_manufacturing",
+            "wagebill": "wagebill_manufacturing"
+          },
+          {
+            "node": "i-construction",
+            "va": "va_construction",
+            "exposure": "ai_exposure_construction",
+            "wagebill": "wagebill_construction"
+          },
+          {
+            "node": "i-wholesale",
+            "va": "va_wholesale_retail",
+            "exposure": "ai_exposure_trade",
+            "wagebill": "wagebill_wholesale_retail"
+          },
+          {
+            "node": "i-accommodation",
+            "va": "va_accommodation_food",
+            "exposure": "ai_exposure_trade",
+            "wagebill": "wagebill_accommodation_food"
+          },
+          {
+            "node": "i-infocomm",
+            "va": "va_info_comm",
+            "exposure": "ai_exposure_info_comm",
+            "wagebill": "wagebill_info_comm"
+          },
+          {
+            "node": "i-transport",
+            "va": "va_transport",
+            "exposure": "ai_exposure_transport",
+            "wagebill": "wagebill_transport"
+          },
+          {
+            "node": "i-finance",
+            "va": "va_finance",
+            "exposure": "ai_exposure_finance",
+            "wagebill": "wagebill_finance"
+          },
+          {
+            "node": "i-business",
+            "va": "va_business_services",
+            "exposure": "ai_exposure_business_services",
+            "wagebill": "wagebill_business_services"
+          },
+          {
+            "node": "i-mining",
+            "va": "va_mining_energy",
+            "exposure": "ai_exposure_mining_energy",
+            "wagebill": "wagebill_mining_energy"
+          },
+          {
+            "node": "i-other",
+            "va": "va_other",
+            "exposure": "ai_exposure_other",
+            "wagebill": "wagebill_other"
+          },
+          {
+            "node": "i-agriculture",
+            "va": "va_agriculture",
+            "exposure": "ai_exposure_agriculture",
+            "wagebill": "wagebill_agriculture"
+          }
+        ],
+        "incomeTaxRate": [
+          "income_tax_on_wages",
+          "compensation_of_employees_total"
+        ],
+        "corporateTaxRate": [
+          "corporate_tax",
+          "gross_operating_surplus_and_mixed_income"
+        ],
+        "importContent": "io_import_content_industry_it_services",
+        "domesticValueAdded": "io_domestic_va_share_industry_it_services",
+        "targets": {
+          "wages": "households",
+          "tax": "government",
+          "profits": "businesses",
+          "imports": "ai-datacentres"
+        },
+        "note": "A scenario, not a forecast: one year, first round only, on 2024 value added. It leaves out job losses, prices and who captures the gain. Several industries share one exposure estimate (trade with hotels and restaurants; transport with information and communication; finance with business services). The wage part uses compensation of employees, and the operating surplus includes the self-employed. Real estate, public services and tech are left out of the totals (see their cards)."
+      },
+      "method": [
+        "Exposure: our estimate. No UK agency publishes AI exposure by industry, so we apply the IMF's occupation framework (managers, professionals, associate professionals and administrative staff are highly exposed; administrative staff, business professionals and business associate professionals are at risk of replacement) to the ONS Annual Population Survey 2025, which crosses occupation with nine industry groups: {ai_exposed_share_total} of workers in all.",
+        "Exposure measures what AI could technically do, not what it will do to jobs.",
+        "Firms using AI: ONS Business Insights and Conditions Survey (official statistics in development).",
+        "AI sector: DSIT's Artificial Intelligence sector study 2025, marked Industry data because it is modelled from company data.",
+        "What-if: extra value added = gain × exposed share × the industry's 2024 value added. The wage part follows each industry's compensation ÷ value added; the rest is profit. Taxes use average rates (income tax ÷ compensation of employees; corporation tax ÷ operating surplus). Extra imports use the import content of IT services (input-output table 2024).",
+        "Figures marked Estimate are derived here; Industry data comes from non-official sources. Everything else is official."
+      ]
+    }
+  ]
+}
