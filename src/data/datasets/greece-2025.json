@@ -6103,6 +6103,39 @@
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nasa_10_nf_tr?geo=EL&time=2025&unit=CP_MEUR&na_item=D1&na_item=B8G&na_item=B6G&na_item=D8&na_item=D61&na_item=D62&na_item=D5&na_item=D4&na_item=B2A3G&sector=S13&sector=S11&sector=S12&sector=S14_S15&sector=S1&direct=PAID&direct=RECV",
       "derived": true,
       "tier": "official"
+    },
+    "italy_debt_pct_gdp_2025": {
+      "label": "Italy: government debt (% of GDP)",
+      "value": 136.7,
+      "unit": "percent",
+      "basis": "General government gross debt (Maastricht), end-2025; the second-highest ratio in the EU after Greece (145.4%)",
+      "source": "Eurostat gov_10dd_edpt1, all EU countries, GD, PC_GDP",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10dd_edpt1?time=2025&unit=PC_GDP&sector=S13&na_item=GD",
+      "note": "Ranking of all 27 member states in the same table: Greece 145.4, Italy 136.7, France 115.7, Belgium 108.1, Spain 100.5.",
+      "derived": false,
+      "tier": "official"
+    },
+    "eu_hotels_restaurants_share_gva_2025": {
+      "label": "EU: hotels and restaurants, share of value added",
+      "value": 2.9,
+      "unit": "percent",
+      "basis": "Accommodation and food services (I) / total gross value added, EU-27, current prices, 2025",
+      "source": "Eurostat nama_10_a64, EU27_2020, B1G, CP_MEUR",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_a64?geo=EU27_2020&time=2025&unit=CP_MEUR&na_item=B1G&nace_r2=TOTAL&nace_r2=I",
+      "note": "493,681.5 / 16,949,508.2 m EUR = 2.9%. Greece 7.9%, so the Greek share is close to three times the EU's.",
+      "derived": true,
+      "tier": "official"
+    },
+    "golden_visa_china_share": {
+      "label": "Golden visas held by Chinese investors, share",
+      "value": 47.9,
+      "unit": "percent",
+      "basis": "Chinese citizens' share of valid investor golden visas, December 2025",
+      "source": "Ministry of Migration and Asylum, Legal migration statistics, December 2025, annex B, tables 12-15 (table 12a)",
+      "url": "https://migration.gov.gr/wp-content/uploads/2026/01/ΠΑΡΑΡΤΗΜΑ-Β_Δεκέμβριος_2025_ΥΜΑ-GR-Ενημερωτικό-Δεκέμβριος-Β-Νόμιμη-Μετανάστευση.pdf",
+      "note": "9,926 / 20,732 investor permits.",
+      "derived": true,
+      "tier": "official"
     }
   },
   "caveats": [

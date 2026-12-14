@@ -16,8 +16,8 @@
       "summary": "The state, regions, municipalities and EFKA, the single pension fund. Collects taxes, pays pensions, runs schools and hospitals, and carries the EU's highest debt relative to GDP",
       "body": [
         "In 2025 general government took in {general_government_total_revenue} and spent {general_government_total_expenditure}, a surplus of {general_government_surplus} ({general_government_surplus_pct_gdp} of GDP). Before interest the surplus was {primary_surplus}, {primary_surplus_pct_gdp} of GDP.",
-        "Gross debt is {gross_public_debt}, {gross_public_debt_pct_gdp} of GDP, the highest ratio in the EU. But {debt_official_sector_share} of it is owed to official lenders: the euro-area rescue funds (EFSF and ESM, {debt_held_efsf_esm_imf} with the IMF), euro-area governments and the EU. Their loans are fixed-rate and long: the average debt matures in {debt_avg_residual_maturity}, so interest cost only {government_interest_payments_total}, about {average_cost_of_debt} of the debt. In 2025 Greece repaid {glf_early_repayment_2025} of the 2010 bilateral loans early.",
-        "Taxes and social contributions came to {total_tax_revenue}, {tax_burden_pct_gdp} of GDP. Greece leans on taxes on spending: VAT ({vat}) and excise duties ({excise_duties}) bring in more than personal income tax ({income_tax_on_wages}), and social contributions add {social_security_and_health_contributions}. The VAT gap, tax lost to evasion and fraud, fell to {vat_gap_pct_2023} in 2023 as invoices, receipts and book-keeping went digital (myDATA).",
+        "Gross debt is {gross_public_debt}, {gross_public_debt_pct_gdp} of GDP, the highest ratio in the EU (Italy is next at {italy_debt_pct_gdp_2025}). But {debt_official_sector_share} of it is owed to official lenders: the euro-area rescue funds (EFSF and ESM, {debt_held_efsf_esm_imf} with the IMF), euro-area governments and the EU. Their loans are fixed-rate and long: the average debt matures in {debt_avg_residual_maturity}, so interest cost only {government_interest_payments_total}, about {average_cost_of_debt} of the debt. In 2025 Greece repaid {glf_early_repayment_2025} of the 2010 bilateral loans early.",
+        "Taxes and social contributions came to {total_tax_revenue}, {tax_burden_pct_gdp} of GDP. Greece leans on taxes on spending: VAT ({vat}) and excise duties ({excise_duties}) bring in more than personal income tax ({income_tax_on_wages}), and social contributions add {social_security_and_health_contributions}. The VAT gap, tax lost to evasion and fraud, was {vat_gap_pct_2023} of the VAT due in 2023.",
         "Pensions are the biggest bill: {pensioners_2025} pensioners draw on average {pension_avg_monthly_2025}. The EU recovery plan (Greece 2.0) is worth {rrf_total}; {rrf_received_2025} arrived in 2025."
       ],
       "stats": [
@@ -92,12 +92,12 @@
       "y": 420,
       "w": 470,
       "h": 220,
-      "summary": "Many work for themselves, most own their home, wages are low, and in 2025 they spent more than they earned",
+      "summary": "Many work for themselves, most own their home, and in 2025 they spent more than their disposable income",
       "body": [
-        "{population_mean} people live in Greece and {employed_persons} work, {self_employed_persons} of them self-employed ({self_employed_share}), one of the highest shares in the EU: farmers, shopkeepers, taxi drivers, builders and professionals. {pensioners_2025} people draw a pension.",
-        "Pay is low: the average employee earns {wage_total} before tax (14 payments a year averaged over 12), and the minimum wage is {minimum_wage_2025}. Unemployment fell to {unemployment_rate_2025}, but youth unemployment is still {youth_unemployment_rate_2025}. {emigrants_greek_2024} Greek citizens left the country in 2024 and {immigrants_greek_returning_2024} came back.",
+        "{population_mean} people live in Greece and {employed_persons} work, {self_employed_persons} of them self-employed ({self_employed_share}), among them farmers, shopkeepers and professionals. {pensioners_2025} people draw a pension.",
+        "The average employee earns {wage_total} before tax (14 payments a year averaged over 12), and the minimum wage is {minimum_wage_2025}. Unemployment was {unemployment_rate_2025} and youth unemployment {youth_unemployment_rate_2025}. {emigrants_greek_2024} Greek citizens left the country in 2024 and {immigrants_greek_returning_2024} came back.",
         "Households spent {private_consumption}, {private_consumption%gdp_nominal} of GDP, more than their disposable income: their saving rate was {household_saving_rate}. They hold {household_deposits} in deposits and cash, and {owner_households_share_2025} of people live in a home their family owns.",
-        "They owe {household_debt}, but Greek banks hold only {household_bank_loans} of it. Most of the rest is crisis-era bad loans that banks sold to funds, now chased by servicers."
+        "They owe {household_debt}, but Greek banks hold only {household_bank_loans} of it. The other {household_debt_outside_banks} is held outside Greek banks, by our estimate, including crisis-era loans that banks sold to funds and that servicers now collect."
       ],
       "stats": [
         {
@@ -171,7 +171,7 @@
       "body": [
         "Businesses paid {compensation_of_employees_business_sector} to employees, including employers' social contributions. Their operating surplus, which includes the income of the self-employed, was {gross_operating_surplus_and_mixed_income}; {greek_owned_share_gross_operating} of it was earned by households: sole traders, farmers and owner-occupiers.",
         "Hotels and restaurants employ {emp_accommodation_food} people and foreign visitors spent {exports_tourism}. Refineries turn imported crude into fuel exports, and Greek-owned ships are {greek_fleet_world_share} of the world fleet.",
-        "Bank credit to firms ({business_bank_credit}) grew {business_credit_growth_2025} in 2025, helped by Recovery Fund loans; total corporate debt is {business_debt}. Investment in the economy was {gross_fixed_capital_formation}."
+        "Bank credit to firms ({business_bank_credit}) grew {business_credit_growth_2025} in 2025; total corporate debt is {business_debt}. Investment in the economy was {gross_fixed_capital_formation}."
       ],
       "stats": [
         {
@@ -229,12 +229,12 @@
       "y": 860,
       "w": 470,
       "h": 210,
-      "summary": "Four large banks, cleaned up after the crisis, the deposits of savers, and the funds that bought the bad loans",
+      "summary": "Banks, cleaned up after the crisis, the deposits of savers, and the funds that bought the bad loans",
       "body": [
         "Interest rates are set in Frankfurt. The European Central Bank's deposit rate was {policy_rate_year_end} at the end of 2025; the Bank of Greece is part of the Eurosystem and supervises the banks.",
         "Greek banks lent {bank_credit_nonfinancial_private} to firms and households: {business_bank_credit} to companies and only {household_housing_debt} in mortgages. New mortgages cost {mortgage_rate_new_dec_2025} in December 2025.",
-        "In 2019 nearly half of bank loans were bad. The state's Hercules scheme guaranteed {hercules_guarantees_initial} of securitisations so banks could sell them; bad loans fell to {bank_npl_ratio_sep_2025} of bank loans. Servicers now manage {npl_servicers_sep_2025} of old loans owed by {npl_servicers_borrowers} borrowers.",
-        "Savers keep {household_deposits} in deposits and cash. Pensions are almost all public, so pension funds and life insurance are small ({household_pension_entitlements}). Government bonds and treasury bills, {debt_bonds_pdma} in all, are held by Greek banks, the Bank of Greece, funds and foreign investors."
+        "The state's Hercules scheme guaranteed {hercules_guarantees_initial} of securitisations so banks could sell them; bad loans fell to {bank_npl_ratio_sep_2025} of bank loans. Servicers now manage {npl_servicers_sep_2025} of old loans owed by {npl_servicers_borrowers} borrowers.",
+        "Savers keep {household_deposits} in deposits and cash. Pension funds and life insurance are small ({household_pension_entitlements}). Government bonds and treasury bills, {debt_bonds_pdma} in all, are held by Greek banks, the Bank of Greece, funds and foreign investors."
       ],
       "stats": [
         {
@@ -276,9 +276,9 @@
       "summary": "Buys {exports_goods_services} of Greek goods and services, {exports_goods_services%gdp_nominal} of GDP, sells {imports_goods_services} to Greece and holds most of its public debt",
       "body": [
         "Greece buys far more goods than it sells: the goods deficit was {trade_balance_goods} in trade statistics. Services pay much of it back: foreign visitors spent {exports_tourism} and shipping earned {exports_shipping}.",
-        "Refined fuels ({exports_refined_petroleum}) are the largest goods export, made from imported crude oil ({imports_crude_oil}). The EU takes {exports_goods_share_eu} of goods exports; Italy ({exports_goods_share_italy}), Germany ({exports_goods_share_germany}) and Cyprus ({exports_goods_share_cyprus}) buy the most. Germany ({imports_goods_share_germany}), Italy ({imports_goods_share_italy}) and China ({imports_goods_share_china}) sell the most to Greece, and Iraq ({imports_goods_share_iraq}) supplies crude.",
+        "Refined fuels ({exports_refined_petroleum}) are the largest goods export, made from imported crude oil ({imports_crude_oil}). The EU takes {exports_goods_share_eu} of goods exports; Italy ({exports_goods_share_italy}), Germany ({exports_goods_share_germany}) and Cyprus ({exports_goods_share_cyprus}) buy the most. Germany ({imports_goods_share_germany}), Italy ({imports_goods_share_italy}) and China ({imports_goods_share_china}) sell the most to Greece; Iraq supplies {imports_goods_share_iraq} of goods imports.",
         "The euro-area rescue funds, euro-area governments and the IMF lent Greece most of its debt: {debt_official_loans_total} of loans outstanding at the end of 2025. The EU paid {rrf_received_2025} of recovery funds in 2025.",
-        "The current account was in deficit: {current_account_balance}, or {current_account_pct_gdp} of GDP. Foreign direct investment brought in {fdi_into_country}, including homes bought by foreigners, many for a golden visa."
+        "The current account was in deficit: {current_account_balance}, or {current_account_pct_gdp} of GDP. Foreign direct investment brought in {fdi_into_country}, including homes bought by non-residents."
       ],
       "stats": [
         {
@@ -347,8 +347,8 @@
       "value": "{budget_welfare}",
       "summary": "Pensions above all, then disability, family and unemployment benefits",
       "body": [
-        "Old-age pensions took {budget_old_age} and survivors' pensions {budget_survivors}: together {pensions_share_of_spending_2024} of all public spending, {pensions_pct_gdp_2024} of GDP, among the highest in the EU. Disability {budget_sickness_disability}, family and children {budget_family}, unemployment {budget_unemployment}.",
-        "Almost all of it is paid in cash by EFKA to {pensioners_2025} pensioners, who average {pension_avg_monthly_2025}; a quarter of them are over 80."
+        "Old-age pensions took {budget_old_age} and survivors' pensions {budget_survivors}: together {pensions_share_of_spending_2024} of all public spending, {pensions_pct_gdp_2024} of GDP. Disability {budget_sickness_disability}, family and children {budget_family}, unemployment {budget_unemployment}.",
+        "{pensioners_2025} pensioners draw on average {pension_avg_monthly_2025}; {pensioners_over_80_share} of them are over 80."
       ],
       "share": "budget_welfare/budget_total",
       "flowsOf": "budget_welfare",
@@ -376,7 +376,7 @@
       "summary": "The national health system (ESY) and EOPYY, which pays pharmacies and private clinics",
       "body": [
         "Hospitals took {budget_hospitals} and medicines {budget_medicines}. Public hospitals employ their own doctors and nurses; EOPYY also buys {split_health_in_kind_care} of medicines, tests and care from pharmacies, labs and private clinics.",
-        "Households pay a lot themselves: {cons_health} out of pocket in 2025, for private doctors, dentists, medicines and clinics."
+        "Households paid {cons_health} out of pocket in 2025, for private doctors, dentists, medicines and clinics."
       ],
       "share": "budget_health/budget_total",
       "flowsOf": "budget_health",
@@ -394,9 +394,9 @@
       "x": 299,
       "y": -408,
       "value": "{budget_education}",
-      "summary": "State schools and free universities",
+      "summary": "State schools and universities",
       "body": [
-        "Mostly teachers' pay: {split_education_wages} of {budget_education}. Universities took {budget_tertiary}. Families add {cons_education} of their own, much of it private tutoring for university entrance exams."
+        "Mostly teachers' pay: {split_education_wages} of {budget_education}. Universities took {budget_tertiary}. Families add {cons_education} of their own."
       ],
       "share": "budget_education/budget_total",
       "flowsOf": "budget_education",
@@ -416,7 +416,7 @@
       "value": "{budget_public_order}",
       "summary": "Ministries, regions and municipalities, police, fire service and courts",
       "body": [
-        "Police took {budget_police} and the fire service {budget_fire}, which fights the summer wildfires. Interest on the public debt is on its own card."
+        "Police took {budget_police} and the fire service {budget_fire}. Interest on the public debt is on its own card."
       ],
       "share": "budget_public_order/budget_total",
       "flowsOf": "budget_public_order",
@@ -436,7 +436,7 @@
       "value": "{budget_infrastructure}",
       "summary": "Roads, railways, public transport, energy support and aid to firms",
       "body": [
-        "Transport took {budget_transport}, energy {budget_fuel_energy}, including electricity subsidies after the 2022 price spike. Much public investment is now financed by the EU recovery plan."
+        "Transport took {budget_transport}, energy {budget_fuel_energy}."
       ],
       "share": "budget_infrastructure/budget_total",
       "flowsOf": "budget_infrastructure",
@@ -456,7 +456,7 @@
       "value": "{budget_other}",
       "summary": "Waste, water, culture, sport and religion",
       "body": [
-        "Waste management took {budget_waste}. Culture includes museums and archaeological sites; religion includes the pay of Orthodox clergy."
+        "Waste management took {budget_waste}. Culture includes museums and archaeological sites."
       ],
       "share": "budget_other/budget_total",
       "flowsOf": "budget_other",
@@ -476,7 +476,7 @@
       "value": "{budget_defense}",
       "summary": "Armed forces",
       "body": [
-        "Defence in the national accounts was {defense_pct_gdp_cofog} of GDP in 2024, among the highest in the EU; NATO's wider definition, which includes military pensions, gives more. Military equipment counts when delivered."
+        "Defence in the national accounts was {defense_pct_gdp_cofog} of GDP in 2024; wages {split_defense_wages}, purchases and investment {split_defense_purchases}."
       ],
       "share": "budget_defense/budget_total",
       "flowsOf": "budget_defense",
@@ -496,8 +496,8 @@
       "value": "{budget_interest}",
       "summary": "Interest on the public debt",
       "body": [
-        "Greece paid {split_interest_interest} of interest in 2024 and {government_interest_payments_total} in 2025, about {average_cost_of_debt} of the debt, less per euro owed than Italy pays.",
-        "Most of the debt is owed to the EFSF, the ESM and euro-area governments at low, fixed rates, with repayments stretching over decades; {debt_floating_share_after_swaps} is floating after hedging. Interest on bonds held by the Bank of Greece largely returns to the state as central-bank profit."
+        "Greece paid {split_interest_interest} of interest in 2024 and {government_interest_payments_total} in 2025, about {average_cost_of_debt} of the debt.",
+        "{debt_official_sector_share} of central-government debt is owed to official lenders; the average debt matures in {debt_avg_residual_maturity} and {debt_floating_share_after_swaps} is floating after hedging."
       ],
       "share": "budget_interest/budget_total",
       "flowsOf": "budget_interest",
@@ -674,8 +674,8 @@
       "value": "{va_accommodation_food}",
       "summary": "Hotels, holiday rentals, tavernas, cafés and bars",
       "body": [
-        "Hotels and restaurants are {va_tourism_share_hotels} of value added, about twice the EU share. Foreign guests spent {tourist_nights_foreign_2025} nights in hotels, campsites and other lodgings in 2025, {foreign_nights_share_2025} of all nights.",
-        "Pay is low and seasonal: {wage_accommodation_food} on average per employee head, because many work only in summer or part-time."
+        "Hotels and restaurants are {va_tourism_share_hotels} of value added, against {eu_hotels_restaurants_share_gva_2025} in the EU. Foreign guests spent {tourist_nights_foreign_2025} nights in hotels, campsites and other lodgings in 2025, {foreign_nights_share_2025} of all nights.",
+        "Average pay per employee head is {wage_accommodation_food}, against {wage_total} across the economy."
       ],
       "share": "va_accommodation_food/va_total",
       "people": "{emp_accommodation_food} employed · {wage_accommodation_food}",
@@ -736,7 +736,7 @@
       "value": "{va_transport}",
       "summary": "Ferries, shipping companies, ports, airlines, trucks and couriers",
       "body": [
-        "Water transport added {va_water_transport} and employs {emp_water_transport}; sea transport earned {exports_shipping} abroad. Most Greek-owned ships fly foreign flags and many owning companies are registered abroad, so only part of the fleet's business shows up in the Greek accounts.",
+        "Water transport added {va_water_transport} and employs {emp_water_transport}; sea transport earned {exports_shipping} abroad. Of the {greek_fleet_vessels} Greek-owned ships, only {greek_fleet_greek_flag} fly the Greek flag.",
         "Ports and transport services added {va_warehousing}, air transport {va_air_transport}."
       ],
       "share": "va_transport/va_total",
@@ -859,7 +859,7 @@
       "value": "{va_public_services}",
       "summary": "Public administration and defence, schools, hospitals and care",
       "body": [
-        "Public administration and defence added {va_public_admin_defence} with {emp_public_admin} people, education {va_education} ({emp_education}), health and social work {va_health_social} ({emp_health_social}). Most of it is public."
+        "Public administration and defence added {va_public_admin_defence} with {emp_public_admin} people, education {va_education} ({emp_education}), health and social work {va_health_social} ({emp_health_social})."
       ],
       "share": "va_public_services/va_total",
       "people": "{emp_public_services} employed · {wage_public_services}",
@@ -896,7 +896,7 @@
       "value": "{va_real_estate}",
       "summary": "Mostly the rent owners would pay themselves",
       "body": [
-        "{va_ownership_dwellings} of it is the imputed rent of owner-occupied homes, which has no employees and no cash: it is large because most Greeks own their home. "
+        "{va_ownership_dwellings} of it is the imputed rent of owner-occupied homes, which has no employees and no cash; {owner_households_share_2025} of people live in a home their family owns."
       ],
       "share": "va_real_estate/va_total",
       "people": "{emp_real_estate} employed · {wage_real_estate}",
@@ -931,9 +931,9 @@
       "x": 2406,
       "y": 911,
       "value": "{va_construction}",
-      "summary": "Builders, still well below the pre-crisis boom",
+      "summary": "Builders and specialised trades",
       "body": [
-        "Construction is only {va_construction}, {va_construction%va_total} of value added, after building collapsed in the 2010s. Recovery Fund projects and hotels have lifted it since 2021."
+        "Construction is only {va_construction}, {va_construction%va_total} of value added."
       ],
       "share": "va_construction/va_total",
       "people": "{emp_construction} employed · {wage_construction}",
@@ -994,7 +994,7 @@
       "value": "{va_finance}",
       "summary": "Banks, insurers and loan servicers",
       "body": [
-        "Banks and other financial services added {va_banks}. Banks are profitable again after the clean-up of their bad loans."
+        "Banks and other financial services added {va_banks}."
       ],
       "share": "va_finance/va_total",
       "people": "{emp_finance} employed · {wage_finance}",
@@ -1116,7 +1116,7 @@
       "value": "{va_agriculture}",
       "summary": "Olives, fruit and vegetables, cotton, sheep and goats, fish farms",
       "body": [
-        "{self_employed_share_agriculture} of the people in farming are self-employed, mostly small family farms. Food and farm products earned {exports_food_bev} abroad, olive oil {exports_olive_oil} and farmed fish {exports_fish}."
+        "{self_employed_share_agriculture} of the people in farming are self-employed. Food and farm products earned {exports_food_bev} abroad, olive oil {exports_olive_oil} and farmed fish {exports_fish}."
       ],
       "share": "va_agriculture/va_total",
       "people": "{emp_agriculture} employed · {wage_agriculture}",
@@ -1177,7 +1177,7 @@
       "value": "{va_mining_energy}",
       "summary": "Electricity and gas supply, lignite, bauxite and marble",
       "body": [
-        "Energy supply added {va_energy_supply}, mining {va_mining}. Solar and wind power have grown fast; oil and gas are imported ({imports_energy} in 2025)."
+        "Energy supply added {va_energy_supply}, mining {va_mining}. Oil and gas are imported ({imports_energy} in 2025)."
       ],
       "share": "va_mining_energy/va_total",
       "people": "{emp_mining_energy} employed · {wage_mining_energy}",
@@ -1269,7 +1269,7 @@
       "value": "{exports_refined_petroleum}",
       "summary": "Diesel, petrol and jet fuel from Greek refineries",
       "body": [
-        "The largest goods export. Refineries near Athens and Thessaloniki process imported crude ({imports_crude_oil} in 2025), so most of the value leaves again as imports; the energy trade balance was {trade_balance_energy}."
+        "The largest goods export. Refineries process imported crude ({imports_crude_oil} in 2025): each euro of refinery output needs {io_import_content_industry_refining} of imports. The energy trade balance was {trade_balance_energy}."
       ],
       "share": "exports_refined_petroleum/exports_goods_customs_total",
       "w": 300,
@@ -1305,7 +1305,7 @@
       "value": "{exports_metals}",
       "summary": "Aluminium, copper, steel pipes and cables",
       "body": [
-        "Aluminium alone {exports_aluminium}, from the smelter in Viotia and rolling mills."
+        "Aluminium alone {exports_aluminium}."
       ],
       "share": "exports_metals/exports_goods_customs_total",
       "w": 300,
@@ -1321,9 +1321,9 @@
       "x": 527,
       "y": 1790,
       "value": "{exports_pharma}",
-      "summary": "Generic medicines and parallel exports",
+      "summary": "Medicines",
       "body": [
-        "Greek firms make mostly generic medicines; Greece imports more medicines ({imports_pharma}) than it exports."
+        "Greece imports more medicines ({imports_pharma}) than it exports ({exports_pharma})."
       ],
       "share": "exports_pharma/exports_goods_customs_total",
       "w": 300,
@@ -1354,7 +1354,7 @@
       "x": 851,
       "y": 1790,
       "value": "{exports_electrical}",
-      "summary": "Power and subsea cables, transformers",
+      "summary": "Power cables, transformers and other electrical goods",
       "share": "exports_electrical/exports_goods_customs_total",
       "w": 300,
       "h": 196
@@ -1389,7 +1389,7 @@
       "value": "{exports_tourism}",
       "summary": "What foreign visitors spend in Greece",
       "body": [
-        "The largest export of all, {tourism_receipts_pct_gdp} of GDP. Foreign guests made {tourist_arrivals_foreign_2025} stays and spent {tourist_nights_foreign_2025} nights in hotels and other lodgings, plus many more in rented rooms and holiday homes."
+        "The largest export of all, {tourism_receipts_pct_gdp} of GDP. Foreign guests made {tourist_arrivals_foreign_2025} stays and spent {tourist_nights_foreign_2025} nights in hotels and other lodgings; short-term rentals booked through platforms are counted separately."
       ],
       "share": "exports_tourism/svc_exp_total_its",
       "w": 300,
@@ -1407,7 +1407,7 @@
       "value": "{exports_shipping}",
       "summary": "Freight earned by Greek-run ships",
       "body": [
-        "Greek owners control {greek_fleet_vessels} ships, {greek_fleet_world_share} of world capacity, the largest fleet of any country; only {greek_fleet_greek_flag} fly the Greek flag. Ships carry oil, gas and dry bulk between other countries, so the business barely touches Greek ports."
+        "Greek owners control {greek_fleet_vessels} ships, {greek_fleet_world_share} of world capacity; only {greek_fleet_greek_flag} fly the Greek flag."
       ],
       "share": "exports_shipping/svc_exp_total_its",
       "w": 300,
@@ -1470,7 +1470,7 @@
       "value": "{imports_energy}",
       "summary": "Crude for the refineries, LNG and pipeline gas",
       "body": [
-        "Crude oil {imports_crude_oil}, much of it from Iraq, Kazakhstan and Saudi Arabia; natural gas and LNG {imports_gas}."
+        "Crude oil {imports_crude_oil}; natural gas and LNG {imports_gas}."
       ],
       "share": "imports_energy/imports_goods_customs_total",
       "w": 300,
@@ -1501,7 +1501,7 @@
       "x": 2559,
       "y": 1570,
       "value": "{imports_vehicles}",
-      "summary": "Greece makes no cars; all are imported",
+      "summary": "Cars, parts and motorbikes",
       "share": "imports_vehicles/imports_goods_customs_total",
       "w": 300,
       "h": 196
@@ -1516,7 +1516,7 @@
       "x": 2559,
       "y": 1350,
       "value": "{imports_machinery}",
-      "summary": "Equipment for firms, much of it financed by the recovery plan",
+      "summary": "Equipment for firms",
       "share": "imports_machinery/imports_goods_customs_total",
       "w": 300,
       "h": 196
@@ -1596,7 +1596,7 @@
       "value": "{imports_shipping}",
       "summary": "Freight, charter and port costs paid abroad",
       "body": [
-        "Greek shipping firms pay foreign ports, charters and crews, so sea transport flows both ways: receipts {exports_shipping}, payments {imports_shipping}."
+        "Sea transport flows both ways: receipts {exports_shipping}, payments {imports_shipping}."
       ],
       "share": "imports_shipping/svc_imp_total_its",
       "w": 300,
@@ -1614,7 +1614,7 @@
       "value": "{svc_imp_travel}",
       "summary": "What Greeks spend on trips abroad",
       "body": [
-        "Seven times less than foreign visitors spend in Greece."
+        "Foreign visitors spent {exports_tourism} in Greece."
       ],
       "share": "svc_imp_travel/svc_imp_total_its",
       "w": 300,
@@ -1646,9 +1646,7 @@
       "y": -79,
       "value": "{cons_food_bev_tobacco}",
       "summary": "Groceries, drinks and tobacco",
-      "body": [
-        "ELSTAT's total includes an estimate of illegal drugs."
-      ],
+      "body": [],
       "share": "cons_food_bev_tobacco/private_consumption",
       "w": 300,
       "h": 196
@@ -1792,7 +1790,7 @@
       "x": -1160,
       "y": 581,
       "value": "{cons_vehicles}",
-      "summary": "New and used vehicles, all imported",
+      "summary": "New and used vehicles",
       "share": "cons_vehicles/private_consumption",
       "w": 300,
       "h": 196
@@ -1868,9 +1866,7 @@
       "y": 801,
       "value": "{cons_education}",
       "summary": "Private schools, tutoring (frontistiria) and language courses",
-      "body": [
-        "Many families pay for after-school tutoring to prepare children for the university entrance exams."
-      ],
+      "body": [],
       "share": "cons_education/private_consumption",
       "w": 300,
       "h": 196
@@ -1887,7 +1883,7 @@
       "value": "{cons_abroad}",
       "summary": "Greeks' trips and purchases abroad",
       "body": [
-        "From the balance of payments, incl. business trips. Foreign visitors spend about seven times as much in Greece, so spending in Greece is larger than Greeks' own total on the households card."
+        "From the balance of payments, incl. business trips. Foreign visitors spent {exports_tourism} in Greece, so spending in Greece is larger than Greeks' own total on the households card."
       ],
       "share": "cons_abroad/private_consumption",
       "w": 300,
@@ -1905,7 +1901,7 @@
       "value": "{owner_households_share_2025}",
       "summary": "of people live in a home their family owns",
       "body": [
-        "Only {mortgage_payers_share_of_owners_2025} of owners still pay a mortgage: most homes were inherited, built by families with the help of builders in exchange for flats (antiparochi), or bought with cash. Shares of people (EU-SILC 2025)."
+        "Only {mortgage_payers_share_of_owners_2025} of owners still pay a mortgage. Shares of people (EU-SILC 2025)."
       ],
       "w": 300,
       "h": 196
@@ -1922,7 +1918,7 @@
       "value": "{mortgage_people_share_2025}",
       "summary": "of people live in an owned home with a mortgage",
       "body": [
-        "About {mortgage_persons_2025} people, among the lowest shares in the EU: banks almost stopped lending for homes after the crisis."
+        "About {mortgage_persons_2025} people. Banks lent {new_mortgages} for homes in 2025."
       ],
       "w": 300,
       "h": 196
@@ -1939,7 +1935,7 @@
       "value": "{household_housing_debt}",
       "summary": "owed to Greek banks for homes at the end of 2025",
       "body": [
-        "{mortgage_debt_pct_gdp} of GDP, and still shrinking. Many older mortgages went bad in the crisis and were sold to funds; they are on the servicers card."
+        "{mortgage_debt_pct_gdp} of GDP. Loans that banks sold to funds are on the servicers card."
       ],
       "w": 300,
       "h": 196
@@ -1956,7 +1952,7 @@
       "value": "{new_mortgages_volume_2025}",
       "summary": "lent by banks for homes in 2025",
       "body": [
-        "Bank statistics, incl. renegotiated loans. The average rate was {mortgage_rate_new_2025}. The state's \"My Home\" (Spiti mou) programme lends to young buyers with Recovery Fund money."
+        "Bank statistics, incl. renegotiated loans. The average rate was {mortgage_rate_new_2025}."
       ],
       "w": 300,
       "h": 196
@@ -1973,7 +1969,7 @@
       "value": "{house_price_change_2025}",
       "summary": "rise in apartment prices in 2025",
       "body": [
-        "Prices have risen every year since 2018, after falling sharply in the crisis. Short-term rentals to tourists, foreign buyers and little new building are often cited as reasons."
+        "Change in the annual average of the Bank of Greece apartment price index."
       ],
       "w": 300,
       "h": 196
@@ -1990,7 +1986,7 @@
       "value": "{mortgage_rate_new_dec_2025}",
       "summary": "bank rate on new mortgages, December 2025",
       "body": [
-        "Rates follow the ECB, whose deposit rate fell to {policy_rate_year_end} in 2025."
+        "The ECB deposit rate was {policy_rate_year_end} at the end of 2025."
       ],
       "w": 300,
       "h": 196
@@ -2007,7 +2003,7 @@
       "value": "{npl_servicers_sep_2025}",
       "summary": "of crisis-era loans sold by banks and managed by servicers",
       "body": [
-        "{npl_servicers_loans_count} loans owed by {npl_servicers_borrowers} borrowers, many of them home loans backed by the family home. Servicers collect, restructure or foreclose for the funds that bought the loans.",
+        "{npl_servicers_loans_count} loans owed by {npl_servicers_borrowers} borrowers. Servicers collect, restructure or foreclose for the funds that bought the loans.",
         "Household loans held outside Greek banks come to about {household_debt_outside_banks} by our estimate."
       ],
       "w": 300,
@@ -2042,7 +2038,7 @@
       "value": "{property_tax}",
       "summary": "recurrent taxes on land and buildings, 2025",
       "body": [
-        "ENFIA, the single property tax introduced in the crisis, is paid on every property, the family home included."
+        "Includes ENFIA, the single property tax on land and buildings."
       ],
       "w": 300,
       "h": 196
@@ -2059,7 +2055,7 @@
       "value": "{golden_visa_investors_active}",
       "summary": "investors hold a residence permit bought with Greek property",
       "body": [
-        "Plus {golden_visa_family_active} family members. {golden_visa_issued_2025} new investor permits were issued in 2025; nearly half of holders are Chinese, then Turkish, Lebanese and Iranian. Non-EU buyers get residence for a minimum property purchase; the threshold was raised in Athens, Thessaloniki and the popular islands."
+        "Plus {golden_visa_family_active} family members. {golden_visa_issued_2025} new investor permits were issued in 2025; {golden_visa_china_share} of investor permits are held by Chinese citizens."
       ],
       "w": 300,
       "h": 196
@@ -2076,7 +2072,7 @@
       "value": "{tenant_share_2025}",
       "summary": "of people rent their home",
       "body": [
-        "{tenant_market_share_2025} pay market rent. Rent paid by households totals {cons_housing_rent_paid} a year. There is almost no social housing."
+        "{tenant_market_share_2025} pay market rent. Rent paid by households totals {cons_housing_rent_paid} a year."
       ],
       "w": 300,
       "h": 196
@@ -2095,7 +2091,7 @@
       "summary": "for the national AI factory, half from the EU; the Daedalus supercomputer adds {ai_supercomputer_daedalus}",
       "body": [
         "Pharos, run by the state research network GRNET with research centres, offers AI computing, data and training to firms, start-ups and the public sector. It costs {ai_factory_pharos} over 2025-2028, half from the EU and {ai_factory_pharos_gov} from Greece.",
-        "Its computer, Daedalus, a {ai_supercomputer_daedalus} supercomputer co-funded by EuroHPC, is being installed at Lavrio."
+        "Its computer, Daedalus, is a {ai_supercomputer_daedalus} supercomputer co-funded by EuroHPC."
       ],
       "stats": [
         {
@@ -2125,7 +2121,7 @@
       "value": "{microsoft_greece_investment}",
       "summary": "budgeted by Microsoft for cloud data centres in Attica",
       "body": [
-        "US cloud firms are building data centres around Athens: Microsoft's plan, approved as a strategic investment, is budgeted at {microsoft_greece_investment}. The buildings are local; the chips, software and profits mostly come from abroad.",
+        "Microsoft's data-centre plan in Attica, approved as a strategic investment, is budgeted at {microsoft_greece_investment}.",
         "Greece bought {svc_imp_cloud_ict} of IT services abroad in 2025, imported {hightech_goods_imports} of electrical and electronic goods and paid {svc_imp_ip_charges} in licences and royalties."
       ],
       "stats": [
@@ -2174,7 +2170,7 @@
         "contributions {household_direct_taxes_and_contributions}"
       ],
       "value": "household_direct_taxes_and_contributions",
-      "note": "Personal income tax ({income_tax_on_wages}), mostly withheld from wages and pensions, and social contributions ({social_security_and_health_contributions}), including the employers' part ({contributions_employers}). Wage earners and pensioners provide most declared income; {self_employed_declaring_under_10k_share} of the self-employed declared less than EUR 10,000 a year (2021)."
+      "note": "Personal income tax ({income_tax_on_wages}) and social contributions ({social_security_and_health_contributions}), including the employers' part ({contributions_employers}). {declared_income_from_wages_share} of declared income came from wages and pensions (2021); {self_employed_declaring_under_10k_share} of the self-employed declared less than EUR 10,000 a year (2021)."
     },
     {
       "id": "purchases",
@@ -2204,7 +2200,7 @@
         "corporate_tax",
         "vat"
       ],
-      "note": "Businesses hand over VAT, but their customers pay it; the VAT gap was {vat_gap_2023} in 2023. Firms also collect excise duties ({excise_duties}) and pay property tax. All taxes on production and imports came to {taxes_on_production_and_imports}. Shipping companies pay a tonnage tax instead of corporate tax."
+      "note": "Businesses hand over VAT, but their customers pay it; the VAT gap was {vat_gap_2023} in 2023. Firms also collect excise duties ({excise_duties}) and pay property tax. All taxes on production and imports came to {taxes_on_production_and_imports}."
     },
     {
       "id": "spending",
@@ -2349,7 +2345,7 @@
         "{glf_early_repayment_2025}"
       ],
       "value": "glf_early_repayment_2025",
-      "note": "In 2025 the PDMA repaid {glf_early_repayment_2025} of the 2010 bilateral loans from euro-area governments (Greek Loan Facility) years early, from cash reserves, to cut future interest. Official loans outstanding: {debt_held_efsf_esm_imf} to the EFSF, ESM and IMF and {debt_held_other_external_loans} of other external loans."
+      "note": "In 2025 the PDMA repaid {glf_early_repayment_2025} of the 2010 bilateral loans from euro-area governments (Greek Loan Facility) years early, from cash reserves. Official loans outstanding: {debt_held_efsf_esm_imf} to the EFSF, ESM and IMF and {debt_held_other_external_loans} of other external loans."
     },
     {
       "id": "debt-abroad",
@@ -3202,8 +3198,15 @@
         120,
         0
       ],
-      "label": "cloud, chips, licences abroad",
-      "note": "Greece bought {svc_imp_cloud_ict} of IT services and {svc_imp_ip_charges} of licences abroad in 2025, and imported {hightech_goods_imports} of electrical and electronic goods."
+      "label": [
+        "IT services {svc_imp_cloud_ict};",
+        "licences {svc_imp_ip_charges}"
+      ],
+      "note": "Greece bought {svc_imp_cloud_ict} of IT services and {svc_imp_ip_charges} of licences abroad in 2025, and imported {hightech_goods_imports} of electrical and electronic goods.",
+      "value": [
+        "svc_imp_cloud_ict",
+        "svc_imp_ip_charges"
+      ]
     }
   ],
   "groups": [
@@ -3453,7 +3456,7 @@
       "Household and business debt include old bad loans that banks sold to funds; servicers manage them. Greek banks themselves hold much less.",
       "Home ownership and mortgages are shares of people from a survey (EU-SILC). There is no open official average home price, so we show price growth only.",
       "Goods trade is counted two ways (national accounts and Comext); the big flows use the national accounts and product cards use Comext.",
-      "ELSTAT's national accounts include an estimate of undeclared work; the shadow economy (about a fifth of GDP in 2022) is a separate estimate.",
+      "ELSTAT's national accounts include an estimate of undeclared work; estimates of the shadow economy are separate.",
       "Greece has no national input-output table at Eurostat, so ripple effects come from the EU-wide FIGARO table for 2024.",
       "There is no official set of fiscal multipliers for Greece that we could source, so budget cards show no GDP effect.",
       "Some numbers are calculated here from published ones, such as the high-tech sector, ripple effects, loans held outside banks and AI exposure by industry. They are marked as derived or Estimate in the source list.",
@@ -3604,7 +3607,7 @@
             }
           ],
           "body": [
-            "Almost everyone in finance works in an office job, so nearly all jobs count as exposed."
+            "Nearly all finance jobs are in occupations counted as highly exposed ({ai_exposure_finance})."
           ]
         },
         "i-business": {
@@ -3773,7 +3776,7 @@
             }
           ],
           "body": [
-            "Women are more often in exposed jobs than men, because more of them work as clerks, teachers and health professionals, while more men work in building, farming, transport and shipping."
+            "Women are more often in exposed jobs than men: {ai_exposed_share_women} against {ai_exposed_share_men}."
           ]
         },
         "government": {
@@ -3789,7 +3792,7 @@
             }
           ],
           "body": [
-            "About {ai_exposed_wagebill_total} of wages are paid in exposed jobs; the income tax on them is roughly {ai_income_tax_exposed}. The tax administration itself uses AI, for example to find undeclared swimming pools from aerial images."
+            "About {ai_exposed_wagebill_total} of wages are paid in exposed jobs; the income tax on them is roughly {ai_income_tax_exposed}."
           ]
         }
       },
@@ -3803,7 +3806,7 @@
             "i-hightech"
           ],
           "body": [
-            "The largest AI-related money reaching Greece is for data centres built by US cloud firms around Athens: Microsoft's plan is budgeted at {microsoft_greece_investment}. The state and the EU are paying {ai_factory_pharos} for the Pharos AI factory and {ai_supercomputer_daedalus} for its Daedalus supercomputer.",
+            "Microsoft's data-centre plan in Attica is budgeted at {microsoft_greece_investment}. The state and the EU are paying {ai_factory_pharos} for the Pharos AI factory and {ai_supercomputer_daedalus} for its Daedalus supercomputer.",
             "Start-ups based in Greece raised {ai_capital_raised_2025} in 2025, {vc_gdp_share_2025} of GDP, including venture debt."
           ],
           "stats": [
@@ -3833,7 +3836,7 @@
           ],
           "body": [
             "Only {ai_firms_using_2025} of Greek firms with ten or more staff used AI in 2025, down from {ai_firms_using_2024} a year earlier and less than half the EU average of {ai_firms_using_eu_2025}.",
-            "The gap is about size: {ai_firms_using_large_2025} of large firms use AI, against {ai_firms_using_small_2025} of small ones, and firms with fewer than ten people, most of Greek business, are not surveyed at all.",
+            "The gap is about size: {ai_firms_using_large_2025} of large firms use AI, against {ai_firms_using_small_2025} of small ones; firms with fewer than ten people are not surveyed.",
             "High-tech industries added {va_hightech} by our estimate; their {employees_hightech} employees earn on average {wage_hightech}, against {wage_total} across the economy."
           ],
           "stats": [
@@ -3864,7 +3867,7 @@
             "rest-of-world"
           ],
           "body": [
-            "Most AI tools Greek firms use are rented from foreign cloud and software firms. Greece bought {svc_imp_cloud_ict} of IT services abroad in 2025 and paid {svc_imp_ip_charges} in licences and royalties.",
+            "Greece bought {svc_imp_cloud_ict} of IT services abroad in 2025 and paid {svc_imp_ip_charges} in licences and royalties.",
             "Electrical and electronic goods worth {hightech_goods_imports} were imported, and foreign direct investors were paid {fdi_income_payments} of income."
           ],
           "stats": [
@@ -3889,7 +3892,7 @@
             "industries"
           ],
           "body": [
-            "By our estimate {ai_exposed_share_total} of workers, about {ai_exposed_persons_total} people, are in jobs highly exposed to AI, fewer than in northern Europe because so many Greeks work in tourism, shops, farming and building. {ai_helped_share_total} of all workers are likely helped and {ai_replace_share_total}, about {ai_replace_persons_total}, are exposed with a real risk of replacement.",
+            "By our estimate {ai_exposed_share_total} of workers, about {ai_exposed_persons_total} people, are in jobs highly exposed to AI. {ai_helped_share_total} of all workers are likely helped and {ai_replace_share_total}, about {ai_replace_persons_total}, are exposed with a real risk of replacement.",
             "Exposure is highest in finance ({ai_exposure_finance}) and information and communication ({ai_exposure_info_comm}), lowest in agriculture ({ai_exposure_agriculture}), construction ({ai_exposure_construction}) and trade, hotels and restaurants ({ai_exposure_trade})."
           ],
           "stats": [
