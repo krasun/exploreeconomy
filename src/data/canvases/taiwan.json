@@ -1,0 +1,372 @@
+{
+  "slug": "taiwan",
+  "title": "Taiwan",
+  "dataset": "taiwan-2024",
+  "caption": "2024 · GDP {gdp_nominal}",
+  "description": "Explore Taiwan in 2024 through output, population, government finances and international trade.",
+  "tour": {
+    "title": "Taiwan · GDP, trade and residents",
+    "nodes": [
+      "businesses",
+      "item-x-goods",
+      "households"
+    ]
+  },
+  "nodes": [
+    {
+      "id": "government",
+      "title": "Government",
+      "icon": "landmark",
+      "x": 700,
+      "y": 0,
+      "tone": "blue",
+      "summary": "Estimated balance · revenue {revenue} and spending {spending} of IMF GDP",
+      "stats": [
+        {
+          "label": "Net lending (+) or borrowing (−)",
+          "value": "{government_net_lending}"
+        },
+        {
+          "label": "Government revenue",
+          "value": "{general_government_total_revenue}"
+        },
+        {
+          "label": "Government expenditure",
+          "value": "{general_government_total_expenditure}"
+        },
+        {
+          "label": "Gross public debt / GDP",
+          "value": "{debt}"
+        }
+      ],
+      "value": "{government_net_lending}"
+    },
+    {
+      "id": "households",
+      "title": "Households",
+      "icon": "users",
+      "x": 0,
+      "y": 420,
+      "tone": "green",
+      "summary": "Residents · consumer prices changed by {inflation}",
+      "stats": [
+        {
+          "label": "Population",
+          "value": "{population}"
+        },
+        {
+          "label": "Unemployment",
+          "value": "{unemployment}"
+        },
+        {
+          "label": "Consumer price inflation",
+          "value": "{inflation}"
+        }
+      ],
+      "value": "{population}"
+    },
+    {
+      "id": "businesses",
+      "title": "Domestic output",
+      "icon": "factory",
+      "x": 1400,
+      "y": 420,
+      "tone": "violet",
+      "summary": "Economy-wide GDP · real growth {growth}",
+      "stats": [
+        {
+          "label": "GDP",
+          "value": "{gdp_nominal}"
+        },
+        {
+          "label": "Real GDP growth",
+          "value": "{growth}"
+        }
+      ],
+      "value": "{gdp_nominal}"
+    },
+    {
+      "id": "banks",
+      "title": "Money and credit",
+      "icon": "vault",
+      "x": 700,
+      "y": 860,
+      "tone": "amber",
+      "summary": "Bank lending is unavailable in this edition.",
+      "stats": []
+    },
+    {
+      "id": "rest-of-world",
+      "title": "Rest of the world",
+      "icon": "globe",
+      "x": 1400,
+      "y": 860,
+      "tone": "blue",
+      "summary": "Current account balance · merchandise exports {x_goods}",
+      "stats": [
+        {
+          "label": "Current account balance",
+          "value": "{current}"
+        }
+      ],
+      "value": "{current}"
+    },
+    {
+      "id": "item-revenue",
+      "title": "Government revenue / GDP",
+      "summary": "Revenue",
+      "variant": "item",
+      "group": "budget",
+      "tone": "blue",
+      "value": "{revenue}",
+      "body": [
+        "Government revenue / GDP in 2024 · {revenue}"
+      ],
+      "x": 461,
+      "y": -628,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "item-spending",
+      "title": "Government spending / GDP",
+      "summary": "Expenditure",
+      "variant": "item",
+      "group": "budget",
+      "tone": "blue",
+      "value": "{spending}",
+      "body": [
+        "Government spending / GDP in 2024 · {spending}"
+      ],
+      "x": 785,
+      "y": -628,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "item-debt",
+      "title": "Gross public debt / GDP",
+      "summary": "General government gross debt",
+      "variant": "item",
+      "group": "budget",
+      "tone": "blue",
+      "value": "{debt}",
+      "body": [
+        "Gross public debt / GDP in 2024 · {debt}"
+      ],
+      "x": 1109,
+      "y": -628,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "item-general-government-surplus",
+      "title": "Surplus",
+      "summary": "Derived government revenue less expenditure, shown as an absolute amount for surplus or deficit. Inputs use IMF fiscal ratios and IMF GDP.",
+      "variant": "item",
+      "group": "budget",
+      "tone": "blue",
+      "value": "{general_government_surplus}",
+      "body": [
+        "Surplus in 2024 · {general_government_surplus}"
+      ],
+      "x": 461,
+      "y": -408,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "item-inflation",
+      "title": "Consumer price inflation",
+      "summary": "Inflation rate, average consumer prices",
+      "variant": "item",
+      "group": "people",
+      "tone": "green",
+      "value": "{inflation}",
+      "body": [
+        "Consumer price inflation in 2024 · {inflation}"
+      ],
+      "x": -836,
+      "y": 476,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "item-unemployment",
+      "title": "Unemployment",
+      "summary": "Unemployment rate",
+      "variant": "item",
+      "group": "people",
+      "tone": "green",
+      "value": "{unemployment}",
+      "body": [
+        "Unemployment in 2024 · {unemployment}"
+      ],
+      "x": -512,
+      "y": 476,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "item-growth",
+      "title": "Real GDP growth",
+      "summary": "Real GDP growth",
+      "variant": "item",
+      "group": "production",
+      "tone": "violet",
+      "value": "{growth}",
+      "body": [
+        "Real GDP growth in 2024 · {growth}"
+      ],
+      "x": 2082,
+      "y": 476,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "item-x-goods",
+      "title": "Merchandise exports",
+      "summary": "Taiwan Ministry of Finance · Annual External Trade Report 2024, p. 1",
+      "variant": "item",
+      "group": "exports",
+      "tone": "blue",
+      "value": "{x_goods}",
+      "body": [
+        "Merchandise exports in 2024 · {x_goods}"
+      ],
+      "x": 851,
+      "y": 1360,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "item-m-goods",
+      "title": "Merchandise imports",
+      "summary": "Taiwan Ministry of Finance · Annual External Trade Report 2024, p. 1",
+      "variant": "item",
+      "group": "imports",
+      "tone": "amber",
+      "value": "{m_goods}",
+      "body": [
+        "Merchandise imports in 2024 · {m_goods}"
+      ],
+      "x": 1263,
+      "y": 1360,
+      "w": 300,
+      "h": 196
+    }
+  ],
+  "groups": [
+    {
+      "id": "budget",
+      "title": "Public finances",
+      "tone": "blue",
+      "layout": {
+        "side": "top",
+        "cols": 3
+      },
+      "w": 1012,
+      "h": 548,
+      "x": 429,
+      "y": -728
+    },
+    {
+      "id": "people",
+      "title": "Residents and income",
+      "tone": "green",
+      "layout": {
+        "side": "left",
+        "cols": 2
+      },
+      "w": 688,
+      "h": 328,
+      "x": -868,
+      "y": 376
+    },
+    {
+      "id": "production",
+      "title": "Production and investment",
+      "tone": "violet",
+      "layout": {
+        "side": "right",
+        "cols": 1
+      },
+      "w": 364,
+      "h": 328,
+      "x": 2050,
+      "y": 376
+    },
+    {
+      "id": "exports",
+      "title": "Exports",
+      "tone": "blue",
+      "layout": {
+        "side": "bottom",
+        "cols": 1
+      },
+      "w": 364,
+      "h": 328,
+      "x": 819,
+      "y": 1260
+    },
+    {
+      "id": "imports",
+      "title": "Imports",
+      "tone": "amber",
+      "layout": {
+        "side": "bottom",
+        "cols": 1
+      },
+      "w": 364,
+      "h": 328,
+      "x": 1231,
+      "y": 1260
+    }
+  ],
+  "edges": [
+    {
+      "from": "government",
+      "to": "budget",
+      "kind": "detail"
+    },
+    {
+      "from": "households",
+      "to": "people",
+      "kind": "detail"
+    },
+    {
+      "from": "businesses",
+      "to": "production",
+      "kind": "detail"
+    },
+    {
+      "from": "rest-of-world",
+      "to": "exports",
+      "kind": "detail"
+    },
+    {
+      "from": "rest-of-world",
+      "to": "imports",
+      "kind": "detail"
+    }
+  ],
+  "about": {
+    "intro": [
+      "A 2024 overview of Taiwan. Open each measure for the source and definition."
+    ],
+    "sources": [
+      {
+        "name": "IMF · World Economic Outlook (October 2026)",
+        "url": "https://www.imf.org/external/datamapper/api/v1/NGDPD/TWN"
+      },
+      {
+        "name": "IMF · Fiscal Monitor (October 2026)",
+        "url": "https://www.imf.org/external/datamapper/api/v1/GGR_G01_GDP_PT/TWN"
+      },
+      {
+        "name": "Taiwan Ministry of Finance · Annual External Trade Report 2024, p. 1",
+        "url": "https://service.mof.gov.tw/public/Data/statistic/bulletin/114/2024%E8%8B%B1%E6%96%87%E5%88%86%E6%9E%90.pdf#page=1"
+      }
+    ]
+  }
+}
