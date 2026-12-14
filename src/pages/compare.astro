@@ -26,6 +26,10 @@ const defaults = ['germany','france'].map(slug=>options.find(c=>c.slug===slug)!)
     </form>
     <p>GDP measures production. GNI includes net primary income from abroad. Neither shows the income of a typical household. Use median disposable income where available.</p>
     <p class="links" id="guides"></p>
+    <details id="maps"><summary>Explore the current maps side by side</summary>
+      <p>These detailed editions have their own reference periods. The table below uses the selected year.</p>
+      <div class="dual">{defaults.map(c=><iframe loading="lazy" title={c.title}></iframe>)}</div>
+    </details>
     <div class="paper" aria-live="polite">
       <table>
         <thead><tr><th>Indicator</th>{defaults.map(c=><th><a data-name href={`/${c.slug}/history/${years[0]}`}>{c.title}</a></th>)}</tr></thead>
@@ -42,6 +46,9 @@ const defaults = ['germany','france'].map(slug=>options.find(c=>c.slug===slug)!)
   </main>
 </Base>
 <style>
+  .dual{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+  iframe{height:65vh;width:100%;border:1px solid var(--border);border-radius:12px}
+  @media(max-width:680px){.dual{grid-template-columns:1fr}}
   label { flex:1; min-width:120px; font-size:13px; font-weight:600; }
   select { display:block; width:100%; margin-top:5px; }
   td span { display:block; margin:5px 0 0 auto; height:4px; border-radius:3px; background:var(--tone-blue); }
@@ -65,6 +72,14 @@ const defaults = ['germany','france'].map(slug=>options.find(c=>c.slug===slug)!)
       other.value = countries.find(c=>c.slug!==left.value)!.slug;
     }
     const pair = [left,right].map(input=>countries.find(c=>c.slug===input.value)!);
+    const maps=document.querySelector<HTMLDetailsElement>('#maps')!;
+    const showMaps=()=>{if(maps.open) maps.querySelectorAll('iframe').forEach((el,i)=>{
+      const path='/'+pair[i].slug;
+      el.title=pair[i].title+' economy';
+      if(el.getAttribute('src')!==path) el.src=path;
+    })};
+    maps.ontoggle=showMaps;
+    showMaps();
     const y = year.value;
     document.querySelector('#guides')!.replaceChildren(...pair.map(c=>{
       const a=document.createElement('a');
