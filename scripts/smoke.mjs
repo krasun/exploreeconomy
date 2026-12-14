@@ -85,8 +85,11 @@ try {
   assert.equal(await page.locator('#pct').innerText(),'100%');
   await visit('/ar/united-arab-emirates');
   assert.equal(await page.locator('html').getAttribute('dir'),'rtl');
-  await page.selectOption('#explore select','india');
-  assert.equal(await page.locator('#explore [data-peer]').last().textContent(),await page.locator('#explore option:checked').textContent());
+  await page.selectOption('#explore select:first-of-type[aria-label]','india');
+  assert.equal(await page.locator('#explore [data-peer]').last().textContent(),await page.locator('#explore select[aria-label] option:checked').textContent());
+  await page.selectOption('#sector-year','2015');
+  await page.waitForFunction(()=>!['…','—'].includes(document.querySelector('[data-index="0"]').textContent));
+  assert.equal(await page.locator('[data-year]').first().textContent(),'2015');
   const gain=await page.locator('#explore output').textContent();
   await page.locator('#explore input').first().press('Home');
   assert.notEqual(await page.locator('#explore output').textContent(),gain);

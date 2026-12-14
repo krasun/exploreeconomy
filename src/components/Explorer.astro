@@ -22,13 +22,14 @@ const format=(v:number|null,i:number)=>formatExplorer(v,i,lang);
 const gdp=values[slug][1];
 ---
 <section id="explore" data-lang={lang} data-gdp={gdp}>
-<h2>{t[0]} · 2024</h2>
+<h2>{t[0]}</h2>
 <label>{name(slug)} ↔ <select aria-label={t[0]}>{choices.map(s=><option value={s} selected={peer===s}>{name(s)}</option>)}</select></label>
+<label>{t[29]} <select id="sector-year">{Object.keys(annual(slug).years).reverse().map(y=><option value={y} selected={y==='2024'}>{y}</option>)}</select></label>
 <p>{t[28]}</p>
 {groups.map(([group,...ids])=><details open={group===10}>
  <summary>{t[group]}</summary>
- <div class="pair"><strong>{t[29]} 2024</strong><strong>{name(slug)}</strong><strong data-peer>{name(peer)}</strong></div>
- {ids.map(i=><div class="pair"><a href={seriesURL(annual(slug).iso,fields[i],'2024')}>{titles[i]}</a><bdi>{format(values[slug][i],i)}</bdi><bdi data-index={i}>{format(values[peer][i],i)}</bdi></div>)}
+ <div class="pair"><strong>{t[29]} <span data-year>2024</span></strong><strong>{name(slug)}</strong><strong data-peer>{name(peer)}</strong></div>
+ {ids.map(i=><div class="pair"><a href={seriesURL(annual(slug).iso,fields[i],'2024')}>{titles[i]}</a><bdi data-local={i}>{format(values[slug][i],i)}</bdi><bdi data-index={i}>{format(values[peer][i],i)}</bdi></div>)}
 </details>)}
 <h3>{t[1]} · 2025 · IMF</h3>
 <p>{name(slug)} ↔ <strong data-peer>{name(peer)}</strong></p>
@@ -39,7 +40,7 @@ const gdp=values[slug][1];
 {[31,5].map((id,i)=><label>{t[id]} <bdi>{i?20:5}%</bdi><input type="range" min="0" max={i?100:30} value={i?20:5}/></label>)}
 <p>{t[6]} <output>{format(gdp*.01,1)}</output></p><p>{t[7]}</p></>}
 <h3>{t[8]}</h3><p>{t[9]}</p>
-<script type="application/json" is:inline set:html={JSON.stringify({values,trade:balances[slug]??{}}).replace(/</g,'\\u003c')}/>
+<script type="application/json" is:inline set:html={JSON.stringify({slug,fields,values,trade:balances[slug]??{}}).replace(/</g,'\\u003c')}/>
 </section>
 <style>
 select,input{max-width:100%;font:inherit}input{display:block;width:100%}label{display:block;margin:1rem 0}
@@ -49,19 +50,38 @@ select,input{max-width:100%;font:inherit}input{display:block;width:100%}label{di
 <script>
 import { formatExplorer } from '../lib/explorer-format';
 const root=document.querySelector<HTMLElement>('#explore')!;
-const {values,trade}=JSON.parse(root.querySelector('script')!.textContent!);
+const {slug,fields,values,trade}=JSON.parse(root.querySelector('script')!.textContent!);
 const lang=root.dataset.lang!;
 const select=root.querySelector('select')!;
-function update(){
- const s=select.value;
- root.querySelectorAll('[data-peer]').forEach(el=>el.textContent=select.selectedOptions[0].text);
- root.querySelectorAll<HTMLElement>('[data-index]').forEach(el=>{
-  const i=Number(el.dataset.index);
-  el.textContent=formatExplorer(values[s][i],i,lang);
- });
- root.querySelectorAll<HTMLElement>('[data-side]').forEach(el=>el.textContent=formatExplorer(trade[s]?.[el.dataset.side!],1,lang));
+const year=root.querySelector<HTMLSelectElement>('#sector-year')!;
+const cache=new Map<string,Record<string,Record<string,number|null>>>();
+async function read(s:string,y:string){
+ if(y==='2024')return values[s];
+ if(!cache.has(s)){
+  const response=await fetch('/'+s+'/annual.json');
+  if(!response.ok)throw Error('Annual data unavailable');
+  cache.set(s,(await response.json()).years);
+ }
+ return fields.map((key:string)=>cache.get(s)![y][key]);
 }
-select.onchange=update;
+let change=0;
+async function update(){
+ const token=++change;
+ const s=select.value,y=year.value;
+ root.querySelectorAll('[data-peer]').forEach(el=>el.textContent=select.selectedOptions[0].text);
+ root.querySelectorAll<HTMLElement>('[data-side]').forEach(el=>el.textContent=formatExplorer(trade[s]?.[el.dataset.side!],1,lang));
+ root.querySelectorAll('[data-year]').forEach(el=>el.textContent=y);
+ root.querySelectorAll('[data-index],[data-local]').forEach(el=>el.textContent='…');
+ await Promise.all(([['local',slug],['index',s]] as const).map(async ([side,id])=>{
+  const row=await read(id,y).catch(()=>[]);
+  if(token!==change)return;
+  root.querySelectorAll<HTMLElement>('[data-'+side+']').forEach(el=>{
+   const i=Number(el.dataset[side]);
+   el.textContent=formatExplorer(row[i],i,lang);
+  });
+ }));
+}
+select.onchange=year.onchange=update;
 update();
 const inputs=[...root.querySelectorAll('input')];
 inputs.forEach(input=>input.oninput=()=>{
