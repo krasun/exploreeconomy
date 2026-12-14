@@ -11,6 +11,8 @@
   "assets": {
     "directory": "./dist",
     "binding": "ASSETS",
+    // unknown paths get dist/404.html with a real 404 status, so search engines drop them
+    "not_found_handling": "404-page",
     // everything else is served straight from assets, without invoking the Worker
     "run_worker_first": ["/p/*"]
   }

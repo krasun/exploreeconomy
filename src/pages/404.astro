@@ -1,0 +1,20 @@
+---
+/** Not found: served with a 404 status by the Worker's assets (not_found_handling in wrangler.jsonc). */
+import Base from '../layouts/Base.astro';
+import { canvases } from '../lib/load';
+import { SITE_NAME } from '../lib/seo';
+import '../styles/home.css';
+---
+<Base title={`Page not found · ${SITE_NAME}`} description="This page does not exist." bodyClass="page" noindex>
+  <main class="home">
+    <header class="home-head">
+      <h1>Page not found</h1>
+      <p>There is no map at this address. Pick a country:</p>
+    </header>
+    <ul class="countries" role="list" style="max-width:560px">
+      {canvases.map(({ canvas }) => (
+        <li><a class="country" href={`/${canvas.slug}`}><span class="country-name">{canvas.title}</span></a></li>
+      ))}
+    </ul>
+  </main>
+</Base>

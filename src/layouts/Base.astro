@@ -17,8 +17,10 @@ interface Props {
   jsonLd?: object | object[];
   /** Class on <body>, e.g. "page" for a normal scrolling page. */
   bodyClass?: string;
+  /** Keep the page out of search results (the 404 page). */
+  noindex?: boolean;
 }
-const { title, description = '', canonical, image, jsonLd, bodyClass } = Astro.props;
+const { title, description = '', canonical, image, jsonLd, bodyClass, noindex } = Astro.props;
 const url = new URL(canonical ?? Astro.url.pathname, Astro.site).href;
 const imageUrl = image ? new URL(image, Astro.site).href : undefined;
 const ld = [
@@ -36,7 +38,7 @@ const ld = [
     <meta name="theme-color" content="#fafafa" />
     <title>{title}</title>
     <meta name="description" content={description} />
-    <link rel="canonical" href={url} />
+    {noindex ? <meta name="robots" content="noindex" /> : <link rel="canonical" href={url} />}
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="sitemap" href="/sitemap.xml" />
 
