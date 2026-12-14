@@ -13,10 +13,10 @@
       "y": 0,
       "w": 470,
       "h": 210,
-      "summary": "Canberra raises most of the taxes; the states and councils run schools, hospitals, police and roads",
+      "summary": "Canberra raises {commonwealth_tax_share} of the taxes; the states and councils run schools, hospitals, police and roads",
       "body": [
         "In 2024-25 the Commonwealth, the states, territories and councils together took in {general_government_total_revenue} and spent {general_government_total_expenditure}, a deficit of {general_government_deficit} ({general_government_deficit_pct_gdp} of GDP). Together they owe {gross_public_debt} ({gross_public_debt_pct_gdp} of GDP); Commonwealth bonds on issue alone are {commonwealth_gross_debt}.",
-        "Taxes came to {total_tax_revenue}, {tax_burden_pct_gdp} of GDP, and Canberra raises {commonwealth_tax_share} of them: income tax on individuals ({income_tax_individuals}), company tax ({corporate_tax}) and the 10% GST ({vat}). There are no social security contributions: pensions are paid from general taxes, and retirement saving runs through compulsory super funds.",
+        "Taxes came to {total_tax_revenue}, {tax_burden_pct_gdp} of GDP, and Canberra raises {commonwealth_tax_share} of them: income tax on individuals ({income_tax_individuals}), company tax ({corporate_tax}) and GST ({vat}). Retirement saving runs through compulsory super funds, paid by employers as part of pay.",
         "The states raise only {state_own_taxes} themselves, mostly payroll tax ({payroll_tax}), stamp duty on property ({property_transfer_tax}) and land tax ({land_tax}), and get {state_grants_received} in grants, {state_grants_share_revenue} of their revenue. Canberra paid them {payments_to_states_total}: all the GST ({gst_entitlement_total}) and {payments_to_states_specific} for hospitals, schools and roads."
       ],
       "stats": [
@@ -88,8 +88,8 @@
       "summary": "They earn, spend, pay income tax, save through compulsory super and borrow heavily for homes",
       "body": [
         "{population_mean} people lived in Australia on average in 2024-25 and {employed_persons} worked, {self_employed_persons} of them running their own business. The population grew {population_growth_2025}, and net overseas migration ({net_overseas_migration_2025}) made up {nom_share_of_growth} of that growth.",
-        "Households spent {private_consumption}, {private_consumption%gdp_nominal} of GDP, and saved {household_saving_rate} of their income. Every employer must also pay {sg_rate_2025} of wages into a super fund ({sg_rate_2026} from July 2025), so households own {pension_fund_assets} of retirement savings they cannot touch until about 60.",
-        "They owe {household_debt}, {household_debt_to_income} of a year's disposable income and among the highest ratios in the world, mostly on homes. Interest on dwelling loans took {household_mortgage_interest_paid} in 2024-25. Their net worth is {household_net_worth}, much of it the land under their houses ({household_land_value})."
+        "Households spent {private_consumption}, {private_consumption%gdp_nominal} of GDP, and saved {household_saving_rate} of their income. Every employer must also pay {sg_rate_2025} of wages into a super fund ({sg_rate_2026} from July 2025), and super funds hold {pension_fund_assets} of retirement savings.",
+        "They owe {household_debt}, {household_debt_to_income} of a year's disposable income, {household_housing_debt} of it home loans. Interest on dwelling loans took {household_mortgage_interest_paid} in 2024-25. Their net worth is {household_net_worth}, much of it the land under their houses ({household_land_value})."
       ],
       "stats": [
         {
@@ -162,8 +162,8 @@
       "summary": "From the Pilbara iron ore mines to cafes, hospitals and the big four banks",
       "body": [
         "Businesses paid {compensation_of_employees_business_sector} to employees, including the super guarantee. Their operating surplus, with the income of the self-employed, was {gross_operating_surplus_and_mixed_income}.",
-        "Mining is the biggest earner: it added {va_mining}, {mining_share_gdp} of GDP, with only {emp_mining} workers. Its profits fell to {mining_gos} from {mining_gos_prev} as iron ore and coal prices dropped, and it pays royalties to the states ({state_rent_natural_assets}) and company tax to Canberra.",
-        "Health care and social assistance employs the most people, {emp_health}, much of it paid for by Medicare, the NDIS and aged care. Many large firms are foreign-owned: {equity_income_paid_abroad} of dividends and reinvested profits went to owners abroad."
+        "Mining added {va_mining}, {mining_share_gdp} of GDP, more than any other industry except real estate with home ownership, with {emp_mining} workers. Its profits fell to {mining_gos} from {mining_gos_prev}, and it pays royalties to the states ({state_rent_natural_assets}) and company tax to Canberra.",
+        "Health care and social assistance employs the most people, {emp_health}. {equity_income_paid_abroad} of dividends and reinvested profits went to owners abroad."
       ],
       "stats": [
         {
@@ -221,11 +221,11 @@
       "y": 860,
       "w": 470,
       "h": 210,
-      "summary": "Four big banks lend most of the mortgages; super funds invest {pension_fund_assets} of compulsory savings",
+      "summary": "Four big banks hold {big4_housing_share} of bank home loans; super funds invest {pension_fund_assets} of compulsory savings",
       "body": [
-        "The Reserve Bank cut the cash rate from {policy_rate_start} to {policy_rate_year_end} in 2024-25, in February and May 2025. Most Australian mortgages are on variable rates, so cuts reach borrowers within weeks: the average rate on new variable loans fell to {mortgage_rate_new_jun_2025} by June 2025.",
+        "The Reserve Bank cut the cash rate from {policy_rate_start} to {policy_rate_year_end} in 2024-25, in February and May 2025. The average rate on new variable loans was {mortgage_rate_new_jun_2025} by June 2025.",
         "Lenders hold {bank_credit_nonfinancial_private} of credit to households and firms, {household_housing_debt} of it home loans. The big four, Commonwealth Bank, Westpac, NAB and ANZ, hold {big4_housing_share} of bank home loans and {big4_assets_share} of bank assets, and earned {big4_profit_2025} after tax.",
-        "Super funds received {pension_contributions_received} of contributions and paid {pension_benefits_paid} in benefits. They hold {super_foreign_shares} of foreign shares directly, {super_australian_company_shares} of Australian company shares and {super_bank_shares} of bank shares, so the big banks are partly owned by the same workers who borrow from them. Self-managed funds hold {super_smsf_assets}."
+        "Super funds received {pension_contributions_received} of contributions and paid {pension_benefits_paid} in benefits. They hold {super_foreign_shares} of foreign shares directly, {super_australian_company_shares} of Australian company shares and {super_bank_shares} of bank shares. Self-managed funds hold {super_smsf_assets}."
       ],
       "stats": [
         {
@@ -264,11 +264,11 @@
       "y": 860,
       "w": 470,
       "h": 210,
-      "summary": "Buys {exports_goods_services} of Australian exports, mostly iron ore, coal, gas and education, and sells {imports_goods_services}",
+      "summary": "Buys {exports_goods_services} of Australian exports, including iron ore, coal, gas and education, and sells {imports_goods_services}",
       "body": [
-        "Australia is a quarry and a classroom for Asia. Iron ore ({exports_iron_ore}), coal ({exports_coal}) and natural gas ({exports_lng}) make up most goods exports; China takes {exports_goods_share_china} of goods exports and {iron_ore_china_share} of the iron ore. Japan ({exports_goods_share_japan}) and Korea ({exports_goods_share_korea}) buy coal and LNG for their power stations and steel mills.",
+        "Iron ore ({exports_iron_ore}), coal ({exports_coal}), natural gas ({exports_lng}) and gold ({exports_gold}) make up {exports_resources_big4%merch_exports_total} of merchandise exports. China takes {exports_goods_share_china} of goods exports and {iron_ore_china_share} of the iron ore; Japan takes {exports_goods_share_japan} and Korea {exports_goods_share_korea}.",
         "Education is the largest services export: international students spent {exports_education} on fees and living costs, {exports_education_china} from China and {exports_education_india} from India. Foreign tourists spent {exports_tourism}.",
-        "Imports are mostly manufactures: cars, machinery, phones and computers, and fuel ({imports_fuel}), since Australia refines little of its own oil. The current account was in deficit by {current_account_deficit}: Australia paid {primary_income_paid_abroad} of income abroad, mainly to foreign owners of its mines and companies, and received {primary_income_received_abroad}."
+        "Imports include machinery and transport equipment ({imports_machinery_transport}) and fuel ({imports_fuel}). The current account was in deficit by {current_account_deficit}: Australia paid {primary_income_paid_abroad} of income abroad, {equity_income_paid_abroad} of it dividends and reinvested profits to foreign owners, and received {primary_income_received_abroad}."
       ],
       "stats": [
         {
@@ -319,7 +319,7 @@
           "value": "{exports_goods_services*io_import_content_exports}"
         }
       ],
-      "effectsNote": "Per dollar of exports. Ratios from the ABS 2023-24 input-output table (the latest), including supply chains. Jobs are head counts, part-timers included, at 2023-24 prices. Mining exports carry little imported content, so most of each export dollar stays as Australian income, though much of the profit belongs to foreign shareholders."
+      "effectsNote": "Per dollar of exports. Ratios from the ABS 2023-24 input-output table (the latest), including supply chains. Jobs are head counts, part-timers included, at 2023-24 prices. Mining has an import content of {io_import_content_industry_mining}."
     },
     {
       "id": "b-welfare",
@@ -334,9 +334,8 @@
       "summary": "Age pension, NDIS, aged care, family payments, JobSeeker",
       "share": "budget_welfare/budget_total",
       "body": [
-        "The Commonwealth pays almost all of it. It spent {cwlth_aged} on the aged, mostly the age pension and aged care, {cwlth_disability} on people with disabilities and {cwlth_families} on families with children.",
-        "The National Disability Insurance Scheme supports {ndis_participants} people. It paid {ndis_payments_2025} for supports delivered in 2024-25, about {ndis_payment_per_participant} per participant, to private and non-profit providers. With aged care, that is most of the {split_welfare_in_kind} booked as services bought for households.",
-        "There is no contributory pension: the age pension is means-tested and paid from general taxes, alongside compulsory super."
+        "The Commonwealth spent {cwlth_aged} on the aged, {cwlth_disability} on people with disabilities and {cwlth_families} on families with children.",
+        "The National Disability Insurance Scheme supports {ndis_participants} people. It paid {ndis_payments_2025} for supports delivered in 2024-25, about {ndis_payment_per_participant} per participant, to providers. It is part of the {split_welfare_in_kind} booked as services bought for households."
       ],
       "flowsOf": "budget_welfare",
       "effects": [
@@ -368,8 +367,8 @@
       "summary": "Public hospitals, Medicare rebates, the Pharmaceutical Benefits Scheme",
       "share": "budget_health/budget_total",
       "body": [
-        "States run the public hospitals; Canberra pays {cwlth_hospitals_to_states} towards them, plus Medicare rebates for GP and specialist visits ({cwlth_medical}) and subsidised medicines ({cwlth_pbs}).",
-        "Most health spending is wages of public hospital staff ({split_health_wages}). Medicare rebates count as cash benefits to patients ({split_health_transfers_households} with services bought for them), even though most are paid straight to doctors."
+        "Canberra paid {cwlth_hospitals_to_states} towards state public hospitals, plus Medicare rebates for GP and specialist visits ({cwlth_medical}) and subsidised medicines ({cwlth_pbs}).",
+        "Wages of government health staff were {split_health_wages}. Medicare rebates count as cash benefits to patients ({split_health_transfers_households} with services bought for them)."
       ],
       "flowsOf": "budget_health",
       "effects": [],
@@ -390,7 +389,7 @@
       "summary": "State schools and TAFE, Commonwealth funding for private schools and universities",
       "share": "budget_education/budget_total",
       "body": [
-        "States employ the teachers in government schools. Canberra funds non-government schools, universities and student support; across all governments {split_education_transfers_households} went to households as benefits and services bought for them."
+        "Across all governments {split_education_transfers_households} went to households as benefits and services bought for them."
       ],
       "flowsOf": "budget_education",
       "effects": [],
@@ -411,7 +410,7 @@
       "summary": "Roads, rail, public transport, energy subsidies, industry support",
       "share": "budget_infrastructure/budget_total",
       "body": [
-        "Mostly transport: state road and rail building and public transport operating subsidies. Energy bill relief of {split_infrastructure_transfers_business} in subsidies was paid in 2024-25.",
+        "Subsidies to businesses were {split_infrastructure_transfers_business} in 2024-25.",
         "Government investment was {government_investment} across all functions, {government_investment_state_local} of it by states and councils."
       ],
       "flowsOf": "budget_infrastructure",
@@ -433,7 +432,7 @@
       "summary": "Police, courts, prisons, tax office, foreign aid, general services",
       "share": "budget_public_order/budget_total",
       "body": [
-        "Police and prisons are state services; Canberra runs the tax office, foreign affairs and the federal courts. Interest on the debt, classed here by COFOG, is shown on its own card."
+        "Interest on the debt, classed here by COFOG, is shown on its own card."
       ],
       "flowsOf": "budget_public_order",
       "effects": [],
@@ -454,7 +453,7 @@
       "summary": "Waste and water, community housing, parks, sport, the ABC",
       "share": "budget_other/budget_total",
       "body": [
-        "Councils spend much of this: rubbish collection, parks, libraries and pools, funded by rates ({municipal_rates}) and grants."
+        "Councils raised {municipal_rates} in rates."
       ],
       "flowsOf": "budget_other",
       "effects": [],
@@ -472,10 +471,10 @@
       "x": 1271,
       "y": -408,
       "value": "{budget_defense}",
-      "summary": "The Australian Defence Force, submarines under AUKUS, equipment",
+      "summary": "The Australian Defence Force and its equipment",
       "share": "budget_defense/budget_total",
       "body": [
-        "Defence was {defense_pct_gdp_cofog} of GDP. Most of it buys equipment and services ({split_defense_purchases}), much of it imported from the United States."
+        "Defence was {defense_pct_gdp_cofog} of GDP. Most of it buys equipment and services ({split_defense_purchases})."
       ],
       "flowsOf": "budget_defense",
       "effects": [],
@@ -496,7 +495,7 @@
       "summary": "Interest on Commonwealth and state bonds and on unfunded public-sector super",
       "share": "budget_interest/budget_total",
       "body": [
-        "Commonwealth bonds on issue were {commonwealth_gross_debt} at June 2025; the states borrow separately through their treasury corporations. The total includes notional interest on the {unfunded_super_liability} owed to retired public servants."
+        "Commonwealth bonds on issue were {commonwealth_gross_debt} at June 2025. The total includes notional interest on the {unfunded_super_liability} owed to retired public servants."
       ],
       "flowsOf": "budget_interest",
       "effects": [],
@@ -516,8 +515,8 @@
       "summary": "Iron ore, coal, LNG and gold; capital-heavy, few workers, high pay",
       "share": "va_mining/va_total",
       "body": [
-        "Mining added {va_mining} in 2024-25, down from {va_mining_prev} a year earlier as iron ore and coal prices fell. Profits were {mining_gos}. Pay is the highest of any industry, {wage_mining} on average, and many workers fly in and fly out to the Pilbara and Bowen Basin.",
-        "The state owns the minerals: miners pay royalties to the states ({state_rent_natural_assets} in 2024-25). Offshore oil and gas projects pay the Petroleum Resource Rent Tax instead, which raised only {prrt}, because projects can deduct their large past investment first."
+        "Mining added {va_mining} in 2024-25, down from {va_mining_prev} a year earlier. Profits were {mining_gos}. Pay is the highest of any industry, {wage_mining} on average.",
+        "Miners pay royalties to the states ({state_rent_natural_assets} in 2024-25). Offshore oil and gas projects pay the Petroleum Resource Rent Tax, which raised {prrt}."
       ],
       "people": "{emp_mining} employed · {wage_mining}",
       "stats": [
@@ -582,7 +581,7 @@
       "summary": "Hospitals, GPs, aged care, NDIS and childcare; the biggest employer",
       "share": "va_health/va_total",
       "body": [
-        "The largest employer, with {emp_health} people, and growing fastest, driven by the NDIS, aged care and an ageing population. Most of its revenue comes from government: Medicare, public hospitals, the NDIS and aged care subsidies."
+        "The largest employer, with {emp_health} people."
       ],
       "people": "{emp_health} employed · {wage_health}",
       "stats": [
@@ -647,7 +646,7 @@
       "summary": "The big four banks, super funds, insurers",
       "share": "va_finance/va_total",
       "body": [
-        "Finance is a larger share of the economy than in most rich countries, built on mortgages and compulsory super. The major banks earned {big4_profit_2025} after tax in 2024-25."
+        "The major banks earned {big4_profit_2025} after tax in 2024-25."
       ],
       "people": "{emp_finance} employed · {wage_finance}",
       "stats": [
@@ -712,7 +711,7 @@
       "summary": "Engineers, lawyers, accountants, consultants, IT services",
       "share": "va_professional/va_total",
       "body": [
-        "Includes computer system design (most of the IT sector), engineering for mining and construction, law and accounting."
+        "Includes computer system design, engineering for mining and construction, law and accounting."
       ],
       "people": "{emp_professional} employed · {wage_professional}",
       "stats": [
@@ -777,7 +776,7 @@
       "summary": "Homes, roads, rail, mines and gas plants",
       "share": "va_construction/va_total",
       "body": [
-        "Builds homes ({dwelling_investment} of new homes and renovations), public transport and roads for the states, and mines and plants for resource companies. Many builders are self-employed tradies."
+        "Builds homes ({dwelling_investment} of new homes and renovations), public transport and roads for the states, and mines and plants for resource companies."
       ],
       "people": "{emp_construction} employed · {wage_construction}",
       "stats": [
@@ -839,10 +838,10 @@
       "x": 2730,
       "y": 141,
       "value": "{va_wholesale_retail}",
-      "summary": "Supermarkets (Woolworths, Coles), shops, importers and distributors",
+      "summary": "Supermarkets such as Woolworths and Coles, shops, importers and distributors",
       "share": "va_wholesale_retail/va_total",
       "body": [
-        "Retail ({va_retail}) and wholesale ({va_wholesale}) together. Two supermarket chains dominate groceries."
+        "Retail ({va_retail}) and wholesale ({va_wholesale}) together."
       ],
       "people": "{emp_wholesale_retail} employed · {wage_wholesale_retail}",
       "stats": [
@@ -907,7 +906,7 @@
       "summary": "Rents, real estate agents, and the rent owner-occupiers would pay themselves",
       "share": "va_real_estate/va_total",
       "body": [
-        "Most of this is the rent owner-occupiers notionally pay themselves ({cons_housing_imputed_rent}) and rent paid to landlords ({cons_housing_rent_paid}). Many landlords are households with an investment property and a negatively geared loan."
+        "Includes the rent owner-occupiers notionally pay themselves: households' imputed rent was {cons_housing_imputed_rent} and rent paid to landlords {cons_housing_rent_paid}."
       ],
       "people": "{emp_real_estate} employed · {wage_real_estate}",
       "stats": [
@@ -1037,7 +1036,7 @@
       "summary": "Schools, universities, TAFE, and teaching international students",
       "share": "va_education/va_total",
       "body": [
-        "Universities earn much of their income from international students, whose spending ({exports_education}) counts as an export."
+        "International students' spending ({exports_education}) counts as an export."
       ],
       "people": "{emp_education} employed · {wage_education}",
       "stats": [
@@ -1101,9 +1100,6 @@
       "value": "{va_manufacturing}",
       "summary": "Food processing, metals refining, chemicals, machinery",
       "share": "va_manufacturing/va_total",
-      "body": [
-        "Small for a rich country: no car making since 2017. Food and beverages, alumina and metals refining, and building products are the largest parts."
-      ],
       "people": "{emp_manufacturing} employed · {wage_manufacturing}",
       "stats": [
         {
@@ -1166,9 +1162,6 @@
       "value": "{va_transport}",
       "summary": "Trucking, rail freight, ports, airlines, Australia Post",
       "share": "va_transport/va_total",
-      "body": [
-        "Moves ore by rail to ports and goods across a continent mostly by road."
-      ],
       "people": "{emp_transport} employed · {wage_transport}",
       "stats": [
         {
@@ -1297,7 +1290,7 @@
       "summary": "Cafes, restaurants, takeaways, hotels",
       "share": "va_accommodation_food/va_total",
       "body": [
-        "Lowest pay ({wage_accommodation_food} on average) because most jobs are part-time and casual; many workers are students and working-holiday visitors."
+        "Average pay, full- and part-time jobs together, is {wage_accommodation_food}, the lowest of the industries the earnings survey covers."
       ],
       "people": "{emp_accommodation_food} employed · {wage_accommodation_food}",
       "stats": [
@@ -1361,9 +1354,6 @@
       "value": "{va_utilities}",
       "summary": "Power generation and grids, gas, water, waste",
       "share": "va_utilities/va_total",
-      "body": [
-        "Coal still generates much of the power, with rooftop solar and wind growing fast."
-      ],
       "people": "{emp_utilities} employed · {wage_utilities}",
       "stats": [
         {
@@ -1424,10 +1414,10 @@
       "x": 2730,
       "y": 801,
       "value": "{va_info_comm}",
-      "summary": "Telstra and telecoms, media, publishing, data centres",
+      "summary": "Telecoms such as Telstra, media, publishing, data centres",
       "share": "va_info_comm/va_total",
       "body": [
-        "Telecoms, broadcasting and internet publishing; most software work sits in professional services."
+        "Telecoms, broadcasting and internet publishing."
       ],
       "people": "{emp_info_comm} employed · {wage_info_comm}",
       "stats": [
@@ -1489,10 +1479,10 @@
       "x": 2082,
       "y": 1021,
       "value": "{va_agriculture}",
-      "summary": "Cattle, sheep, wheat, wool; mostly for export",
+      "summary": "Cattle, sheep, wheat, wool",
       "share": "va_agriculture/va_total",
       "body": [
-        "A large exporter of beef ({exports_beef}) and wheat ({exports_wheat}) relative to its size. Many farmers are self-employed, so average pay here is a rough estimate."
+        "Beef exports were {exports_beef} and wheat {exports_wheat}. Average pay here is a rough estimate: the earnings survey does not cover farms."
       ],
       "people": "{emp_agriculture} employed · {wage_agriculture}",
       "stats": [
@@ -1637,7 +1627,7 @@
       "x": 527,
       "y": 1429,
       "value": "{exports_iron_ore}",
-      "summary": "The largest export, mined in the Pilbara and shipped to Chinese steel mills",
+      "summary": "The largest goods export",
       "body": [
         "China bought {exports_iron_ore_china} of it, {iron_ore_china_share}. Japan ({exports_iron_ore_japan}) and Korea ({exports_iron_ore_korea}) take most of the rest."
       ],
@@ -1655,9 +1645,9 @@
       "x": 851,
       "y": 1429,
       "value": "{exports_coal}",
-      "summary": "Coking coal for steel and thermal coal for power, mainly from Queensland and New South Wales",
+      "summary": "Coking coal for steel and thermal coal for power",
       "body": [
-        "Japan is the biggest buyer ({exports_coal_japan}), then China ({exports_coal_china}) and Korea ({exports_coal_korea}). Down sharply from the 2022-23 price peak."
+        "Japan bought {exports_coal_japan}, China {exports_coal_china} and Korea {exports_coal_korea}."
       ],
       "share": "exports_coal/merch_exports_total",
       "w": 300,
@@ -1673,9 +1663,9 @@
       "x": 1175,
       "y": 1429,
       "value": "{exports_lng}",
-      "summary": "Liquefied gas from offshore Western Australia, the Northern Territory and Queensland",
+      "summary": "Natural gas, mostly liquefied",
       "body": [
-        "Sold mostly to Japan, China and Korea under long-term contracts; the split by country is confidential. Offshore projects pay the Petroleum Resource Rent Tax ({prrt} in 2024-25)."
+        "Offshore projects pay the Petroleum Resource Rent Tax ({prrt} in 2024-25)."
       ],
       "share": "exports_lng/merch_exports_total",
       "w": 300,
@@ -1728,7 +1718,7 @@
       "value": "{exports_services}",
       "summary": "Education, tourism, business and financial services",
       "body": [
-        "Services are {exports_services%exports_goods_services} of exports. China is the largest buyer ({exports_services_china})."
+        "Services are {exports_services%exports_goods_services} of exports. China bought {exports_services_china}."
       ],
       "share": "exports_services/exports_goods_services",
       "w": 300,
@@ -1746,7 +1736,7 @@
       "value": "{exports_education}",
       "summary": "Fees and living costs of international students",
       "body": [
-        "Students from China ({exports_education_china}), India ({exports_education_india}), Nepal ({exports_education_nepal}) and Vietnam ({exports_education_vietnam}) spent the most. The money flows to universities, colleges, landlords and shops."
+        "Students from China spent {exports_education_china}, India {exports_education_india}, Nepal {exports_education_nepal} and Vietnam {exports_education_vietnam}."
       ],
       "share": "exports_education/exports_services",
       "w": 300,
@@ -1782,7 +1772,7 @@
       "value": "{svc_exp_business}",
       "summary": "Engineering, consulting, legal and technical services",
       "body": [
-        "Mostly sold to the US, UK, New Zealand and Singapore. Financial services exports were {svc_exp_finance}."
+        "Financial services exports were {svc_exp_finance}."
       ],
       "share": "svc_exp_business/exports_services",
       "w": 300,
@@ -1800,7 +1790,7 @@
       "value": "{exports_goods_china}",
       "summary": "of goods exports went to China, {exports_goods_share_china}",
       "body": [
-        "China is by far the largest buyer: iron ore above all, then coal, LNG, beef and wine. The next largest are Japan, Korea and the United States ({exports_goods_us})."
+        "{exports_iron_ore_china} of it was iron ore. Japan took {exports_goods_share_japan}, Korea {exports_goods_share_korea} and the United States {exports_goods_us}."
       ],
       "w": 300,
       "h": 196
@@ -1817,7 +1807,7 @@
       "value": "{exports_goods_japan}",
       "summary": "to Japan, and {exports_goods_korea} to Korea",
       "body": [
-        "Long-standing buyers of coal and LNG for power and steel, and of iron ore."
+        "Japan bought {exports_coal_japan} of coal and {exports_iron_ore_japan} of iron ore; Korea {exports_coal_korea} of coal and {exports_iron_ore_korea} of iron ore."
       ],
       "w": 300,
       "h": 196
@@ -1868,7 +1858,7 @@
       "x": 2235,
       "y": 1429,
       "value": "{imports_vehicles}",
-      "summary": "Every new car is imported, mostly from Japan, Thailand and China",
+      "summary": "Cars, trucks and other road vehicles",
       "body": [
         "Passenger cars {imports_cars}."
       ],
@@ -1886,9 +1876,9 @@
       "x": 2559,
       "y": 1429,
       "value": "{imports_fuel}",
-      "summary": "Petrol, diesel and jet fuel, mostly refined abroad",
+      "summary": "Petrol, diesel, jet fuel and crude oil",
       "body": [
-        "Refined fuel imports were {imports_refined_fuel}. Diesel runs the mines, farms and trucks; fuel excise raised {fuel_excise}."
+        "Refined fuel imports were {imports_refined_fuel}. Fuel excise raised {fuel_excise}."
       ],
       "share": "imports_fuel/merch_imports_total",
       "w": 300,
@@ -1924,7 +1914,7 @@
       "value": "{imports_chemicals}",
       "summary": "Medicines, fertiliser, plastics",
       "body": [
-        "Medicines {imports_pharma}, much of it subsidised through the PBS."
+        "Medicines {imports_pharma}."
       ],
       "share": "imports_chemicals/merch_imports_total",
       "w": 300,
@@ -1942,7 +1932,7 @@
       "value": "{hightech_goods_imports}",
       "summary": "Computers, phones and telecom equipment",
       "body": [
-        "Computers {imports_computers}; Australia makes almost none."
+        "Computers {imports_computers}."
       ],
       "w": 300,
       "h": 196
@@ -1958,9 +1948,6 @@
       "y": 1649,
       "value": "{imports_food_agri}",
       "summary": "Processed food, coffee, seafood, fruit",
-      "body": [
-        "A net food exporter that still imports processed foods."
-      ],
       "share": "imports_food_agri/merch_imports_total",
       "w": 300,
       "h": 196
@@ -1993,7 +1980,7 @@
       "x": 1911,
       "y": 1869,
       "value": "{svc_imp_travel}",
-      "summary": "Holidays in Bali, Japan, Europe; the largest services import",
+      "summary": "Trips abroad; the largest services import",
       "body": [
         "Spending by residents abroad."
       ],
@@ -2012,9 +1999,6 @@
       "y": 1869,
       "value": "{svc_imp_transport}",
       "summary": "Foreign shipping lines and airlines",
-      "body": [
-        "Almost all trade moves on foreign-owned ships."
-      ],
       "share": "svc_imp_transport/imports_services",
       "w": 300,
       "h": 196
@@ -2063,7 +2047,7 @@
       "x": -836,
       "y": -79,
       "value": "{cons_food}",
-      "summary": "Groceries, mostly from Woolworths, Coles, Aldi and IGA",
+      "summary": "Groceries, from supermarkets such as Woolworths, Coles, Aldi and IGA",
       "share": "cons_food/private_consumption",
       "body": [],
       "w": 300,
@@ -2207,7 +2191,7 @@
       "x": -836,
       "y": 581,
       "value": "{cons_clothing_footwear}",
-      "summary": "Mostly imported, sold through local shops",
+      "summary": "Clothes and shoes",
       "share": "cons_clothing_footwear/private_consumption",
       "body": [],
       "w": 300,
@@ -2255,7 +2239,7 @@
       "x": -836,
       "y": 801,
       "value": "{cons_alcohol_tobacco}",
-      "summary": "Heavily taxed: tobacco excise and duty raised {tobacco_excise}",
+      "summary": "Tobacco excise and duty raised {tobacco_excise}",
       "share": "cons_alcohol_tobacco/private_consumption",
       "body": [],
       "w": 300,
@@ -2271,7 +2255,7 @@
       "x": -512,
       "y": 801,
       "value": "{cons_vehicles}",
-      "summary": "All new cars are imported",
+      "summary": "New and used cars",
       "share": "cons_vehicles/private_consumption",
       "body": [],
       "w": 300,
@@ -2287,7 +2271,7 @@
       "x": -1160,
       "y": 1021,
       "value": "{cons_fuel_electricity}",
-      "summary": "Power and gas bills, cut by government bill relief in 2024-25",
+      "summary": "Power and gas bills",
       "share": "cons_fuel_electricity/private_consumption",
       "body": [],
       "w": 300,
@@ -2336,7 +2320,7 @@
       "value": "{owner_households_share_2021}",
       "summary": "of households own their home (Census 2021)",
       "body": [
-        "{owned_outright_share_2021} own outright, mostly older Australians; {mortgage_households_share_2021} are paying off a mortgage."
+        "{owned_outright_share_2021} own outright; {mortgage_households_share_2021} are paying off a mortgage."
       ],
       "w": 300,
       "h": 196
@@ -2353,7 +2337,7 @@
       "value": "{mortgage_households_count_2021}",
       "summary": "households were paying off a home in 2021",
       "body": [
-        "The median repayment was {median_mortgage_repayment_2021} in 2021, before the cash rate rose from 0.1% to 4.35% in 2022-23."
+        "The median repayment was {median_mortgage_repayment_2021} in 2021."
       ],
       "w": 300,
       "h": 196
@@ -2387,7 +2371,7 @@
       "value": "{big4_housing_loans}",
       "summary": "of home loans held by CBA, Westpac, NAB and ANZ",
       "body": [
-        "{big4_housing_share} of all bank home loans. Commonwealth Bank alone holds about a quarter. Brokers arranged {broker_share_new_loans} of new bank home loans in 2024-25."
+        "{big4_housing_share} of all bank home loans. Brokers arranged {broker_share_new_loans} of new bank home loans in 2024-25."
       ],
       "w": 300,
       "h": 196
@@ -2404,7 +2388,7 @@
       "value": "{new_mortgages}",
       "summary": "{new_mortgages_count_2025} new loans in 2024-25, excluding refinancing",
       "body": [
-        "Average loan {new_mortgage_avg_size_2025}. Banks also refinanced {loans_refinanced_2025} of loans switching from other lenders as borrowers chased lower rates."
+        "Average loan {new_mortgage_avg_size_2025}. Banks also refinanced {loans_refinanced_2025} of loans switching from other lenders."
       ],
       "w": 300,
       "h": 196
@@ -2421,7 +2405,7 @@
       "value": "{new_mortgages_investor}",
       "summary": "lent to property investors, {investor_share_new_loans} of new lending",
       "body": [
-        "Investors took {new_mortgages_investor_count} new loans. Rental losses can be deducted from wage income (negative gearing) and half of capital gains is tax-free, which favours borrowing to buy property."
+        "Investors took {new_mortgages_investor_count} new loans."
       ],
       "w": 300,
       "h": 196
@@ -2438,7 +2422,7 @@
       "value": "{home_avg_price_2025}",
       "summary": "mean price of a home, June quarter 2025",
       "body": [
-        "All {dwellings_count} homes are worth {dwelling_stock_value}, about four times GDP."
+        "All {dwellings_count} homes are worth {dwelling_stock_value}, against GDP of {gdp_nominal}."
       ],
       "w": 300,
       "h": 196
@@ -2453,7 +2437,7 @@
       "x": -932,
       "y": 1885,
       "value": "{mortgage_years_pay_total}",
-      "summary": "years of average earnings to buy the average home",
+      "summary": "of average earnings to buy the average home",
       "body": [
         "Average earnings across all employees, full- and part-time, are {wage_total}. On full-time adult pay it is {mortgage_years_pay_fulltime}. {high_dti_share_new_loans} of new loans were for six times the borrowers' income or more."
       ],
@@ -2472,7 +2456,7 @@
       "value": "{mortgage_rate_new_jun_2025}",
       "summary": "average variable rate on new loans, June quarter 2025",
       "body": [
-        "Existing variable owner-occupier loans paid {mortgage_rate_outstanding_variable}. Because most loans are variable, the RBA's cuts to {policy_rate_year_end} passed through to borrowers within weeks."
+        "Existing variable owner-occupier loans paid {mortgage_rate_outstanding_variable}. The RBA cash rate was {policy_rate_year_end} at June 2025."
       ],
       "w": 300,
       "h": 196
@@ -2489,7 +2473,7 @@
       "value": "{offset_balances}",
       "summary": "of savings parked against mortgages to cut interest",
       "body": [
-        "A distinctly Australian habit: money in an offset account earns no interest but reduces the loan interest charged. {interest_only_share} of bank home loans are interest-only, mostly investors."
+        "Money in an offset account earns no interest but reduces the loan interest charged. {interest_only_share} of bank home loans are interest-only."
       ],
       "w": 300,
       "h": 196
@@ -2506,7 +2490,7 @@
       "value": "{renter_households_share_2021}",
       "summary": "of households rent (Census 2021)",
       "body": [
-        "Median rent was {median_rent_2021} in 2021 and has risen sharply since. Public and community housing is a small share."
+        "Median rent was {median_rent_2021} in 2021."
       ],
       "w": 300,
       "h": 196
@@ -2522,9 +2506,6 @@
       "y": 2105,
       "value": "{new_mortgages_first_home}",
       "summary": "lent to {new_mortgages_first_home_count} first-home buyers",
-      "body": [
-        "First-home buyers get state stamp-duty concessions and Commonwealth deposit guarantees."
-      ],
       "w": 300,
       "h": 196
     },
@@ -2541,7 +2522,7 @@
       "value": "{ai_leak_total}",
       "summary": "paid abroad for computers, IT services and software licences in 2024-25",
       "body": [
-        "Australia buys most of its AI from abroad: computers and phones ({hightech_goods_imports}), IT and cloud services ({ict_services_imports}) and software, patent and brand licences ({ip_charges_imports}), much of it from US firms.",
+        "Computers and phones ({hightech_goods_imports}), IT and cloud services ({ict_services_imports}) and software, patent and brand licences ({ip_charges_imports}) were bought from abroad.",
         "Business investment in software was {software_investment} and in research and development {rnd_investment}."
       ],
       "stats": [
@@ -2738,9 +2719,9 @@
       "kind": "detail",
       "reveal": true,
       "label": [
-        "roads and rail built by contractors"
+        "state and local investment {government_investment_state_local}"
       ],
-      "note": "State transport investment is built mostly by private construction firms."
+      "note": "Investment by states and councils across all functions, 2024-25."
     },
     {
       "id": "b-admin-to-households",
@@ -3071,9 +3052,9 @@
       "kind": "detail",
       "reveal": true,
       "label": [
-        "the industry behind it"
+        "value added {va_public_admin}"
       ],
-      "note": "Public administration and safety is mostly government itself."
+      "note": "Public administration and safety, gross value added 2024-25."
     },
     {
       "id": "link-banks-finance",
@@ -3082,9 +3063,9 @@
       "kind": "detail",
       "reveal": true,
       "label": [
-        "the industry behind it"
+        "value added {va_finance}"
       ],
-      "note": "Banks, super funds and insurers make up the finance industry: value added {va_finance}."
+      "note": "Banks, super funds and insurers make up the finance industry."
     },
     {
       "id": "link-gov-royalties",
@@ -3096,7 +3077,7 @@
       "label": [
         "royalties {state_rent_natural_assets}"
       ],
-      "note": "Rent on natural assets received by the states in 2024-25, mostly iron ore royalties in Western Australia and coal royalties in Queensland and New South Wales. Mining companies also pay company tax; the Petroleum Resource Rent Tax raised {prrt}."
+      "note": "Rent on natural assets received by the states in 2024-25. Mining companies also pay company tax; the Petroleum Resource Rent Tax raised {prrt}."
     },
     {
       "id": "trade-link-i-mining-x-iron",
@@ -3170,7 +3151,7 @@
       "kind": "detail",
       "reveal": true,
       "label": [
-        "visitors pay"
+        "visitors pay {exports_tourism}"
       ],
       "note": "Spending by foreign visitors in hotels, restaurants and shops counts as a services export ({exports_tourism})."
     },
@@ -3185,7 +3166,7 @@
       "label": [
         "fuel {imports_fuel}"
       ],
-      "note": "Fuel imported for transport, mining and farms."
+      "note": "Fuel imports, trade statistics 2024-25."
     },
     {
       "id": "trade-link-households-m-travel",
@@ -3194,7 +3175,7 @@
       "kind": "detail",
       "reveal": true,
       "label": [
-        "the same trips, counted as imports"
+        "travel imports {svc_imp_travel}"
       ],
       "note": "Residents' spending abroad is part of household consumption and appears in trade in services as travel imports ({svc_imp_travel}); the consumption figure is net of visitors' spending in Australia."
     },
@@ -3387,9 +3368,9 @@
       "kind": "detail",
       "tone": "violet",
       "label": [
-        "mostly imported"
+        "clothing imports {imports_clothing}"
       ],
-      "note": "Most clothing and footwear is imported ({imports_clothing}) and sold through Australian shops."
+      "note": "Imports of clothing, 2024-25 (trade statistics)."
     },
     {
       "id": "sp-s-vehicles",
@@ -3400,9 +3381,9 @@
       "kind": "detail",
       "tone": "violet",
       "label": [
-        "imported cars"
+        "car imports {imports_cars}"
       ],
-      "note": "Australia has made no cars since 2017; all new cars are imported ({imports_cars})."
+      "note": "Imports of passenger cars, 2024-25 (trade statistics)."
     },
     {
       "id": "mg-banks-new",
@@ -3422,20 +3403,9 @@
       "kind": "detail",
       "reveal": true,
       "label": [
-        "the big four"
+        "home loans {big4_housing_loans}"
       ],
       "note": "CBA, Westpac, NAB and ANZ held {big4_housing_loans} of home loans at June 2025."
-    },
-    {
-      "id": "mg-new-builders",
-      "from": "h-new",
-      "to": "i-construction",
-      "kind": "detail",
-      "reveal": true,
-      "label": [
-        "pays for homes"
-      ],
-      "note": "Loan money pays for new homes (to builders) and existing ones (to sellers)."
     },
     {
       "id": "mg-gov-stamp",
@@ -3444,9 +3414,9 @@
       "kind": "detail",
       "reveal": true,
       "label": [
-        "stamp duty and land tax"
+        "stamp duty {property_transfer_tax}; land tax {land_tax}"
       ],
-      "note": "States raised {property_transfer_tax} from stamp duties, mostly on property sales, and {land_tax} of land tax."
+      "note": "States raised {property_transfer_tax} from stamp duties on property and financial transactions and {land_tax} of land tax."
     },
     {
       "id": "benefits",
@@ -3473,7 +3443,7 @@
         "{income_tax_individuals}"
       ],
       "value": "income_tax_individuals",
-      "note": "Income taxes on individuals: personal income tax {income_tax_on_wages} (mostly withheld from wages), the Medicare levy {medicare_levy} and fringe benefits tax. There are no social security contributions; super contributions go to private funds (see the super flow). Households also pay state stamp duty and council rates."
+      "note": "Income taxes on individuals: personal income tax {income_tax_on_wages}, the Medicare levy {medicare_levy} and fringe benefits tax. Super contributions go to private funds (see the super flow). Households also pay state stamp duty and council rates."
     },
     {
       "id": "purchases",
@@ -3488,7 +3458,7 @@
         "government_purchases_from_businesses",
         "social_transfers_in_kind_purchased"
       ],
-      "note": "Purchases are goods and services used by government plus public investment ({government_investment}), imports included. NDIS supports and aged care are booked as benefits in kind to households, but the money goes to providers, most of them private or non-profit."
+      "note": "Purchases are goods and services used by government plus public investment ({government_investment}), imports included. NDIS supports and aged care are booked as benefits in kind to households, but the money goes to providers."
     },
     {
       "id": "business-taxes",
@@ -3540,7 +3510,7 @@
       ],
       "value": "pension_contributions_received",
       "valueBack": "pension_benefits_paid",
-      "note": "Compulsory employer contributions ({super_employer_contributions}, at {sg_rate_2025} of wages) plus voluntary member contributions to funds with more than six members; benefits are lump sums and pensions, tax-free after 60. Funds pay 15% tax on contributions and earnings ({super_fund_tax}). Self-managed funds are not in these flows."
+      "note": "Compulsory employer contributions ({super_employer_contributions}, at {sg_rate_2025} of wages) plus voluntary member contributions to funds with more than six members; benefits are lump sums and pensions. Funds paid {super_fund_tax} of tax. Self-managed funds are not in these flows."
     },
     {
       "id": "loans",
@@ -3582,7 +3552,7 @@
         "business credit {business_bank_credit};",
         "shares, bonds, dividends"
       ],
-      "note": "Credit to non-financial businesses outstanding at June 2025, a stock rather than a yearly flow. Super funds are also big shareholders: {super_australian_company_shares} of Australian company shares."
+      "note": "Credit to non-financial businesses outstanding at June 2025, a stock rather than a yearly flow. Super funds hold {super_australian_company_shares} of Australian company shares."
     },
     {
       "id": "trade",
@@ -3611,7 +3581,7 @@
         "profits to foreign owners",
         "{equity_income_paid_abroad}"
       ],
-      "note": "Dividends and reinvested earnings paid to foreign shareholders in 2024-25: much of the mining industry and many large firms are foreign-owned. In all, {primary_income_paid_abroad} of income was paid abroad and {primary_income_received_abroad} received, a net outflow of {net_income_account_gdp} of GDP."
+      "note": "Dividends and reinvested earnings paid to foreign shareholders in 2024-25. In all, {primary_income_paid_abroad} of income was paid abroad and {primary_income_received_abroad} received, a net outflow of {net_income_account_gdp} of GDP."
     },
     {
       "id": "super-abroad",
@@ -3625,7 +3595,7 @@
       "label": [
         "super invested abroad {super_foreign_shares}"
       ],
-      "note": "Super funds held {super_foreign_shares} of foreign shares directly at June 2025, {super_foreign_share_of_assets} of their financial assets, and more through investment funds. Their foreign earnings partly offset the income paid to foreign owners of Australian firms."
+      "note": "Super funds held {super_foreign_shares} of foreign shares directly at June 2025, {super_foreign_share_of_assets} of their financial assets, and more through investment funds."
     },
     {
       "id": "budget-detail",
@@ -3672,7 +3642,7 @@
       "to": "mortgages:right@0.12",
       "kind": "detail",
       "label": [
-        "homes and mortgages"
+        "homes and mortgages {household_housing_debt}"
       ]
     },
     {
@@ -3694,7 +3664,7 @@
       "label": [
         "GST to states {gst_entitlement_total}"
       ],
-      "note": "The Commonwealth collects GST and pays all of it to the states, shared by the Commonwealth Grants Commission so each can provide similar services: NSW {gst_nsw}, Victoria {gst_vic}, Queensland {gst_qld}, South Australia {gst_sa}, Western Australia {gst_wa}, Tasmania {gst_tas}, NT {gst_nt}, ACT {gst_act}. Since 2018 WA's share has a floor, topped up by {hfe_transition_payments} of No Worse Off payments to the other states."
+      "note": "The Commonwealth collects GST and pays all of it to the states, shared by the Commonwealth Grants Commission so each can provide similar services: NSW {gst_nsw}, Victoria {gst_vic}, Queensland {gst_qld}, South Australia {gst_sa}, Western Australia {gst_wa}, Tasmania {gst_tas}, NT {gst_nt}, ACT {gst_act}. No Worse Off payments to the states added {hfe_transition_payments}."
     },
     {
       "id": "ai-leak",
@@ -3718,7 +3688,7 @@
       "tone": "blue",
       "labelAt": 0.5,
       "label": [
-        "most jobs changed, few replaced"
+        "{jsa_high_automation_share} high automation exposure"
       ],
       "note": "JSA: {jsa_high_automation_share} of workers in jobs with high automation exposure, {jsa_high_augmentation_share} with high augmentation exposure."
     }
@@ -3959,7 +3929,7 @@
     ],
     "caveats": [
       "The year is the Australian financial year 2024-25 (July 2024 to June 2025), labelled 2025. National accounts are the latest (October 2026) vintage.",
-      "Australia has no social security contributions. Compulsory super is paid by employers into private funds; it counts as pay, not tax, and appears on the flow between households and the banks and super funds card.",
+      "Compulsory super is paid by employers into private funds; it counts as pay, not tax, and appears on the flow between households and the banks and super funds card.",
       "Government totals cover the Commonwealth, states, territories and councils together. Revenue, spending and the deficit use ABS Government Finance Statistics; the budget by function uses the national-accounts table, whose total is larger because it counts investment gross.",
       "NDIS supports and aged care are booked as benefits to households, but the map shows that money going to the providers.",
       "Home ownership and mortgage-holder counts are from the 2021 Census, the latest official measure.",
@@ -4017,9 +3987,6 @@
               "value": "{ai_replace_mining}",
               "note": "share of all jobs, estimate"
             }
-          ],
-          "body": [
-            "Mining is already heavily automated (driverless trucks and trains in the Pilbara), a different technology from generative AI."
           ]
         },
         "i-health": {
@@ -4038,7 +4005,7 @@
             }
           ],
           "body": [
-            "Doctors and nurses count as exposed professionals, but most care work is hands-on. Left out of the what-if totals (largely non-market)."
+            "Doctors and nurses count as exposed professionals. Left out of the what-if totals (largely non-market)."
           ]
         },
         "i-finance": {
@@ -4163,7 +4130,7 @@
             }
           ],
           "body": [
-            "Teachers are highly exposed but AI is more likely to help than replace them. Left out of the what-if totals (non-market)."
+            "Teachers are professionals, whom the IMF framework counts as more likely helped than replaced. Left out of the what-if totals (non-market)."
           ]
         },
         "i-manufacturing": {
@@ -4335,7 +4302,7 @@
         "government": {
           "barText": "{ai_income_tax_exposed} income tax from exposed jobs (estimate)",
           "body": [
-            "Workers in AI-exposed jobs pay about {ai_income_tax_exposed} of personal income tax (estimate). Because Australia taxes income far more than it taxes consumption, changes in their pay matter a lot for the Commonwealth budget."
+            "Workers in AI-exposed jobs pay about {ai_income_tax_exposed} of personal income tax (estimate). Income tax on individuals ({income_tax_individuals}) raises far more than GST ({vat}), so their pay matters for the Commonwealth budget."
           ],
           "stats": [
             {
@@ -4353,7 +4320,7 @@
       "steps": [
         {
           "id": "out",
-          "title": "Money out: AI is mostly imported",
+          "title": "Money out: imported computers, IT and licences",
           "focus": [
             "ai-cloud",
             "m-chips",
@@ -4361,7 +4328,7 @@
             "rest-of-world"
           ],
           "body": [
-            "Australia builds little AI of its own. In 2024-25 it paid {ai_leak_total} abroad for computers, IT services and software licences, against business software investment of {software_investment}.",
+            "In 2024-25 Australia paid {ai_leak_total} abroad for computers, IT services and software licences, against business software investment of {software_investment}.",
             "Profits of foreign-owned firms also flow out: {equity_income_paid_abroad} of dividends and reinvested earnings went to foreign owners."
           ],
           "stats": [
@@ -4387,8 +4354,8 @@
             "ai-jsa"
           ],
           "body": [
-            "By our estimate {ai_exposed_share_total} of workers, about {ai_exposed_persons_total} people, are in occupations highly exposed to AI. Exposure is highest in finance ({ai_exposure_finance}), professional services ({ai_exposure_professional}) and public administration ({ai_exposure_public_admin}), lowest in construction ({ai_exposure_construction}) and hospitality ({ai_exposure_accommodation_food}).",
-            "Jobs and Skills Australia's task-level study is more reassuring: {jsa_high_automation_share} of workers face high automation exposure, while {jsa_high_augmentation_share} could be greatly helped."
+            "By our estimate {ai_exposed_share_total} of workers, about {ai_exposed_persons_total} people, are in occupations highly exposed to AI. Exposure is highest in finance ({ai_exposure_finance}), professional services ({ai_exposure_professional}) and education ({ai_exposure_education}), lowest in construction ({ai_exposure_construction}) and hospitality ({ai_exposure_accommodation_food}).",
+            "Jobs and Skills Australia's task-level study finds less exposure: {jsa_high_automation_share} of workers face high automation exposure, while {jsa_high_augmentation_share} could be greatly helped."
           ],
           "stats": [
             {
