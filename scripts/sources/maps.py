@@ -187,7 +187,7 @@ def generate(i, n, t, cur):
         data / "datasets" / (s + "-2024.json"),
         dict(
             year=2024,
-            currency=dict(code=cur, name=cur, symbol=cur),
+            currency=dict(code=cur, name=cur, symbol="€" if cur == "EUR" else cur),
             usdRate=rate,
             usdRateSource=basis + " · " + rateurl,
             usdRateBasis=basis,
