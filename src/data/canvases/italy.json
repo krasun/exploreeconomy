@@ -15,10 +15,10 @@
       "h": 210,
       "summary": "The state, regions, municipalities and INPS. Collects taxes and contributions, pays pensions, runs schools and the health service, and carries a large debt",
       "body": [
-        "In 2025 general government took in {general_government_total_revenue} and spent {general_government_total_expenditure}, a deficit of {general_government_deficit} ({general_government_deficit_pct_gdp} of GDP). Before interest the budget was in surplus. Gross debt is {gross_public_debt}, {gross_public_debt_pct_gdp} of GDP, among the highest in the EU.",
-        "Interest on that debt cost {government_interest_payments_total}, about as much as all public spending on schools. Most of the debt is held in Italy, by the Banca d'Italia, Italian banks, insurers and families, so most of the interest stays in the country.",
+        "In 2025 general government took in {general_government_total_revenue} and spent {general_government_total_expenditure}, a deficit of {general_government_deficit} ({general_government_deficit_pct_gdp} of GDP). The deficit was smaller than the interest bill ({government_interest_payments_total}), so before interest the budget was in surplus. Gross debt is {gross_public_debt}, {gross_public_debt_pct_gdp} of GDP.",
+        "Interest on that debt cost {government_interest_payments_total}, close to the {budget_education} spent on education in 2024. {debt_held_resident_share} of the debt is held in Italy, by the Banca d'Italia, Italian banks, insurers and families, so by our estimate {interest_paid_domestic_est} of the interest stays in the country.",
         "Taxes and social contributions came to {total_tax_revenue}, {tax_burden_pct_gdp} of GDP. The biggest items are personal income tax (IRPEF and related, {income_tax_on_wages}), social contributions ({social_security_and_health_contributions}), VAT (IVA, {vat}) and corporate tax (IRES, {corporate_tax}). INPS, the social security institute, collects contributions and pays {pension_spending_inps_2025} of pensions a year.",
-        "Since 2021 Italy has also drawn on the EU recovery fund (PNRR): {pnrr_received_end_2025} received by the end of 2025, part grants and part loans, to be spent on investment and reforms by 2026."
+        "Italy's EU recovery plan (PNRR) totals {pnrr_total} in grants and loans; {pnrr_received_end_2025} had been received by the end of 2025."
       ],
       "stats": [
         {
@@ -87,8 +87,8 @@
       "summary": "They earn, spend, pay taxes and contributions, draw pensions, save and mostly own their homes",
       "body": [
         "{population_mean} people live in Italy and {employed_persons} work, {self_employed_persons} of them self-employed ({self_employed_share}): shopkeepers, artisans, farmers and professionals. {pensioners_2025} people draw a pension.",
-        "Households spent {private_consumption}, {private_consumption%gdp_nominal} of GDP, and saved {household_saving_rate} of their income. They hold {household_financial_assets} of financial assets, much of it in bank deposits ({household_deposits}) and government bonds, and about three in four people live in a home their family owns.",
-        "They owe only {household_debt}, {household_debt%gdp_nominal} of GDP, of which {household_housing_debt} on bank mortgages: low by euro-area standards."
+        "Households spent {private_consumption}, {private_consumption%gdp_nominal} of GDP, and saved {household_saving_rate} of their income. They hold {household_financial_assets} of financial assets, {household_deposits} of it in deposits and cash, and {owner_households_share_2025} of people live in a home their family owns.",
+        "They owe {household_debt}, {household_debt%gdp_nominal} of GDP, of which {household_housing_debt} on bank mortgages."
       ],
       "stats": [
         {
@@ -158,11 +158,11 @@
       "y": 420,
       "w": 470,
       "h": 220,
-      "summary": "Millions of small and family firms, from bars and workshops to machine makers, fashion houses, Eni, Enel and Stellantis",
+      "summary": "Companies large and small, from bars and workshops to groups such as Eni, Enel and Stellantis",
       "body": [
         "Businesses paid {compensation_of_employees_business_sector} to employees, including employers' social contributions. Their operating surplus, which includes the income of the self-employed, was {gross_operating_surplus_and_mixed_income}.",
-        "Italy is a country of small and family firms, and {emp_self_employed_total} people work for themselves. Industrial districts of specialised small firms make machinery, tiles, eyewear, shoes and textiles for export.",
-        "Firms borrow mainly from banks ({business_bank_credit}) rather than bond markets; their total debt is {business_debt}. Building firms grew fast on the Superbonus tax credits for home renovation, which cost the state {superbonus_state_cost} from 2020 to 2025."
+        "{emp_self_employed_total} people work for themselves, {self_employed_share} of everyone in work.",
+        "Firms owe {business_debt} in loans and bonds, only {business_bonds} of it in bonds; banks lent them {business_bank_credit}. The Superbonus tax credits for home renovation cost the state {superbonus_state_cost} from 2020 to 2025."
       ],
       "stats": [
         {
@@ -224,8 +224,8 @@
       "body": [
         "Interest rates are set in Frankfurt. The European Central Bank's deposit rate, which steers rates across the euro area, was {policy_rate_year_end} at the end of 2025. The Banca d'Italia is part of the Eurosystem and supervises Italian banks.",
         "Banks lent {bank_credit_nonfinancial_private} to firms and home buyers: {household_mortgage_debt_banks} in mortgages and {business_bank_credit} to companies. New mortgages cost {mortgage_rate_new_dec_2025} in December 2025.",
-        "This card is also where the public debt sits. At the end of 2025 the Banca d'Italia held {debt_held_bank_of_italy} of it (bought under the ECB's bond programmes), Italian banks {debt_held_italian_banks}, insurers and funds {debt_held_other_financial}, and families and firms directly {debt_held_households_firms}. In 2025 savers bought {btp_retail_2025} of bonds sold only or mainly to them (BTP Valore, BTP Più, BTP Italia). Holders abroad had {debt_held_nonresidents}.",
-        "Pensions in Italy are mostly public, paid by INPS out of current contributions; private pension funds are small, {household_pension_entitlements} including firms' severance pay (TFR) owed to staff."
+        "This card is also where the public debt sits. At the end of 2025 the Banca d'Italia held {debt_held_bank_of_italy} of it, Italian banks {debt_held_italian_banks}, insurers and funds {debt_held_other_financial}, and families and firms directly {debt_held_households_firms}. In 2025 savers bought {btp_retail_2025} of bonds sold only or mainly to them (BTP Valore, BTP Più, BTP Italia). Holders abroad had {debt_held_nonresidents}.",
+        "INPS paid {pension_spending_inps_2025} of pensions in 2025. Savings in private pension funds, with firms' severance pay (TFR) owed to staff, come to {household_pension_entitlements}."
       ],
       "stats": [
         {
@@ -266,9 +266,9 @@
       "h": 210,
       "summary": "Buys {exports_goods_services} of Italian goods and services, {exports_goods_services%gdp_nominal} of GDP, and sells {imports_goods_services} to Italy",
       "body": [
-        "Italy sells more goods than it buys: the trade surplus was {trade_balance_goods} in 2025, and {trade_balance_non_energy} without energy, offset in part by an energy bill of {trade_balance_energy}. Machinery, pharmaceuticals, vehicles, fashion and food are the main exports.",
+        "Italy sells more goods than it buys: the trade surplus was {trade_balance_goods} in 2025, and {trade_balance_non_energy} without energy, offset in part by an energy bill of {trade_balance_energy}. The largest export groups are machinery ({exports_machinery}), fashion ({exports_fashion}), food and drink ({exports_food_bev}) and pharmaceuticals ({exports_pharma}).",
         "The EU takes {exports_goods_share_eu} of goods exports; Germany ({exports_goods_share_germany}), the US ({exports_goods_share_us}) and France ({exports_goods_share_france}) are the largest buyers, and the US surplus alone is {trade_balance_us}. Germany ({imports_goods_share_germany}) and China ({imports_goods_share_china}) sell the most to Italy.",
-        "Foreign tourists spent {exports_tourism} in Italy, more than Italians spent abroad ({cons_abroad}). Income flows with the world almost balance: Italy paid {primary_income_paid_abroad}, much of it interest on bonds held abroad, and received {primary_income_received_abroad}.",
+        "Foreign tourists spent {exports_tourism} in Italy, more than Italians spent abroad ({cons_abroad}). Income flows with the world almost balance: Italy paid {primary_income_paid_abroad}, {fdi_income_payments} of it to foreign direct investors, and received {primary_income_received_abroad}.",
         "The current-account surplus was {current_account_balance}. In 2025 the EU also paid {pnrr_received_2025} of recovery-fund (PNRR) grants and loans to the Italian state."
       ],
       "stats": [
@@ -333,8 +333,8 @@
       "summary": "Pensions above all, then disability, unemployment and family benefits",
       "share": "budget_welfare/budget_total",
       "body": [
-        "Old-age pensions alone took {budget_old_age}, the largest single item of public spending; sickness and disability {budget_sickness_disability}. Survivors' pensions, unemployment pay (NASpI) and the child allowance (assegno unico) make up most of the rest.",
-        "Almost all of it is paid in cash by INPS, to {pensioners_2025} pensioners in 2025."
+        "Old-age pensions alone took {budget_old_age}, the largest single item of public spending; sickness and disability {budget_sickness_disability}. The rest covers survivors' pensions, unemployment pay (NASpI), family benefits such as the child allowance (assegno unico) and social assistance.",
+        "{split_welfare_transfers_households} of it went to households as benefits. INPS paid pensions to {pensioners_2025} pensioners in 2025."
       ],
       "flowsOf": "budget_welfare",
       "effects": [
@@ -361,8 +361,8 @@
       "summary": "The national health service (SSN), run by the regions",
       "share": "budget_health/budget_total",
       "body": [
-        "Hospitals took {budget_hospitals}, outpatient care {budget_outpatient} and medicines {budget_medicines}. The SSN employs its own doctors and nurses and also buys {split_health_in_kind_care} of care from family doctors under contract, pharmacies and accredited private clinics.",
-        "Care is free or nearly free at the point of use and paid from taxes; households still pay {cons_health} out of pocket."
+        "Hospitals took {budget_hospitals}, outpatient care {budget_outpatient} and medicines {budget_medicines}. The SSN paid its own staff {split_health_wages} and bought {split_health_in_kind_care} of care from family doctors under contract, pharmacies and accredited private clinics.",
+        "Households also paid {cons_health} out of pocket for health."
       ],
       "flowsOf": "budget_health",
       "effectsNote": "Split by type of spending: Istat national accounts (COFOG), 2024, the latest year by function.",
@@ -382,7 +382,7 @@
       "summary": "State schools and universities",
       "share": "budget_education/budget_total",
       "body": [
-        "Mostly teachers' pay: {split_education_wages} of {budget_education}. Almost all schools are run by the state."
+        "Mostly staff pay: {split_education_wages} of {budget_education}."
       ],
       "flowsOf": "budget_education",
       "effectsNote": "Split by type of spending: Istat national accounts (COFOG), 2024, the latest year by function.",
@@ -422,7 +422,7 @@
       "summary": "Roads, railways, public transport, subsidies and investment grants to firms",
       "share": "budget_infrastructure/budget_total",
       "body": [
-        "Transport took {budget_transport}, of which {budget_transport_infrastructure} of investment, much of it PNRR rail projects. The rest is aid to firms: subsidies such as lower contributions for employers in the South, and investment tax credits."
+        "Transport took {budget_transport}, of which {budget_transport_infrastructure} of investment. Subsidies to firms came to {split_infrastructure_transfers_business}."
       ],
       "flowsOf": "budget_infrastructure",
       "effectsNote": "Split by type of spending: Istat national accounts (COFOG), 2024, the latest year by function.",
@@ -441,9 +441,6 @@
       "value": "{budget_other}",
       "summary": "Waste, water, housing, culture and sport",
       "share": "budget_other/budget_total",
-      "body": [
-        "Housing includes part of the building tax credits; most of the Superbonus cost was booked in 2021-2023, when the works were done."
-      ],
       "flowsOf": "budget_other",
       "effectsNote": "Split by type of spending: Istat national accounts (COFOG), 2024, the latest year by function.",
       "x": 623,
@@ -462,7 +459,7 @@
       "summary": "Armed forces",
       "share": "budget_defense/budget_total",
       "body": [
-        "Defence in the national accounts was {defense_pct_gdp_cofog} of GDP in 2024. NATO's wider definition, which counts the Carabinieri and military pensions, gives about 2%."
+        "Defence in the national accounts was {defense_pct_gdp_cofog} of GDP in 2024. It leaves out the Carabinieri and military pensions, which NATO's wider definition counts."
       ],
       "flowsOf": "budget_defense",
       "effectsNote": "Split by type of spending: Istat national accounts (COFOG), 2024, the latest year by function.",
@@ -482,8 +479,7 @@
       "summary": "Interest on the public debt",
       "share": "budget_interest/budget_total",
       "body": [
-        "Italy paid {split_interest_interest} of interest in 2024 and {government_interest_payments_total} in 2025, {average_cost_of_debt} of the debt on average. By our estimate about {interest_paid_domestic_est} of it went to holders in Italy and {interest_paid_abroad_est} abroad.",
-        "Interest received by the Banca d'Italia largely returns to the Treasury as the central bank's profits."
+        "Italy paid {split_interest_interest} of interest in 2024 and {government_interest_payments_total} in 2025, {average_cost_of_debt} of the debt on average. By our estimate about {interest_paid_domestic_est} of it went to holders in Italy and {interest_paid_abroad_est} abroad."
       ],
       "flowsOf": "budget_interest",
       "effectsNote": "Split by type of spending: Istat national accounts (COFOG), 2024, the latest year by function.",
@@ -540,11 +536,10 @@
       "icon": "factory",
       "title": "Manufacturing",
       "value": "{va_manufacturing}",
-      "summary": "Machinery, metals, food, fashion, vehicles and pharma: the EU's second-largest industry after Germany's",
+      "summary": "Machinery, metals, food, fashion, vehicles and pharma",
       "share": "va_manufacturing/va_total",
       "body": [
-        "Machinery added {va_mfg_machinery} with {emp_mfg_machinery} workers; metals and metal products {va_mfg_metals}; food and drink {va_mfg_food}; textiles, clothing and leather {va_mfg_textiles_leather} with {emp_mfg_textiles_leather} workers; vehicles {va_mfg_motor_vehicles}; pharmaceuticals {va_mfg_pharma}; furniture, jewellery and other goods {va_mfg_furniture_other}.",
-        "Much of it is small and medium firms grouped in industrial districts, from packaging machines around Bologna to tiles in Sassuolo and eyewear in Belluno."
+        "Machinery added {va_mfg_machinery} with {emp_mfg_machinery} workers; metals and metal products {va_mfg_metals}; food and drink {va_mfg_food}; textiles, clothing and leather {va_mfg_textiles_leather} with {emp_mfg_textiles_leather} workers; vehicles {va_mfg_motor_vehicles}; pharmaceuticals {va_mfg_pharma}; furniture, jewellery and other goods {va_mfg_furniture_other}."
       ],
       "people": "{emp_manufacturing} employed · {wage_manufacturing}",
       "stats": [
@@ -607,10 +602,10 @@
       "icon": "store",
       "title": "Wholesale and retail",
       "value": "{va_wholesale_retail}",
-      "summary": "Shops, wholesalers and car dealers, many of them family businesses",
+      "summary": "Shops, wholesalers and car dealers",
       "share": "va_wholesale_retail/va_total",
       "body": [
-        "{self_employed_share_trade} of the people working in trade are self-employed, mostly shopkeepers."
+        "{self_employed_share_trade} of the people working in trade are self-employed."
       ],
       "people": "{emp_wholesale_retail} employed · {wage_wholesale_retail}",
       "stats": [
@@ -742,7 +737,7 @@
       "summary": "Public administration, schools, hospitals and care",
       "share": "va_public_services/va_total",
       "body": [
-        "Public administration and defence added {va_public_admin_defence}, education {va_education}, health and social work {va_health_social}. Most of it is public: state schools and the national health service."
+        "Public administration and defence added {va_public_admin_defence}, education {va_education}, health and social work {va_health_social}."
       ],
       "people": "{emp_public_services} employed · {wage_public_services}",
       "stats": [
@@ -787,7 +782,7 @@
       "summary": "Mostly the rent owners would pay themselves",
       "share": "va_real_estate/va_total",
       "body": [
-        "{va_ownership_dwellings} of it is the imputed rent of owner-occupied homes, which has no employees and no cash: it is large because most Italians own their home."
+        "{va_ownership_dwellings} of it is the imputed rent of owner-occupied homes, which has no employees and no cash; {owner_households_share_2025} of people live in a home their family owns."
       ],
       "people": "{emp_real_estate} employed · {wage_real_estate}",
       "stats": [
@@ -829,10 +824,10 @@
       "icon": "hard-hat",
       "title": "Construction",
       "value": "{va_construction}",
-      "summary": "Builders and renovators, boosted by the Superbonus and PNRR public works",
+      "summary": "Builders, renovators and public works",
       "share": "va_construction/va_total",
       "body": [
-        "The Superbonus tax credits financed {superbonus_investment} of renovation works on {superbonus_buildings} buildings from 2020 to 2025; PNRR public works took over as the credits wound down."
+        "The Superbonus tax credits financed {superbonus_investment} of renovation works on {superbonus_buildings} buildings from 2020 to 2025."
       ],
       "people": "{emp_construction} employed · {wage_construction}",
       "stats": [
@@ -898,7 +893,7 @@
       "summary": "Banks, insurers and asset managers",
       "share": "va_finance/va_total",
       "body": [
-        "Banks earned more on loans after the ECB raised rates in 2022-2023; rates fell back in 2025."
+        "The ECB deposit rate was {policy_rate_year_end} at the end of 2025."
       ],
       "people": "{emp_finance} employed · {wage_finance}",
       "stats": [
@@ -1093,10 +1088,10 @@
       "icon": "zap",
       "title": "Energy and mining",
       "value": "{va_mining_energy}",
-      "summary": "Electricity and gas supply, small oil and gas fields",
+      "summary": "Electricity and gas supply, mining and quarrying",
       "share": "va_mining_energy/va_total",
       "body": [
-        "Energy supply added {va_energy_supply}, mining {va_mining}. Italy produces little oil and gas and imports most of its energy ({imports_energy} in 2025)."
+        "Energy supply added {va_energy_supply}, mining {va_mining}. Italy imported {imports_energy} of oil, gas and electricity in 2025."
       ],
       "people": "{emp_mining_energy} employed · {wage_mining_energy}",
       "stats": [
@@ -1186,7 +1181,7 @@
       "summary": "Hotels, holiday rentals, bars and restaurants",
       "share": "va_accommodation_food/va_total",
       "body": [
-        "Foreign tourists spent {exports_tourism} in Italy in 2025 and stayed {tourist_nights_foreign_2025} nights in hotels and other lodgings. Pay is low: {wage_accommodation_food} on average, with many seasonal and part-time jobs."
+        "Foreign tourists spent {exports_tourism} in Italy in 2025 and stayed {tourist_nights_foreign_2025} nights in hotels and other lodgings. Average pay is {wage_accommodation_food} a month, against {wage_total} across the economy."
       ],
       "people": "{emp_accommodation_food} employed · {wage_accommodation_food}",
       "stats": [
@@ -1252,7 +1247,7 @@
       "summary": "Wine grapes, olives, fruit, vegetables and dairy",
       "share": "va_agriculture/va_total",
       "body": [
-        "Many farms are small family holdings: about half the people in farming are self-employed."
+        "{self_employed_share_agriculture} of the people in farming are self-employed."
       ],
       "people": "{emp_agriculture} employed · {wage_agriculture}",
       "stats": [
@@ -1315,7 +1310,7 @@
       "summary": "Industrial and packaging machines, valves, pumps and engines",
       "share": "exports_machinery/exports_goods_customs_total",
       "body": [
-        "Italy's largest export, made mostly by medium-sized specialised firms. Machinery firms added {va_mfg_machinery} of value at home."
+        "Italy's largest export group in trade statistics. Machinery firms added {va_mfg_machinery} of value at home."
       ],
       "x": 527,
       "y": 1350,
@@ -1330,10 +1325,10 @@
       "icon": "flask-conical",
       "title": "Pharmaceuticals",
       "value": "{exports_pharma}",
-      "summary": "Medicines, the fastest-growing export in 2025",
+      "summary": "Medicines and vaccines",
       "share": "exports_pharma/exports_goods_customs_total",
       "body": [
-        "Exports rose by more than a quarter in 2025, largely to the US and Switzerland and often from plants of foreign-owned groups. Italy also imports {imports_chemicals_pharma} of chemicals and medicines."
+        "Italy also imports {imports_chemicals_pharma} of chemicals and medicines."
       ],
       "x": 851,
       "y": 1350,
@@ -1351,7 +1346,7 @@
       "summary": "Clothing, shoes, leather goods, textiles and gold jewellery",
       "share": "exports_fashion/exports_goods_customs_total",
       "body": [
-        "The heart of \"Made in Italy\": luxury houses and the small workshops of the fashion districts (Prato, Arezzo, the Marche shoe district, Vicenza gold)."
+        "{emp_mfg_textiles_leather} people work in making textiles, clothing and leather goods."
       ],
       "x": 1175,
       "y": 1350,
@@ -1387,7 +1382,7 @@
       "summary": "Sports cars, tractors, motorbikes and car parts",
       "share": "exports_vehicles/exports_goods_customs_total",
       "body": [
-        "Italy exports more car parts and luxury cars than mass-market cars, and imports more cars ({imports_vehicles}) than it sells abroad."
+        "Italy imports more vehicles and parts ({imports_vehicles}) than it sells abroad."
       ],
       "x": 527,
       "y": 1570,
@@ -1449,7 +1444,7 @@
       "value": "{exports_tourism}",
       "summary": "What foreign visitors spend in Italy",
       "body": [
-        "{tourist_nights_foreign_2025} nights were spent by foreign guests in 2025, more than half of all nights. Tourism is Italy's largest services export."
+        "{tourist_nights_foreign_2025} nights were spent by foreign guests in 2025, {tourist_nights_foreign_2025%tourist_nights_total_2025} of all nights. Tourism is Italy's largest services export."
       ],
       "x": 527,
       "y": 1790,
@@ -1509,10 +1504,10 @@
       "icon": "fuel",
       "title": "Oil, gas and electricity",
       "value": "{imports_energy}",
-      "summary": "Italy imports almost all its energy",
+      "summary": "Oil, gas and electricity bought abroad",
       "share": "imports_energy/imports_goods_customs_total",
       "body": [
-        "Gas comes by pipeline from Algeria and Azerbaijan and as LNG; electricity from France and Switzerland. The energy trade deficit was {trade_balance_energy}, smaller than in 2024 as prices fell."
+        "The energy trade deficit was {trade_balance_energy}."
       ],
       "x": 1911,
       "y": 1350,
@@ -1527,7 +1522,7 @@
       "icon": "car",
       "title": "Cars and parts",
       "value": "{imports_vehicles}",
-      "summary": "Most cars sold in Italy are made abroad",
+      "summary": "Cars, vans and parts bought abroad",
       "share": "imports_vehicles/imports_goods_customs_total",
       "x": 2235,
       "y": 1350,
@@ -1697,9 +1692,6 @@
       "value": "{cons_food_bev_tobacco}",
       "summary": "Groceries, drinks and tobacco",
       "share": "cons_food_bev_tobacco/private_consumption",
-      "body": [
-        "Istat's total includes an estimate of spending on illegal drugs."
-      ],
       "x": -836,
       "y": -189,
       "w": 300,
@@ -1962,7 +1954,7 @@
       "summary": "Italians' trips and purchases abroad",
       "share": "cons_abroad/private_consumption",
       "body": [
-        "From the balance of payments, incl. business trips. Foreign visitors spend more in Italy, so household spending at home is larger than the national total shown on the households card."
+        "From the balance of payments, incl. business trips. Foreign visitors spend more in Italy, so household spending at home ({cons_domestic_total}) is larger than the national total shown on the households card."
       ],
       "x": -1160,
       "y": 1131,
@@ -1979,7 +1971,7 @@
       "value": "{owner_households_share_2025}",
       "summary": "of people live in a home their family owns",
       "body": [
-        "Only {mortgage_payers_share_of_owners_2025} of owners still pay a mortgage: many homes were inherited, built by families or bought with family help. {tenant_share_2025} of people rent. Figures are shares of people (EU-SILC 2025)."
+        "Only {mortgage_payers_share_of_owners_2025} of owners still pay a mortgage. {tenant_share_2025} of people rent. Figures are shares of people (EU-SILC 2025)."
       ],
       "x": -1256,
       "y": 1555,
@@ -1996,7 +1988,7 @@
       "value": "{mortgage_people_share_2025}",
       "summary": "of people live in an owned home with a mortgage",
       "body": [
-        "About {mortgage_persons_2025} people. The share was {mortgage_people_share_2025} in 2025 against about 13% a year earlier; survey shares move from year to year."
+        "About {mortgage_persons_2025} people. Survey shares move from year to year."
       ],
       "x": -932,
       "y": 1555,
@@ -2013,7 +2005,7 @@
       "value": "{household_housing_debt}",
       "summary": "owed to banks for homes at the end of 2025",
       "body": [
-        "{household_housing_debt%gdp_nominal} of GDP. Almost all Italian mortgages are held by banks."
+        "{household_housing_debt%gdp_nominal} of GDP."
       ],
       "x": -608,
       "y": 1555,
@@ -2046,9 +2038,6 @@
       "title": "Homes sold",
       "value": "{home_sales_2025}",
       "summary": "homes changed hands in 2025",
-      "body": [
-        "Sales rose 6.4% on 2024, helped by lower mortgage rates."
-      ],
       "x": -932,
       "y": 1775,
       "w": 300,
@@ -2064,7 +2053,7 @@
       "value": "{home_avg_price_2025}",
       "summary": "average declared price of a home sold in 2025",
       "body": [
-        "Prices rose {house_price_change_2025} in 2025. Homes in the Centre and North-West cost far more than in the South and islands. Declared deed values can be below market prices."
+        "Prices rose {house_price_change_2025} in 2025. Prices are the values declared in deeds of sale."
       ],
       "x": -608,
       "y": 1775,
@@ -2098,7 +2087,7 @@
       "value": "{mortgage_rate_new_dec_2025}",
       "summary": "bank rate on new mortgages, December 2025",
       "body": [
-        "Most new mortgages are fixed-rate. Rates follow the ECB, whose deposit rate fell to {policy_rate_year_end} in 2025."
+        "The ECB deposit rate was {policy_rate_year_end} at the end of 2025."
       ],
       "x": -932,
       "y": 1995,
@@ -2113,9 +2102,9 @@
       "icon": "hard-hat",
       "title": "Superbonus",
       "value": "{superbonus_state_cost}",
-      "summary": "cost to the state of the 110% renovation tax credit, 2020-2025",
+      "summary": "cost to the state of the Superbonus renovation tax credit, 2020-2025",
       "body": [
-        "The state paid up to 110% of the cost of energy-saving renovations as tax credits that could be sold to banks. {superbonus_buildings} buildings were renovated, {superbonus_investment} of works. It swelled the deficit in 2021-2023 and ended in 2025; banks will deduct the credits from their taxes for years."
+        "The state gave tax credits for energy-saving renovations that could be sold to banks. They cost more than the {superbonus_investment} of works they paid for, on {superbonus_buildings} buildings."
       ],
       "x": -608,
       "y": 1995,
@@ -2131,9 +2120,6 @@
       "title": "Property tax (IMU)",
       "value": "{imu_revenue_2025}",
       "summary": "paid to municipalities in 2025",
-      "body": [
-        "Main homes are exempt, so IMU falls on second homes, rented homes and business property."
-      ],
       "x": -1256,
       "y": 2215,
       "w": 300,
@@ -2149,7 +2135,7 @@
       "value": "{tenant_share_2025}",
       "summary": "of people rent their home",
       "body": [
-        "Rent paid by households totals {cons_housing_rent_paid} a year. Public housing is a small share of homes."
+        "Rent paid by households totals {cons_housing_rent_paid} a year."
       ],
       "x": -932,
       "y": 2215,
@@ -2165,9 +2151,6 @@
       "title": "Years of pay for a home",
       "value": "{mortgage_years_pay_total}",
       "summary": "years of an average employee's gross pay buy the average home sold",
-      "body": [
-        "Homes are cheap relative to pay compared with northern Europe, but pay is low and many young adults live with their parents."
-      ],
       "x": -608,
       "y": 2215,
       "w": 300,
@@ -2187,7 +2170,7 @@
       "summary": "for a new AI supercomputer in Bologna, half from the EU",
       "body": [
         "The IT4LIA AI factory at the Tecnopolo in Bologna, run by the university consortium Cineca next to the Leonardo supercomputer, is getting a new AI-optimised machine for {ai_factory_it4lia_supercomputer}: half from the EU, about {ai_factory_it4lia_gov} from the Italian state.",
-        "Italy's AI law of 2025, the first national AI law in the EU, allows up to {ai_national_program_budget} of public venture investment in AI, cybersecurity and quantum firms through CDP Venture Capital."
+        "Italy's AI law of 2025 allows up to {ai_national_program_budget} of public venture investment in AI, cybersecurity and quantum firms through CDP Venture Capital."
       ],
       "stats": [
         {
@@ -2217,8 +2200,8 @@
       "value": "{microsoft_italy_investment}",
       "summary": "announced by Microsoft for cloud and AI data centres around Milan",
       "body": [
-        "US cloud firms are building data centres around Milan: Microsoft announced {microsoft_italy_investment} in 2024, its largest investment in Italy. The buildings and power lines are local; the chips, software and profits mostly come from abroad.",
-        "Italy bought {svc_imp_cloud_ict} of IT services abroad in 2025, much more than it sold, imported {hightech_goods_imports} of electrical and electronic goods, and paid {fdi_income_payments} of income to foreign direct investors."
+        "Microsoft announced {microsoft_italy_investment} in 2024 for cloud and AI data centres around Milan.",
+        "Italy bought {svc_imp_cloud_ict} of IT services abroad in 2025 and sold {svc_exp_ict}, imported {hightech_goods_imports} of electrical and electronic goods, and paid {fdi_income_payments} of income to foreign direct investors."
       ],
       "stats": [
         {
@@ -2427,7 +2410,7 @@
         "{pnrr_received_2025}"
       ],
       "value": "pnrr_received_2025",
-      "note": "NextGenerationEU (PNRR) instalments the European Commission paid Italy in 2025 (grants and loans). The plan totals {pnrr_total}, the largest in the EU; {pnrr_received_end_2025} had been received and about {pnrr_spent_nov_2025} spent by late 2025."
+      "note": "NextGenerationEU (PNRR) instalments the European Commission paid Italy in 2025 (grants and loans). The plan totals {pnrr_total}; {pnrr_received_end_2025} had been received and about {pnrr_spent_nov_2025} spent by late 2025."
     },
     {
       "id": "debt-abroad",
@@ -2441,7 +2424,7 @@
       "label": [
         "public debt held abroad {debt_held_nonresidents}"
       ],
-      "note": "Foreign investors, including the ECB itself, held {debt_held_nonresidents} of Italian public debt at the end of 2025, more than a year earlier."
+      "note": "Foreign investors, including the ECB itself, held {debt_held_nonresidents} of Italian public debt at the end of 2025."
     },
     {
       "id": "budget-detail",
@@ -3530,8 +3513,8 @@
     "caveats": [
       "The budget by function is for 2024, because Istat has not yet published 2025 by function; all other figures are 2025.",
       "The public debt is large, but most of it is owed to Italians: the Banca d'Italia, Italian banks and insurers, and families. How much interest goes to each holder is our estimate from their shares of the debt.",
-      "Pensions are public: INPS pays them out of current contributions, so they are not savings in the accounts, and private pension funds are small.",
-      "Superbonus figures are totals for 2020-2025, not one year; the cost was booked in the deficit mostly in 2021-2023.",
+      "Pensions paid by INPS are on the government card; private pension savings, with firms' severance pay (TFR), are on the banks card.",
+      "Superbonus figures are totals for 2020-2025, not one year.",
       "Home ownership and mortgages are shares of people from a survey (EU-SILC), not of households. Home prices are declared deed values.",
       "Goods trade is counted three ways (national accounts, Istat trade statistics, Eurostat Comext); the big flows use the national accounts and product cards use Comext.",
       "Istat's national accounts include an estimate of undeclared work and the underground economy, so employment and wages include irregular workers.",
@@ -3684,7 +3667,7 @@
             }
           ],
           "body": [
-            "Almost everyone in finance works in an office job, so nearly all jobs count as exposed."
+            "{ai_exposure_finance} of jobs in finance are in the occupations counted as highly exposed."
           ]
         },
         "i-business": {
@@ -3815,7 +3798,7 @@
             }
           ],
           "body": [
-            "Highly exposed, but mostly teachers and health staff, whom AI is more likely to help. Left out of the what-if, since public output is valued at cost."
+            "Highly exposed, but by our estimate only {ai_replace_public_services} of jobs are at risk of replacement. Left out of the what-if, since public output is valued at cost."
           ]
         },
         "i-hightech": {
@@ -3853,7 +3836,7 @@
             }
           ],
           "body": [
-            "Women are more often in exposed jobs than men, because more of them work as clerks, teachers and health professionals, while more men work in construction and factories."
+            "Women are more often in exposed jobs than men: {ai_exposed_share_women} against {ai_exposed_share_men}."
           ]
         },
         "government": {
@@ -3883,8 +3866,8 @@
             "i-hightech"
           ],
           "body": [
-            "The largest AI money reaching Italy is for data centres built by US cloud firms around Milan: Microsoft alone announced {microsoft_italy_investment}. The state and the EU are paying {ai_factory_it4lia_supercomputer} for a new AI supercomputer in Bologna.",
-            "Italian start-ups raised {ai_capital_raised_2025} of venture capital in 2025, {vc_gdp_share_2025} of GDP, small for an economy of Italy's size. The 2025 AI law allows up to {ai_national_program_budget} of public venture investment through CDP."
+            "Microsoft announced {microsoft_italy_investment} for cloud and AI data centres around Milan. The state and the EU are paying {ai_factory_it4lia_supercomputer} for a new AI supercomputer in Bologna.",
+            "Italian start-ups raised {ai_capital_raised_2025} of venture capital in 2025, {vc_gdp_share_2025} of GDP. The 2025 AI law allows up to {ai_national_program_budget} of public venture investment through CDP."
           ],
           "stats": [
             {
@@ -3912,8 +3895,8 @@
             "businesses"
           ],
           "body": [
-            "{ai_firms_using_2025} of Italian firms with ten or more staff used AI in 2025, twice as many as a year before but still below the EU average of {ai_firms_using_eu_2025}.",
-            "The gap is about size: {ai_firms_using_large_2025} of large firms use AI, against {ai_firms_using_small_2025} of small ones, and firms with fewer than ten people, a large part of Italian business, are not surveyed at all.",
+            "{ai_firms_using_2025} of Italian firms with ten or more staff used AI in 2025, up from {ai_firms_using_2024} a year before but below the EU average of {ai_firms_using_eu_2025}.",
+            "The gap is about size: {ai_firms_using_large_2025} of large firms use AI, against {ai_firms_using_small_2025} of small ones, and firms with fewer than ten people are not surveyed at all.",
             "High-tech industries added {va_hightech} by our estimate; their {employees_hightech} employees earn on average {wage_hightech}, against {wage_total} across the economy."
           ],
           "stats": [
@@ -3944,8 +3927,8 @@
             "rest-of-world"
           ],
           "body": [
-            "Most AI tools Italian firms use are rented from foreign cloud and software firms. Italy bought {svc_imp_cloud_ict} of IT services abroad in 2025 and paid {svc_imp_ip_charges} in licences and royalties.",
-            "Electrical and electronic goods worth {hightech_goods_imports} were imported. Profits of foreign-owned firms ({fdi_income_payments} paid to direct investors) flow abroad, but Italian firms earn about as much from their own affiliates abroad."
+            "Italy bought {svc_imp_cloud_ict} of IT services abroad in 2025 and paid {svc_imp_ip_charges} in licences and royalties.",
+            "Electrical and electronic goods worth {hightech_goods_imports} were imported, and {fdi_income_payments} was paid to foreign direct investors."
           ],
           "stats": [
             {
@@ -3969,7 +3952,7 @@
             "industries"
           ],
           "body": [
-            "By our estimate {ai_exposed_share_total} of workers, about {ai_exposed_persons_total} people, are in jobs highly exposed to AI, fewer than in northern Europe because more Italians work in shops, restaurants, building and factories. {ai_helped_share_total} of all workers are likely helped and {ai_replace_share_total}, about {ai_replace_persons_total}, are exposed with a real risk of replacement.",
+            "By our estimate {ai_exposed_share_total} of workers, about {ai_exposed_persons_total} people, are in jobs highly exposed to AI. {ai_helped_share_total} of all workers are likely helped and {ai_replace_share_total}, about {ai_replace_persons_total}, are exposed with a real risk of replacement.",
             "Exposure is highest in finance ({ai_exposure_finance}) and information and communication ({ai_exposure_info_comm}), lowest in agriculture ({ai_exposure_agriculture}), construction ({ai_exposure_construction}) and trade, hotels and restaurants ({ai_exposure_trade})."
           ],
           "stats": [

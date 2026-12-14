@@ -6234,6 +6234,28 @@
       "note": "",
       "derived": false,
       "tier": "official"
+    },
+    "business_bonds": {
+      "label": "Bonds issued by non-financial corporations",
+      "value": 212.618,
+      "unit": "LCU_bn",
+      "basis": "Debt securities (F3) owed by non-financial corporations, consolidated, end-2025",
+      "source": "Eurostat nasa_10_f_bs (Banca d'Italia financial accounts), F3 LIAB S11",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nasa_10_f_bs?geo=IT&time=2025&unit=MIO_EUR&co_nco=CO&finpos=LIAB&sector=S11&na_item=F3&na_item=F4",
+      "note": "212,618 m EUR; loans (F4) 1,053,592 m.",
+      "derived": false,
+      "tier": "official"
+    },
+    "self_employed_share_agriculture": {
+      "label": "Self-employed share: agriculture",
+      "value": 51.9,
+      "unit": "percent",
+      "basis": "(EMP_DC - SAL_DC) / EMP_DC, A, 2025",
+      "source": "Derived",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_a64_e?geo=IT&time=2025&unit=THS_PER&na_item=EMP_DC&na_item=SAL_DC&na_item=SELF_DC",
+      "note": "(960.0 - 462.1) / 960.0 thousand persons.",
+      "derived": true,
+      "tier": "official"
     }
   },
   "caveats": [
