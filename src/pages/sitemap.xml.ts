@@ -27,9 +27,9 @@ export const GET: APIRoute = ({ site }) => {
     { path: '/compare', files: ['src/pages/compare.astro', 'src/data/history'] },
     { path: '/methodology', files: ['src/pages/methodology.astro'] },
     ...canvases.map(({canvas:{slug}}) => ({ path: '/trade/'+slug, files: ['src/data/trade.json'] })),
-    ...canvases.flatMap(({canvas:{slug}}) => Object.keys(annual(slug)?.years ?? {}).map(year => ({
-      path: `/${slug}/history/${year}`, files: [`src/data/history/${slug}.json`, 'src/data/indicators.json'],
-    }))),
+    ...canvases.flatMap(({canvas:{slug}}) => Object.keys(annual(slug)?.years ?? {}).flatMap(year => ['', '/map'].map(suffix=>({
+      path: `/${slug}/history/${year}${suffix}`, files: [`src/data/history/${slug}.json`, 'src/data/indicators.json','src/lib/edition.ts'],
+    })))),
     ...canvases.flatMap((c) => ['', '/read', '/data'].map(section => ({
       path: `/${c.canvas.slug}${section}`,
       files: [`src/data/canvases/${c.canvas.slug}.json`, `src/data/datasets/${c.canvas.dataset}.json`],

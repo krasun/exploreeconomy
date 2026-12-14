@@ -127,8 +127,7 @@ export interface RenderCanvas {
   lenses: RenderLens[];
 }
 
-function resolve(canvas: Canvas, file: string): RenderCanvas {
-  const ds = datasets[canvas.dataset];
+export function resolve(canvas: Canvas, file: string, ds: Dataset = datasets[canvas.dataset]): RenderCanvas {
   if (!ds) throw new Error(`[canvas] ${file}: dataset "${canvas.dataset}" not found in src/data/datasets`);
 
   const sized = canvas.nodes.map((n) => ({ ...n, w: n.w ?? SIZE[n.variant].w, h: n.h ?? SIZE[n.variant].h }));

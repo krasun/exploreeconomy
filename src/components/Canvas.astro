@@ -5,8 +5,8 @@ import { pct } from '../lib/format';
 import T from './T.astro';
 import PanelTemplates from './PanelTemplates.astro';
 
-interface Props { data: RenderCanvas }
-const { data } = Astro.props;
+interface Props { data: RenderCanvas; annualYear?:string }
+const { data, annualYear } = Astro.props;
 const { canvas, groups, nodes, edges, bounds, caption, lenses } = data;
 /** Lens attributes on a card or flow: which lenses keep it lit, and the lens it belongs to (hidden otherwise). */
 const lensAttrs = (x: { inLens: string[]; lens?: string }) => ({
@@ -81,11 +81,13 @@ const payload = Object.fromEntries(nodes.map((n) => [n.id, impactPayload(n)]));
         <div>
           {lenses.filter(l => !l.scenario).map(l => <button type="button" data-lens-toggle={l.id} aria-pressed="false"
             data-lens-frame={[...new Set(l.steps.flatMap(st => st.focus))].join(' ')}>{l.title}</button>)}
-          <a href={`/${canvas.slug}/history/2024#income`}>What GDP misses ↗</a>
+          {annualYear && <a href={`/${canvas.slug}/history/${annualYear}`}>Back to {annualYear} indicators</a>}
+          {annualYear && <a href={'/'+canvas.slug}>Current map</a>}
+          <a href={`/${canvas.slug}/history/${annualYear??'2024'}#income`}>What GDP misses ↗</a>
           <a href={`/trade/${canvas.slug}`}>Goods by partner ↗</a>
           <a href={`/${canvas.slug}/read`}>Read the guide</a>
-          <a href={`/${canvas.slug}/data`}>Search and download data</a>
-          <a href={`/compare?left=${canvas.slug}`}>Compare countries</a>
+          <a href={`/${canvas.slug}/data`}>Current map data</a>
+          <a href={`/compare?left=${canvas.slug}&year=${annualYear??'2025'}`}>Compare countries</a>
           <button type="button" data-open="about">About &amp; sources</button>
         </div>
       </details>

@@ -24,6 +24,7 @@ const previous = years[String(Number(year)-1)];
     <h1>{title} · {year}</h1>
     <p>Annual series from the World Bank, ILOSTAT, Eurostat and IMF. The current map uses separate national sources and may differ in period, definitions and revisions.</p>
     <nav aria-label="Choose year">{Object.keys(years).map(y=><a href={path+y} aria-current={y===year?'page':undefined}>{y}</a>)}</nav>
+    <p><a href={path+year+'/map'}>Open the interactive {year} map →</a></p>
     <AnnualMap {slug} {year} />
     <Income {slug} {year} {title}/>
     <h2>Compare annual figures</h2>

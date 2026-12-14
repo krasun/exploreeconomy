@@ -44,7 +44,7 @@ test('directional trade shares and amounts differ in the UK business panel', () 
 
 test('every public page has a canonical URL and a sitemap entry', () => {
   const sitemap = read('dist/sitemap.xml');
-  assert.equal(sitemap.match(/<loc>/g).length, countries.length * 10 + 4 + 8*(countries.length+1) + 44);
+  assert.equal(sitemap.match(/<loc>/g).length, countries.length * 16 + 4 + 8*(countries.length+1) + 44);
   for (const slug of ['index', 'methodology', ...countries]) {
     const page = html(slug);
     const url = 'https://exploreeconomy.com/' + (slug === 'index' ? '' : slug);

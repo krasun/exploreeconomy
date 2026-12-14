@@ -1,0 +1,18 @@
+---
+import Base from '../../../../layouts/Base.astro';
+import Canvas from '../../../../components/Canvas.astro';
+import TextVersion from '../../../../components/TextVersion.astro';
+import {edition} from '../../../../lib/edition';
+import {canvases} from '../../../../lib/load';
+import {annual} from '../../../../lib/annual';
+export function getStaticPaths(){
+  return canvases.flatMap(({canvas:{slug,title}})=>Object.keys(annual(slug).years).map(year=>({params:{slug,year},props:{title}})));
+}
+const {slug,year}=Astro.params;
+const {title}=Astro.props;
+const data=edition(slug!,title,year!);
+---
+<Base title={title+' · '+year+' economic map'} description={'Explore production, households, credit and international payments in '+title+' for '+year+' with source-linked indicators.'} canonical={`/${slug}/history/${year}/map`} image={'/og/'+slug+'.png'}>
+  <Canvas data={data} annualYear={year}/>
+  <TextVersion data={data} view="annual map" />
+</Base>
