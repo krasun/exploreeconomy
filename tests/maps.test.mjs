@@ -44,7 +44,7 @@ test('directional trade shares and amounts differ in the UK business panel', () 
 
 test('every public page has a canonical URL and a sitemap entry', () => {
   const sitemap = read('dist/sitemap.xml');
-  assert.equal(sitemap.match(/<loc>/g).length, countries.length * 16 + 4 + 8*(countries.length+1) + 44);
+  assert.equal(sitemap.match(/<loc>/g).length, countries.length * 16 + 4 + 8*(countries.length+1) + 46);
   for (const slug of ['index', 'methodology', ...countries]) {
     const page = html(slug);
     const url = 'https://exploreeconomy.com/' + (slug === 'index' ? '' : slug);
@@ -172,7 +172,7 @@ test('supply tables reconcile foreign inputs and link the reverse pair',()=>{
   const all=JSON.parse(read('src/data/supply.json'));
   for(const [s,{flows,total}] of Object.entries(all)){
     assert.ok(Object.values(flows).reduce((n,[v])=>n+v,0)<=total);
-    assert.equal(Object.keys(flows).length,43);
+    assert.equal(Object.keys(flows).length,45);
     for(const [partner,values] of Object.entries(flows)){
       assert.ok(all[partner].flows[s]);
       assert.ok(values.every(Number.isFinite));

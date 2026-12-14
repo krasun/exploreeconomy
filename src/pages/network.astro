@@ -13,16 +13,16 @@ const world=feature(atlas as any,atlas.objects.countries as any) as any;
 const ids:Record<number,number>={251:250,579:578,757:756,842:840,699:356};
 const names=Object.fromEntries(canvases.map(({canvas:c})=>[c.slug,c.title]));
 const byId=Object.fromEntries(Object.entries(trade).map(([s,c])=>[c.code==null?158:ids[c.code]??c.code,s]));
-const points:Record<string,number[]>={malta:projection([14.4,35.9])!,singapore:projection([103.8,1.35])!};
+const points:Record<string,number[]>={malta:projection([14.4,35.9])!,bahrain:projection([50.55,26.05])!,"hong-kong":projection([114.16,22.3])!,singapore:projection([103.8,1.35])!};
 for(const shape of world.features) if(byId[+shape.id]) points[byId[+shape.id]]=path.centroid(shape);
 const rows=Object.fromEntries(Object.entries(trade).map(([s,r])=>[s,r.flows]));
 ---
-<Base title="World trade network · Explore merchandise dependencies" canonical="/network" description="Map export destinations, import suppliers and direct exposure to a change in trade across 65 economies in 2025." bodyClass="page" image="/og/home.png">
+<Base title="World trade network · Explore merchandise dependencies" canonical="/network" description="Map export destinations, import suppliers and direct exposure to a change in trade across 78 economies in 2025." bodyClass="page" image="/og/home.png">
 <main class="home guide">
   <nav><a href="/">Economies</a><a href="/compare">Compare</a><a href="/methodology">Sources</a></nav>
   <h1>Where goods cross borders</h1>
   <p>Select an economy on the map or in the list. The lines show its ten largest recorded relationships in this selection, by value in 2025.</p>
-  <p><a href="/supply/germany#china">Explore production inputs and services across 44 economies →</a></p>
+  <p><a href="/supply/germany#china">Explore production inputs and services across 46 economies →</a></p>
   <div class="links">
     <label>Economy <select id="economy">{Object.entries(names).map(([s,title])=><option value={s} selected={s==='china'}>{title}</option>)}</select></label>
     <label>Direction <select id="flow"><option value="X">Exports to</option><option value="M">Imports from</option></select></label>
