@@ -10,7 +10,12 @@ export const figureSchema = z.object({
   unit: z.string(),
   basis: z.string().optional(),
   source: z.string(),
-  url: z.string(),
+  url: z.string().url().refine((s) => {
+    try {
+      const url = new URL(s);
+      return ['http:', 'https:'].includes(url.protocol) && (url.pathname !== '/' || !!url.search);
+    } catch { return false; }
+  }, 'Provide a direct HTTP(S) source link'),
   note: z.string().optional(),
   derived: z.boolean().optional(),
   /** A stock is a position at a point in time and cannot fund a directed annual flow. */
