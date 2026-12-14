@@ -8,6 +8,7 @@ Figures link to sources and may use different observation periods.
 Countries, each an interactive map of sectors and money flows:
 
 - **Australia, FY 2024–25**: [ExploreEconomy.com/australia](https://ExploreEconomy.com/australia)
+- **Austria, 2025**: [ExploreEconomy.com/austria](https://ExploreEconomy.com/austria)
 - **Canada, 2025**: [ExploreEconomy.com/canada](https://ExploreEconomy.com/canada)
 - **Denmark, 2025**: [ExploreEconomy.com/denmark](https://ExploreEconomy.com/denmark)
 - **Estonia, 2025**: [ExploreEconomy.com/estonia](https://ExploreEconomy.com/estonia)
