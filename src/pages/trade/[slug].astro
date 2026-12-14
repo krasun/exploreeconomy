@@ -27,11 +27,9 @@ if (!reported) partners.sort((a,b)=>a.name.localeCompare(b.name));
   <main class="home guide">
     <SiteNav current="trade" country={{slug, title}} />
     <h1>{title} · Goods trade</h1>
-    <p>2025 · Current US dollars. {reported?'Ranked by the sum of available domestic reports.':'No domestic totals in this release. Open a partner to check its report.'} Unavailable means no observation, including cases where neither side has published data. Taiwan uses selected Ministry of Finance figures. Other records use UN Comtrade. Select a partner to see both countries’ records.</p>
+    <p>Goods traded with each partner in 2025, in current US dollars. {reported?'Ranked by the sum of available domestic reports.':'No domestic totals in this release; open a partner to check its report.'} Select a partner to see both countries’ records.</p>
     <p><strong class="out">Exports →</strong> &nbsp; <strong class="in">← Imports</strong> &nbsp; · &nbsp; Bar lengths use the same scale.</p>
     <p><a href={`/${slug}/history/2024#trade`}>Service trade and export categories · 2024</a></p>
-    <p><a href="https://data.imf.org/en/datasets/IMF.STA:IMTS">IMF goods estimates</a> are shown separately, including observations based on partner data. <a href="https://data.imf.org/en/datasets/IMF.STA:DIP">IMF direct investment</a> is the inward position at year end, not annual spending.</p>
-    {flows[slug]&&<p>Largest product chapters use <a href={download}>CEPII BACI 2024 · HS22, January 2026 release (ZIP)</a>. They reconcile reports for the prior year. <a download href={'/'+slug+'/products.csv'}>Download all chapters (CSV)</a></p>}
     <input type="search" aria-label="Find a trade partner" placeholder="Find a partner" />
     <p role="status" hidden>No matching partner.</p>
     <div class="paper">
@@ -66,7 +64,11 @@ if (!reported) partners.sort((a,b)=>a.name.localeCompare(b.name));
     </div>
     <p><a href={'/'+slug+'/history/2024#BM.TRF.PWKR.CD.DT'}>Personal remittances across all partners</a>. National remittance totals cannot be assigned to individual partners.</p>
     <p>Eurostat rows show each reporter’s flows with this partner. Transfer and remittance definitions overlap. Do not add them. A negative investment flow means net withdrawal. Eurostat flags include provisional (p) and estimated (e) figures. Check the linked release for other flags.</p>
-    <h2>Why the values differ</h2>
+    <h2>About this data</h2>
+    <p>Unavailable means no observation, including cases where neither side has published data. Taiwan uses selected Ministry of Finance figures. Other records use UN Comtrade.</p>
+    <p><a href="https://data.imf.org/en/datasets/IMF.STA:IMTS">IMF goods estimates</a> are shown separately, including observations based on partner data. <a href="https://data.imf.org/en/datasets/IMF.STA:DIP">IMF direct investment</a> is the inward position at year end, not annual spending.</p>
+    {flows[slug]&&<p>Largest product chapters use <a href={download}>CEPII BACI 2024 · HS22, January 2026 release (ZIP)</a>. They reconcile reports for the prior year. <a download href={'/'+slug+'/products.csv'}>Download all chapters (CSV)</a></p>}
+    <h3>Why the values differ</h3>
     <p>UN Comtrade records each side separately. Freight, insurance, timing, re-exports and the way a partner is assigned can change what each side records. These figures cover goods crossing borders. They exclude services and can differ from the national accounts on the map.</p>
     <p><a href="https://comtradeplus.un.org/en/publication-notes">UN Comtrade publication notes</a> · <a href="/methodology">Methodology</a></p>
   </main>

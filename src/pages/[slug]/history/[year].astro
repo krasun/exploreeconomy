@@ -24,7 +24,7 @@ const previous = years[String(Number(year)-1)];
   <main class="home guide">
     <SiteNav current="history" country={{slug, title}} />
     <h1>{title} · {year}</h1>
-    <p>Annual series from the World Bank, ILOSTAT, Eurostat and IMF. World Bank links download the CSV series in a ZIP file. Use the {iso} row and {year} column. The current map uses separate national sources and may differ in period, definitions and revisions.</p>
+    <p>Annual indicators for {title}: growth, income, work and trade. Pick a year, or open that year’s map.</p>
     <nav aria-label="Choose year">{Object.keys(years).map(y=><a href={path+y} aria-current={y===year?'page':undefined}>{y}</a>)}</nav>
     <p><a href={path+year+'/map'}>Open the interactive {year} map →</a></p>
     <Trends {slug} {year}/>
@@ -45,6 +45,7 @@ const previous = years[String(Number(year)-1)];
     <p>GDP and GDP per person use current US dollars. Growth uses real output. {iso==='TWN'?'Taiwan uses IMF World Economic Outlook (October 2026), including estimates, for GDP, population, growth and unemployment.':'Unemployment is a modelled ILO estimate.'} A dash means no observation was available.</p>
     <p class="links"><a href={`/compare?left=${slug}&year=${year}`}>Compare {title} with another country →</a><a href="/methodology">Methodology</a></p>
     <p><a href={`https://github.com/krasun/exploreeconomy/commits/main/src/data/history/${slug}.json`}>Revision history ↗</a></p>
+    <p>Annual series from the World Bank, ILOSTAT, Eurostat and IMF. World Bank links download the CSV series in a ZIP file: use the {iso} row and {year} column. The current map uses separate national sources and may differ in period, definitions and revisions.</p>
     <details><summary>Series definitions and vintages</summary>
       {metrics.map(([code,m])=><p><a href={seriesURL(iso,code,year)}>{m.definition}</a><small>{code} · {iso==='TWN'?'Check IMF coverage':m.vintage}</small></p>)}
     </details>

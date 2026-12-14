@@ -14,7 +14,7 @@ const defaults = ['germany','france'].map(slug=>options.find(c=>c.slug===slug)!)
   <main class="home guide">
     <SiteNav current="compare" />
     <h1>Compare economies</h1>
-    <p>Choose two countries and a common year. Follow a value to its source. World Bank links download ZIP archives of the full CSV series.</p>
+    <p>Choose two countries and a year. Each value links to its source.</p>
     <form class="links">
       {defaults.map((country,i)=><label>{i?'Second country':'First country'}
         <select name={i?'right':'left'}>{options.map(c=><option value={c.slug} selected={c===country}>{c.title}</option>)}</select>
@@ -42,7 +42,7 @@ const defaults = ['germany','france'].map(slug=>options.find(c=>c.slug===slug)!)
     </div>
     <p><a id="trade" href="/trade/germany#france">Explore 2025 goods trade between these countries →</a></p>
     <p>Bars compare magnitudes within each row. Negative changes are red. A dash indicates missing data. GDP and GDP per person use current US dollars, without a cost-of-living adjustment. PPS is Eurostat’s purchasing power standard. Survey years can refer to earlier earnings. Taiwan uses IMF national figures including estimates. Elsewhere unemployment uses ILO estimates.</p>
-    <p>These annual series share a reporting framework. National map editions can differ in timing, definitions and revisions. Open either country heading for series definitions and release dates.</p>
+    <p>World Bank links download ZIP archives of the full CSV series. These annual series share a reporting framework. National map editions can differ in timing, definitions and revisions. Open either country heading for series definitions and release dates.</p>
     <script type="application/json" id="annual" is:inline set:html={JSON.stringify(options.map(({slug,title,iso})=>({slug,title,iso}))).replaceAll('<','\\u003c')} />
   </main>
 </Base>
