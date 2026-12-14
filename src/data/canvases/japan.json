@@ -15,10 +15,10 @@
       "h": 210,
       "summary": "The state, prefectures, municipalities and the social-security funds. Collects taxes and premiums, pays pensions, buys medical care and borrows the rest",
       "body": [
-        "In calendar 2024 general government took in {general_government_total_revenue} and spent {general_government_total_expenditure}, a deficit of {general_government_deficit} ({general_government_deficit_pct_gdp} of GDP), as tax revenue rose with prices and profits.",
-        "Gross debt is {gross_public_debt}, {gross_public_debt_pct_gdp} of GDP, the highest of any rich country. Government also owns {government_financial_assets} of financial assets, including the public pension reserve, so net debt is {government_net_financial_liabilities_pct_gdp} of GDP. Almost all the debt is held at home, and the Bank of Japan alone holds {jgb_boj_share} of government bonds.",
+        "In calendar 2024 general government took in {general_government_total_revenue} and spent {general_government_total_expenditure}, a deficit of {general_government_deficit} ({general_government_deficit_pct_gdp} of GDP).",
+        "Gross debt is {gross_public_debt}, {gross_public_debt_pct_gdp} of GDP. Government also owns {government_financial_assets} of financial assets, including the public pension reserve, so net debt is {government_net_financial_liabilities_pct_gdp} of GDP. The Bank of Japan holds {jgb_boj_share} of government bonds, foreign investors {jgb_held_overseas}.",
         "Taxes and social contributions came to {total_tax_and_contributions}, {tax_burden_pct_gdp} of GDP. Social contributions ({social_security_and_health_contributions}) are the largest item, ahead of income tax ({income_tax_on_wages}), the 10% consumption tax ({vat}) and corporate tax ({corporate_tax}).",
-        "Ageing drives the budget: social protection and health are {budget_ageing_share} of spending by function. Japan's fiscal year runs April to March; the budget cards are FY2024, the flows calendar 2024."
+        "Social protection and health are {budget_ageing_share} of spending by function. Japan's fiscal year runs April to March; the budget cards are FY2024, the flows calendar 2024."
       ],
       "stats": [
         {
@@ -85,7 +85,7 @@
           "note": "ESRI model, year 1"
         }
       ],
-      "effectsNote": "Per yen of government consumption. Ratios from the 2020 input-output table (MIC, 37 sectors; the latest benchmark, a pandemic year), including supply chains. Jobs per ¥100m (about $0.66m) are our estimate from 2024 employment per unit of output. Multipliers are simulations of the Cabinet Office's short-run macro model (2022 version), not measured effects.",
+      "effectsNote": "Per yen of government consumption. Ratios from the 2020 input-output table (MIC, 37 sectors; the latest benchmark, a pandemic year), including supply chains. Jobs per ¥100m are our estimate from 2024 employment per unit of output. Multipliers are simulations of the Cabinet Office's short-run macro model (2022 version), not measured effects.",
       "people": "{general_government_employees} people work for government"
     },
     {
@@ -98,10 +98,10 @@
       "h": 220,
       "summary": "An ageing population: they earn, spend, pay taxes and premiums, draw pensions and keep half their savings in cash and deposits",
       "body": [
-        "{population_mean} people live in Japan, {population_65plus_share} of them aged 65 or over ({population_65plus}). The population fell by about half a million in a year; {population_foreign} foreign residents make up part of the gap. {employed_persons} people work and unemployment is {unemployment_rate}; {non_regular_share} of employees are part-time, temporary or contract staff.",
-        "Households spent {private_consumption}, {private_consumption%gdp_nominal} of GDP. They saved only {household_saving_rate} of disposable income in 2024, because millions of retirees live off their savings.",
-        "Those savings are large: households hold {household_financial_assets} of financial assets, {household_cash_deposits_share} in cash and bank deposits ({household_currency} in banknotes alone). The new tax-free NISA accounts, enlarged in January 2024, reached {nisa_accounts_2024} accounts.",
-        "They owe {household_debt}, {household_housing_debt} of it on mortgages, against a net worth of {household_net_worth}, a quarter of it land."
+        "{population_mean} people live in Japan, {population_65plus_share} of them aged 65 or over ({population_65plus}). The population fell by {population_decline_2024} in a year; {population_foreign} are foreign residents. {employed_persons} people work and unemployment is {unemployment_rate}; {non_regular_share} of employees are part-time, temporary or contract staff.",
+        "Households spent {private_consumption}, {private_consumption%gdp_nominal} of GDP. They saved only {household_saving_rate} of disposable income in 2024.",
+        "Those savings are large: households hold {household_financial_assets} of financial assets, {household_cash_deposits_share} in cash and bank deposits ({household_currency} in banknotes alone). Tax-free NISA investment accounts numbered {nisa_accounts_2024} accounts.",
+        "They owe {household_debt}, {household_housing_debt} of it on mortgages, against a net worth of {household_net_worth}, {household_land} of it land."
       ],
       "stats": [
         {
@@ -160,7 +160,7 @@
           "value": "{private_consumption*io_import_content_private_consumption}"
         }
       ],
-      "effectsNote": "Per yen of household spending. Ratios from the 2020 input-output table (MIC, 37 sectors; the latest benchmark, a pandemic year), including supply chains. Jobs per ¥100m (about $0.66m) are our estimate from 2024 employment per unit of output.",
+      "effectsNote": "Per yen of household spending. Ratios from the 2020 input-output table (MIC, 37 sectors; the latest benchmark, a pandemic year), including supply chains. Jobs per ¥100m are our estimate from 2024 employment per unit of output.",
       "people": "{employed_persons} employed of {population_mean} people"
     },
     {
@@ -171,11 +171,11 @@
       "y": 420,
       "w": 470,
       "h": 220,
-      "summary": "From Toyota, Sony and Tokyo Electron to small firms and family shops; cash-rich, and earning more abroad than at home",
+      "summary": "Large firms such as Toyota and Sony, small firms and family shops",
       "body": [
         "Businesses paid {compensation_of_employees_business_sector} to employees, including employers' social contributions. Their profits and the income of the self-employed came to {gross_operating_surplus_and_mixed_income} before depreciation.",
-        "Japanese firms are net savers: they hold {corporate_cash_deposits} in cash and deposits, against {business_bank_credit} of bank loans. They earned {di_income_received} from their foreign subsidiaries, {di_income_reinvested_abroad} of which stayed abroad.",
-        "Labour is scarce. In December 2024 {labour_shortage_firms_share} of firms said they had too few staff. The 2024 spring wage round (shunto) gave raises of {shunto_2024_rengo}, the most in 33 years, and average pay rose {wage_growth_2024}."
+        "Companies hold {corporate_cash_deposits} in cash and deposits, against {business_bank_credit} of bank loans. They earned {di_income_received} from their foreign subsidiaries, {di_income_reinvested_abroad} of which stayed abroad.",
+        "Labour is scarce. In December 2024 {labour_shortage_firms_share} of firms said they had too few staff. The 2024 spring wage round (shunto) gave raises of {shunto_2024_rengo}, and average pay rose {wage_growth_2024}."
       ],
       "stats": [
         {
@@ -222,7 +222,7 @@
           "note": "estimate, 2024 prices"
         }
       ],
-      "effectsNote": "Per yen of investment. Ratios from the 2020 input-output table (MIC, 37 sectors; the latest benchmark, a pandemic year), including supply chains. Jobs per ¥100m (about $0.66m) are our estimate from 2024 employment per unit of output.",
+      "effectsNote": "Per yen of investment. Ratios from the 2020 input-output table (MIC, 37 sectors; the latest benchmark, a pandemic year), including supply chains. Jobs per ¥100m are our estimate from 2024 employment per unit of output.",
       "people": "{employed_persons} at work in all industries, {self_employed_persons} self-employed"
     },
     {
@@ -236,8 +236,8 @@
       "summary": "Banks hold households' deposits; the Bank of Japan holds half of all government bonds; public pension reserves of {gpif_assets}",
       "body": [
         "The Bank of Japan ended eight years of negative interest rates in March 2024 (the rate had been {policy_rate_negative_until_2024}) and raised its policy rate to {policy_rate_year_end} in July. It kept going after 2024: the overnight rate averaged {call_rate_nov_2026} in November 2026.",
-        "A decade of bond buying left the Bank of Japan holding {jgb_held_boj} of government bonds, {jgb_boj_share} of the {jgb_outstanding} outstanding; its balance sheet is {boj_total_assets}, larger than GDP. Insurers hold {jgb_held_insurance}, foreign investors only {jgb_held_overseas}.",
-        "Banks lend {household_mortgage_debt_banks} in mortgages and {credit_total_business} to companies. {mortgage_variable_rate_share} of new mortgages have variable rates, so the rate rises reach borrowers fast.",
+        "The Bank of Japan held {jgb_held_boj} of government bonds, {jgb_boj_share} of the {jgb_outstanding} outstanding; its balance sheet is {boj_total_assets}, larger than GDP. Insurers hold {jgb_held_insurance}, foreign investors only {jgb_held_overseas}.",
+        "Banks lend {household_mortgage_debt_banks} in mortgages and {credit_total_business} to companies. {mortgage_variable_rate_share} of new mortgages have variable rates.",
         "Public pensions are part of government. Their reserve fund, GPIF, manages {gpif_assets}. Company pension schemes received {pension_contributions_received} and paid {pension_benefits_paid}."
       ],
       "stats": [
@@ -280,9 +280,9 @@
       "summary": "Buys {exports_goods_services} of Japanese goods and services and sells {imports_goods_services}; pays Japan {primary_income_balance} more income than it receives",
       "body": [
         "Japan now earns its surplus from what it owns abroad, not from what it sells. Goods and services trade was in deficit ({goods_services_balance}), but income from foreign assets, dividends of overseas factories and interest on foreign bonds, brought in {primary_income_balance} net, {primary_income_pct_gdp} of GDP. The current-account surplus was {current_account_balance}.",
-        "Behind it are {net_foreign_assets} of net foreign assets, built up over decades of surpluses, including {fdi_stock_abroad} of factories and firms abroad. Foreign direct investment in Japan is tiny by comparison ({fdi_stock_in_japan}).",
-        "The yen was weak: {usd_jpy_rate_2024} per dollar on average and {usd_jpy_rate_2024_dec} by December. That lifted carmakers' profits and drew {inbound_visitors_2024} foreign visitors, but raised the bill for imported energy and food.",
-        "The US ({exports_goods_share_us}) and China ({exports_goods_share_china}) buy the most Japanese goods; China sells Japan the most ({imports_goods_share_china} of imports)."
+        "Behind it are {net_foreign_assets} of net foreign assets, including {fdi_stock_abroad} of factories and firms abroad. Foreign direct investment in Japan is {fdi_stock_in_japan}.",
+        "The yen was weak: {usd_jpy_rate_2024} per dollar on average and {usd_jpy_rate_2024_dec} by December. {inbound_visitors_2024} foreign visitors came in 2024.",
+        "The US takes {exports_goods_share_us} of Japan's goods exports and China {exports_goods_share_china}; China supplies {imports_goods_share_china} of goods imports."
       ],
       "stats": [
         {
@@ -333,7 +333,7 @@
           "value": "{exports_goods_services*io_import_content_exports}"
         }
       ],
-      "effectsNote": "Per yen of exports. Ratios from the 2020 input-output table (MIC, 37 sectors; the latest benchmark, a pandemic year), including supply chains. Jobs per ¥100m (about $0.66m) are our estimate from 2024 employment per unit of output.",
+      "effectsNote": "Per yen of exports. Ratios from the 2020 input-output table (MIC, 37 sectors; the latest benchmark, a pandemic year), including supply chains. Jobs per ¥100m are our estimate from 2024 employment per unit of output.",
       "people": "{inbound_visitors_2024} foreign visitors in 2024"
     },
     {
@@ -351,7 +351,7 @@
       "body": [
         "Old age took {budget_old_age}: pensions in cash ({budget_old_age_cash}) and long-term care bought from care providers ({budget_old_age_care}). {pension_recipients} people draw a public pension, paid for by {pension_contributors} contributors; the average employee pension is {average_pension_monthly}.",
         "{ltc_certified_persons} people are certified as needing long-term care. Families and children took {budget_family_children}, survivors {budget_survivors}, sickness and disability {budget_sickness_disability}.",
-        "The public pension reserve (GPIF, {gpif_assets}) is invested in bonds and shares worldwide."
+        "The public pension reserve fund (GPIF) manages {gpif_assets}."
       ],
       "flowsOf": "budget_welfare",
       "effects": [
@@ -361,7 +361,7 @@
           "note": "if all spent"
         }
       ],
-      "effectsNote": "Split by type of spending: Cabinet Office national accounts (COFOG), fiscal year 2024. Benefits include services bought for households; \"other\" is mostly depreciation and transfers.",
+      "effectsNote": "Split by type of spending: Cabinet Office national accounts (COFOG), fiscal year 2024. Benefits include services bought for households; \"other\" includes depreciation and transfers.",
       "people": "{pension_recipients} pension recipients",
       "w": 300,
       "h": 196
@@ -376,11 +376,11 @@
       "x": 623,
       "y": -628,
       "value": "{budget_health}",
-      "summary": "Universal health insurance pays hospitals, clinics and pharmacies; patients pay 10-30%",
+      "summary": "Public health insurance pays hospitals, clinics and pharmacies",
       "share": "budget_health/budget_total",
       "body": [
-        "Almost all of it, {split_health_in_kind_care}, is paid by health insurance to hospitals ({budget_hospital_services}), clinics ({budget_outpatient_services}) and for medicines ({budget_medical_products}). Most hospitals and clinics are private, so the money goes to businesses even though it is booked as a benefit to households.",
-        "Older people use the most care: {population_75plus} people are 75 or over, and their insurance scheme is largely financed by taxes and transfers from working-age schemes."
+        "Almost all of it, {split_health_in_kind_care}, is paid by health insurance to hospitals ({budget_hospital_services}), clinics ({budget_outpatient_services}) and for medicines ({budget_medical_products}). The national accounts book it as a benefit in kind to households; the money goes to the providers.",
+        "{population_75plus} people are 75 or over."
       ],
       "flowsOf": "budget_health",
       "effects": [
@@ -390,7 +390,7 @@
           "note": "household-spending mix, rough"
         }
       ],
-      "effectsNote": "Split by type of spending: Cabinet Office national accounts (COFOG), fiscal year 2024. Benefits include services bought for households; \"other\" is mostly depreciation and transfers.",
+      "effectsNote": "Split by type of spending: Cabinet Office national accounts (COFOG), fiscal year 2024. Benefits include services bought for households; \"other\" includes depreciation and transfers.",
       "people": "{population_75plus} people aged 75+",
       "w": 300,
       "h": 196
@@ -409,7 +409,7 @@
       "share": "budget_infrastructure/budget_total",
       "body": [
         "Transport took {budget_transport}, {budget_transport_infrastructure} of it investment in roads, bridges and ports. Agriculture, forestry and fishing got {budget_agriculture}.",
-        "Subsidies capping petrol, electricity and gas bills, introduced after the yen fell, cost {budget_energy_subsidies}."
+        "Subsidies capping petrol, electricity and gas bills cost {budget_energy_subsidies}."
       ],
       "flowsOf": "budget_infrastructure",
       "effects": [
@@ -424,7 +424,7 @@
           "note": "estimate"
         }
       ],
-      "effectsNote": "Split by type of spending: Cabinet Office national accounts (COFOG), fiscal year 2024. Benefits include services bought for households; \"other\" is mostly depreciation and transfers. Multiplier: Cabinet Office short-run macro model (2022). Jobs: 2020 input-output table, our estimate.",
+      "effectsNote": "Split by type of spending: Cabinet Office national accounts (COFOG), fiscal year 2024. Benefits include services bought for households; \"other\" includes depreciation and transfers. Multiplier: Cabinet Office short-run macro model (2022). Jobs: 2020 input-output table, our estimate.",
       "w": 300,
       "h": 196
     },
@@ -441,7 +441,7 @@
       "summary": "Ministries, local administration, police, fire services, courts",
       "share": "budget_public_order/budget_total",
       "body": [
-        "Police took {budget_police} and fire services {budget_fire}; most of the rest is general administration by the 47 prefectures and the municipalities. Foreign aid was {budget_foreign_aid}."
+        "Police took {budget_police} and fire services {budget_fire}. Foreign aid was {budget_foreign_aid}."
       ],
       "flowsOf": "budget_public_order",
       "w": 300,
@@ -460,7 +460,7 @@
       "summary": "Schools, universities and research",
       "share": "budget_education/budget_total",
       "body": [
-        "Primary schools took {budget_schools}, secondary schools {budget_secondary} and universities {budget_tertiary}. Teachers' pay ({split_education_wages}) is the biggest single cost."
+        "Primary schools took {budget_schools}, secondary schools {budget_secondary} and universities {budget_tertiary}. Wages ({split_education_wages}) are the biggest cost."
       ],
       "flowsOf": "budget_education",
       "effects": [
@@ -470,7 +470,7 @@
           "note": "if all spent"
         }
       ],
-      "effectsNote": "Split by type of spending: Cabinet Office national accounts (COFOG), fiscal year 2024. Benefits include services bought for households; \"other\" is mostly depreciation and transfers.",
+      "effectsNote": "Split by type of spending: Cabinet Office national accounts (COFOG), fiscal year 2024. Benefits include services bought for households; \"other\" includes depreciation and transfers.",
       "w": 300,
       "h": 196
     },
@@ -487,7 +487,7 @@
       "summary": "Waste and sewage, regional development, parks, culture and sport",
       "share": "budget_other/budget_total",
       "body": [
-        "Mostly waste collection and sewage systems run by municipalities, regional development and community facilities."
+        "Waste collection, sewage systems, regional development and community facilities."
       ],
       "flowsOf": "budget_other",
       "w": 300,
@@ -506,7 +506,7 @@
       "summary": "The Self-Defense Forces and defence research",
       "share": "budget_defense/budget_total",
       "body": [
-        "Defence was {defense_pct_gdp_cofog} of GDP in FY2024 by this measure. The 2022 security strategy aims for 2% by FY2027, so this is rising fast; purchases of equipment ({split_defense_purchases}) are the largest part."
+        "Defence was {defense_pct_gdp_cofog} of GDP in FY2024 by this measure. Purchases from businesses ({split_defense_purchases}) are the largest part, ahead of wages ({split_defense_wages})."
       ],
       "flowsOf": "budget_defense",
       "w": 300,
@@ -522,10 +522,10 @@
       "x": 1271,
       "y": -408,
       "value": "{budget_interest}",
-      "summary": "On government bonds; low despite the debt",
+      "summary": "On government bonds and loans",
       "share": "budget_interest/budget_total",
       "body": [
-        "Interest paid was only {split_interest_interest}, about {budget_interest%budget_total} of spending, because bonds were issued for years at near-zero rates. About half the bonds are held by the Bank of Japan, whose profits go back to the Treasury. As old bonds are refinanced at higher rates the bill will grow."
+        "Interest paid was {split_interest_interest}, about {budget_interest%budget_total} of spending, on gross debt of {gross_public_debt}. The Bank of Japan holds {jgb_boj_share} of government bonds."
       ],
       "flowsOf": "budget_interest",
       "w": 300,
@@ -542,10 +542,10 @@
       "y": 31,
       "value": "{va_mfg_transport_equipment}",
       "share": "va_mfg_transport_equipment/va_total",
-      "summary": "Toyota, Honda, Nissan, Denso and their suppliers; part of manufacturing",
+      "summary": "Carmakers such as Toyota and Honda, and their suppliers; part of manufacturing",
       "body": [
-        "Transport equipment is the largest manufacturing industry, with {emp_autos} workers. It exported {exports_motor_vehicles} of vehicles and {exports_car_parts} of parts in 2024, a third of the vehicles ({exports_cars_to_us_share}) to the US.",
-        "Carmakers build more abroad than at home. Their foreign plants send back dividends and licence fees: Japan received {svc_exp_industrial_property} in patent and know-how fees in 2024. Each yen of car output pulls in more domestic production than any other industry on this map (output multiplier {io_output_multiplier_industry_autos})."
+        "Transport equipment adds the most value of the manufacturing industries on this map ({va_mfg_transport_equipment}), with {emp_autos} workers. It exported {exports_motor_vehicles} of vehicles and {exports_car_parts} of parts in 2024, a third of the vehicles ({exports_cars_to_us_share}) to the US.",
+        "Japan received {svc_exp_industrial_property} in patent and know-how fees from abroad in 2024. Each yen of car output pulls in more domestic production than any other industry on this map (output multiplier {io_output_multiplier_industry_autos})."
       ],
       "effects": [
         {
@@ -735,8 +735,8 @@
       "summary": "Hospitals, care homes, schools, universities and government offices; paid mostly by government and insurance",
       "share": "va_public_services/va_total",
       "body": [
-        "Health and social care employs more people than any industry but manufacturing and trade; demand keeps rising as the population ages. Pay across these services averages {wage_public_services}, below the {wage_total} of all industries.",
-        "Most of the money comes from government: public pay, health insurance and long-term-care insurance."
+        "Pay across these services averages {wage_public_services}, below the {wage_total} of all industries.",
+        "Government money reaching these services includes public pay ({compensation_of_employees_general_government}) and care paid for households by health and long-term-care insurance ({social_transfers_in_kind_purchased})."
       ],
       "effects": [
         {
@@ -856,7 +856,7 @@
       "summary": "Trading houses, supermarkets, convenience stores and department stores",
       "share": "va_wholesale_retail/va_total",
       "body": [
-        "Includes the big trading houses (sogo shosha) that buy energy, metals and food abroad for Japanese industry. Foreign visitors' tax-free shopping is part of retail sales."
+        "Includes trading houses (sogo shosha), wholesalers, supermarkets and department stores."
       ],
       "effects": [
         {
@@ -926,7 +926,7 @@
       "summary": "R&D, consulting, engineering, staffing, security and cleaning",
       "share": "va_business_services/va_total",
       "body": [
-        "Mixes high-paid research and consulting with low-paid temp, security and cleaning work. Pay is a weighted average of the two groups."
+        "Mixes research and consulting with staffing, security and cleaning work. Pay is a weighted average of the two groups."
       ],
       "effects": [
         {
@@ -1066,7 +1066,7 @@
       "summary": "Homes, offices, public works and repair",
       "share": "va_construction/va_total",
       "body": [
-        "Short of workers: the industry is ageing and overtime limits for builders took effect in April 2024. Housing starts fell to {housing_starts_2024} homes in 2024."
+        "Housing starts were {housing_starts_2024} homes in 2024."
       ],
       "effects": [
         {
@@ -1136,7 +1136,7 @@
       "summary": "Railways, trucking, shipping, airlines, logistics",
       "share": "va_transport/va_total",
       "body": [
-        "Overtime caps for truck drivers from April 2024 (the \"2024 problem\") tightened a short labour market."
+        "Includes railways, trucking, shipping, airlines, warehousing and postal services."
       ],
       "effects": [
         {
@@ -1206,7 +1206,7 @@
       "summary": "Banks, insurers, securities firms",
       "share": "va_finance/va_total",
       "body": [
-        "Higher interest rates since 2024 widened banks' lending margins after years of near-zero rates."
+        "The Bank of Japan raised its policy rate to {policy_rate_year_end} in 2024, from {policy_rate_negative_until_2024}."
       ],
       "effects": [
         {
@@ -1276,7 +1276,7 @@
       "summary": "Hairdressers, laundries, leisure, pachinko and other personal services",
       "share": "va_other/va_total",
       "body": [
-        "Many small family businesses with low pay."
+        "Pay averages {wage_other}, against {wage_total} across all industries."
       ],
       "effects": [
         {
@@ -1322,10 +1322,10 @@
       "x": 2082,
       "y": 911,
       "value": "{va_mining_energy}",
-      "summary": "Electricity, gas, water and waste; almost no mining",
+      "summary": "Electricity, gas, water, waste and mining",
       "share": "va_mining_energy/va_total",
       "body": [
-        "Japan has almost no oil, gas or coal of its own, so utilities run on imported fuel ({imports_mineral_fuels})."
+        "Japan imported {imports_mineral_fuels} of oil, gas and coal in 2024."
       ],
       "effects": [
         {
@@ -1374,7 +1374,7 @@
       "summary": "Restaurants, izakaya, hotels and ryokan",
       "share": "va_accommodation_food/va_total",
       "body": [
-        "The tourism boom filled hotels: foreign visitors spent {inbound_spending_jta} in 2024. Pay is the lowest of any industry ({wage_accommodation_food} on average) because most staff work part time."
+        "Foreign visitors spent {inbound_spending_jta} in 2024. Pay is the lowest of any industry ({wage_accommodation_food} on average)."
       ],
       "effects": [
         {
@@ -1424,10 +1424,10 @@
       "x": 2730,
       "y": 911,
       "value": "{va_agriculture}",
-      "summary": "Small rice farms, vegetables, fishing; farmers are on average over 65",
+      "summary": "Rice, vegetables, livestock, forestry and fishing",
       "share": "va_agriculture/va_total",
       "body": [
-        "Japan imports most of its food ({imports_food}). Pay is a national-accounts estimate because the wage survey does not cover farms."
+        "Japan imported {imports_food} of food in 2024. Pay is a national-accounts estimate because the wage survey does not cover farms."
       ],
       "effects": [
         {
@@ -1515,7 +1515,7 @@
       "summary": "Cars, buses and trucks, {exports_car_share} of goods exports; plus {exports_car_parts} of parts",
       "share": "exports_motor_vehicles/exports_goods_customs_total",
       "body": [
-        "{exports_motor_vehicles_to_us} of vehicles went to the US and {exports_motor_vehicles_to_middle_east} to the Middle East. Japanese brands build far more cars abroad than they export."
+        "{exports_motor_vehicles_to_us} of vehicles went to the US and {exports_motor_vehicles_to_middle_east} to the Middle East."
       ],
       "w": 300,
       "h": 196
@@ -1533,7 +1533,7 @@
       "summary": "Chip-making equipment, engines, construction machinery, machine tools",
       "share": "exports_machinery/exports_goods_customs_total",
       "body": [
-        "Chip-making equipment alone was {exports_semicon_machinery}, the fastest-growing export, {exports_semicon_machinery_to_china} of it to China."
+        "Chip-making equipment alone was {exports_semicon_machinery}, {exports_semicon_machinery_to_china} of it to China."
       ],
       "w": 300,
       "h": 196
@@ -1551,7 +1551,7 @@
       "summary": "Semiconductors and electronic components, {exports_ics} of them integrated circuits",
       "share": "exports_semiconductors/exports_goods_customs_total",
       "body": [
-        "Part of electrical machinery exports ({exports_electrical_machinery}). Japan is strong in memory, image sensors, power chips and the materials chipmakers need."
+        "Part of electrical machinery exports ({exports_electrical_machinery})."
       ],
       "w": 300,
       "h": 196
@@ -1614,7 +1614,7 @@
       "summary": "What {inbound_visitors_2024} foreign visitors spent in Japan",
       "share": "exports_tourism/svc_exp_total_its",
       "body": [
-        "A record year, helped by the weak yen. The Japan Tourism Agency's survey puts visitors' spending at {inbound_spending_jta}, about {inbound_spending_per_visitor} per visitor. Tourism earned {exports_tourism%exports_motor_vehicles} as much as vehicle exports.",
+        "The Japan Tourism Agency's survey puts visitors' spending at {inbound_spending_jta}, about {inbound_spending_per_visitor} per visitor. Tourism earned {exports_tourism%exports_motor_vehicles} as much as vehicle exports.",
         "Japanese travel abroad cost only {svc_imp_travel}, so tourism earned a surplus of {travel_balance}."
       ],
       "w": 300,
@@ -1630,10 +1630,10 @@
       "x": 203,
       "y": 1790,
       "value": "{svc_exp_ip_charges}",
-      "summary": "Patent fees from Japanese firms' plants abroad, plus games and anime",
+      "summary": "Patent and know-how fees, plus copyright on games and anime",
       "share": "svc_exp_ip_charges/svc_exp_total_its",
       "body": [
-        "{svc_exp_industrial_property} is for patents and know-how, mostly paid by carmakers' and electronics makers' foreign subsidiaries to their Japanese parents; {svc_exp_copyrights} is copyright (games, anime, characters)."
+        "{svc_exp_industrial_property} is for patents and know-how; {svc_exp_copyrights} is copyright (games, anime, characters)."
       ],
       "w": 300,
       "h": 196
@@ -1681,7 +1681,7 @@
       "summary": "China {exports_to_china}, ASEAN {exports_to_asean}, South Korea {exports_to_korea}, Taiwan {exports_to_taiwan}",
       "share": "exports_to_asia/exports_goods_customs_total",
       "body": [
-        "Japan's factory supply chains run through Asia: parts and machines go out, finished goods come back."
+        "Asia takes {exports_goods_share_asia} of Japan's goods exports."
       ],
       "w": 300,
       "h": 196
@@ -1714,10 +1714,10 @@
       "x": 1911,
       "y": 1350,
       "value": "{imports_mineral_fuels}",
-      "summary": "{imports_fuel_share} of goods imports; Japan has almost no fuel of its own",
+      "summary": "{imports_fuel_share} of goods imports",
       "share": "imports_mineral_fuels/imports_goods_customs_total",
       "body": [
-        "Crude oil {imports_crude_oil}, LNG {imports_lng}, coal {imports_coal}, oil products {imports_petroleum_products}. A weak yen makes every barrel dearer; the government spent {budget_energy_subsidies} subsidising energy bills."
+        "Crude oil {imports_crude_oil}, LNG {imports_lng}, coal {imports_coal}, oil products {imports_petroleum_products}. The government spent {budget_energy_subsidies} subsidising energy bills."
       ],
       "w": 300,
       "h": 196
@@ -1735,7 +1735,7 @@
       "summary": "{crude_middle_east_share} of it from the Middle East",
       "share": "imports_crude_oil/imports_goods_customs_total",
       "body": [
-        "The UAE and Saudi Arabia are the main suppliers: all goods bought from them came to {imports_from_uae} and {imports_from_saudi}, nearly all of it oil."
+        "All goods bought from the UAE came to {imports_from_uae} and from Saudi Arabia {imports_from_saudi}."
       ],
       "w": 300,
       "h": 196
@@ -1765,7 +1765,7 @@
       "x": 1587,
       "y": 1570,
       "value": "{imports_food}",
-      "summary": "Meat, fish, grain, soybeans, fruit; Japan imports most of its calories",
+      "summary": "Meat, fish, grain, soybeans, fruit",
       "share": "imports_food/imports_goods_customs_total",
       "w": 300,
       "h": 196
@@ -1794,7 +1794,7 @@
       "x": 2235,
       "y": 1570,
       "value": "{imports_telephony}",
-      "summary": "Smartphones ({imports_smartphones}) and telecom equipment, mostly from China",
+      "summary": "Smartphones ({imports_smartphones}) and telecom equipment",
       "share": "imports_telephony/imports_goods_customs_total",
       "w": 300,
       "h": 196
@@ -1809,7 +1809,7 @@
       "x": 2559,
       "y": 1570,
       "value": "{imports_medicines}",
-      "summary": "Imported drugs and vaccines, paid largely by health insurance",
+      "summary": "Imported drugs and vaccines",
       "share": "imports_medicines/imports_goods_customs_total",
       "w": 300,
       "h": 196
@@ -1842,7 +1842,7 @@
       "summary": "Telecom, computer and information services bought abroad; the \"digital deficit\" was {digital_services_deficit}",
       "share": "svc_imp_ict/svc_imp_total_its",
       "body": [
-        "Computer services, mostly cloud and software from US firms, cost {svc_imp_computer}; copyright and software licences {svc_imp_copyrights}; consulting and online advertising {svc_imp_consulting}. Japan sold {svc_exp_ict} of such services abroad."
+        "Computer services, including cloud and software, cost {svc_imp_computer}; copyright and software licences {svc_imp_copyrights}; consulting and online advertising {svc_imp_consulting}. Japan sold {svc_exp_ict} of such services abroad."
       ],
       "w": 300,
       "h": 196
@@ -1872,7 +1872,7 @@
       "x": 2559,
       "y": 1790,
       "value": "{svc_imp_travel}",
-      "summary": "Japanese residents' spending on trips abroad; low because of the weak yen",
+      "summary": "Japanese residents' spending on trips abroad",
       "share": "svc_imp_travel/svc_imp_total_its",
       "w": 300,
       "h": 196
@@ -1905,7 +1905,7 @@
       "x": -836,
       "y": 31,
       "value": "{cons_food}",
-      "summary": "Supermarkets, convenience stores and markets; food prices rose fast with the weak yen",
+      "summary": "Supermarkets, convenience stores and markets",
       "share": "cons_food/private_consumption",
       "w": 300,
       "h": 196
@@ -2010,7 +2010,7 @@
       "x": -512,
       "y": 471,
       "value": "{cons_health}",
-      "summary": "Patients' 10-30% share of medical bills and over-the-counter medicines",
+      "summary": "Patients' share of medical bills and over-the-counter medicines",
       "share": "cons_health/private_consumption",
       "w": 300,
       "h": 196
@@ -2040,7 +2040,7 @@
       "x": -836,
       "y": 691,
       "value": "{cons_clothing_footwear}",
-      "summary": "Much of it imported from China and Southeast Asia",
+      "summary": "Clothes, shoes and their repair",
       "share": "cons_clothing_footwear/private_consumption",
       "w": 300,
       "h": 196
@@ -2055,7 +2055,7 @@
       "x": -512,
       "y": 691,
       "value": "{cons_alcohol_tobacco}",
-      "summary": "Beer, sake, spirits and cigarettes; heavily taxed",
+      "summary": "Beer, sake, spirits and cigarettes",
       "share": "cons_alcohol_tobacco/private_consumption",
       "w": 300,
       "h": 196
@@ -2105,7 +2105,7 @@
       "value": "{owner_households_share_2023}",
       "summary": "of occupied homes are owner-occupied ({owner_dwellings_2023} homes, 2023)",
       "body": [
-        "The share has stayed around 60% for 30 years. Older households mostly own outright; younger ones rent or carry large mortgages."
+        "There are {households_total_2023} households and {total_dwellings_2023} homes."
       ],
       "w": 300,
       "h": 196
@@ -2122,7 +2122,7 @@
       "value": "{mortgage_households_share_2024}",
       "summary": "of two-or-more-person households owe money for a home (2024)",
       "body": [
-        "Households with debt owe {mortgage_avg_debt_payers_2024} on average; among households headed by 40-49 year-olds most are in debt. Savings are larger: {household_avg_savings_2024} on average."
+        "Households with debt owe {mortgage_avg_debt_payers_2024} on average. Savings are larger: {household_avg_savings_2024} on average."
       ],
       "w": 300,
       "h": 196
@@ -2154,7 +2154,7 @@
       "x": -1256,
       "y": 1555,
       "value": "{household_mortgage_debt_banks}",
-      "summary": "Most mortgages are held by banks; regional banks and shinkin banks lend the rest with credit unions",
+      "summary": "Mortgages held by banks, shinkin banks and credit unions",
       "share": "household_mortgage_debt_banks/household_housing_debt",
       "w": 300,
       "h": 196
@@ -2169,7 +2169,7 @@
       "x": -932,
       "y": 1555,
       "value": "{household_mortgage_debt_public}",
-      "summary": "Mostly the Japan Housing Finance Agency, which buys and securitises Flat 35 fixed-rate loans",
+      "summary": "Including the Japan Housing Finance Agency, which buys and securitises Flat 35 fixed-rate loans",
       "share": "household_mortgage_debt_public/household_housing_debt",
       "w": 300,
       "h": 196
@@ -2186,7 +2186,7 @@
       "value": "{new_mortgages_volume_2024}",
       "summary": "New home loans by private lenders, FY2024",
       "body": [
-        "70.4% for new homes; refinancing is a small part. Lenders also made {apartment_loans_new} of loans for rental apartment buildings."
+        "Lenders also made {apartment_loans_new} of loans for rental apartment buildings."
       ],
       "w": 300,
       "h": 196
@@ -2203,7 +2203,7 @@
       "value": "{mortgage_variable_rate_share}",
       "summary": "of new mortgages float with short-term rates (FY2024)",
       "body": [
-        "When the Bank of Japan raises its rate, most borrowers pay more within months. The tax credit for mortgages is {mortgage_tax_credit_rate} of the loan balance a year."
+        "The tax credit for mortgages is {mortgage_tax_credit_rate} of the loan balance a year."
       ],
       "w": 300,
       "h": 196
@@ -2235,9 +2235,9 @@
       "x": -608,
       "y": 1775,
       "value": "{housing_starts_2024}",
-      "summary": "in 2024, down 3.4%; {housing_starts_rental_2024} of them rental",
+      "summary": "in 2024; {housing_starts_rental_2024} of them rental",
       "body": [
-        "Japan keeps building new homes even as the population shrinks and empty homes pile up. Owner-built houses {housing_starts_owner_2024}, built for sale {housing_starts_for_sale_2024}."
+        "Owner-built houses {housing_starts_owner_2024}, built for sale {housing_starts_for_sale_2024}."
       ],
       "w": 300,
       "h": 196
@@ -2252,9 +2252,9 @@
       "x": -1256,
       "y": 1995,
       "value": "{vacant_dwellings_2023}",
-      "summary": "Vacant homes, {vacancy_rate_2023} of the stock (2023), a record",
+      "summary": "Vacant homes, {vacancy_rate_2023} of the stock (2023)",
       "body": [
-        "There are {total_dwellings_2023} homes for {households_total_2023} households: the population is shrinking."
+        "There are {total_dwellings_2023} homes for {households_total_2023} households."
       ],
       "w": 300,
       "h": 196
@@ -2288,7 +2288,7 @@
       "value": "{mortgage_tax_credit_rate}",
       "summary": "of the year-end loan balance is credited against income tax each year, for up to 13 years",
       "body": [
-        "A credit, not a deduction: it cuts tax directly. It was cut from 1% in the 2022 reform because cheap loans made it profitable to borrow just to claim it."
+        "A credit, not a deduction: it cuts tax directly. The current rate was set in the 2022 reform."
       ],
       "w": 300,
       "h": 196
@@ -2304,9 +2304,9 @@
       "x": 2082,
       "y": -330,
       "value": "{exports_semicon_machinery}",
-      "summary": "of chip-making equipment exported in 2024; AI chip demand reaches Japan through its suppliers",
+      "summary": "of chip-making equipment exported in 2024",
       "body": [
-        "Japan makes few AI chips, but much of the equipment and materials used to make them. Chip-making machinery was {exports_semicon_machinery} of exports in 2024, and{exports_semicon_machinery_to_china} of it went to China.",
+        "Chip-making machinery was {exports_semicon_machinery} of exports in 2024, and {exports_semicon_machinery_to_china} of it went to China.",
         "Electronic parts and chips added {va_mfg_electronic_parts} of value added. Start-up money is small: Japanese start-ups raised about {ai_capital_raised_2024} in 2024; the largest AI round was Sakana AI's {sakana_ai_round_2024}.",
         "Trade statistics and industry data, not company accounts."
       ],
@@ -2343,8 +2343,8 @@
       "value": "{digital_services_deficit}",
       "summary": "more paid abroad than earned for software, cloud, licences and online advertising in 2024",
       "body": [
-        "Japanese firms and households run their AI on foreign clouds and software. Computer services bought abroad cost {svc_imp_computer}, software and content licences {svc_imp_copyrights}, consulting and online advertising {svc_imp_consulting}.",
-        "Computers and chips worth {hightech_goods_imports} were imported. As AI use grows, so do these payments, much of them to US platforms."
+        "Computer services bought abroad cost {svc_imp_computer}, software and content licences {svc_imp_copyrights}, consulting and online advertising {svc_imp_consulting}.",
+        "Computers and chips worth {hightech_goods_imports} were imported."
       ],
       "stats": [
         {
@@ -2381,7 +2381,7 @@
         "social_transfers_to_households",
         "compensation_of_employees_general_government"
       ],
-      "note": "Cash benefits in calendar 2024, mostly public pensions ({social_security_cash_benefits} of social-security benefits), plus child allowances, unemployment benefits and social assistance ({social_assistance_benefits}). Medical and nursing care paid for households goes to the providers and is shown on the flow to businesses. Public pay is general-government compensation of employees."
+      "note": "Cash benefits in calendar 2024: social-security cash benefits such as public pensions ({social_security_cash_benefits}), plus child allowances, unemployment benefits and social assistance ({social_assistance_benefits}). Medical and nursing care paid for households goes to the providers and is shown on the flow to businesses. Public pay is general-government compensation of employees."
     },
     {
       "id": "household-taxes",
@@ -2446,7 +2446,7 @@
         "profits and rent"
       ],
       "value": "compensation_of_employees_business_sector",
-      "note": "Compensation of employees paid by businesses and non-profits in 2024, including employers' social contributions. Wages and salaries alone, across the whole economy, were {wages_and_salaries}. Dividends and interest also reach households, but most corporate profit is kept by firms."
+      "note": "Compensation of employees paid by businesses and non-profits in 2024, including employers' social contributions. Wages and salaries alone, across the whole economy, were {wages_and_salaries}."
     },
     {
       "id": "pensions",
@@ -2472,7 +2472,7 @@
         "deposits and cash",
         "{household_cash_deposits}"
       ],
-      "note": "A stock, not a yearly flow: households' cash and deposits at the end of 2024, {household_cash_deposits_share} of their financial assets. Banks lend much of it to government by buying bonds, or park it at the Bank of Japan."
+      "note": "A stock, not a yearly flow: households' cash and deposits at the end of 2024, {household_cash_deposits_share} of their financial assets. Banks hold {jgb_held_banks} of government bonds."
     },
     {
       "id": "loans",
@@ -3113,7 +3113,7 @@
       "kind": "detail",
       "reveal": true,
       "label": [
-        "licence fees from plants abroad"
+        "patent and know-how fees"
       ]
     },
     {
@@ -3342,7 +3342,7 @@
       "to": "m-goods",
       "reveal": true,
       "label": [
-        "mostly imported"
+        "{cons_clothing_footwear}"
       ],
       "kind": "detail"
     },
@@ -3658,10 +3658,10 @@
     "caveats": [
       "The reference year is 2024 because the Cabinet Office publishes annual accounts for 2025 only at the end of December 2026.",
       "Japan's fiscal year runs April to March. The budget by function, interest in the budget, pensions and new mortgages are fiscal year 2024; the flows between sectors are calendar 2024, so the two totals differ.",
-      "Government debt is shown as gross debt (loans and bonds, 213.6% of GDP, as the IMF reports). Older sources quote 230-260%: GDP was revised up in 2025, and some count all liabilities. Government also owns large financial assets, so net debt is much lower.",
+      "Government debt is shown as gross debt: loans and bonds at face value. Measures that count all liabilities are higher. Government also owns large financial assets, so net debt is lower; the Government card shows both.",
       "Public pensions and health insurance are part of government. Care paid for households is booked as a benefit in kind, but the map sends that money to the hospitals, clinics and care providers.",
-      "Income from abroad mostly goes to firms and financial institutions; the map draws it on businesses. Part of it is reinvested abroad and never comes home.",
-      "Pay by industry is average monthly cash earnings including part-timers, who are a third of employees, so it looks low next to full-time pay.",
+      "Income from abroad mostly goes to firms and financial institutions; the map draws it on businesses. Part of it is reinvested abroad; the Businesses card shows how much.",
+      "Pay by industry is average monthly cash earnings including part-timers, so it looks low next to full-time pay.",
       "Ripple effects come from the 2020 input-output table, a pandemic year. Jobs per ¥100m and AI exposure by industry are our estimates.",
       "Some numbers are calculated here from published figures; they are marked Derived or Estimate in the sources, with the formula."
     ]
@@ -3757,7 +3757,7 @@
             }
           ],
           "body": [
-            "Sales and clerical staff dominate trade: the largest group at risk of replacement in Japan."
+            "Sales and clerical staff, counted as at risk of replacement, are {ai_replace_trade} of jobs in trade."
           ]
         },
         "i-accommodation": {
@@ -3810,7 +3810,7 @@
             }
           ],
           "body": [
-            "Almost every job in finance is office or sales work; bank clerks and insurance sales staff are the most exposed to replacement."
+            "Clerical and sales staff, counted as at risk of replacement, are {ai_replace_finance} of jobs in finance."
           ]
         },
         "i-business": {
@@ -3933,7 +3933,7 @@
             }
           ],
           "body": [
-            "Most exposed jobs here are doctors, nurses, teachers and civil servants; AI is more likely to help the professionals than replace them. Left out of the what-if totals: public services are measured by what they cost, so time AI saves here does not show up as GDP."
+            "Exposed jobs here are professionals such as doctors, nurses and teachers, counted as likely helped, and clerical staff ({ai_replace_public_services} of jobs), counted as at risk. Left out of the what-if totals: public services are measured by what they cost, so time AI saves here does not show up as GDP."
           ]
         },
         "i-hightech": {
@@ -3953,7 +3953,7 @@
           "bar": "ai_exposed_share_total",
           "barText": "{ai_exposed_persons_total} workers in AI-exposed jobs · {ai_exposed_share_total}",
           "body": [
-            "By our estimate, following the IMF's method for Japan, {ai_exposed_share_total} of workers are in jobs highly exposed to AI. Unusually, more of them are at risk of replacement ({ai_replace_share_total} of all workers: clerical and sales staff) than likely helped ({ai_helped_share_total}: managers and professionals).",
+            "By our estimate, following the IMF's method for Japan, {ai_exposed_share_total} of workers are in jobs highly exposed to AI. More of them are at risk of replacement ({ai_replace_share_total} of all workers: clerical and sales staff) than likely helped ({ai_helped_share_total}: managers and professionals).",
             "Use is still low: {genai_use_individuals_2024} of people had used generative AI in the FY2024 survey, against {genai_use_individuals_us_2024} in the US; the next survey found {genai_use_individuals_2025}."
           ],
           "stats": [
@@ -3982,7 +3982,7 @@
         "government": {
           "barText": "income tax on exposed jobs: {ai_income_tax_exposed}",
           "body": [
-            "Workers in AI-exposed jobs pay about {ai_income_tax_exposed} of income tax (estimate), so changes in their pay matter for the budget. With a shrinking workforce, AI that replaces clerical work could also ease the labour shortage rather than raise unemployment."
+            "Workers in AI-exposed jobs pay about {ai_income_tax_exposed} of income tax (estimate), so changes in their pay matter for the budget."
           ],
           "stats": [
             {
@@ -4008,7 +4008,7 @@
             "x-machinery"
           ],
           "body": [
-            "The AI boom reaches Japan mainly through the factories that supply chipmakers. Exports of chip-making machinery reached {exports_semicon_machinery} in 2024, and {exports_semicon_machinery_to_china} went to China.",
+            "Exports of chip-making machinery reached {exports_semicon_machinery} in 2024, and {exports_semicon_machinery_to_china} went to China.",
             "Venture money is small: Japanese start-ups raised about {ai_capital_raised_2024} in 2024 (industry data)."
           ],
           "stats": [
@@ -4038,7 +4038,7 @@
           ],
           "body": [
             "The tech sector added {va_hightech} by our estimate; pay in information and communication averages {wage_hightech}, against {wage_total} across the economy.",
-            "{ai_firms_policy_2024} of firms had a policy to use generative AI in the FY2024 survey, well below the US and China; {genai_use_individuals_2024} of people had tried it."
+            "{ai_firms_policy_2024} of firms had a policy to use generative AI in the FY2024 survey; {genai_use_individuals_2024} of people had tried it."
           ],
           "stats": [
             {
@@ -4065,8 +4065,8 @@
             "m-chips"
           ],
           "body": [
-            "AI runs largely on foreign platforms. Japan paid {digital_services_deficit} more for digital services than it earned, and imported {hightech_goods_imports} of computers and chips.",
-            "It earns back far more from its factories abroad: net income from abroad was {primary_income_balance}."
+            "Japan paid {digital_services_deficit} more for digital services than it earned, and imported {hightech_goods_imports} of computers and chips.",
+            "Net income from abroad, from investments and firms Japan owns abroad, was {primary_income_balance}."
           ],
           "stats": [
             {
@@ -4091,7 +4091,7 @@
           ],
           "body": [
             "By our estimate {ai_exposed_share_total} of workers, about {ai_exposed_persons_total} people, are in jobs highly exposed to AI. {ai_replace_share_total} of all workers, about {ai_replace_persons_total}, are clerical and sales staff, exposed with a real risk of replacement; {ai_helped_share_total} are managers and professionals AI is more likely to help.",
-            "Exposure is highest in finance ({ai_exposure_finance}) and information and communication ({ai_exposure_info_comm}), lowest in agriculture ({ai_exposure_agriculture}) and hotels and restaurants ({ai_exposure_accommodation_food}). With {labour_shortage_firms_share} of firms short of staff, AI may fill gaps as much as it cuts jobs."
+            "Exposure is highest in finance ({ai_exposure_finance}) and information and communication ({ai_exposure_info_comm}), lowest in agriculture ({ai_exposure_agriculture}) and hotels and restaurants ({ai_exposure_accommodation_food}). In December 2024 {labour_shortage_firms_share} of firms said they were short of staff."
           ],
           "stats": [
             {
