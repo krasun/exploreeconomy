@@ -13,11 +13,11 @@
       "y": 0,
       "w": 470,
       "h": 210,
-      "summary": "The state, 98 municipalities and 5 regions. Some of the highest taxes in the world, a budget surplus and low debt",
+      "summary": "The state, municipalities and regions. Taxes of {tax_burden_pct_gdp} of GDP, a budget surplus and gross debt of {gross_public_debt_pct_gdp} of GDP",
       "body": [
-        "In 2025 general government took in {general_government_total_revenue} and spent {general_government_total_expenditure}, a surplus of {general_government_surplus} ({general_government_surplus_pct_gdp} of GDP). Gross debt is only {gross_public_debt_pct_gdp} of GDP.",
-        "Taxes came to {total_tax_revenue}, {tax_burden_pct_gdp} of GDP. Almost all of it is general taxation: income tax ({income_tax_on_wages}, including the 8% labour-market contribution of {labour_market_contribution}), VAT at a flat 25% ({vat}) and corporate tax ({corporate_tax}). Social-security contributions are tiny ({social_security_and_health_contributions}), because welfare is paid from taxes rather than insurance funds.",
-        "Most welfare is run locally. Municipalities (kommuner) run schools, day care, elderly care, job centres and pay out most benefits; regions (regioner) run hospitals and pay GPs. Together they pay {compensation_of_employees_local_government} of wages, {local_government_share_of_public_wages} of all public pay. Municipalities levy their own flat income tax, on average {average_municipal_tax_rate_2025} of income ({local_income_tax_revenue} in all); the regions have no tax and live on transfers from the state ({state_grants_to_regions}).",
+        "In 2025 general government took in {general_government_total_revenue} and spent {general_government_total_expenditure}, a surplus of {general_government_surplus} ({general_government_surplus_pct_gdp} of GDP). Gross debt is {gross_public_debt_pct_gdp} of GDP.",
+        "Taxes came to {total_tax_revenue}, {tax_burden_pct_gdp} of GDP. Income tax ({income_tax_on_wages}, including the labour-market contribution of {labour_market_contribution}), VAT ({vat}) and corporate tax ({corporate_tax}) bring in most of it. Social contributions to government came to only {social_security_and_health_contributions}.",
+        "Municipalities (kommuner) run schools, day care, elderly care and job centres; regions (regioner) run hospitals and pay GPs. Together they pay {compensation_of_employees_local_government} of wages, {local_government_share_of_public_wages} of all public pay. Municipalities levy their own flat income tax, on average {average_municipal_tax_rate_2025} of income ({local_income_tax_revenue} in all); the regions received {state_grants_to_regions} from the state.",
         "Municipalities employ {employees_municipalities} people and regions {employees_regions}, against {employees_central_government} for the state."
       ],
       "stats": [
@@ -99,11 +99,11 @@
       "y": 420,
       "w": 470,
       "h": 220,
-      "summary": "They earn, pay the world's highest taxes, save hard for pensions and carry large mortgages",
+      "summary": "They earn, pay income tax, save for pensions and carry mortgages",
       "body": [
-        "{population_mean} people live in Denmark and {employed_persons} of them work, {self_employed_persons} self-employed. Flexicurity makes it easy for firms to hire and fire, while unemployment insurance and job centres catch people who lose work: {registered_unemployed} people were registered unemployed on average in 2025.",
-        "Households spent {private_consumption}, {private_consumption%gdp_nominal} of GDP, and saved {household_saving_rate} of disposable income, much of it compulsory labour-market pension saving.",
-        "They owe {household_debt}, {household_debt_to_income} of disposable income, one of the highest ratios in the world, mostly 30-year mortgage loans. Against it they hold {household_pension_entitlements} of pension and life-insurance savings ({household_pension_entitlements_pct_gdp} of GDP) and {household_net_worth} of net financial wealth."
+        "{population_mean} people live in Denmark and {employed_persons} of them work, {self_employed_persons} self-employed. {registered_unemployed} people were registered unemployed on average in 2025.",
+        "Households spent {private_consumption}, {private_consumption%gdp_nominal} of GDP, and saved {household_saving_rate} of disposable income.",
+        "They owe {household_debt}, {household_debt_to_income} of disposable income, {household_housing_debt} of it for homes. Against it they hold {household_pension_entitlements} of pension and life-insurance savings ({household_pension_entitlements_pct_gdp} of GDP) and {household_net_worth} of net financial wealth."
       ],
       "stats": [
         {
@@ -173,11 +173,11 @@
       "y": 420,
       "w": 470,
       "h": 220,
-      "summary": "From pigs and dairy to Novo Nordisk, Maersk, Vestas, LEGO and Carlsberg",
+      "summary": "From pig and dairy farms to exporters such as Novo Nordisk, Maersk and Vestas",
       "body": [
         "Businesses paid {compensation_of_employees_business_sector} to employees, including employers' pension contributions. Their operating surplus, which includes the income of the self-employed and owner-occupiers' imputed rent, was {gross_operating_surplus_and_mixed_income}.",
-        "One company dominates. Pharmaceuticals, above all Novo Nordisk with its diabetes and obesity drugs Ozempic and Wegovy, added {va_mfg_pharma} of value added in 2025, {va_mfg_pharma_share} of the whole economy and {va_mfg_pharma_share_of_manufacturing} of manufacturing, and contributed {pharma_contribution_growth_2025} of the {va_real_growth_total_2025} real growth in value added.",
-        "Companies owe {business_debt} (loans and bonds, without loans between Danish companies); much of the mortgage-bank lending to firms goes to property and farms."
+        "Pharmaceuticals added {va_mfg_pharma} of value added in 2025, {va_mfg_pharma_share} of the whole economy and {va_mfg_pharma_share_of_manufacturing} of manufacturing, and contributed {pharma_contribution_growth_2025} of the {va_real_growth_total_2025} real growth in value added.",
+        "Companies owe {business_debt} (loans and bonds, without loans between Danish companies). Real estate takes {credit_real_estate_share_2025} and farming {credit_agriculture_share_2025} of bank and mortgage-bank lending to businesses."
       ],
       "stats": [
         {
@@ -235,11 +235,11 @@
       "y": 860,
       "w": 470,
       "h": 210,
-      "summary": "The peg ties rates to the ECB; mortgage banks fund homes with bonds; pension funds own a lot of them",
+      "summary": "The krone is pegged to the euro; mortgage banks fund homes with bonds; pension funds hold {mortgage_bonds_held_by_pension_funds} of them",
       "body": [
-        "The krone has been pegged to the euro since 1999, at {erm2_central_rate} per euro. Nationalbanken therefore follows the ECB: it cut four times in 2025, each time the day after the ECB, to {policy_rate_year_end}, {rate_spread_to_ecb} below the ECB's deposit rate of {ecb_deposit_rate_year_end}.",
-        "Homes are financed by mortgage banks (realkreditinstitutter) such as Nykredit/Totalkredit, Realkredit Danmark, Jyske and Nordea Kredit. Each loan is matched by mortgage bonds sold to investors: {mortgage_bonds_outstanding} of them are outstanding, more than the country's GDP. Banks and mortgage banks lend {bank_credit_nonfinancial_private} to households and firms.",
-        "Pensions have three layers: the tax-paid folkepension from government; ATP, a small compulsory scheme for everyone in work ({atp_wealth_total_2025}); and labour-market pensions agreed by unions and employers, run by funds such as PFA, PensionDanmark and Sampension. Life insurers and pension funds hold {pension_insurers_assets} of assets, and they are among the biggest owners of mortgage bonds ({mortgage_bonds_held_by_pension_funds})."
+        "The krone has been pegged to the euro since 1999, at {erm2_central_rate}. Nationalbanken cut its rate from {policy_rate_start_2025} to {policy_rate_year_end} in 2025; the ECB's deposit rate ended the year at {ecb_deposit_rate_year_end}.",
+        "Homes are financed by mortgage banks (realkreditinstitutter) such as Nykredit/Totalkredit, Realkredit Danmark, Jyske and Nordea Kredit. Each loan is matched by mortgage bonds sold to investors: {mortgage_bonds_outstanding} of them are outstanding, {mortgage_bonds_outstanding%gdp_nominal} of GDP. Banks and mortgage banks lend {bank_credit_nonfinancial_private} to households and firms.",
+        "Pensions come from the folkepension paid by government, ATP ({atp_wealth_total_2025} of savings) and labour-market pension funds such as PFA, PensionDanmark and Sampension. Life insurers and pension funds hold {pension_insurers_assets} of assets, {mortgage_bonds_held_by_pension_funds} of it in mortgage bonds."
       ],
       "stats": [
         {
@@ -284,9 +284,9 @@
       "tone": "violet",
       "summary": "Buys {exports_goods_services} of Danish goods and services, {exports_goods_services%gdp_nominal} of GDP, and sells {imports_goods_services} to Denmark",
       "body": [
-        "Denmark lives from trade, and three things stand out: medicines, shipping and food. Medicines alone were {exports_pharma_share} of goods shipped across the border, and Danish firms sold another {exports_goods_not_crossing_border} of goods that never touched Denmark, mostly medicines made under contract abroad and sold in the US. Danish shipping lines earned {svc_exp_sea_transport} carrying cargo around the world.",
-        "The current-account surplus was {current_account_balance}, {current_account_balance_pct_gdp} of GDP, one of the largest in the world. Pension funds and multinationals earn more abroad than foreigners earn in Denmark: {primary_income_received_abroad} of income came in and {primary_income_paid_abroad} went out.",
-        "Counting goods that never cross the border, the US is the biggest buyer ({exports_total_share_us} of all exports). Of goods shipped across the border, Germany ({exports_goods_share_germany}) and Sweden ({exports_goods_share_sweden}) lead and {exports_goods_share_eu} goes to the EU; Germany ({imports_goods_share_germany}) sells the most to Denmark."
+        "Medicines were {exports_pharma_share} of goods shipped across the border, and Danish firms sold another {exports_goods_not_crossing_border} of goods that never touched Denmark, {exports_processing_abroad} of it after processing abroad. Sea transport brought {svc_exp_sea_transport}.",
+        "The current-account surplus was {current_account_balance}, {current_account_balance_pct_gdp} of GDP. {primary_income_received_abroad} of income came in from abroad and {primary_income_paid_abroad} went out.",
+        "Counting goods that never cross the border, the US takes {exports_total_share_us} of all exports. Of goods shipped across the border, Germany takes {exports_goods_share_germany}, Sweden {exports_goods_share_sweden} and the EU {exports_goods_share_eu}; Germany supplies {imports_goods_share_germany} of goods imports."
       ],
       "stats": [
         {
@@ -337,7 +337,7 @@
           "value": "{exports_goods_services*io_import_content_exports}"
         }
       ],
-      "effectsNote": "Per krone of exports. Ratios from the 2025 input-output table (Statistics Denmark, 69 industries), including supply chains. Jobs are head counts, part-timers and the self-employed included. Shipping and re-exports make the import content of Danish exports high."
+      "effectsNote": "Per krone of exports. Ratios from the 2025 input-output table (Statistics Denmark, 69 industries), including supply chains. Jobs are head counts, part-timers and the self-employed included. Shipping costs paid abroad and re-exported goods count as import content."
     },
     {
       "id": "b-welfare",
@@ -353,8 +353,8 @@
       "share": "budget_welfare/budget_total",
       "body": [
         "Old age took {budget_old_age}: {budget_old_age_pensions} in pensions and other transfers. In 2025 the tax-paid folkepension cost {benefit_old_age_pension} for {recipients_old_age_pension} pensioners, and disability pensions (førtidspension) {benefit_early_retirement_pension}. Sickness and disability, including much of the care for elderly and disabled people, took {budget_sickness_disability}.",
-        "Families and children took {budget_family_children}, including {budget_family_children_wages} in wages for day-care staff: almost every child goes to a subsidised nursery or kindergarten. Child benefit was {benefit_child_allowance}.",
-        "Unemployment took {budget_unemployment}. Unemployment benefit (dagpenge) of {benefit_unemployment}, paid through union-linked insurance funds, is the security half of flexicurity; the other half is job centres and training run by the municipalities. Housing benefit cost {benefit_housing}.",
+        "Families and children took {budget_family_children}, including {budget_family_children_wages} in wages for day-care staff. Child benefit was {benefit_child_allowance}.",
+        "Unemployment took {budget_unemployment}. Unemployment benefit (dagpenge) cost {benefit_unemployment}. Housing benefit cost {benefit_housing}.",
         "Labour-market pensions are paid by pension funds, not by government, and are not in this total."
       ],
       "flowsOf": "budget_welfare",
@@ -384,11 +384,11 @@
       "x": 623,
       "y": -628,
       "value": "{budget_health}",
-      "summary": "Hospitals run by the 5 regions; GPs paid by them",
+      "summary": "Hospitals run by the regions; GPs paid by them",
       "share": "budget_health/budget_total",
       "body": [
-        "Hospitals cost {budget_hospitals}, of which {budget_hospitals_wages} in wages: they are public and free. Family doctors (GPs) and specialists are self-employed but paid by the regions: {budget_outpatient_in_kind} in 2025, plus {budget_medicines_in_kind} in medicine subsidies.",
-        "The regions spent {regions_expenditure} in all. Households paid {cons_health} out of their own pockets, mostly for medicines, dental care and glasses."
+        "Hospitals cost {budget_hospitals}, of which {budget_hospitals_wages} in wages. Family doctors (GPs) and specialists are self-employed but paid by the regions: {budget_outpatient_in_kind} in 2025, plus {budget_medicines_in_kind} in medicine subsidies.",
+        "The regions spent {regions_expenditure} in all. Households paid {cons_health} out of their own pockets, {cons_medicines} of it for medicines."
       ],
       "flowsOf": "budget_health",
       "effects": [
@@ -417,11 +417,11 @@
       "x": 947,
       "y": -628,
       "value": "{budget_education}",
-      "summary": "Folkeskole, upper secondary, free universities and SU grants",
+      "summary": "Folkeskole, upper secondary, universities and SU grants",
       "share": "budget_education/budget_total",
       "body": [
-        "Primary school (folkeskole) cost {budget_preprimary_primary}, upper secondary and vocational schools {budget_youth_education}, universities {budget_tertiary}. About a sixth of pupils go to free and private schools, which the state funds with {budget_primary_free_schools} of grants.",
-        "Higher education is free, and students over 18 get a monthly grant (SU) from the state: {benefit_student_grants} in 2025."
+        "Primary school (folkeskole) cost {budget_preprimary_primary}, upper secondary and vocational schools {budget_youth_education}, universities {budget_tertiary}. Free and private schools received {budget_primary_free_schools} of grants.",
+        "Student grants (SU) cost {benefit_student_grants} in 2025."
       ],
       "flowsOf": "budget_education",
       "effects": [
@@ -517,7 +517,7 @@
       "summary": "Nature, water, housing, sport, culture and the church",
       "share": "budget_other/budget_total",
       "body": [
-        "Mostly municipal: nature and environment, libraries, sports halls and culture, and the state Lutheran church, which most Danes pay for through a voluntary church tax."
+        "Nature and environment, libraries, sports halls and culture, and the church."
       ],
       "flowsOf": "budget_other",
       "effects": [
@@ -544,9 +544,9 @@
       "summary": "Armed forces, conscription, equipment, aid to Ukraine",
       "share": "budget_defense/budget_total",
       "body": [
-        "Denmark is re-arming fast. National accounts put defence at {budget_defense} in 2025, including {budget_defense_investment} of investment; NATO's wider definition, which counts aid to Ukraine, gives about {defense_pct_gdp_nato} of GDP. An Acceleration Fund put {acceleration_fund_2025} into equipment in 2025.",
-        "Danish commitments to Ukraine in 2022-2025 came to more than {ukraine_support_pct_gdp_2022_2025} of GDP, among the largest relative to the economy; foreign military aid was {budget_foreign_military_aid} in 2025. The armed forces have about {defence_employees_2024} employees and took {conscripts_2025} conscripts in 2025; service is being extended to 11 months and women are called up from 2026.",
-        "Much equipment is bought abroad: the US supplied {us_share_arms_imports_2020_24} of arms imports in 2020-24, so less of the money stays in Denmark."
+        "National accounts put defence at {budget_defense} in 2025, including {budget_defense_investment} of investment; NATO's wider definition, which counts aid to Ukraine, gives about {defense_pct_gdp_nato} of GDP. An Acceleration Fund put {acceleration_fund_2025} into equipment in 2025.",
+        "Danish commitments to Ukraine in 2022-2025 came to {ukraine_support_pct_gdp_2022_2025} of GDP; foreign military aid was {budget_foreign_military_aid} in 2025. The armed forces have about {defence_employees_2024} employees and took {conscripts_2025} conscripts in 2025.",
+        "The US supplied {us_share_arms_imports_2020_24} of arms imports in 2020-24."
       ],
       "flowsOf": "budget_defense",
       "effects": [
@@ -575,10 +575,10 @@
       "x": 1271,
       "y": -408,
       "value": "{budget_interest}",
-      "summary": "On government bonds; government earns more interest than it pays",
+      "summary": "On government bonds; government received {government_interest_received} of interest and dividends",
       "share": "budget_interest/budget_total",
       "body": [
-        "Paid to bondholders at home and abroad. Debt is low, and government received {government_interest_received} of interest and dividends, more than it paid."
+        "Government received {government_interest_received} of interest and dividends, more than the {government_interest_payments_total} it paid."
       ],
       "flowsOf": "budget_interest",
       "w": 300,
@@ -594,12 +594,12 @@
       "x": 2082,
       "y": 31,
       "value": "{va_mfg_pharma}",
-      "summary": "Novo Nordisk, Lundbeck, LEO Pharma; {va_mfg_pharma_share} of all value added",
+      "summary": "Such as Novo Nordisk, Lundbeck and LEO Pharma; {va_mfg_pharma_share} of all value added",
       "share": "va_mfg_pharma/va_total",
       "body": [
-        "Novo Nordisk's GLP-1 drugs turned a mid-sized industry into the biggest in the country. In 2025 pharmaceuticals added {va_mfg_pharma}, nearly half of manufacturing, with {emp_pharma} people: {va_per_worker_pharma} of value added per person, against {va_per_worker_total} on average. Real value added grew {va_real_growth_pharma_2025}, a third of the economy's growth.",
-        "Novo Nordisk alone had sales of {novo_sales_2025} in 2025 (Ozempic {novo_ozempic_sales_2025}), an operating profit of {novo_operating_profit_2025} and research costs of {novo_rnd_2025}, with {novo_employees_2025} employees worldwide (company accounts). Its sales equal {novo_sales_share_gdp} of Danish GDP, though most are earned abroad.",
-        "Its profits feed corporate tax and, through the Novo Nordisk Foundation that controls it, Danish research and the Gefion AI supercomputer. The card overlaps manufacturing and is not added to the total."
+        "In 2025 pharmaceuticals added {va_mfg_pharma}, {va_mfg_pharma_share_of_manufacturing} of manufacturing, with {emp_pharma} people: {va_per_worker_pharma} of value added per person, against {va_per_worker_total} on average. Real value added grew {va_real_growth_pharma_2025}, contributing {pharma_contribution_growth_2025} of the economy's {va_real_growth_total_2025} growth.",
+        "Novo Nordisk alone had sales of {novo_sales_2025} in 2025 (Ozempic {novo_ozempic_sales_2025}), an operating profit of {novo_operating_profit_2025} and research costs of {novo_rnd_2025}, with {novo_employees_2025} employees worldwide (company accounts). Its sales equal {novo_sales_share_gdp} of Danish GDP.",
+        "The card overlaps manufacturing and is not added to the total."
       ],
       "effects": [
         {
@@ -664,8 +664,7 @@
       "summary": "Schools, hospitals, day care, elderly care and administration",
       "share": "va_public_services/va_total",
       "body": [
-        "The biggest employer by far. Residential care and social work, which includes elderly care and day care, added {va_social_care}, health care {va_health} and education {va_education}.",
-        "Most of it is run by municipalities and regions and paid with taxes; private and self-owned institutions run some schools, day-care centres and care homes on public money."
+        "More people work here than in any other industry. Residential care and social work, which includes elderly care and day care, added {va_social_care}, health care {va_health} and education {va_education}."
       ],
       "effects": [
         {
@@ -731,7 +730,7 @@
       "summary": "Medicines, wind turbines, pumps, food, LEGO",
       "share": "va_manufacturing/va_total",
       "body": [
-        "Pharmaceuticals ({va_mfg_pharma}) are half of it. Machinery, including Vestas wind turbines, Grundfos pumps and Danfoss controls, added {va_mfg_machinery}; food and drink (Danish Crown, Arla, Carlsberg) {va_mfg_food}; chemicals and enzymes (Novonesis) {va_mfg_chemicals}; furniture, toys such as LEGO and medical devices {va_mfg_furniture_other}; electronics and instruments {va_mfg_electronics}."
+        "Pharmaceuticals ({va_mfg_pharma}) are {va_mfg_pharma_share_of_manufacturing} of it. Machinery, such as wind turbines, pumps and controls, added {va_mfg_machinery}; food and drink {va_mfg_food}; chemicals and enzymes {va_mfg_chemicals}; furniture, toys such as LEGO and medical devices {va_mfg_furniture_other}; electronics and instruments {va_mfg_electronics}."
       ],
       "effects": [
         {
@@ -797,7 +796,7 @@
       "summary": "Engineering, consulting, R&D, legal, staffing, cleaning",
       "share": "va_business_services/va_total",
       "body": [
-        "Engineering consultancies such as COWI, Ramboll and NIRAS, which design wind farms and infrastructure worldwide, added {va_engineering}; research and development {va_rnd}; staffing agencies {va_temp_agencies}."
+        "Engineering consultancies such as COWI, Ramboll and NIRAS added {va_engineering}; research and development {va_rnd}; staffing agencies {va_temp_agencies}."
       ],
       "effects": [
         {
@@ -860,10 +859,10 @@
       "x": 2406,
       "y": 251,
       "value": "{va_wholesale_retail}",
-      "summary": "Wholesalers, shops, car dealers; Salling, Coop, Bestseller",
+      "summary": "Wholesalers, shops, car dealers",
       "share": "va_wholesale_retail/va_total",
       "body": [
-        "Wholesale added {va_wholesale} and retail {va_retail}. Big wholesale exporters re-sell goods made elsewhere, from clothing (Bestseller) to machinery."
+        "Wholesale added {va_wholesale} and retail {va_retail}."
       ],
       "effects": [
         {
@@ -930,7 +929,7 @@
       "share": "va_real_estate/va_total",
       "body": [
         "{va_ownership_dwellings} of it is the imputed rent of owner-occupiers, an estimate of what they would pay if they rented their own homes; no money changes hands.",
-        "Property companies, social-housing associations and co-operatives borrow heavily from mortgage banks: real estate takes {credit_real_estate_share_2025} of lending to businesses."
+        "Real estate, including social housing and co-operatives, takes {credit_real_estate_share_2025} of lending to businesses."
       ],
       "effects": [
         {
@@ -1062,7 +1061,7 @@
       "summary": "Homes, offices, bridges, metro, energy islands",
       "share": "va_construction/va_total",
       "body": [
-        "{dwellings_started_2025} new dwellings were started in 2025 and {dwellings_completed_2025} completed. Large public works include the Fehmarn Belt tunnel to Germany and Copenhagen's metro."
+        "{dwellings_started_2025} new dwellings were started in 2025 and {dwellings_completed_2025} completed."
       ],
       "effects": [
         {
@@ -1125,11 +1124,11 @@
       "x": 2406,
       "y": 471,
       "value": "{va_transport}",
-      "summary": "Maersk, DFDS, Torm and Norden at sea; DSV on land",
+      "summary": "Shipping lines such as Maersk and DFDS; ports, trucks, trains and buses",
       "share": "va_transport/va_total",
       "body": [
-        "Shipping is the heart of it: water transport added {va_shipping} in 2025, down from the Red Sea peak in 2024 as freight rates fell, though volumes grew {va_real_growth_shipping_2025}. A.P. Moller-Maersk had revenue of {maersk_revenue_2025} and an operating profit (EBIT) of {maersk_ebit_2025} (company accounts).",
-        "Danish ships carry cargo between foreign ports, so most of their income is exports ({svc_exp_sea_transport}) and much of their costs (fuel, port fees, charter) are paid abroad: the industry's import content is very high. Warehousing, ports and freight forwarding (DSV) added {va_warehousing}, trucks, trains and buses {va_land_transport}."
+        "Water transport added {va_shipping} in 2025, though in real terms it grew {va_real_growth_shipping_2025}. A.P. Moller-Maersk had revenue of {maersk_revenue_2025} and an operating profit (EBIT) of {maersk_ebit_2025} (company accounts).",
+        "Sea transport sold abroad brought {svc_exp_sea_transport}. Warehousing, ports and freight forwarding added {va_warehousing}, trucks, trains and buses {va_land_transport}."
       ],
       "effects": [
         {
@@ -1192,10 +1191,10 @@
       "x": 2730,
       "y": 471,
       "value": "{va_finance}",
-      "summary": "Danske Bank, mortgage banks, pension funds",
+      "summary": "Banks such as Danske Bank, mortgage banks, pension funds",
       "share": "va_finance/va_total",
       "body": [
-        "Banking and mortgage credit added {va_banking}, insurance and pension funds {va_insurance_pensions}. Danske Bank, Nykredit, Jyske Bank and Nordea's Danish arm dominate; pension funds such as PFA, ATP and PensionDanmark manage labour-market pensions."
+        "Banking and mortgage credit added {va_banking}, insurance and pension funds {va_insurance_pensions}."
       ],
       "effects": [
         {
@@ -1303,7 +1302,7 @@
       "summary": "Wind power, district heating, North Sea oil and gas",
       "share": "va_mining_energy/va_total",
       "body": [
-        "Electricity, gas and district heating added {va_energy_supply} and North Sea oil and gas {va_oil_gas}. Wind turbines made {wind_share_electricity_2025} of Danish electricity in 2025 ({wind_power_gwh_2025} GWh). Ørsted, majority-owned by the state, builds offshore wind farms around the world."
+        "Electricity, gas and district heating added {va_energy_supply} and North Sea oil and gas {va_oil_gas}. Wind turbines made {wind_share_electricity_2025} of Danish electricity in 2025 ({wind_power_gwh_2025} GWh)."
       ],
       "effects": [
         {
@@ -1366,7 +1365,7 @@
       "x": 2406,
       "y": 911,
       "value": "{va_accommodation_food}",
-      "summary": "Restaurants, cafés, hotels; many part-timers",
+      "summary": "Restaurants, cafés, hotels",
       "share": "va_accommodation_food/va_total",
       "effects": [
         {
@@ -1432,7 +1431,7 @@
       "summary": "Pigs, dairy, crops and fishing",
       "share": "va_agriculture/va_total",
       "body": [
-        "Farming added {va_agriculture_crops} and fishing {va_fishing}. Danish farms are large and export-oriented: pork, dairy and live piglets are sold across Europe. Farms owe {credit_agriculture_2025} to banks and mortgage banks, {credit_agriculture_share_2025} of all lending to businesses."
+        "Farming added {va_agriculture_crops} and fishing {va_fishing}. Farms owe {credit_agriculture_2025} to banks and mortgage banks, {credit_agriculture_share_2025} of all lending to businesses."
       ],
       "effects": [
         {
@@ -1551,7 +1550,7 @@
       "summary": "National accounts; {exports_goods_customs_total} crossed the border",
       "share": "exports_goods/exports_goods_services",
       "body": [
-        "The national accounts add {exports_goods_not_crossing_border} of goods Danish firms sold without them crossing the border, mostly medicines produced or packed under contract abroad ({exports_processing_abroad}, {exports_processing_abroad_us} of it to the US), plus merchanting ({merchanting_net_exports}). The cards below use the trade statistics for goods that cross the border."
+        "The national accounts add {exports_goods_not_crossing_border} of goods Danish firms sold without them crossing the border, mostly goods sold after processing abroad ({exports_processing_abroad}, {exports_processing_abroad_us} of it to the US), plus merchanting ({merchanting_net_exports}). The cards below use the trade statistics for goods that cross the border."
       ],
       "w": 300,
       "h": 196
@@ -1566,9 +1565,9 @@
       "x": 527,
       "y": 1350,
       "value": "{exports_pharma}",
-      "summary": "{exports_pharma_share} of goods crossing the border; more made abroad",
+      "summary": "{exports_pharma_share} of goods crossing the border; more sold after processing abroad",
       "body": [
-        "Insulin and GLP-1 medicines in doses are so dominated by one company that the main lines are confidential: {exports_medicaments_confidential} in 2025. On top come the medicines Novo Nordisk sells in the US after production abroad, counted in goods that never cross the border."
+        "Medicines in doses under confidential trade codes came to {exports_medicaments_confidential} in 2025. Goods sold after processing abroad are counted separately, with goods that never cross the border."
       ],
       "w": 300,
       "h": 196
@@ -1585,7 +1584,7 @@
       "value": "{svc_exp_sea_transport}",
       "summary": "Sea transport earned by Danish lines, {sea_transport_share_of_exports} of all exports",
       "body": [
-        "Freight alone brought {svc_exp_sea_freight}. Maersk, DFDS, Torm, Norden and others carry goods between other countries, so this is an export even though the ships rarely call in Denmark. It fell from {svc_exp_sea_transport_2024} in 2024 as rates came down."
+        "Freight alone brought {svc_exp_sea_freight}. In 2024 sea transport brought {svc_exp_sea_transport_2024}."
       ],
       "w": 300,
       "h": 196
@@ -1602,7 +1601,7 @@
       "value": "{exports_food_agri}",
       "summary": "Pork {exports_meat}, dairy {exports_dairy}, fish {exports_fish}",
       "body": [
-        "Plus live piglets ({exports_live_animals}) for fattening in Germany and Poland. Danish Crown, Arla and Carlsberg are among the exporters."
+        "Plus live animals ({exports_live_animals})."
       ],
       "w": 300,
       "h": 196
@@ -1619,7 +1618,7 @@
       "value": "{exports_machinery}",
       "summary": "Pumps, cooling, engines; complete wind turbines {exports_wind_turbines}",
       "body": [
-        "General industrial machinery such as Grundfos pumps and Danfoss controls is {exports_general_machinery}. Vestas shipped {vestas_mw_shipped_2025} MW of turbines in 2025, most built in its factories abroad, so only {exports_wind_turbines} of complete turbines left Danish soil. Electrical machinery adds {exports_electrical}."
+        "General industrial machinery is {exports_general_machinery}. Vestas shipped {vestas_mw_shipped_2025} MW of turbines in 2025 (company data); complete turbines exported from Denmark came to {exports_wind_turbines}. Electrical machinery adds {exports_electrical}."
       ],
       "w": 300,
       "h": 196
@@ -1636,7 +1635,7 @@
       "value": "{exports_misc_manufactures}",
       "summary": "Clothing {exports_clothing}, furniture {exports_furniture}, LEGO, instruments",
       "body": [
-        "Much of the clothing is designed by Danish firms like Bestseller, made in Asia and re-exported through Denmark. Instruments, including hearing aids from Demant, GN and WS Audiology and medical devices, add {exports_instruments}."
+        "Instruments, such as hearing aids and medical devices, add {exports_instruments}."
       ],
       "w": 300,
       "h": 196
@@ -1652,9 +1651,6 @@
       "y": 1570,
       "value": "{exports_fuels}",
       "summary": "Oil {exports_refined_petroleum}, electricity {exports_electricity}",
-      "body": [
-        "North Sea oil and refined products, and wind power sold to neighbours when it blows."
-      ],
       "w": 300,
       "h": 196
     },
@@ -1685,7 +1681,7 @@
       "value": "{svc_exp_ip_charges}",
       "summary": "Patents, brands and software; {svc_exp_ip_charges_us} from the US",
       "body": [
-        "Includes licence income on pharmaceutical patents and brands such as LEGO. Denmark receives four times what it pays ({svc_imp_ip_charges})."
+        "Denmark paid {svc_imp_ip_charges} for licences from abroad."
       ],
       "w": 300,
       "h": 196
@@ -1701,9 +1697,6 @@
       "y": 1790,
       "value": "{svc_exp_business}",
       "summary": "Engineering, R&D, consulting, trade services",
-      "body": [
-        "Much of it is sold by Danish groups' head offices and research centres to their own units abroad."
-      ],
       "w": 300,
       "h": 196
     },
@@ -1733,7 +1726,7 @@
       "value": "{exports_tourism}",
       "summary": "Spending by foreign visitors in Denmark",
       "body": [
-        "Germans in holiday cottages on the west coast, city visitors in Copenhagen. Danes spend a little more abroad ({svc_imp_travel})."
+        "Danes spent {svc_imp_travel} abroad."
       ],
       "w": 300,
       "h": 196
@@ -1763,9 +1756,9 @@
       "x": 1911,
       "y": 1350,
       "value": "{imports_road_vehicles}",
-      "summary": "Denmark makes no cars; all are imported",
+      "summary": "Cars, vans and trucks",
       "body": [
-        "A high registration duty ({car_registration_duty}) is being phased down for electric cars, which now dominate new sales."
+        "Car registration duty brought {car_registration_duty} in 2025."
       ],
       "w": 300,
       "h": 196
@@ -1780,7 +1773,7 @@
       "x": 2235,
       "y": 1350,
       "value": "{hightech_goods_imports}",
-      "summary": "Almost all computers and phones are imported",
+      "summary": "Computers, phones and telecom equipment",
       "w": 300,
       "h": 196
     },
@@ -1823,9 +1816,6 @@
       "y": 1570,
       "value": "{imports_food_agri}",
       "summary": "Fruit, vegetables, coffee, wine; animal feed {imports_feed}",
-      "body": [
-        "Soy and other feed for the pig herds is a large share."
-      ],
       "w": 300,
       "h": 196
     },
@@ -1867,7 +1857,7 @@
       "x": 1587,
       "y": 1790,
       "value": "{imports_services}",
-      "summary": "Almost as much as Denmark sells: shipping costs, business services, travel",
+      "summary": "Shipping costs, business services, travel",
       "share": "imports_services/imports_goods_services",
       "w": 300,
       "h": 196
@@ -1882,7 +1872,7 @@
       "x": 1911,
       "y": 1790,
       "value": "{svc_imp_sea_transport}",
-      "summary": "Port fees, charter and transport bought abroad by Danish lines",
+      "summary": "Sea and other transport services bought abroad",
       "w": 300,
       "h": 196
     },
@@ -1939,9 +1929,6 @@
       "y": 2010,
       "value": "{svc_imp_travel}",
       "summary": "Danes' spending on trips abroad",
-      "body": [
-        "Summer holidays in the south, ski trips, weekends in Sweden and Germany."
-      ],
       "w": 300,
       "h": 196
     },
@@ -1991,7 +1978,7 @@
       "summary": "Buying and running cars, public transport, flights",
       "share": "cons_transport/private_consumption",
       "body": [
-        "Buying vehicles {cons_vehicles}, running them {cons_vehicle_running}, public transport, taxis and flights {cons_transport_services}. Bicycles are cheap; cars are among the most heavily taxed in Europe."
+        "Buying vehicles {cons_vehicles}, running them {cons_vehicle_running}, public transport, taxis and flights {cons_transport_services}."
       ],
       "w": 300,
       "h": 196
@@ -2060,7 +2047,7 @@
       "summary": "Hairdressers, toiletries, day-care fees, other services",
       "share": "cons_personal_care/private_consumption",
       "body": [
-        "Parents pay capped fees for day care and families pay some elderly-care fees: social protection was {cons_social_protection}."
+        "Fees for day care, elderly care and other social protection came to {cons_social_protection}."
       ],
       "w": 300,
       "h": 196
@@ -2140,7 +2127,7 @@
       "summary": "Medicines, dental care, glasses",
       "share": "cons_health/private_consumption",
       "body": [
-        "Doctors and hospitals are free; medicines {cons_medicines} are partly subsidised and adult dental care is largely paid by patients."
+        "Medicines cost households {cons_medicines}."
       ],
       "w": 300,
       "h": 196
@@ -2155,7 +2142,7 @@
       "x": -1160,
       "y": 911,
       "value": "{cons_alcohol_tobacco}",
-      "summary": "Beer, wine and cigarettes; heavily taxed",
+      "summary": "Beer, wine and cigarettes; tobacco duty brought {tobacco_duty}",
       "share": "cons_alcohol_tobacco/private_consumption",
       "w": 300,
       "h": 196
@@ -2170,7 +2157,7 @@
       "x": -836,
       "y": 911,
       "value": "{cons_education}",
-      "summary": "Courses and private tuition; schools and universities are free",
+      "summary": "Courses and private tuition",
       "share": "cons_education/private_consumption",
       "w": 300,
       "h": 196
@@ -2202,9 +2189,9 @@
       "x": -932,
       "y": 1335,
       "value": "{households_cooperative_count_2025}",
-      "summary": "andelsboliger: members own a share of the building, at a capped price",
+      "summary": "andelsboliger: members own a share of the building",
       "body": [
-        "Common in Copenhagen. Members buy a share in the co-operative (andelsboligforening) that owns the building; prices are capped by law, and the co-operative itself borrows from mortgage banks. {families_cooperative_2025} families own a co-operative share."
+        "Members buy a share in the co-operative (andelsboligforening) that owns the building. {families_cooperative_2025} families own a co-operative share."
       ],
       "w": 300,
       "h": 196
@@ -2221,7 +2208,7 @@
       "value": "{social_housing_dwellings}",
       "summary": "homes owned by non-profit housing associations, {social_housing_share} of all",
       "body": [
-        "Almene boliger are open to everyone through waiting lists, not only to people on low incomes. Rents cover costs, tenants run the estates through elected boards, and building is financed with mortgage loans ({mortgage_loans_social_housing}), municipal loans and the National Building Fund. {dwellings_completed_social_2025} social homes were completed in 2025."
+        "Almene boliger owe {mortgage_loans_social_housing} to mortgage banks. {dwellings_completed_social_2025} social homes were completed in 2025."
       ],
       "w": 300,
       "h": 196
@@ -2238,7 +2225,7 @@
       "value": "{private_rental_dwellings}",
       "summary": "homes rented from private landlords and companies",
       "body": [
-        "In all {households_rental_share_2025} of homes are rented, social housing included. Rents rose {rent_increase_2025} in 2025; many older private rents are regulated. {housing_benefit_households} households get housing benefit."
+        "In all {households_rental_share_2025} of homes are rented, social housing included. Rents rose {rent_increase_2025} in 2025. {housing_benefit_households} households get housing benefit."
       ],
       "w": 300,
       "h": 196
@@ -2255,7 +2242,7 @@
       "value": "{household_housing_debt}",
       "summary": "owed at the end of 2025, {household_housing_debt%gdp_nominal} of GDP",
       "body": [
-        "Housing debt is {household_mortgage_debt_to_income} of household disposable income. Mortgage banks lend up to 80% of a home's value ({mortgage_bank_loans_households} to households); banks lend the slice above it ({bank_housing_loans_households})."
+        "Housing debt is {household_mortgage_debt_to_income} of household disposable income. Mortgage banks lend up to {max_ltv_rule} of a home's value ({mortgage_bank_loans_households} to households); banks lend the slice above it ({bank_housing_loans_households})."
       ],
       "w": 300,
       "h": 196
@@ -2270,10 +2257,10 @@
       "x": -608,
       "y": 1555,
       "value": "{mortgage_fixed_rate_share_dec_2025}",
-      "summary": "of household mortgage debt is at a fixed rate, mostly for 30 years",
+      "summary": "of household mortgage debt is at a fixed rate",
       "body": [
-        "The Danish model: a fixed-rate loan for up to 30 years, funded by callable bonds. If rates rise, the bonds fall in price and the borrower can buy them back below par, shrinking the debt; if rates fall, the borrower can repay at par and refinance. {new_mortgages_fixed_30y_share_2025} of new household loans in 2025 were fixed for over ten years, at {mortgage_rate_new_fixed30_dec_2025} in December.",
-        "The rest is adjustable: {mortgage_variable_rate_share_stock_dec_2025} of debt has its rate reset within a year, so Nationalbanken's rate (and so the ECB's) reaches many households quickly. Buyers must put down at least {min_down_payment} in cash, and mortgage banks may lend at most {max_ltv_rule} of the value."
+        "Fixed-rate loans are funded by callable bonds. If rates rise, the bonds fall in price and the borrower can buy them back below par, shrinking the debt; if rates fall, the borrower can repay at par and refinance. {new_mortgages_fixed_30y_share_2025} of new household loans in 2025 were fixed for over ten years, at {mortgage_rate_new_fixed30_dec_2025} in December.",
+        "The rest is adjustable: {mortgage_variable_rate_share_stock_dec_2025} of debt has its rate reset within a year. Buyers must put down at least {min_down_payment} in cash, and mortgage banks may lend at most {max_ltv_rule} of the value."
       ],
       "w": 300,
       "h": 196
@@ -2290,7 +2277,7 @@
       "value": "{mortgage_interest_only_share_dec_2025}",
       "summary": "of household mortgage debt is being repaid without instalments",
       "body": [
-        "Borrowers can skip repayments for up to ten years. Interest-only debt is {mortgage_interest_only_households}."
+        "Interest-only debt is {mortgage_interest_only_households}."
       ],
       "w": 300,
       "h": 196
@@ -2307,7 +2294,7 @@
       "value": "{new_mortgages}",
       "summary": "of new household mortgage loans in 2025, refinancing included",
       "body": [
-        "Danes remortgage often, buying back old fixed-rate loans when rates move, so gross lending is far larger than the rise in debt. The average new household loan cost {mortgage_rate_new_dec_2025} in December 2025, down from {mortgage_rate_new_jan_2025} in January."
+        "The average new household loan cost {mortgage_rate_new_dec_2025} in December 2025, down from {mortgage_rate_new_jan_2025} in January."
       ],
       "w": 300,
       "h": 196
@@ -2339,10 +2326,10 @@
       "x": -1256,
       "y": 1995,
       "value": "{mortgage_bonds_outstanding}",
-      "summary": "outstanding, more than GDP; the money behind every loan",
+      "summary": "outstanding, {mortgage_bonds_outstanding%gdp_nominal} of GDP",
       "body": [
-        "Each loan is matched by bonds (the balance principle), so mortgage banks pass the interest-rate risk on to investors. Fixed-rate callable bonds make up {mortgage_bonds_fixed_callable}.",
-        "Pension funds and insurers hold {mortgage_bonds_held_by_pension_funds} and foreign investors {mortgage_bonds_held_abroad} ({mortgage_bonds_foreign_share}). Nykredit, which also funds Totalkredit's loans, is the biggest issuer ({mortgage_bonds_issuer_nr})."
+        "Fixed-rate callable bonds make up {mortgage_bonds_fixed_callable}.",
+        "Pension funds and insurers hold {mortgage_bonds_held_by_pension_funds} and foreign investors {mortgage_bonds_held_abroad} ({mortgage_bonds_foreign_share}). Nykredit, including Totalkredit's loans, issued {mortgage_bonds_issuer_nr%mortgage_bonds_outstanding} of them ({mortgage_bonds_issuer_nr})."
       ],
       "w": 300,
       "h": 196
@@ -2406,10 +2393,10 @@
       "x": 2082,
       "y": -330,
       "value": "{gefion_initial_funding}",
-      "summary": "to build Gefion, Denmark's AI supercomputer, mostly from the Novo Nordisk Foundation",
+      "summary": "to build Gefion, Denmark's AI supercomputer; {gefion_funding_novo_foundation} from the Novo Nordisk Foundation",
       "body": [
-        "Denmark's AI money comes less from venture capital than from pharma profits. The Novo Nordisk Foundation, which controls Novo Nordisk, paid most of the {gefion_initial_funding} that built Gefion, an NVIDIA supercomputer opened in Copenhagen in 2024, with the state investment fund EIFO taking a minority stake.",
-        "Novo Nordisk spent {novo_rnd_2025} on research in 2025, increasingly using AI to find drugs. Company and foundation figures, not official statistics; Gefion's funding is from 2024."
+        "The Novo Nordisk Foundation paid {gefion_funding_novo_foundation} of the {gefion_initial_funding} that built Gefion, opened in 2024; the state investment fund EIFO paid the rest.",
+        "Novo Nordisk spent {novo_rnd_2025} on research in 2025. Company and foundation figures, not official statistics; Gefion's funding is from 2024."
       ],
       "stats": [
         {
@@ -2439,8 +2426,8 @@
       "value": "{ict_services_imports}",
       "summary": "of IT and cloud services bought abroad in 2025, plus {ip_charges_imports} of licence fees",
       "body": [
-        "AI tools mostly arrive as services from US cloud and software firms. Denmark imported {ict_services_imports} of IT services in 2025, up {ict_services_imports_growth} on 2024, and paid {ip_charges_imports} for licences.",
-        "Computers, phones and telecom equipment worth {hightech_goods_imports} were imported. Against that, Denmark earns more licence income than it pays, mostly from pharmaceutical patents."
+        "Denmark imported {ict_services_imports} of IT services in 2025, up {ict_services_imports_growth} on 2024, and paid {ip_charges_imports} for licences.",
+        "Computers, phones and telecom equipment worth {hightech_goods_imports} were imported. Licence income from abroad was {svc_exp_ip_charges}, more than the fees paid."
       ],
       "stats": [
         {
@@ -2476,7 +2463,7 @@
         "social_transfers_to_households",
         "compensation_of_employees_general_government"
       ],
-      "note": "Cash transfers in 2025: folkepension and disability pensions, unemployment benefit, sickness and parental benefit, SU student grants, child benefit, housing benefit and social assistance. Public pay is general-government compensation of employees: teachers, nurses, care and day-care workers, police and soldiers, most of them employed by municipalities and regions."
+      "note": "Cash transfers in 2025: folkepension and disability pensions, unemployment benefit, sickness and parental benefit, SU student grants, child benefit, housing benefit and social assistance. Public pay is general-government compensation of employees: teachers, nurses, care and day-care workers, police and soldiers; municipalities and regions pay {local_government_share_of_public_wages} of it."
     },
     {
       "id": "household-taxes",
@@ -2488,7 +2475,7 @@
         "{household_direct_taxes_and_contributions}"
       ],
       "value": "household_direct_taxes_and_contributions",
-      "note": "Personal income taxes on wages, pensions, benefits and capital ({income_tax_on_wages}): the 8% labour-market contribution, the flat municipal tax of about a quarter of income, state bottom and top tax, and the property value tax ({property_value_tax}). Social contributions are almost nil. Pension savers also pay {pension_yield_tax} of tax on pension returns."
+      "note": "Personal income taxes on wages, pensions, benefits and capital ({income_tax_on_wages}): the labour-market contribution ({labour_market_contribution}), the municipal tax (average rate {average_municipal_tax_rate_2025}), state bottom and top tax, and the property value tax ({property_value_tax}). Social contributions to government were {social_security_and_health_contributions}. Pension savers also pay {pension_yield_tax} of tax on pension returns."
     },
     {
       "id": "purchases",
@@ -2519,7 +2506,7 @@
         "corporate_tax",
         "payroll_tax"
       ],
-      "note": "Businesses hand over VAT, but their customers pay it: a flat 25%. Corporate tax is 22%, and a few highly profitable companies, Novo Nordisk above all, pay a large share. Banks, insurers and other VAT-exempt firms pay a payroll tax instead ({payroll_tax}). Excise duties on energy, cars, alcohol and tobacco brought another {excise_duties}. Employers pay almost no social contributions."
+      "note": "Businesses hand over VAT, but their customers pay it. Banks, insurers and other VAT-exempt firms pay a payroll tax instead ({payroll_tax}). Excise duties on energy, cars, alcohol and tobacco brought another {excise_duties}."
     },
     {
       "id": "spending",
@@ -2556,7 +2543,7 @@
       ],
       "value": "pension_contributions_received",
       "valueBack": "pension_benefits_paid",
-      "note": "Contributions to labour-market pension funds, ATP and private schemes in 2025, and the pensions they paid. The flow out is still much smaller than the flow in because the schemes are young and growing; savings rose by {pension_entitlement_adjustment_d8}. Adults have {pension_wealth_avg_2025} of pension savings on average (median {pension_wealth_median_2025}). The tax-paid folkepension comes from government, on the benefits flow."
+      "note": "Contributions to labour-market pension funds, ATP and private schemes in 2025, and the pensions they paid. Savings rose by {pension_entitlement_adjustment_d8}. Adults have {pension_wealth_avg_2025} of pension savings on average (median {pension_wealth_median_2025}). The tax-paid folkepension comes from government, on the benefits flow."
     },
     {
       "id": "loans",
@@ -2568,7 +2555,7 @@
         "{new_mortgages}"
       ],
       "value": "new_mortgages",
-      "note": "New mortgage-bank loans to households in 2025, including refinancing, which is common in Denmark. Households owed {household_housing_debt} of housing debt at the end of 2025."
+      "note": "New mortgage-bank loans to households in 2025, including refinancing. Households owed {household_housing_debt} of housing debt at the end of 2025."
     },
     {
       "id": "public-debt",
@@ -2581,7 +2568,7 @@
         "surplus {general_government_surplus}"
       ],
       "value": "government_interest_payments_total",
-      "note": "Interest on government bonds in 2025. With a surplus, government borrowed nothing on net; it holds large financial assets and received {government_interest_received} of interest and dividends. Gross debt is {gross_public_debt} ({gross_public_debt_pct_gdp} of GDP)."
+      "note": "Interest on government bonds in 2025. Government received {government_interest_received} of interest and dividends. Gross debt is {gross_public_debt} ({gross_public_debt_pct_gdp} of GDP)."
     },
     {
       "id": "business-credit",
@@ -2651,7 +2638,7 @@
       "label": [
         "pension savings invested abroad"
       ],
-      "note": "Pension funds ({pension_insurers_assets}) hold much of their money in foreign shares and bonds, so part of Danish retirement income comes from abroad. Their returns are a large part of the current-account surplus."
+      "note": "Pension funds and insurers hold {pension_insurers_assets} of assets. Investment income received from abroad, which includes their returns, was {investment_income_received}."
     },
     {
       "id": "budget-detail",
@@ -2942,7 +2929,7 @@
       "label": [
         "day care and elderly care"
       ],
-      "note": "Municipalities run most day care and elderly care themselves (the wages on the households flow) and buy some from private providers."
+      "note": "Day care and elderly care are public services; municipal staff wages are on the households flow."
     },
     {
       "id": "b-interest-to-banks",
@@ -3325,9 +3312,8 @@
       "kind": "detail",
       "reveal": true,
       "label": [
-        "pays for most public services"
-      ],
-      "note": "Municipalities, regions and the state run most schools, hospitals, day care and care homes, so almost all of this industry is paid for with taxes."
+        "public services"
+      ]
     },
     {
       "id": "link-banks-finance",
@@ -3348,8 +3334,7 @@
       "reveal": true,
       "label": [
         "roads, rail and bridges"
-      ],
-      "note": "The state and municipalities buy road, rail and bridge construction from builders."
+      ]
     },
     {
       "id": "link-infocomm-hightech",
@@ -3485,8 +3470,7 @@
       "reveal": true,
       "label": [
         "pigs, milk and fish"
-      ],
-      "note": "Farms and fishing supply the slaughterhouses, dairies and fish processors."
+      ]
     },
     {
       "id": "link-accommodation-tourism",
@@ -3528,9 +3512,8 @@
       "kind": "detail",
       "reveal": true,
       "label": [
-        "feed for the pigs"
-      ],
-      "note": "Imported soy and feed go into Danish pork and dairy exports."
+        "animal feed"
+      ]
     },
     {
       "id": "trade-link-households-m-travel",
@@ -3709,9 +3692,8 @@
       "kind": "detail",
       "tone": "violet",
       "label": [
-        "mostly imported"
-      ],
-      "note": "Most clothing and footwear is imported and sold through Danish shops."
+        "imported clothes"
+      ]
     },
     {
       "id": "mg-banks-new",
@@ -3733,7 +3715,7 @@
       "label": [
         "pension funds hold {mortgage_bonds_held_by_pension_funds}"
       ],
-      "note": "Pension funds and insurers are among the largest holders of Danish mortgage bonds, December 2025."
+      "note": "Danish mortgage bonds held by pension funds and insurers, December 2025."
     },
     {
       "id": "mg-social-banks",
@@ -3776,8 +3758,7 @@
       "reveal": true,
       "label": [
         "policy rate {policy_rate_year_end}"
-      ],
-      "note": "Nationalbanken's rate moves adjustable mortgage rates; 30-year fixed rates follow the bond market."
+      ]
     },
     {
       "id": "mg-gov-tax",
@@ -3811,9 +3792,9 @@
       "kind": "detail",
       "bend": 200,
       "label": [
-        "pharma profits fund AI"
+        "Novo Nordisk Foundation"
       ],
-      "note": "The Novo Nordisk Foundation, funded by dividends from Novo Nordisk, paid most of Gefion."
+      "note": "The Novo Nordisk Foundation paid {gefion_funding_novo_foundation} of Gefion's start-up funding (industry data)."
     },
     {
       "id": "ai-leak",
@@ -3826,8 +3807,9 @@
         120,
         0
       ],
-      "label": "cloud and licences from abroad",
-      "note": "Cloud and software services and licences paid abroad: {ict_services_imports} of IT services and {ip_charges_imports} of licence fees in 2025."
+      "label": "cloud and licences from abroad {ict_services_imports}",
+      "note": "Cloud and software services and licences paid abroad: {ict_services_imports} of IT services and {ip_charges_imports} of licence fees in 2025.",
+      "value": "ict_services_imports"
     }
   ],
   "groups": [
@@ -4068,7 +4050,7 @@
     ],
     "caveats": [
       "Everything on the main map is 2025, including spending by function and the input-output table, which are preliminary and will be revised.",
-      "Danish welfare is paid from general taxes: the 8% labour-market contribution counts as income tax and there are almost no social-security contributions. That is one reason the tax burden looks so high next to countries that fund welfare through social insurance.",
+      "Danish welfare is paid from general taxes: the labour-market contribution counts as income tax and social-security contributions are very small, so comparisons of the tax burden with countries that fund welfare through social insurance mislead.",
       "ATP and the labour-market pension funds are private financial companies in the accounts; the folkepension is paid by government from taxes.",
       "National-accounts goods exports include goods Danish firms sell abroad without them crossing the border, mostly medicines made under contract abroad. Cards for goods by product use trade statistics for goods that cross the border, which are smaller.",
       "Regions pay self-employed GPs, specialists and pharmacies for free care. The national accounts book this as a benefit in kind to households; on the map it goes to the providers in public services.",
@@ -4254,7 +4236,7 @@
             }
           ],
           "body": [
-            "Almost every job in finance is exposed. Banks and mortgage banks use AI for credit checks, customer service and fraud detection."
+            "By this estimate almost every job in finance is exposed."
           ]
         },
         "i-business": {
@@ -4369,7 +4351,7 @@
             }
           ],
           "body": [
-            "The survey suppresses the small farm cells for managers, professionals and clerks, so exposure shows as 0%; at most about 15% of farm jobs could be in exposed occupations."
+            "The survey suppresses the small farm cells for managers, professionals and clerks, so exposure shows as 0%."
           ]
         },
         "i-realestate": {
@@ -4393,7 +4375,7 @@
             }
           ],
           "body": [
-            "Left out of the what-if totals: most of its value added is owners' imputed rent, which AI does not change."
+            "Left out of the what-if totals: {va_ownership_dwellings%va_real_estate} of its value added is owners' imputed rent, which AI does not change."
           ]
         },
         "i-public": {
@@ -4412,7 +4394,7 @@
             }
           ],
           "body": [
-            "Most exposed jobs here are teachers, doctors and nurses, whom AI is more likely to help than replace. Left out of the what-if totals: public services are measured by what they cost, so time AI saves here does not show up as GDP."
+            "Exposed jobs here include teachers, doctors and nurses, whom the IMF framework counts as likely helped rather than at risk. Left out of the what-if totals: public services are measured by what they cost, so time AI saves here does not show up as GDP."
           ]
         },
         "i-hightech": {
@@ -4433,7 +4415,7 @@
           "barText": "{ai_exposed_persons_total} workers in AI-exposed jobs · {ai_exposed_share_total}",
           "body": [
             "By our estimate, following the IMF's method, {ai_exposed_share_total} of workers are in jobs highly exposed to AI. For most AI is more likely to help: {ai_helped_share_total} of all workers are likely helped and {ai_replace_share_total} are exposed with a real risk of replacement, mostly clerks and business and IT professionals.",
-            "Women are more exposed than men ({ai_exposed_share_women} against {ai_exposed_share_men}), because more of them work as teachers, nurses and administrators. Nationalbanken finds that firms that start using AI hire fewer people afterwards, especially young graduates, though total employment has not changed much yet; flexicurity is meant to help people move."
+            "Women are more exposed than men ({ai_exposed_share_women} against {ai_exposed_share_men})."
           ],
           "stats": [
             {
@@ -4461,8 +4443,7 @@
         "government": {
           "barText": "Income tax from AI-exposed jobs: about {ai_income_tax_exposed}",
           "body": [
-            "Workers in AI-exposed jobs pay roughly {ai_income_tax_exposed} of income tax (estimate), so changes in their pay matter for the budget, and above all for municipalities, which live on income tax.",
-            "Through the state fund EIFO, government owns a minority stake in the Gefion AI supercomputer."
+            "Workers in AI-exposed jobs pay roughly {ai_income_tax_exposed} of income tax (estimate), so changes in their pay matter for the budget."
           ],
           "stats": [
             {
@@ -4507,7 +4488,7 @@
             "i-hightech"
           ],
           "body": [
-            "Denmark's AI story starts with pharma. The Novo Nordisk Foundation, which controls Novo Nordisk, paid most of the {gefion_initial_funding} that built Gefion, an AI supercomputer opened in 2024 with the state fund EIFO as a minority owner.",
+            "The Novo Nordisk Foundation paid {gefion_funding_novo_foundation} of the {gefion_initial_funding} that built Gefion, an AI supercomputer opened in 2024; the state fund EIFO paid the rest.",
             "Novo Nordisk spent {novo_rnd_2025} on research in 2025. Official statistics do not track venture funding, so the total for Danish AI start-ups is not shown."
           ],
           "stats": [
@@ -4538,7 +4519,7 @@
           ],
           "body": [
             "Tech industries added {va_hightech} in 2025 by our estimate; their {employees_hightech} employees earned on average {wage_hightech}, against {wage_total} across the economy.",
-            "{ai_firms_using_2025} of Danish firms with ten or more people used AI in 2025, the highest share in the EU (EU {ai_firms_using_eu_2025}), and {ai_firms_using_large_2025} of large firms. Nationalbanken counted {ai_firms_using_tools_2026} of firms using AI tools in 2026.",
+            "{ai_firms_using_2025} of Danish firms with ten or more people used AI in 2025 (EU {ai_firms_using_eu_2025}), and {ai_firms_using_large_2025} of large firms. Nationalbanken counted {ai_firms_using_tools_2026} of firms using AI tools in 2026.",
             "Wages come back as income tax, profits as corporate tax."
           ],
           "stats": [
@@ -4567,8 +4548,8 @@
             "rest-of-world"
           ],
           "body": [
-            "AI arrives mostly as a service. Denmark bought {ict_services_imports} of IT services abroad in 2025, up {ict_services_imports_growth}, and paid {ip_charges_imports} in licence fees. Computers, phones and telecom equipment worth {hightech_goods_imports} were imported.",
-            "Denmark earns more licence income than it pays, thanks to pharmaceutical patents, so the leak through licences is small for now."
+            "Denmark bought {ict_services_imports} of IT services abroad in 2025, up {ict_services_imports_growth}, and paid {ip_charges_imports} in licence fees. Computers, phones and telecom equipment worth {hightech_goods_imports} were imported.",
+            "Denmark earns more licence income ({svc_exp_ip_charges}) than it pays."
           ],
           "stats": [
             {
@@ -4593,7 +4574,7 @@
           ],
           "body": [
             "By our estimate {ai_exposed_share_total} of workers, about {ai_exposed_persons_total} people, are in jobs highly exposed to AI. For most AI is more likely to help: {ai_helped_share_total} are likely helped and {ai_replace_share_total}, about {ai_replace_persons_total}, are exposed with a real risk of replacement.",
-            "Exposure is highest in finance ({ai_exposure_finance}) and information and communication ({ai_exposure_info_comm}), lowest in construction ({ai_exposure_construction}). Public services ({ai_exposure_public_services}) are highly exposed but mostly teachers, doctors and nurses, whom AI is more likely to help."
+            "Exposure is highest in finance ({ai_exposure_finance}) and information and communication ({ai_exposure_info_comm}), lowest in construction ({ai_exposure_construction}) of the industries the survey measures well. Exposed jobs in public services ({ai_exposure_public_services}) include teachers, doctors and nurses, whom the IMF framework counts as likely helped."
           ],
           "stats": [
             {

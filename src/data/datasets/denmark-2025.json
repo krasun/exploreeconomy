@@ -34,7 +34,7 @@
     "erm2_central_rate": {
       "label": "ERM II central rate, kroner per euro",
       "value": 7.4604,
-      "unit": "ratio",
+      "unit": "kroner per euro",
       "basis": "Fixed central rate of the krone against the euro since 1999 (ERM II), band +/-2.25%",
       "source": "Danmarks Nationalbank, Monetary policy: fixed exchange rate policy",
       "url": "https://www.nationalbanken.dk/en/what-we-do/stable-prices-monetary-policy-and-the-danish-economy/monetary-and-exchange-rate-policy",
@@ -395,7 +395,6 @@
       "basis": "Gross debt (loans) / gross disposable income, households + NPISH, 2025",
       "source": "Eurostat nasa_10_ki, DIR_S14_S15",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nasa_10_ki?geo=DK&time=2025&sector=S14_S15",
-      "note": "Among the highest in the world; against it households hold large pension and housing wealth.",
       "derived": false,
       "tier": "official"
     },
@@ -887,7 +886,7 @@
       "basis": "Total taxes and duties / GDP, 2025",
       "source": "Derived from StatBank OFF12 and nama_10_gdp",
       "url": "https://www.statbank.dk/OFF12",
-      "note": "1,375.3 / 3,118.5. Among the highest in the OECD.",
+      "note": "1,375.3 / 3,118.5.",
       "derived": true,
       "tier": "official"
     },
@@ -974,7 +973,6 @@
       "basis": "Social contributions, total, 2025",
       "source": "Statistics Denmark, StatBank OFF12 (general government taxes, national-accounts basis), 2",
       "url": "https://www.statbank.dk/OFF12",
-      "note": "Tiny by European standards.",
       "derived": false,
       "tier": "official"
     },
@@ -2712,7 +2710,7 @@
       "basis": "Market value of all Danish mortgage bonds, Dec 2025",
       "source": "Danmarks Nationalbank via StatBank DNVPDKR2 (Danish mortgage bonds, market value), Dec 2025",
       "url": "https://www.statbank.dk/DNVPDKR2",
-      "note": "= 111% of GDP; one of the world's largest covered-bond markets. Holders: banks and other MFIs 936.7, insurers and pension funds 882.2, investment funds 319.2, foreign investors 781.5, households 45.2 bn.",
+      "note": "= 111% of GDP. Holders: banks and other MFIs 936.7, insurers and pension funds 882.2, investment funds 319.2, foreign investors 781.5, households 45.2 bn.",
       "derived": false,
       "tier": "official"
     },
@@ -4720,7 +4718,7 @@
     "pharma_contribution_growth_2025": {
       "label": "Pharmaceuticals' contribution to growth, 2025",
       "value": 1.2761,
-      "unit": "pp_per_year",
+      "unit": "percentage points",
       "basis": "Change in C21 value added at previous-year prices / total GVA 2024",
       "source": "Derived from Eurostat nama_10_a64 (PYP_MNAC and CP_MNAC)",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_a64?geo=DK&unit=CLV_PCH_PRE&unit=PYP_MNAC&na_item=B1G&nace_r2=TOTAL&nace_r2=C21&nace_r2=C&nace_r2=H50&nace_r2=H&time=2025",
@@ -8161,6 +8159,17 @@
       "note": "Text: \"ca. 0,03 pct. af BNP\"; about 0.04 after feedback and behaviour for an earned-income tax credit.",
       "derived": false,
       "tier": "official"
+    },
+    "gefion_funding_novo_foundation": {
+      "label": "Gefion: funding from the Novo Nordisk Foundation (2024)",
+      "value": 0.6,
+      "unit": "LCU_bn",
+      "basis": "Novo Nordisk Foundation share of the start-up funding of the Danish Centre for AI Innovation, 2024",
+      "source": "Novo Nordisk Foundation, \"Denmark's first AI supercomputer is now operational\" (2024)",
+      "url": "https://novonordiskfonden.dk/en/news/denmarks-first-ai-supercomputer-is-now-operational/",
+      "note": "About DKK 600 million of DKK 700 million; the state fund EIFO paid about DKK 100 million for a 15% stake.",
+      "derived": false,
+      "tier": "industry"
     }
   },
   "caveats": [
