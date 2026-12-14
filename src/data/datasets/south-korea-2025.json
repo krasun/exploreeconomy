@@ -4980,7 +4980,7 @@
     "io_jobs_per_bn_private_consumption": {
       "label": "Jobs per ₩1bn of household consumption, I-O 2024",
       "value": 8.4679,
-      "unit": "jobs per ₩1bn",
+      "unit": "jobs_per_LCU_bn",
       "source": "Bank of Korea, 2024 input-output table (annual extended table, 33 sectors, producer prices; released Sep 2026) via ECOS: 271Y110 total transactions, 271Y112 production, 271Y113 import, 271Y114 value-added and 271Y115 total-worker requirement coefficients",
       "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/271Y115/A/2024/2024/9090/9590",
       "note": "Computed here from the 2024 table: final demand for household consumption by product (1,245.2 ₩tn at producer prices), split into imported and domestic parts with each product's import share of total demand (the table has no separate import matrix in ECOS), then multiplied by the requirement coefficients. Total-worker requirement coefficients (persons per ₩1bn, employees and self-employed) × domestic final demand ÷ total. Jobs per US$1m ≈ this × 1.42",
@@ -5020,7 +5020,7 @@
     "io_jobs_per_bn_government_consumption": {
       "label": "Jobs per ₩1bn of government consumption, I-O 2024",
       "value": 10.6616,
-      "unit": "jobs per ₩1bn",
+      "unit": "jobs_per_LCU_bn",
       "source": "Bank of Korea, 2024 input-output table (annual extended table, 33 sectors, producer prices; released Sep 2026) via ECOS: 271Y110 total transactions, 271Y112 production, 271Y113 import, 271Y114 value-added and 271Y115 total-worker requirement coefficients",
       "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/271Y115/A/2024/2024/9090/9590",
       "note": "Computed here from the 2024 table: final demand for government consumption by product (447.5 ₩tn at producer prices), split into imported and domestic parts with each product's import share of total demand (the table has no separate import matrix in ECOS), then multiplied by the requirement coefficients. Total-worker requirement coefficients (persons per ₩1bn, employees and self-employed) × domestic final demand ÷ total. Jobs per US$1m ≈ this × 1.42",
@@ -5060,7 +5060,7 @@
     "io_jobs_per_bn_investment": {
       "label": "Jobs per ₩1bn of fixed investment, I-O 2024",
       "value": 6.953,
-      "unit": "jobs per ₩1bn",
+      "unit": "jobs_per_LCU_bn",
       "source": "Bank of Korea, 2024 input-output table (annual extended table, 33 sectors, producer prices; released Sep 2026) via ECOS: 271Y110 total transactions, 271Y112 production, 271Y113 import, 271Y114 value-added and 271Y115 total-worker requirement coefficients",
       "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/271Y115/A/2024/2024/9090/9590",
       "note": "Computed here from the 2024 table: final demand for fixed investment by product (773.5 ₩tn at producer prices), split into imported and domestic parts with each product's import share of total demand (the table has no separate import matrix in ECOS), then multiplied by the requirement coefficients. Total-worker requirement coefficients (persons per ₩1bn, employees and self-employed) × domestic final demand ÷ total. Jobs per US$1m ≈ this × 1.42",
@@ -5100,7 +5100,7 @@
     "io_jobs_per_bn_exports": {
       "label": "Jobs per ₩1bn of exports, I-O 2024",
       "value": 5.042,
-      "unit": "jobs per ₩1bn",
+      "unit": "jobs_per_LCU_bn",
       "source": "Bank of Korea, 2024 input-output table (annual extended table, 33 sectors, producer prices; released Sep 2026) via ECOS: 271Y110 total transactions, 271Y112 production, 271Y113 import, 271Y114 value-added and 271Y115 total-worker requirement coefficients",
       "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/271Y115/A/2024/2024/9090/9590",
       "note": "Computed here from the 2024 table: final demand for exports by product (1,146.6 ₩tn at producer prices), split into imported and domestic parts with each product's import share of total demand (the table has no separate import matrix in ECOS), then multiplied by the requirement coefficients. Exports are treated as wholly domestic output (re-exports are small in Korea), so only imports induced through supply chains count. Total-worker requirement coefficients (persons per ₩1bn, employees and self-employed) × domestic final demand ÷ total. Jobs per US$1m ≈ this × 1.42",
@@ -5140,7 +5140,7 @@
     "io_jobs_per_bn_industry_manufacturing": {
       "label": "Manufacturing: jobs per ₩1bn of final demand, I-O 2024",
       "value": 4.7953,
-      "unit": "jobs per ₩1bn",
+      "unit": "jobs_per_LCU_bn",
       "source": "Bank of Korea, 2024 input-output table (annual extended table, 33 sectors, producer prices; released Sep 2026) via ECOS: 271Y110 total transactions, 271Y112 production, 271Y113 import, 271Y114 value-added and 271Y115 total-worker requirement coefficients",
       "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/271Y115/A/2024/2024/9090/9590",
       "note": "Column sum of total-worker requirement coefficients. Weighted by output of sectors C01, C02, C03, C04, C05, C06, C07, C08, C09, C10, C11, C12, C13, C14. Per unit of final demand for this sector's (domestically produced) output, supply chains included.",
@@ -5190,7 +5190,7 @@
     "io_jobs_per_bn_industry_chips_electronics": {
       "label": "Computers, electronic and optical equipment (chips): jobs per ₩1bn of final demand, I-O 2024",
       "value": 2.8685,
-      "unit": "jobs per ₩1bn",
+      "unit": "jobs_per_LCU_bn",
       "source": "Bank of Korea, 2024 input-output table (annual extended table, 33 sectors, producer prices; released Sep 2026) via ECOS: 271Y110 total transactions, 271Y112 production, 271Y113 import, 271Y114 value-added and 271Y115 total-worker requirement coefficients",
       "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/271Y115/A/2024/2024/9090/9590",
       "note": "Column sum of total-worker requirement coefficients. Per unit of final demand for this sector's (domestically produced) output, supply chains included.",
@@ -5240,7 +5240,7 @@
     "io_jobs_per_bn_industry_cars_ships": {
       "label": "Transport equipment (cars, ships): jobs per ₩1bn of final demand, I-O 2024",
       "value": 4.7686,
-      "unit": "jobs per ₩1bn",
+      "unit": "jobs_per_LCU_bn",
       "source": "Bank of Korea, 2024 input-output table (annual extended table, 33 sectors, producer prices; released Sep 2026) via ECOS: 271Y110 total transactions, 271Y112 production, 271Y113 import, 271Y114 value-added and 271Y115 total-worker requirement coefficients",
       "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/271Y115/A/2024/2024/9090/9590",
       "note": "Column sum of total-worker requirement coefficients. Per unit of final demand for this sector's (domestically produced) output, supply chains included.",
@@ -5290,7 +5290,7 @@
     "io_jobs_per_bn_industry_chemicals": {
       "label": "Chemical products: jobs per ₩1bn of final demand, I-O 2024",
       "value": 4.0137,
-      "unit": "jobs per ₩1bn",
+      "unit": "jobs_per_LCU_bn",
       "source": "Bank of Korea, 2024 input-output table (annual extended table, 33 sectors, producer prices; released Sep 2026) via ECOS: 271Y110 total transactions, 271Y112 production, 271Y113 import, 271Y114 value-added and 271Y115 total-worker requirement coefficients",
       "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/271Y115/A/2024/2024/9090/9590",
       "note": "Column sum of total-worker requirement coefficients. Per unit of final demand for this sector's (domestically produced) output, supply chains included.",
@@ -5340,7 +5340,7 @@
     "io_jobs_per_bn_industry_construction": {
       "label": "Construction: jobs per ₩1bn of final demand, I-O 2024",
       "value": 8.9506,
-      "unit": "jobs per ₩1bn",
+      "unit": "jobs_per_LCU_bn",
       "source": "Bank of Korea, 2024 input-output table (annual extended table, 33 sectors, producer prices; released Sep 2026) via ECOS: 271Y110 total transactions, 271Y112 production, 271Y113 import, 271Y114 value-added and 271Y115 total-worker requirement coefficients",
       "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/271Y115/A/2024/2024/9090/9590",
       "note": "Column sum of total-worker requirement coefficients. Per unit of final demand for this sector's (domestically produced) output, supply chains included.",
@@ -5390,7 +5390,7 @@
     "io_jobs_per_bn_industry_wholesale": {
       "label": "Wholesale and retail trade: jobs per ₩1bn of final demand, I-O 2024",
       "value": 10.5682,
-      "unit": "jobs per ₩1bn",
+      "unit": "jobs_per_LCU_bn",
       "source": "Bank of Korea, 2024 input-output table (annual extended table, 33 sectors, producer prices; released Sep 2026) via ECOS: 271Y110 total transactions, 271Y112 production, 271Y113 import, 271Y114 value-added and 271Y115 total-worker requirement coefficients",
       "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/271Y115/A/2024/2024/9090/9590",
       "note": "Column sum of total-worker requirement coefficients. Per unit of final demand for this sector's (domestically produced) output, supply chains included.",
@@ -5440,7 +5440,7 @@
     "io_jobs_per_bn_industry_transport": {
       "label": "Transportation: jobs per ₩1bn of final demand, I-O 2024",
       "value": 9.3688,
-      "unit": "jobs per ₩1bn",
+      "unit": "jobs_per_LCU_bn",
       "source": "Bank of Korea, 2024 input-output table (annual extended table, 33 sectors, producer prices; released Sep 2026) via ECOS: 271Y110 total transactions, 271Y112 production, 271Y113 import, 271Y114 value-added and 271Y115 total-worker requirement coefficients",
       "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/271Y115/A/2024/2024/9090/9590",
       "note": "Column sum of total-worker requirement coefficients. Per unit of final demand for this sector's (domestically produced) output, supply chains included.",
@@ -5490,7 +5490,7 @@
     "io_jobs_per_bn_industry_ict": {
       "label": "Communications and broadcasting: jobs per ₩1bn of final demand, I-O 2024",
       "value": 7.2993,
-      "unit": "jobs per ₩1bn",
+      "unit": "jobs_per_LCU_bn",
       "source": "Bank of Korea, 2024 input-output table (annual extended table, 33 sectors, producer prices; released Sep 2026) via ECOS: 271Y110 total transactions, 271Y112 production, 271Y113 import, 271Y114 value-added and 271Y115 total-worker requirement coefficients",
       "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/271Y115/A/2024/2024/9090/9590",
       "note": "Column sum of total-worker requirement coefficients. Per unit of final demand for this sector's (domestically produced) output, supply chains included.",
@@ -5540,7 +5540,7 @@
     "io_jobs_per_bn_industry_finance": {
       "label": "Finance and insurance: jobs per ₩1bn of final demand, I-O 2024",
       "value": 5.4794,
-      "unit": "jobs per ₩1bn",
+      "unit": "jobs_per_LCU_bn",
       "source": "Bank of Korea, 2024 input-output table (annual extended table, 33 sectors, producer prices; released Sep 2026) via ECOS: 271Y110 total transactions, 271Y112 production, 271Y113 import, 271Y114 value-added and 271Y115 total-worker requirement coefficients",
       "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/271Y115/A/2024/2024/9090/9590",
       "note": "Column sum of total-worker requirement coefficients. Per unit of final demand for this sector's (domestically produced) output, supply chains included.",
@@ -5590,7 +5590,7 @@
     "io_jobs_per_bn_industry_professional_scientific": {
       "label": "Professional, scientific and technical services: jobs per ₩1bn of final demand, I-O 2024",
       "value": 8.2918,
-      "unit": "jobs per ₩1bn",
+      "unit": "jobs_per_LCU_bn",
       "source": "Bank of Korea, 2024 input-output table (annual extended table, 33 sectors, producer prices; released Sep 2026) via ECOS: 271Y110 total transactions, 271Y112 production, 271Y113 import, 271Y114 value-added and 271Y115 total-worker requirement coefficients",
       "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/271Y115/A/2024/2024/9090/9590",
       "note": "Column sum of total-worker requirement coefficients. Per unit of final demand for this sector's (domestically produced) output, supply chains included.",
@@ -5640,7 +5640,7 @@
     "io_jobs_per_bn_industry_real_estate": {
       "label": "Real estate services: jobs per ₩1bn of final demand, I-O 2024",
       "value": 4.3114,
-      "unit": "jobs per ₩1bn",
+      "unit": "jobs_per_LCU_bn",
       "source": "Bank of Korea, 2024 input-output table (annual extended table, 33 sectors, producer prices; released Sep 2026) via ECOS: 271Y110 total transactions, 271Y112 production, 271Y113 import, 271Y114 value-added and 271Y115 total-worker requirement coefficients",
       "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/271Y115/A/2024/2024/9090/9590",
       "note": "Column sum of total-worker requirement coefficients. Per unit of final demand for this sector's (domestically produced) output, supply chains included.",
@@ -5690,7 +5690,7 @@
     "io_jobs_per_bn_industry_health_social": {
       "label": "Health and social care: jobs per ₩1bn of final demand, I-O 2024",
       "value": 12.0976,
-      "unit": "jobs per ₩1bn",
+      "unit": "jobs_per_LCU_bn",
       "source": "Bank of Korea, 2024 input-output table (annual extended table, 33 sectors, producer prices; released Sep 2026) via ECOS: 271Y110 total transactions, 271Y112 production, 271Y113 import, 271Y114 value-added and 271Y115 total-worker requirement coefficients",
       "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/271Y115/A/2024/2024/9090/9590",
       "note": "Column sum of total-worker requirement coefficients. Per unit of final demand for this sector's (domestically produced) output, supply chains included.",
@@ -5740,7 +5740,7 @@
     "io_jobs_per_bn_industry_food_services": {
       "label": "Food services and accommodation: jobs per ₩1bn of final demand, I-O 2024",
       "value": 14.0777,
-      "unit": "jobs per ₩1bn",
+      "unit": "jobs_per_LCU_bn",
       "source": "Bank of Korea, 2024 input-output table (annual extended table, 33 sectors, producer prices; released Sep 2026) via ECOS: 271Y110 total transactions, 271Y112 production, 271Y113 import, 271Y114 value-added and 271Y115 total-worker requirement coefficients",
       "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/271Y115/A/2024/2024/9090/9590",
       "note": "Column sum of total-worker requirement coefficients. Per unit of final demand for this sector's (domestically produced) output, supply chains included.",
@@ -5790,7 +5790,7 @@
     "io_jobs_per_bn_industry_public_admin": {
       "label": "Public administration and defence: jobs per ₩1bn of final demand, I-O 2024",
       "value": 9.1157,
-      "unit": "jobs per ₩1bn",
+      "unit": "jobs_per_LCU_bn",
       "source": "Bank of Korea, 2024 input-output table (annual extended table, 33 sectors, producer prices; released Sep 2026) via ECOS: 271Y110 total transactions, 271Y112 production, 271Y113 import, 271Y114 value-added and 271Y115 total-worker requirement coefficients",
       "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/271Y115/A/2024/2024/9090/9590",
       "note": "Column sum of total-worker requirement coefficients. Per unit of final demand for this sector's (domestically produced) output, supply chains included.",
@@ -5840,7 +5840,7 @@
     "io_jobs_per_bn_industry_education": {
       "label": "Education: jobs per ₩1bn of final demand, I-O 2024",
       "value": 12.1903,
-      "unit": "jobs per ₩1bn",
+      "unit": "jobs_per_LCU_bn",
       "source": "Bank of Korea, 2024 input-output table (annual extended table, 33 sectors, producer prices; released Sep 2026) via ECOS: 271Y110 total transactions, 271Y112 production, 271Y113 import, 271Y114 value-added and 271Y115 total-worker requirement coefficients",
       "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/271Y115/A/2024/2024/9090/9590",
       "note": "Column sum of total-worker requirement coefficients. Per unit of final demand for this sector's (domestically produced) output, supply chains included.",
@@ -5900,7 +5900,7 @@
     "io_employment_inducement_bok": {
       "label": "Jobs induced per ₩1bn of final demand, all demand, 2024 (BOK)",
       "value": 7.8,
-      "unit": "jobs per ₩1bn",
+      "unit": "jobs_per_LCU_bn",
       "source": "Bank of Korea, 2024 input-output tables (extended), as reported by Herald Business",
       "url": "https://www.heraldk.com/article/2026092021544424724",
       "note": "Down from 8.2 in 2023: chip output needs few workers.",
