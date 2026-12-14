@@ -15,6 +15,7 @@ Countries, each an interactive map of sectors and money flows:
 - **Ireland, 2025**: [ExploreEconomy.com/ireland](https://ExploreEconomy.com/ireland)
 - **Israel, 2025**: [ExploreEconomy.com/israel](https://ExploreEconomy.com/israel)
 - **Italy, 2025**: [ExploreEconomy.com/italy](https://ExploreEconomy.com/italy)
+- **Japan, 2024**: [ExploreEconomy.com/japan](https://ExploreEconomy.com/japan)
 - **Netherlands, 2025**: [ExploreEconomy.com/netherlands](https://ExploreEconomy.com/netherlands)
 - **Norway, 2025**: [ExploreEconomy.com/norway](https://ExploreEconomy.com/norway)
 - **Poland, 2025**: [ExploreEconomy.com/poland](https://ExploreEconomy.com/poland)
