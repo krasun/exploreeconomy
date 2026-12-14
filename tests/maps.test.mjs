@@ -1,0 +1,73 @@
+import { test } from 'node:test';
+import assert from 'node:assert/strict';
+import { readFileSync, readdirSync, existsSync } from 'node:fs';
+import { formatFigure, money, pct, ratio, toText } from '../src/lib/format.ts';
+import { figureSchema } from '../src/lib/schema.ts';
+
+const read = path => readFileSync(path, 'utf8');
+const html = slug => read('dist/' + slug + '.html');
+const countries = readdirSync('src/data/canvases').filter(x => x.endsWith('.json')).map(x => x.slice(0, -5));
+
+test('format small amounts, percentages and inverse currency units', () => {
+  assert.equal(money(0.037, '€'), '€37m');
+  assert.equal(money(-0.000012, '€'), '−€12k');
+  assert.equal(money(0.000000002, 'CHF'), 'CHF 2');
+  const ds = { currency: { symbol: '¥' }, usdRate: 150 };
+  const fmt = (value, unit = 'percent') => toText(formatFigure({ value, unit }, ds), 'usd');
+  assert.equal(fmt(-0.0492), '-0.05%');
+  assert.equal(fmt(0.02), '0.02%');
+  assert.equal(fmt(33), '33%');
+  assert.equal(fmt(4.25), '4.25%');
+  assert.equal(fmt(2, 'jobs_per_LCU_100m'), '3.0 jobs per $1m');
+  assert.equal(fmt(1500, 'LCU_per_m2_month'), '$10/m² a month');
+  assert.equal(pct(0.0002), '0.02%');
+  assert.throws(() => ratio('a', 'b', { figures: { a: {value: 2}, b: {value: 0} } }, 'test'), /Zero denominator/);
+});
+
+test('reject unsupported source links and undocumented derivations', () => {
+  const row = { value: 1, unit: 'count', source: 'Table', url: 'https://example.org/table', period: '2025' };
+  assert.ok(figureSchema.safeParse(row).success);
+  for (const change of [{ url: 'https://example.org/' }, { url: 'invalid' }, { derived: true }, { period: '' }])
+    assert.equal(figureSchema.safeParse({ ...row, ...change }).success, false);
+});
+
+test('directional trade shares and amounts differ in the UK business panel', () => {
+  const panel = html('united-kingdom').split('data-tpl="node:businesses"')[1].split('</template>')[0];
+  const rows = [...panel.matchAll(/data-select="edge:trade">([\s\S]*?)<\/button>/g)].map(m => m[1]);
+  assert.equal(rows.length, 2);
+  assert.match(rows[0], /from Rest of the world.*£913bn.*29%/);
+  assert.match(rows[1], /to Rest of the world/);
+  assert.notEqual(...rows.map(row => row.match(/class="share-text">([^<]+)/)?.[1]));
+  assert.notEqual(...rows.map(row => row.match(/class="cur-local">([^<]+)/)?.[1]));
+  assert.doesNotMatch(html('united-kingdom'), /borrows −|deficit of [^£]*−£/);
+});
+
+test('every public page has a canonical URL and a sitemap entry', () => {
+  const sitemap = read('dist/sitemap.xml');
+  assert.equal(sitemap.match(/<loc>/g).length, countries.length + 2);
+  for (const slug of ['index', 'methodology', ...countries]) {
+    const page = html(slug);
+    const url = 'https://exploreeconomy.com/' + (slug === 'index' ? '' : slug);
+    assert.ok(page.includes('rel="canonical" href="' + url + '"'), slug);
+    assert.ok(sitemap.includes('<loc>' + url + '</loc>'), slug);
+    assert.doesNotMatch(page, /name="robots" content="noindex"/);
+    JSON.parse(page.match(/type="application\/ld\+json">([^<]+)/)[1]);
+  }
+  assert.match(html('404'), /noindex/);
+  assert.match(html('australia'), /2024-07-01\/2025-06-30/);
+});
+
+for (const slug of countries) test(slug + ' map output and scenario', () => {
+  const page = html(slug);
+  assert.ok(existsSync('public/og/' + slug + '.png'));
+  assert.ok(!/width:-|\bNaN\b|\bundefined\b|\bInfinity\b|[\uE000-\uE002]/.test(page), slug);
+  assert.ok(page.includes('href="/methodology"'));
+  const scenario = JSON.parse(page.match(/data-lens-payload>([^<]+)/)[1]).ai;
+  assert.ok(scenario.coverage > 0 && scenario.coverage <= 1);
+  for (const s of scenario.sectors) {
+    assert.ok(s.exposure >= 0 && s.exposure <= 1);
+    if (slug === 'ireland') assert.ok(!['i-infocomm', 'i-finance', 'i-agriculture'].includes(s.node));
+    if (slug === 'denmark') assert.notEqual(s.node, 'i-agriculture');
+  }
+  assert.ok(page.includes('Outstanding balances'));
+});
