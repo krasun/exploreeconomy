@@ -20,6 +20,8 @@ if(live){
   for(const file of readdirSync('src/data/datasets').filter(x=>x.endsWith('.json')))
     for(const f of Object.values(read('src/data/datasets/'+file).figures))urls.add(f.url.split('#')[0]);
   for(const f of Object.values(read('src/data/indicators.json')))urls.add(f.url);
+  urls.add(read('src/data/products.json').url);
+  for(const url of Object.values(read('src/data/transfers.json').sources))urls.add(url);
   for(const f of Object.values(read('src/data/supply.json')))urls.add(f.url);
   for(const f of Object.values(read('src/data/trade.json')))for(const url of Object.values(f.sources))urls.add(url);
 }

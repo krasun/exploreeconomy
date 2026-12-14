@@ -39,6 +39,9 @@ jobs:
           python3 scripts/sources/maps.py
           python3 scripts/sources/supply.py
           python3 scripts/sources/euro.py
+          python3 scripts/sources/partners.py
+          python3 scripts/sources/products.py
+          python3 scripts/sources/transfers.py
           python3 scripts/sources/trade.py
           node scripts/posters.mjs $(cut -d' ' -f3- scripts/sources/countries.txt | tr '[:upper:] ' '[:lower:]-')
           npm test

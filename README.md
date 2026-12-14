@@ -5,15 +5,16 @@ between households, businesses, government, banks and the rest of the world, and
 industries, trade, household spending and mortgages. Each map has a reference period. Sources include official statistics, industry data and estimates.
 Figures link to sources and may use different observation periods.
 
-[Browse 65 economies](https://exploreeconomy.com/). The country directory and six-year profiles are available in eight additional languages. Detailed map narratives are in English.
+[Browse 78 economies](https://exploreeconomy.com/). The country directory and 2010–2025 profiles, sector comparisons, bilateral goods summaries and productivity calculators are available in eight additional languages. Detailed map narratives are in English.
 
 ### Ways to explore
 
-- Open a country, then choose **Explore** for its three-stop introduction, housing guide, trade guide, data and sources. The AI scenario is available only where the research supports it.
+- Open a country, then choose **Explore** for its three-stop introduction, housing guide, trade guide, data and sources. The Read page has an illustrative productivity calculator. Country-specific adoption scenarios require survey evidence.
 - Use `/<country>/read` for a readable guide and `/<country>/data` to search figure notes or download the complete country dataset in CSV and JSON.
-- Compare two countries with `/compare?left=canada&right=united-states&year=2024`. The annual editions at `/<country>/history/<year>` use World Bank, IMF, Eurostat and ILOSTAT indicators from 2020 through 2025. These snapshots can differ from the national releases on each detailed map.
+- Compare two countries with `/compare?left=canada&right=united-states&year=2024`. The annual editions at `/<country>/history/<year>` use World Bank, IMF, Eurostat and ILOSTAT indicators from 2010 through 2025. These snapshots can differ from the national releases on each detailed map.
 - Follow merchandise between two countries at `/trade/germany#france`. The page compares each side’s 2025 UN Comtrade record and links to the other country’s trade page. Services are excluded.
-- Open `/network` for merchandise relationships, concentration and direct shocks. `/supply/germany` covers intermediate inputs and services from the FIGARO tables.
+- Open `/network` for merchandise relationships, concentration and direct shocks. `/supply/germany` covers intermediate inputs and services from the FIGARO tables. Trace up to 20 rounds of supplier purchases across 46 economies.
+- Partner pages also compare 2024 product chapters, direct investment positions, net investment flows and remittances where reported. IMF estimates remain separate from reported customs totals.
 - Austria, Belgium and Finland use 2025 ECB mortgage data, 2024 FIGARO supplier effects and a two-sector enterprise adoption scenario. Read the proxy assumptions in Methodology.
 - See [maintenance](docs/maintenance.md) for data refreshes and production checks.
 
