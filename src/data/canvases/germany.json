@@ -15,10 +15,10 @@
       "h": 210,
       "summary": "The federation (Bund), 16 Länder, municipalities and the social insurance funds. Collects taxes and contributions, pays pensions and benefits, buys care",
       "body": [
-        "In 2025 general government took in {general_government_total_revenue} and spent {general_government_total_expenditure}, a deficit of {general_government_deficit} ({general_government_deficit_pct_gdp} of GDP). Gross debt is {gross_public_debt}, {gross_public_debt_pct_gdp} of GDP, low for a large economy.",
+        "In 2025 general government took in {general_government_total_revenue} and spent {general_government_total_expenditure}, a deficit of {general_government_deficit} ({general_government_deficit_pct_gdp} of GDP). Gross debt is {gross_public_debt}, {gross_public_debt_pct_gdp} of GDP.",
         "Taxes and social contributions came to {total_tax_revenue}, {tax_burden_pct_gdp} of GDP. The largest taxes are wage tax (Lohnsteuer, {income_tax_on_wages}), VAT (Umsatzsteuer, {vat}) and the taxes on company profits: corporate tax ({corporate_tax}) plus the municipal trade tax (Gewerbesteuer, {trade_tax}).",
         "The biggest money loop is statutory social insurance, which counts as government: workers and employers paid {social_security_and_health_contributions} of contributions into pension, health, long-term care, unemployment and accident insurance, and the funds paid out pensions, unemployment pay and care. The federal budget tops up the pension fund with {federal_grants_pension} a year.",
-        "The debt brake (Schuldenbremse) limits federal structural borrowing to 0.35% of GDP. In March 2025 the constitution was changed: defence above 1% of GDP is exempt, and a {special_fund_infrastructure_volume} special fund for infrastructure and climate may borrow over 12 years, on top of the {special_fund_bundeswehr_volume} Bundeswehr fund of 2022."
+        "The debt brake (Schuldenbremse) limits federal structural borrowing to {debt_brake_structural_limit} of GDP. Under the constitution, defence spending above {debt_brake_defence_exemption_threshold} of GDP is exempt, and a {special_fund_infrastructure_volume} special fund for infrastructure and climate may borrow for investments approved within 12 years, on top of the {special_fund_bundeswehr_volume} Bundeswehr fund of 2022."
       ],
       "stats": [
         {
@@ -95,11 +95,11 @@
       "y": 420,
       "w": 470,
       "h": 220,
-      "summary": "They earn, spend, pay taxes and contributions, save a lot and mostly rent",
+      "summary": "They earn, spend, pay taxes and contributions, save and mostly rent",
       "body": [
-        "{population_mean} people live in Germany and {employed_persons} work, {self_employed_persons} of them self-employed. Many jobs are part-time or mini-jobs, so pay per employee is low next to full-time pay.",
-        "Households spent {private_consumption}, {private_consumption%gdp_nominal} of GDP. They save more than most Europeans, {household_saving_rate} of disposable income, and keep much of it in bank deposits: their financial assets are {household_financial_assets}.",
-        "Only {owner_persons_share_2025} of people live in a home their household owns, the lowest share in the EU; most rent. Households owe {household_debt}, {household_housing_debt} of it on mortgages, less than half of GDP."
+        "{population_mean} people live in Germany and {employed_persons} work, {self_employed_persons} of them self-employed. Pay per employee counts part-timers and mini-jobbers as whole employees, so it is lower than full-time pay.",
+        "Households spent {private_consumption}, {private_consumption%gdp_nominal} of GDP. They saved {household_saving_rate} of disposable income, among the highest rates in the euro area; their financial assets are {household_financial_assets}.",
+        "Only {owner_persons_share_2025} of people live in a home their household owns, the lowest share in the EU; most rent. Households owe {household_debt}, {household_debt%gdp_nominal} of GDP, {household_housing_debt} of it on mortgages."
       ],
       "stats": [
         {
@@ -172,8 +172,8 @@
       "summary": "From family-owned Mittelstand firms to Volkswagen, Siemens, BASF and SAP",
       "body": [
         "Businesses paid {compensation_of_employees_business_sector} to employees, including employers' social contributions. Their operating surplus, which includes the income of the self-employed, was {gross_operating_surplus_and_mixed_income}.",
-        "Manufacturing is the backbone: cars, machinery, chemicals and electrical goods are sold all over the world. Small and medium-sized firms are {sme_share_firms_2024} of all firms and employ {sme_share_employment_2024} of people working in businesses (2024); the Mittelstand also includes family-owned firms that are large but stay out of the stock market.",
-        "Foreign-controlled firms make {foreign_controlled_va_share} of business value added. German firms borrow mainly from banks, not bond markets: they owe banks {business_bank_credit}."
+        "Manufacturing makes {va_manufacturing%va_total} of value added; cars ({exports_cars}), machinery ({exports_machinery}) and chemicals and pharmaceuticals ({exports_chemicals_pharma}) are the biggest exports. Small and medium-sized firms are {sme_share_firms_2024} of all firms and employ {sme_share_employment_2024} of people working in businesses (2024); the Mittelstand also includes family-owned firms that are large but stay out of the stock market.",
+        "Foreign-controlled firms make {foreign_controlled_va_share} of business value added. Companies owe {business_debt} in loans and bonds, {business_bank_credit} of it to banks."
       ],
       "stats": [
         {
@@ -233,10 +233,10 @@
       "h": 210,
       "summary": "Savings banks, cooperative banks and big banks lend for homes and firms; insurers hold life and pension savings",
       "body": [
-        "Interest rates are set in Frankfurt. The European Central Bank's deposit facility rate, which steers rates across the euro area, was {policy_rate_year_end} at the end of 2025. The Bundesbank and BaFin supervise German banks but do not set rates.",
-        "German banking rests on three pillars: public savings banks (Sparkassen, {banks_count_savings} of them) and their Landesbanken; cooperative banks (Volks- und Raiffeisenbanken, {banks_count_cooperative}); and private banks such as Deutsche Bank and Commerzbank. Savings and cooperative banks are local and lend much of the country's mortgages and Mittelstand credit.",
-        "Banks lent {bank_credit_nonfinancial_private} to households and firms: {household_mortgage_debt_banks} in mortgages and {business_bank_credit} to companies. New mortgages cost {mortgage_rate_new_dec_2025} in December 2025, usually fixed for ten years or more.",
-        "Pensions are mostly pay-as-you-go through statutory insurance, so funded pension savings are small: insurers and pension funds hold {insurance_pension_corp_assets} of assets."
+        "The European Central Bank sets interest rates for the euro area: its deposit facility rate was {policy_rate_year_end} at the end of 2025. The Bundesbank and BaFin supervise German banks but do not set rates.",
+        "German banking rests on three pillars: public savings banks (Sparkassen, {banks_count_savings} of them) and their Landesbanken; cooperative banks (Volks- und Raiffeisenbanken, {banks_count_cooperative}); and private banks such as Deutsche Bank and Commerzbank. Savings and cooperative banks hold {housing_loans_share_savings_coops} of banks' home loans to households.",
+        "Banks lent {bank_credit_nonfinancial_private} to households and firms: {household_mortgage_debt_banks} in mortgages and {business_bank_credit} to companies. New mortgages cost {mortgage_rate_new_dec_2025} in December 2025; {mortgage_fixed_over_10y_share_2025} of new mortgage lending in 2025 was fixed for more than ten years.",
+        "The statutory pension is pay-as-you-go and runs through government; insurers and pension funds hold {insurance_pension_corp_assets} of assets."
       ],
       "stats": [
         {
@@ -277,10 +277,10 @@
       "h": 210,
       "summary": "Buys {exports_goods_services} of German goods and services, {exports_goods_services%gdp_nominal} of GDP, and sells {imports_goods_services} to Germany",
       "body": [
-        "Germany is one of the world's biggest exporters, and sells far more than it buys: the goods trade surplus was {goods_trade_surplus} in 2025 (trade statistics). Cars and car parts ({exports_cars}), machinery ({exports_machinery}) and chemicals and pharmaceuticals lead. Services run a deficit, much of it Germans' travel abroad.",
-        "The United States ({exports_goods_share_us}) and France ({exports_goods_share_france}) buy the most German goods; China ({imports_goods_share_china}) and the Netherlands ({imports_goods_share_netherlands}) sell the most to Germany. US tariffs from 2025 hit cars and machinery.",
-        "Decades of surpluses have built up {net_international_investment_position} of net foreign assets, {net_international_investment_position%gdp_nominal} of GDP. They pay: Germany received {primary_income_received_abroad} of income from abroad and paid {primary_income_paid_abroad}.",
-        "The current-account surplus was {current_account_balance}, {current_account_balance%gdp_nominal} of GDP. Energy is the big import dependency: oil, gas and coal cost {imports_energy_total}."
+        "Germany sells far more goods than it buys: the goods trade surplus was {goods_trade_surplus} in 2025 (trade statistics). Cars and car parts ({exports_cars}), chemicals and pharmaceuticals ({exports_chemicals_pharma}) and machinery ({exports_machinery}) are the biggest exports. Services run a deficit: {exports_services} sold against {imports_services} bought, travel abroad alone {svc_imp_travel}.",
+        "The United States ({exports_goods_share_us}) and France ({exports_goods_share_france}) buy the most German goods; China ({imports_goods_share_china}) and the Netherlands ({imports_goods_share_netherlands}) sell the most to Germany.",
+        "Germany owns {net_international_investment_position} more abroad than foreigners own in Germany, {net_international_investment_position%gdp_nominal} of GDP. It received {primary_income_received_abroad} of income from abroad and paid {primary_income_paid_abroad}.",
+        "The current-account surplus was {current_account_balance}, {current_account_balance%gdp_nominal} of GDP. Energy imports (oil, gas, coal and electricity) cost {imports_energy_total}."
       ],
       "stats": [
         {
@@ -346,8 +346,8 @@
       "summary": "Pensions, unemployment pay, Bürgergeld, child benefit, long-term care",
       "share": "budget_welfare/budget_total",
       "body": [
-        "In 2024 old age, mostly the statutory pension paid by the Deutsche Rentenversicherung, took {budget_old_age_2024}, and sickness and disability {budget_sickness_disability_2024}. The pension fund paid out {pension_payments} of pensions in 2025 to {pensioners_count} pensioners; the average old-age pension was {average_old_age_pension}. The federal budget added {federal_grants_pension} to it.",
-        "{split_welfare_in_kind_care} of it is care and services bought from providers and given to people in kind, much of it through long-term care insurance (Pflegeversicherung).",
+        "In 2024 old age, mostly the statutory pension paid by the Deutsche Rentenversicherung, took {budget_old_age_2024} and sickness and disability {budget_sickness_disability_2024}. The pension fund paid out {pension_payments} of pensions in 2025 to {pensioners_count} pensioners; the average old-age pension was {average_old_age_pension}. The federal budget added {federal_grants_pension} to it.",
+        "{split_welfare_in_kind_care} of it is care and services bought from providers and given to people in kind; long-term care insurance (Pflegeversicherung) spent {care_insurance_spending} in all.",
         "It also covers Bürgergeld, the basic income for jobseekers and people on low pay ({buergergeld_payments} to {buergergeld_recipients} people), unemployment benefit ({unemployment_benefit_spending} to {unemployment_benefit_recipients} people on average) and child benefit ({child_benefit_kindergeld}). Short-time work (Kurzarbeit), which pays part of the wage when firms cut hours instead of jobs, cost {short_time_work_spending} for about {short_time_work_recipients} workers."
       ],
       "flowsOf": "budget_welfare",
@@ -380,7 +380,7 @@
       "summary": "Statutory health insurance (GKV): hospitals, doctors, medicines",
       "share": "budget_health/budget_total",
       "body": [
-        "Almost all of it, {split_health_in_kind_care}, is care the statutory health insurers (Krankenkassen) buy for their members from hospitals, doctors in private practice and pharmacies. The national accounts book it as a benefit in kind to households; on this map it goes to the care providers in public services.",
+        "Most of it, {split_health_in_kind_care}, is care the statutory health insurers (Krankenkassen) buy for their members from hospitals, doctors in private practice and pharmacies. The national accounts book it as a benefit in kind to households; on this map it goes to the care providers in public services.",
         "Households also pay {cons_health} out of their own pockets (see household spending). Private health insurance is not government and is not in this total."
       ],
       "flowsOf": "budget_health",
@@ -413,7 +413,7 @@
       "summary": "Schools, universities, vocational training, student grants (BAföG)",
       "share": "budget_education/budget_total",
       "body": [
-        "Schools and universities are run mostly by the Länder, so teachers' and lecturers' pay is the wage part ({split_education_wages}). Many teachers are civil servants (Beamte)."
+        "Teachers' and lecturers' pay is the wage part ({split_education_wages})."
       ],
       "flowsOf": "budget_education",
       "effects": [
@@ -546,7 +546,7 @@
       "share": "budget_defense/budget_total",
       "body": [
         "National accounts put defence at {budget_defense}. NATO's wider definition, which adds items such as military pensions and support for Ukraine, gives {defense_expenditure}, {defense_pct_gdp_nato} of GDP.",
-        "Much of the new equipment is paid from the Bundeswehr special fund of 2022 ({special_fund_bundeswehr_volume}), which borrows outside the normal budget. Since the 2025 reform of the debt brake, defence spending above 1% of GDP may be borrowed as well."
+        "The Bundeswehr special fund of 2022 ({special_fund_bundeswehr_volume}), mainly for major procurement, borrows outside the debt brake. Defence spending above {debt_brake_defence_exemption_threshold} of GDP may be borrowed as well."
       ],
       "flowsOf": "budget_defense",
       "effects": [
@@ -598,7 +598,7 @@
       "summary": "Pharma, electronics, telecoms, IT and R&D; {va_hightech_share_pct_2024} of GDP (2024)",
       "body": [
         "Germany has no official high-tech series. This estimate applies the OECD list of high-tech industries used for Israel (pharmaceuticals, electronics, telecoms, IT services and scientific R&D) to Destatis industry data. It cuts across the other cards and is not added to the total.",
-        "Germany's strength is elsewhere: cars ({va_mfg_motor_vehicles_2024}) and machinery ({va_mfg_machinery_2024}) are classed as medium-high tech and are not in it, although much of the country's R&D is done there.",
+        "Cars ({va_mfg_motor_vehicles_2024}) and machinery ({va_mfg_machinery_2024}) are classed as medium-high tech and are not in it.",
         "In 2024 its {employees_hightech_2024} employees earned on average {wage_hightech_2024}; across all industries pay averaged {wage_total} in 2025."
       ],
       "effects": [
@@ -649,11 +649,11 @@
       "x": 2406,
       "y": 251,
       "value": "{va_manufacturing}",
-      "summary": "Cars, machinery, chemicals, electrical goods: the Mittelstand's home",
+      "summary": "Cars, machinery, chemicals, electrical goods",
       "share": "va_manufacturing/va_total",
       "body": [
-        "Manufacturing makes {va_manufacturing%va_total} of value added, far more than in most rich countries. In 2024 cars and car parts added {va_mfg_motor_vehicles_2024} with {emp_mfg_motor_vehicles_2024} workers, machinery {va_mfg_machinery_2024} with {emp_mfg_machinery_2024}, chemicals {va_mfg_chemicals_2024}, pharmaceuticals {va_mfg_pharma_2024}, electrical equipment {va_mfg_electrical_2024} and electronics {va_mfg_electronics_2024}.",
-        "Beside the big carmakers and chemical groups stand thousands of mid-sized, often family-owned firms (the Mittelstand) that lead world markets in a niche. High energy prices since 2022, Chinese competition and US tariffs have squeezed output, and factory jobs are falling."
+        "Manufacturing makes {va_manufacturing%va_total} of value added. In 2024 cars and car parts added {va_mfg_motor_vehicles_2024} with {emp_mfg_motor_vehicles_2024} workers, machinery {va_mfg_machinery_2024} with {emp_mfg_machinery_2024}, chemicals {va_mfg_chemicals_2024}, pharmaceuticals {va_mfg_pharma_2024}, electrical equipment {va_mfg_electrical_2024} and electronics {va_mfg_electronics_2024}.",
+        "Beside the big carmakers and chemical groups stand many mid-sized, often family-owned firms (the Mittelstand)."
       ],
       "effects": [
         {
@@ -871,7 +871,7 @@
       "share": "va_public_services/va_total",
       "body": [
         "Public administration and defence added {va_public_admin_defence}, education {va_education} and health and social care {va_health_social}.",
-        "Hospitals are public, church-run or private; care homes and home care are mostly run by charities (Caritas, Diakonie) and private firms. The statutory health and care insurers pay for their services."
+        "Hospitals, care homes and home-care services are run by public bodies, churches and charities such as Caritas and Diakonie, and private firms. Statutory health insurance spent {health_insurance_spending} and long-term care insurance {care_insurance_spending} in 2025."
       ],
       "effects": [
         {
@@ -917,7 +917,7 @@
       "share": "va_real_estate/va_total",
       "body": [
         "Includes {va_ownership_dwellings} of imputed rent, what owner-occupiers would pay if they rented their own homes.",
-        "Most Germans rent, so landlords matter more here than in most of Europe: private individuals own most rented flats, beside municipal housing companies, cooperatives and listed landlords such as Vonovia."
+        "{renter_households_share_2022} of households rent (2022). Landlords include private individuals, municipal housing companies, cooperatives and listed firms such as Vonovia."
       ],
       "effects": [
         {
@@ -963,11 +963,11 @@
       "x": 2082,
       "y": 471,
       "value": "{va_construction}",
-      "summary": "Homes, roads, rail and factories; housebuilding has slumped",
+      "summary": "Homes, roads, rail and factories",
       "share": "va_construction/va_total",
       "body": [
-        "{emp_construction} people work in construction, {empjobs_construction} of them employees; the rest are self-employed craftsmen. Their income counts as profit, not wages.",
-        "Higher interest rates and building costs cut housebuilding: {dwellings_completed_2025} homes were completed in 2025, far below the government's 400,000 a year target."
+        "{emp_construction} people work in construction, {empjobs_construction} of them employees; the rest are self-employed. Their income counts as profit, not wages.",
+        "{dwellings_completed_2025} homes were completed in 2025, the fewest since 2012 (Destatis)."
       ],
       "effects": [
         {
@@ -1107,7 +1107,7 @@
       "summary": "Software, IT services, telecoms, publishing",
       "share": "va_info_comm/va_total",
       "body": [
-        "IT services added {va_it_services_2024} in 2024, including SAP, Europe's largest software company. The core of the high-tech estimate."
+        "IT services added {va_it_services_2024} in 2024, including firms such as SAP. The core of the high-tech estimate."
       ],
       "effects": [
         {
@@ -1237,10 +1237,10 @@
       "x": 2730,
       "y": 691,
       "value": "{va_mining_energy}",
-      "summary": "Power and gas supply; lignite mining, being phased out",
+      "summary": "Power and gas supply; lignite and other mining",
       "share": "va_mining_energy/va_total",
       "body": [
-        "Mining added only {va_mining}, mostly lignite for power stations, to end by 2038 at the latest. Electricity, gas and heat supply added {va_energy_supply}. Germany shut its last nuclear plants in April 2023 and imports most of its gas and all of its oil."
+        "Mining added only {va_mining}. Electricity, gas and heat supply added {va_energy_supply}. Germany imported {imports_oil_gas} of crude oil and gas in 2025."
       ],
       "effects": [
         {
@@ -1331,10 +1331,10 @@
       "x": 2082,
       "y": 911,
       "value": "{va_accommodation_food}",
-      "summary": "Restaurants, cafés and hotels; many mini-jobs",
+      "summary": "Restaurants, cafés and hotels",
       "share": "va_accommodation_food/va_total",
       "body": [
-        "Pay per employee is the lowest of any industry, {wage_accommodation_food}, mostly because many jobs are part-time or mini-jobs (marginal jobs paying up to €556 a month, tax-free for the worker).",
+        "Pay per employee is among the lowest of any industry, {wage_accommodation_food}; part-timers and mini-jobbers count as whole employees, which pulls the average down.",
         "Foreign visitors spent {exports_tourism} in Germany, a service export."
       ],
       "effects": [
@@ -1381,10 +1381,10 @@
       "x": 2406,
       "y": 911,
       "value": "{va_agriculture}",
-      "summary": "Dairy, pigs, grain and sugar beet; ever fewer, larger farms",
+      "summary": "Dairy, pigs, grain and sugar beet",
       "share": "va_agriculture/va_total",
       "body": [
-        "Farming is a small part of the economy but supplies a large food industry: food and drink makers added {va_mfg_food_2024} in 2024."
+        "Farming is a small part of the economy ({va_agriculture%va_total} of value added); food and drink makers added {va_mfg_food_2024} in 2024."
       ],
       "effects": [
         {
@@ -1433,7 +1433,7 @@
       "summary": "Rent and the rent owners would pay themselves",
       "share": "cons_housing/private_consumption",
       "body": [
-        "Rent actually paid is {cons_housing_rent_paid}, the larger part because most Germans rent; owner-occupiers' imputed rent is {cons_housing_imputed_rent}. Owners' mortgage interest is not consumption."
+        "Rent actually paid is {cons_housing_rent_paid}; owner-occupiers' imputed rent, what they would pay if they rented their own homes, is {cons_housing_imputed_rent}. Owners' mortgage interest is not consumption."
       ],
       "w": 300,
       "h": 196
@@ -1529,7 +1529,7 @@
       "summary": "Trips and shopping in other countries",
       "share": "cons_abroad/private_consumption",
       "body": [
-        "Household spending counts what residents buy anywhere, so their spending abroad is added and visitors' spending in Germany ({cons_less_nonresidents}) is taken out of the product totals. Germans are among the world's biggest spenders on travel abroad."
+        "Household spending counts what residents buy anywhere, so their spending abroad is added and visitors' spending in Germany ({cons_less_nonresidents}) is taken out of the product totals."
       ],
       "w": 300,
       "h": 196
@@ -1544,7 +1544,7 @@
       "x": -836,
       "y": 251,
       "value": "{cons_clothing_footwear}",
-      "summary": "Mostly imported",
+      "summary": "Clothes and shoes",
       "share": "cons_clothing_footwear/private_consumption",
       "w": 300,
       "h": 196
@@ -1703,7 +1703,7 @@
       "summary": "Own payments for childcare and elderly care",
       "share": "cons_social_work/private_consumption",
       "body": [
-        "Own payments for nursery places and the large own share of care-home costs, which long-term care insurance covers only in part."
+        "Own payments for nursery places and the part of care-home costs that long-term care insurance does not cover."
       ],
       "w": 300,
       "h": 196
@@ -1734,7 +1734,7 @@
       "summary": "National accounts; trade statistics count {exports_goods_customs_total}",
       "share": "exports_goods/exports_goods_services",
       "body": [
-        "Germany sold {goods_trade_surplus} more goods than it bought in 2025 (trade statistics), one of the largest surpluses in the world, though smaller than the year before. {exports_goods_share_eu} of goods went to other EU countries."
+        "Germany sold {goods_trade_surplus} more goods than it bought in 2025 (trade statistics), less than in 2024. {exports_goods_share_eu} of goods went to other EU countries."
       ],
       "x": 203,
       "y": 1350,
@@ -1770,8 +1770,8 @@
       "summary": "The biggest export; finished cars alone {exports_passenger_cars_hs8703}",
       "share": "exports_cars/exports_goods_customs_total",
       "body": [
-        "Volkswagen, Mercedes-Benz, BMW and their suppliers such as Bosch, ZF and Continental. Finished passenger cars were {exports_passenger_cars_hs8703}; Germany also imported {imports_cars} of cars and parts, much of it from its own carmakers' plants in Central Europe.",
-        "The carmakers face Chinese competition in electric cars and US tariffs on cars from 2025. Trade statistics (Destatis via Eurostat Comext), 2025."
+        "Makers include Volkswagen, Mercedes-Benz, BMW and suppliers such as Bosch, ZF and Continental. Finished passenger cars were {exports_passenger_cars_hs8703}; Germany also imported {imports_cars} of cars and parts.",
+        "Trade statistics (Destatis via Eurostat Comext), 2025."
       ],
       "x": 851,
       "y": 1350,
@@ -1789,7 +1789,7 @@
       "summary": "Machine tools, pumps, engines, farm and factory equipment",
       "share": "exports_machinery/exports_goods_customs_total",
       "body": [
-        "Much of it made by mid-sized Mittelstand firms that lead a world niche. Trade statistics (Destatis via Eurostat Comext), 2025."
+        "Trade statistics (Destatis via Eurostat Comext), 2025."
       ],
       "x": 1175,
       "y": 1350,
@@ -1807,7 +1807,7 @@
       "summary": "Chemicals {exports_chemicals}, medicines {exports_pharma}",
       "share": "exports_chemicals_pharma/exports_goods_customs_total",
       "body": [
-        "BASF, Bayer, Boehringer Ingelheim, Merck and many smaller firms. Chemicals suffered most from the jump in gas prices after 2022. Trade statistics (Destatis via Eurostat Comext), 2025."
+        "Makers include BASF, Bayer, Boehringer Ingelheim, Merck and many smaller firms. Trade statistics (Destatis via Eurostat Comext), 2025."
       ],
       "x": 203,
       "y": 1570,
@@ -1915,7 +1915,7 @@
       "summary": "Patents, brands and software; {svc_imp_ip_charges} paid the other way",
       "share": "svc_exp_ip_charges/svc_exp_total_its",
       "body": [
-        "German firms earn more from their patents and brands abroad than they pay, much of it from carmakers' and engineering firms' foreign plants. Services by type come from the Bundesbank's balance of payments (as sent to Eurostat), which totals slightly differently from the national accounts; they are used for shares."
+        "German firms earn more from their patents and brands abroad ({svc_exp_ip_charges}) than they pay. Services by type come from the Bundesbank's balance of payments (as sent to Eurostat), which totals slightly differently from the national accounts; they are used for shares."
       ],
       "x": 851,
       "y": 1790,
@@ -2029,7 +2029,7 @@
       "summary": "Crude oil {imports_crude_oil}, pipeline gas {imports_natural_gas}",
       "share": "imports_energy_total/imports_goods_customs_total",
       "body": [
-        "Germany imports almost all its oil and gas. Since Russian pipeline gas stopped in 2022, gas comes mainly from Norway, the Netherlands and Belgium, plus LNG through new terminals on the North Sea and Baltic coasts. Crude oil and gas together cost {imports_oil_gas}; the rest is refined products, coal and electricity. Trade statistics (Destatis via Eurostat Comext), 2025."
+        "Crude oil and gas together cost {imports_oil_gas}; the rest is refined products, coal and electricity. Trade statistics (Destatis via Eurostat Comext), 2025."
       ],
       "x": 1911,
       "y": 1570,
@@ -2047,7 +2047,7 @@
       "summary": "Computers, phones, chips and electronic parts",
       "share": "imports_electronics/imports_goods_customs_total",
       "body": [
-        "Germany buys more electronics abroad than it sells; much comes from China and the rest of Asia. Trade statistics (Destatis via Eurostat Comext), 2025."
+        "Germany buys more electronics abroad than it sells ({exports_electronics}). Trade statistics (Destatis via Eurostat Comext), 2025."
       ],
       "x": 2235,
       "y": 1570,
@@ -2062,10 +2062,10 @@
       "icon": "car",
       "title": "Cars and car parts",
       "value": "{imports_cars}",
-      "summary": "Much of it from German carmakers' own plants abroad",
+      "summary": "Cars and parts bought abroad",
       "share": "imports_cars/imports_goods_customs_total",
       "body": [
-        "Parts and cars from plants in the Czech Republic, Slovakia, Hungary, Poland and Spain, many owned by German groups. Trade statistics (Destatis via Eurostat Comext), 2025."
+        "Germany exported {exports_cars} of cars and parts against these imports. Trade statistics (Destatis via Eurostat Comext), 2025."
       ],
       "x": 2559,
       "y": 1570,
@@ -2131,10 +2131,10 @@
       "icon": "luggage",
       "title": "Travel abroad",
       "value": "{svc_imp_travel}",
-      "summary": "Germans' spending on trips abroad, the biggest service import",
+      "summary": "Germans' spending on trips abroad",
       "share": "svc_imp_travel/svc_imp_total_its",
       "body": [
-        "Germans are among the world's biggest spenders on foreign travel, mostly in Spain, Italy, Austria and Turkey. Services by type come from the Bundesbank's balance of payments (as sent to Eurostat), which totals slightly differently from the national accounts; they are used for shares."
+        "Germans spent three times as much abroad as foreign visitors spent in Germany ({exports_tourism}). Services by type come from the Bundesbank's balance of payments (as sent to Eurostat), which totals slightly differently from the national accounts; they are used for shares."
       ],
       "x": 2559,
       "y": 1790,
@@ -2149,10 +2149,10 @@
       "icon": "key-round",
       "title": "Homeowners",
       "value": "{owner_households_share_2022}",
-      "summary": "of households own their home (2022), the lowest share in the EU",
+      "summary": "of households own their home (2022)",
       "body": [
-        "Destatis' 2022 housing census (Mikrozensus): {owner_households_count_2022} owner households against {renter_households_count_2022} renting. Counted by people, EU-SILC puts it at {owner_persons_share_2025} in 2025: {owner_persons_share_nonpoor_2025} of people above the poverty line live in their own home, {owner_persons_share_poor_2025} of those below it.",
-        "Why so few? A large, well-regulated rental market built after the war, tenant protection that makes renting for life normal, high purchase costs (property transfer tax, notary fees) and no tax relief on owners' mortgage interest."
+        "Destatis' 2022 housing census (Mikrozensus): {owner_households_count_2022} owner households against {renter_households_count_2022} renting. Counted by people, EU-SILC puts it at {owner_persons_share_2025} in 2025, the lowest in the EU: {owner_persons_share_nonpoor_2025} of people above the poverty line live in their own home, {owner_persons_share_poor_2025} of those below it.",
+        "Owner-occupiers get no tax relief on mortgage interest, because their homes produce no taxable income."
       ],
       "x": -1256,
       "y": 1555,
@@ -2169,8 +2169,8 @@
       "value": "{renter_households_count_2022}",
       "summary": "households rent, {renter_households_share_2022} of all; net rent {rent_net_cold_per_m2_2022} (2022)",
       "body": [
-        "Most rented flats belong to private individuals; the rest to municipal housing companies, cooperatives and listed landlords such as Vonovia. Renters paid {cons_housing_rent_paid} of rent in 2025 (national accounts).",
-        "New lettings cost far more than sitting tenants pay: advertised rents averaged {offer_rent_per_m2_2024} in 2024."
+        "Landlords include private individuals, municipal housing companies, cooperatives and listed firms such as Vonovia. Renters paid {cons_housing_rent_paid} of rent in 2025 (national accounts).",
+        "Advertised rents for re-let flats averaged {offer_rent_per_m2_2024} in 2024, against {rent_net_cold_per_m2_2022} paid by sitting tenants in 2022."
       ],
       "x": -932,
       "y": 1555,
@@ -2204,7 +2204,7 @@
       "value": "{household_housing_debt}",
       "summary": "owed to banks at the end of 2025, {household_housing_debt%gdp_nominal} of GDP",
       "body": [
-        "Bank lending for house purchase to households, including building and loan associations. Insurers hold a small share of mortgages besides."
+        "Bank lending for house purchase to households, including building and loan associations."
       ],
       "x": -1256,
       "y": 1775,
@@ -2219,9 +2219,9 @@
       "icon": "landmark",
       "title": "Savings and cooperative banks",
       "value": "{housing_loans_share_savings_coops}",
-      "summary": "of bank home loans come from Sparkassen and Volksbanken",
+      "summary": "of banks' home loans to households are held by Sparkassen and Volksbanken",
       "body": [
-        "Savings banks lent {housing_loans_households_savings} and cooperative banks {housing_loans_households_cooperative} for homes; the big banks {housing_loans_households_big_banks} (end-2025, Bundesbank). Local banks with branches in every town ({bank_branches_savings_coops_share_2025} of all bank branches) dominate home lending."
+        "Savings banks lent {housing_loans_households_savings} and cooperative banks {housing_loans_households_cooperative} for homes; the big banks {housing_loans_households_big_banks} (end-2025, Bundesbank). They have {bank_branches_savings_coops_share_2025} of all bank branches."
       ],
       "x": -932,
       "y": 1775,
@@ -2290,7 +2290,7 @@
       "value": "{dwellings_completed_2025}",
       "summary": "homes completed in 2025; {building_permits_2025} permits",
       "body": [
-        "Completions fell well short of the government's goal of 400,000 a year as interest rates and building costs rose. Germany has {dwelling_stock_2025} dwellings in all."
+        "Completions were the lowest since 2012. Germany has {dwelling_stock_2025} dwellings in all."
       ],
       "x": -608,
       "y": 1995,
@@ -2341,7 +2341,7 @@
       "value": "{rent_increase_2025}",
       "summary": "rise in rents in 2025; the rent brake caps new-lease rents until {rent_brake_expiry_year:raw}",
       "body": [
-        "The rent brake (Mietpreisbremse) limits rents on new leases in tight markets to 10% above the local reference rent, and rises for sitting tenants are capped. For buyers there is no legal loan-to-value cap; BaFin keeps a {systemic_risk_buffer_residential_2025} capital buffer on banks' residential mortgages."
+        "The rent brake (Mietpreisbremse) limits rents on new leases in tight markets to 10% above the local reference rent. For buyers there is no legal loan-to-value cap; BaFin keeps a {systemic_risk_buffer_residential_2025} capital buffer on banks' residential mortgages."
       ],
       "x": -608,
       "y": 2215,
@@ -2357,10 +2357,10 @@
       "title": "Chips and industrial AI",
       "eyebrow": "AI impact · money in",
       "value": "{esmc_state_aid}",
-      "summary": "of state aid for TSMC's chip plant in Dresden; Germany pays to make the chips its industry runs on",
+      "summary": "of state aid for TSMC's chip plant in Dresden, with Bosch, Infineon and NXP",
       "body": [
-        "Germany's bet is on AI in factories, cars and business software rather than on AI models. Dresden is Europe's biggest chip cluster: the ESMC plant of TSMC with Bosch, Infineon and NXP (over {esmc_total_investment}) gets {esmc_state_aid} of state aid, and Infineon's new fab {infineon_dresden_state_aid}.",
-        "Infineon, the largest German chipmaker ({infineon_revenue_fy2025} of revenue in its 2025 financial year), sold about {infineon_ai_power_revenue_fy2025} of power chips for AI data centres. SAP ({sap_revenue_2025} of revenue) builds AI into the business software most large German firms run on.",
+        "In Dresden the ESMC plant of TSMC with Bosch, Infineon and NXP (over {esmc_total_investment}) gets {esmc_state_aid} of state aid, and Infineon's new fab {infineon_dresden_state_aid}.",
+        "Infineon ({infineon_revenue_fy2025} of revenue in its 2025 financial year) sold about {infineon_ai_power_revenue_fy2025} of power chips for AI data centres. SAP ({sap_revenue_2025} of revenue) builds AI into its business software.",
         "Only {ai_firms_using_manufacturing} of manufacturers used AI in 2025, against {ai_firms_using_large_2025} of all large firms.",
         "Company figures are from annual reports, not national statistics."
       ],
@@ -2398,10 +2398,10 @@
       "title": "Data centres and money abroad",
       "eyebrow": "AI impact · money out",
       "value": "{data_centers_electricity_share}",
-      "summary": "of German electricity goes to data centres; most of the AI capacity is built by US cloud firms",
+      "summary": "of German electricity goes to data centres",
       "body": [
-        "Germany is Europe's largest data-centre market: {datacentre_it_capacity_mw} MW of IT capacity using about {data_centers_electricity_share} of the country's electricity (federal data-centre strategy, 2026). A third of it sits around Frankfurt and its internet exchange, where the grid is full. Only about {ai_datacentre_capacity_mw} MW serves AI.",
-        "US cloud firms build much of the new capacity; Google alone announced {google_germany_investment}. Their profits, like those of other foreign-controlled firms ({foreign_controlled_va_share} of business value added in 2024), go to owners abroad.",
+        "The federal data-centre strategy (2026) calls Germany Europe's largest data-centre market: {datacentre_it_capacity_mw} MW of IT capacity using about {data_centers_electricity_share} of the country's electricity. Only about {ai_datacentre_capacity_mw} MW serves AI.",
+        "US cloud firms are building capacity too: Google announced {google_germany_investment} for 2026-2029. Foreign-controlled firms made {foreign_controlled_va_share} of business value added in 2024; foreign direct investors received {fdi_income_payments} of income.",
         "Computers and chips worth {hightech_goods_imports} were imported in 2025. Germany earns more income abroad than it pays: net, it received {net_primary_income_received}."
       ],
       "stats": [
@@ -2537,7 +2537,7 @@
       ],
       "value": "government_interest_payments_total",
       "valueBack": "general_government_deficit",
-      "note": "Interest on the public debt in 2025, and the deficit borrowed, mostly by selling federal bonds (Bunds), Länder bonds and municipal loans. The Bund is the euro area's benchmark borrower. No split of the interest by creditor is published."
+      "note": "Interest on the public debt in 2025, and the deficit borrowed, mostly by selling federal bonds (Bunds), Länder bonds and municipal loans. No split of the interest by creditor is published."
     },
     {
       "id": "business-credit",
@@ -2553,7 +2553,7 @@
         10,
         -46
       ],
-      "note": "Bank loans to non-financial companies outstanding at the end of 2025, a stock rather than a yearly flow. German firms rely on their house bank (Hausbank), often a savings or cooperative bank, more than on bond markets. Companies owe {business_debt} in all (loans and bonds, without loans between companies of the same group)."
+      "note": "Bank loans to non-financial companies outstanding at the end of 2025, a stock rather than a yearly flow. Companies owe {business_debt} in all (loans and bonds, without loans between companies of the same group)."
     },
     {
       "id": "trade",
@@ -3070,7 +3070,7 @@
       "label": [
         "pays for most public services"
       ],
-      "note": "Public administration, defence, schools and universities are government; hospitals and care providers are public, church-run or private, paid mostly through statutory health and care insurance."
+      "note": "Public administration, defence, schools and universities are government; hospitals and care providers are public, church-run or private, and statutory health and care insurance pays them {social_transfers_in_kind_purchased} for care in kind, with other public payers."
     },
     {
       "id": "link-banks-finance",
@@ -3092,7 +3092,7 @@
       "label": [
         "of which transport investment {budget_transport_infrastructure_2024} (2024)"
       ],
-      "note": "Investment in roads, rail and waterways, built mostly by construction firms."
+      "note": "Government investment in roads, rail and waterways (2024)."
     },
     {
       "id": "link-infocomm-hightech",
@@ -3421,7 +3421,7 @@
       "label": [
         "parts go both ways"
       ],
-      "note": "German carmakers build parts and cars in plants across Central Europe and ship them back and forth: car exports were {exports_cars}, car imports {imports_cars}."
+      "note": "Cars and parts go both ways: car exports were {exports_cars}, car imports {imports_cars}."
     },
     {
       "id": "trade-link-businesses-m-inputs",
@@ -3456,7 +3456,7 @@
         "saves {household_gross_saving}"
       ],
       "value": "household_gross_saving",
-      "note": "Household gross saving in 2025, {household_saving_rate} of disposable income. Germans keep much of their wealth in bank deposits and life insurance rather than shares or their own home: households hold {household_financial_assets} of financial assets. Statutory pensions are pay-as-you-go and run through government, not through funds."
+      "note": "Household gross saving in 2025, {household_saving_rate} of disposable income. Households hold {household_financial_assets} of financial assets. Statutory pensions are pay-as-you-go and run through government, not through funds."
     },
     {
       "id": "income-abroad",
@@ -3470,7 +3470,7 @@
         "net income from abroad",
         "{net_primary_income_received}"
       ],
-      "note": "Net primary income received from abroad in 2025: Germany received {primary_income_received_abroad} of interest, dividends and reinvested profits and paid {primary_income_paid_abroad}, {fdi_income_payments} of it to foreign direct investors. The surplus is the return on decades of current-account surpluses invested abroad."
+      "note": "Net primary income received from abroad in 2025: Germany received {primary_income_received_abroad} of interest, dividends and reinvested profits and paid {primary_income_paid_abroad}, {fdi_income_payments} of it to foreign direct investors. Germany's net foreign assets were {net_international_investment_position} at the end of 2025."
     },
     {
       "id": "fdi",
@@ -3629,7 +3629,7 @@
       "label": [
         "built by"
       ],
-      "note": "New homes are built by construction firms and paid for largely with loans; existing homes change hands between households."
+      "note": "New homes are built by construction firms; existing homes change hands between households."
     },
     {
       "id": "sp-s-vehicles",
@@ -3641,7 +3641,7 @@
       "label": [
         "many built at home"
       ],
-      "note": "Germans buy many German-made cars, but also imports: car imports were {imports_cars}, much of it from German carmakers' plants abroad."
+      "note": "Part of what households spend on cars pays for imports: car imports were {imports_cars}."
     },
     {
       "id": "sp-s-clothing",
@@ -3654,7 +3654,7 @@
       "label": [
         "mostly imported"
       ],
-      "note": "Most clothing and footwear is imported and sold through German shops."
+      "note": "Part of what households spend on clothing and footwear pays for imported goods."
     },
     {
       "id": "ai-chip-aid",
@@ -3682,7 +3682,7 @@
         -10
       ],
       "label": "chips for cars, machines and AI servers",
-      "note": "Chips made in Germany go mainly into cars and industrial equipment; Infineon's power chips for AI data centres are a fast-growing niche."
+      "note": "Infineon sold about {infineon_ai_power_revenue_fy2025} of power chips for AI data centres in its 2025 financial year, almost three times the year before (company accounts)."
     },
     {
       "id": "ai-vc",
@@ -3711,7 +3711,7 @@
         0
       ],
       "label": "cloud, chips, profits abroad",
-      "note": "Cloud services from US providers, imported computers and chips ({imports_electronics} of electronics in all) and the profits of foreign-owned firms leave the economy. Foreign-controlled firms made {foreign_controlled_va_share} of business value added in 2024."
+      "note": "Germany paid {svc_imp_ict} for IT and telecom services from abroad and imported {imports_electronics} of electronics; foreign direct investors received {fdi_income_payments} of income. Foreign-controlled firms made {foreign_controlled_va_share} of business value added in 2024."
     }
   ],
   "groups": [
@@ -3946,7 +3946,7 @@
       }
     ],
     "caveats": [
-      "Statutory social insurance (pensions, health, long-term care, unemployment, accident) is part of government. Its contributions are counted with taxes in the tax burden, and the pensions and benefits it pays are in the flow from government to households. Funded pensions are small.",
+      "Statutory social insurance (pensions, health, long-term care, unemployment, accident) is part of government. Its contributions are counted with taxes in the tax burden, and the pensions and benefits it pays are in the flow from government to households.",
       "Statutory health and long-term care insurance count as government. The care they pay for is booked as a benefit in kind to households, but the map shows that money going to the care providers. Household health spending is out-of-pocket only.",
       "The budget by function is for 2025, but its split into wages, purchases and benefits uses the 2024 structure, the latest Germany has published; interest and public order are partly estimated.",
       "Industry details below the main sections (cars, machinery, IT services, the high-tech estimate) are for 2024: Germany has not yet published them for 2025.",
@@ -4285,7 +4285,7 @@
             }
           ],
           "body": [
-            "Most exposed jobs here are teachers, doctors and nurses, whom AI is more likely to help than replace. Left out of the what-if totals: public services are measured by what they cost, so time AI saves here does not show up as GDP."
+            "On the same method most exposed jobs here are ones AI is more likely to help than replace: {ai_replace_public_services} of jobs are at risk of replacement. Left out of the what-if totals: public services are measured by what they cost, so time AI saves here does not show up as GDP."
           ]
         },
         "i-hightech": {
@@ -4380,7 +4380,7 @@
             "i-hightech"
           ],
           "body": [
-            "Much of the AI money reaching Germany is public: state aid for chip plants in Dresden ({esmc_state_aid} for ESMC alone) and programmes such as the federal AI strategy ({ai_national_program_budget} committed up to 2025) and the AI factories at Jülich and Stuttgart.",
+            "Public money goes to AI and chips: state aid for chip plants in Dresden ({esmc_state_aid} for ESMC alone) and programmes such as the federal AI strategy ({ai_national_program_budget} committed up to 2025) and the AI factories at Jülich and Stuttgart.",
             "German start-ups raised {ai_capital_raised_2025} of venture capital in 2025, and {ai_core_share_of_capital} of it went to AI companies; {vc_foreign_investor_share} of investors came from abroad. There was {ai_exits_ipos_2025:raw} venture-backed stock-market listing."
           ],
           "stats": [
@@ -4448,7 +4448,7 @@
             "rest-of-world"
           ],
           "body": [
-            "Data centres, many of them run by US cloud firms, use about {data_centers_electricity_share} of German electricity. Their profits, like those of other foreign-controlled firms ({foreign_controlled_va_share} of business value added in 2024), mostly go to owners abroad.",
+            "Data centres use about {data_centers_electricity_share} of German electricity. Foreign-controlled firms made {foreign_controlled_va_share} of business value added in 2024, and foreign direct investors received {fdi_income_payments} of income.",
             "Computers and chips worth {hightech_goods_imports} were imported. Overall Germany earns more from abroad than it pays: net primary income of {net_primary_income_received}."
           ],
           "stats": [
