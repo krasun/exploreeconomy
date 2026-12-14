@@ -23,7 +23,7 @@ export interface RenderEdge {
   id: string;
   from: string;
   to: string;
-  kind: 'flow' | 'detail';
+  kind: 'flow' | 'detail' | 'stock';
   d: string;
   tone: string;
   both: boolean;
@@ -146,6 +146,7 @@ function resolve(canvas: Canvas, file: string): RenderCanvas {
     return (Array.isArray(keys) ? keys : [keys]).reduce((sum, k) => {
       const f = ds.figures[k];
       if (!f) throw new Error(`[canvas] Unknown figure "${k}" in value of ${where}`);
+      if (f.measure === 'stock') throw new Error(`[canvas] Stock "${k}" cannot be an annual flow in ${where}`);
       if (f.value < 0) throw new Error(`[canvas] Negative directed amount "${k}" in ${where}`);
       if (f.unit === 'LCU_bn') return sum + f.value;
       if (f.unit === 'USD_bn') return sum + f.value * ds.usdRate;
@@ -159,6 +160,7 @@ function resolve(canvas: Canvas, file: string): RenderCanvas {
     const c = curve(a, b, e.bend);
     const lines = Array.isArray(e.label) ? e.label : [e.label];
     const where = `${file} edge ${a.node}→${b.node}`;
+    if (e.kind !== 'flow' && (e.value || e.valueBack)) throw new Error(`[canvas] Non-flow amount in ${where}`);
     const p = pointAt(c, e.labelAt);
     const fromTone = toneOf(a.node), toTone = toneOf(b.node);
     return {
@@ -167,7 +169,7 @@ function resolve(canvas: Canvas, file: string): RenderCanvas {
       to: b.node,
       kind: e.kind,
       d: c.d,
-      tone: e.tone ?? (e.kind === 'detail' ? 'gray' : fromTone !== 'blue' ? fromTone : toTone),
+      tone: e.tone ?? (e.kind !== 'flow' ? 'gray' : fromTone !== 'blue' ? fromTone : toTone),
       both: e.both,
       lines: lines.map((l) => fill(l, ds, where)),
       note: e.note ? fill(e.note, ds, where) : undefined,

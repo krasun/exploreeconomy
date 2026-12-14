@@ -2613,7 +2613,7 @@
       "id": "deposits",
       "from": "households:bottom@0.75",
       "to": "banks:left@0.3",
-      "kind": "detail",
+      "kind": "stock",
       "labelAt": 0.45,
       "label": [
         "deposits {household_deposits}"
@@ -2624,17 +2624,16 @@
       "id": "business-credit",
       "from": "banks:right@0.2",
       "to": "businesses:bottom@0.25",
-      "both": true,
       "labelAt": 0.4,
       "label": [
-        "bank credit {business_bank_credit};",
-        "bonds, shares, interest"
+        "Outstanding bank credit {business_bank_credit}"
       ],
       "labelOffset": [
         10,
         -46
       ],
-      "note": "Bank loans to non-financial companies outstanding at the end of 2025, a stock rather than a yearly flow. Companies owe {business_debt} in loans and bonds, and pay interest of {business_interest_paid} a year."
+      "note": "Bank loans to non-financial companies outstanding at the end of 2025, a stock rather than a yearly flow. Companies owe {business_debt} in loans and bonds, and pay interest of {business_interest_paid} a year.",
+      "kind": "stock"
     },
     {
       "id": "trade",
@@ -3419,7 +3418,7 @@
       "id": "cr-i-wholesale",
       "from": "banks",
       "to": "i-wholesale",
-      "kind": "detail",
+      "kind": "stock",
       "reveal": true,
       "label": [
         "company debt {credit_wholesale_retail}, end-2025"
@@ -3430,7 +3429,7 @@
       "id": "cr-i-accommodation",
       "from": "banks",
       "to": "i-accommodation",
-      "kind": "detail",
+      "kind": "stock",
       "reveal": true,
       "label": [
         "company debt {credit_accommodation_food}, end-2025"
@@ -3441,7 +3440,7 @@
       "id": "cr-i-realestate",
       "from": "banks",
       "to": "i-realestate",
-      "kind": "detail",
+      "kind": "stock",
       "reveal": true,
       "label": [
         "company debt {credit_construction_real_estate}, end-2025"
@@ -3452,7 +3451,7 @@
       "id": "cr-i-construction",
       "from": "banks",
       "to": "i-construction",
-      "kind": "detail",
+      "kind": "stock",
       "reveal": true,
       "label": [
         "company debt {credit_construction_real_estate}, end-2025"
@@ -3463,7 +3462,7 @@
       "id": "cr-i-transport",
       "from": "banks",
       "to": "i-transport",
-      "kind": "detail",
+      "kind": "stock",
       "reveal": true,
       "label": [
         "company debt {credit_transport}, end-2025"
@@ -3474,7 +3473,7 @@
       "id": "cr-i-agriculture",
       "from": "banks",
       "to": "i-agriculture",
-      "kind": "detail",
+      "kind": "stock",
       "reveal": true,
       "label": [
         "company debt {credit_agriculture}, end-2025"
@@ -3485,7 +3484,7 @@
       "id": "cr-i-manufacturing",
       "from": "banks",
       "to": "i-manufacturing",
-      "kind": "detail",
+      "kind": "stock",
       "reveal": true,
       "label": [
         "company debt {credit_industry}, end-2025"
@@ -3496,7 +3495,7 @@
       "id": "cr-i-infocomm",
       "from": "banks",
       "to": "i-infocomm",
-      "kind": "detail",
+      "kind": "stock",
       "reveal": true,
       "label": [
         "company debt {credit_info_comm}, end-2025"
@@ -3507,7 +3506,7 @@
       "id": "cr-i-business",
       "from": "banks",
       "to": "i-business",
-      "kind": "detail",
+      "kind": "stock",
       "reveal": true,
       "label": [
         "company debt {credit_business_services}, end-2025"
@@ -3518,7 +3517,7 @@
       "id": "cr-i-mining",
       "from": "banks",
       "to": "i-mining",
-      "kind": "detail",
+      "kind": "stock",
       "reveal": true,
       "label": [
         "company debt {credit_energy_water}, end-2025"

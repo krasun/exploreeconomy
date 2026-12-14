@@ -2502,17 +2502,16 @@
       "id": "business-credit",
       "from": "banks:right@0.2",
       "to": "businesses:bottom@0.25",
-      "both": true,
       "labelAt": 0.4,
       "label": [
-        "bank credit {business_bank_credit};",
-        "bonds, shares, interest"
+        "Outstanding bank credit {business_bank_credit}"
       ],
       "labelOffset": [
         10,
         -46
       ],
-      "note": "Bank loans to non-financial companies outstanding at the end of 2025, a stock rather than a yearly flow. Companies owe {business_debt} in all (loans and bonds, without loans between companies of the same group)."
+      "note": "Bank loans to non-financial companies outstanding at the end of 2025, a stock rather than a yearly flow. Companies owe {business_debt} in all (loans and bonds, without loans between companies of the same group).",
+      "kind": "stock"
     },
     {
       "id": "trade",
@@ -2910,7 +2909,7 @@
       "to": "i-wholesale",
       "reveal": true,
       "showFor": "to",
-      "kind": "detail",
+      "kind": "stock",
       "tone": "gray",
       "label": [
         "bank credit {credit_wholesale_retail_2026m03}, Mar 2026"
@@ -2936,7 +2935,7 @@
       "to": "i-business",
       "reveal": true,
       "showFor": "to",
-      "kind": "detail",
+      "kind": "stock",
       "tone": "gray",
       "label": [
         "bank credit {credit_professional_2026m03}, Mar 2026"
@@ -2975,7 +2974,7 @@
       "to": "i-realestate",
       "reveal": true,
       "showFor": "to",
-      "kind": "detail",
+      "kind": "stock",
       "tone": "gray",
       "label": [
         "bank credit {credit_real_estate_2026m03}, Mar 2026"
@@ -3092,7 +3091,7 @@
       "to": "i-agriculture",
       "reveal": true,
       "showFor": "to",
-      "kind": "detail",
+      "kind": "stock",
       "tone": "gray",
       "label": [
         "bank credit {credit_agriculture_2026m03}, Mar 2026"

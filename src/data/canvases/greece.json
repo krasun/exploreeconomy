@@ -2232,10 +2232,10 @@
       "to": "banks:left@0.3",
       "labelAt": 0.45,
       "label": [
-        "deposits {household_deposits};",
-        "saving {household_gross_saving}"
+        "deposits {household_deposits}"
       ],
-      "note": "Households' gross saving was negative in 2025 ({household_gross_saving}, a rate of {household_saving_rate}): they spent more than their disposable income, drawing on savings or selling assets. The label shows the deposits and cash they hold, a stock, so this link carries no yearly amount."
+      "note": "Households' gross saving was negative in 2025 ({household_gross_saving}, a rate of {household_saving_rate}): they spent more than their disposable income, drawing on savings or selling assets. The label shows the deposits and cash they hold, a stock, so this link carries no yearly amount.",
+      "kind": "stock"
     },
     {
       "id": "loans",
@@ -2253,17 +2253,16 @@
       "id": "business-credit",
       "from": "banks:right@0.2",
       "to": "businesses:bottom@0.25",
-      "both": true,
       "labelAt": 0.4,
       "label": [
-        "bank credit {business_bank_credit};",
-        "interest, dividends"
+        "Outstanding bank credit {business_bank_credit}"
       ],
       "labelOffset": [
         10,
         -46
       ],
-      "note": "Bank loans to non-financial companies outstanding at the end of 2025, a stock rather than a yearly flow, up {business_credit_growth_2025} in the year. Companies owe {business_debt} in all (loans incl. sold bad loans, and bonds)."
+      "note": "Bank loans to non-financial companies outstanding at the end of 2025, a stock rather than a yearly flow, up {business_credit_growth_2025} in the year. Companies owe {business_debt} in all (loans incl. sold bad loans, and bonds).",
+      "kind": "stock"
     },
     {
       "id": "trade",

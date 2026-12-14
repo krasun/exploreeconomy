@@ -3151,17 +3151,16 @@
       "id": "business-credit",
       "from": "banks:right@0.2",
       "to": "businesses:bottom@0.25",
-      "both": true,
       "labelAt": 0.4,
       "labelOffset": [
         10,
         -46
       ],
       "label": [
-        "bank loans {business_bank_credit};",
-        "bonds {corporate_bonds}"
+        "Outstanding bank loans {business_bank_credit}"
       ],
-      "note": "Stocks at the end of 2025, not yearly flows. Of non-financial business debt ({business_debt}), bonds are the larger part."
+      "note": "Stocks at the end of 2025, not yearly flows. Of non-financial business debt ({business_debt}), bonds are the larger part.",
+      "kind": "stock"
     },
     {
       "id": "trade",
@@ -3198,10 +3197,10 @@
       "tone": "violet",
       "labelAt": 0.5,
       "label": [
-        "holds {debt_held_by_foreigners} of Treasuries",
-        "invests {fdi_into_country} directly"
+        "holds {debt_held_by_foreigners} of Treasuries"
       ],
-      "note": "Stocks and position changes, not yearly flows. Foreign investors and central banks hold {debt_held_by_foreigners} of Treasury securities and {foreign_holdings_us_equities} of US shares; foreign direct investment in the US grew by {fdi_into_country} in 2025 to {fdi_position_inward}."
+      "note": "Stocks and position changes, not yearly flows. Foreign investors and central banks hold {debt_held_by_foreigners} of Treasury securities and {foreign_holdings_us_equities} of US shares; foreign direct investment in the US grew by {fdi_into_country} in 2025 to {fdi_position_inward}.",
+      "kind": "stock"
     },
     {
       "id": "budget-detail",

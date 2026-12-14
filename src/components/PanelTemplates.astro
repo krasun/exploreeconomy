@@ -70,7 +70,7 @@ const money = (bn: number) => dualMoney(bn, dataset);
         </section>
       )}
       {(() => {
-        const reveal = edges.filter((e) => e.reveal && (e.from === n.id || e.to === n.id));
+        const reveal = edges.filter((e) => e.kind === 'flow' && e.reveal && (e.from === n.id || e.to === n.id));
         const sections: [string, RenderEdge[], 'from' | 'to', number][] = [
           ['Money in', [...n.incoming, ...reveal.filter((e) => e.to === n.id)], 'from', n.impact.totalIn],
           ['Money out', [...n.outgoing, ...reveal.filter((e) => e.from === n.id)], 'to', n.impact.totalOut],
@@ -102,6 +102,18 @@ const money = (bn: number) => dualMoney(bn, dataset);
           </section>
         ));
       })()}
+      {edges.some((e) => e.kind === 'stock' && [e.from, e.to].includes(n.id)) && (
+        <section>
+          <h3>Outstanding balances</h3>
+          <p class="fine">These balances are excluded from annual money flows.</p>
+          <ul class="flows">{edges.filter((e) => e.kind === 'stock' && [e.from, e.to].includes(n.id)).map((e) => (
+            <li data-lens-part={e.lens}><button type="button" class="link" data-select={`edge:${e.id}`}>
+              <span class="flow-peer">{nodeTitle[e.from === n.id ? e.to : e.from]}</span>
+              <span class="flow-val"><T t={flowText(e)} /></span>
+            </button></li>
+          ))}</ul>
+        </section>
+      )}
       {n.group && (
         <p class="part-of">Part of <button type="button" class="link" data-jump={n.group}>{n.groupTitle}</button></p>
       )}
@@ -111,10 +123,10 @@ const money = (bn: number) => dualMoney(bn, dataset);
 
   {edges.map((e) => (
     <template data-tpl={`edge:${e.id}`}>
-      <p class="eyebrow">Flow{e.both ? ' (both ways)' : ''}</p>
+      <p class="eyebrow">{e.kind === 'stock' ? 'Outstanding balance' : e.kind === 'detail' ? 'Breakdown' : 'Flow'}{e.both ? ' (both ways)' : ''}</p>
       <h2 class="flow-head">
         <button type="button" class="link" {...target(e.from)}>{nodeTitle[e.from]}</button>
-        <span aria-hidden="true">{e.both ? '⇄' : '→'}</span>
+        <span aria-hidden="true">{e.kind !== 'flow' ? '—' : e.both ? '⇄' : '→'}</span>
         <button type="button" class="link" {...target(e.to)}>{nodeTitle[e.to]}</button>
       </h2>
       <p class="lead"><T t={flowText(e)} /></p>

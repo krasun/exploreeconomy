@@ -2471,7 +2471,7 @@
       "id": "savings",
       "from": "households:bottom@0.5",
       "to": "banks:left@0.6",
-      "kind": "detail",
+      "kind": "stock",
       "labelAt": 0.5,
       "label": [
         "deposits and cash",
@@ -2495,17 +2495,17 @@
       "id": "business-credit",
       "from": "banks:right@0.2",
       "to": "businesses:bottom@0.25",
-      "both": true,
       "labelAt": 0.4,
       "label": [
-        "bank credit {business_bank_credit};",
+        "Outstanding bank credit {business_bank_credit}",
         "deposits {corporate_cash_deposits}"
       ],
       "labelOffset": [
         10,
         -46
       ],
-      "note": "Stocks at the end of 2024: loans from private financial institutions to private non-financial companies, and the companies' own cash and deposits. Companies owe {business_debt} in loans and bonds."
+      "note": "Stocks at the end of 2024: loans from private financial institutions to private non-financial companies, and the companies' own cash and deposits. Companies owe {business_debt} in loans and bonds.",
+      "kind": "stock"
     },
     {
       "id": "trade",
@@ -2981,7 +2981,7 @@
       "id": "cr-i-realestate",
       "from": "banks",
       "to": "i-realestate",
-      "kind": "detail",
+      "kind": "stock",
       "reveal": true,
       "label": [
         "bank loans {credit_real_estate}, end-2024"
@@ -2991,7 +2991,7 @@
       "id": "cr-i-manufacturing",
       "from": "banks",
       "to": "i-manufacturing",
-      "kind": "detail",
+      "kind": "stock",
       "reveal": true,
       "label": [
         "bank loans {credit_manufacturing}, end-2024"
@@ -3001,7 +3001,7 @@
       "id": "cr-i-wholesale",
       "from": "banks",
       "to": "i-wholesale",
-      "kind": "detail",
+      "kind": "stock",
       "reveal": true,
       "label": [
         "bank loans {credit_wholesale_retail}, end-2024"
@@ -3011,7 +3011,7 @@
       "id": "cr-i-mining",
       "from": "banks",
       "to": "i-mining",
-      "kind": "detail",
+      "kind": "stock",
       "reveal": true,
       "label": [
         "bank loans {credit_utilities}, end-2024"
@@ -3021,7 +3021,7 @@
       "id": "cr-i-transport",
       "from": "banks",
       "to": "i-transport",
-      "kind": "detail",
+      "kind": "stock",
       "reveal": true,
       "label": [
         "bank loans {credit_transport}, end-2024"

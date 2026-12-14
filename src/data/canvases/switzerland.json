@@ -2526,11 +2526,10 @@
       "from": "banks:right@0.2",
       "to": "businesses:bottom@0.25",
       "label": [
-        "loans {business_loans};",
-        "bonds, shares, dividends"
+        "Outstanding loans {business_loans}"
       ],
       "note": "Loans to non-financial companies outstanding at the end of 2025, a stock rather than a yearly flow, including loans within multinational groups. Companies owe {business_debt} in loans and bonds.",
-      "both": true
+      "kind": "stock"
     },
     {
       "id": "trade",

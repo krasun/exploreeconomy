@@ -2467,17 +2467,16 @@
       "id": "business-credit",
       "from": "banks:right@0.2",
       "to": "businesses:bottom@0.25",
-      "both": true,
       "labelAt": 0.4,
       "label": [
-        "bank loans {business_bank_credit};",
-        "bonds, shares, interest"
+        "Outstanding bank loans {business_bank_credit}"
       ],
       "labelOffset": [
         10,
         -46
       ],
-      "note": "Chartered-bank loans to private non-financial companies outstanding at the end of 2025, a stock rather than a yearly flow. Companies owe {business_debt} in all, including {business_bonds} of bonds."
+      "note": "Chartered-bank loans to private non-financial companies outstanding at the end of 2025, a stock rather than a yearly flow. Companies owe {business_debt} in all, including {business_bonds} of bonds.",
+      "kind": "stock"
     },
     {
       "id": "trade",
@@ -2962,7 +2961,7 @@
       "to": "i-manufacturing",
       "reveal": true,
       "showFor": "to",
-      "kind": "detail",
+      "kind": "stock",
       "tone": "gray",
       "label": [
         "bank loans {credit_manufacturing_2025q4}, end-2025"
@@ -2975,7 +2974,7 @@
       "to": "i-wholesale",
       "reveal": true,
       "showFor": "to",
-      "kind": "detail",
+      "kind": "stock",
       "tone": "gray",
       "label": [
         "bank loans {credit_wholesale_retail_2025q4}, end-2025"
@@ -2988,7 +2987,7 @@
       "to": "i-business",
       "reveal": true,
       "showFor": "to",
-      "kind": "detail",
+      "kind": "stock",
       "tone": "gray",
       "label": [
         "bank loans {credit_services_2025q4}, end-2025"
@@ -3001,7 +3000,7 @@
       "to": "i-realestate",
       "reveal": true,
       "showFor": "to",
-      "kind": "detail",
+      "kind": "stock",
       "tone": "gray",
       "label": [
         "bank loans {credit_real_estate_2025q4}, end-2025"
@@ -3014,7 +3013,7 @@
       "to": "i-construction",
       "reveal": true,
       "showFor": "to",
-      "kind": "detail",
+      "kind": "stock",
       "tone": "gray",
       "label": [
         "bank loans {credit_construction_2025q4}, end-2025"
@@ -3027,7 +3026,7 @@
       "to": "i-transport",
       "reveal": true,
       "showFor": "to",
-      "kind": "detail",
+      "kind": "stock",
       "tone": "gray",
       "label": [
         "bank loans {credit_transport_utilities_2025q4}, end-2025"
@@ -3040,7 +3039,7 @@
       "to": "i-mining",
       "reveal": true,
       "showFor": "to",
-      "kind": "detail",
+      "kind": "stock",
       "tone": "gray",
       "label": [
         "bank loans {credit_oil_gas_2025q4}, end-2025"
@@ -3053,7 +3052,7 @@
       "to": "i-agriculture",
       "reveal": true,
       "showFor": "to",
-      "kind": "detail",
+      "kind": "stock",
       "tone": "gray",
       "label": [
         "bank loans {credit_agriculture_2025q4}, end-2025"

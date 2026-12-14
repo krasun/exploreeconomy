@@ -2660,17 +2660,16 @@
       "id": "business-credit",
       "from": "banks:right@0.2",
       "to": "businesses:bottom@0.25",
-      "both": true,
       "labelAt": 0.4,
       "label": [
-        "loans and bonds {business_debt};",
-        "interest, dividends"
+        "Outstanding loans and bonds {business_debt}"
       ],
       "labelOffset": [
         10,
         -46
       ],
-      "note": "Debt of non-financial companies at the end of 2025, a stock rather than a yearly flow."
+      "note": "Debt of non-financial companies at the end of 2025, a stock rather than a yearly flow.",
+      "kind": "stock"
     },
     {
       "id": "trade",

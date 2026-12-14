@@ -2651,17 +2651,16 @@
       "id": "business-credit",
       "from": "banks:right@0.2",
       "to": "businesses:bottom@0.25",
-      "both": true,
       "labelAt": 0.4,
       "label": [
-        "bank credit {business_bank_credit};",
-        "bonds, shares, interest"
+        "Outstanding bank credit {business_bank_credit}"
       ],
       "labelOffset": [
         10,
         -46
       ],
-      "note": "Bank loans to non-financial companies outstanding at the end of 2025, a stock rather than a yearly flow. Companies owe {business_debt} in all (loans and bonds, without loans within groups), so bonds and other loans add a lot to bank credit."
+      "note": "Bank loans to non-financial companies outstanding at the end of 2025, a stock rather than a yearly flow. Companies owe {business_debt} in all (loans and bonds, without loans within groups), so bonds and other loans add a lot to bank credit.",
+      "kind": "stock"
     },
     {
       "id": "trade",
@@ -3032,7 +3031,7 @@
       "to": "i-manufacturing",
       "reveal": true,
       "showFor": "to",
-      "kind": "detail",
+      "kind": "stock",
       "tone": "gray",
       "label": [
         "bank credit {credit_manufacturing}"
@@ -3058,7 +3057,7 @@
       "to": "i-wholesale",
       "reveal": true,
       "showFor": "to",
-      "kind": "detail",
+      "kind": "stock",
       "tone": "gray",
       "label": [
         "bank credit {credit_wholesale_retail}"
@@ -3084,7 +3083,7 @@
       "to": "i-business",
       "reveal": true,
       "showFor": "to",
-      "kind": "detail",
+      "kind": "stock",
       "tone": "gray",
       "label": [
         "bank credit {credit_business_services}"
@@ -3110,7 +3109,7 @@
       "to": "i-public",
       "reveal": true,
       "showFor": "to",
-      "kind": "detail",
+      "kind": "stock",
       "tone": "gray",
       "label": [
         "bank credit {credit_public_household_services}"
@@ -3136,7 +3135,7 @@
       "to": "i-realestate",
       "reveal": true,
       "showFor": "to",
-      "kind": "detail",
+      "kind": "stock",
       "tone": "gray",
       "label": [
         "bank credit {credit_real_estate}"
@@ -3162,7 +3161,7 @@
       "to": "i-construction",
       "reveal": true,
       "showFor": "to",
-      "kind": "detail",
+      "kind": "stock",
       "tone": "gray",
       "label": [
         "bank credit {credit_construction}"
@@ -3201,7 +3200,7 @@
       "to": "i-infocomm",
       "reveal": true,
       "showFor": "to",
-      "kind": "detail",
+      "kind": "stock",
       "tone": "gray",
       "label": [
         "bank credit {credit_info_comm}"
@@ -3227,7 +3226,7 @@
       "to": "i-transport",
       "reveal": true,
       "showFor": "to",
-      "kind": "detail",
+      "kind": "stock",
       "tone": "gray",
       "label": [
         "bank credit {credit_transport}"
@@ -3253,7 +3252,7 @@
       "to": "i-mining",
       "reveal": true,
       "showFor": "to",
-      "kind": "detail",
+      "kind": "stock",
       "tone": "gray",
       "label": [
         "bank credit {credit_mining_energy_water}"
@@ -3292,7 +3291,7 @@
       "to": "i-accommodation",
       "reveal": true,
       "showFor": "to",
-      "kind": "detail",
+      "kind": "stock",
       "tone": "gray",
       "label": [
         "bank credit {credit_accommodation_food}"
@@ -3318,7 +3317,7 @@
       "to": "i-agriculture",
       "reveal": true,
       "showFor": "to",
-      "kind": "detail",
+      "kind": "stock",
       "tone": "gray",
       "label": [
         "bank credit {credit_agriculture}"
@@ -3788,7 +3787,7 @@
       "from": "h-livret",
       "to": "h-social",
       "reveal": true,
-      "kind": "detail",
+      "kind": "stock",
       "label": [
         "Caisse des dépôts lends {fonds_epargne_social_housing_loans_outstanding}"
       ],

@@ -2275,17 +2275,16 @@
       "id": "business-credit",
       "from": "banks:right@0.2",
       "to": "businesses:bottom@0.25",
-      "both": true,
       "labelAt": 0.4,
       "label": [
-        "bank credit {business_bank_credit};",
-        "bonds, shares, interest"
+        "Outstanding bank credit {business_bank_credit}"
       ],
       "labelOffset": [
         10,
         -46
       ],
-      "note": "Bank loans to resident businesses outstanding at the end of 2025, a stock rather than a yearly flow. Bonds and loans from abroad are not included."
+      "note": "Bank loans to resident businesses outstanding at the end of 2025, a stock rather than a yearly flow. Bonds and loans from abroad are not included.",
+      "kind": "stock"
     },
     {
       "id": "trade",
@@ -2671,7 +2670,7 @@
       "to": "i-wholesale",
       "reveal": true,
       "showFor": "to",
-      "kind": "detail",
+      "kind": "stock",
       "tone": "gray",
       "label": [
         "bank credit {credit_wholesale_retail}"
@@ -2697,7 +2696,7 @@
       "to": "i-manufacturing",
       "reveal": true,
       "showFor": "to",
-      "kind": "detail",
+      "kind": "stock",
       "tone": "gray",
       "label": [
         "bank credit {credit_manufacturing}"
@@ -2723,7 +2722,7 @@
       "to": "i-finance",
       "reveal": true,
       "showFor": "to",
-      "kind": "detail",
+      "kind": "stock",
       "tone": "gray",
       "label": [
         "bank credit {credit_finance}"
@@ -2749,7 +2748,7 @@
       "to": "i-transport",
       "reveal": true,
       "showFor": "to",
-      "kind": "detail",
+      "kind": "stock",
       "tone": "gray",
       "label": [
         "bank credit {credit_transport}"
@@ -2787,7 +2786,7 @@
       "to": "i-realestate",
       "reveal": true,
       "showFor": "to",
-      "kind": "detail",
+      "kind": "stock",
       "tone": "gray",
       "label": [
         "bank credit {credit_real_estate}"
@@ -2813,7 +2812,7 @@
       "to": "i-infocomm",
       "reveal": true,
       "showFor": "to",
-      "kind": "detail",
+      "kind": "stock",
       "tone": "gray",
       "label": [
         "bank credit {credit_info_comm}"
@@ -2839,7 +2838,7 @@
       "to": "i-professional",
       "reveal": true,
       "showFor": "to",
-      "kind": "detail",
+      "kind": "stock",
       "tone": "gray",
       "label": [
         "bank credit {credit_professional_admin}"
@@ -2865,7 +2864,7 @@
       "to": "i-construction",
       "reveal": true,
       "showFor": "to",
-      "kind": "detail",
+      "kind": "stock",
       "tone": "gray",
       "label": [
         "bank credit {credit_construction}"
@@ -2904,7 +2903,7 @@
       "to": "i-accommodation",
       "reveal": true,
       "showFor": "to",
-      "kind": "detail",
+      "kind": "stock",
       "tone": "gray",
       "label": [
         "bank credit {credit_accommodation_food}"
@@ -2929,7 +2928,7 @@
       "to": "i-other",
       "reveal": true,
       "showFor": "to",
-      "kind": "detail",
+      "kind": "stock",
       "tone": "gray",
       "label": [
         "bank credit {credit_other}"
@@ -3379,7 +3378,7 @@
       "id": "mg-builders-banks",
       "from": "h-builders",
       "to": "banks",
-      "kind": "detail",
+      "kind": "stock",
       "reveal": true,
       "label": [
         "{housing_credit_construction_real_estate} of bank credit"

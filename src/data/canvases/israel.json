@@ -1765,17 +1765,16 @@
       "id": "business-credit",
       "from": "banks:right@0.2",
       "to": "businesses:bottom@0.25",
-      "both": true,
       "labelAt": 0.4,
       "label": [
-        "bank credit {business_bank_credit};",
-        "bonds, shares, interest"
+        "Outstanding bank credit {business_bank_credit}"
       ],
       "note": "Bank credit outstanding at the end of 2025. Total business-sector debt, including bonds and foreign loans, was {business_debt}.",
       "labelOffset": [
         10,
         -46
-      ]
+      ],
+      "kind": "stock"
     },
     {
       "id": "trade",
@@ -2429,7 +2428,7 @@
     },
     {
       "id": "mg-builders-banks",
-      "kind": "detail",
+      "kind": "stock",
       "reveal": true,
       "from": "h-builders",
       "to": "banks",
@@ -2469,7 +2468,7 @@
       ],
       "note": "Bank loans outstanding to this industry at the end of 2025 (a stock, not a yearly flow).",
       "tone": "gray",
-      "kind": "detail"
+      "kind": "stock"
     },
     {
       "id": "wb-i-manufacturing",
@@ -2495,7 +2494,7 @@
       ],
       "note": "Bank loans outstanding to this industry at the end of 2025 (a stock, not a yearly flow).",
       "tone": "gray",
-      "kind": "detail"
+      "kind": "stock"
     },
     {
       "id": "wb-i-construction",
@@ -2521,7 +2520,7 @@
       ],
       "note": "Bank loans outstanding to this industry at the end of 2025 (a stock, not a yearly flow).",
       "tone": "gray",
-      "kind": "detail"
+      "kind": "stock"
     },
     {
       "id": "wb-i-trade",
@@ -2547,7 +2546,7 @@
       ],
       "note": "Bank loans outstanding to this industry at the end of 2025 (a stock, not a yearly flow).",
       "tone": "gray",
-      "kind": "detail"
+      "kind": "stock"
     },
     {
       "id": "wb-i-infocomm",
@@ -2573,7 +2572,7 @@
       ],
       "note": "Bank loans outstanding to this industry at the end of 2025 (a stock, not a yearly flow).",
       "tone": "gray",
-      "kind": "detail"
+      "kind": "stock"
     },
     {
       "id": "wb-i-finance",
@@ -2599,7 +2598,7 @@
       ],
       "note": "Bank loans outstanding to this industry at the end of 2025 (a stock, not a yearly flow).",
       "tone": "gray",
-      "kind": "detail"
+      "kind": "stock"
     },
     {
       "id": "wb-i-realestate",
@@ -2625,7 +2624,7 @@
       ],
       "note": "Bank loans outstanding to this industry at the end of 2025 (a stock, not a yearly flow).",
       "tone": "gray",
-      "kind": "detail"
+      "kind": "stock"
     },
     {
       "id": "wb-i-public",
@@ -2651,7 +2650,7 @@
       ],
       "note": "Bank loans outstanding to this industry at the end of 2025 (a stock, not a yearly flow).",
       "tone": "gray",
-      "kind": "detail"
+      "kind": "stock"
     },
     {
       "id": "wb-i-agriculture",
@@ -2677,7 +2676,7 @@
       ],
       "note": "Bank loans outstanding to this industry at the end of 2025 (a stock, not a yearly flow).",
       "tone": "gray",
-      "kind": "detail"
+      "kind": "stock"
     },
     {
       "id": "wb-i-other",

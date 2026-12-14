@@ -2620,17 +2620,16 @@
       "id": "business-credit",
       "from": "banks:right@0.2",
       "to": "businesses:bottom@0.25",
-      "both": true,
       "labelAt": 0.4,
       "labelOffset": [
         10,
         -46
       ],
       "label": [
-        "bank loans {business_bank_credit};",
-        "bonds, shares, interest"
+        "Outstanding bank loans {business_bank_credit}"
       ],
-      "note": "UK banks' sterling lending to non-financial companies at the end of 2025, a stock rather than a yearly flow."
+      "note": "UK banks' sterling lending to non-financial companies at the end of 2025, a stock rather than a yearly flow.",
+      "kind": "stock"
     },
     {
       "id": "trade",

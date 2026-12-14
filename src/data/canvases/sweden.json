@@ -2527,17 +2527,16 @@
       "id": "business-credit",
       "from": "banks:right@0.2",
       "to": "businesses:bottom@0.25",
-      "both": true,
       "labelAt": 0.4,
       "labelOffset": [
         10,
         -46
       ],
       "label": [
-        "bank credit {business_bank_credit};",
-        "bonds, shares, interest"
+        "Outstanding bank credit {business_bank_credit}"
       ],
-      "note": "Bank and mortgage-institution loans to non-financial companies at the end of 2025, a stock rather than a yearly flow. Companies owe {business_debt} in all, {business_debt_securities} of it in bonds and notes."
+      "note": "Bank and mortgage-institution loans to non-financial companies at the end of 2025, a stock rather than a yearly flow. Companies owe {business_debt} in all, {business_debt_securities} of it in bonds and notes.",
+      "kind": "stock"
     },
     {
       "id": "trade",
@@ -2912,7 +2911,7 @@
       "to": "i-manufacturing",
       "reveal": true,
       "showFor": "to",
-      "kind": "detail",
+      "kind": "stock",
       "tone": "gray",
       "label": [
         "bank credit {credit_industry_2025}, Dec 2025"
@@ -2938,7 +2937,7 @@
       "to": "i-wholesale",
       "reveal": true,
       "showFor": "to",
-      "kind": "detail",
+      "kind": "stock",
       "tone": "gray",
       "label": [
         "bank credit {credit_wholesale_retail_2025}, Dec 2025"
@@ -2990,7 +2989,7 @@
       "to": "i-realestate",
       "reveal": true,
       "showFor": "to",
-      "kind": "detail",
+      "kind": "stock",
       "tone": "gray",
       "label": [
         "bank credit {credit_real_estate_2025}, Dec 2025"
@@ -3016,7 +3015,7 @@
       "to": "i-construction",
       "reveal": true,
       "showFor": "to",
-      "kind": "detail",
+      "kind": "stock",
       "tone": "gray",
       "label": [
         "bank credit {credit_construction_2025}, Dec 2025"
@@ -3055,7 +3054,7 @@
       "to": "i-infocomm",
       "reveal": true,
       "showFor": "to",
-      "kind": "detail",
+      "kind": "stock",
       "tone": "gray",
       "label": [
         "bank credit {credit_ict_2025}, Dec 2025"
@@ -3081,7 +3080,7 @@
       "to": "i-transport",
       "reveal": true,
       "showFor": "to",
-      "kind": "detail",
+      "kind": "stock",
       "tone": "gray",
       "label": [
         "bank credit {credit_transport_2025}, Dec 2025"
@@ -3107,7 +3106,7 @@
       "to": "i-mining",
       "reveal": true,
       "showFor": "to",
-      "kind": "detail",
+      "kind": "stock",
       "tone": "gray",
       "label": [
         "bank credit {credit_energy_water_2025}, Dec 2025"
@@ -3146,7 +3145,7 @@
       "to": "i-accommodation",
       "reveal": true,
       "showFor": "to",
-      "kind": "detail",
+      "kind": "stock",
       "tone": "gray",
       "label": [
         "bank credit {credit_accommodation_leisure_2025}, Dec 2025"

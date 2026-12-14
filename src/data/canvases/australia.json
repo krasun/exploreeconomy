@@ -3527,17 +3527,16 @@
       "id": "business-credit",
       "from": "banks:right@0.2",
       "to": "businesses:bottom@0.25",
-      "both": true,
       "labelAt": 0.4,
       "labelOffset": [
         10,
         -46
       ],
       "label": [
-        "business credit {business_bank_credit};",
-        "shares, bonds, dividends"
+        "Outstanding business credit {business_bank_credit}"
       ],
-      "note": "Credit to non-financial businesses outstanding at June 2025, a stock rather than a yearly flow. Super funds hold {super_australian_company_shares} of Australian company shares."
+      "note": "Credit to non-financial businesses outstanding at June 2025, a stock rather than a yearly flow. Super funds hold {super_australian_company_shares} of Australian company shares.",
+      "kind": "stock"
     },
     {
       "id": "trade",

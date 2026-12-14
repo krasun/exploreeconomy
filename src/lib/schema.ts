@@ -13,6 +13,8 @@ export const figureSchema = z.object({
   url: z.string(),
   note: z.string().optional(),
   derived: z.boolean().optional(),
+  /** A stock is a position at a point in time and cannot fund a directed annual flow. */
+  measure: z.enum(['stock', 'flow', 'balance', 'ratio', 'other']).optional(),
   /** How far to trust it: official statistics (default), industry data (IVC, company filings, press) or our own estimate. */
   tier: z.enum(['official', 'industry', 'estimate']).optional(),
 });
@@ -161,7 +163,7 @@ export const edgeSchema = z.object({
   /** One string per line. May contain {figure} placeholders. Empty = no label chip. */
   label: z.union([z.string(), z.array(z.string())]).default([]),
   /** "flow" = money moving (solid, arrow); "detail" = links a sector to its breakdown (dashed). */
-  kind: z.enum(['flow', 'detail']).default('flow'),
+  kind: z.enum(['flow', 'detail', 'stock']).default('flow'),
   /** Figure key(s) giving the money amount from → to (summed). Enables widths and percentages on selection. */
   value: z.union([z.string(), z.array(z.string())]).optional(),
   /** For two-way edges: figure key(s) for the amount to → from. */

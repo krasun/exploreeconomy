@@ -16,7 +16,7 @@ const title: Record<string, string> = Object.fromEntries([...nodes, ...groups].m
 const sectors = nodes.filter((n) => !n.group);
 const flowsOf = (id: string) => edges.filter((e) => e.from === id || e.to === id);
 const flowLine = (e: (typeof edges)[number]) =>
-  `${title[e.from]} ${e.both ? 'and' : 'to'} ${title[e.to]}${e.lines.length ? `: ${txt(e.lines.join(' '))}` : ''}`;
+  `${title[e.from]} ${e.kind === 'stock' ? 'and (outstanding balance)' : e.both ? 'and' : 'to'} ${title[e.to]}${e.lines.length ? `: ${txt(e.lines.join(' '))}` : ''}`;
 ---
 <article class="text-version" aria-labelledby="tv-title">
   <h2 id="tv-title">{canvas.title}'s economy in {ds.year}: sectors and money flows ({view})</h2>

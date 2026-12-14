@@ -2572,17 +2572,16 @@
       "id": "business-credit",
       "from": "banks:right@0.2",
       "to": "businesses:bottom@0.25",
-      "both": true,
       "labelAt": 0.4,
       "labelOffset": [
         10,
         -46
       ],
       "label": [
-        "bank and mortgage credit {business_bank_credit};",
-        "bonds, shares, interest"
+        "Outstanding bank and mortgage credit {business_bank_credit}"
       ],
-      "note": "Bank and mortgage-bank loans to non-financial companies at the end of 2025, a stock rather than a yearly flow. Companies owe {business_debt} in all, {business_debt_securities} of it in bonds and notes."
+      "note": "Bank and mortgage-bank loans to non-financial companies at the end of 2025, a stock rather than a yearly flow. Companies owe {business_debt} in all, {business_debt_securities} of it in bonds and notes.",
+      "kind": "stock"
     },
     {
       "id": "trade",
@@ -2986,7 +2985,7 @@
       "to": "i-manufacturing",
       "reveal": true,
       "showFor": "to",
-      "kind": "detail",
+      "kind": "stock",
       "tone": "gray",
       "label": [
         "bank and mortgage credit {credit_industry_2025}, Dec 2025"
@@ -3012,7 +3011,7 @@
       "to": "i-wholesale",
       "reveal": true,
       "showFor": "to",
-      "kind": "detail",
+      "kind": "stock",
       "tone": "gray",
       "label": [
         "bank and mortgage credit {credit_wholesale_retail_2025}, Dec 2025"
@@ -3038,7 +3037,7 @@
       "to": "i-business",
       "reveal": true,
       "showFor": "to",
-      "kind": "detail",
+      "kind": "stock",
       "tone": "gray",
       "label": [
         "bank and mortgage credit {credit_business_services_2025}, Dec 2025"
@@ -3064,7 +3063,7 @@
       "to": "i-public",
       "reveal": true,
       "showFor": "to",
-      "kind": "detail",
+      "kind": "stock",
       "tone": "gray",
       "label": [
         "bank and mortgage credit {credit_public_services_2025}, Dec 2025"
@@ -3090,7 +3089,7 @@
       "to": "i-realestate",
       "reveal": true,
       "showFor": "to",
-      "kind": "detail",
+      "kind": "stock",
       "tone": "gray",
       "label": [
         "bank and mortgage credit {credit_real_estate_2025}, Dec 2025"
@@ -3116,7 +3115,7 @@
       "to": "i-construction",
       "reveal": true,
       "showFor": "to",
-      "kind": "detail",
+      "kind": "stock",
       "tone": "gray",
       "label": [
         "bank and mortgage credit {credit_construction_2025}, Dec 2025"
@@ -3142,7 +3141,7 @@
       "to": "i-finance",
       "reveal": true,
       "showFor": "to",
-      "kind": "detail",
+      "kind": "stock",
       "tone": "gray",
       "label": [
         "bank and mortgage credit {credit_finance_2025}, Dec 2025"
@@ -3168,7 +3167,7 @@
       "to": "i-infocomm",
       "reveal": true,
       "showFor": "to",
-      "kind": "detail",
+      "kind": "stock",
       "tone": "gray",
       "label": [
         "bank and mortgage credit {credit_ict_2025}, Dec 2025"
@@ -3194,7 +3193,7 @@
       "to": "i-transport",
       "reveal": true,
       "showFor": "to",
-      "kind": "detail",
+      "kind": "stock",
       "tone": "gray",
       "label": [
         "bank and mortgage credit {credit_transport_2025}, Dec 2025"
@@ -3220,7 +3219,7 @@
       "to": "i-mining",
       "reveal": true,
       "showFor": "to",
-      "kind": "detail",
+      "kind": "stock",
       "tone": "gray",
       "label": [
         "bank and mortgage credit {credit_energy_water_2025}, Dec 2025"
@@ -3259,7 +3258,7 @@
       "to": "i-accommodation",
       "reveal": true,
       "showFor": "to",
-      "kind": "detail",
+      "kind": "stock",
       "tone": "gray",
       "label": [
         "bank and mortgage credit {credit_accommodation_leisure_2025}, Dec 2025"
@@ -3285,7 +3284,7 @@
       "to": "i-agriculture",
       "reveal": true,
       "showFor": "to",
-      "kind": "detail",
+      "kind": "stock",
       "tone": "gray",
       "label": [
         "bank and mortgage credit {credit_agriculture_2025}, Dec 2025"

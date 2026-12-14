@@ -2501,16 +2501,15 @@
       "id": "business-credit",
       "from": "banks:right@0.2",
       "to": "businesses:bottom@0.25",
-      "both": true,
       "labelAt": 0.4,
       "label": [
-        "bank loans {business_bank_credit};",
-        "bonds, shares, interest"
+        "Outstanding bank loans {business_bank_credit}"
       ],
       "labelOffset": [
         10,
         -46
-      ]
+      ],
+      "kind": "stock"
     },
     {
       "id": "trade",
@@ -3075,7 +3074,7 @@
       "to": "i-manufacturing",
       "reveal": true,
       "showFor": "to",
-      "kind": "detail",
+      "kind": "stock",
       "tone": "gray",
       "label": [
         "bank loans {credit_manufacturing}, end-2025"
@@ -3087,7 +3086,7 @@
       "to": "i-realestate",
       "reveal": true,
       "showFor": "to",
-      "kind": "detail",
+      "kind": "stock",
       "tone": "gray",
       "label": [
         "bank loans {credit_real_estate}, end-2025"
@@ -3099,7 +3098,7 @@
       "to": "i-wholesale",
       "reveal": true,
       "showFor": "to",
-      "kind": "detail",
+      "kind": "stock",
       "tone": "gray",
       "label": [
         "bank loans {credit_wholesale_retail}, end-2025"
@@ -3111,7 +3110,7 @@
       "to": "i-accommodation",
       "reveal": true,
       "showFor": "to",
-      "kind": "detail",
+      "kind": "stock",
       "tone": "gray",
       "label": [
         "bank loans {credit_accommodation_food}, end-2025"
@@ -3123,7 +3122,7 @@
       "to": "i-construction",
       "reveal": true,
       "showFor": "to",
-      "kind": "detail",
+      "kind": "stock",
       "tone": "gray",
       "label": [
         "bank loans {credit_construction}, end-2025"
@@ -3135,7 +3134,7 @@
       "to": "i-hightech",
       "reveal": true,
       "showFor": "to",
-      "kind": "detail",
+      "kind": "stock",
       "tone": "gray",
       "label": [
         "bank loans {credit_electronics}, end-2025"
@@ -3147,7 +3146,7 @@
       "to": "i-agriculture",
       "reveal": true,
       "showFor": "to",
-      "kind": "detail",
+      "kind": "stock",
       "tone": "gray",
       "label": [
         "bank loans {credit_agriculture}, end-2025"
@@ -3159,7 +3158,7 @@
       "to": "i-business",
       "reveal": true,
       "showFor": "to",
-      "kind": "detail",
+      "kind": "stock",
       "tone": "gray",
       "label": [
         "bank loans {credit_professional}, end-2025"
@@ -3171,7 +3170,7 @@
       "to": "i-transport",
       "reveal": true,
       "showFor": "to",
-      "kind": "detail",
+      "kind": "stock",
       "tone": "gray",
       "label": [
         "bank loans {credit_transport}, end-2025"
@@ -3183,7 +3182,7 @@
       "to": "i-infocomm",
       "reveal": true,
       "showFor": "to",
-      "kind": "detail",
+      "kind": "stock",
       "tone": "gray",
       "label": [
         "bank loans {credit_info_comm}, end-2025"
@@ -3195,7 +3194,7 @@
       "to": "i-public",
       "reveal": true,
       "showFor": "to",
-      "kind": "detail",
+      "kind": "stock",
       "tone": "gray",
       "label": [
         "bank loans {credit_health}, end-2025"
