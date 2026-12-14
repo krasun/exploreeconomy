@@ -1007,7 +1007,7 @@ button, a, [role='button'], summary {
 .explore-menu { position:relative; }
 .explore-menu summary { display:flex; align-items:center; list-style:none; }
 .explore-menu summary::-webkit-details-marker { display:none; }
-.explore-menu > div { position:absolute; right:0; top:calc(100% + 10px); width:min(262px,72vw); max-height:70svh; overflow:auto; background:white; box-shadow:var(--card-shadow-hover); padding:6px; border-radius:12px; }
+.explore-menu > div { position:absolute; right:0; top:calc(100% + 10px); width:min(262px,72vw); max-height:70svh; overflow:auto; background:var(--card); box-shadow:var(--card-shadow-hover); padding:6px; border-radius:12px; }
 .explore-menu button,.explore-menu a { display:block; width:100%; text-align:left; border:none; background:none; color:var(--ink); text-decoration:none; font:500 14px/1.4 var(--sans); padding:11px; border-radius:7px; cursor:pointer; }
 .explore-menu button:hover,.explore-menu a:hover { background:var(--hover); }
 .explore-menu button[aria-pressed=true] { color:var(--tone-blue); background:var(--hover); }
