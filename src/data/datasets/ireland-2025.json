@@ -500,7 +500,7 @@
       "basis": "Direct investment income, debit, 2025",
       "source": "Eurostat bop_c6_a, D4P__D__F DEB",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/bop_c6_a?geo=IE&time=2025&currency=MIO_NAC&partner=WRL_REST&sector10=S1&sectpart=S1&bop_item=D4P__D__F",
-      "note": "Dividends 189.042 bn + reinvested earnings 62.868 bn + interest on intra-group debt 9.651 bn. 43% of GDP: the profits of US and other multinationals operating from Ireland.",
+      "note": "Dividends 189.042 bn + reinvested earnings 62.868 bn + interest on intra-group debt 9.651 bn. 43% of GDP.",
       "derived": false,
       "tier": "official"
     },
@@ -617,7 +617,7 @@
       "basis": "Secondary + primary income debit to EU institutions, 2025",
       "source": "Eurostat bop_c6_a, partner EUI",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/bop_c6_a?geo=IE&time=2025&currency=MIO_NAC&partner=EUI&sector10=S1&sectpart=S1&bop_item=IN2&bop_item=KA&bop_item=IN1",
-      "note": "GNI- and VAT-based own resources plus customs duties. Ireland is a net contributor.",
+      "note": "GNI- and VAT-based own resources plus customs duties.",
       "derived": true,
       "tier": "official"
     },
@@ -727,7 +727,7 @@
       "basis": "Loans + debt securities owed by non-financial corporations, consolidated, end-2025",
       "source": "Eurostat nasa_10_f_bs, S11 LIAB F4 + F3",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nasa_10_f_bs?geo=IE&time=2025&unit=MIO_NAC&sector=S14_S15&sector=S11&co_nco=CO&finpos=LIAB&finpos=ASS&na_item=F4&na_item=F&na_item=F3&na_item=F6&na_item=BF90&na_item=F2",
-      "note": "Loans 418.276 bn + bonds 57.997 bn. Mostly intra-group loans of multinationals; Irish SMEs owe a small fraction of this.",
+      "note": "Loans 418.276 bn + bonds 57.997 bn.",
       "derived": true,
       "tier": "official"
     },
@@ -1153,7 +1153,7 @@
       "basis": "Net lending of general government, 2025",
       "source": "Eurostat gov_10a_main, B9",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10a_main?geo=IE&time=2025&unit=MIO_NAC&sector=S13&na_item=B9",
-      "note": "3.2% of GNI*. One of the few surpluses in the EU, built on corporation tax from a handful of multinationals (see excess_corporation_tax_2025).",
+      "note": "3.2% of GNI*.",
       "derived": false,
       "tier": "official"
     },
@@ -2604,7 +2604,6 @@
       "basis": "COFOG defence / GDP 2024",
       "source": "Derived from Eurostat gov_10a_exp and nama_10_gdp",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10a_exp?geo=IE&time=2024&unit=MIO_NAC&sector=S13&cofog99=GF02",
-      "note": "Among the lowest in Europe. Ireland is militarily neutral and not in NATO.",
       "derived": true,
       "tier": "official"
     },
@@ -4377,11 +4376,11 @@
     "minimum_wage_2025": {
       "label": "National minimum wage, 2025",
       "value": 13.5,
-      "unit": "ratio",
+      "unit": "LCU_per_hour",
       "basis": "Euro per hour from 1 Jan 2025",
       "source": "Citizens Information, Minimum wage",
       "url": "https://www.citizensinformation.ie/en/employment/employment-rights-and-conditions/pay-and-employment/pay-inc-min-wage/",
-      "note": "Stored as a plain number (euro per hour). 14.15 from January 2026.",
+      "note": "14.15 from January 2026.",
       "derived": false,
       "tier": "official"
     },
@@ -4582,7 +4581,7 @@
       "basis": "Merchandise exports, 2025",
       "source": "CSO PxStat TSA06, Value of Merchandise Trade by SITC",
       "url": "https://ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/TSA06/JSON-stat/2.0/en",
-      "note": "53.5% of goods exports. Medicines made in the Irish plants of US and European drug makers.",
+      "note": "53.5% of goods exports.",
       "derived": false,
       "tier": "official"
     },
@@ -4856,7 +4855,6 @@
       "basis": "SITC 75 + 76 + 77, imports 2025",
       "source": "CSO PxStat TSA06",
       "url": "https://ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/TSA06/JSON-stat/2.0/en",
-      "note": "Includes servers for the data centres of Amazon, Microsoft, Google and Meta.",
       "derived": true,
       "tier": "official"
     },
@@ -5147,7 +5145,7 @@
       "basis": "BoP credit SI, 2025",
       "source": "Eurostat bop_c6_a, SI CRE",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/bop_c6_a?geo=IE&time=2025&currency=MIO_NAC&partner=WRL_REST&sector10=S1&sectpart=S1&bop_item=SI",
-      "note": "Software, cloud and digital-advertising sales by the Irish subsidiaries of US tech firms, which book much of their non-US revenue here.",
+      "note": "Balance of payments, credit.",
       "derived": false,
       "tier": "official"
     },
@@ -7769,6 +7767,28 @@
       "url": "https://esb.nu/productiviteitswinst-door-ai-op-microniveau-levert-nog-geen-macrowonder-op/",
       "derived": false,
       "tier": "estimate"
+    },
+    "dwellings_completed_2024": {
+      "label": "New homes completed, 2024",
+      "value": 30.124,
+      "unit": "count_thousands",
+      "basis": "New dwelling completions, 2024",
+      "source": "CSO PxStat NDA01, New Dwelling Completions",
+      "url": "https://ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/NDA01/JSON-stat/2.0/en",
+      "note": "30,124 (CSO NDA01, state total).",
+      "derived": false,
+      "tier": "official"
+    },
+    "mortgage_measures_allowance": {
+      "label": "Share of mortgage lending allowed above the limits",
+      "value": 15,
+      "unit": "percent",
+      "basis": "Allowance for first-time and second and subsequent buyers under the mortgage measures (10% for buy-to-let)",
+      "source": "Central Bank of Ireland, mortgage measures",
+      "url": "https://www.centralbank.ie/financial-system/financial-stability/macro-prudential-policy/mortgage-measures",
+      "note": "Lenders may exceed the loan-to-income and loan-to-value limits for 15% of lending to first-time buyers and to second and subsequent buyers; 10% for buy-to-let.",
+      "derived": false,
+      "tier": "official"
     }
   },
   "caveats": [
