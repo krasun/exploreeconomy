@@ -13,10 +13,10 @@
       "y": 0,
       "w": 470,
       "h": 210,
-      "summary": "Ottawa, ten provinces, three territories, municipalities, Indigenous governments and the CPP and QPP. Provinces spend most of the money",
+      "summary": "Ottawa, ten provinces, three territories, municipalities, Indigenous governments and the CPP and QPP. Provinces and local governments do {provincial_local_share_of_spending} of the spending",
       "body": [
         "In 2025 all levels of government together took in {general_government_total_revenue} and spent {general_government_total_expenditure} on current spending; after investment they borrowed {general_government_deficit}, {general_government_deficit_pct_gdp} of GDP (national accounts, calendar year).",
-        "Canada is one of the most decentralised federations. Provinces, territories and local governments do {provincial_local_share_of_spending} of all government spending, including {provincial_share_health} of health and {provincial_share_education} of education (fiscal year 2025/26). Ottawa collects more tax than it spends on its own programs and sends the difference to the provinces: the Canada Health Transfer ({cht_2025_26}), the Canada Social Transfer ({cst_2025_26}) and Equalization ({equalization_2025_26}) for poorer provinces, {major_transfers_2025_26} in 2025-26.",
+        "Provinces, territories and local governments do {provincial_local_share_of_spending} of all government spending, including {provincial_share_health} of health and {provincial_share_education} of education (fiscal year 2025/26). Ottawa sends the provinces the Canada Health Transfer ({cht_2025_26}), the Canada Social Transfer ({cst_2025_26}) and Equalization ({equalization_2025_26}) for poorer provinces, {major_transfers_2025_26} in 2025-26.",
         "Taxes and social contributions came to {total_tax_revenue}, {tax_burden_pct_gdp} of GDP. Personal income tax ({income_tax_on_wages}) is the largest, then sales taxes ({vat}: GST, HST and provincial sales taxes) and corporate income tax ({corporate_tax}).",
         "The federal government ran a deficit of {federal_deficit_2025_26} in fiscal 2025-26 (preliminary). Gross debt of all governments is {gross_public_debt_pct_gdp} of GDP, but net of the assets that the CPP, QPP and other public funds hold it is only {net_public_debt_pct_gdp}."
       ],
@@ -91,9 +91,9 @@
       "y": 420,
       "w": 470,
       "h": 220,
-      "summary": "They earn, spend, pay income tax and CPP contributions, and carry some of the world's highest mortgage debt",
+      "summary": "They earn, spend, pay income tax and CPP contributions, and owe {household_debt_to_income} of their disposable income",
       "body": [
-        "{population_mean} people lived in Canada in mid-2025. The population grew by {population_added_2023} in 2023 ({population_growth_2023}), driven by temporary residents (international students and workers), and by only {population_added_2025} in 2025 ({population_growth_2025}) after Ottawa cut immigration and study-permit targets.",
+        "{population_mean} people lived in Canada in mid-2025. The population grew by {population_added_2023} in 2023 ({population_growth_2023}) and by only {population_added_2025} in 2025 ({population_growth_2025}).",
         "{employed_persons} people work, {self_employed_persons} of them self-employed; unemployment averaged {unemployment_rate}. Households spent {private_consumption}, {private_consumption%gdp_nominal} of GDP, and saved {household_saving_rate} of their disposable income.",
         "They owe {household_debt}, {household_debt_to_income} of disposable income, {household_housing_debt} of it on mortgages. Their net worth is {household_net_worth}, much of it in homes and land ({household_real_estate})."
       ],
@@ -165,11 +165,11 @@
       "y": 420,
       "w": 470,
       "h": 220,
-      "summary": "From oil sands and car plants to banks, miners and grocers; most sell into one market, the United States",
+      "summary": "From oil sands and car plants to banks, miners and grocers; {exports_goods_share_us} of goods exports go to the United States",
       "body": [
         "Businesses and the self-employed earned an operating surplus and mixed income of {gross_operating_surplus_and_mixed_income}; employees were paid {compensation_of_employees_total} in all, including employers' contributions.",
-        "Business investment was {business_investment}: {residential_investment} in housing (including renovations and transaction costs), {nonres_investment} in plants, machinery and equipment and only {ipp_investment} in software and R&D. Low investment in machinery and ideas is a large part of Canada's productivity gap with the US.",
-        "In 2025 the US put tariffs on Canadian steel, aluminum, cars and other goods not covered by the free-trade agreement (CUSMA), and Canada answered with counter-tariffs: customs duties brought in {customs_import_duties}. Goods exports to the US fell {exports_goods_us_change}."
+        "Business investment was {business_investment}: {residential_investment} in housing (including renovations and transaction costs), {nonres_investment} in plants, machinery and equipment and {ipp_investment} in software and R&D.",
+        "Canada imposed counter-tariffs on US goods in March 2025; customs duties brought in {customs_import_duties}. Goods exports to the US changed by {exports_goods_us_change} on 2024."
       ],
       "stats": [
         {
@@ -223,11 +223,11 @@
       "y": 860,
       "w": 470,
       "h": 210,
-      "summary": "Six big banks hold most mortgages; the CPP fund and the big public pension plans invest worldwide",
+      "summary": "Chartered banks hold {mortgage_bank_share} of mortgages; the CPP fund holds {cpp_investments_assets_2026}",
       "body": [
-        "The Bank of Canada cut its policy rate from {policy_rate_start_2025} to {policy_rate_year_end} during 2025 as tariffs hit the economy.",
-        "Banking is dominated by the Big Six (RBC, TD, Scotiabank, BMO, CIBC and National Bank). Chartered banks hold {household_mortgage_debt_banks} of residential mortgages, {mortgage_bank_share} of the total; credit unions such as Desjardins hold {household_mortgage_debt_credit_unions}. Banks lent {business_bank_credit} to companies.",
-        "Retirement savings are large and mostly managed by public pension funds. CPP Investments, which invests the Canada Pension Plan, had {cpp_investments_assets_2026} in March 2026; employer pension plans held in trust, led by the big public-sector funds (the 'Maple 8' such as the Ontario Teachers' plan and OMERS), had {pension_fund_assets}. Much of it is invested abroad."
+        "The Bank of Canada cut its policy rate from {policy_rate_start_2025} to {policy_rate_year_end} during 2025.",
+        "Chartered banks, such as RBC, TD, Scotiabank, BMO, CIBC and National Bank, hold {household_mortgage_debt_banks} of residential mortgages, {mortgage_bank_share} of the total; credit unions such as Desjardins hold {household_mortgage_debt_credit_unions}. Banks lent {business_bank_credit} to companies.",
+        "CPP Investments, which invests the Canada Pension Plan, had {cpp_investments_assets_2026} in March 2026; employer pension plans held in trust, including public-sector plans such as Ontario Teachers' and OMERS, had {pension_fund_assets}."
       ],
       "stats": [
         {
@@ -268,9 +268,9 @@
       "h": 210,
       "summary": "Buys {exports_goods_services} of Canadian goods and services, {exports_goods_services%gdp_nominal} of GDP; {exports_goods_share_us} of goods go to the US",
       "body": [
-        "The United States bought {exports_goods_us} of Canadian goods, {exports_goods_share_us} of goods exports, and Canada ran a {goods_trade_balance_us} goods surplus with it. Crude oil ({exports_crude_oil}) is the biggest export, almost all of it piped south; since 2024 the expanded Trans Mountain pipeline also carries oil to the Pacific coast for Asian buyers.",
-        "Tariffs and uncertainty cut goods exports to the US by {exports_goods_us_change} in 2025. Gold exports ({exports_gold}) jumped with the gold price, much of it to the UK, which now buys {exports_goods_share_uk} of goods exports.",
-        "Income flows almost balance: Canadian companies and pension funds earned {fdi_income_received} on direct investment abroad, more than foreign owners took out of Canada ({fdi_income_payments}), but interest and dividends on Canadian bonds and shares held abroad ({portfolio_income_payments}) offset it. The current account had a deficit of {current_account_balance}, {current_account_pct_gdp} of GDP."
+        "The United States bought {exports_goods_us} of Canadian goods, {exports_goods_share_us} of goods exports, and Canada ran a {goods_trade_balance_us} goods surplus with it. Crude oil and bitumen brought {exports_crude_oil}, more than cars and parts ({exports_motor_vehicles_parts}).",
+        "Goods exports to the US changed by {exports_goods_us_change} on 2024. Gold exports were {exports_gold}; the UK took {exports_goods_share_uk} of goods exports.",
+        "Income flows almost balance: {primary_income_paid_abroad} was paid abroad and {primary_income_received_abroad} received. Canadian companies and pension funds earned {fdi_income_received} on direct investment abroad, more than foreign owners took out of Canada ({fdi_income_payments}); interest and dividends on Canadian bonds and shares held abroad came to {portfolio_income_payments}. The current account had a deficit of {current_account_balance}, {current_account_pct_gdp} of GDP."
       ],
       "stats": [
         {
@@ -334,8 +334,8 @@
       "summary": "Old Age Security, CPP pensions, the Canada Child Benefit, EI, social assistance",
       "share": "budget_welfare/budget_total",
       "body": [
-        "Old age took {budget_old_age}: Old Age Security and the Guaranteed Income Supplement (paid by Ottawa from taxes) and CPP and QPP pensions (paid from contributions). Families and children {budget_family_children}, mostly the Canada Child Benefit and subsidised childcare; unemployment (EI) {budget_unemployment}; sickness and disability {budget_sickness_disability}; social assistance {budget_social_exclusion}.",
-        "This is the one area where Ottawa spends more than the provinces: {split_welfare_federal} federal and CPP/QPP against {split_welfare_provincial_local} provincial and local."
+        "Old age took {budget_old_age}: Old Age Security and the Guaranteed Income Supplement (paid by Ottawa from taxes) and CPP and QPP pensions (paid from contributions). Families and children {budget_family_children}, including the Canada Child Benefit; unemployment (EI) {budget_unemployment}; sickness and disability {budget_sickness_disability}; social assistance {budget_social_exclusion}.",
+        "Ottawa and the CPP/QPP spend more here than the provinces: {split_welfare_federal} against {split_welfare_provincial_local} provincial and local."
       ],
       "flowsOf": "budget_welfare",
       "effects": [
@@ -362,8 +362,8 @@
       "summary": "Medicare: hospitals and doctors, run by the provinces",
       "share": "budget_health/budget_total",
       "body": [
-        "Health care is a provincial job: provinces and local bodies spend {split_health_provincial_local}, Ottawa directly only {split_health_federal}. Ottawa's share comes as the Canada Health Transfer ({cht_2025_26} in 2025-26), which is counted here where it is spent.",
-        "Hospitals took {budget_hospitals}, doctors and other outpatient care {budget_outpatient}, drugs and medical products {budget_medical_products}. Hospitals are part of government in Canada; most doctors are private businesses billing the provincial plans. Households also pay {cons_health} out of pocket, mostly for drugs and dental care."
+        "Provinces and local bodies spend {split_health_provincial_local}, Ottawa directly only {split_health_federal}. Ottawa's share comes as the Canada Health Transfer ({cht_2025_26} in 2025-26), which is counted here where it is spent.",
+        "Hospitals took {budget_hospitals}, doctors and other outpatient care {budget_outpatient}, drugs and medical products {budget_medical_products}. Households also paid {cons_health} out of pocket."
       ],
       "flowsOf": "budget_health",
       "x": 623,
@@ -383,7 +383,7 @@
       "share": "budget_education/budget_total",
       "body": [
         "Schools took {budget_primary_secondary}, universities {budget_university} and colleges {budget_college}. Provinces and school boards spend {split_education_provincial_local} of it; Ottawa {split_education_federal}.",
-        "Universities and colleges also earned {gfs_tuition} from tuition and fees, much of it from international students."
+        "Universities and colleges also earned {gfs_tuition} from tuition and fees."
       ],
       "flowsOf": "budget_education",
       "x": 947,
@@ -448,7 +448,7 @@
       "summary": "Water, waste, parks, housing programs, recreation and culture",
       "share": "budget_other/budget_total",
       "body": [
-        "Environmental protection took {budget_environment_all}, housing and community amenities {budget_housing_amenities_all} and recreation and culture {budget_recreation_all}, mostly through municipalities."
+        "Environmental protection took {budget_environment_all}, housing and community amenities {budget_housing_amenities_all} and recreation and culture {budget_recreation_all}."
       ],
       "flowsOf": "budget_other",
       "x": 623,
@@ -464,10 +464,10 @@
       "icon": "shield",
       "title": "Defence",
       "value": "{budget_defense}",
-      "summary": "Armed forces and equipment; all federal",
+      "summary": "Armed forces and equipment",
       "share": "budget_defense/budget_total",
       "body": [
-        "Defence is entirely federal: {budget_military_defence} for the military and {budget_foreign_military_aid} of military aid, mostly to Ukraine. In 2025 Ottawa raised spending to reach NATO's target of 2% of GDP, which counts more items (pensions, the Coast Guard) than this national-accounts measure."
+        "Federal defence spending was {split_defense_federal}: {budget_military_defence} for the military and {budget_foreign_military_aid} of military aid."
       ],
       "flowsOf": "budget_defense",
       "x": 1271,
@@ -559,8 +559,8 @@
       "summary": "Hospitals, schools, universities and public administration",
       "share": "va_public_services/va_total",
       "body": [
-        "Health care and social assistance added {va_health_social}, education {va_education} and public administration {va_public_admin_defence}. It is the biggest employer: {emp_public_services} jobs, {emp_hospitals} of them on hospital payrolls and {emp_schools} in schools.",
-        "Provinces run most of it: provincial administration employs {emp_provincial_admin} and local governments {emp_local_admin}, against {emp_federal_admin} in federal administration."
+        "Health care and social assistance added {va_health_social}, education {va_education} and public administration {va_public_admin_defence}. It has {emp_public_services} jobs, {emp_hospitals} of them on hospital payrolls and {emp_schools} in schools.",
+        "In public administration, provincial governments employs {emp_provincial_admin} and local governments {emp_local_admin} and the federal government {emp_federal_admin}."
       ],
       "effects": [
         {
@@ -656,7 +656,7 @@
       "share": "va_manufacturing/va_total",
       "body": [
         "Food added {va_mfg_food}, chemicals {va_mfg_chemicals}, oil refining {va_mfg_refining}, machinery {va_mfg_machinery}, primary metals {va_mfg_primary_metals}, aerospace {va_mfg_aerospace} and cars and parts {va_mfg_auto} (2023).",
-        "The car industry in southern Ontario (assembly plants of Toyota, Honda, GM, Ford and Stellantis, and parts makers) employs {emp_auto}. It is tightly bound to US plants: parts cross the border several times, so a dollar of car output uses {io_import_content_industry_auto} of imports. US tariffs on non-US content hit it hard in 2025."
+        "Motor vehicle assembly and parts employ {emp_auto} on payrolls; a dollar of car output uses {io_import_content_industry_auto} of imports."
       ],
       "effects": [
         {
@@ -726,7 +726,7 @@
       "summary": "Wholesalers, car dealers, grocers and other shops",
       "share": "va_wholesale_retail/va_total",
       "body": [
-        "Wholesale added {va_wholesale} and retail {va_retail}. Retail employs {emp_retail}, many part-time, which pulls down average pay.",
+        "Wholesale added {va_wholesale} and retail {va_retail}. Retail has {emp_retail} jobs.",
         "Ripple effects are for wholesale trade."
       ],
       "effects": [
@@ -868,8 +868,8 @@
       "summary": "Oil sands, conventional oil and gas, potash, gold, hydro power",
       "share": "va_mining_energy/va_total",
       "body": [
-        "Oil and gas extraction added {va_oil_gas} in 2023, {va_oil_sands} of it from the Alberta oil sands; mining {va_mining}, support services {va_mining_support} and utilities {va_utilities}, mostly hydro power. Statistics Canada's wider energy sector, with pipelines and refining, was {va_energy_share_pct} of value added.",
-        "It is capital-heavy and pays the highest wages, {wage_mining_energy} on average; oil and gas extraction pays {wage_oil_gas}. Provinces collect royalties on the resources: oil and gas royalties came to {oil_gas_royalties} (2025/26)."
+        "Oil and gas extraction added {va_oil_gas} in 2023, {va_oil_sands} of it from the Alberta oil sands; mining {va_mining}, support services {va_mining_support} and utilities {va_utilities}. Statistics Canada's wider energy sector, with pipelines and refining, was {va_energy_share_pct} of value added.",
+        "Average pay is {wage_mining_energy}, the highest of the industry cards; oil and gas extraction pays {wage_oil_gas}. Oil and gas royalties came to {oil_gas_royalties} (2025/26)."
       ],
       "effects": [
         {
@@ -939,7 +939,7 @@
       "summary": "Homes, roads and transit, pipelines and plants",
       "share": "va_construction/va_total",
       "body": [
-        "{emp_construction} jobs, many self-employed contractors. Housing is the biggest part: builders started {housing_starts_2025} homes in 2025, {housing_starts_apartments_2025} of them apartments."
+        "{emp_construction} jobs. Builders started {housing_starts_2025} homes in 2025, {housing_starts_apartments_2025} of them apartments."
       ],
       "effects": [
         {
@@ -1076,7 +1076,7 @@
       "summary": "Rail, trucking, pipelines, airlines, ports",
       "share": "va_transport/va_total",
       "body": [
-        "Trucking added {va_trucking}, airlines {va_air_transport}, rail (CN and CPKC) {va_rail} and pipelines {va_pipelines} (2023). Most trade with the US moves by truck, rail and pipeline."
+        "Trucking added {va_trucking}, airlines {va_air_transport}, rail, such as CN and CPKC, {va_rail} and pipelines {va_pipelines} (2023)."
       ],
       "effects": [
         {
@@ -1146,7 +1146,7 @@
       "summary": "Telecoms, software publishers, media, data centres",
       "share": "va_info_comm/va_total",
       "body": [
-        "Telecoms added {va_telecom}, software publishers {va_software_publishers} and data processing and hosting {va_data_hosting} (2023). Three national carriers (Bell, Rogers, Telus) dominate telecoms. IT consulting is counted in business services."
+        "Telecoms added {va_telecom}, software publishers {va_software_publishers} and data processing and hosting {va_data_hosting} (2023). IT consulting is counted in business services."
       ],
       "effects": [
         {
@@ -1252,10 +1252,10 @@
       "icon": "utensils-crossed",
       "title": "Hotels and restaurants",
       "value": "{va_accommodation_food}",
-      "summary": "Restaurants, cafés and hotels; many short part-time jobs",
+      "summary": "Restaurants, cafés and hotels",
       "share": "va_accommodation_food/va_total",
       "body": [
-        "Pay is the lowest of any industry, {wage_accommodation_food}, mostly because many jobs are part-time.",
+        "Average pay, {wage_accommodation_food}, is the lowest of the industry cards; it covers full- and part-time employees together.",
         "Foreign visitors and international students spent {exports_tourism} in Canada, a service export."
       ],
       "effects": [
@@ -1319,7 +1319,7 @@
       "icon": "wheat",
       "title": "Agriculture, forestry, fishing",
       "value": "{va_agriculture}",
-      "summary": "Grain and canola on the Prairies, livestock, forestry, fisheries",
+      "summary": "Grain and canola, livestock, forestry, fisheries",
       "share": "va_agriculture/va_total",
       "body": [
         "Crops added {va_crops}, livestock {va_animal}, forestry {va_forestry} and fishing {va_fishing} (2023). Canada exported {exports_wheat} of wheat and {exports_canola} of canola seed in 2025.",
@@ -1405,10 +1405,10 @@
       "icon": "droplet",
       "title": "Crude oil",
       "value": "{exports_crude_oil}",
-      "summary": "Mostly oil-sands bitumen piped to US refineries",
+      "summary": "Crude oil and bitumen",
       "share": "exports_crude_oil/exports_goods_trade_stats",
       "body": [
-        "Crude oil and bitumen, the largest single export. Most goes by pipeline to refineries in the US Midwest and Gulf Coast, which pay a discount for heavy Canadian crude; the Trans Mountain expansion, opened in 2024, lets more reach Pacific ports. Energy as a whole earned {exports_energy}."
+        "Energy products as a whole earned {exports_energy}."
       ],
       "x": 527,
       "y": 1350,
@@ -1440,9 +1440,6 @@
       "value": "{exports_motor_vehicles_parts}",
       "summary": "Passenger cars and light trucks {exports_cars_light_trucks}, parts {exports_auto_parts}",
       "share": "exports_motor_vehicles_parts/exports_goods_trade_stats",
-      "body": [
-        "Built in Ontario and sold almost entirely to the US, under CUSMA rules. From April 2025 the US charged 25% on the non-US content of Canadian-built cars."
-      ],
       "x": 1175,
       "y": 1350,
       "w": 300,
@@ -1458,9 +1455,6 @@
       "value": "{exports_metals_minerals}",
       "summary": "Gold {exports_gold}, aluminum {exports_aluminum}, steel {exports_steel}; ores and potash {exports_ores_minerals}",
       "share": "exports_metals_minerals/exports_goods_trade_stats",
-      "body": [
-        "Gold exports soared with the gold price. Steel and aluminum faced US tariffs of 25% from March 2025, raised to 50% in June."
-      ],
       "x": 203,
       "y": 1570,
       "w": 300,
@@ -1588,7 +1582,7 @@
       "summary": "What foreign visitors and international students spent in Canada",
       "share": "exports_tourism/svc_exp_total_its",
       "body": [
-        "Travel exports include the tuition and living costs of international students, which fell as Ottawa capped study permits in 2024-25."
+        "Travel exports include the tuition and living costs of international students."
       ],
       "x": 203,
       "y": 2010,
@@ -1621,7 +1615,7 @@
       "summary": "Cars and light trucks {imports_cars_light_trucks}, parts {imports_auto_parts}",
       "share": "imports_motor_vehicles_parts/imports_goods_trade_stats",
       "body": [
-        "The biggest import: parts for Ontario's assembly plants and finished vehicles, mostly from the US, Mexico and Japan."
+        "The largest import group shown here."
       ],
       "x": 1911,
       "y": 1350,
@@ -1681,7 +1675,7 @@
       "icon": "shopping-basket",
       "title": "Food and farm products",
       "value": "{imports_food_agri}",
-      "summary": "Fruit, vegetables and processed food, much from the US",
+      "summary": "Fruit, vegetables and processed food",
       "share": "imports_food_agri/imports_goods_trade_stats",
       "x": 1911,
       "y": 1570,
@@ -1711,11 +1705,8 @@
       "icon": "fuel",
       "title": "Oil and fuels",
       "value": "{imports_energy}",
-      "summary": "Crude oil {imports_crude_oil} for eastern refineries, refined fuels {imports_refined_petroleum}",
+      "summary": "Crude oil {imports_crude_oil}, refined fuels {imports_refined_petroleum}",
       "share": "imports_energy/imports_goods_trade_stats",
-      "body": [
-        "A big oil exporter still imports crude: refineries in Quebec and Atlantic Canada are far from western pipelines."
-      ],
       "x": 2559,
       "y": 1570,
       "w": 300,
@@ -1798,7 +1789,7 @@
       "icon": "plane",
       "title": "Travel abroad",
       "value": "{svc_imp_travel}",
-      "summary": "Canadians' spending on trips, mostly to the US",
+      "summary": "Canadians' spending on trips",
       "share": "svc_imp_travel/svc_imp_total_its",
       "body": [
         "Services by type come from StatCan's trade-in-services statistics."
@@ -1897,7 +1888,7 @@
       "summary": "New trucks, vans and SUVs alone {cons_new_trucks_suvs}",
       "share": "cons_vehicles/private_consumption",
       "body": [
-        "Canadians buy far more pickups and SUVs than cars: new passenger cars were only {cons_new_cars}."
+        "New trucks, vans and SUVs ({cons_new_trucks_suvs}) far outsold new passenger cars ({cons_new_cars})."
       ],
       "x": -512,
       "y": 141,
@@ -1945,7 +1936,7 @@
       "summary": "Drugs, dental and eye care that medicare does not cover",
       "share": "cons_health/private_consumption",
       "body": [
-        "Doctor and hospital care is paid by provincial plans (see the Health card); households pay for most prescription drugs, dental and vision care themselves or through workplace insurance."
+        "What households pay themselves, or through workplace insurance, for drugs, dental and vision care."
       ],
       "x": -512,
       "y": 361,
@@ -1978,7 +1969,7 @@
       "icon": "shirt",
       "title": "Clothing and footwear",
       "value": "{cons_clothing_footwear}",
-      "summary": "Mostly imported",
+      "summary": "Clothes and shoes",
       "share": "cons_clothing_footwear/private_consumption",
       "x": -836,
       "y": 581,
@@ -2088,9 +2079,6 @@
       "value": "{cons_social_work}",
       "summary": "Own payments for childcare {cons_childcare} and care",
       "share": "cons_social_work/private_consumption",
-      "body": [
-        "Most childcare is now subsidised under the federal-provincial $10-a-day program, so parents' own payments are small."
-      ],
       "x": -512,
       "y": 1021,
       "w": 300,
@@ -2106,7 +2094,7 @@
       "value": "{owner_households_share_2023}",
       "summary": "of families own their home (2023); {mortgage_payers_share_of_owners_2023} of owners still have a mortgage",
       "body": [
-        "Survey of Financial Security 2023. The 2021 Census put the homeownership rate at {owner_households_share_2021}, down from 69% in 2011 as prices outran incomes."
+        "Survey of Financial Security 2023. The 2021 Census put the homeownership rate at {owner_households_share_2021}."
       ],
       "x": -1256,
       "y": 1445,
@@ -2137,7 +2125,7 @@
       "value": "{household_housing_debt}",
       "summary": "owed at the end of 2025; plus {household_heloc} on home equity lines of credit",
       "body": [
-        "Households owe {household_debt_to_income} of their disposable income, among the highest ratios in the G7."
+        "Households owe {household_debt_to_income} of their disposable income."
       ],
       "x": -608,
       "y": 1445,
@@ -2152,9 +2140,9 @@
       "icon": "landmark",
       "title": "Owed to banks",
       "value": "{household_mortgage_debt_banks}",
-      "summary": "{mortgage_bank_share} of mortgages; mostly the Big Six",
+      "summary": "{mortgage_bank_share} of mortgages",
       "body": [
-        "Mortgages with less than 20% down must be insured, mostly by the federal Crown corporation CMHC, so the government carries much of the default risk."
+        "Mortgages above {max_ltv_rule} of the home's value must be insured; {new_mortgages_insured_share} of new bank mortgage money in 2025 was insured."
       ],
       "x": -1256,
       "y": 1665,
@@ -2202,7 +2190,7 @@
       "value": "{renewals_facing_higher_payments}",
       "summary": "of mortgages renewing in 2025-26 face higher payments (Bank of Canada)",
       "body": [
-        "Canadian mortgages are usually fixed for five years but paid off over 25 or 30, so they renew at the going rate. Many were taken out at record-low rates in 2020-21; the Bank of Canada expected payments on renewal to rise {renewal_payment_increase_2025} on average in 2025, and about 15-20% for five-year fixed loans. Mortgage payments took {mortgage_debt_service_ratio} of disposable income."
+        "{mortgages_3to5y_fixed_share} of bank mortgages are on 3-to-5-year fixed terms and renew at the going rate. The Bank of Canada expected payments on renewal to rise {renewal_payment_increase_2025} on average in 2025, and about {renewal_payment_increase_5y_fixed} for five-year fixed loans. Mortgage payments took {mortgage_debt_service_ratio} of disposable income."
       ],
       "x": -1256,
       "y": 1885,
@@ -2217,7 +2205,7 @@
       "icon": "gauge",
       "title": "Borrowing rules",
       "value": "{stress_test_floor}",
-      "summary": "stress-test floor: buyers must qualify at 5.25% or their rate plus 2 points",
+      "summary": "stress-test floor: uninsured buyers must qualify at this rate or their contract rate plus 2 points, whichever is higher",
       "body": [
         "Buyers can put down as little as {min_down_payment} on homes up to {insured_mortgage_price_cap} with insurance; above {max_ltv_rule} loan-to-value, insurance is required. Since December 2024 first-time buyers can stretch insured mortgages to {max_amortization_first_buyers}."
       ],
@@ -2236,7 +2224,7 @@
       "value": "{home_avg_price_2025}",
       "summary": "average sale price, December 2025 (CREA); {home_sales_2025} homes sold in 2025",
       "body": [
-        "An average home costs {mortgage_years_pay_total} of average pay, from {mortgage_years_pay_mining_energy} in oil, gas and mining to {mortgage_years_pay_accommodation_food} in hotels and restaurants. CREA's price index was down 4% over 2025."
+        "An average home costs {mortgage_years_pay_total} of average pay, from {mortgage_years_pay_mining_energy} in oil, gas and mining to {mortgage_years_pay_accommodation_food} in hotels and restaurants."
       ],
       "x": -608,
       "y": 1885,
@@ -2270,7 +2258,7 @@
       "value": "{housing_starts_2025}",
       "summary": "homes started in 2025, {housing_starts_apartments_2025} of them apartments",
       "body": [
-        "Most new homes are now rental and condo apartments; single-detached starts were {housing_starts_single_2025}. Population growth after 2022 outpaced building, pushing up rents."
+        "Apartments were {housing_starts_apartments_2025} of starts; single-detached homes {housing_starts_single_2025}."
       ],
       "x": -932,
       "y": 2105,
@@ -2304,9 +2292,8 @@
       "value": "{ai_core_capital_2025}",
       "summary": "estimated venture money for Canadian AI companies in 2025; Ottawa pledged {ai_compute_strategy} for computing power",
       "body": [
-        "Canada helped invent modern AI: deep-learning pioneers worked in Toronto and Montreal, and the Vector, Mila and Amii institutes train researchers. Turning that into companies is harder.",
         "Venture investors put {vc_invested_2025} into Canadian start-ups in 2025 (CVCA, industry data). In one law firm's sample of deals, AI companies took {ai_core_share_of_capital} of the dollars, so roughly {ai_core_capital_2025} may have gone to AI; our estimate.",
-        "Budget 2024 set aside {ai_budget_2024_package} for AI over several years, {ai_compute_strategy} of it for computing power, including {cohere_compute_support} for the Toronto model maker Cohere. It is not 2025 spending."
+        "Budget 2024 set aside {ai_budget_2024_package} for AI over several years, {ai_compute_strategy} of it for computing power, including {cohere_compute_support} for the model maker Cohere. It is not 2025 spending."
       ],
       "stats": [
         {
@@ -2342,7 +2329,7 @@
       "value": "{svc_imp_ict}",
       "summary": "of IT, cloud and information services bought abroad in 2025; licence payments {svc_imp_ip_charges}",
       "body": [
-        "Most AI tools Canadian firms use run on US clouds and models. Imports of IT and information services were {svc_imp_ict} in 2025, though Canada also sells more of them abroad ({svc_exp_ict}).",
+        "Imports of IT and information services were {svc_imp_ict} in 2025, though Canada also sells more of them abroad ({svc_exp_ict}).",
         "Canada pays {svc_imp_ip_charges} a year for licences and royalties and earns only {svc_exp_ip_charges}. Computers, phones and electronic equipment worth {imports_electronics} were imported.",
         "Foreign owners of companies in Canada earned {fdi_income_payments} in 2025."
       ],
@@ -2483,7 +2470,7 @@
       ],
       "value": "government_interest_payments_total",
       "valueBack": "general_government_deficit",
-      "note": "Interest paid by all governments in calendar 2025 and their net borrowing. Federal and provincial bonds are held by banks, pension funds, insurers, the Bank of Canada and investors abroad."
+      "note": "Interest paid by all governments in calendar 2025 and their net borrowing."
     },
     {
       "id": "business-credit",
@@ -2543,21 +2530,7 @@
         "{fdi_into_country}"
       ],
       "value": "fdi_into_country",
-      "note": "Foreign direct investment into Canada in 2025, mostly reinvested earnings and takeovers. Canadian firms invested {country_fdi_abroad} abroad, {country_fdi_abroad_us} of it in the US."
-    },
-    {
-      "id": "pensions-abroad",
-      "from": "banks:bottom@0.5",
-      "to": "rest-of-world:bottom@0.5",
-      "tone": "violet",
-      "bend": 420,
-      "kind": "detail",
-      "reveal": true,
-      "labelAt": 0.5,
-      "label": [
-        "pension money invested abroad"
-      ],
-      "note": "CPP Investments ({cpp_investments_assets_2026}) and the big public pension funds invest most of their money outside Canada, in shares, infrastructure and real estate; their foreign earnings are part of direct investment income received ({fdi_income_received})."
+      "note": "Foreign direct investment into Canada in 2025. Canadian firms invested {country_fdi_abroad} abroad, {country_fdi_abroad_us} of it in the US."
     },
     {
       "id": "budget-detail",
@@ -2641,7 +2614,7 @@
         "old age {budget_old_age}; families {budget_family_children}; EI {budget_unemployment}"
       ],
       "labelAt": 0.42,
-      "note": "Fiscal year 2025/26, all governments consolidated (COFOG subfunctions). The subfunction totals include the programs' own staff and administration. Mostly cash: OAS and GIS, CPP and QPP pensions, the Canada Child Benefit and EI; family spending also includes subsidised childcare."
+      "note": "Fiscal year 2025/26, all governments consolidated (COFOG subfunctions). The subfunction totals include the programs' own staff and administration. Includes OAS and GIS, CPP and QPP pensions, the Canada Child Benefit and EI; family spending also includes subsidised childcare."
     },
     {
       "id": "b-welfare-to-businesses",
@@ -2671,7 +2644,7 @@
       "label": [
         "hospitals {budget_hospitals}; public health {budget_public_health}"
       ],
-      "note": "Fiscal year 2025/26, all governments consolidated (COFOG subfunctions). The subfunction totals include the programs' own staff and administration. Hospitals are publicly funded and counted as government; their staff are in public services."
+      "note": "Fiscal year 2025/26, all governments consolidated (COFOG subfunctions). The subfunction totals include the programs' own staff and administration."
     },
     {
       "id": "b-health-to-businesses",
@@ -2686,7 +2659,7 @@
         "doctors and clinics {budget_outpatient}; drugs {budget_medical_products}"
       ],
       "labelAt": 0.42,
-      "note": "Fiscal year 2025/26, all governments consolidated (COFOG subfunctions). The subfunction totals include the programs' own staff and administration. Most doctors are self-employed and bill provincial health plans; drugs and devices are bought from pharmacies and manufacturers."
+      "note": "Fiscal year 2025/26, all governments consolidated (COFOG subfunctions). The subfunction totals include the programs' own staff and administration."
     },
     {
       "id": "b-education-schools",
@@ -2702,7 +2675,7 @@
       "label": [
         "schools {budget_primary_secondary}; universities {budget_university}; colleges {budget_college}"
       ],
-      "note": "Fiscal year 2025/26, all governments consolidated (COFOG subfunctions). The subfunction totals include the programs' own staff and administration. Public schools, colleges and universities, mostly provincial."
+      "note": "Fiscal year 2025/26, all governments consolidated (COFOG subfunctions). The subfunction totals include the programs' own staff and administration. Public schools, colleges and universities."
     },
     {
       "id": "b-admin-to-households",
@@ -2718,7 +2691,7 @@
         "police {budget_police}; courts {budget_law_courts}; prisons {budget_prisons}"
       ],
       "labelAt": 0.42,
-      "note": "Fiscal year 2025/26, all governments consolidated (COFOG subfunctions). The subfunction totals include the programs' own staff and administration. Mostly the pay of police officers, court and prison staff."
+      "note": "Fiscal year 2025/26, all governments consolidated (COFOG subfunctions). The subfunction totals include the programs' own staff and administration."
     },
     {
       "id": "b-economic-to-businesses",
@@ -2743,9 +2716,9 @@
       "kind": "detail",
       "reveal": true,
       "label": [
-        "roads and transit built by contractors"
+        "transport {budget_transport}"
       ],
-      "note": "Transport infrastructure ({budget_transport}) is built mostly by construction firms."
+      "note": "Transport spending by all governments, fiscal year 2025/26."
     },
     {
       "id": "b-other-to-businesses",
@@ -2761,7 +2734,7 @@
         "waste {budget_waste}; water {budget_water}; culture {budget_culture}"
       ],
       "labelAt": 0.42,
-      "note": "Fiscal year 2025/26, all governments consolidated (COFOG subfunctions). The subfunction totals include the programs' own staff and administration. Mostly municipal services."
+      "note": "Fiscal year 2025/26, all governments consolidated (COFOG subfunctions). The subfunction totals include the programs' own staff and administration."
     },
     {
       "id": "b-defense-to-businesses",
@@ -2796,9 +2769,9 @@
       "kind": "detail",
       "reveal": true,
       "label": [
-        "pays for public services"
+        "public pay {split_total_wages}"
       ],
-      "note": "Public administration, public schools, universities and hospitals are funded by government, mostly provinces."
+      "note": "Compensation of all government employees, fiscal year 2025/26."
     },
     {
       "id": "link-banks-finance",
@@ -2807,9 +2780,9 @@
       "kind": "detail",
       "reveal": true,
       "label": [
-        "the industry behind it"
+        "value added {va_finance}"
       ],
-      "note": "Banks, insurers and asset managers are the finance industry: value added {va_finance} (2023)."
+      "note": "Banks, insurers and asset managers are the finance industry (value added 2023)."
     },
     {
       "id": "link-infocomm-hightech",
@@ -2818,7 +2791,7 @@
       "kind": "detail",
       "reveal": true,
       "label": [
-        "part of tech"
+        "telecoms {va_telecom}"
       ],
       "note": "Telecoms, software publishing and data hosting are part of the ICT sector, with IT services and electronics."
     },
@@ -3245,7 +3218,7 @@
       "kind": "detail",
       "reveal": true,
       "label": [
-        "visitors pay"
+        "visitors pay {exports_tourism}"
       ],
       "note": "Spending by foreign visitors and students in hotels, restaurants, shops and colleges counts as a service export ({exports_tourism})."
     },
@@ -3256,9 +3229,9 @@
       "kind": "detail",
       "reveal": true,
       "label": [
-        "parts in, cars out"
+        "imported parts {imports_auto_parts}"
       ],
-      "note": "Parts are imported for Ontario's assembly plants ({imports_auto_parts}) and finished cars sent back to the US; a dollar of car output uses {io_import_content_industry_auto} of imports."
+      "note": "Imports of tires, engines and parts ({imports_auto_parts}); a dollar of car output uses {io_import_content_industry_auto} of imports."
     },
     {
       "id": "link-energy-oil",
@@ -3267,9 +3240,9 @@
       "kind": "detail",
       "reveal": true,
       "label": [
-        "east imports, west exports"
+        "crude imports {imports_crude_oil}"
       ],
-      "note": "Eastern refineries import crude ({imports_crude_oil}) while western crude is exported ({exports_crude_oil})."
+      "note": "Canada imports crude ({imports_crude_oil}) while exporting {exports_crude_oil}."
     },
     {
       "id": "trade-link-households-m-travel",
@@ -3278,7 +3251,7 @@
       "kind": "detail",
       "reveal": true,
       "label": [
-        "the same trips, counted as imports"
+        "travel imports {svc_imp_travel}"
       ],
       "note": "Residents' spending abroad is part of household consumption ({cons_abroad}) and appears in trade in services as travel imports ({svc_imp_travel}); the two measures differ."
     },
@@ -3496,9 +3469,9 @@
       "kind": "detail",
       "tone": "violet",
       "label": [
-        "mostly imported"
+        "clothing imports {imports_clothing}"
       ],
-      "note": "Most clothing and footwear is imported ({imports_clothing} in 2025) and sold through Canadian shops."
+      "note": "Imports of clothing, 2025."
     },
     {
       "id": "sp-s-vehicles-imports",
@@ -3509,9 +3482,9 @@
       "kind": "detail",
       "tone": "violet",
       "label": [
-        "many imported"
+        "car imports {imports_cars_light_trucks}"
       ],
-      "note": "Canada imported {imports_cars_light_trucks} of cars and light trucks in 2025 while exporting {exports_cars_light_trucks} built in Ontario."
+      "note": "Canada imported {imports_cars_light_trucks} of cars and light trucks in 2025 and exported {exports_cars_light_trucks}."
     },
     {
       "id": "mg-banks-new",
@@ -3531,7 +3504,7 @@
       "kind": "detail",
       "reveal": true,
       "label": [
-        "the Big Six lend"
+        "mortgages {household_mortgage_debt_banks}"
       ],
       "note": "Chartered banks held {household_mortgage_debt_banks} of residential mortgages at the end of 2025."
     },
@@ -3544,7 +3517,7 @@
       "label": [
         "renew at today's rates"
       ],
-      "note": "{mortgages_3to5y_fixed_share} of bank mortgages outstanding are on 3-to-5-year fixed terms; the Bank of Canada cut its rate to {policy_rate_year_end}, which softened the payment shock."
+      "note": "{mortgages_3to5y_fixed_share} of bank mortgages outstanding are on 3-to-5-year fixed terms; the Bank of Canada's policy rate was {policy_rate_year_end} at the end of 2025."
     },
     {
       "id": "mg-gov-rules",
@@ -3553,9 +3526,9 @@
       "kind": "detail",
       "reveal": true,
       "label": [
-        "sets the rules, insures through CMHC"
+        "insurance above {max_ltv_rule} of value"
       ],
-      "note": "OSFI sets the stress test for federally regulated lenders; the Department of Finance sets mortgage-insurance rules, and CMHC, a Crown corporation, is the main insurer."
+      "note": "Mortgages above {max_ltv_rule} of the home's value must be insured; uninsured buyers must qualify at {stress_test_floor} or their contract rate plus 2 points."
     },
     {
       "id": "mg-build-construction",
@@ -3564,7 +3537,7 @@
       "kind": "detail",
       "reveal": true,
       "label": [
-        "builders"
+        "housing investment {residential_investment}"
       ],
       "note": "Housing investment was {residential_investment} in 2025, including renovations and ownership transfer costs."
     },
@@ -3581,7 +3554,7 @@
         "estimate"
       ],
       "value": "ai_core_capital_2025",
-      "note": "Rough estimate: CVCA's 2025 venture total ({vc_invested_2025}) times the AI share in Osler's deal sample ({ai_core_share_of_capital}). Much of the money comes from US investors."
+      "note": "Rough estimate: CVCA's 2025 venture total ({vc_invested_2025}) times the AI share in Osler's deal sample ({ai_core_share_of_capital})."
     },
     {
       "id": "ai-money-in-link",
@@ -3940,7 +3913,7 @@
             }
           ],
           "body": [
-            "Many builders are self-employed; exposure covers all jobs, but the what-if wage part covers employees only."
+            "Exposure covers all jobs, but the what-if wage part covers employees only."
           ]
         },
         "i-wholesale": {
@@ -4152,7 +4125,7 @@
             }
           ],
           "body": [
-            "Many farm managers are counted as exposed managers, which lifts the share."
+            "Farm managers count as exposed managers."
           ]
         },
         "i-realestate": {
@@ -4200,7 +4173,7 @@
             }
           ],
           "body": [
-            "Most exposed jobs here are teachers, nurses, doctors and managers, whom AI is more likely to help than replace. Left out of the what-if totals: public services are measured by what they cost, so time AI saves does not show up as GDP."
+            "The IMF framework counts professionals such as teachers, nurses and doctors as more likely helped than replaced. Left out of the what-if totals: public services are measured by what they cost, so time AI saves does not show up as GDP."
           ]
         },
         "i-hightech": {
@@ -4258,7 +4231,7 @@
         "government": {
           "barText": "AI package: {ai_budget_2024_package}, multi-year",
           "body": [
-            "Budget 2024 set aside {ai_budget_2024_package} for AI over several years, {ai_compute_strategy} of it for computing capacity. Workers in AI-exposed jobs pay about {ai_income_tax_exposed} of income tax (estimate), so changes in their pay matter for the budget, mostly through the provinces' and Ottawa's shared income-tax base."
+            "Budget 2024 set aside {ai_budget_2024_package} for AI over several years, {ai_compute_strategy} of it for computing capacity. Workers in AI-exposed jobs pay about {ai_income_tax_exposed} of income tax (estimate), so changes in their pay matter for the budget."
           ],
           "stats": [
             {
@@ -4288,7 +4261,7 @@
             "i-hightech"
           ],
           "body": [
-            "Canadian start-ups raised {vc_invested_2025} of venture capital in 2025, and AI companies took a large share; roughly {ai_core_capital_2025} by our estimate. Ottawa pledged {ai_compute_strategy} over five years for computing power.",
+            "Canadian start-ups raised {vc_invested_2025} of venture capital in 2025; roughly {ai_core_capital_2025} went to AI companies by our estimate. Ottawa pledged {ai_compute_strategy} over five years for computing power.",
             "Canada's tech sector added {va_hightech} in 2023, {va_hightech_share_pct} of value added."
           ],
           "stats": [
@@ -4486,7 +4459,7 @@
         "note": "A scenario, not a forecast: one year, first round only. It leaves out job losses, prices and who captures the gain. Value added is 2023 (the latest at current prices) and wages 2025. The wage part uses gross payroll earnings; the operating surplus excludes the self-employed. Real estate, public services and tech are left out of the totals (see their cards)."
       },
       "method": [
-        "Exposure: Statistics Canada's national estimate (2021 Census, IMF complementarity-adjusted index): {ai_exposed_share_total} exposed, {statcan_ai_high_exposure_low_complementarity} at risk. By industry: our estimate, classing 2021 Census occupations (NOC major groups) by industry with the same approach; nationally it gives about 61% exposed and 33% at risk, close to StatCan's figures, but industry shares are rough.",
+        "Exposure: Statistics Canada's national estimate (2021 Census, IMF complementarity-adjusted index): {ai_exposed_share_total} exposed, {statcan_ai_high_exposure_low_complementarity} at risk. By industry: our estimate, classing 2021 Census occupations (NOC major groups) by industry with the same approach; industry shares are rough.",
         "Exposure measures what AI could technically do, not what it will do to jobs.",
         "Funding: CVCA (venture capital) and Osler's deal sample (AI share), industry data; federal AI funding from Budget 2024.",
         "Firms using AI: Statistics Canada's Canadian Survey on Business Conditions, second quarter of 2025 and 2026.",
