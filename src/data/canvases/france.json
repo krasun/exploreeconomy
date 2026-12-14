@@ -1,0 +1,4833 @@
+{
+  "slug": "france",
+  "title": "France",
+  "description": "Sectors of the French economy and the money flowing between them, from official 2025 data.",
+  "dataset": "france-2025",
+  "caption": "2025 · GDP {gdp_nominal}",
+  "nodes": [
+    {
+      "id": "government",
+      "title": "Government",
+      "icon": "landmark",
+      "x": 700,
+      "y": 0,
+      "w": 470,
+      "h": 210,
+      "summary": "The state, local authorities and the Sécurité sociale. Spends {public_spending_pct_gdp} of GDP, among the highest in the EU",
+      "body": [
+        "In 2025 general government took in {general_government_total_revenue} and spent {general_government_total_expenditure}, a deficit of {general_government_deficit} ({general_government_deficit_pct_gdp} of GDP, against {deficit_pct_gdp_eu27} across the EU). Gross debt reached {gross_public_debt}, {gross_public_debt_pct_gdp} of GDP; {debt_held_by_non_residents} of it is held abroad.",
+        "Spending was {public_spending_pct_gdp} of GDP against an EU average of {public_spending_pct_gdp_eu27}, second only to Finland in 2025. Taxes and social contributions took {tax_burden_pct_gdp_eurostat} of GDP on Eurostat's measure, the highest in the EU (EU {tax_burden_pct_gdp_eu27}). INSEE's own count of compulsory levies is {total_tax_revenue}, {tax_burden_pct_gdp} of GDP.",
+        "The biggest revenues are social contributions ({cotisations_sociales}, of which employers pay {cotisations_employeurs}), VAT ({vat}), the CSG, a flat levy on almost all income ({csg}), income tax ({income_tax_ir}) and corporate tax ({corporate_tax}). Social protection is mostly paid from contributions and the CSG through the Sécurité sociale, which runs pensions, health insurance and family benefits: {social_security_expenditure} of spending in 2025.",
+        "The basic Sécurité sociale schemes ended 2025 at {securite_sociale_balance_robss_fsv}; health insurance alone at {securite_sociale_balance_maladie}. Past social deficits are repaid by CADES, funded by the CRDS levy: it paid off {cades_debt_amortised_2025} in 2025 and still owes {cades_debt_remaining}."
+      ],
+      "stats": [
+        {
+          "label": "Spending",
+          "value": "{general_government_total_expenditure}"
+        },
+        {
+          "label": "Revenue",
+          "value": "{general_government_total_revenue}"
+        },
+        {
+          "label": "Deficit",
+          "value": "{general_government_deficit_pct_gdp} of GDP"
+        },
+        {
+          "label": "Spending, share of GDP",
+          "value": "{public_spending_pct_gdp} (EU {public_spending_pct_gdp_eu27})"
+        },
+        {
+          "label": "Taxes and contributions, share of GDP",
+          "value": "{tax_burden_pct_gdp_eurostat} (EU {tax_burden_pct_gdp_eu27})"
+        },
+        {
+          "label": "Gross debt",
+          "value": "{gross_public_debt_pct_gdp} of GDP"
+        },
+        {
+          "label": "Interest paid",
+          "value": "{government_interest_payments_total}"
+        },
+        {
+          "label": "Defence, NATO definition",
+          "value": "{defense_expenditure}"
+        }
+      ],
+      "effects": [
+        {
+          "label": "Leaks abroad as imports",
+          "value": "{io_import_content_government_consumption}"
+        },
+        {
+          "label": "Stays as French value added",
+          "value": "{io_domestic_va_share_government_consumption}"
+        },
+        {
+          "label": "Ends up as wages",
+          "value": "{io_compensation_share_government_consumption}"
+        },
+        {
+          "label": "Jobs supported",
+          "value": "{io_jobs_per_million_government_consumption}",
+          "note": "head counts, 2022 prices"
+        },
+        {
+          "label": "€1 more public spending → GDP",
+          "value": "{multiplier_public_spending_mesange}",
+          "note": "INSEE–DG Trésor Mésange model, first year"
+        },
+        {
+          "label": "€1 more public investment → GDP",
+          "value": "{multiplier_public_investment_mesange}",
+          "note": "INSEE–DG Trésor Mésange model, first year"
+        },
+        {
+          "label": "€1 more VAT → GDP",
+          "value": "{multiplier_vat_mesange}",
+          "note": "INSEE–DG Trésor Mésange model, first year"
+        },
+        {
+          "label": "€1 more CSG → GDP",
+          "value": "{multiplier_csg_mesange}",
+          "note": "INSEE–DG Trésor Mésange model, first year"
+        }
+      ],
+      "effectsNote": "Per euro of government consumption. Ratios from the 2022 input-output table (Eurostat, product by product; the latest for France), including supply chains. Jobs are head counts, part-timers and the self-employed included, at 2022 prices; in full-time equivalents they are lower. Multipliers are first-year results of the Mésange model (INSEE and DG Trésor, 2017), simulations rather than measured effects; a tax multiplier is the effect of raising that tax.",
+      "people": "{general_government_employees} work in the civil service (end of 2024)"
+    },
+    {
+      "id": "households",
+      "title": "Households",
+      "icon": "users",
+      "x": 0,
+      "y": 420,
+      "w": 470,
+      "h": 220,
+      "summary": "They earn, spend, pay the CSG and contributions, and save in Livret A accounts and life insurance",
+      "body": [
+        "{population_mean} people live in France and {employed_persons} work, {self_employed_persons} of them self-employed. Unemployment averaged {unemployment_rate} in 2025. The minimum wage (SMIC) was {smic_monthly_gross_2025} gross for a full-time month; the median full-time private-sector employee took home {median_wage_net_2025} net.",
+        "Households spent {private_consumption}, {private_consumption%gdp_nominal} of GDP, and saved {household_saving_rate} of their disposable income, one of the highest rates in Europe. Their savings sit mostly in tax-free regulated accounts ({household_regulated_savings}: the Livret A, LDDS, LEP and home-savings plans) and life insurance ({assurance_vie_outstanding}).",
+        "Pensions are mostly pay-as-you-go: today's workers' contributions pay today's pensioners through the Sécurité sociale and the supplementary schemes, {pensions_total_spending} in 2025, {pensions_total_spending_pct_gdp} of GDP. Private pension funds are small.",
+        "They owe {household_debt}, {household_housing_debt} of it in home loans, against a net worth of {household_net_worth}, most of it in homes and land."
+      ],
+      "stats": [
+        {
+          "label": "Population",
+          "value": "{population_mean}"
+        },
+        {
+          "label": "Employed",
+          "value": "{employed_persons}"
+        },
+        {
+          "label": "Unemployment rate",
+          "value": "{unemployment_rate}"
+        },
+        {
+          "label": "Consumption",
+          "value": "{private_consumption}"
+        },
+        {
+          "label": "GDP per person",
+          "value": "{gdp_per_capita}"
+        },
+        {
+          "label": "Saving rate",
+          "value": "{household_saving_rate}"
+        },
+        {
+          "label": "Household debt",
+          "value": "{household_debt}"
+        },
+        {
+          "label": "Life insurance savings",
+          "value": "{assurance_vie_outstanding}"
+        }
+      ],
+      "effects": [
+        {
+          "label": "Leaks abroad as imports",
+          "value": "{io_import_content_private_consumption}"
+        },
+        {
+          "label": "Stays as French value added",
+          "value": "{io_domestic_va_share_private_consumption}"
+        },
+        {
+          "label": "Ends up as wages",
+          "value": "{io_compensation_share_private_consumption}"
+        },
+        {
+          "label": "Jobs supported",
+          "value": "{io_jobs_per_million_private_consumption}",
+          "note": "head counts, 2022 prices"
+        },
+        {
+          "label": "their spending → imports",
+          "value": "{private_consumption*io_import_content_private_consumption}"
+        }
+      ],
+      "effectsNote": "Per euro households spend. Ratios from the 2022 input-output table (Eurostat, product by product; the latest for France), including supply chains. Jobs are head counts, part-timers and the self-employed included, at 2022 prices; in full-time equivalents they are lower. Taxes on imported products count as taxes here, not imports.",
+      "people": "{employed_persons} employed of {population_mean} people"
+    },
+    {
+      "id": "businesses",
+      "title": "Businesses",
+      "icon": "factory",
+      "x": 1400,
+      "y": 420,
+      "w": 470,
+      "h": 220,
+      "summary": "From farms and bakeries to Airbus, LVMH, TotalEnergies and EDF",
+      "body": [
+        "Businesses paid {compensation_of_employees_business_sector} to employees, including employers' social contributions, which are high in France. Their operating surplus, which includes the income of the self-employed, was {gross_operating_surplus_and_mixed_income}.",
+        "Besides corporate tax ({corporate_tax}) they pay taxes on production that do not depend on profit: payroll taxes ({payroll_taxes}), property tax, the CFE and CVAE local business taxes and the C3S turnover levy. In 2025 the largest companies also paid a one-off corporate tax surcharge of {corporate_tax_exceptional_contribution}.",
+        "Foreign-controlled firms made {foreign_controlled_va_share} of business value added in 2024. About {emp_temp_agencies} people work through temp agencies and are counted in business services, not where they work."
+      ],
+      "stats": [
+        {
+          "label": "Pay to employees",
+          "value": "{compensation_of_employees_business_sector}"
+        },
+        {
+          "label": "Operating surplus",
+          "value": "{gross_operating_surplus_and_mixed_income}"
+        },
+        {
+          "label": "Exports",
+          "value": "{exports_goods_services}"
+        },
+        {
+          "label": "Bank credit",
+          "value": "{business_bank_credit}"
+        },
+        {
+          "label": "Debt (loans and bonds)",
+          "value": "{business_debt}"
+        },
+        {
+          "label": "Foreign-controlled share of value added",
+          "value": "{foreign_controlled_va_share}"
+        }
+      ],
+      "effects": [
+        {
+          "label": "Leaks abroad as imports",
+          "value": "{io_import_content_investment}"
+        },
+        {
+          "label": "Stays as French value added",
+          "value": "{io_domestic_va_share_investment}"
+        },
+        {
+          "label": "Ends up as wages",
+          "value": "{io_compensation_share_investment}"
+        },
+        {
+          "label": "Jobs supported",
+          "value": "{io_jobs_per_million_investment}",
+          "note": "head counts, 2022 prices"
+        },
+        {
+          "label": "€1 more employer contributions → GDP",
+          "value": "{multiplier_employer_contributions_mesange}",
+          "note": "INSEE–DG Trésor Mésange model, first year"
+        }
+      ],
+      "effectsNote": "Per euro of investment. Ratios from the 2022 input-output table (Eurostat, product by product; the latest for France), including supply chains. Jobs are head counts, part-timers and the self-employed included, at 2022 prices; in full-time equivalents they are lower. Multipliers are first-year results of the Mésange model (INSEE and DG Trésor, 2017), simulations rather than measured effects; a tax multiplier is the effect of raising that tax.",
+      "people": "{employed_persons} at work in all industries, {self_employed_persons} self-employed"
+    },
+    {
+      "id": "banks",
+      "title": "Banks, savings and the Caisse des dépôts",
+      "icon": "vault",
+      "x": 700,
+      "y": 860,
+      "w": 470,
+      "h": 210,
+      "summary": "Mutual banks lend at fixed rates; Livret A savings fund social housing through the Caisse des dépôts",
+      "body": [
+        "Interest rates are set in Frankfurt. The European Central Bank's deposit facility rate was {policy_rate_year_end} at the end of 2025. The Banque de France supervises banks through the ACPR, and the High Council for Financial Stability (HCSF) caps how much households may borrow.",
+        "Banks lent {bank_credit_nonfinancial_private} to French households and firms: {household_housing_debt} in home loans and {business_bank_credit} to companies. Almost all home loans are at fixed rates ({mortgage_fixed_rate_share_stock} of the stock), so rate rises reach borrowers only through new loans; new loans cost {mortgage_rate_new_dec_2025} in December 2025.",
+        "Households keep {livret_a_ldds_outstanding} in Livret A and LDDS accounts, tax-free and with a rate set by the state: {livret_a_rate_jan_2025} at the start of 2025, cut to {livret_a_rate_aug_2025} in August. {livret_a_ldds_centralised} of it is passed to the savings fund of the Caisse des dépôts, a public financial institution, which lends it for social housing and local projects ({fonds_epargne_loans_outstanding} outstanding).",
+        "Life insurance (assurance-vie), the other big savings product, holds {assurance_vie_outstanding}; most of it is invested in bonds, including French government debt."
+      ],
+      "stats": [
+        {
+          "label": "ECB deposit rate, end-2025",
+          "value": "{policy_rate_year_end}"
+        },
+        {
+          "label": "Bank credit to the private sector",
+          "value": "{bank_credit_nonfinancial_private}"
+        },
+        {
+          "label": "Home loans outstanding",
+          "value": "{household_housing_debt}"
+        },
+        {
+          "label": "New home loans",
+          "value": "{new_mortgages}"
+        },
+        {
+          "label": "Livret A and LDDS",
+          "value": "{livret_a_ldds_outstanding}"
+        },
+        {
+          "label": "Life insurance",
+          "value": "{assurance_vie_outstanding}"
+        }
+      ],
+      "people": "{mortgage_households_count} households repaying a home loan; {bank_employees} bank staff"
+    },
+    {
+      "id": "rest-of-world",
+      "title": "Rest of the world",
+      "icon": "globe",
+      "tone": "violet",
+      "x": 1400,
+      "y": 860,
+      "w": 470,
+      "h": 210,
+      "summary": "Buys {exports_goods_services} of French goods and services, {exports_goods_services%gdp_nominal} of GDP, and sells {imports_goods_services} to France",
+      "body": [
+        "France buys more goods than it sells: customs put the 2025 goods deficit at {trade_balance_goods_customs}, mostly energy ({trade_balance_energy}) and manufactured goods such as cars, electronics and clothing. Aircraft ({trade_balance_aerospace} surplus), perfumes and cosmetics ({trade_balance_perfumes_cosmetics}) and wine and spirits ({trade_balance_beverages}) earn the most.",
+        "Services earn a surplus of {services_balance}, led by tourism: foreign visitors spent {exports_tourism}. France also sold {electricity_net_exports_twh} more electricity than it bought, a record, thanks to its nuclear plants.",
+        "Income flows run France's way: {primary_income_received_abroad} came in from abroad, including {cross_border_workers_compensation_received} of pay earned by cross-border workers in Switzerland, Luxembourg and elsewhere, and {primary_income_paid_abroad} went out. Money sent abroad by migrants and to the EU budget makes the secondary income account negative ({secondary_income_balance}). The current account was {current_account_balance}.",
+        "The EU buys {exports_goods_share_eu} of French goods: Germany ({exports_goods_share_germany}), Italy ({exports_goods_share_italy}) and Spain ({exports_goods_share_spain}) most. China sells France {imports_goods_from_china} and buys {exports_goods_to_china}."
+      ],
+      "stats": [
+        {
+          "label": "Exports",
+          "value": "{exports_goods_services}"
+        },
+        {
+          "label": "Imports",
+          "value": "{imports_goods_services}"
+        },
+        {
+          "label": "Goods balance (customs)",
+          "value": "{trade_balance_goods_customs}"
+        },
+        {
+          "label": "Services balance",
+          "value": "{services_balance}"
+        },
+        {
+          "label": "Current account",
+          "value": "{current_account_balance}"
+        },
+        {
+          "label": "Net income from abroad",
+          "value": "{primary_income_balance}"
+        },
+        {
+          "label": "FDI into France",
+          "value": "{fdi_into_country}"
+        }
+      ],
+      "effects": [
+        {
+          "label": "Leaks abroad as imports",
+          "value": "{io_import_content_exports}"
+        },
+        {
+          "label": "Stays as French value added",
+          "value": "{io_domestic_va_share_exports}"
+        },
+        {
+          "label": "Ends up as wages",
+          "value": "{io_compensation_share_exports}"
+        },
+        {
+          "label": "Jobs supported",
+          "value": "{io_jobs_per_million_exports}",
+          "note": "head counts, 2022 prices"
+        },
+        {
+          "label": "exports → imports used to make them",
+          "value": "{exports_goods_services*io_import_content_exports}"
+        }
+      ],
+      "effectsNote": "Per euro of exports. Ratios from the 2022 input-output table (Eurostat, product by product; the latest for France), including supply chains. Jobs are head counts, part-timers and the self-employed included, at 2022 prices; in full-time equivalents they are lower. 2022 was an energy-crisis year, so import content is a few points higher than usual."
+    },
+    {
+      "id": "b-welfare",
+      "variant": "item",
+      "group": "budget",
+      "tone": "blue",
+      "icon": "hand-heart",
+      "title": "Social protection",
+      "x": 299,
+      "y": -628,
+      "value": "{budget_welfare}",
+      "summary": "Pensions, family benefits, unemployment insurance, housing benefit, RSA, disability",
+      "share": "budget_welfare/budget_total",
+      "body": [
+        "Old age, mostly pensions, took {budget_old_age}, the largest single item of public spending. Families and children {budget_family_children}, unemployment {budget_unemployment}, sickness and disability {budget_sickness_disability}, housing benefit {budget_housing_benefits} and support against poverty, such as the RSA minimum income, {budget_social_exclusion}.",
+        "Counting all schemes, pensions cost {pensions_total_spending}, {pensions_total_spending_pct_gdp} of GDP (pensions council, COR). The pension branch of the Sécurité sociale ended 2025 at {securite_sociale_balance_vieillesse}.",
+        "{split_welfare_in_kind_care} is care and services given in kind, such as home help for the elderly and disabled; it is booked as a benefit to households but paid to providers."
+      ],
+      "flowsOf": "budget_welfare",
+      "effects": [
+        {
+          "label": "wages spent by households → imports",
+          "value": "{split_welfare_wages*io_import_content_private_consumption}",
+          "note": "if all spent"
+        },
+        {
+          "label": "€1 more public spending → GDP",
+          "value": "{multiplier_public_spending_mesange}",
+          "note": "INSEE–DG Trésor Mésange model, first year"
+        }
+      ],
+      "effectsNote": "Split by type of spending: INSEE national accounts, 2025. Multipliers are first-year results of the Mésange model (INSEE and DG Trésor, 2017), simulations rather than measured effects; a tax multiplier is the effect of raising that tax.",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "b-health",
+      "variant": "item",
+      "group": "budget",
+      "tone": "blue",
+      "icon": "heart-pulse",
+      "title": "Health",
+      "x": 623,
+      "y": -628,
+      "value": "{budget_health}",
+      "summary": "Hospitals, doctors and medicines paid by health insurance (Assurance maladie)",
+      "share": "budget_health/budget_total",
+      "body": [
+        "Public hospitals are government, so their staff are the wage part ({split_health_wages}). Care from private doctors, clinics and pharmacies that health insurance reimburses, {split_health_in_kind_care}, is booked as a benefit in kind to households; on this map it goes to the providers in public services.",
+        "Hospitals took {budget_hospitals}, outpatient care {budget_outpatient_care} and medicines and medical goods {budget_medical_products}. Parliament set the health spending target (ONDAM) at {ondam_2025}; health insurance's balance was {securite_sociale_balance_maladie}.",
+        "Households also pay {cons_health} themselves, much of it refunded by top-up insurance (mutuelles)."
+      ],
+      "flowsOf": "budget_health",
+      "effects": [
+        {
+          "label": "wages spent by households → imports",
+          "value": "{split_health_wages*io_import_content_private_consumption}",
+          "note": "if all spent"
+        },
+        {
+          "label": "€1 more public spending → GDP",
+          "value": "{multiplier_public_spending_mesange}",
+          "note": "INSEE–DG Trésor Mésange model, first year"
+        }
+      ],
+      "effectsNote": "Split by type of spending: INSEE national accounts, 2025. Multipliers are first-year results of the Mésange model (INSEE and DG Trésor, 2017), simulations rather than measured effects; a tax multiplier is the effect of raising that tax.",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "b-education",
+      "variant": "item",
+      "group": "budget",
+      "tone": "blue",
+      "icon": "graduation-cap",
+      "title": "Education",
+      "x": 947,
+      "y": -628,
+      "value": "{budget_education}",
+      "summary": "Schools, universities, teachers paid by the state",
+      "share": "budget_education/budget_total",
+      "body": [
+        "Teachers, including those at private Catholic schools under contract with the state, are paid by the state, so wages are most of it ({split_education_wages}). Primary schools took {budget_primary_education}, secondary {budget_secondary_education} and universities {budget_tertiary_education}."
+      ],
+      "flowsOf": "budget_education",
+      "effects": [
+        {
+          "label": "wages spent by households → imports",
+          "value": "{split_education_wages*io_import_content_private_consumption}",
+          "note": "if all spent"
+        },
+        {
+          "label": "€1 more public spending → GDP",
+          "value": "{multiplier_public_spending_mesange}",
+          "note": "INSEE–DG Trésor Mésange model, first year"
+        }
+      ],
+      "effectsNote": "Split by type of spending: INSEE national accounts, 2025. Multipliers are first-year results of the Mésange model (INSEE and DG Trésor, 2017), simulations rather than measured effects; a tax multiplier is the effect of raising that tax.",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "b-admin",
+      "variant": "item",
+      "group": "budget",
+      "tone": "blue",
+      "icon": "scale",
+      "title": "Administration and public order",
+      "x": 1271,
+      "y": -628,
+      "value": "{budget_public_order}",
+      "summary": "Police and gendarmerie, courts, prisons, tax office, research, local councils",
+      "share": "budget_public_order/budget_total",
+      "body": [
+        "The police and gendarmerie cost {budget_police} and the courts {budget_justice_courts}. Basic research, such as the CNRS, is counted here: {budget_basic_research}. Official statistics also put interest on the public debt under general services; here it is shown on its own."
+      ],
+      "flowsOf": "budget_public_order",
+      "effects": [
+        {
+          "label": "wages spent by households → imports",
+          "value": "{split_public_order_wages*io_import_content_private_consumption}",
+          "note": "if all spent"
+        },
+        {
+          "label": "€1 more public spending → GDP",
+          "value": "{multiplier_public_spending_mesange}",
+          "note": "INSEE–DG Trésor Mésange model, first year"
+        }
+      ],
+      "effectsNote": "Split by type of spending: INSEE national accounts, 2025. Multipliers are first-year results of the Mésange model (INSEE and DG Trésor, 2017), simulations rather than measured effects; a tax multiplier is the effect of raising that tax.",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "b-economic",
+      "variant": "item",
+      "group": "budget",
+      "tone": "blue",
+      "icon": "train-front",
+      "title": "Economy and transport",
+      "x": 299,
+      "y": -408,
+      "value": "{budget_infrastructure}",
+      "summary": "Rail, roads, energy support, farming, business subsidies",
+      "share": "budget_infrastructure/budget_total",
+      "body": [
+        "Transport took {budget_transport}, of which {budget_transport_infrastructure} was investment in roads and rail. Subsidies and other transfers to businesses came to {split_infrastructure_transfers_business}, including support for hiring apprentices and energy."
+      ],
+      "flowsOf": "budget_infrastructure",
+      "effects": [
+        {
+          "label": "wages spent by households → imports",
+          "value": "{split_infrastructure_wages*io_import_content_private_consumption}",
+          "note": "if all spent"
+        },
+        {
+          "label": "€1 more public investment → GDP",
+          "value": "{multiplier_public_investment_mesange}",
+          "note": "INSEE–DG Trésor Mésange model, first year"
+        }
+      ],
+      "effectsNote": "Split by type of spending: INSEE national accounts, 2025. Multipliers are first-year results of the Mésange model (INSEE and DG Trésor, 2017), simulations rather than measured effects; a tax multiplier is the effect of raising that tax.",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "b-other",
+      "variant": "item",
+      "group": "budget",
+      "tone": "blue",
+      "icon": "trees",
+      "title": "Environment, housing, culture",
+      "x": 623,
+      "y": -408,
+      "value": "{budget_other}",
+      "summary": "Waste and water, housing and towns, sport, culture and media",
+      "share": "budget_other/budget_total",
+      "body": [
+        "Environmental protection took {budget_environment}, housing and community amenities {budget_housing_community} and recreation, culture and public broadcasting {budget_culture_recreation}."
+      ],
+      "flowsOf": "budget_other",
+      "effects": [
+        {
+          "label": "wages spent by households → imports",
+          "value": "{split_other_wages*io_import_content_private_consumption}",
+          "note": "if all spent"
+        },
+        {
+          "label": "€1 more public investment → GDP",
+          "value": "{multiplier_public_investment_mesange}",
+          "note": "INSEE–DG Trésor Mésange model, first year"
+        }
+      ],
+      "effectsNote": "Split by type of spending: INSEE national accounts, 2025. Multipliers are first-year results of the Mésange model (INSEE and DG Trésor, 2017), simulations rather than measured effects; a tax multiplier is the effect of raising that tax.",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "b-defense",
+      "variant": "item",
+      "group": "budget",
+      "tone": "blue",
+      "icon": "shield",
+      "title": "Defence",
+      "x": 947,
+      "y": -408,
+      "value": "{budget_defense}",
+      "summary": "Armed forces, nuclear deterrent, equipment",
+      "share": "budget_defense/budget_total",
+      "body": [
+        "National accounts put defence at {budget_defense}. NATO's wider definition, which adds military pensions and the gendarmerie's military tasks, gives {defense_expenditure}, {defense_pct_gdp_nato} of GDP. The 2024–2030 military programming law (LPM) budgeted {defense_budget_lpm_2025} for 2025, without pensions.",
+        "{military_personnel} military personnel (2024). Most equipment is bought from French firms such as Dassault, Thales, Safran and Naval Group, which also sold {arms_export_orders} of arms abroad in 2025 (orders)."
+      ],
+      "flowsOf": "budget_defense",
+      "effects": [
+        {
+          "label": "wages spent by households → imports",
+          "value": "{split_defense_wages*io_import_content_private_consumption}",
+          "note": "if all spent"
+        },
+        {
+          "label": "€1 more public spending → GDP",
+          "value": "{multiplier_public_spending_mesange}",
+          "note": "INSEE–DG Trésor Mésange model, first year"
+        }
+      ],
+      "effectsNote": "Split by type of spending: INSEE national accounts, 2025. Multipliers are first-year results of the Mésange model (INSEE and DG Trésor, 2017), simulations rather than measured effects; a tax multiplier is the effect of raising that tax.",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "b-interest",
+      "variant": "item",
+      "group": "budget",
+      "tone": "blue",
+      "icon": "percent",
+      "title": "Interest",
+      "x": 1271,
+      "y": -408,
+      "value": "{budget_interest}",
+      "summary": "On French government bonds (OATs) and other public debt",
+      "share": "budget_interest/budget_total",
+      "body": [
+        "Interest cost {interest_pct_gdp} of GDP. About {debt_held_by_non_residents} of the debt is held abroad and {debt_held_by_banque_de_france} by the Banque de France after the ECB's bond buying, so a large part of the interest leaves the country."
+      ],
+      "flowsOf": "budget_interest",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "i-hightech",
+      "variant": "item",
+      "group": "industries",
+      "tone": "amber",
+      "icon": "cpu",
+      "title": "High-tech",
+      "x": 2082,
+      "y": 31,
+      "value": "{va_hightech}",
+      "share": "va_hightech/va_total",
+      "summary": "Pharma, electronics, telecoms, IT and R&D; {va_hightech_share_pct} of GDP, without aerospace",
+      "body": [
+        "France has no official high-tech series. This estimate applies the OECD list of high-tech industries used for Israel (pharmaceuticals, electronics, telecoms, IT services and scientific R&D) to INSEE industry data. It cuts across the other cards and is not added to the total.",
+        "Aircraft making is high-tech too, but 2025 data do not separate it from car making; aerospace and other transport equipment added {va_mfg_aerospace} in 2024.",
+        "{employees_hightech} employees (2024) earn on average {wage_hightech} a month gross, against {wage_total} across all industries."
+      ],
+      "effects": [
+        {
+          "label": "Closest proxy: ICT import content",
+          "value": "{io_import_content_industry_ict}"
+        },
+        {
+          "label": "Closest proxy: ICT French value added",
+          "value": "{io_domestic_va_share_industry_ict}"
+        },
+        {
+          "label": "Years of pay for an average home loan",
+          "value": "{mortgage_years_pay_hightech}",
+          "note": "gross pay per employee"
+        }
+      ],
+      "effectsNote": "High-tech is not separate in the input-output table; information and communication is shown. 2022 input-output table (Eurostat), including supply chains. Home loan: the average new home loan of 2025 (ACPR) ÷ a year of average gross pay per employee here.",
+      "people": "{employees_hightech} employees · {wage_hightech}",
+      "stats": [
+        {
+          "label": "Employees (2024)",
+          "value": "{employees_hightech}"
+        },
+        {
+          "label": "Average gross pay",
+          "value": "{wage_hightech}"
+        },
+        {
+          "label": "Wage bill",
+          "value": "{wagebill_hightech}"
+        },
+        {
+          "label": "Share of GDP",
+          "value": "{va_hightech_share_pct}"
+        }
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "i-manufacturing",
+      "variant": "item",
+      "group": "industries",
+      "tone": "green",
+      "icon": "factory",
+      "title": "Manufacturing",
+      "x": 2406,
+      "y": 251,
+      "value": "{va_manufacturing}",
+      "summary": "Aircraft, food and drink, chemicals, cosmetics, pharma, cars",
+      "share": "va_manufacturing/va_total",
+      "body": [
+        "Food and drink, the largest branch, added {va_mfg_food}, wine and spirits {va_mfg_beverages} of it (2024). Transport equipment added {va_mfg_transport_equipment}: aircraft, engines and other transport equipment {va_mfg_aerospace} with {emp_mfg_aerospace} workers (2024), cars only {va_mfg_motor_vehicles}.",
+        "Chemicals and cosmetics added {va_mfg_chemicals}, pharmaceuticals {va_mfg_pharma}, metals {va_mfg_metals}, electronics {va_mfg_electronics} and leather goods {va_mfg_leather} (2024). The aerospace industry association counts {emp_aerospace_gifas_2025} jobs and {aerospace_exports_gifas_2025} of exports for its members in 2025."
+      ],
+      "effects": [
+        {
+          "label": "Import content",
+          "value": "{io_import_content_industry_manufacturing}"
+        },
+        {
+          "label": "French value added",
+          "value": "{io_domestic_va_share_industry_manufacturing}"
+        },
+        {
+          "label": "Wages",
+          "value": "{io_compensation_share_industry_manufacturing}"
+        },
+        {
+          "label": "Jobs supported",
+          "value": "{io_jobs_per_million_industry_manufacturing}",
+          "note": "head counts, 2022 prices"
+        },
+        {
+          "label": "Output multiplier",
+          "value": "{io_output_multiplier_industry_manufacturing}"
+        },
+        {
+          "label": "Years of pay for an average home loan",
+          "value": "{mortgage_years_pay_manufacturing}",
+          "note": "gross pay per employee"
+        }
+      ],
+      "effectsNote": "Per euro of final demand for this industry's products. 2022 input-output table (Eurostat, product by product), including supply chains; jobs are head counts at 2022 prices. Home loan: the average new home loan of 2025 (ACPR) ÷ a year of average gross pay per employee here.",
+      "people": "{emp_manufacturing} employed · {wage_manufacturing}",
+      "stats": [
+        {
+          "label": "Employed (incl. self-employed)",
+          "value": "{emp_manufacturing}"
+        },
+        {
+          "label": "Employees",
+          "value": "{empjobs_manufacturing}"
+        },
+        {
+          "label": "Average gross pay per employee",
+          "value": "{wage_manufacturing}"
+        },
+        {
+          "label": "Wages and salaries",
+          "value": "{wagebill_manufacturing}"
+        },
+        {
+          "label": "Bank credit, end-2025",
+          "value": "{credit_manufacturing}"
+        }
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "i-wholesale",
+      "variant": "item",
+      "group": "industries",
+      "tone": "green",
+      "icon": "store",
+      "title": "Wholesale and retail",
+      "x": 2730,
+      "y": 251,
+      "value": "{va_wholesale_retail}",
+      "summary": "Hypermarkets, wholesalers, car dealers and shops",
+      "share": "va_wholesale_retail/va_total",
+      "body": [
+        "Retail added {va_retail}, wholesale {va_wholesale} and car sales and repair {va_motor_trade}. Ripple effects are for wholesale trade."
+      ],
+      "effects": [
+        {
+          "label": "Import content",
+          "value": "{io_import_content_industry_wholesale}"
+        },
+        {
+          "label": "French value added",
+          "value": "{io_domestic_va_share_industry_wholesale}"
+        },
+        {
+          "label": "Wages",
+          "value": "{io_compensation_share_industry_wholesale}"
+        },
+        {
+          "label": "Jobs supported",
+          "value": "{io_jobs_per_million_industry_wholesale}",
+          "note": "head counts, 2022 prices"
+        },
+        {
+          "label": "Output multiplier",
+          "value": "{io_output_multiplier_industry_wholesale}"
+        },
+        {
+          "label": "Years of pay for an average home loan",
+          "value": "{mortgage_years_pay_wholesale_retail}",
+          "note": "gross pay per employee"
+        }
+      ],
+      "effectsNote": "Per euro of final demand for this industry's products. 2022 input-output table (Eurostat, product by product), including supply chains; jobs are head counts at 2022 prices. Home loan: the average new home loan of 2025 (ACPR) ÷ a year of average gross pay per employee here.",
+      "people": "{emp_wholesale_retail} employed · {wage_wholesale_retail}",
+      "stats": [
+        {
+          "label": "Employed (incl. self-employed)",
+          "value": "{emp_wholesale_retail}"
+        },
+        {
+          "label": "Employees",
+          "value": "{empjobs_wholesale_retail}"
+        },
+        {
+          "label": "Average gross pay per employee",
+          "value": "{wage_wholesale_retail}"
+        },
+        {
+          "label": "Wages and salaries",
+          "value": "{wagebill_wholesale_retail}"
+        },
+        {
+          "label": "Bank credit, end-2025",
+          "value": "{credit_wholesale_retail}"
+        }
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "i-business",
+      "variant": "item",
+      "group": "industries",
+      "tone": "green",
+      "icon": "briefcase",
+      "title": "Business services",
+      "x": 2730,
+      "y": 31,
+      "value": "{va_business_services}",
+      "summary": "Consulting, engineering, law, R&D, temp agencies, cleaning",
+      "share": "va_business_services/va_total",
+      "body": [
+        "Professional services (law, accounting, consulting, engineering, R&D, head offices) added {va_professional}, R&D alone {va_rnd}; administrative and support services {va_admin_support}.",
+        "Temp agencies added {va_temp_agencies} (2024). Their {emp_temp_agencies} workers are counted here, not in the factories, warehouses and building sites where they work. Ripple effects are for professional services."
+      ],
+      "effects": [
+        {
+          "label": "Import content",
+          "value": "{io_import_content_industry_professional_scientific}"
+        },
+        {
+          "label": "French value added",
+          "value": "{io_domestic_va_share_industry_professional_scientific}"
+        },
+        {
+          "label": "Wages",
+          "value": "{io_compensation_share_industry_professional_scientific}"
+        },
+        {
+          "label": "Jobs supported",
+          "value": "{io_jobs_per_million_industry_professional_scientific}",
+          "note": "head counts, 2022 prices"
+        },
+        {
+          "label": "Output multiplier",
+          "value": "{io_output_multiplier_industry_professional_scientific}"
+        },
+        {
+          "label": "Years of pay for an average home loan",
+          "value": "{mortgage_years_pay_business_services}",
+          "note": "gross pay per employee"
+        }
+      ],
+      "effectsNote": "Per euro of final demand for this industry's products. 2022 input-output table (Eurostat, product by product), including supply chains; jobs are head counts at 2022 prices. Home loan: the average new home loan of 2025 (ACPR) ÷ a year of average gross pay per employee here.",
+      "people": "{emp_business_services} employed · {wage_business_services}",
+      "stats": [
+        {
+          "label": "Employed (incl. self-employed)",
+          "value": "{emp_business_services}"
+        },
+        {
+          "label": "Employees",
+          "value": "{empjobs_business_services}"
+        },
+        {
+          "label": "Average gross pay per employee",
+          "value": "{wage_business_services}"
+        },
+        {
+          "label": "Wages and salaries",
+          "value": "{wagebill_business_services}"
+        },
+        {
+          "label": "Bank credit, end-2025",
+          "value": "{credit_business_services}"
+        }
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "i-public",
+      "variant": "item",
+      "group": "industries",
+      "tone": "green",
+      "icon": "graduation-cap",
+      "title": "Public services",
+      "x": 2406,
+      "y": 31,
+      "value": "{va_public_services}",
+      "summary": "Public administration, defence, schools, hospitals and care",
+      "share": "va_public_services/va_total",
+      "body": [
+        "Public administration and defence added {va_public_admin_defence}, education {va_education}, health {va_health} and social care {va_social_care}.",
+        "Most hospitals are public; private clinics, GPs and specialists are paid largely by health insurance. The biggest employer in France: {emp_public_services} people, many of them civil servants."
+      ],
+      "effects": [
+        {
+          "label": "Years of pay for an average home loan",
+          "value": "{mortgage_years_pay_public_services}",
+          "note": "gross pay per employee"
+        }
+      ],
+      "effectsNote": "No input-output ratios for this industry on its own. Home loan: the average new home loan of 2025 (ACPR) ÷ a year of average gross pay per employee here.",
+      "people": "{emp_public_services} employed · {wage_public_services}",
+      "stats": [
+        {
+          "label": "Employed (incl. self-employed)",
+          "value": "{emp_public_services}"
+        },
+        {
+          "label": "Employees",
+          "value": "{empjobs_public_services}"
+        },
+        {
+          "label": "Average gross pay per employee",
+          "value": "{wage_public_services}"
+        },
+        {
+          "label": "Wages and salaries",
+          "value": "{wagebill_public_services}"
+        },
+        {
+          "label": "Bank credit, end-2025",
+          "value": "{credit_public_household_services}"
+        }
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "i-realestate",
+      "variant": "item",
+      "group": "industries",
+      "tone": "green",
+      "icon": "building",
+      "title": "Real estate",
+      "x": 2082,
+      "y": 251,
+      "value": "{va_real_estate}",
+      "summary": "Landlords, social housing bodies, agents, and the rent owners would pay themselves",
+      "share": "va_real_estate/va_total",
+      "body": [
+        "Includes {va_ownership_dwellings} of imputed rent (2024), what owner-occupiers would pay if they rented their own homes.",
+        "Real estate firms, including social landlords (HLM) and the property holding companies (SCI) many families use, owe banks {credit_real_estate}, {credit_real_estate%credit_total_business} of all bank credit to businesses."
+      ],
+      "effects": [
+        {
+          "label": "Years of pay for an average home loan",
+          "value": "{mortgage_years_pay_real_estate}",
+          "note": "gross pay per employee"
+        }
+      ],
+      "effectsNote": "No input-output ratios for this industry on its own. Home loan: the average new home loan of 2025 (ACPR) ÷ a year of average gross pay per employee here.",
+      "people": "{emp_real_estate} employed · {wage_real_estate}",
+      "stats": [
+        {
+          "label": "Employed (incl. self-employed)",
+          "value": "{emp_real_estate}"
+        },
+        {
+          "label": "Employees",
+          "value": "{empjobs_real_estate}"
+        },
+        {
+          "label": "Average gross pay per employee",
+          "value": "{wage_real_estate}"
+        },
+        {
+          "label": "Wages and salaries",
+          "value": "{wagebill_real_estate}"
+        },
+        {
+          "label": "Bank credit, end-2025",
+          "value": "{credit_real_estate}"
+        }
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "i-construction",
+      "variant": "item",
+      "group": "industries",
+      "tone": "green",
+      "icon": "hard-hat",
+      "title": "Construction",
+      "x": 2082,
+      "y": 471,
+      "value": "{va_construction}",
+      "summary": "Homes, roads, railways, renovation; many small builders",
+      "share": "va_construction/va_total",
+      "body": [
+        "{emp_construction} people work in construction, {empjobs_construction} of them employees; the rest are self-employed craftsmen, whose income counts as profit, not wages. Housing starts were {housing_starts_2025} in 2025, low after the 2023–2024 slump."
+      ],
+      "effects": [
+        {
+          "label": "Import content",
+          "value": "{io_import_content_industry_construction}"
+        },
+        {
+          "label": "French value added",
+          "value": "{io_domestic_va_share_industry_construction}"
+        },
+        {
+          "label": "Wages",
+          "value": "{io_compensation_share_industry_construction}"
+        },
+        {
+          "label": "Jobs supported",
+          "value": "{io_jobs_per_million_industry_construction}",
+          "note": "head counts, 2022 prices"
+        },
+        {
+          "label": "Output multiplier",
+          "value": "{io_output_multiplier_industry_construction}"
+        },
+        {
+          "label": "Years of pay for an average home loan",
+          "value": "{mortgage_years_pay_construction}",
+          "note": "gross pay per employee"
+        }
+      ],
+      "effectsNote": "Per euro of final demand for this industry's products. 2022 input-output table (Eurostat, product by product), including supply chains; jobs are head counts at 2022 prices. Home loan: the average new home loan of 2025 (ACPR) ÷ a year of average gross pay per employee here.",
+      "people": "{emp_construction} employed · {wage_construction}",
+      "stats": [
+        {
+          "label": "Employed (incl. self-employed)",
+          "value": "{emp_construction}"
+        },
+        {
+          "label": "Employees",
+          "value": "{empjobs_construction}"
+        },
+        {
+          "label": "Average gross pay per employee",
+          "value": "{wage_construction}"
+        },
+        {
+          "label": "Wages and salaries",
+          "value": "{wagebill_construction}"
+        },
+        {
+          "label": "Bank credit, end-2025",
+          "value": "{credit_construction}"
+        }
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "i-finance",
+      "variant": "item",
+      "group": "industries",
+      "tone": "green",
+      "icon": "landmark",
+      "title": "Finance and insurance",
+      "x": 2082,
+      "y": 691,
+      "value": "{va_finance}",
+      "summary": "Banks, insurers, mutuals, asset managers",
+      "share": "va_finance/va_total",
+      "body": [
+        "Banks added {va_banking}, insurance {va_insurance} and asset managers and other financial services {va_finance_auxiliary} (2024). Mutual and cooperative groups such as Crédit Agricole, BPCE and Crédit Mutuel dominate retail banking. The savings these firms manage are on the Banks, savings and Caisse des dépôts card."
+      ],
+      "effects": [
+        {
+          "label": "Import content",
+          "value": "{io_import_content_industry_finance}"
+        },
+        {
+          "label": "French value added",
+          "value": "{io_domestic_va_share_industry_finance}"
+        },
+        {
+          "label": "Wages",
+          "value": "{io_compensation_share_industry_finance}"
+        },
+        {
+          "label": "Jobs supported",
+          "value": "{io_jobs_per_million_industry_finance}",
+          "note": "head counts, 2022 prices"
+        },
+        {
+          "label": "Output multiplier",
+          "value": "{io_output_multiplier_industry_finance}"
+        },
+        {
+          "label": "Years of pay for an average home loan",
+          "value": "{mortgage_years_pay_finance}",
+          "note": "gross pay per employee"
+        }
+      ],
+      "effectsNote": "Per euro of final demand for this industry's products. 2022 input-output table (Eurostat, product by product), including supply chains; jobs are head counts at 2022 prices. Home loan: the average new home loan of 2025 (ACPR) ÷ a year of average gross pay per employee here.",
+      "people": "{emp_finance} employed · {wage_finance}",
+      "stats": [
+        {
+          "label": "Employed (incl. self-employed)",
+          "value": "{emp_finance}"
+        },
+        {
+          "label": "Employees",
+          "value": "{empjobs_finance}"
+        },
+        {
+          "label": "Average gross pay per employee",
+          "value": "{wage_finance}"
+        },
+        {
+          "label": "Wages and salaries",
+          "value": "{wagebill_finance}"
+        }
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "i-infocomm",
+      "variant": "item",
+      "group": "industries",
+      "tone": "green",
+      "icon": "network",
+      "title": "Information and communication",
+      "x": 2406,
+      "y": 471,
+      "value": "{va_info_comm}",
+      "summary": "Software, IT services, telecoms, publishing, media",
+      "share": "va_info_comm/va_total",
+      "body": [
+        "IT services added {va_it_services}, telecoms {va_telecom} and publishing and media {va_publishing_media}. The core of the high-tech estimate."
+      ],
+      "effects": [
+        {
+          "label": "Import content",
+          "value": "{io_import_content_industry_ict}"
+        },
+        {
+          "label": "French value added",
+          "value": "{io_domestic_va_share_industry_ict}"
+        },
+        {
+          "label": "Wages",
+          "value": "{io_compensation_share_industry_ict}"
+        },
+        {
+          "label": "Jobs supported",
+          "value": "{io_jobs_per_million_industry_ict}",
+          "note": "head counts, 2022 prices"
+        },
+        {
+          "label": "Output multiplier",
+          "value": "{io_output_multiplier_industry_ict}"
+        },
+        {
+          "label": "Years of pay for an average home loan",
+          "value": "{mortgage_years_pay_info_comm}",
+          "note": "gross pay per employee"
+        }
+      ],
+      "effectsNote": "Per euro of final demand for this industry's products. 2022 input-output table (Eurostat, product by product), including supply chains; jobs are head counts at 2022 prices. Home loan: the average new home loan of 2025 (ACPR) ÷ a year of average gross pay per employee here.",
+      "people": "{emp_info_comm} employed · {wage_info_comm}",
+      "stats": [
+        {
+          "label": "Employed (incl. self-employed)",
+          "value": "{emp_info_comm}"
+        },
+        {
+          "label": "Employees",
+          "value": "{empjobs_info_comm}"
+        },
+        {
+          "label": "Average gross pay per employee",
+          "value": "{wage_info_comm}"
+        },
+        {
+          "label": "Wages and salaries",
+          "value": "{wagebill_info_comm}"
+        },
+        {
+          "label": "Bank credit, end-2025",
+          "value": "{credit_info_comm}"
+        }
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "i-transport",
+      "variant": "item",
+      "group": "industries",
+      "tone": "green",
+      "icon": "truck",
+      "title": "Transport and logistics",
+      "x": 2730,
+      "y": 471,
+      "value": "{va_transport}",
+      "summary": "SNCF, Air France, CMA CGM, trucking, warehouses, post",
+      "share": "va_transport/va_total",
+      "body": [
+        "Land transport added {va_land_transport}, warehousing and logistics {va_warehousing_logistics}, air transport {va_air_transport}, shipping {va_water_transport} and post {va_postal} (2024).",
+        "French carriers sold {svc_exp_transport} of transport services abroad; Marseille-based CMA CGM is one of the world's largest shipping lines."
+      ],
+      "effects": [
+        {
+          "label": "Import content",
+          "value": "{io_import_content_industry_transport}"
+        },
+        {
+          "label": "French value added",
+          "value": "{io_domestic_va_share_industry_transport}"
+        },
+        {
+          "label": "Wages",
+          "value": "{io_compensation_share_industry_transport}"
+        },
+        {
+          "label": "Jobs supported",
+          "value": "{io_jobs_per_million_industry_transport}",
+          "note": "head counts, 2022 prices"
+        },
+        {
+          "label": "Output multiplier",
+          "value": "{io_output_multiplier_industry_transport}"
+        },
+        {
+          "label": "Years of pay for an average home loan",
+          "value": "{mortgage_years_pay_transport}",
+          "note": "gross pay per employee"
+        }
+      ],
+      "effectsNote": "Per euro of final demand for this industry's products. 2022 input-output table (Eurostat, product by product), including supply chains; jobs are head counts at 2022 prices. Home loan: the average new home loan of 2025 (ACPR) ÷ a year of average gross pay per employee here.",
+      "people": "{emp_transport} employed · {wage_transport}",
+      "stats": [
+        {
+          "label": "Employed (incl. self-employed)",
+          "value": "{emp_transport}"
+        },
+        {
+          "label": "Employees",
+          "value": "{empjobs_transport}"
+        },
+        {
+          "label": "Average gross pay per employee",
+          "value": "{wage_transport}"
+        },
+        {
+          "label": "Wages and salaries",
+          "value": "{wagebill_transport}"
+        },
+        {
+          "label": "Bank credit, end-2025",
+          "value": "{credit_transport}"
+        }
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "i-mining",
+      "variant": "item",
+      "group": "industries",
+      "tone": "green",
+      "icon": "atom",
+      "title": "Energy and mining",
+      "x": 2406,
+      "y": 911,
+      "value": "{va_mining_energy}",
+      "summary": "EDF's nuclear plants, power and gas grids; little mining",
+      "share": "va_mining_energy/va_total",
+      "body": [
+        "Electricity and gas supply added {va_energy_supply}; mining only {va_mining}. Nuclear plants made {electricity_nuclear_twh} of the {electricity_production_twh} of electricity generated in 2025 ({electricity_nuclear_share}).",
+        "Ripple effects are for electricity and gas in 2022, when gas imports were at crisis prices and the nuclear fleet was down for repairs, so import content is far above normal."
+      ],
+      "effects": [
+        {
+          "label": "Import content",
+          "value": "{io_import_content_industry_energy}"
+        },
+        {
+          "label": "French value added",
+          "value": "{io_domestic_va_share_industry_energy}"
+        },
+        {
+          "label": "Wages",
+          "value": "{io_compensation_share_industry_energy}"
+        },
+        {
+          "label": "Jobs supported",
+          "value": "{io_jobs_per_million_industry_energy}",
+          "note": "head counts, 2022 prices"
+        },
+        {
+          "label": "Output multiplier",
+          "value": "{io_output_multiplier_industry_energy}"
+        },
+        {
+          "label": "Years of pay for an average home loan",
+          "value": "{mortgage_years_pay_mining_energy}",
+          "note": "gross pay per employee"
+        }
+      ],
+      "effectsNote": "Per euro of final demand for this industry's products. 2022 input-output table (Eurostat, product by product), including supply chains; jobs are head counts at 2022 prices. Home loan: the average new home loan of 2025 (ACPR) ÷ a year of average gross pay per employee here.",
+      "people": "{emp_mining_energy} employed · {wage_mining_energy}",
+      "stats": [
+        {
+          "label": "Employed (incl. self-employed)",
+          "value": "{emp_mining_energy}"
+        },
+        {
+          "label": "Employees",
+          "value": "{empjobs_mining_energy}"
+        },
+        {
+          "label": "Average gross pay per employee",
+          "value": "{wage_mining_energy}"
+        },
+        {
+          "label": "Wages and salaries",
+          "value": "{wagebill_mining_energy}"
+        },
+        {
+          "label": "Bank credit, end-2025",
+          "value": "{credit_mining_energy_water}"
+        }
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "i-other",
+      "variant": "item",
+      "group": "industries",
+      "tone": "green",
+      "icon": "layers",
+      "title": "Other industries",
+      "x": 2406,
+      "y": 691,
+      "value": "{va_other}",
+      "summary": "Water and waste, arts, sport, recreation, hairdressers and other services",
+      "share": "va_other/va_total",
+      "body": [
+        "Water supply and waste added {va_utilities_water_waste}, arts and recreation {va_arts_recreation} and other personal services {va_other_services}."
+      ],
+      "effects": [
+        {
+          "label": "Years of pay for an average home loan",
+          "value": "{mortgage_years_pay_other}",
+          "note": "gross pay per employee"
+        }
+      ],
+      "effectsNote": "No input-output ratios for this industry on its own. Home loan: the average new home loan of 2025 (ACPR) ÷ a year of average gross pay per employee here.",
+      "people": "{emp_other} employed · {wage_other}",
+      "stats": [
+        {
+          "label": "Employed (incl. self-employed)",
+          "value": "{emp_other}"
+        },
+        {
+          "label": "Employees",
+          "value": "{empjobs_other}"
+        },
+        {
+          "label": "Average gross pay per employee",
+          "value": "{wage_other}"
+        },
+        {
+          "label": "Wages and salaries",
+          "value": "{wagebill_other}"
+        }
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "i-accommodation",
+      "variant": "item",
+      "group": "industries",
+      "tone": "green",
+      "icon": "utensils-crossed",
+      "title": "Hotels and restaurants",
+      "x": 2730,
+      "y": 691,
+      "value": "{va_accommodation_food}",
+      "summary": "Restaurants, cafés, hotels and campsites; tourism's front line",
+      "share": "va_accommodation_food/va_total",
+      "body": [
+        "Average pay is among the lowest, {wage_accommodation_food} a month, with many seasonal and part-time jobs.",
+        "Foreign visitors spent {exports_tourism} in France in 2025, a service export; the tourism ministry counts {tourist_arrivals_international} international visitors, the most of any country."
+      ],
+      "effects": [
+        {
+          "label": "Import content",
+          "value": "{io_import_content_industry_accommodation_food}"
+        },
+        {
+          "label": "French value added",
+          "value": "{io_domestic_va_share_industry_accommodation_food}"
+        },
+        {
+          "label": "Wages",
+          "value": "{io_compensation_share_industry_accommodation_food}"
+        },
+        {
+          "label": "Jobs supported",
+          "value": "{io_jobs_per_million_industry_accommodation_food}",
+          "note": "head counts, 2022 prices"
+        },
+        {
+          "label": "Output multiplier",
+          "value": "{io_output_multiplier_industry_accommodation_food}"
+        },
+        {
+          "label": "Years of pay for an average home loan",
+          "value": "{mortgage_years_pay_accommodation_food}",
+          "note": "gross pay per employee"
+        }
+      ],
+      "effectsNote": "Per euro of final demand for this industry's products. 2022 input-output table (Eurostat, product by product), including supply chains; jobs are head counts at 2022 prices. Home loan: the average new home loan of 2025 (ACPR) ÷ a year of average gross pay per employee here.",
+      "people": "{emp_accommodation_food} employed · {wage_accommodation_food}",
+      "stats": [
+        {
+          "label": "Employed (incl. self-employed)",
+          "value": "{emp_accommodation_food}"
+        },
+        {
+          "label": "Employees",
+          "value": "{empjobs_accommodation_food}"
+        },
+        {
+          "label": "Average gross pay per employee",
+          "value": "{wage_accommodation_food}"
+        },
+        {
+          "label": "Wages and salaries",
+          "value": "{wagebill_accommodation_food}"
+        },
+        {
+          "label": "Bank credit, end-2025",
+          "value": "{credit_accommodation_food}"
+        }
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "i-agriculture",
+      "variant": "item",
+      "group": "industries",
+      "tone": "green",
+      "icon": "wheat",
+      "title": "Agriculture",
+      "x": 2082,
+      "y": 911,
+      "value": "{va_agriculture}",
+      "summary": "Wheat, wine, dairy and livestock; the EU's largest farm producer",
+      "share": "va_agriculture/va_total",
+      "body": [
+        "Farms and food together exported {exports_agrifood_total} and imported {imports_agrifood_total}, a surplus of only {trade_balance_agri_agrifood}, the smallest since at least 2000. Wine and spirits ({exports_wine_spirits}) and cheese ({exports_cheese_hs0406}) earn; fruit, vegetables and meat are increasingly imported.",
+        "Many farmers are self-employed: {emp_agriculture} work in farming but only {empjobs_agriculture} are employees."
+      ],
+      "effects": [
+        {
+          "label": "Import content",
+          "value": "{io_import_content_industry_agriculture}"
+        },
+        {
+          "label": "French value added",
+          "value": "{io_domestic_va_share_industry_agriculture}"
+        },
+        {
+          "label": "Wages",
+          "value": "{io_compensation_share_industry_agriculture}"
+        },
+        {
+          "label": "Jobs supported",
+          "value": "{io_jobs_per_million_industry_agriculture}",
+          "note": "head counts, 2022 prices"
+        },
+        {
+          "label": "Output multiplier",
+          "value": "{io_output_multiplier_industry_agriculture}"
+        },
+        {
+          "label": "Years of pay for an average home loan",
+          "value": "{mortgage_years_pay_agriculture}",
+          "note": "gross pay per employee"
+        }
+      ],
+      "effectsNote": "Per euro of final demand for this industry's products. 2022 input-output table (Eurostat, product by product), including supply chains; jobs are head counts at 2022 prices. Home loan: the average new home loan of 2025 (ACPR) ÷ a year of average gross pay per employee here.",
+      "people": "{emp_agriculture} employed · {wage_agriculture}",
+      "stats": [
+        {
+          "label": "Employed (incl. self-employed)",
+          "value": "{emp_agriculture}"
+        },
+        {
+          "label": "Employees",
+          "value": "{empjobs_agriculture}"
+        },
+        {
+          "label": "Average gross pay per employee",
+          "value": "{wage_agriculture}"
+        },
+        {
+          "label": "Wages and salaries",
+          "value": "{wagebill_agriculture}"
+        },
+        {
+          "label": "Bank credit, end-2025",
+          "value": "{credit_agriculture}"
+        }
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "x-goods",
+      "variant": "item",
+      "group": "exports",
+      "tone": "violet",
+      "icon": "package",
+      "title": "Goods",
+      "x": 203,
+      "y": 1350,
+      "value": "{exports_goods}",
+      "summary": "National accounts; customs count {exports_goods_customs_total}",
+      "share": "exports_goods/exports_goods_services",
+      "body": [
+        "Goods trade is measured three ways: national accounts ({exports_goods}), balance of payments ({exports_goods_bop}) and customs ({exports_goods_customs_total}), which differ in coverage and timing. The goods deficit ranges accordingly; customs put it at {trade_balance_goods_customs}."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "x-aerospace",
+      "variant": "item",
+      "group": "exports",
+      "tone": "violet",
+      "icon": "plane",
+      "title": "Aircraft and space",
+      "x": 527,
+      "y": 1350,
+      "value": "{exports_aerospace}",
+      "summary": "Airbus, Safran engines, Dassault; a {trade_balance_aerospace} surplus",
+      "share": "exports_aerospace/exports_goods_customs_total",
+      "body": [
+        "France's largest export. Airbus assembles in Toulouse with parts from across Europe, so imports of parts ({imports_aerospace}) are high too. Engines are counted separately in some classifications: aircraft alone (HS 88) were {exports_aircraft_hs88} and jet engines {exports_turbojets_hs8411}.",
+        "Product figures come from French customs (DGDDI), which count {exports_goods_customs_total} of goods exports; the big flows use the national accounts."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "x-luxury",
+      "variant": "item",
+      "group": "exports",
+      "tone": "violet",
+      "icon": "gem",
+      "title": "Luxury goods",
+      "x": 851,
+      "y": 1350,
+      "value": "{exports_luxury_core}",
+      "summary": "Perfumes and cosmetics {exports_perfumes_cosmetics}, leather {exports_leather_footwear}, jewellery {exports_jewellery}",
+      "share": "exports_luxury_core/exports_goods_customs_total",
+      "body": [
+        "Perfumes and cosmetics earned a {trade_balance_perfumes_cosmetics} surplus. Handbags and other leather goods (HS 4202) alone were {exports_handbags_hs4202}. Groups such as LVMH, Hermès, Kering and L'Oréal make much of it in France.",
+        "Product figures come from French customs (DGDDI), which count {exports_goods_customs_total} of goods exports; the big flows use the national accounts."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "x-agrifood",
+      "variant": "item",
+      "group": "exports",
+      "tone": "violet",
+      "icon": "wheat",
+      "title": "Food and farm products",
+      "x": 1175,
+      "y": 1350,
+      "value": "{exports_agrifood_total}",
+      "summary": "Farm and food exports; the surplus has nearly vanished",
+      "share": "exports_agrifood_total/exports_goods_customs_total",
+      "body": [
+        "Farm products {exports_agri_products} and processed food and drink {exports_agrifood_industry}. Wheat earned {exports_wheat_hs1001} and cheese {exports_cheese_hs0406}.",
+        "Product figures come from French customs (DGDDI), which count {exports_goods_customs_total} of goods exports; the big flows use the national accounts."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "x-wine",
+      "variant": "item",
+      "group": "exports",
+      "tone": "violet",
+      "icon": "wine",
+      "title": "Wine and spirits",
+      "x": 203,
+      "y": 1570,
+      "value": "{exports_beverages}",
+      "summary": "Champagne, Bordeaux, Cognac; a {trade_balance_beverages} surplus",
+      "share": "exports_beverages/exports_goods_customs_total",
+      "body": [
+        "Wine {exports_wine_hs2204}, of it champagne and sparkling {exports_champagne_sparkling_hs220410}, and spirits, mostly Cognac, {exports_spirits_hs2208}. Part of the food and farm products total."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "x-cars",
+      "variant": "item",
+      "group": "exports",
+      "tone": "violet",
+      "icon": "car",
+      "title": "Cars and parts",
+      "x": 527,
+      "y": 1570,
+      "value": "{exports_cars}",
+      "summary": "Renault and Stellantis; France imports more ({imports_cars})",
+      "share": "exports_cars/exports_goods_customs_total",
+      "body": [
+        "Car makers moved much of their assembly abroad, so cars are now a {trade_balance_cars} deficit.",
+        "Product figures come from French customs (DGDDI), which count {exports_goods_customs_total} of goods exports; the big flows use the national accounts."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "x-pharma",
+      "variant": "item",
+      "group": "exports",
+      "tone": "violet",
+      "icon": "pill",
+      "title": "Medicines",
+      "x": 851,
+      "y": 1570,
+      "value": "{exports_pharma}",
+      "summary": "Sanofi and others; imports nearly as much ({imports_pharma})",
+      "share": "exports_pharma/exports_goods_customs_total",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "x-electricity",
+      "variant": "item",
+      "group": "exports",
+      "tone": "violet",
+      "icon": "zap",
+      "title": "Electricity",
+      "x": 1175,
+      "y": 1570,
+      "value": "{exports_electricity_value}",
+      "summary": "{electricity_exports_twh} sold abroad; a record {electricity_net_exports_twh} net",
+      "share": "exports_electricity_value/exports_goods_customs_total",
+      "body": [
+        "With nuclear plants back to normal output and solar growing, France exported more electricity than ever in 2025: {electricity_exports_twh} out, {electricity_imports_twh} in (RTE). Low prices kept the value modest: {electricity_net_exports_value} net. {electricity_low_carbon_share} of French electricity was low-carbon."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "x-services",
+      "variant": "item",
+      "group": "exports",
+      "tone": "violet",
+      "icon": "cloud",
+      "title": "Services",
+      "x": 203,
+      "y": 1790,
+      "value": "{exports_services}",
+      "summary": "Tourism, business services, transport, finance",
+      "share": "exports_services/exports_goods_services",
+      "body": [
+        "Services by type come from the Banque de France's balance of payments, which totals {svc_exp_total_bop}, more than the national accounts; they are used for shares only."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "x-tourism",
+      "variant": "item",
+      "group": "exports",
+      "tone": "violet",
+      "icon": "luggage",
+      "title": "Tourism",
+      "x": 527,
+      "y": 1790,
+      "value": "{exports_tourism}",
+      "summary": "What foreign visitors spent in France; {tourist_arrivals_international} visitors",
+      "share": "exports_tourism/svc_exp_total_bop",
+      "body": [
+        "France is the world's most visited country. Most visitors come from Europe: Belgians spent {tourism_receipts_belgium}, Germans {tourism_receipts_germany}, the British {tourism_receipts_uk} and Americans {tourism_receipts_us}."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "x-business",
+      "variant": "item",
+      "group": "exports",
+      "tone": "violet",
+      "icon": "briefcase",
+      "title": "Business services",
+      "x": 851,
+      "y": 1790,
+      "value": "{svc_exp_business}",
+      "summary": "Engineering, consulting, R&D, trade-related services",
+      "share": "svc_exp_business/svc_exp_total_bop",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "x-transport",
+      "variant": "item",
+      "group": "exports",
+      "tone": "violet",
+      "icon": "ship",
+      "title": "Transport services",
+      "x": 1175,
+      "y": 1790,
+      "value": "{svc_exp_transport}",
+      "summary": "Shipping (CMA CGM), Air France, freight",
+      "share": "svc_exp_transport/svc_exp_total_bop",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "x-ict",
+      "variant": "item",
+      "group": "exports",
+      "tone": "violet",
+      "icon": "network",
+      "title": "IT and telecoms",
+      "x": 203,
+      "y": 2010,
+      "value": "{svc_exp_ict}",
+      "summary": "Software, IT and telecom services; France buys more ({svc_imp_ict})",
+      "share": "svc_exp_ict/svc_exp_total_bop",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "m-goods",
+      "variant": "item",
+      "group": "imports",
+      "tone": "violet",
+      "icon": "package",
+      "title": "Goods",
+      "x": 1587,
+      "y": 1350,
+      "value": "{imports_goods}",
+      "summary": "National accounts; customs count {imports_goods_customs_total}",
+      "share": "imports_goods/imports_goods_services",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "m-energy",
+      "variant": "item",
+      "group": "imports",
+      "tone": "violet",
+      "icon": "fuel",
+      "title": "Oil and gas",
+      "x": 1911,
+      "y": 1350,
+      "value": "{imports_energy_customs}",
+      "summary": "Crude {imports_crude_oil}, LNG {imports_lng}, refined fuels; France has almost none of its own",
+      "share": "imports_energy_customs/imports_goods_customs_total",
+      "body": [
+        "Energy is the biggest single cause of the goods deficit ({trade_balance_energy}). Gas comes by pipeline from Norway ({imports_pipeline_gas} by pipeline in all) and as LNG by ship. Nuclear power keeps the bill smaller than it would be."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "m-inputs",
+      "variant": "item",
+      "group": "imports",
+      "tone": "violet",
+      "icon": "factory",
+      "title": "Inputs for French industry",
+      "x": 2235,
+      "y": 1350,
+      "value": "{imports_raw_materials}",
+      "summary": "Parts and materials (intermediate goods)",
+      "share": "imports_raw_materials/imports_goods_comext_total",
+      "body": [
+        "By broad economic category (Eurostat), which totals {imports_goods_comext_total}. Includes aircraft parts for Airbus's assembly lines and chemicals."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "m-consumer",
+      "variant": "item",
+      "group": "imports",
+      "tone": "violet",
+      "icon": "shopping-bag",
+      "title": "Consumer goods",
+      "x": 2559,
+      "y": 1350,
+      "value": "{imports_consumer_goods}",
+      "summary": "Clothes, cars, electronics and food sold as they are",
+      "share": "imports_consumer_goods/imports_goods_comext_total",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "m-investment",
+      "variant": "item",
+      "group": "imports",
+      "tone": "violet",
+      "icon": "cog",
+      "title": "Investment goods",
+      "x": 1587,
+      "y": 1570,
+      "value": "{imports_investment_goods}",
+      "summary": "Machinery and equipment",
+      "share": "imports_investment_goods/imports_goods_comext_total",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "m-cars",
+      "variant": "item",
+      "group": "imports",
+      "tone": "violet",
+      "icon": "car",
+      "title": "Cars and parts",
+      "x": 1911,
+      "y": 1570,
+      "value": "{imports_cars}",
+      "summary": "Many French-brand cars are made in Spain, Slovakia, Morocco and Turkey",
+      "share": "imports_cars/imports_goods_customs_total",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "m-chips",
+      "variant": "item",
+      "group": "imports",
+      "tone": "violet",
+      "icon": "cpu",
+      "title": "Computers and electronics",
+      "x": 2235,
+      "y": 1570,
+      "value": "{imports_electronics}",
+      "summary": "Phones, computers and chips; a {trade_balance_electronics} deficit",
+      "share": "imports_electronics/imports_goods_customs_total",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "m-food",
+      "variant": "item",
+      "group": "imports",
+      "tone": "violet",
+      "icon": "shopping-basket",
+      "title": "Food and farm products",
+      "x": 2559,
+      "y": 1570,
+      "value": "{imports_agrifood_total}",
+      "summary": "Fruit, vegetables, meat, fish, oils",
+      "share": "imports_agrifood_total/imports_goods_customs_total",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "m-services",
+      "variant": "item",
+      "group": "imports",
+      "tone": "violet",
+      "icon": "cloud",
+      "title": "Services",
+      "x": 1587,
+      "y": 1790,
+      "value": "{imports_services}",
+      "summary": "Business services, transport, travel, licences",
+      "share": "imports_services/imports_goods_services",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "m-business",
+      "variant": "item",
+      "group": "imports",
+      "tone": "violet",
+      "icon": "building-2",
+      "title": "Business services",
+      "x": 1911,
+      "y": 1790,
+      "value": "{svc_imp_business}",
+      "summary": "Consulting, R&D, engineering, head-office services",
+      "share": "svc_imp_business/svc_imp_total_bop",
+      "body": [
+        "Services by type come from the Banque de France's balance of payments, which totals {svc_imp_total_bop}, more than the national accounts; they are used for shares only."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "m-transport",
+      "variant": "item",
+      "group": "imports",
+      "tone": "violet",
+      "icon": "truck",
+      "title": "Transport services",
+      "x": 2235,
+      "y": 1790,
+      "value": "{svc_imp_transport}",
+      "summary": "Freight and fares paid to foreign carriers",
+      "share": "svc_imp_transport/svc_imp_total_bop",
+      "body": [
+        "Services by type come from the Banque de France's balance of payments, which totals {svc_imp_total_bop}, more than the national accounts; they are used for shares only."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "m-ip",
+      "variant": "item",
+      "group": "imports",
+      "tone": "violet",
+      "icon": "key-round",
+      "title": "Licences and IT",
+      "x": 2559,
+      "y": 1790,
+      "value": "{svc_imp_ip_charges}",
+      "summary": "Patents, software and brands; IT services {svc_imp_ict}",
+      "share": "svc_imp_ip_charges/svc_imp_total_bop",
+      "body": [
+        "France pays more for computer services ({svc_imp_ict}) than it earns ({svc_exp_ict}), much of it to US cloud and software firms.",
+        "Services by type come from the Banque de France's balance of payments, which totals {svc_imp_total_bop}, more than the national accounts; they are used for shares only."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "m-travel",
+      "variant": "item",
+      "group": "imports",
+      "tone": "violet",
+      "icon": "luggage",
+      "title": "Travel abroad",
+      "x": 1587,
+      "y": 2010,
+      "value": "{svc_imp_travel}",
+      "summary": "French residents' spending on trips abroad",
+      "share": "svc_imp_travel/svc_imp_total_bop",
+      "body": [
+        "Services by type come from the Banque de France's balance of payments, which totals {svc_imp_total_bop}, more than the national accounts; they are used for shares only."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-housing",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "house",
+      "title": "Housing",
+      "x": -1160,
+      "y": -189,
+      "value": "{cons_housing}",
+      "summary": "Rent and the rent owners would pay themselves",
+      "share": "cons_housing/private_consumption",
+      "body": [
+        "Owner-occupiers' imputed rent, what they would pay if they rented their own homes, is {cons_housing_imputed_rent}; rent actually paid is {cons_housing_rent_paid}. Repaying a home loan is not consumption."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-food",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "shopping-basket",
+      "title": "Food, drink, tobacco",
+      "x": -836,
+      "y": -189,
+      "value": "{cons_food_bev_tobacco}",
+      "summary": "Groceries for home; tobacco {cons_tobacco}",
+      "share": "cons_food_bev_tobacco/private_consumption",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-restaurants",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "utensils-crossed",
+      "title": "Restaurants and hotels",
+      "x": -512,
+      "y": -189,
+      "value": "{cons_restaurants_hotels}",
+      "summary": "Eating out, cafés, hotels",
+      "share": "cons_restaurants_hotels/private_consumption",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-finance",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "shield-check",
+      "title": "Insurance and finance",
+      "x": -1160,
+      "y": 31,
+      "value": "{cons_finance_insurance}",
+      "summary": "Insurance, including top-up health cover, and bank fees",
+      "share": "cons_finance_insurance/private_consumption",
+      "body": [
+        "Includes the service charge of top-up health insurance (mutuelles); the care it refunds is counted under health."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-car-running",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "fuel",
+      "title": "Running a car",
+      "x": -836,
+      "y": 31,
+      "value": "{cons_vehicle_running}",
+      "summary": "Fuel {cons_vehicle_fuel}, repairs, tolls, parking",
+      "share": "cons_vehicle_running/private_consumption",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-recreation",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "ticket",
+      "title": "Recreation and holidays",
+      "x": -512,
+      "y": 31,
+      "value": "{cons_recreation_services}",
+      "summary": "Package holidays, sport, culture, streaming",
+      "share": "cons_recreation_services/private_consumption",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-abroad",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "luggage",
+      "title": "Spending abroad",
+      "x": -1160,
+      "y": 251,
+      "value": "{cons_abroad}",
+      "summary": "Trips and shopping in other countries",
+      "share": "cons_abroad/private_consumption",
+      "body": [
+        "Household spending counts what residents buy anywhere, so their spending abroad is added and visitors' spending in France ({cons_less_nonresidents}) is taken out of the product totals. Foreign visitors spend more in France than the French spend abroad."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-clothing",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "shirt",
+      "title": "Clothing and footwear",
+      "x": -836,
+      "y": 251,
+      "value": "{cons_clothing_footwear}",
+      "summary": "Mostly imported",
+      "share": "cons_clothing_footwear/private_consumption",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-energy",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "zap",
+      "title": "Energy and water",
+      "x": -512,
+      "y": 251,
+      "value": "{cons_fuel_electricity_water}",
+      "summary": "Electricity, gas, heating oil, water",
+      "share": "cons_fuel_electricity_water/private_consumption",
+      "body": [
+        "Household energy was {cons_household_energy}. Regulated electricity tariffs, backed by nuclear power, kept bills below those in neighbouring countries."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-hobbies",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "bike",
+      "title": "Recreation goods",
+      "x": -1160,
+      "y": 471,
+      "value": "{cons_recreation_goods}",
+      "summary": "Gadgets, garden, pets, books",
+      "share": "cons_recreation_goods/private_consumption",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-health",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "stethoscope",
+      "title": "Health, out of pocket",
+      "x": -836,
+      "y": 471,
+      "value": "{cons_health}",
+      "summary": "Medicines and care health insurance does not pay",
+      "share": "cons_health/private_consumption",
+      "body": [
+        "What households pay before insurance refunds: co-payments, medicines, glasses, dental care. Care reimbursed by the Assurance maladie is government spending (see the Health card in the budget)."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-vehicles",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "car",
+      "title": "Buying cars and bikes",
+      "x": -512,
+      "y": 471,
+      "value": "{cons_vehicles}",
+      "summary": "New and used cars, mostly made abroad",
+      "share": "cons_vehicles/private_consumption",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-furniture",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "sofa",
+      "title": "Furniture and furnishings",
+      "x": -1160,
+      "y": 691,
+      "value": "{cons_furniture}",
+      "summary": "Furniture, carpets, home textiles",
+      "share": "cons_furniture/private_consumption",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-transport",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "train-front",
+      "title": "Public transport and travel",
+      "x": -836,
+      "y": 691,
+      "value": "{cons_transport_services}",
+      "summary": "Trains, buses, flights, taxis",
+      "share": "cons_transport_services/private_consumption",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-appliances",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "washing-machine",
+      "title": "Appliances and electronics",
+      "x": -512,
+      "y": 691,
+      "value": "{cons_appliances}",
+      "summary": "Household appliances",
+      "share": "cons_appliances/private_consumption",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-personal",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "sparkles",
+      "title": "Personal care",
+      "x": -1160,
+      "y": 911,
+      "value": "{cons_personal_care}",
+      "summary": "Hairdressers, cosmetics",
+      "share": "cons_personal_care/private_consumption",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-communications",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "smartphone",
+      "title": "Communications",
+      "x": -836,
+      "y": 911,
+      "value": "{cons_communications}",
+      "summary": "Mobile, internet, phones, computers",
+      "share": "cons_communications/private_consumption",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-care",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "baby",
+      "title": "Childcare and home help",
+      "x": -512,
+      "y": 911,
+      "value": "{cons_social_work}",
+      "summary": "Own payments for childcare and elderly care",
+      "share": "cons_social_work/private_consumption",
+      "body": [
+        "Parents' and families' own payments; most of the cost of crèches and care for the elderly is paid by government and family benefits."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-education",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "book-open",
+      "title": "Education",
+      "x": -1160,
+      "y": 1131,
+      "value": "{cons_education}",
+      "summary": "Tuition, private schools, courses",
+      "share": "cons_education/private_consumption",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "h-owners",
+      "variant": "item",
+      "group": "mortgages",
+      "tone": "amber",
+      "icon": "key-round",
+      "title": "Homeowners",
+      "x": -1256,
+      "y": 1555,
+      "value": "{owner_households_share}",
+      "summary": "of households own their home; {mortgage_households_share} of all households are repaying a loan",
+      "body": [
+        "{owner_households_count} of {households_count} households own their main home; {renter_households_share} rent, privately or from social landlords."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "h-mortgaged",
+      "variant": "item",
+      "group": "mortgages",
+      "tone": "amber",
+      "icon": "users",
+      "title": "Households with a home loan",
+      "x": -932,
+      "y": 1555,
+      "value": "{mortgage_households_count}",
+      "summary": "{mortgage_households_share} of all households",
+      "body": [
+        "Households still repaying a loan for their main home. Loans are long and at fixed rates, so monthly payments do not change when the ECB moves rates."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "h-debt",
+      "variant": "item",
+      "group": "mortgages",
+      "tone": "amber",
+      "icon": "banknote",
+      "title": "Home-loan debt",
+      "x": -608,
+      "y": 1555,
+      "value": "{household_housing_debt}",
+      "summary": "owed at the end of 2025, {household_housing_debt%gdp_nominal} of GDP",
+      "body": [
+        "Outstanding housing loans to individuals (Banque de France). Barely changed in 2025: new lending only just covered repayments."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "h-fixed",
+      "variant": "item",
+      "group": "mortgages",
+      "tone": "amber",
+      "icon": "lock",
+      "title": "Fixed rates",
+      "x": -1256,
+      "y": 1775,
+      "value": "{mortgage_fixed_rate_share_new}",
+      "summary": "of new home loans are at a fixed rate, over {mortgage_avg_maturity_2025} on average",
+      "body": [
+        "Fixed-rate loans for 20–25 years are the norm in France: {mortgage_fixed_rate_share_stock} of all loans outstanding. The rate is fixed for the life of the loan, so the bank, not the borrower, carries the risk of rising rates. New loans cost {mortgage_rate_new_dec_2025} in December 2025."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "h-new",
+      "variant": "item",
+      "group": "mortgages",
+      "tone": "amber",
+      "icon": "file-signature",
+      "title": "New home loans",
+      "x": -932,
+      "y": 1775,
+      "value": "{new_mortgages}",
+      "summary": "lent in 2025; {mortgage_avg_new_loan_2025} on average",
+      "body": [
+        "New lending rose by about a third from 2024 as rates eased. Another {mortgages_renegotiated} of loans were renegotiated. Roughly {new_mortgages_count} loans (estimate: volume ÷ average loan); {mortgage_first_time_buyer_share} went to first-time buyers and {investor_share_new_mortgages_2025} to buy-to-let investors."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "h-banks",
+      "variant": "item",
+      "group": "mortgages",
+      "tone": "amber",
+      "icon": "landmark",
+      "title": "Mutual banks lend most",
+      "x": -608,
+      "y": 1775,
+      "value": "{mortgage_mutualist_share}",
+      "summary": "of new home loans come from mutual and cooperative banks",
+      "body": [
+        "Crédit Agricole, BPCE (Banques Populaires, Caisses d'Épargne) and Crédit Mutuel. Instead of a mortgage on the home, {mortgage_guaranteed_share} of new loans are backed by a guarantee company (caution) such as Crédit Logement. Only {mortgage_npl_share} of home loans are in default."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "h-rules",
+      "variant": "item",
+      "group": "mortgages",
+      "tone": "amber",
+      "icon": "gauge",
+      "title": "Borrowing rules",
+      "x": -1256,
+      "y": 1995,
+      "value": "{hcsf_dsti_cap}",
+      "summary": "of income is the most a borrower may spend on loan payments; loans up to {hcsf_max_maturity}",
+      "body": [
+        "Since 2022 the HCSF's rule binds banks: payments, insurance included, may not exceed {hcsf_dsti_cap} of income, and loans may not run beyond {hcsf_max_maturity} (27 with a deferral for new builds). Banks may break the rule for {hcsf_flexibility_margin} of their lending each quarter, mostly for first homes; in 2025 they used {mortgage_flexibility_margin_used}.",
+        "The average borrower spent {mortgage_avg_dsti_2025} of income on payments and borrowed {mortgage_avg_ltv_2025} of the price."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "h-prices",
+      "variant": "item",
+      "group": "mortgages",
+      "tone": "amber",
+      "icon": "tag",
+      "title": "Home sales",
+      "x": -932,
+      "y": 1995,
+      "value": "{home_sales_2025}",
+      "summary": "existing homes sold in 2025; prices up {home_price_change_2025} over the year",
+      "body": [
+        "Sales recovered from the 2023–2024 slump but stayed below the 2021 peak of over a million. The average new home loan equals {mortgage_years_pay_total} of average gross pay, from {mortgage_years_pay_info_comm} in information and communication to {mortgage_years_pay_agriculture} in agriculture."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "h-starts",
+      "variant": "item",
+      "group": "mortgages",
+      "tone": "amber",
+      "icon": "hammer",
+      "title": "New homes",
+      "x": -608,
+      "y": 1995,
+      "value": "{housing_starts_2025}",
+      "summary": "housing starts in 2025; {housing_permits_2025} permits",
+      "body": [
+        "Building fell sharply after rates rose in 2023 and has only started to recover; permits lead starts by about a year."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "h-livret",
+      "variant": "item",
+      "group": "mortgages",
+      "tone": "amber",
+      "icon": "piggy-bank",
+      "title": "Livret A savings",
+      "x": -1256,
+      "y": 2215,
+      "value": "{livret_a_ldds_outstanding}",
+      "summary": "in Livret A and LDDS accounts; {livret_a_ldds_centralised} lent on by the Caisse des dépôts",
+      "body": [
+        "Almost every French person has a Livret A: tax-free, withdrawable at any time, with a rate set by the state ({livret_a_rate_jan_2025} in January 2025, {livret_a_rate_feb_2025} from February, {livret_a_rate_aug_2025} from August). Net deposits were {livret_a_net_flows} in 2025, the first outflow in a decade, as the rate fell.",
+        "Banks pass {livret_a_centralisation_rate} of the money to the savings fund of the Caisse des dépôts, which turns it into very long loans to social landlords: {fonds_epargne_social_housing_loans_outstanding} outstanding, {fonds_epargne_social_housing_new_loans} new in 2025."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "h-social",
+      "variant": "item",
+      "group": "mortgages",
+      "tone": "amber",
+      "icon": "building-2",
+      "title": "Social housing (HLM)",
+      "x": -932,
+      "y": 2215,
+      "value": "{social_housing_share}",
+      "summary": "of households rent from social landlords, at {social_housing_avg_rent_m2} on average",
+      "body": [
+        "{social_housing_dwellings} social homes. Social landlords (HLM) borrow from the Caisse des dépôts, funded by Livret A savings; {social_housing_units_financed_2025} new social homes were financed in 2025. {social_housing_waiting_households} households were waiting for one.",
+        "Rents were allowed to rise {social_housing_rent_increase_2025} in 2025; private rents follow a reference index that rose {rent_reference_index_change}."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "h-investors",
+      "variant": "item",
+      "group": "mortgages",
+      "tone": "amber",
+      "icon": "building",
+      "title": "Buy-to-let",
+      "x": -608,
+      "y": 2215,
+      "value": "{investor_share_new_mortgages_2025}",
+      "summary": "of new home loans went to investors buying to let",
+      "body": [
+        "Small landlords buying through their own name or a family property company (SCI). Rent controls in Paris and other big cities and stricter energy-efficiency rules for rentals have weighed on buy-to-let."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "ai-summit",
+      "lens": "ai",
+      "variant": "item",
+      "tone": "blue",
+      "icon": "sparkles",
+      "title": "AI summit pledges and Mistral",
+      "eyebrow": "AI impact · money in",
+      "x": 2082,
+      "y": -330,
+      "value": "{ai_summit_investment_pledges}",
+      "summary": "of private AI investment pledged at the Paris AI Action Summit, February 2025; spread over years",
+      "body": [
+        "At the AI Action Summit in Paris in February 2025 the president announced {ai_summit_investment_pledges} of private investment pledges for AI in France, most of it for data centres: {ai_summit_uae_mgx} from a UAE-backed fund, {ai_summit_brookfield} from Brookfield and {ai_summit_fluidstack} from Fluidstack. Bpifrance, the state investment bank, promised {bpifrance_ai_plan}. These are multi-year intentions, not 2025 spending.",
+        "Mistral AI, France's leading AI model maker, raised {mistral_funding_2025} in 2025, led by ASML's {mistral_asml_investment}, at a valuation of {mistral_valuation_2025}. That one round was {mistral_share_of_capital} of all venture money raised by French start-ups ({ai_capital_raised_2025}).",
+        "Pledges and company funding rounds are announcements and industry data, not national statistics."
+      ],
+      "stats": [
+        {
+          "label": "Summit pledges, multi-year",
+          "value": "{ai_summit_investment_pledges}"
+        },
+        {
+          "label": "Mistral AI funding round",
+          "value": "{mistral_funding_2025}"
+        },
+        {
+          "label": "Venture money, French start-ups",
+          "value": "{ai_capital_raised_2025}"
+        },
+        {
+          "label": "Of it, AI",
+          "value": "{ai_core_capital_2025}"
+        },
+        {
+          "label": "National AI strategy, phase 2",
+          "value": "{ai_national_strategy_budget}"
+        }
+      ]
+    },
+    {
+      "id": "ai-power",
+      "lens": "ai",
+      "variant": "item",
+      "tone": "violet",
+      "icon": "server",
+      "title": "Nuclear power for data centres",
+      "eyebrow": "AI impact · money out",
+      "x": 2406,
+      "y": -330,
+      "value": "{data_centers_grid_reserved_gw}",
+      "summary": "of grid capacity requested for data centres; they used {data_centers_electricity_share} of electricity (2024)",
+      "body": [
+        "France pitches its cheap, low-carbon nuclear electricity to AI data centres: the grid operator has had requests for {data_centers_grid_reserved_gw} of connections. Data centres used about {data_centers_electricity_twh} in 2024, around {data_centers_electricity_share} of consumption, while France exported a record {electricity_net_exports_twh} net in 2025.",
+        "Much of the computing is sold by US cloud firms, and the profits go to owners abroad: foreign-controlled firms made {foreign_controlled_va_share} of business value added in 2024, {foreign_controlled_va_share_info_comm} in information and communication. France imported {hightech_goods_imports} of computers and chips and paid {svc_imp_ict} for IT services from abroad."
+      ],
+      "stats": [
+        {
+          "label": "Grid connections requested",
+          "value": "{data_centers_grid_reserved_gw}"
+        },
+        {
+          "label": "Data centres' electricity, 2024",
+          "value": "{data_centers_electricity_twh}"
+        },
+        {
+          "label": "Net electricity exports",
+          "value": "{electricity_net_exports_twh}"
+        },
+        {
+          "label": "Foreign-controlled share of value added",
+          "value": "{foreign_controlled_va_share}"
+        },
+        {
+          "label": "IT services bought abroad",
+          "value": "{svc_imp_ict}"
+        }
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "id": "benefits",
+      "from": "government:left@0.25",
+      "to": "households:top@0.3",
+      "labelAt": 0.3,
+      "label": [
+        "benefits {social_transfers_to_households};",
+        "public pay {compensation_of_employees_general_government}"
+      ],
+      "value": [
+        "social_transfers_to_households",
+        "compensation_of_employees_general_government"
+      ],
+      "note": "Cash benefits in 2025: pensions, family benefits, unemployment insurance, housing benefit and minimum incomes such as the RSA, plus refunds and care given in kind that are not bought from providers. Care that health insurance buys from doctors, clinics and pharmacies is shown on the flow to businesses. Public pay is general-government compensation of employees, including teachers and public-hospital staff."
+    },
+    {
+      "id": "household-taxes",
+      "from": "households:top@0.75",
+      "to": "government:left@0.75",
+      "labelAt": 0.3,
+      "label": [
+        "income tax and CSG {taxes_on_household_income_esa};",
+        "contributions {social_security_and_health_contributions}"
+      ],
+      "value": [
+        "taxes_on_household_income_esa",
+        "social_security_and_health_contributions"
+      ],
+      "note": "Taxes on household income: income tax ({income_tax_ir}, withheld at source since 2019), the CSG ({csg}) and CRDS ({crds}), flat levies on wages, pensions, benefits and capital income. Social contributions include those employers pay on wages ({cotisations_employeurs}), which are part of pay in the accounts, and imputed contributions for civil-servant pensions. Together they fund the Sécurité sociale: the pensions, health insurance and family benefits on the flow back."
+    },
+    {
+      "id": "purchases",
+      "from": "government:right@0.25",
+      "to": "businesses:top@0.7",
+      "labelAt": 0.7,
+      "label": [
+        "buys {government_purchases_from_businesses};",
+        "care for households {social_transfers_in_kind_purchased}"
+      ],
+      "value": [
+        "government_purchases_from_businesses",
+        "social_transfers_in_kind_purchased"
+      ],
+      "note": "Purchases are goods and services used by government plus public investment ({government_investment}), imports included. Care for households is what health insurance and other schemes pay to private doctors, clinics, pharmacies and care providers; the accounts book it as a benefit in kind to households, but the money goes to the providers."
+    },
+    {
+      "id": "business-taxes",
+      "from": "businesses:top@0.25",
+      "to": "government:right@0.75",
+      "labelAt": 0.7,
+      "label": [
+        "corporate tax {corporate_tax};",
+        "VAT {vat}"
+      ],
+      "value": [
+        "corporate_tax",
+        "vat"
+      ],
+      "note": "Businesses hand over VAT, but their customers pay it. They also pay taxes on production that do not depend on profit ({other_taxes_on_production}: payroll taxes, property tax, the CFE and CVAE and the C3S) and collect excise duties ({excise_duties}). All taxes on production and imports came to {taxes_on_production_and_imports}. Corporate tax includes the 2025 one-off surcharge on large firms."
+    },
+    {
+      "id": "spending",
+      "from": "households:right@0.25",
+      "to": "businesses:left@0.25",
+      "labelAt": 0.32,
+      "label": [
+        "spending",
+        "{private_consumption}"
+      ],
+      "value": "private_consumption"
+    },
+    {
+      "id": "wages",
+      "from": "businesses:left@0.75",
+      "to": "households:right@0.75",
+      "labelAt": 0.32,
+      "label": [
+        "pay {compensation_of_employees_business_sector};",
+        "profits and rent"
+      ],
+      "value": "compensation_of_employees_business_sector",
+      "note": "Compensation of employees paid by businesses in 2025, including employers' social contributions. The self-employed earn profits, not wages: their income is in the operating surplus ({gross_operating_surplus_and_mixed_income}), along with company profits, interest and rent."
+    },
+    {
+      "id": "savings",
+      "from": "households:bottom@0.75",
+      "to": "banks:left@0.3",
+      "labelAt": 0.45,
+      "label": [
+        "into life insurance {assurance_vie_net_inflows};",
+        "Livret A and LDDS {livret_a_ldds_outstanding}"
+      ],
+      "value": "assurance_vie_net_inflows",
+      "note": "Net new money put into life insurance in 2025 (France Assureurs, industry data): the flow. The Livret A and LDDS amount is the stock held at the end of 2025; net deposits into the Livret A were {livret_a_net_flows} in 2025. Households saved {household_gross_saving} in all."
+    },
+    {
+      "id": "loans",
+      "from": "banks:left@0.75",
+      "to": "households:bottom@0.3",
+      "labelAt": 0.55,
+      "label": [
+        "new home loans",
+        "{new_mortgages}"
+      ],
+      "value": "new_mortgages",
+      "note": "Home loans made to individuals in 2025, without the {mortgages_renegotiated} of renegotiated loans (ACPR). Households owed {household_housing_debt} on home loans at the end of 2025."
+    },
+    {
+      "id": "public-debt",
+      "from": "government:bottom@0.7",
+      "to": "banks:top@0.7",
+      "both": true,
+      "labelAt": 0.75,
+      "label": [
+        "interest {government_interest_payments_total};",
+        "borrows {general_government_deficit}"
+      ],
+      "value": "government_interest_payments_total",
+      "valueBack": "general_government_deficit",
+      "note": "Interest on the public debt in 2025, and the deficit borrowed, mostly by selling government bonds (OATs) through the Agence France Trésor. {debt_held_by_non_residents} of the debt is held abroad, so much of the interest leaves France; French insurers, banks and the Banque de France hold most of the rest."
+    },
+    {
+      "id": "business-credit",
+      "from": "banks:right@0.2",
+      "to": "businesses:bottom@0.25",
+      "both": true,
+      "labelAt": 0.4,
+      "label": [
+        "bank credit {business_bank_credit};",
+        "bonds, shares, interest"
+      ],
+      "labelOffset": [
+        10,
+        -46
+      ],
+      "note": "Bank loans to non-financial companies outstanding at the end of 2025, a stock rather than a yearly flow. Companies owe {business_debt} in all (loans and bonds, without loans within groups); large French firms borrow heavily on bond markets."
+    },
+    {
+      "id": "trade",
+      "from": "businesses:bottom@0.7",
+      "to": "rest-of-world:top@0.7",
+      "both": true,
+      "tone": "violet",
+      "labelAt": 0.5,
+      "label": [
+        "exports {exports_goods_services};",
+        "imports {imports_goods_services}"
+      ],
+      "value": "imports_goods_services",
+      "valueBack": "exports_goods_services",
+      "note": "Money flows the opposite way to goods: the world pays French firms for exports, and French buyers pay foreign sellers for imports. National-accounts basis. Goods ran a deficit, services a surplus."
+    },
+    {
+      "id": "income-abroad",
+      "from": "rest-of-world:right@0.3",
+      "to": "businesses:right@0.85",
+      "tone": "violet",
+      "bend": 150,
+      "labelAt": 0.5,
+      "label": [
+        "net income from abroad",
+        "{primary_income_balance}"
+      ],
+      "value": "primary_income_balance",
+      "note": "Net primary income received in 2025: {primary_income_received_abroad} came in (profits of French multinationals' foreign subsidiaries, interest, and {cross_border_workers_compensation_received} of pay earned by people living in France and working in Switzerland, Luxembourg and elsewhere) and {primary_income_paid_abroad} went out, {fdi_income_payments} of it to foreign direct investors. Part of the pay goes to households rather than businesses."
+    },
+    {
+      "id": "fdi",
+      "from": "rest-of-world:left@0.5",
+      "to": "banks:right@0.6",
+      "tone": "violet",
+      "labelAt": 0.5,
+      "label": [
+        "direct investment",
+        "{fdi_into_country}"
+      ],
+      "note": "Direct investment into France in 2025 (balance of payments). French firms invested {country_fdi_abroad} abroad. A stock-market and company-finance flow, not all of it new plants."
+    },
+    {
+      "id": "budget-detail",
+      "from": "government:top",
+      "to": "budget:bottom",
+      "kind": "detail",
+      "label": "spends {budget_total}",
+      "note": "General-government spending in 2025 by function (COFOG), INSEE national accounts. Interest on the public debt is shown on its own."
+    },
+    {
+      "id": "industries-detail",
+      "from": "businesses:right",
+      "to": "industries:left",
+      "kind": "detail",
+      "label": [
+        "value added",
+        "{va_total}"
+      ],
+      "note": "Gross value added at basic prices, 2025. Adding taxes on products less subsidies gives GDP ({gdp_nominal})."
+    },
+    {
+      "id": "exports-detail",
+      "from": "rest-of-world:bottom@0.3",
+      "to": "exports:top@0.75",
+      "kind": "detail",
+      "label": [
+        "buys from France",
+        "{exports_goods_services}"
+      ]
+    },
+    {
+      "id": "imports-detail",
+      "from": "rest-of-world:bottom@0.7",
+      "to": "imports:top@0.25",
+      "kind": "detail",
+      "label": [
+        "sells to France",
+        "{imports_goods_services}"
+      ]
+    },
+    {
+      "id": "cr-detail",
+      "from": "banks:right@0.85",
+      "to": "industries:bottom@0.3",
+      "kind": "detail",
+      "labelAt": 0.82,
+      "label": [
+        "credit to firms {credit_total_business}"
+      ],
+      "note": "Bank credit drawn by businesses at the end of 2025, by industry (Banque de France). Financial firms are not included; it is shown when you select an industry."
+    },
+    {
+      "id": "mg-hh",
+      "from": "households:bottom@0.12",
+      "to": "mortgages:right@0.12",
+      "kind": "detail",
+      "label": [
+        "homes and savings"
+      ]
+    },
+    {
+      "id": "mg-hh-spend",
+      "from": "households:left@0.5",
+      "to": "spending:right@0.45",
+      "kind": "detail",
+      "label": [
+        "spends {private_consumption}"
+      ]
+    },
+    {
+      "id": "b-welfare-to-households",
+      "from": "b-welfare:bottom@0.25",
+      "to": "households:top@0.5",
+      "reveal": true,
+      "value": [
+        "split_welfare_wages",
+        "split_welfare_transfers_households"
+      ],
+      "label": [
+        "wages {split_welfare_wages}; benefits {split_welfare_transfers_households}"
+      ],
+      "labelAt": 0.42,
+      "note": "General government, 2025, INSEE national accounts: spending by function (COFOG) and by transaction. Wages are compensation of government employees in this function; benefits are social benefits to households."
+    },
+    {
+      "id": "b-welfare-to-businesses",
+      "from": "b-welfare:bottom@0.6",
+      "to": "businesses:top@0.45",
+      "reveal": true,
+      "value": [
+        "split_welfare_purchases"
+      ],
+      "label": [
+        "purchases {split_welfare_purchases}"
+      ],
+      "labelAt": 0.42,
+      "note": "General government, 2025, INSEE national accounts: spending by function (COFOG) and by transaction. Purchases are goods and services used plus investment; subsidies are paid to producers."
+    },
+    {
+      "id": "b-welfare-care",
+      "from": "b-welfare:bottom@0.85",
+      "to": "i-public",
+      "reveal": true,
+      "kind": "detail",
+      "labelAt": 0.3,
+      "label": [
+        "of which care in kind {split_welfare_in_kind_care}"
+      ],
+      "note": "Home help, care for the elderly and disabled and other services given in kind. Part of the benefits flow to households in the accounts, but paid to the providers."
+    },
+    {
+      "id": "b-health-to-households",
+      "from": "b-health:bottom@0.25",
+      "to": "households:top@0.5",
+      "reveal": true,
+      "value": [
+        "split_health_wages"
+      ],
+      "label": [
+        "wages {split_health_wages}"
+      ],
+      "labelAt": 0.42,
+      "note": "General government, 2025, INSEE national accounts: spending by function (COFOG) and by transaction. Wages are compensation of government employees in this function; benefits are social benefits to households."
+    },
+    {
+      "id": "b-health-to-businesses",
+      "from": "b-health:bottom@0.6",
+      "to": "businesses:top@0.45",
+      "reveal": true,
+      "value": [
+        "split_health_purchases",
+        "split_health_transfers_business"
+      ],
+      "label": [
+        "purchases {split_health_purchases}; subsidies {split_health_transfers_business}"
+      ],
+      "labelAt": 0.42,
+      "note": "General government, 2025, INSEE national accounts: spending by function (COFOG) and by transaction. Purchases are goods and services used plus investment; subsidies are paid to producers."
+    },
+    {
+      "id": "b-health-care",
+      "from": "b-health:bottom@0.85",
+      "to": "i-public",
+      "reveal": true,
+      "labelAt": 0.3,
+      "value": "split_health_in_kind_care",
+      "label": [
+        "care bought from providers {split_health_in_kind_care}"
+      ],
+      "note": "Care that health insurance pays to private doctors, clinics, pharmacies and labs. The accounts book it as a benefit in kind to households; the money goes to the providers. Cash health benefits are tiny; sick pay is counted under social protection."
+    },
+    {
+      "id": "b-education-to-households",
+      "from": "b-education:bottom@0.25",
+      "to": "households:top@0.5",
+      "reveal": true,
+      "value": [
+        "split_education_wages",
+        "split_education_transfers_households"
+      ],
+      "label": [
+        "wages {split_education_wages}; benefits {split_education_transfers_households}"
+      ],
+      "labelAt": 0.42,
+      "note": "General government, 2025, INSEE national accounts: spending by function (COFOG) and by transaction. Wages are compensation of government employees in this function; benefits are social benefits to households."
+    },
+    {
+      "id": "b-education-to-businesses",
+      "from": "b-education:bottom@0.6",
+      "to": "businesses:top@0.45",
+      "reveal": true,
+      "value": [
+        "split_education_purchases",
+        "split_education_transfers_business"
+      ],
+      "label": [
+        "purchases {split_education_purchases}; subsidies {split_education_transfers_business}"
+      ],
+      "labelAt": 0.42,
+      "note": "General government, 2025, INSEE national accounts: spending by function (COFOG) and by transaction. Purchases are goods and services used plus investment; subsidies are paid to producers."
+    },
+    {
+      "id": "b-admin-to-households",
+      "from": "b-admin:bottom@0.25",
+      "to": "households:top@0.5",
+      "reveal": true,
+      "value": [
+        "split_public_order_wages"
+      ],
+      "label": [
+        "wages {split_public_order_wages}"
+      ],
+      "labelAt": 0.42,
+      "note": "General government, 2025, INSEE national accounts: spending by function (COFOG) and by transaction. Wages are compensation of government employees in this function; benefits are social benefits to households."
+    },
+    {
+      "id": "b-admin-to-businesses",
+      "from": "b-admin:bottom@0.6",
+      "to": "businesses:top@0.45",
+      "reveal": true,
+      "value": [
+        "split_public_order_purchases",
+        "split_public_order_transfers_business"
+      ],
+      "label": [
+        "purchases {split_public_order_purchases}; subsidies {split_public_order_transfers_business}"
+      ],
+      "labelAt": 0.42,
+      "note": "General government, 2025, INSEE national accounts: spending by function (COFOG) and by transaction. Purchases are goods and services used plus investment; subsidies are paid to producers."
+    },
+    {
+      "id": "b-economic-to-households",
+      "from": "b-economic:bottom@0.25",
+      "to": "households:top@0.5",
+      "reveal": true,
+      "value": [
+        "split_infrastructure_wages"
+      ],
+      "label": [
+        "wages {split_infrastructure_wages}"
+      ],
+      "labelAt": 0.42,
+      "note": "General government, 2025, INSEE national accounts: spending by function (COFOG) and by transaction. Wages are compensation of government employees in this function; benefits are social benefits to households."
+    },
+    {
+      "id": "b-economic-to-businesses",
+      "from": "b-economic:bottom@0.6",
+      "to": "businesses:top@0.45",
+      "reveal": true,
+      "value": [
+        "split_infrastructure_purchases",
+        "split_infrastructure_transfers_business"
+      ],
+      "label": [
+        "purchases {split_infrastructure_purchases}; subsidies {split_infrastructure_transfers_business}"
+      ],
+      "labelAt": 0.42,
+      "note": "General government, 2025, INSEE national accounts: spending by function (COFOG) and by transaction. Purchases are goods and services used plus investment; subsidies are paid to producers."
+    },
+    {
+      "id": "b-other-to-households",
+      "from": "b-other:bottom@0.25",
+      "to": "households:top@0.5",
+      "reveal": true,
+      "value": [
+        "split_other_wages",
+        "split_other_transfers_households"
+      ],
+      "label": [
+        "wages {split_other_wages}; benefits {split_other_transfers_households}"
+      ],
+      "labelAt": 0.42,
+      "note": "General government, 2025, INSEE national accounts: spending by function (COFOG) and by transaction. Wages are compensation of government employees in this function; benefits are social benefits to households."
+    },
+    {
+      "id": "b-other-to-businesses",
+      "from": "b-other:bottom@0.6",
+      "to": "businesses:top@0.45",
+      "reveal": true,
+      "value": [
+        "split_other_purchases",
+        "split_other_transfers_business"
+      ],
+      "label": [
+        "purchases {split_other_purchases}; subsidies {split_other_transfers_business}"
+      ],
+      "labelAt": 0.42,
+      "note": "General government, 2025, INSEE national accounts: spending by function (COFOG) and by transaction. Purchases are goods and services used plus investment; subsidies are paid to producers."
+    },
+    {
+      "id": "b-defense-to-households",
+      "from": "b-defense:bottom@0.25",
+      "to": "households:top@0.5",
+      "reveal": true,
+      "value": [
+        "split_defense_wages"
+      ],
+      "label": [
+        "wages {split_defense_wages}"
+      ],
+      "labelAt": 0.42,
+      "note": "General government, 2025, INSEE national accounts: spending by function (COFOG) and by transaction. Wages are compensation of government employees in this function; benefits are social benefits to households."
+    },
+    {
+      "id": "b-defense-to-businesses",
+      "from": "b-defense:bottom@0.6",
+      "to": "businesses:top@0.45",
+      "reveal": true,
+      "value": [
+        "split_defense_purchases"
+      ],
+      "label": [
+        "purchases {split_defense_purchases}"
+      ],
+      "labelAt": 0.42,
+      "note": "General government, 2025, INSEE national accounts: spending by function (COFOG) and by transaction. Purchases are goods and services used plus investment; subsidies are paid to producers."
+    },
+    {
+      "id": "b-interest-to-banks",
+      "from": "b-interest:bottom@0.45",
+      "to": "banks:top@0.5",
+      "reveal": true,
+      "value": "split_interest_interest",
+      "label": [
+        "interest {split_interest_interest}"
+      ],
+      "labelAt": 0.42,
+      "note": "Interest on French government bonds and other public debt, paid to holders at home and abroad."
+    },
+    {
+      "id": "wb-i-hightech",
+      "from": "i-hightech",
+      "to": "households",
+      "reveal": true,
+      "showFor": "from",
+      "value": "wagebill_hightech",
+      "label": [
+        "wages {wagebill_hightech}",
+        "{employees_hightech} employees"
+      ],
+      "note": "Wages and salaries in the high-tech industries (estimate, national accounts; employees 2024). Overlaps the industries it cuts across."
+    },
+    {
+      "id": "wb-i-manufacturing",
+      "from": "i-manufacturing",
+      "to": "households",
+      "reveal": true,
+      "showFor": "from",
+      "value": "wagebill_manufacturing",
+      "label": [
+        "wages {wagebill_manufacturing}",
+        "{empjobs_manufacturing} employees"
+      ],
+      "note": "Wages and salaries in this industry, 2025 (national accounts): gross pay before income tax, without employers' social contributions. The self-employed are not included."
+    },
+    {
+      "id": "cr-i-manufacturing",
+      "from": "banks",
+      "to": "i-manufacturing",
+      "reveal": true,
+      "showFor": "to",
+      "kind": "detail",
+      "tone": "gray",
+      "label": [
+        "bank credit {credit_manufacturing}"
+      ],
+      "note": "Bank credit drawn by French firms in this industry at the end of 2025 (Banque de France); a stock, not a yearly flow."
+    },
+    {
+      "id": "wb-i-wholesale",
+      "from": "i-wholesale",
+      "to": "households",
+      "reveal": true,
+      "showFor": "from",
+      "value": "wagebill_wholesale_retail",
+      "label": [
+        "wages {wagebill_wholesale_retail}",
+        "{empjobs_wholesale_retail} employees"
+      ],
+      "note": "Wages and salaries in this industry, 2025 (national accounts): gross pay before income tax, without employers' social contributions. The self-employed are not included."
+    },
+    {
+      "id": "cr-i-wholesale",
+      "from": "banks",
+      "to": "i-wholesale",
+      "reveal": true,
+      "showFor": "to",
+      "kind": "detail",
+      "tone": "gray",
+      "label": [
+        "bank credit {credit_wholesale_retail}"
+      ],
+      "note": "Bank credit drawn by French firms in this industry at the end of 2025 (Banque de France); a stock, not a yearly flow."
+    },
+    {
+      "id": "wb-i-business",
+      "from": "i-business",
+      "to": "households",
+      "reveal": true,
+      "showFor": "from",
+      "value": "wagebill_business_services",
+      "label": [
+        "wages {wagebill_business_services}",
+        "{empjobs_business_services} employees"
+      ],
+      "note": "Wages and salaries in this industry, 2025 (national accounts): gross pay before income tax, without employers' social contributions. The self-employed are not included."
+    },
+    {
+      "id": "cr-i-business",
+      "from": "banks",
+      "to": "i-business",
+      "reveal": true,
+      "showFor": "to",
+      "kind": "detail",
+      "tone": "gray",
+      "label": [
+        "bank credit {credit_business_services}"
+      ],
+      "note": "Bank credit drawn by French firms in this industry at the end of 2025 (Banque de France); a stock, not a yearly flow."
+    },
+    {
+      "id": "wb-i-public",
+      "from": "i-public",
+      "to": "households",
+      "reveal": true,
+      "showFor": "from",
+      "value": "wagebill_public_services",
+      "label": [
+        "wages {wagebill_public_services}",
+        "{empjobs_public_services} employees"
+      ],
+      "note": "Wages and salaries in this industry, 2025 (national accounts): gross pay before income tax, without employers' social contributions. The self-employed are not included."
+    },
+    {
+      "id": "cr-i-public",
+      "from": "banks",
+      "to": "i-public",
+      "reveal": true,
+      "showFor": "to",
+      "kind": "detail",
+      "tone": "gray",
+      "label": [
+        "bank credit {credit_public_household_services}"
+      ],
+      "note": "Bank credit drawn by French firms in this industry at the end of 2025 (Banque de France); a stock, not a yearly flow."
+    },
+    {
+      "id": "wb-i-realestate",
+      "from": "i-realestate",
+      "to": "households",
+      "reveal": true,
+      "showFor": "from",
+      "value": "wagebill_real_estate",
+      "label": [
+        "wages {wagebill_real_estate}",
+        "{empjobs_real_estate} employees"
+      ],
+      "note": "Wages and salaries in this industry, 2025 (national accounts): gross pay before income tax, without employers' social contributions. The self-employed are not included."
+    },
+    {
+      "id": "cr-i-realestate",
+      "from": "banks",
+      "to": "i-realestate",
+      "reveal": true,
+      "showFor": "to",
+      "kind": "detail",
+      "tone": "gray",
+      "label": [
+        "bank credit {credit_real_estate}"
+      ],
+      "note": "Bank credit drawn by French firms in this industry at the end of 2025 (Banque de France); a stock, not a yearly flow."
+    },
+    {
+      "id": "wb-i-construction",
+      "from": "i-construction",
+      "to": "households",
+      "reveal": true,
+      "showFor": "from",
+      "value": "wagebill_construction",
+      "label": [
+        "wages {wagebill_construction}",
+        "{empjobs_construction} employees"
+      ],
+      "note": "Wages and salaries in this industry, 2025 (national accounts): gross pay before income tax, without employers' social contributions. The self-employed are not included."
+    },
+    {
+      "id": "cr-i-construction",
+      "from": "banks",
+      "to": "i-construction",
+      "reveal": true,
+      "showFor": "to",
+      "kind": "detail",
+      "tone": "gray",
+      "label": [
+        "bank credit {credit_construction}"
+      ],
+      "note": "Bank credit drawn by French firms in this industry at the end of 2025 (Banque de France); a stock, not a yearly flow."
+    },
+    {
+      "id": "wb-i-finance",
+      "from": "i-finance",
+      "to": "households",
+      "reveal": true,
+      "showFor": "from",
+      "value": "wagebill_finance",
+      "label": [
+        "wages {wagebill_finance}",
+        "{empjobs_finance} employees"
+      ],
+      "note": "Wages and salaries in this industry, 2025 (national accounts): gross pay before income tax, without employers' social contributions. The self-employed are not included."
+    },
+    {
+      "id": "wb-i-infocomm",
+      "from": "i-infocomm",
+      "to": "households",
+      "reveal": true,
+      "showFor": "from",
+      "value": "wagebill_info_comm",
+      "label": [
+        "wages {wagebill_info_comm}",
+        "{empjobs_info_comm} employees"
+      ],
+      "note": "Wages and salaries in this industry, 2025 (national accounts): gross pay before income tax, without employers' social contributions. The self-employed are not included."
+    },
+    {
+      "id": "cr-i-infocomm",
+      "from": "banks",
+      "to": "i-infocomm",
+      "reveal": true,
+      "showFor": "to",
+      "kind": "detail",
+      "tone": "gray",
+      "label": [
+        "bank credit {credit_info_comm}"
+      ],
+      "note": "Bank credit drawn by French firms in this industry at the end of 2025 (Banque de France); a stock, not a yearly flow."
+    },
+    {
+      "id": "wb-i-transport",
+      "from": "i-transport",
+      "to": "households",
+      "reveal": true,
+      "showFor": "from",
+      "value": "wagebill_transport",
+      "label": [
+        "wages {wagebill_transport}",
+        "{empjobs_transport} employees"
+      ],
+      "note": "Wages and salaries in this industry, 2025 (national accounts): gross pay before income tax, without employers' social contributions. The self-employed are not included."
+    },
+    {
+      "id": "cr-i-transport",
+      "from": "banks",
+      "to": "i-transport",
+      "reveal": true,
+      "showFor": "to",
+      "kind": "detail",
+      "tone": "gray",
+      "label": [
+        "bank credit {credit_transport}"
+      ],
+      "note": "Bank credit drawn by French firms in this industry at the end of 2025 (Banque de France); a stock, not a yearly flow."
+    },
+    {
+      "id": "wb-i-mining",
+      "from": "i-mining",
+      "to": "households",
+      "reveal": true,
+      "showFor": "from",
+      "value": "wagebill_mining_energy",
+      "label": [
+        "wages {wagebill_mining_energy}",
+        "{empjobs_mining_energy} employees"
+      ],
+      "note": "Wages and salaries in this industry, 2025 (national accounts): gross pay before income tax, without employers' social contributions. The self-employed are not included."
+    },
+    {
+      "id": "cr-i-mining",
+      "from": "banks",
+      "to": "i-mining",
+      "reveal": true,
+      "showFor": "to",
+      "kind": "detail",
+      "tone": "gray",
+      "label": [
+        "bank credit {credit_mining_energy_water}"
+      ],
+      "note": "Bank credit drawn by French firms in this industry at the end of 2025 (Banque de France); a stock, not a yearly flow."
+    },
+    {
+      "id": "wb-i-other",
+      "from": "i-other",
+      "to": "households",
+      "reveal": true,
+      "showFor": "from",
+      "value": "wagebill_other",
+      "label": [
+        "wages {wagebill_other}",
+        "{empjobs_other} employees"
+      ],
+      "note": "Wages and salaries in this industry, 2025 (national accounts): gross pay before income tax, without employers' social contributions. The self-employed are not included."
+    },
+    {
+      "id": "wb-i-accommodation",
+      "from": "i-accommodation",
+      "to": "households",
+      "reveal": true,
+      "showFor": "from",
+      "value": "wagebill_accommodation_food",
+      "label": [
+        "wages {wagebill_accommodation_food}",
+        "{empjobs_accommodation_food} employees"
+      ],
+      "note": "Wages and salaries in this industry, 2025 (national accounts): gross pay before income tax, without employers' social contributions. The self-employed are not included."
+    },
+    {
+      "id": "cr-i-accommodation",
+      "from": "banks",
+      "to": "i-accommodation",
+      "reveal": true,
+      "showFor": "to",
+      "kind": "detail",
+      "tone": "gray",
+      "label": [
+        "bank credit {credit_accommodation_food}"
+      ],
+      "note": "Bank credit drawn by French firms in this industry at the end of 2025 (Banque de France); a stock, not a yearly flow."
+    },
+    {
+      "id": "wb-i-agriculture",
+      "from": "i-agriculture",
+      "to": "households",
+      "reveal": true,
+      "showFor": "from",
+      "value": "wagebill_agriculture",
+      "label": [
+        "wages {wagebill_agriculture}",
+        "{empjobs_agriculture} employees"
+      ],
+      "note": "Wages and salaries in this industry, 2025 (national accounts): gross pay before income tax, without employers' social contributions. The self-employed are not included."
+    },
+    {
+      "id": "cr-i-agriculture",
+      "from": "banks",
+      "to": "i-agriculture",
+      "reveal": true,
+      "showFor": "to",
+      "kind": "detail",
+      "tone": "gray",
+      "label": [
+        "bank credit {credit_agriculture}"
+      ],
+      "note": "Bank credit drawn by French firms in this industry at the end of 2025 (Banque de France); a stock, not a yearly flow."
+    },
+    {
+      "id": "link-gov-public",
+      "from": "government",
+      "to": "i-public",
+      "kind": "detail",
+      "reveal": true,
+      "label": [
+        "pays for most public services"
+      ],
+      "note": "Public administration, defence, state schools and public hospitals are government; private clinics, doctors and care providers are paid largely by health insurance."
+    },
+    {
+      "id": "link-banks-finance",
+      "from": "banks",
+      "to": "i-finance",
+      "kind": "detail",
+      "reveal": true,
+      "label": [
+        "the industry behind it"
+      ],
+      "note": "Banks, insurers and asset managers are the finance industry: value added {va_finance}."
+    },
+    {
+      "id": "link-economic-construction",
+      "from": "b-economic:bottom@0.8",
+      "to": "i-construction",
+      "kind": "detail",
+      "reveal": true,
+      "label": [
+        "of which transport investment {budget_transport_infrastructure}"
+      ],
+      "note": "Investment in roads and rail, built mostly by construction firms."
+    },
+    {
+      "id": "link-infocomm-hightech",
+      "from": "i-infocomm",
+      "to": "i-hightech",
+      "kind": "detail",
+      "reveal": true,
+      "label": [
+        "core of high-tech"
+      ],
+      "note": "IT services and telecoms are most of the high-tech estimate; pharmaceuticals, electronics and R&D make up the rest."
+    },
+    {
+      "id": "trade-link-i-manufacturing-x-aerospace",
+      "from": "i-manufacturing",
+      "to": "x-aerospace",
+      "reveal": true,
+      "tone": "violet",
+      "labelAt": 0.86,
+      "value": "exports_aerospace",
+      "label": [
+        "aircraft and space {exports_aerospace}"
+      ],
+      "note": "Exports of aircraft, engines, parts and spacecraft (customs product grouping)."
+    },
+    {
+      "id": "trade-link-i-manufacturing-x-luxury",
+      "from": "i-manufacturing",
+      "to": "x-luxury",
+      "reveal": true,
+      "tone": "violet",
+      "labelAt": 0.86,
+      "value": "exports_luxury_core",
+      "label": [
+        "luxury goods {exports_luxury_core}"
+      ],
+      "note": "Perfumes and cosmetics, leather goods and footwear, and jewellery (customs)."
+    },
+    {
+      "id": "trade-link-i-manufacturing-x-agrifood",
+      "from": "i-manufacturing",
+      "to": "x-agrifood",
+      "reveal": true,
+      "tone": "violet",
+      "labelAt": 0.86,
+      "value": "exports_agrifood_industry",
+      "label": [
+        "food industry {exports_agrifood_industry}"
+      ],
+      "note": "Exports of processed food and drink (customs)."
+    },
+    {
+      "id": "trade-link-i-agriculture-x-agrifood",
+      "from": "i-agriculture",
+      "to": "x-agrifood",
+      "reveal": true,
+      "tone": "violet",
+      "labelAt": 0.86,
+      "value": "exports_agri_products",
+      "label": [
+        "from farms {exports_agri_products}"
+      ],
+      "note": "Exports of farm, forestry and fishery products (customs)."
+    },
+    {
+      "id": "trade-link-i-mining-x-electricity",
+      "from": "i-mining",
+      "to": "x-electricity",
+      "reveal": true,
+      "tone": "violet",
+      "labelAt": 0.86,
+      "value": "exports_electricity_value",
+      "label": [
+        "electricity {exports_electricity_value}"
+      ],
+      "note": "Electricity sold abroad, mostly nuclear (customs, HS 2716)."
+    },
+    {
+      "id": "trade-link-i-transport-x-transport",
+      "from": "i-transport",
+      "to": "x-transport",
+      "reveal": true,
+      "tone": "violet",
+      "labelAt": 0.86,
+      "value": "svc_exp_transport",
+      "label": [
+        "{svc_exp_transport} of services"
+      ],
+      "note": "Transport services sold abroad (balance of payments)."
+    },
+    {
+      "id": "trade-link-i-business-x-business",
+      "from": "i-business",
+      "to": "x-business",
+      "reveal": true,
+      "tone": "violet",
+      "labelAt": 0.86,
+      "value": "svc_exp_business",
+      "label": [
+        "{svc_exp_business} of services"
+      ],
+      "note": "Business services sold abroad: R&D, consulting, engineering, trade-related (balance of payments)."
+    },
+    {
+      "id": "trade-link-i-infocomm-x-ict",
+      "from": "i-infocomm",
+      "to": "x-ict",
+      "reveal": true,
+      "tone": "violet",
+      "labelAt": 0.86,
+      "value": "svc_exp_ict",
+      "label": [
+        "{svc_exp_ict} of services"
+      ],
+      "note": "Telecom, computer and information services sold abroad (balance of payments)."
+    },
+    {
+      "id": "link-accommodation-tourism",
+      "from": "i-accommodation",
+      "to": "x-tourism",
+      "kind": "detail",
+      "reveal": true,
+      "label": [
+        "visitors pay"
+      ],
+      "note": "Spending by foreign visitors in hotels, restaurants, shops and museums counts as a service export ({exports_tourism})."
+    },
+    {
+      "id": "link-wine-agrifood",
+      "from": "x-wine",
+      "to": "x-agrifood",
+      "kind": "detail",
+      "reveal": true,
+      "label": [
+        "part of food exports"
+      ],
+      "note": "Wine and spirits are counted in the food industry's exports."
+    },
+    {
+      "id": "link-aerospace-defense",
+      "from": "b-defense:bottom@0.85",
+      "to": "i-manufacturing",
+      "kind": "detail",
+      "reveal": true,
+      "label": [
+        "buys arms from French firms"
+      ],
+      "note": "The armed forces buy most equipment from French firms (Dassault, Thales, Safran, Naval Group, KNDS France), which also took {arms_export_orders} of export orders in 2025."
+    },
+    {
+      "id": "trade-link-businesses-m-inputs",
+      "from": "businesses",
+      "to": "m-inputs",
+      "reveal": true,
+      "tone": "violet",
+      "labelAt": 0.86,
+      "value": "imports_raw_materials",
+      "label": [
+        "inputs {imports_raw_materials}"
+      ],
+      "note": "Imported intermediate goods used by French industries (Eurostat, by broad economic category)."
+    },
+    {
+      "id": "trade-link-businesses-m-energy",
+      "from": "m-energy",
+      "to": "i-mining",
+      "reveal": true,
+      "kind": "detail",
+      "tone": "violet",
+      "label": [
+        "oil and gas in"
+      ],
+      "note": "Crude oil for the refineries, gas for heating and industry; France produces almost none."
+    },
+    {
+      "id": "trade-link-households-m-travel",
+      "from": "s-abroad",
+      "to": "m-travel",
+      "kind": "detail",
+      "reveal": true,
+      "label": [
+        "the same trips, counted as imports"
+      ],
+      "note": "Residents' spending abroad is part of household consumption ({cons_abroad}) and appears in trade in services as travel imports ({svc_imp_travel})."
+    },
+    {
+      "id": "sp-s-housing",
+      "from": "s-housing",
+      "to": "i-realestate",
+      "reveal": true,
+      "showFor": "from",
+      "value": "cons_housing",
+      "label": [
+        "{cons_housing}"
+      ],
+      "note": "Household spending on this product goes mainly to this industry. Spending is classified by product, so the match to industries is approximate."
+    },
+    {
+      "id": "sp-s-food",
+      "from": "s-food",
+      "to": "i-wholesale",
+      "reveal": true,
+      "showFor": "from",
+      "value": "cons_food_bev_tobacco",
+      "label": [
+        "{cons_food_bev_tobacco}"
+      ],
+      "note": "Household spending on this product goes mainly to this industry. Spending is classified by product, so the match to industries is approximate."
+    },
+    {
+      "id": "sp-s-restaurants",
+      "from": "s-restaurants",
+      "to": "i-accommodation",
+      "reveal": true,
+      "showFor": "from",
+      "value": "cons_restaurants_hotels",
+      "label": [
+        "{cons_restaurants_hotels}"
+      ],
+      "note": "Household spending on this product goes mainly to this industry. Spending is classified by product, so the match to industries is approximate."
+    },
+    {
+      "id": "sp-s-finance",
+      "from": "s-finance",
+      "to": "i-finance",
+      "reveal": true,
+      "showFor": "from",
+      "value": "cons_finance_insurance",
+      "label": [
+        "{cons_finance_insurance}"
+      ],
+      "note": "Household spending on this product goes mainly to this industry. Spending is classified by product, so the match to industries is approximate."
+    },
+    {
+      "id": "sp-s-recreation",
+      "from": "s-recreation",
+      "to": "i-other",
+      "reveal": true,
+      "showFor": "from",
+      "value": "cons_recreation_services",
+      "label": [
+        "{cons_recreation_services}"
+      ],
+      "note": "Household spending on this product goes mainly to this industry. Spending is classified by product, so the match to industries is approximate."
+    },
+    {
+      "id": "sp-s-energy",
+      "from": "s-energy",
+      "to": "i-mining",
+      "reveal": true,
+      "showFor": "from",
+      "value": "cons_fuel_electricity_water",
+      "label": [
+        "{cons_fuel_electricity_water}"
+      ],
+      "note": "Household spending on this product goes mainly to this industry. Spending is classified by product, so the match to industries is approximate."
+    },
+    {
+      "id": "sp-s-hobbies",
+      "from": "s-hobbies",
+      "to": "i-wholesale",
+      "reveal": true,
+      "showFor": "from",
+      "value": "cons_recreation_goods",
+      "label": [
+        "{cons_recreation_goods}"
+      ],
+      "note": "Household spending on this product goes mainly to this industry. Spending is classified by product, so the match to industries is approximate."
+    },
+    {
+      "id": "sp-s-health",
+      "from": "s-health",
+      "to": "i-public",
+      "reveal": true,
+      "showFor": "from",
+      "value": "cons_health",
+      "label": [
+        "{cons_health}"
+      ],
+      "note": "Household spending on this product goes mainly to this industry. Spending is classified by product, so the match to industries is approximate."
+    },
+    {
+      "id": "sp-s-furniture",
+      "from": "s-furniture",
+      "to": "i-wholesale",
+      "reveal": true,
+      "showFor": "from",
+      "value": "cons_furniture",
+      "label": [
+        "{cons_furniture}"
+      ],
+      "note": "Household spending on this product goes mainly to this industry. Spending is classified by product, so the match to industries is approximate."
+    },
+    {
+      "id": "sp-s-transport",
+      "from": "s-transport",
+      "to": "i-transport",
+      "reveal": true,
+      "showFor": "from",
+      "value": "cons_transport_services",
+      "label": [
+        "{cons_transport_services}"
+      ],
+      "note": "Household spending on this product goes mainly to this industry. Spending is classified by product, so the match to industries is approximate."
+    },
+    {
+      "id": "sp-s-personal",
+      "from": "s-personal",
+      "to": "i-other",
+      "reveal": true,
+      "showFor": "from",
+      "value": "cons_personal_care",
+      "label": [
+        "{cons_personal_care}"
+      ],
+      "note": "Household spending on this product goes mainly to this industry. Spending is classified by product, so the match to industries is approximate."
+    },
+    {
+      "id": "sp-s-communications",
+      "from": "s-communications",
+      "to": "i-infocomm",
+      "reveal": true,
+      "showFor": "from",
+      "value": "cons_communications",
+      "label": [
+        "{cons_communications}"
+      ],
+      "note": "Household spending on this product goes mainly to this industry. Spending is classified by product, so the match to industries is approximate."
+    },
+    {
+      "id": "sp-s-care",
+      "from": "s-care",
+      "to": "i-public",
+      "reveal": true,
+      "showFor": "from",
+      "value": "cons_social_work",
+      "label": [
+        "{cons_social_work}"
+      ],
+      "note": "Household spending on this product goes mainly to this industry. Spending is classified by product, so the match to industries is approximate."
+    },
+    {
+      "id": "sp-s-education",
+      "from": "s-education",
+      "to": "i-public",
+      "reveal": true,
+      "showFor": "from",
+      "value": "cons_education",
+      "label": [
+        "{cons_education}"
+      ],
+      "note": "Household spending on this product goes mainly to this industry. Spending is classified by product, so the match to industries is approximate."
+    },
+    {
+      "id": "sp-s-car-running",
+      "from": "s-car-running",
+      "to": "i-wholesale",
+      "reveal": true,
+      "showFor": "from",
+      "value": "cons_vehicle_running",
+      "label": [
+        "{cons_vehicle_running}"
+      ],
+      "note": "Household spending on this product goes mainly to this industry. Spending is classified by product, so the match to industries is approximate."
+    },
+    {
+      "id": "sp-s-abroad",
+      "from": "s-abroad",
+      "to": "rest-of-world",
+      "reveal": true,
+      "showFor": "from",
+      "tone": "violet",
+      "value": "cons_abroad",
+      "label": [
+        "{cons_abroad}"
+      ],
+      "note": "Spent abroad by French residents: it goes straight to the rest of the world."
+    },
+    {
+      "id": "sp-s-clothing",
+      "from": "s-clothing",
+      "to": "m-consumer",
+      "reveal": true,
+      "showFor": "from",
+      "kind": "detail",
+      "tone": "violet",
+      "label": [
+        "mostly imported"
+      ],
+      "note": "Most clothing and footwear is imported and sold through French shops."
+    },
+    {
+      "id": "sp-s-vehicles",
+      "from": "s-vehicles",
+      "to": "m-cars",
+      "reveal": true,
+      "showFor": "from",
+      "kind": "detail",
+      "tone": "violet",
+      "label": [
+        "many made abroad"
+      ],
+      "note": "Even French-brand cars are mostly assembled abroad; cars are a {trade_balance_cars} trade deficit."
+    },
+    {
+      "id": "mg-banks-new",
+      "from": "banks",
+      "to": "h-new",
+      "reveal": true,
+      "value": "new_mortgages",
+      "label": [
+        "lends {new_mortgages}"
+      ],
+      "note": "New home loans to individuals in 2025, without renegotiations (ACPR)."
+    },
+    {
+      "id": "mg-hh-livret",
+      "from": "households",
+      "to": "h-livret",
+      "kind": "detail",
+      "reveal": true,
+      "label": [
+        "save tax-free"
+      ],
+      "note": "Livret A and LDDS deposits of {livret_a_ldds_outstanding} at the end of 2025."
+    },
+    {
+      "id": "mg-livret-social",
+      "from": "h-livret",
+      "to": "h-social",
+      "reveal": true,
+      "kind": "detail",
+      "label": [
+        "Caisse des dépôts lends {fonds_epargne_social_housing_loans_outstanding}"
+      ],
+      "note": "The Caisse des dépôts' savings fund turns centralised Livret A and LDDS deposits into loans of up to 80 years to social landlords: {fonds_epargne_social_housing_loans_outstanding} outstanding at the end of 2025, {fonds_epargne_social_housing_new_loans} lent in 2025."
+    },
+    {
+      "id": "mg-social-realestate",
+      "from": "h-social",
+      "to": "i-realestate",
+      "kind": "detail",
+      "reveal": true,
+      "label": [
+        "social landlords"
+      ],
+      "note": "Social landlords (HLM) are counted in real estate; their loans come mostly from the Caisse des dépôts, not from banks."
+    },
+    {
+      "id": "mg-new-builders",
+      "from": "h-starts",
+      "to": "i-construction",
+      "kind": "detail",
+      "reveal": true,
+      "label": [
+        "builders"
+      ],
+      "note": "{housing_starts_2025} homes started in 2025, built by construction firms."
+    },
+    {
+      "id": "mg-rules-new",
+      "from": "h-rules",
+      "to": "h-new",
+      "kind": "detail",
+      "reveal": true,
+      "label": [
+        "caps lending"
+      ],
+      "note": "The HCSF rule limits payments to {hcsf_dsti_cap} of income and loans to {hcsf_max_maturity}."
+    },
+    {
+      "id": "ai-pledges",
+      "from": "ai-summit:bottom@0.3",
+      "to": "businesses:top@0.9",
+      "lens": "ai",
+      "tone": "blue",
+      "labelAt": 0.2,
+      "labelOffset": [
+        -150,
+        0
+      ],
+      "label": "pledged, multi-year {ai_summit_investment_pledges}",
+      "note": "Private investment pledges announced at the AI Action Summit in February 2025, mostly for data centres, many from foreign funds. Intentions spread over years, not 2025 spending, so the flow has no width."
+    },
+    {
+      "id": "ai-vc",
+      "from": "rest-of-world:right@0.7",
+      "to": "i-hightech:left@0.6",
+      "lens": "ai",
+      "tone": "blue",
+      "labelAt": 0.5,
+      "bend": 260,
+      "label": [
+        "AI start-up funding {ai_core_capital_2025}",
+        "of {ai_capital_raised_2025} for French tech"
+      ],
+      "value": "ai_core_capital_2025",
+      "note": "Venture money raised by French AI start-ups in 2025: {ai_capital_raised_2025} for all French start-ups (EY), {ai_core_share_of_capital} of it for AI (Dealroom); industry data. Mistral AI's {mistral_funding_2025} round, led by ASML, was the largest. Investors are French and foreign; no split is published."
+    },
+    {
+      "id": "ai-gov",
+      "from": "government:right@0.12",
+      "to": "ai-summit:left@0.55",
+      "lens": "ai",
+      "tone": "blue",
+      "labelAt": 0.45,
+      "label": [
+        "national AI strategy",
+        "{ai_national_strategy_budget} since 2022"
+      ],
+      "note": "Public money for AI under France 2030: {ai_national_strategy_budget} for the second phase of the national AI strategy from 2022, {ai_clusters_budget} for AI research clusters, and the Alice Recoque exascale supercomputer ({alice_recoque_budget}, with EuroHPC). Bpifrance's {bpifrance_ai_plan} is a multi-year plan. None of these is 2025 spending alone."
+    },
+    {
+      "id": "ai-leak",
+      "from": "i-hightech:top@0.95",
+      "to": "ai-power:bottom@0.15",
+      "lens": "ai",
+      "tone": "violet",
+      "labelAt": 0.7,
+      "labelOffset": [
+        120,
+        0
+      ],
+      "label": "cloud, chips, profits abroad",
+      "note": "Cloud services, imported hardware and the profits of foreign-owned firms leave the economy: France paid {svc_imp_ict} for IT services from abroad and imported {hightech_goods_imports} of computers and chips."
+    },
+    {
+      "id": "ai-nuclear",
+      "from": "i-mining:top@0.5",
+      "to": "ai-power:right@0.5",
+      "lens": "ai",
+      "tone": "violet",
+      "labelAt": 0.5,
+      "label": "nuclear electricity",
+      "note": "Low-carbon electricity ({electricity_low_carbon_share} of generation) is France's pitch to data-centre builders; RTE has had requests for {data_centers_grid_reserved_gw} of connections."
+    }
+  ],
+  "groups": [
+    {
+      "id": "budget",
+      "title": "Budget",
+      "subtitle": "Where government money goes · 2025",
+      "tone": "blue",
+      "x": 267,
+      "y": -728,
+      "layout": {
+        "side": "top",
+        "cols": 4,
+        "order": [
+          "b-welfare",
+          "b-health",
+          "b-education",
+          "b-admin",
+          "b-economic",
+          "b-other",
+          "b-defense",
+          "b-interest"
+        ]
+      },
+      "w": 1336,
+      "h": 548
+    },
+    {
+      "id": "industries",
+      "title": "Industries",
+      "subtitle": "Value added by industry · 2025",
+      "tone": "green",
+      "x": 2050,
+      "y": -69,
+      "layout": {
+        "side": "right",
+        "cols": 3,
+        "order": [
+          "i-hightech",
+          "i-public",
+          "i-business",
+          "i-realestate",
+          "i-manufacturing",
+          "i-wholesale",
+          "i-construction",
+          "i-infocomm",
+          "i-transport",
+          "i-finance",
+          "i-other",
+          "i-accommodation",
+          "i-agriculture",
+          "i-mining"
+        ]
+      },
+      "w": 1012,
+      "h": 1208
+    },
+    {
+      "id": "exports",
+      "title": "Exports",
+      "subtitle": "What France sells abroad · 2025",
+      "tone": "violet",
+      "x": 171,
+      "y": 1250,
+      "layout": {
+        "side": "bottom",
+        "cols": 4,
+        "order": [
+          "x-goods",
+          "x-aerospace",
+          "x-luxury",
+          "x-agrifood",
+          "x-wine",
+          "x-cars",
+          "x-pharma",
+          "x-electricity",
+          "x-services",
+          "x-tourism",
+          "x-business",
+          "x-transport",
+          "x-ict"
+        ]
+      },
+      "w": 1336,
+      "h": 988
+    },
+    {
+      "id": "imports",
+      "title": "Imports",
+      "subtitle": "What France buys abroad · 2025",
+      "tone": "violet",
+      "x": 1555,
+      "y": 1250,
+      "layout": {
+        "side": "bottom",
+        "cols": 4,
+        "order": [
+          "m-goods",
+          "m-energy",
+          "m-inputs",
+          "m-consumer",
+          "m-investment",
+          "m-cars",
+          "m-chips",
+          "m-food",
+          "m-services",
+          "m-business",
+          "m-transport",
+          "m-ip",
+          "m-travel"
+        ]
+      },
+      "w": 1336,
+      "h": 988
+    },
+    {
+      "id": "spending",
+      "title": "Household spending",
+      "subtitle": "What households buy · 2025",
+      "tone": "blue",
+      "x": -1192,
+      "y": -289,
+      "layout": {
+        "side": "left",
+        "cols": 3
+      },
+      "w": 1012,
+      "h": 1648
+    },
+    {
+      "id": "mortgages",
+      "title": "Homes, loans and savings",
+      "subtitle": "Who owns, who lends · 2025",
+      "tone": "amber",
+      "x": -1288,
+      "y": 1455,
+      "layout": {
+        "side": "left",
+        "cols": 3,
+        "order": [
+          "h-owners",
+          "h-mortgaged",
+          "h-debt",
+          "h-fixed",
+          "h-new",
+          "h-banks",
+          "h-rules",
+          "h-prices",
+          "h-starts",
+          "h-livret",
+          "h-social",
+          "h-investors"
+        ]
+      },
+      "w": 1012,
+      "h": 988
+    }
+  ],
+  "about": {
+    "intro": [
+      "A map of how money moves through the French economy: between households, businesses, government and the Sécurité sociale, banks and the Caisse des dépôts, and the rest of the world, and down into the budget, industries, trade, household spending and homes.",
+      "Figures are for 2025 and come from official open data, mostly INSEE's national accounts through Eurostat, the Banque de France and French customs. Click any box or flow to see its sources."
+    ],
+    "sources": [
+      {
+        "name": "Eurostat · National accounts by industry (nama_10_a64), France",
+        "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_a64?geo=FR&time=2025&unit=CP_MEUR&na_item=B1G",
+        "what": "Value added, employment and wages by industry, as sent by INSEE"
+      },
+      {
+        "name": "Eurostat · Government revenue, expenditure and main aggregates (gov_10a_main), France",
+        "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10a_main?geo=FR&time=2025&unit=MIO_EUR&sector=S13",
+        "what": "Revenue, spending, deficit; compared with the EU"
+      },
+      {
+        "name": "INSEE · Spending of general government by function and transaction (table 3.301), national accounts 2025",
+        "url": "https://www.insee.fr/fr/statistiques/fichier/8988847/T_3301_fr.xlsx",
+        "what": "Budget by function, split into wages, purchases, benefits and subsidies"
+      },
+      {
+        "name": "Eurostat · Main tax aggregates (gov_10a_taxag), France",
+        "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10a_taxag?geo=FR&time=2025&unit=MIO_EUR&sector=S13_S212",
+        "what": "Taxes, CSG and social contributions; tax burden"
+      },
+      {
+        "name": "INSEE · Principaux impôts par catégorie (table 3.217), national accounts 2025",
+        "url": "https://www.insee.fr/fr/statistiques/fichier/8988845/t_3217_fr.xlsx",
+        "what": "Income tax, CSG, CRDS, VAT, corporate tax, local taxes"
+      },
+      {
+        "name": "Parliament · Bill approving the Sécurité sociale accounts for 2025",
+        "url": "https://www.senat.fr/leg/pjl25-727.pdf",
+        "what": "Deficits of the health, pension and family branches; CADES"
+      },
+      {
+        "name": "DGDDI · Le chiffre du commerce extérieur, annual analysis 2025",
+        "url": "https://www.douane.gouv.fr/sites/default/files/2026-02/09/chiffre-comex-Analyse-Annuelle-2025.pdf",
+        "what": "Trade in goods by product and partner"
+      },
+      {
+        "name": "Banque de France · Balance of payments and international investment position 2025",
+        "url": "https://www.banque-france.fr/system/files/2026-07/BDP2025_web.pdf",
+        "what": "Services trade, tourism, current account"
+      },
+      {
+        "name": "Eurostat · Input-output table 2022, France (naio_10_cp1700)",
+        "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/naio_10_cp1700?geo=FR&unit=MIO_EUR&stk_flow=DOM&time=2022",
+        "what": "Ripple effects: import content, value added, wages, jobs"
+      },
+      {
+        "name": "ACPR · Le financement de l'habitat en 2025",
+        "url": "https://acpr.banque-france.fr/system/files/2026-07/202607_AS183_Financement_habitat_2025.pdf",
+        "what": "New home loans, average loan, fixed rates, HCSF rule use"
+      },
+      {
+        "name": "Banque de France · Webstat, credit to businesses by industry",
+        "url": "https://webstat.banque-france.fr/fr/catalogue/diren/DIREN.M.FR.CR.LME.ME.01.N.ZZ.TT",
+        "what": "Bank credit by industry"
+      },
+      {
+        "name": "Caisse des dépôts · Fonds d'épargne, annual report 2025",
+        "url": "https://www.caissedesdepots.fr/sites/cdc.fr/files/2026-05/Rapport_fonds_d_epargne_2025.pdf",
+        "what": "Livret A centralisation and social-housing loans"
+      },
+      {
+        "name": "RTE · Bilan électrique 2025",
+        "url": "https://assets.rte-france.com/prod/public/2026-02/Bilan-electrique-2025-principaux-resultats.pdf",
+        "what": "Electricity production, nuclear share, exports"
+      },
+      {
+        "name": "INSEE–DG Trésor · The Mésange model (2017)",
+        "url": "https://bnsp.insee.fr/ark:/12148/bc6p07c0z4n/f1.pdf",
+        "what": "Fiscal multipliers (model results)"
+      },
+      {
+        "name": "ECB · Deposit facility rate",
+        "url": "https://data-api.ecb.europa.eu/service/data/FM/D.U2.EUR.4F.KR.DFR.LEV?startPeriod=2025-01-01&endPeriod=2025-12-31&format=csvdata",
+        "what": "Policy rate for the euro area; ECB reference rates give the dollar rate"
+      },
+      {
+        "name": "EY · Baromètre du capital-risque 2025 and Dealroom",
+        "url": "https://www.ey.com/fr_fr/newsroom/2026/01/barometre-ey-du-capital-risque-sur-l-anee-2025",
+        "what": "Venture capital and AI funding (industry data)"
+      }
+    ],
+    "caveats": [
+      "France has the highest tax burden in the EU and, with Finland, the highest public spending. A large part of it is the Sécurité sociale: pensions, health insurance and family benefits paid from social contributions and the CSG. Pensions are pay-as-you-go and run by government, so they appear on the government flows, not on a pension-fund card.",
+      "Health insurance refunds for private doctors, clinics and pharmacies are booked as benefits in kind to households; the map shows that money going to the care providers. Household health spending is before refunds from top-up insurance.",
+      "Goods trade is counted three ways (national accounts, balance of payments, customs), and services two ways. The big flows use the national accounts; product cards use customs and services cards use the balance of payments, as shares only.",
+      "Interest rates are set by the European Central Bank for the whole euro area. Almost all French home loans are fixed-rate, so rate changes reach households slowly.",
+      "Livret A savings and life insurance are shown as stocks at the end of 2025, except life-insurance inflows. The Caisse des dépôts is a public financial institution, not a bank, and lends regulated savings to social housing.",
+      "Pay is gross wages and salaries per employee (persons, not full-time equivalents), without employers' contributions; the self-employed are counted as employed but not in wages. Some industry details are for 2024, the latest published, and marked.",
+      "Ripple effects use the 2022 input-output table, the latest for France, a year distorted by the energy crisis; energy's import content is far above normal.",
+      "Some numbers are calculated here from published ones, such as the high-tech sector (which leaves out aerospace), ripple effects and AI exposure by industry. They are marked as derived or Estimate in the source list.",
+      "Flows are gross amounts from different accounts and dates, so they do not add up to a balanced total."
+    ]
+  },
+  "lenses": [
+    {
+      "id": "ai",
+      "button": "AI impact",
+      "buttonShort": "AI",
+      "icon": "trending-up-down",
+      "title": "AI in the French economy",
+      "intro": [
+        "Where AI money comes in, where it spreads, where it leaks abroad, and whose jobs it reaches.",
+        "The cards and flows that carry the story stay lit, and the two cards marked AI exist only here. Industry cards show the share of jobs highly exposed to AI."
+      ],
+      "highlight": {
+        "nodes": [
+          "rest-of-world",
+          "businesses",
+          "households",
+          "government",
+          "banks",
+          "industries",
+          "x-electricity",
+          "m-chips",
+          "m-ip"
+        ],
+        "edges": [
+          "fdi",
+          "trade",
+          "income-abroad",
+          "wages",
+          "household-taxes",
+          "business-taxes",
+          "industries-detail",
+          "exports-detail",
+          "imports-detail",
+          "trade-link-i-mining-x-electricity",
+          "wb-i-hightech",
+          "wb-i-infocomm",
+          "link-infocomm-hightech"
+        ]
+      },
+      "overlays": {
+        "i-manufacturing": {
+          "bar": "ai_exposure_manufacturing",
+          "barText": "{ai_exposure_manufacturing} of jobs highly exposed",
+          "stats": [
+            {
+              "label": "Workers in highly exposed jobs",
+              "value": "{ai_exposed_persons_manufacturing}",
+              "note": "estimate"
+            },
+            {
+              "label": "Exposed and at risk of replacement",
+              "value": "{ai_replace_manufacturing}",
+              "note": "share of all jobs, estimate"
+            },
+            {
+              "label": "Firms using AI, 2025",
+              "value": "{ai_firms_using_manufacturing}",
+              "note": "Eurostat"
+            }
+          ],
+          "body": []
+        },
+        "i-construction": {
+          "bar": "ai_exposure_construction",
+          "barText": "{ai_exposure_construction} of jobs highly exposed",
+          "stats": [
+            {
+              "label": "Workers in highly exposed jobs",
+              "value": "{ai_exposed_persons_construction}",
+              "note": "estimate"
+            },
+            {
+              "label": "Exposed and at risk of replacement",
+              "value": "{ai_replace_construction}",
+              "note": "share of all jobs, estimate"
+            },
+            {
+              "label": "Firms using AI, 2025",
+              "value": "{ai_firms_using_construction}",
+              "note": "Eurostat"
+            }
+          ],
+          "body": [
+            "Many builders are self-employed; exposure covers all workers, but the what-if wage part covers employees only."
+          ]
+        },
+        "i-wholesale": {
+          "bar": "ai_exposure_trade",
+          "barText": "{ai_exposure_trade} of jobs highly exposed (shared estimate)",
+          "stats": [
+            {
+              "label": "Workers in highly exposed jobs",
+              "value": "{ai_exposed_persons_trade}",
+              "note": "one estimate for trade, hotels and restaurants together"
+            },
+            {
+              "label": "Exposed and at risk of replacement",
+              "value": "{ai_replace_trade}",
+              "note": "share of all jobs, estimate"
+            },
+            {
+              "label": "Firms using AI, 2025",
+              "value": "{ai_firms_using_wholesale_retail}",
+              "note": "Eurostat"
+            }
+          ],
+          "body": [
+            "There is no separate estimate for this industry: the bar shows one estimate for trade, hotels and restaurants together.",
+            "Shop and sales workers are counted as not exposed, so trade is understated."
+          ]
+        },
+        "i-accommodation": {
+          "bar": "ai_exposure_trade",
+          "barText": "{ai_exposure_trade} of jobs highly exposed (shared estimate)",
+          "stats": [
+            {
+              "label": "Workers in highly exposed jobs",
+              "value": "{ai_exposed_persons_trade}",
+              "note": "one estimate for trade, hotels and restaurants together"
+            },
+            {
+              "label": "Exposed and at risk of replacement",
+              "value": "{ai_replace_trade}",
+              "note": "share of all jobs, estimate"
+            },
+            {
+              "label": "Firms using AI, 2025",
+              "value": "{ai_firms_using_accommodation_food}",
+              "note": "Eurostat"
+            }
+          ],
+          "body": [
+            "There is no separate estimate for this industry: the bar shows one estimate for trade, hotels and restaurants together.",
+            "Shop and sales workers are counted as not exposed, so trade is understated."
+          ]
+        },
+        "i-infocomm": {
+          "bar": "ai_exposure_info_comm",
+          "barText": "{ai_exposure_info_comm} of jobs highly exposed",
+          "stats": [
+            {
+              "label": "Workers in highly exposed jobs",
+              "value": "{ai_exposed_persons_info_comm}",
+              "note": "estimate"
+            },
+            {
+              "label": "Exposed and at risk of replacement",
+              "value": "{ai_replace_info_comm}",
+              "note": "share of all jobs, estimate"
+            },
+            {
+              "label": "Firms using AI, 2025",
+              "value": "{ai_firms_using_information_communication}",
+              "note": "Eurostat"
+            }
+          ],
+          "body": [
+            "INSEE found employment of under-30s in IT jobs {insee_young_it_employment_change} lower at the end of 2025 than a year before; whether AI is the cause is not yet known."
+          ]
+        },
+        "i-finance": {
+          "bar": "ai_exposure_finance",
+          "barText": "{ai_exposure_finance} of jobs highly exposed",
+          "stats": [
+            {
+              "label": "Workers in highly exposed jobs",
+              "value": "{ai_exposed_persons_finance}",
+              "note": "estimate"
+            },
+            {
+              "label": "Exposed and at risk of replacement",
+              "value": "{ai_replace_finance}",
+              "note": "share of all jobs, estimate"
+            }
+          ],
+          "body": [
+            "Eurostat's survey of AI use does not cover finance."
+          ]
+        },
+        "i-business": {
+          "bar": "ai_exposure_other",
+          "barText": "{ai_exposure_other} of jobs highly exposed (shared estimate)",
+          "stats": [
+            {
+              "label": "Workers in highly exposed jobs",
+              "value": "{ai_exposed_persons_other}",
+              "note": "one estimate for transport, business services, energy, water and other services together"
+            },
+            {
+              "label": "Exposed and at risk of replacement",
+              "value": "{ai_replace_other}",
+              "note": "share of all jobs, estimate"
+            },
+            {
+              "label": "Firms using AI, 2025: professional services",
+              "value": "{ai_firms_using_professional}",
+              "note": "Eurostat"
+            },
+            {
+              "label": "Firms using AI, 2025: support services",
+              "value": "{ai_firms_using_admin_support}",
+              "note": "Eurostat"
+            }
+          ],
+          "body": [
+            "There is no separate estimate for this industry: the bar shows one estimate for transport, business services, energy, water and other services together."
+          ]
+        },
+        "i-transport": {
+          "bar": "ai_exposure_other",
+          "barText": "{ai_exposure_other} of jobs highly exposed (shared estimate)",
+          "stats": [
+            {
+              "label": "Workers in highly exposed jobs",
+              "value": "{ai_exposed_persons_other}",
+              "note": "one estimate for transport, business services, energy, water and other services together"
+            },
+            {
+              "label": "Exposed and at risk of replacement",
+              "value": "{ai_replace_other}",
+              "note": "share of all jobs, estimate"
+            },
+            {
+              "label": "Firms using AI, 2025",
+              "value": "{ai_firms_using_transport}",
+              "note": "Eurostat"
+            }
+          ],
+          "body": [
+            "There is no separate estimate for this industry: the bar shows one estimate for transport, business services, energy, water and other services together."
+          ]
+        },
+        "i-mining": {
+          "bar": "ai_exposure_other",
+          "barText": "{ai_exposure_other} of jobs highly exposed (shared estimate)",
+          "stats": [
+            {
+              "label": "Workers in highly exposed jobs",
+              "value": "{ai_exposed_persons_other}",
+              "note": "one estimate for transport, business services, energy, water and other services together"
+            },
+            {
+              "label": "Exposed and at risk of replacement",
+              "value": "{ai_replace_other}",
+              "note": "share of all jobs, estimate"
+            },
+            {
+              "label": "Firms using AI, 2025: energy, water, waste",
+              "value": "{ai_firms_using_energy_water}",
+              "note": "Eurostat"
+            }
+          ],
+          "body": [
+            "There is no separate estimate for this industry: the bar shows one estimate for transport, business services, energy, water and other services together."
+          ]
+        },
+        "i-other": {
+          "bar": "ai_exposure_other",
+          "barText": "{ai_exposure_other} of jobs highly exposed (shared estimate)",
+          "stats": [
+            {
+              "label": "Workers in highly exposed jobs",
+              "value": "{ai_exposed_persons_other}",
+              "note": "one estimate for transport, business services, energy, water and other services together"
+            },
+            {
+              "label": "Exposed and at risk of replacement",
+              "value": "{ai_replace_other}",
+              "note": "share of all jobs, estimate"
+            }
+          ],
+          "body": [
+            "There is no separate estimate for this industry: the bar shows one estimate for transport, business services, energy, water and other services together."
+          ]
+        },
+        "i-agriculture": {
+          "bar": "ai_exposure_agriculture",
+          "barText": "{ai_exposure_agriculture} of jobs highly exposed",
+          "stats": [
+            {
+              "label": "Workers in highly exposed jobs",
+              "value": "{ai_exposed_persons_agriculture}",
+              "note": "estimate"
+            },
+            {
+              "label": "Exposed and at risk of replacement",
+              "value": "{ai_replace_agriculture}",
+              "note": "share of all jobs, estimate"
+            }
+          ],
+          "body": []
+        },
+        "i-realestate": {
+          "bar": "ai_exposure_real_estate",
+          "barText": "{ai_exposure_real_estate} of jobs highly exposed",
+          "stats": [
+            {
+              "label": "Workers in highly exposed jobs",
+              "value": "{ai_exposed_persons_real_estate}",
+              "note": "estimate"
+            },
+            {
+              "label": "Exposed and at risk of replacement",
+              "value": "{ai_replace_real_estate}",
+              "note": "share of all jobs, estimate"
+            },
+            {
+              "label": "Firms using AI, 2025",
+              "value": "{ai_firms_using_real_estate}",
+              "note": "Eurostat"
+            }
+          ],
+          "body": [
+            "Left out of the what-if totals: much of this industry's value added is the rent owners would pay themselves, which AI does not change."
+          ]
+        },
+        "i-public": {
+          "bar": "ai_exposure_public_services",
+          "barText": "{ai_exposure_public_services} of jobs highly exposed",
+          "stats": [
+            {
+              "label": "Workers in highly exposed jobs",
+              "value": "{ai_exposed_persons_public_services}",
+              "note": "estimate"
+            },
+            {
+              "label": "Exposed and at risk of replacement",
+              "value": "{ai_replace_public_services}",
+              "note": "share of all jobs, estimate"
+            }
+          ],
+          "body": [
+            "Most exposed jobs here are teachers, doctors, nurses and civil servants, whom AI is more likely to help than replace. Left out of the what-if totals: public services are measured by what they cost, so time AI saves here does not show up as GDP."
+          ]
+        },
+        "i-hightech": {
+          "barText": "{employees_hightech} employees · {wage_hightech} gross",
+          "stats": [
+            {
+              "label": "Venture money raised, French start-ups",
+              "value": "{ai_capital_raised_2025}",
+              "note": "industry data"
+            },
+            {
+              "label": "Of it, AI companies",
+              "value": "{ai_core_capital_2025}",
+              "note": "industry data"
+            },
+            {
+              "label": "Mistral AI round",
+              "value": "{mistral_funding_2025}",
+              "note": "industry data"
+            },
+            {
+              "label": "ICT firms using AI, 2025",
+              "value": "{ai_firms_using_information_communication}",
+              "note": "Eurostat"
+            }
+          ],
+          "body": [
+            "There is no exposure estimate for high-tech as such; information and communication, its core, is {ai_exposure_info_comm} exposed. It overlaps the other industries and is left out of the what-if totals."
+          ]
+        },
+        "households": {
+          "bar": "ai_exposed_share_total",
+          "barText": "{ai_exposed_persons_total} workers in AI-exposed jobs · {ai_exposed_share_total}",
+          "stats": [
+            {
+              "label": "Workers in exposed jobs",
+              "value": "{ai_exposed_persons_total}",
+              "note": "estimate"
+            },
+            {
+              "label": "Likely helped",
+              "value": "{ai_helped_persons_total}",
+              "note": "estimate"
+            },
+            {
+              "label": "At risk of replacement",
+              "value": "{ai_replace_persons_total}",
+              "note": "estimate"
+            },
+            {
+              "label": "Wages in exposed jobs",
+              "value": "{ai_exposed_wagebill_total}",
+              "note": "estimate"
+            }
+          ],
+          "body": [
+            "By our estimate, following the IMF's method, {ai_exposed_share_total} of workers are in jobs highly exposed to AI. For most of them AI is more likely to help: {ai_helped_share_total} of all workers are likely helped and {ai_replace_share_total} are exposed with a real risk of replacement.",
+            "Women are more exposed than men ({ai_exposed_share_women} against {ai_exposed_share_men}), because more of them work in offices, schools and hospitals. The government's AI Commission (2024) judged only about {cia_ai_replaceable_share} of jobs directly replaceable."
+          ]
+        },
+        "government": {
+          "barText": "National AI strategy: {ai_national_strategy_budget} since 2022",
+          "stats": [
+            {
+              "label": "National AI strategy, phase 2",
+              "value": "{ai_national_strategy_budget}",
+              "note": "multi-year"
+            },
+            {
+              "label": "AI research clusters",
+              "value": "{ai_clusters_budget}",
+              "note": "multi-year"
+            },
+            {
+              "label": "Alice Recoque supercomputer",
+              "value": "{alice_recoque_budget}",
+              "note": "with EuroHPC"
+            },
+            {
+              "label": "Income tax and CSG on exposed wages",
+              "value": "{ai_income_tax_exposed}",
+              "note": "estimate"
+            }
+          ],
+          "body": [
+            "The state funds AI through France 2030: {ai_national_strategy_budget} for the second phase of the national AI strategy and {ai_clusters_budget} for research clusters, spread over several years. Bpifrance plans {bpifrance_ai_plan} for AI by 2029.",
+            "Workers in AI-exposed jobs pay about {ai_income_tax_exposed} of income tax and CSG (estimate), so changes in their pay matter for the budget, and even more for the Sécurité sociale, which lives on contributions from wages."
+          ]
+        }
+      },
+      "steps": [
+        {
+          "id": "in",
+          "title": "Money in: pledges and venture capital",
+          "focus": [
+            "ai-summit",
+            "i-hightech"
+          ],
+          "body": [
+            "At the AI Action Summit in Paris in February 2025, {ai_summit_investment_pledges} of private investment in AI was pledged, most of it for data centres and much of it from foreign funds. Pledges are spread over years and only part will be built.",
+            "French start-ups raised {ai_capital_raised_2025} in 2025, about {ai_core_share_of_capital} of it for AI; Mistral AI alone raised {mistral_funding_2025}, led by the Dutch chip-machine maker ASML."
+          ],
+          "stats": [
+            {
+              "label": "Summit pledges",
+              "value": "{ai_summit_investment_pledges}",
+              "note": "multi-year"
+            },
+            {
+              "label": "Venture money, French start-ups",
+              "value": "{ai_capital_raised_2025}",
+              "note": "industry data"
+            },
+            {
+              "label": "Of it, AI",
+              "value": "{ai_core_capital_2025}",
+              "note": "industry data"
+            },
+            {
+              "label": "Mistral AI round",
+              "value": "{mistral_funding_2025}",
+              "note": "industry data"
+            }
+          ]
+        },
+        {
+          "id": "spread",
+          "title": "Spreads: wages, taxes and AI use",
+          "focus": [
+            "i-hightech",
+            "i-infocomm",
+            "households",
+            "government"
+          ],
+          "body": [
+            "High-tech industries added {va_hightech} by our estimate, without aerospace; their {employees_hightech} employees earn on average {wage_hightech} a month gross, against {wage_total} across the economy.",
+            "{ai_firms_using_2025} of French firms with 10 or more staff used AI in 2025, up from {ai_firms_using_2024} in 2024 but below the EU's {ai_firms_using_eu_2025}; {ai_firms_using_large_2025} of large firms and {ai_firms_using_information_communication} in information and communication.",
+            "Wages come back as income tax, CSG and social contributions, profits as corporate tax."
+          ],
+          "stats": [
+            {
+              "label": "High-tech value added",
+              "value": "{va_hightech}",
+              "note": "estimate"
+            },
+            {
+              "label": "Firms using AI, 2025",
+              "value": "{ai_firms_using_2025}"
+            },
+            {
+              "label": "EU average",
+              "value": "{ai_firms_using_eu_2025}"
+            },
+            {
+              "label": "Large firms using AI",
+              "value": "{ai_firms_using_large_2025}"
+            }
+          ]
+        },
+        {
+          "id": "leak",
+          "title": "Leaks: cloud, hardware and owners abroad",
+          "focus": [
+            "ai-power",
+            "m-ip",
+            "m-chips",
+            "rest-of-world"
+          ],
+          "body": [
+            "France sells its nuclear electricity to data-centre builders: requests for {data_centers_grid_reserved_gw} of grid connections. But much of the cloud computing is sold by US firms: France paid {svc_imp_ict} for IT services from abroad and imported {hightech_goods_imports} of computers and chips.",
+            "Foreign-controlled firms made {foreign_controlled_va_share} of business value added in 2024 and {foreign_controlled_va_share_info_comm} in information and communication; their profits mostly go to owners abroad. France as a whole still receives more income from abroad than it pays ({primary_income_balance} net)."
+          ],
+          "stats": [
+            {
+              "label": "IT services bought abroad",
+              "value": "{svc_imp_ict}"
+            },
+            {
+              "label": "Computer and chip imports",
+              "value": "{hightech_goods_imports}"
+            },
+            {
+              "label": "Foreign-controlled share of value added",
+              "value": "{foreign_controlled_va_share}",
+              "note": "2024"
+            },
+            {
+              "label": "Grid connections requested by data centres",
+              "value": "{data_centers_grid_reserved_gw}"
+            }
+          ]
+        },
+        {
+          "id": "jobs",
+          "title": "Jobs: who is exposed",
+          "focus": [
+            "industries"
+          ],
+          "body": [
+            "By our estimate {ai_exposed_share_total} of workers, about {ai_exposed_persons_total} people, are in jobs highly exposed to AI. For most AI is more likely to help: {ai_helped_share_total} of all workers are likely helped and {ai_replace_share_total}, about {ai_replace_persons_total}, are exposed with a real risk of replacement.",
+            "Exposure is highest in information and communication ({ai_exposure_info_comm}) and finance ({ai_exposure_finance}), lowest in agriculture ({ai_exposure_agriculture}) and construction ({ai_exposure_construction}). Public services ({ai_exposure_public_services}) are highly exposed but mostly teachers, care staff and civil servants, whom AI is more likely to help."
+          ],
+          "stats": [
+            {
+              "label": "Workers in exposed jobs",
+              "value": "{ai_exposed_persons_total}",
+              "note": "estimate"
+            },
+            {
+              "label": "Likely helped",
+              "value": "{ai_helped_persons_total}",
+              "note": "estimate"
+            },
+            {
+              "label": "At risk of replacement",
+              "value": "{ai_replace_persons_total}",
+              "note": "estimate"
+            },
+            {
+              "label": "Directly replaceable, AI Commission",
+              "value": "{cia_ai_replaceable_share}"
+            }
+          ]
+        }
+      ],
+      "scenario": {
+        "title": "What if AI pays off",
+        "label": "Output gain in AI-exposed jobs",
+        "max": 5,
+        "step": 0.25,
+        "body": [
+          "Suppose AI lets people in exposed jobs produce more in the same hours. For comparison, the government's AI Commission (2024) put AI's boost to productivity growth at {ai_productivity_low} to {ai_productivity_high}; task-based estimates by Aghion and Bunel range from {ai_productivity_task_low} to {ai_productivity_task_high}. None of these is an official forecast."
+        ],
+        "sectors": [
+          {
+            "node": "i-manufacturing",
+            "va": "va_manufacturing",
+            "exposure": "ai_exposure_manufacturing",
+            "wagebill": "wagebill_manufacturing"
+          },
+          {
+            "node": "i-construction",
+            "va": "va_construction",
+            "exposure": "ai_exposure_construction",
+            "wagebill": "wagebill_construction"
+          },
+          {
+            "node": "i-wholesale",
+            "va": "va_wholesale_retail",
+            "exposure": "ai_exposure_trade",
+            "wagebill": "wagebill_wholesale_retail"
+          },
+          {
+            "node": "i-accommodation",
+            "va": "va_accommodation_food",
+            "exposure": "ai_exposure_trade",
+            "wagebill": "wagebill_accommodation_food"
+          },
+          {
+            "node": "i-infocomm",
+            "va": "va_info_comm",
+            "exposure": "ai_exposure_info_comm",
+            "wagebill": "wagebill_info_comm"
+          },
+          {
+            "node": "i-finance",
+            "va": "va_finance",
+            "exposure": "ai_exposure_finance",
+            "wagebill": "wagebill_finance"
+          },
+          {
+            "node": "i-business",
+            "va": "va_business_services",
+            "exposure": "ai_exposure_other",
+            "wagebill": "wagebill_business_services"
+          },
+          {
+            "node": "i-transport",
+            "va": "va_transport",
+            "exposure": "ai_exposure_other",
+            "wagebill": "wagebill_transport"
+          },
+          {
+            "node": "i-mining",
+            "va": "va_mining_energy",
+            "exposure": "ai_exposure_other",
+            "wagebill": "wagebill_mining_energy"
+          },
+          {
+            "node": "i-other",
+            "va": "va_other",
+            "exposure": "ai_exposure_other",
+            "wagebill": "wagebill_other"
+          },
+          {
+            "node": "i-agriculture",
+            "va": "va_agriculture",
+            "exposure": "ai_exposure_agriculture",
+            "wagebill": "wagebill_agriculture"
+          }
+        ],
+        "incomeTaxRate": [
+          "taxes_on_household_income_esa",
+          "compensation_of_employees_total"
+        ],
+        "corporateTaxRate": [
+          "corporate_tax",
+          "gross_operating_surplus_and_mixed_income"
+        ],
+        "importContent": "io_import_content_industry_ict",
+        "domesticValueAdded": "io_domestic_va_share_industry_ict",
+        "targets": {
+          "wages": "households",
+          "tax": "government",
+          "profits": "businesses",
+          "imports": "ai-power"
+        },
+        "note": "A scenario, not a forecast: one year, first round only. It leaves out job losses, prices and who captures the gain. Several industries share one exposure estimate (trade with hotels and restaurants; transport, business services, energy and other services together). The wage part uses wages and salaries without employers' contributions, and the operating surplus includes the self-employed. The tax rate is income tax plus CSG ÷ compensation of employees; social contributions on the extra pay are left out. Real estate, public services and high-tech are left out of the totals (see their cards)."
+      },
+      "method": [
+        "Exposure: our estimate. No IMF, OECD, INSEE or DG Trésor study publishes AI exposure by industry for France, so we apply the IMF's occupation framework (managers, professionals, technicians and clerks are highly exposed; clerks, business and ICT professionals and ICT technicians are at risk of replacement) to Eurostat's 2025 Labour Force Survey by industry and occupation: {ai_exposed_share_total} of workers in all. Industry at-risk shares assume the national mix of professionals, so they are rough.",
+        "Exposure measures what AI could technically do, not what it will do to jobs.",
+        "Funding: EY's start-up barometer and Dealroom (industry data); summit pledges from the Élysée's announcements; public AI budgets from France 2030 documents. Data-centre electricity from SDES (2024) and grid requests from RTE.",
+        "Firms using AI: Eurostat's survey of ICT use in enterprises with 10 or more staff (INSEE's survey for France); finance is not covered.",
+        "What-if: extra value added = gain × exposed share × the industry's 2025 value added. The wage part follows each industry's wages and salaries ÷ value added; the rest is profit. Taxes use average rates (income tax and CSG ÷ compensation of employees; corporate tax ÷ operating surplus). Extra imports use the import content of information and communication (input-output table 2022).",
+        "Figures marked Estimate are derived here; Industry data comes from non-official sources. Everything else is official."
+      ]
+    }
+  ]
+}

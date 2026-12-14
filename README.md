@@ -7,6 +7,7 @@ and every figure links to its source.
 
 Countries, each an interactive map of sectors and money flows:
 
+- **France, 2025**: [ExploreEconomy.com/france](https://ExploreEconomy.com/france)
 - **Israel, 2025**: [ExploreEconomy.com/israel](https://ExploreEconomy.com/israel)
 - **Netherlands, 2025**: [ExploreEconomy.com/netherlands](https://ExploreEconomy.com/netherlands)
 - **Singapore, 2025**: [ExploreEconomy.com/singapore](https://ExploreEconomy.com/singapore)
