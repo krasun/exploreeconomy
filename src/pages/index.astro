@@ -3,7 +3,8 @@
 import Base from '../layouts/Base.astro';
 import { canvases } from '../lib/load';
 import { toHtml } from '../lib/format';
-import { SITE_NAME, canvasImages } from '../lib/seo';
+import { annual } from '../lib/annual';
+import { SITE_NAME } from '../lib/seo';
 import '../styles/home.css';
 
 const rows = canvases.map(({ canvas, caption, dataset }) => ({
@@ -11,10 +12,13 @@ const rows = canvases.map(({ canvas, caption, dataset }) => ({
   title: canvas.title,
   // both currencies are in the markup; the switch shows one (same saved choice as the map pages)
   meta: caption ? toHtml(caption) : String(dataset.year),
-  og: canvasImages(canvas.slug).og,
+  slug: canvas.slug,
+  topic: canvas.tour?.title,
+  gdp: annual(canvas.slug)?.years['2024']['NY.GDP.MKTP.CD'],
+  population: annual(canvas.slug)?.years['2024']['SP.POP.TOTL'],
+  perCapita: annual(canvas.slug)?.years['2024']['NY.GDP.PCAP.CD'],
 }));
-// the home page shares the first country's social image
-const homeImage = rows.find((c) => c.og)?.og;
+const homeImage = '/og/home.png';
 const description = 'Interactive maps of how money moves through an economy, using public statistics, industry data and estimates.';
 // the meta description names every country, so searches for a country's economy can match the home page too
 const metaDescription = `Interactive maps of how money moves through ${rows.length} economies using public statistics and estimates: ${rows.map((r) => r.title).join(', ')}.`;
@@ -26,22 +30,38 @@ const metaDescription = `Interactive maps of how money moves through ${rows.leng
       <p>{description}</p>
     </header>
 
+    <nav class="discover" aria-label="Explore by topic">
+      <a href="/compare"><strong>Compare economies →</strong><span>Ten indicators · 2020–2025</span></a>
+      <a href="/trade/germany#france"><strong>Follow goods across borders →</strong><span>Two sides of a trade relationship</span></a>
+      <a href="/norway?view=tour#lens:tour"><strong>Where does Norway’s oil money go? →</strong><span>A three-stop map tour</span></a>
+    </nav>
     <div class="list">
     <div class="list-bar">
-      <span class="list-label" id="cur-label">Amounts in</span>
+      <input type="search" placeholder="Find a country or topic" aria-label="Find a country or topic" />
+      <select aria-label="Sort countries"><option value="name">A–Z</option><option value="gdp">GDP · 2024</option><option value="perCapita">GDP per person · 2024</option><option value="population">Population · 2024</option></select>
+      <span class="list-label" id="cur-label">Map amounts</span>
       <div class="cur-switch" role="group" aria-labelledby="cur-label">
         <button type="button" data-currency="local" aria-pressed="true">National</button>
         <button type="button" data-currency="usd" aria-pressed="false">$ USD</button>
       </div>
     </div>
+    <p class="sort-note" role="status"></p>
     <ul class="countries" role="list">
       {rows.map((c) => (
-        <li>
+        <li data-name={c.title} data-topic={c.topic} data-gdp={c.gdp} data-population={c.population} data-per-capita={c.perCapita}>
           <a class="country" href={c.href}>
             <span class="country-name">{c.title}</span>
+            <span class="sort-value"></span>
             <span class="country-meta" set:html={c.meta} />
             <svg class="country-arrow" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6" /></svg>
           </a>
+          <nav class="row-links" aria-label={c.title}>
+            <a href={c.href+'?view=tour#lens:tour'}>{c.topic}</a>
+            <a href={c.href+'/read'}>Read</a><a href={c.href+'/data'}>Data</a>
+            <a href={c.href+'/history/2025'}>History</a>
+            <a href={'/trade/'+c.slug}>Trade</a>
+            <a href={'/compare?left='+c.slug}>Compare</a>
+          </nav>
         </li>
       ))}
     </ul>
@@ -55,6 +75,30 @@ const metaDescription = `Interactive maps of how money moves through ${rows.leng
 </Base>
 
 <script>
+  import { display } from '../lib/annual';
+  const list = document.querySelector('.countries')!;
+  const items = [...list.querySelectorAll('li')];
+  const search = document.querySelector('input')!;
+  const sort = document.querySelector('select')!;
+  function refresh() {
+    const q = search.value.toLowerCase().trim();
+    const key=sort.value;
+    let count=0;
+    items.sort((a,b)=>key==='name' ? a.dataset.name!.localeCompare(b.dataset.name!) :
+      Number(b.dataset[key] ?? -1)-Number(a.dataset[key] ?? -1));
+    for (const li of items) {
+      li.hidden=!(li.dataset.name+' '+li.dataset.topic).toLowerCase().includes(q);
+      if (!li.hidden) count++;
+      li.querySelector('.sort-value')!.textContent=key==='name' ? '' :
+        display(li.dataset[key] ? Number(li.dataset[key]) : null, key==='population'?'people':key==='gdp'?'USD':'USD/person');
+      list.append(li);
+    }
+    document.querySelector('.sort-note')!.textContent = (count ? count+' of '+items.length+' economies' : 'No matches. Try another country or topic.') +
+      (key==='name' ? '' : ' · Ranked by 2024 World Bank data. Map amounts use each edition’s own period.');
+  }
+  search.oninput=refresh;
+  sort.onchange=refresh;
+  refresh();
   // local / USD switch, remembered per browser under the same key as the map pages
   const KEY = 'canvas-currency';
   const buttons = document.querySelectorAll<HTMLButtonElement>('[data-currency]');

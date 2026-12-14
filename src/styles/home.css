@@ -72,3 +72,35 @@ html:has(> body.page), body.page { overscroll-behavior: auto; }
 /* row text is a control here, but the footer stays selectable as normal text */
 .home-foot { -webkit-user-select: text; user-select: text; }
 .home-foot a { -webkit-user-select: none; user-select: none; }
+
+.discover { display:grid; grid-template-columns:repeat(3,1fr); gap:14px; margin-bottom:34px; }
+.discover a { display:flex; flex-direction:column; justify-content:space-between; gap:22px; color:#124480; text-decoration:none; background:#eaf3ff; border-radius:14px; padding:20px; }
+.discover a:nth-child(2) { background:#e6f6ef; color:#145944; }
+.discover a:nth-child(3) { background:#f2eefe; color:#52319b; }
+.discover strong { font-size:18px; font-weight:600; letter-spacing:-.025em; }
+.discover span,.row-links,.sort-note { font-size:13px; }
+.discover a:hover strong,.row-links a:hover { text-decoration:underline; text-underline-offset:3px; }
+.home .list { max-width:none; }
+.list-bar { flex-wrap:wrap; margin:0; }
+.list-bar input,.list-bar select { font:inherit; color:inherit; min-width:0; padding:10px 12px; background:white; border:1px solid var(--border-strong); border-radius:10px; }
+.list-bar input { flex:1; }
+.list-label { margin-left:auto; color:var(--ink-soft); }
+.sort-note { color:var(--ink-soft); margin:12px 0; }
+.row-links { display:flex; gap:6px 16px; padding:0 18px 17px; flex-wrap:wrap; }
+.row-links a { color:var(--ink-soft); text-decoration:none; }
+.row-links a:first-child { margin-right:auto; color:#075bb8; }
+.list .country { padding-bottom:7px; flex-wrap:wrap; }
+.list .country-meta { color:var(--ink-soft); }
+.sort-value { font:13px var(--mono); }
+.countries li[hidden],.sort-value:empty { display:none; }
+@media(max-width:720px){
+  .discover { grid-template-columns:1fr; gap:8px; margin-bottom:22px; }
+  .discover a { gap:2px; padding:12px 15px; }
+  .discover strong { font-size:16px; }
+  .list-bar input,.row-links a:first-child { flex-basis:100%; }
+  .list-bar select { flex:1; font-size:13px; max-width:52%; }
+  .list-label { display:none; }
+  .list .country { gap:4px 8px; }
+  .list .country-meta { font-size:11px; }
+  .row-links { gap:8px 13px; }
+}
