@@ -59,6 +59,16 @@ Two cards exist only in this view (marked *AI*). Every figure has a source; non-
 
 [![AI impact view: AI funding, exposure of jobs by industry and the what-if slider](docs/screenshots/ai-impact.png)](https://ExploreEconomy.com/israel?view=ai)
 
+## Verification
+
+- `npm test` checks all datasets, builds the site and tests the generated maps, metadata and calculations.
+- `npm run quality` prints a country report. Use `npm run --silent quality -- --json` to list the figure keys that still need period review.
+- `npm run smoke` tests the last build in Chromium without contacting analytics or a running site.
+  Install the existing browser tools with `npm ci --prefix scripts/video` and
+  `(cd scripts/video && npx playwright install chromium)` first.
+
+See [the methodology](https://exploreeconomy.com/methodology) for sources, periods, assumptions and corrections.
+
 ## Run it locally
 
 A static [Astro](https://astro.build) site. Everything on the map comes from config files;
@@ -150,6 +160,7 @@ point a canvas at it with `"dataset"`.
   appear as "jump to" buttons in the header, and can be edge endpoints (`#group:<id>` links zoom to them).
   `"layout": { "side": "left", "cols": 3, "order": [...] }` lets `scripts/layout_groups.py` place the group and its cards.
 - Flow amounts: `"value": "key"` or `["key1","key2"]` (summed, money units), plus `"valueBack"` for two-way edges.
+  Use `measure: "flow"` for each amount. Use `kind: "stock"` without an amount for outstanding balances.
   Selecting a box then scales its arrows by amount, badges each flow with its share, and badges neighbours with
   how much of their inflows/outflows involve the selected box. `"reveal": true` edges (e.g. a budget item split
   into wages / purchases / imports) are hidden until an endpoint is selected and are left out of the totals.
