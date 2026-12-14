@@ -28,12 +28,20 @@ try {
           throw Error('Invalid panel ' + node.dataset.node);
       }
       document.querySelector('[data-currency="usd"]')?.click();
-      document.querySelector('[data-lens-toggle="ai"]').click();
-      const input = panel.querySelector('[data-scenario-input]');
-      input.value = '2';
-      input.dispatchEvent(new Event('input', { bubbles: true }));
-      if (!panel.querySelector('[data-out="gdp"]').innerText.includes('$')) throw Error('Invalid scenario output');
-      for (const node of nodes.filter(n => n.dataset.lens)) node.click();
+      for (const id of ['tour','housing','trade']) {
+        document.querySelector(`[data-lens-toggle="${id}"]`).click();
+        if (!panel.querySelector('[data-focus]') || !document.querySelector('[data-lit]')) throw Error('Missing guide ' + id);
+        if ([...document.querySelectorAll('[data-lens="ai"]')].some(el => el.getClientRects().length)) throw Error('AI visible outside AI view');
+      }
+      const ai = document.querySelector('[data-lens-toggle="ai"]');
+      if (ai) {
+        ai.click();
+        const input = panel.querySelector('[data-scenario-input]');
+        input.value = '2';
+        input.dispatchEvent(new Event('input', { bubbles: true }));
+        if (!panel.querySelector('[data-out="gdp"]').innerText.includes('$')) throw Error('Invalid scenario output');
+        for (const node of nodes.filter(n => n.dataset.lens)) node.click();
+      }
       document.querySelector('[data-open="about"]').click();
       if (!panel.querySelector('a[href="/methodology"]')) throw Error('Missing methodology link');
       return nodes.length;

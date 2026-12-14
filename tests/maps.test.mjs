@@ -63,6 +63,12 @@ for (const slug of countries) test(slug + ' map output and scenario', () => {
   assert.ok(!/width:-|\bNaN\b|\bundefined\b|\bInfinity\b|[\uE000-\uE002]/.test(page), slug);
   assert.ok(page.includes('href="/methodology"'));
   const scenario = JSON.parse(page.match(/data-lens-payload>([^<]+)/)[1]).ai;
+  if (!scenario) {
+    const canvas = JSON.parse(read('src/data/canvases/' + slug + '.json'));
+    assert.ok(!canvas.lenses?.some(l => l.scenario));
+    assert.ok(page.includes('data-lens-toggle="tour"'));
+    return;
+  }
   assert.ok(scenario.coverage > 0 && scenario.coverage <= 1);
   for (const s of scenario.sectors) {
     assert.ok(s.exposure >= 0 && s.exposure <= 1);
