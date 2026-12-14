@@ -1,4 +1,5 @@
 ---
+import AnnualMap from '../../../components/AnnualMap.astro';
 import Income from '../../../components/Income.astro';
 import Base from '../../../layouts/Base.astro';
 import { canvases } from '../../../lib/load';
@@ -23,7 +24,10 @@ const previous = years[String(Number(year)-1)];
     <h1>{title} · {year}</h1>
     <p>Annual series from the World Bank, ILOSTAT, Eurostat and IMF. The current map uses separate national sources and may differ in period, definitions and revisions.</p>
     <nav aria-label="Choose year">{Object.keys(years).map(y=><a href={path+y} aria-current={y===year?'page':undefined}>{y}</a>)}</nav>
+    <AnnualMap {slug} {year} />
     <Income {slug} {year} {title}/>
+    <h2>Compare annual figures</h2>
+    <p>{Object.values(years[year]).filter(x=>x!=null).length} of {metrics.length} indicators available. Survey release schedules and country coverage vary. PPS is a European purchasing power standard. The consumption index uses an EU average of 100.</p>
     <div class="paper">
       <table>
         <thead><tr><th>Indicator</th>{previous && <th>{Number(year)-1}</th>}<th>{year}</th></tr></thead>
@@ -36,6 +40,7 @@ const previous = years[String(Number(year)-1)];
     </div>
     <p>GDP and GDP per person use current US dollars. Growth uses real output. {iso==='TWN'?'Taiwan uses IMF World Economic Outlook (October 2026), including estimates, for GDP, population, growth and unemployment.':'Unemployment is a modelled ILO estimate.'} A dash means no observation was available.</p>
     <p class="links"><a href={`/compare?left=${slug}&year=${year}`}>Compare {title} with another country →</a><a href="/methodology">Methodology</a></p>
+    <p><a href={`https://github.com/krasun/exploreeconomy/commits/main/src/data/history/${slug}.json`}>Revision history ↗</a></p>
     <details><summary>Series definitions and vintages</summary>
       {metrics.map(([code,m])=><p><a href={seriesURL(iso,code,year)}>{m.definition}</a><small>{code} · {iso==='TWN'?'Check IMF coverage':m.vintage}</small></p>)}
     </details>

@@ -1,0 +1,40 @@
+---
+import {annual,metrics,display,seriesURL} from '../lib/annual';
+const {slug,year}=Astro.props;
+const {iso,years}=annual(slug);
+const row=years[year];
+const sectors=[
+  ['Government','NE.CON.GOVT.ZS'],
+  ['Households','SP.POP.TOTL','NE.CON.PRVT.ZS','median','SL.UEM.TOTL.ZS','labour','disposable'],
+  ['Production','NY.GDP.MKTP.CD','NV.AGR.TOTL.CD','NV.IND.TOTL.CD','NV.SRV.TOTL.CD','NE.GDI.FTOT.ZS'],
+  ['Banks and money','FD.AST.PRVT.GD.ZS','FM.LBL.BMNY.GD.ZS'],
+  ['Rest of the world','BX.GSR.GNFS.CD','BM.GSR.GNFS.CD','NY.GSR.NFCY.CD','BX.TRF.PWKR.CD.DT','BM.TRF.PWKR.CD.DT']
+];
+---
+<section id="sectors">
+  <h2>The economy in {year}</h2>
+  <p>Open a sector for the available series. Spending shares use GDP as the denominator. Credit measures outstanding lending. Cross-border payments follow balance-of-payments definitions.</p>
+  <div class="sectors">
+  {sectors.map(([name,...keys])=>{
+    const available=keys.filter(k=>row[k]!=null);
+    return <details>
+      <summary>{name}<small>{available.length?available.length+' measures':'No observations'}</small></summary>
+      {available.map(k=>{
+        const m=metrics.find(([id])=>id===k)![1];
+        return <p><a href={seriesURL(iso,k,year)}>{m.title}</a><br/><b>{display(row[k],m.unit)}</b> <small>{m.unit}</small></p>;
+      })}
+      {!available.length&&<p>The selected series do not cover this sector in {year}.</p>}
+    </details>;
+  })}
+  </div>
+</section>
+<style>
+.sectors{display:grid;grid-template-columns:1fr 1fr;align-items:start;gap:10px}
+.sectors details{background:#e9f4ff;border-radius:12px;border:0;padding:6px 16px}
+.sectors details:nth-child(2){background:#e3f5ef}
+.sectors details:nth-child(3){background:#f1ebff}
+.sectors details:nth-child(4){background:#fff3d9}
+.sectors details:last-child{grid-column:1/-1}
+small{display:block;color:#445365;font-weight:400}
+@media(max-width:460px){.sectors{grid-template-columns:1fr}}
+</style>

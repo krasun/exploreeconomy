@@ -139,6 +139,17 @@ for k, m in series.items():
         else 0
     ]
 for k, t, u, g in [
+    ("FD.AST.PRVT.GD.ZS", "Bank credit to private sector", "% of GDP", 0),
+    ("FM.LBL.BMNY.GD.ZS", "Broad money", "% of GDP", 0),
+    ("FP.CPI.TOTL.ZG", "Consumer price inflation", "% change", 2),
+    ("NV.AGR.TOTL.CD", "Agricultural value added", "USD", 0),
+    ("NV.IND.TOTL.CD", "Industrial value added", "USD", 0),
+    ("NV.SRV.TOTL.CD", "Services value added", "USD", 0),
+    ("NV.IND.MANF.CD", "Manufacturing value added", "USD", 0),
+    ("BX.KLT.DINV.CD.WD", "Direct investment inflows, net", "USD", 3),
+    ("BM.KLT.DINV.CD.WD", "Direct investment outflows, net", "USD", 3),
+    ("BX.GSR.GNFS.CD", "Export receipts (BoP)", "USD", 3),
+    ("BM.GSR.GNFS.CD", "Import payments (BoP)", "USD", 3),
     ("NY.GNP.MKTP.CD", "Gross national income", "USD", 1),
     ("NY.GSR.NFCY.CD", "Net primary income from abroad", "USD", 1),
     ("NY.GDP.PCAP.PP.CD", "GDP per person at purchasing power parity", "Intl $", 0),
