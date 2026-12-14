@@ -1,0 +1,717 @@
+{
+  "slug": "bahrain",
+  "title": "Bahrain",
+  "dataset": "bahrain-2024",
+  "caption": "2024 · GDP {gdp_nominal}",
+  "description": "Explore Bahrain in 2024 through output, population, government finances and international trade.",
+  "tour": {
+    "title": "Bahrain · Services, trade and residents",
+    "nodes": [
+      "item-services",
+      "item-x-goods",
+      "households"
+    ]
+  },
+  "nodes": [
+    {
+      "id": "government",
+      "title": "Government",
+      "icon": "landmark",
+      "x": 700,
+      "y": 0,
+      "tone": "blue",
+      "summary": "Estimated balance · revenue {revenue} and spending {spending} of IMF GDP",
+      "stats": [
+        {
+          "label": "Net lending (+) or borrowing (−)",
+          "value": "{government_net_lending}"
+        },
+        {
+          "label": "Government revenue",
+          "value": "{general_government_total_revenue}"
+        },
+        {
+          "label": "Government expenditure",
+          "value": "{general_government_total_expenditure}"
+        },
+        {
+          "label": "Gross public debt / GDP",
+          "value": "{debt}"
+        }
+      ],
+      "value": "{government_net_lending}"
+    },
+    {
+      "id": "households",
+      "title": "Households",
+      "icon": "users",
+      "x": 0,
+      "y": 420,
+      "tone": "green",
+      "summary": "Residents · consumer prices changed by {inflation}",
+      "stats": [
+        {
+          "label": "Population",
+          "value": "{population}"
+        },
+        {
+          "label": "Labour force",
+          "value": "{workers}"
+        },
+        {
+          "label": "Unemployment",
+          "value": "{unemployment}"
+        },
+        {
+          "label": "Consumer price inflation",
+          "value": "{inflation}"
+        },
+        {
+          "label": "Households and nonprofits",
+          "value": "{private_consumption}"
+        },
+        {
+          "label": "Personal remittances sent",
+          "value": "{sent}"
+        }
+      ],
+      "value": "{population}"
+    },
+    {
+      "id": "businesses",
+      "title": "Domestic output",
+      "icon": "factory",
+      "x": 1400,
+      "y": 420,
+      "tone": "violet",
+      "summary": "Economy-wide GDP · real growth {growth}",
+      "stats": [
+        {
+          "label": "GDP",
+          "value": "{gdp_nominal}"
+        },
+        {
+          "label": "Real GDP growth",
+          "value": "{growth}"
+        },
+        {
+          "label": "Fixed capital formation",
+          "value": "{investment}"
+        },
+        {
+          "label": "Industry and construction",
+          "value": "{industry}"
+        },
+        {
+          "label": "Services",
+          "value": "{services}"
+        },
+        {
+          "label": "Agriculture, forestry and fishing",
+          "value": "{agriculture}"
+        }
+      ],
+      "value": "{gdp_nominal}"
+    },
+    {
+      "id": "banks",
+      "title": "Money and credit",
+      "icon": "vault",
+      "x": 700,
+      "y": 860,
+      "tone": "amber",
+      "summary": "Bank lending is unavailable in this edition.",
+      "stats": []
+    },
+    {
+      "id": "rest-of-world",
+      "title": "Rest of the world",
+      "icon": "globe",
+      "x": 1400,
+      "y": 860,
+      "tone": "blue",
+      "summary": "Current account balance · merchandise exports {x_goods}",
+      "stats": [
+        {
+          "label": "Current account balance",
+          "value": "{current}"
+        },
+        {
+          "label": "Exports of goods and services",
+          "value": "{exports}"
+        },
+        {
+          "label": "Imports of goods and services",
+          "value": "{imports}"
+        },
+        {
+          "label": "Net primary income from abroad",
+          "value": "{primary}"
+        },
+        {
+          "label": "Direct investment inflows, net",
+          "value": "{inward}"
+        },
+        {
+          "label": "Direct investment outflows, net",
+          "value": "{outward}"
+        }
+      ],
+      "value": "{current}"
+    },
+    {
+      "id": "item-revenue",
+      "title": "Government revenue / GDP",
+      "summary": "Revenue",
+      "variant": "item",
+      "group": "budget",
+      "tone": "blue",
+      "value": "{revenue}",
+      "body": [
+        "Government revenue / GDP in 2024 · {revenue}"
+      ],
+      "x": 461,
+      "y": -628,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "item-spending",
+      "title": "Government spending / GDP",
+      "summary": "Expenditure",
+      "variant": "item",
+      "group": "budget",
+      "tone": "blue",
+      "value": "{spending}",
+      "body": [
+        "Government spending / GDP in 2024 · {spending}"
+      ],
+      "x": 785,
+      "y": -628,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "item-debt",
+      "title": "Gross public debt / GDP",
+      "summary": "General government gross debt",
+      "variant": "item",
+      "group": "budget",
+      "tone": "blue",
+      "value": "{debt}",
+      "body": [
+        "Gross public debt / GDP in 2024 · {debt}"
+      ],
+      "x": 1109,
+      "y": -628,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "item-general-government-deficit",
+      "title": "Deficit",
+      "summary": "Derived government revenue less expenditure, shown as an absolute amount for surplus or deficit. Inputs use IMF fiscal ratios and IMF GDP.",
+      "variant": "item",
+      "group": "budget",
+      "tone": "blue",
+      "value": "{general_government_deficit}",
+      "body": [
+        "Deficit in 2024 · {general_government_deficit}"
+      ],
+      "x": 461,
+      "y": -408,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "item-government-consumption",
+      "title": "Government consumption",
+      "summary": "General government final consumption expenditure (current US$) · World Bank CSV, row BHR, column 2024",
+      "variant": "item",
+      "group": "budget",
+      "tone": "blue",
+      "value": "{government_consumption}",
+      "body": [
+        "Government consumption in 2024 · {government_consumption}"
+      ],
+      "x": 785,
+      "y": -408,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "item-gni",
+      "title": "Gross national income",
+      "summary": "GNI (current US$) · World Bank CSV, row BHR, column 2024",
+      "variant": "item",
+      "group": "people",
+      "tone": "green",
+      "value": "{gni}",
+      "body": [
+        "Gross national income in 2024 · {gni}"
+      ],
+      "x": -1160,
+      "y": 256,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "item-primary",
+      "title": "Net primary income from abroad",
+      "summary": "Net primary income (Net income from abroad) (current US$) · World Bank CSV, row BHR, column 2024",
+      "variant": "item",
+      "group": "people",
+      "tone": "green",
+      "value": "{primary}",
+      "body": [
+        "Net primary income from abroad in 2024 · {primary}"
+      ],
+      "x": -836,
+      "y": 256,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "item-private-consumption",
+      "title": "Households and nonprofits",
+      "summary": "Households and NPISHs Final consumption expenditure (current US$) · World Bank CSV, row BHR, column 2024",
+      "variant": "item",
+      "group": "people",
+      "tone": "green",
+      "value": "{private_consumption}",
+      "body": [
+        "Households and nonprofits in 2024 · {private_consumption}"
+      ],
+      "x": -512,
+      "y": 256,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "item-inflation",
+      "title": "Consumer price inflation",
+      "summary": "Inflation, consumer prices (annual %) · World Bank CSV, row BHR, column 2024",
+      "variant": "item",
+      "group": "people",
+      "tone": "green",
+      "value": "{inflation}",
+      "body": [
+        "Consumer price inflation in 2024 · {inflation}"
+      ],
+      "x": -1160,
+      "y": 476,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "item-unemployment",
+      "title": "Unemployment",
+      "summary": "Unemployment, total (% of total labor force) (modeled ILO estimate) · World Bank CSV, row BHR, column 2024",
+      "variant": "item",
+      "group": "people",
+      "tone": "green",
+      "value": "{unemployment}",
+      "body": [
+        "Unemployment in 2024 · {unemployment}"
+      ],
+      "x": -836,
+      "y": 476,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "item-workers",
+      "title": "Labour force",
+      "summary": "Labor force, total · World Bank CSV, row BHR, column 2024",
+      "variant": "item",
+      "group": "people",
+      "tone": "green",
+      "value": "{workers}",
+      "body": [
+        "Labour force in 2024 · {workers}"
+      ],
+      "x": -512,
+      "y": 476,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "item-sent",
+      "title": "Personal remittances sent",
+      "summary": "Personal remittances, paid (current US$) · World Bank CSV, row BHR, column 2024",
+      "variant": "item",
+      "group": "people",
+      "tone": "green",
+      "value": "{sent}",
+      "body": [
+        "Personal remittances sent in 2024 · {sent}"
+      ],
+      "x": -1160,
+      "y": 696,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "item-agriculture",
+      "title": "Agriculture, forestry and fishing",
+      "summary": "Agriculture, forestry, and fishing, value added (current US$) · World Bank CSV, row BHR, column 2024",
+      "variant": "item",
+      "group": "production",
+      "tone": "violet",
+      "value": "{agriculture}",
+      "body": [
+        "Agriculture, forestry and fishing in 2024 · {agriculture}"
+      ],
+      "x": 2082,
+      "y": 256,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "item-industry",
+      "title": "Industry and construction",
+      "summary": "Industry (including construction), value added (current US$) · World Bank CSV, row BHR, column 2024",
+      "variant": "item",
+      "group": "production",
+      "tone": "violet",
+      "value": "{industry}",
+      "body": [
+        "Industry and construction in 2024 · {industry}"
+      ],
+      "x": 2406,
+      "y": 256,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "item-manufacturing",
+      "title": "Manufacturing",
+      "summary": "Manufacturing, value added (current US$) · World Bank CSV, row BHR, column 2024",
+      "variant": "item",
+      "group": "production",
+      "tone": "violet",
+      "value": "{manufacturing}",
+      "body": [
+        "Manufacturing in 2024 · {manufacturing}"
+      ],
+      "x": 2730,
+      "y": 256,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "item-services",
+      "title": "Services",
+      "summary": "Services, value added (current US$) · World Bank CSV, row BHR, column 2024",
+      "variant": "item",
+      "group": "production",
+      "tone": "violet",
+      "value": "{services}",
+      "body": [
+        "Services in 2024 · {services}"
+      ],
+      "x": 2082,
+      "y": 476,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "item-investment",
+      "title": "Fixed capital formation",
+      "summary": "Gross fixed capital formation (current US$) · World Bank CSV, row BHR, column 2024",
+      "variant": "item",
+      "group": "production",
+      "tone": "violet",
+      "value": "{investment}",
+      "body": [
+        "Fixed capital formation in 2024 · {investment}"
+      ],
+      "x": 2406,
+      "y": 476,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "item-growth",
+      "title": "Real GDP growth",
+      "summary": "GDP growth (annual %) · World Bank CSV, row BHR, column 2024",
+      "variant": "item",
+      "group": "production",
+      "tone": "violet",
+      "value": "{growth}",
+      "body": [
+        "Real GDP growth in 2024 · {growth}"
+      ],
+      "x": 2730,
+      "y": 476,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "item-inward",
+      "title": "Direct investment inflows, net",
+      "summary": "Foreign direct investment, net inflows (BoP, current US$) · World Bank CSV, row BHR, column 2024",
+      "variant": "item",
+      "group": "production",
+      "tone": "violet",
+      "value": "{inward}",
+      "body": [
+        "Direct investment inflows, net in 2024 · {inward}"
+      ],
+      "x": 2082,
+      "y": 696,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "item-outward",
+      "title": "Direct investment outflows, net",
+      "summary": "Foreign direct investment, net outflows (BoP, current US$) · World Bank CSV, row BHR, column 2024",
+      "variant": "item",
+      "group": "production",
+      "tone": "violet",
+      "value": "{outward}",
+      "body": [
+        "Direct investment outflows, net in 2024 · {outward}"
+      ],
+      "x": 2406,
+      "y": 696,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "item-x-goods",
+      "title": "Merchandise exports",
+      "summary": "Merchandise exports (current US$) · World Bank CSV, row BHR, column 2024",
+      "variant": "item",
+      "group": "exports",
+      "tone": "blue",
+      "value": "{x_goods}",
+      "body": [
+        "Merchandise exports in 2024 · {x_goods}"
+      ],
+      "x": 689,
+      "y": 1360,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "item-x-services",
+      "title": "Services sold abroad",
+      "summary": "Service exports (BoP, current US$) · World Bank CSV, row BHR, column 2024",
+      "variant": "item",
+      "group": "exports",
+      "tone": "blue",
+      "value": "{x_services}",
+      "body": [
+        "Services sold abroad in 2024 · {x_services}"
+      ],
+      "x": 1013,
+      "y": 1360,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "item-fuel",
+      "title": "Fuel share of goods exports",
+      "summary": "Fuel exports (% of merchandise exports) · World Bank CSV, row BHR, column 2024",
+      "variant": "item",
+      "group": "exports",
+      "tone": "blue",
+      "value": "{fuel}",
+      "body": [
+        "Fuel share of goods exports in 2024 · {fuel}"
+      ],
+      "x": 1337,
+      "y": 1360,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "item-food",
+      "title": "Food share of goods exports",
+      "summary": "Food exports (% of merchandise exports) · World Bank CSV, row BHR, column 2024",
+      "variant": "item",
+      "group": "exports",
+      "tone": "blue",
+      "value": "{food}",
+      "body": [
+        "Food share of goods exports in 2024 · {food}"
+      ],
+      "x": 689,
+      "y": 1580,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "item-manufactures",
+      "title": "Manufactures share of goods exports",
+      "summary": "Manufactures exports (% of merchandise exports) · World Bank CSV, row BHR, column 2024",
+      "variant": "item",
+      "group": "exports",
+      "tone": "blue",
+      "value": "{manufactures}",
+      "body": [
+        "Manufactures share of goods exports in 2024 · {manufactures}"
+      ],
+      "x": 1013,
+      "y": 1580,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "item-m-goods",
+      "title": "Merchandise imports",
+      "summary": "Merchandise imports (current US$) · World Bank CSV, row BHR, column 2024",
+      "variant": "item",
+      "group": "imports",
+      "tone": "amber",
+      "value": "{m_goods}",
+      "body": [
+        "Merchandise imports in 2024 · {m_goods}"
+      ],
+      "x": 1749,
+      "y": 1360,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "item-m-services",
+      "title": "Services bought abroad",
+      "summary": "Service imports (BoP, current US$) · World Bank CSV, row BHR, column 2024",
+      "variant": "item",
+      "group": "imports",
+      "tone": "amber",
+      "value": "{m_services}",
+      "body": [
+        "Services bought abroad in 2024 · {m_services}"
+      ],
+      "x": 2073,
+      "y": 1360,
+      "w": 300,
+      "h": 196
+    }
+  ],
+  "groups": [
+    {
+      "id": "budget",
+      "title": "Public finances",
+      "tone": "blue",
+      "layout": {
+        "side": "top",
+        "cols": 3
+      },
+      "w": 1012,
+      "h": 548,
+      "x": 429,
+      "y": -728
+    },
+    {
+      "id": "people",
+      "title": "Residents and income",
+      "tone": "green",
+      "layout": {
+        "side": "left",
+        "cols": 3
+      },
+      "w": 1012,
+      "h": 768,
+      "x": -1192,
+      "y": 156
+    },
+    {
+      "id": "production",
+      "title": "Production and investment",
+      "tone": "violet",
+      "layout": {
+        "side": "right",
+        "cols": 3
+      },
+      "w": 1012,
+      "h": 768,
+      "x": 2050,
+      "y": 156
+    },
+    {
+      "id": "exports",
+      "title": "Exports",
+      "tone": "blue",
+      "layout": {
+        "side": "bottom",
+        "cols": 3
+      },
+      "w": 1012,
+      "h": 548,
+      "x": 657,
+      "y": 1260
+    },
+    {
+      "id": "imports",
+      "title": "Imports",
+      "tone": "amber",
+      "layout": {
+        "side": "bottom",
+        "cols": 2
+      },
+      "w": 688,
+      "h": 328,
+      "x": 1717,
+      "y": 1260
+    }
+  ],
+  "edges": [
+    {
+      "from": "government",
+      "to": "budget",
+      "kind": "detail"
+    },
+    {
+      "from": "households",
+      "to": "people",
+      "kind": "detail"
+    },
+    {
+      "from": "businesses",
+      "to": "production",
+      "kind": "detail"
+    },
+    {
+      "from": "rest-of-world",
+      "to": "exports",
+      "kind": "detail"
+    },
+    {
+      "from": "rest-of-world",
+      "to": "imports",
+      "kind": "detail"
+    },
+    {
+      "id": "remit",
+      "to": "rest-of-world:top@0.15",
+      "value": "sent",
+      "label": [
+        "remittances {sent}"
+      ],
+      "from": "households:right@0.8"
+    }
+  ],
+  "about": {
+    "intro": [
+      "A 2024 overview of Bahrain. Open each measure for the source and definition."
+    ],
+    "sources": [
+      {
+        "name": "World Bank WDI · 2026-11-11",
+        "url": "https://api.worldbank.org/v2/en/indicator/NY.GDP.MKTP.CD?downloadformat=csv"
+      },
+      {
+        "name": "IMF · Fiscal Monitor (October 2026)",
+        "url": "https://www.imf.org/external/datamapper/api/v1/GGR_G01_GDP_PT/BHR"
+      },
+      {
+        "name": "World Bank WDI · 2026-11-11",
+        "url": "https://api.worldbank.org/v2/en/indicator/TX.VAL.MRCH.CD.WT?downloadformat=csv"
+      }
+    ]
+  }
+}
