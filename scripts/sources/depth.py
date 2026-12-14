@@ -276,6 +276,82 @@ def deepen(slug, i, f, raw):
                 keys,
             )
         )
+    if i == "TWN":
+        keys = []
+        for k, v, l, u in [
+            ("employees", 8457, "Payroll employees", "persons_thousands"),
+            ("mean", 46450, "Regular monthly pay · mean", "LCU_per_month"),
+            ("median", 37274, "Regular monthly pay · median", "LCU_per_month"),
+            ("total", 60984, "Total monthly earnings · mean", "LCU_per_month"),
+            ("ft", 49060, "Regular pay · full-time nationals", "LCU_per_month"),
+            ("ftmedian", 38689, "Median pay · full-time nationals", "LCU_per_month"),
+            ("part", 20137, "Regular pay · part time", "LCU_per_month"),
+            ("partmedian", 15583, "Median pay · part time", "LCU_per_month"),
+        ]:
+            key = "tw_" + k
+            keys.append(key)
+            f[key] = dict(
+                label=l,
+                value=v,
+                unit=u,
+                source="Taiwan DGBAS · 2024 industry and services earnings",
+                url="https://eng.stat.gov.tw/News_Content.aspx?n=2377&s=234608",
+                note="Industry and services payroll survey. Monthly averages for the indicated population. Full-time national employees exclude foreign and part-time employees. Earnings do not cover self-employment.",
+                period="2024",
+            )
+        groups.append(("payroll", "Employment and earnings", "left", "green", keys))
+        for direction, items in [
+            (
+                "Exports",
+                [
+                    ("Electronic components", 177224),
+                    ("Integrated circuits", 165042),
+                    ("ICT and audiovisual goods", 132501),
+                    ("Base metals and articles", 28527),
+                    ("Machinery", 24114),
+                    ("Plastics and rubber", 19586),
+                    ("Chemicals", 18284),
+                    ("Mineral products", 13951),
+                    ("Electrical machinery", 13297),
+                ],
+            ),
+            (
+                "Imports",
+                [
+                    ("Electronic components", 104298),
+                    ("Mineral products", 58260),
+                    ("Petroleum", 23896),
+                    ("Machinery", 35682),
+                    ("ICT and audiovisual goods", 33523),
+                    ("Chemicals", 29455),
+                ],
+            ),
+        ]:
+            keys = []
+            for j, (name, v) in enumerate(items):
+                key = "tw_" + direction.lower() + "_" + str(j)
+                keys.append(key)
+                f[key] = dict(
+                    label=name,
+                    value=v / 1000,
+                    unit="USD_bn",
+                    measure="flow",
+                    period="2024",
+                    source="Taiwan Ministry of Finance · annual external trade report, tables 2–3",
+                    url=f["x_goods"]["url"].split("#")[0],
+                    derived=True,
+                    note=direction
+                    + " in USD millions divided by 1,000. Integrated circuits are included in electronic components and petroleum in mineral products.",
+                )
+            groups.append(
+                (
+                    "tw-" + direction.lower(),
+                    direction + " by product",
+                    "right",
+                    "violet",
+                    keys,
+                )
+            )
     for _, _, _, _, keys in groups:
         for key in keys:
             raw[key] = f[key]
