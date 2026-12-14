@@ -17,6 +17,7 @@ function lastmod(files: string[]): string | undefined {
 export const GET: APIRoute = ({ site }) => {
   const pages = [
     { path: '/', files: ['src/data', 'src/pages/index.astro'] },
+    { path: '/compare', files: ['src/pages/compare.astro', 'src/data/history'] },
     { path: '/methodology', files: ['src/pages/methodology.astro'] },
     ...canvases.flatMap(({canvas:{slug}}) => Object.keys(annual(slug)?.years ?? {}).map(year => ({
       path: `/${slug}/history/${year}`, files: [`src/data/history/${slug}.json`, 'src/data/indicators.json'],

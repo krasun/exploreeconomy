@@ -1,0 +1,83 @@
+---
+import Base from '../layouts/Base.astro';
+import { canvases } from '../lib/load';
+import { annual, display, metrics, seriesURL } from '../lib/annual';
+import '../styles/home.css';
+import '../styles/guide.css';
+const options = canvases.filter(c => annual(c.canvas.slug)).map(({canvas:{slug,title}})=>({slug,title,...annual(slug)}));
+const years = Object.keys(options[0].years).reverse();
+const defaults = ['germany','france'].map(slug=>options.find(c=>c.slug===slug)!);
+---
+<Base title="Compare economies · GDP, trade and living standards" bodyClass="page" canonical="/compare"
+  description="Compare two countries in the same year using World Bank indicators for output, trade, population and employment." image="/og/home.png">
+  <main class="home guide">
+    <nav><a href="/">← Economies</a><a href="/methodology">Methodology</a></nav>
+    <h1>Compare economies</h1>
+    <p>Choose two countries and a common year. Follow any value to the World Bank series behind it.</p>
+    <form class="links">
+      {defaults.map((country,i)=><label>{i?'Second country':'First country'}
+        <select name={i?'right':'left'}>{options.map(c=><option value={c.slug} selected={c===country}>{c.title}</option>)}</select>
+      </label>)}
+      <label>Year<select name="year">{years.map(y=><option>{y}</option>)}</select></label>
+    </form>
+    <div class="paper" aria-live="polite">
+      <table>
+        <thead><tr><th>Indicator</th>{defaults.map(c=><th><a data-name href={`/${c.slug}/history/${years[0]}`}>{c.title}</a></th>)}</tr></thead>
+        <tbody>{metrics.map(([key,m])=><tr>
+          <th scope="row" title={m.definition}>{m.title}<small>{m.unit}</small></th>
+          {defaults.map(c=><td><a href={seriesURL(c.iso,key,years[0])}>{display(c.years[years[0]][key],m.unit)}</a><span></span></td>)}
+        </tr>)}</tbody>
+      </table>
+    </div>
+    <p>Bars compare magnitudes within each row. Negative changes are red. A dash indicates missing data. GDP and GDP per person use current US dollars, without a cost-of-living adjustment. Unemployment uses modelled ILO estimates.</p>
+    <p>These annual series share a reporting framework. National map editions can differ in timing, definitions and revisions. Open either country heading for series definitions and release dates.</p>
+    <script type="application/json" id="annual" is:inline set:html={JSON.stringify(options).replaceAll('<','\\u003c')} />
+  </main>
+</Base>
+<style>
+  label { flex:1; min-width:120px; font-size:13px; font-weight:600; }
+  select { display:block; width:100%; margin-top:5px; }
+  td span { display:block; margin:5px 0 0 auto; height:4px; border-radius:3px; background:var(--tone-blue); }
+  td:last-child span { background:var(--tone-violet); }
+  td a { color:inherit; text-decoration:none; }
+  td a:hover { text-decoration:underline; }
+</style>
+<script>
+  import { display, metrics, seriesURL, type Annual } from '../lib/annual';
+  const countries: (Annual & {slug:string;title:string})[] = JSON.parse(document.querySelector('#annual')!.textContent!);
+  const fields = [...document.querySelectorAll('form select')];
+  const [left,right,year] = fields as HTMLSelectElement[];
+  const url = new URL(location.href);
+  for (const input of [left,right,year]) {
+    const val = url.searchParams.get(input.name);
+    if (val && [...input.options].some(o => o.value===val)) input.value = val;
+  }
+  function update(changed?: EventTarget|null) {
+    if (left.value === right.value) {
+      const other = changed===right ? left : right;
+      other.value = countries.find(c=>c.slug!==left.value)!.slug;
+    }
+    const pair = [left,right].map(input=>countries.find(c=>c.slug===input.value)!);
+    const y = year.value;
+    document.querySelectorAll<HTMLAnchorElement>('[data-name]').forEach((a,i)=>{
+      a.textContent=pair[i].title;
+      a.href='/'+pair[i].slug+'/history/'+y;
+    });
+    document.querySelectorAll('tbody tr').forEach((tr,i)=>{
+      const [code,m]=metrics[i];
+      const values=pair.map(c=>c.years[y][code]);
+      const max=Math.max(...values.map(v=>Math.abs(v??0)));
+      tr.querySelectorAll('td').forEach((td,j)=>{
+        const a=td.querySelector('a')!, bar=td.querySelector('span')!, v=values[j];
+        a.textContent=display(v,m.unit);
+        if (v==null) a.removeAttribute('href'); else a.href=seriesURL(pair[j].iso,code,y);
+        bar.style.width=(max && v!=null ? Math.abs(v)/max*100 : 0)+'%';
+        bar.style.backgroundColor=v!=null && v<0?'var(--tone-red)':'';
+      });
+    });
+    for (const input of [left,right,year]) url.searchParams.set(input.name,input.value);
+    history.replaceState(null,'',url);
+  }
+  document.querySelector('form')!.onchange=e=>update(e.target);
+  update();
+</script>
