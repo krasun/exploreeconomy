@@ -15,6 +15,7 @@ from refresh import (
     dates,
 )
 import sys
+from depth import deepen
 
 currencies = "AED EUR CNY INR BRL MXN IDR SAR TRY ZAR TWD ISK CZK RON HUF EUR EUR EUR EUR EUR BGN EUR EUR UAH VND THB MYR PHP ARS CLP COP PEN EGP MAD KES NGN PKR BDT CRC PAB RUB NZD IRR ETB KZT UZS OMR KWD BHD HKD RSD GEL AMD".split()
 year = "2024"
@@ -177,6 +178,7 @@ def generate(i, n, t, cur):
         caveats.append(
             "Taiwan uses IMF accounts and national customs data. The map has no domestic banking series or detailed industry breakdown."
         )
+    extensions = deepen(s, i, f, raw)
     save(
         Path("research") / (s + "-data-2024.json"),
         dict(country=t, iso=i, period=year, observations=raw, caveats=caveats),
@@ -306,7 +308,7 @@ def generate(i, n, t, cur):
                     group=id,
                     tone=tone,
                     value=fmt(k),
-                    body=[f[k]["label"] + " in 2024 · " + fmt(k)],
+                    body=[f[k]["label"] + " · " + f[k]["period"] + " · " + fmt(k)],
                 )
             )
         edges.append({"from": anchor, "to": id, "kind": "detail"})
@@ -399,6 +401,21 @@ def generate(i, n, t, cur):
                     "label": "remittances {received}",
                 }
             )
+    for gid, title, side, tone, keys in extensions:
+        group(
+            gid,
+            title,
+            side,
+            tone,
+            keys,
+            {
+                "top": "government",
+                "bottom": "banks",
+                "left": "households",
+                "right": "businesses",
+            }[side],
+        )
+        edges.pop()  # Adjacent breakdowns need no implied counterparty.
     choices = ["industry", "services", "agriculture"]
     lead = max(choices, key=lambda k: f.get(k, {}).get("value", 0))
     stop = "item-" + lead if lead in f else "businesses"
