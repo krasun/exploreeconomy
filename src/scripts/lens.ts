@@ -116,7 +116,9 @@ export function initLens(root: HTMLElement, hooks: Hooks) {
     view = next && ids.has(next) ? next : null;
     if (view) root.dataset.view = view; else delete root.dataset.view;
     buttons.forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.lensToggle === view)));
-    if (!view) gain = 0;
+    root.querySelectorAll<HTMLElement>('[data-in-lens]').forEach(el =>
+      el.toggleAttribute('data-lit', !!view && el.dataset.inLens!.split(' ').includes(view)));
+    if (!view || !payloads[view]) gain = 0;
     syncUrl();
     paint();
   }
@@ -159,6 +161,19 @@ export function initLens(root: HTMLElement, hooks: Hooks) {
   root.addEventListener('input', (e) => {
     const input = (e.target as HTMLElement).closest<HTMLInputElement>('[data-scenario-input]');
     if (input) setGain(Number(input.value));
+  });
+
+  const menu = root.querySelector<HTMLDetailsElement>('.explore-menu')!;
+  document.addEventListener('click', e => {
+    const el = e.target as Element;
+    if (!menu.contains(el) || el.closest('button,a')) menu.open = false;
+  });
+  menu.addEventListener('keydown', e => {
+    if (e.key === 'Escape') {
+      e.stopPropagation();
+      menu.open = false;
+      menu.querySelector('summary')!.focus();
+    }
   });
 
   // from the URL: ?view=ai&gain=2

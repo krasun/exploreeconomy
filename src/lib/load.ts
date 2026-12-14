@@ -257,7 +257,29 @@ function resolve(canvas: Canvas, file: string): RenderCanvas {
   });
 
   /* ---------- lenses ---------- */
-  const lenses = canvas.lenses.map((l) => resolveLens(l, file, ds, nodes, edges, groupById));
+  // Reuse each card's sourced text so the walkthrough and map stay in sync.
+  function guide(id: string, title: string, ids: string[], intro: string): Lens {
+    const steps = ids.map(key => {
+      const n = nodeById.get(key);
+      if (!n) throw new Error(`[canvas] Missing guide card ${key} in ${file}`);
+      return { id: key, title: n.title, focus: [key], body: [n.summary, ...n.body.slice(0, 1)],
+        stats: n.value ? [{ label: n.title, value: n.value }] : n.stats.slice(0, 2) };
+    });
+    const links = edges.filter(e => !e.reveal && !e.lens && (ids.includes(e.from) || ids.includes(e.to)));
+    return { id, title, button: title, icon: 'compass', intro: [intro], steps, method: [], overlays: {},
+      highlight: { nodes: ids, edges: links.map(e => e.id) } };
+  }
+  const guides: Lens[] = [];
+  if (canvas.tour) guides.push(guide('tour', canvas.tour.title, canvas.tour.nodes, `Explore ${canvas.title} in three stops. Choose a step to find its card on the map.`));
+  for (const [id, title, group, anchor, intro] of [
+    ['housing', 'Homes and borrowing', 'mortgages', 'households', 'Start with household finances, then examine occupancy and lending. Check whether the unit is people, households or homes.'],
+    ['trade', 'Exports and imports', 'exports', 'rest-of-world', 'Follow sales abroad and purchases from overseas. Goods and services use different statistical definitions.'],
+  ]) {
+    const parts = sized.filter(n => n.group === group && !n.lens).slice(0, 3);
+    if (id === 'trade') parts.push(...sized.filter(n => n.group === 'imports' && !n.lens).slice(0, 2));
+    if (parts.length && nodeById.has(anchor)) guides.push(guide(id, title, [anchor, ...parts.map(n => n.id)], intro));
+  }
+  const lenses = [...canvas.lenses, ...guides].map((l) => resolveLens(l, file, ds, nodes, edges, groupById));
   for (const n of [...canvas.nodes]) if (n.lens && !lenses.some((l) => l.id === n.lens)) throw new Error(`[canvas] ${file} node ${n.id}: unknown lens "${n.lens}"`);
   for (const e of edges) if (e.lens && !lenses.some((l) => l.id === e.lens)) throw new Error(`[canvas] ${file} edge ${e.id}: unknown lens "${e.lens}"`);
 

@@ -22,7 +22,7 @@ export function canvasMeta(data: RenderCanvas, site: URL | undefined) {
   const { canvas, dataset: ds, sources } = data;
   const path = `/${canvas.slug}`;
   const period = ds.referencePeriod?.label ?? ds.year;
-  const title = `${canvas.title}'s economy in ${period}: sectors and money flows · ${SITE_NAME}`;
+  const title = `${canvas.title} economy ${period} · ${canvas.tour?.title ?? 'Sectors and money flows'}`;
   const description = `${canvas.description} An interactive map of government, households, businesses, banks and trade, with every figure linked to its source.`;
   const url = site ? new URL(path, site).href : path;
   const jsonLd = {
@@ -35,6 +35,10 @@ export function canvasMeta(data: RenderCanvas, site: URL | undefined) {
     spatialCoverage: { '@type': 'Place', name: canvas.title },
     isAccessibleForFree: true,
     creator: { '@type': 'Person', name: 'Dmytro Krasun', url: 'https://dmytrokrasun.com' },
+    distribution: ['csv', 'json'].map(format => ({
+      '@type': 'DataDownload', encodingFormat: format === 'csv' ? 'text/csv' : 'application/json',
+      contentUrl: `${url}/figures.${format}`,
+    })),
     variableMeasured: [...new Set(sources.map((s) => s.label ?? s.key))].slice(0, 60),
     citation: (canvas.about?.sources ?? []).map((s) => s.url),
   };

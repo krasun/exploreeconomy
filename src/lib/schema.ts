@@ -213,6 +213,7 @@ export const groupSchema = z.object({
 });
 
 export const canvasSchema = z.object({
+  tour: z.object({ title: z.string(), nodes: z.array(z.string()).min(3) }).optional(),
   slug: z.string().regex(/^[a-z0-9-]+$/),
   title: z.string(),
   description: z.string().default(''),
