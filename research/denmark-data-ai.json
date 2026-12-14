@@ -1,0 +1,976 @@
+{
+  "area": "ai",
+  "figures": {
+    "ai_exposure_manufacturing": {
+      "label": "Jobs highly exposed to AI: manufacturing",
+      "value": 53.2184,
+      "unit": "percent",
+      "basis": "Share of employed in NACE C in ISCO 1-4, EU-LFS 2025",
+      "source": "Derived: Eurostat lfsa_eisn2 (EU-LFS 2025, NACE section x ISCO-08 major group, Denmark) and lfsa_egai2d (ISCO 2-digit), with the IMF exposure/complementarity occupation mapping",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_eisn2?geo=DK&unit=THS_PER&age=Y_GE15&sex=T&time=2025",
+      "note": "LFS employed 348.0k. Clerical alone 7.0%. See ai_exposed_share_total for the rule.",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_replace_manufacturing": {
+      "label": "Exposed and at risk of replacement: manufacturing",
+      "value": 20.8617,
+      "unit": "percent",
+      "basis": "High exposure, low complementarity, share of employed, 2025",
+      "source": "Derived: Eurostat lfsa_eisn2 (EU-LFS 2025, NACE section x ISCO-08 major group, Denmark) and lfsa_egai2d (ISCO 2-digit), with the IMF exposure/complementarity occupation mapping",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_eisn2?geo=DK&unit=THS_PER&age=Y_GE15&sex=T&time=2025",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_exposed_persons_manufacturing": {
+      "label": "Workers in AI-exposed jobs: manufacturing",
+      "value": 185.2,
+      "unit": "persons_thousands",
+      "basis": "Employed in ISCO 1-4, EU-LFS 2025",
+      "source": "Derived: Eurostat lfsa_eisn2 (EU-LFS 2025, NACE section x ISCO-08 major group, Denmark) and lfsa_egai2d (ISCO 2-digit), with the IMF exposure/complementarity occupation mapping",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_eisn2?geo=DK&unit=THS_PER&age=Y_GE15&sex=T&time=2025",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_exposure_construction": {
+      "label": "Jobs highly exposed to AI: construction",
+      "value": 28.2309,
+      "unit": "percent",
+      "basis": "Share of employed in NACE F in ISCO 1-4, EU-LFS 2025",
+      "source": "Derived: Eurostat lfsa_eisn2 (EU-LFS 2025, NACE section x ISCO-08 major group, Denmark) and lfsa_egai2d (ISCO 2-digit), with the IMF exposure/complementarity occupation mapping",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_eisn2?geo=DK&unit=THS_PER&age=Y_GE15&sex=T&time=2025",
+      "note": "LFS employed 188.8k. Clerical alone 3.6%. See ai_exposed_share_total for the rule.",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_replace_construction": {
+      "label": "Exposed and at risk of replacement: construction",
+      "value": 7.0744,
+      "unit": "percent",
+      "basis": "High exposure, low complementarity, share of employed, 2025",
+      "source": "Derived: Eurostat lfsa_eisn2 (EU-LFS 2025, NACE section x ISCO-08 major group, Denmark) and lfsa_egai2d (ISCO 2-digit), with the IMF exposure/complementarity occupation mapping",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_eisn2?geo=DK&unit=THS_PER&age=Y_GE15&sex=T&time=2025",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_exposed_persons_construction": {
+      "label": "Workers in AI-exposed jobs: construction",
+      "value": 53.3,
+      "unit": "persons_thousands",
+      "basis": "Employed in ISCO 1-4, EU-LFS 2025",
+      "source": "Derived: Eurostat lfsa_eisn2 (EU-LFS 2025, NACE section x ISCO-08 major group, Denmark) and lfsa_egai2d (ISCO 2-digit), with the IMF exposure/complementarity occupation mapping",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_eisn2?geo=DK&unit=THS_PER&age=Y_GE15&sex=T&time=2025",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_exposure_trade": {
+      "label": "Jobs highly exposed to AI: trade, hotels and restaurants",
+      "value": 33.6068,
+      "unit": "percent",
+      "basis": "Share of employed in NACE G+I in ISCO 1-4, EU-LFS 2025",
+      "source": "Derived: Eurostat lfsa_eisn2 (EU-LFS 2025, NACE section x ISCO-08 major group, Denmark) and lfsa_egai2d (ISCO 2-digit), with the IMF exposure/complementarity occupation mapping",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_eisn2?geo=DK&unit=THS_PER&age=Y_GE15&sex=T&time=2025",
+      "note": "LFS employed 560.6k. Clerical alone 7.9%. See ai_exposed_share_total for the rule.",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_replace_trade": {
+      "label": "Exposed and at risk of replacement: trade, hotels and restaurants",
+      "value": 13.0623,
+      "unit": "percent",
+      "basis": "High exposure, low complementarity, share of employed, 2025",
+      "source": "Derived: Eurostat lfsa_eisn2 (EU-LFS 2025, NACE section x ISCO-08 major group, Denmark) and lfsa_egai2d (ISCO 2-digit), with the IMF exposure/complementarity occupation mapping",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_eisn2?geo=DK&unit=THS_PER&age=Y_GE15&sex=T&time=2025",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_exposed_persons_trade": {
+      "label": "Workers in AI-exposed jobs: trade, hotels and restaurants",
+      "value": 188.4,
+      "unit": "persons_thousands",
+      "basis": "Employed in ISCO 1-4, EU-LFS 2025",
+      "source": "Derived: Eurostat lfsa_eisn2 (EU-LFS 2025, NACE section x ISCO-08 major group, Denmark) and lfsa_egai2d (ISCO 2-digit), with the IMF exposure/complementarity occupation mapping",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_eisn2?geo=DK&unit=THS_PER&age=Y_GE15&sex=T&time=2025",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_exposure_info_comm": {
+      "label": "Jobs highly exposed to AI: information & communication",
+      "value": 92.4588,
+      "unit": "percent",
+      "basis": "Share of employed in NACE J in ISCO 1-4, EU-LFS 2025",
+      "source": "Derived: Eurostat lfsa_eisn2 (EU-LFS 2025, NACE section x ISCO-08 major group, Denmark) and lfsa_egai2d (ISCO 2-digit), with the IMF exposure/complementarity occupation mapping",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_eisn2?geo=DK&unit=THS_PER&age=Y_GE15&sex=T&time=2025",
+      "note": "LFS employed 127.3k. Clerical alone 5.1%. See ai_exposed_share_total for the rule.",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_replace_info_comm": {
+      "label": "Exposed and at risk of replacement: information & communication",
+      "value": 41.3251,
+      "unit": "percent",
+      "basis": "High exposure, low complementarity, share of employed, 2025",
+      "source": "Derived: Eurostat lfsa_eisn2 (EU-LFS 2025, NACE section x ISCO-08 major group, Denmark) and lfsa_egai2d (ISCO 2-digit), with the IMF exposure/complementarity occupation mapping",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_eisn2?geo=DK&unit=THS_PER&age=Y_GE15&sex=T&time=2025",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_exposed_persons_info_comm": {
+      "label": "Workers in AI-exposed jobs: information & communication",
+      "value": 117.7,
+      "unit": "persons_thousands",
+      "basis": "Employed in ISCO 1-4, EU-LFS 2025",
+      "source": "Derived: Eurostat lfsa_eisn2 (EU-LFS 2025, NACE section x ISCO-08 major group, Denmark) and lfsa_egai2d (ISCO 2-digit), with the IMF exposure/complementarity occupation mapping",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_eisn2?geo=DK&unit=THS_PER&age=Y_GE15&sex=T&time=2025",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_exposure_finance": {
+      "label": "Jobs highly exposed to AI: finance & insurance",
+      "value": 96.3615,
+      "unit": "percent",
+      "basis": "Share of employed in NACE K in ISCO 1-4, EU-LFS 2025",
+      "source": "Derived: Eurostat lfsa_eisn2 (EU-LFS 2025, NACE section x ISCO-08 major group, Denmark) and lfsa_egai2d (ISCO 2-digit), with the IMF exposure/complementarity occupation mapping",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_eisn2?geo=DK&unit=THS_PER&age=Y_GE15&sex=T&time=2025",
+      "note": "LFS employed 85.2k. Clerical alone 15.6%. See ai_exposed_share_total for the rule.",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_replace_finance": {
+      "label": "Exposed and at risk of replacement: finance & insurance",
+      "value": 47.1935,
+      "unit": "percent",
+      "basis": "High exposure, low complementarity, share of employed, 2025",
+      "source": "Derived: Eurostat lfsa_eisn2 (EU-LFS 2025, NACE section x ISCO-08 major group, Denmark) and lfsa_egai2d (ISCO 2-digit), with the IMF exposure/complementarity occupation mapping",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_eisn2?geo=DK&unit=THS_PER&age=Y_GE15&sex=T&time=2025",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_exposed_persons_finance": {
+      "label": "Workers in AI-exposed jobs: finance & insurance",
+      "value": 82.1,
+      "unit": "persons_thousands",
+      "basis": "Employed in ISCO 1-4, EU-LFS 2025",
+      "source": "Derived: Eurostat lfsa_eisn2 (EU-LFS 2025, NACE section x ISCO-08 major group, Denmark) and lfsa_egai2d (ISCO 2-digit), with the IMF exposure/complementarity occupation mapping",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_eisn2?geo=DK&unit=THS_PER&age=Y_GE15&sex=T&time=2025",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_exposure_real_estate": {
+      "label": "Jobs highly exposed to AI: real estate",
+      "value": 51.3716,
+      "unit": "percent",
+      "basis": "Share of employed in NACE L in ISCO 1-4, EU-LFS 2025",
+      "source": "Derived: Eurostat lfsa_eisn2 (EU-LFS 2025, NACE section x ISCO-08 major group, Denmark) and lfsa_egai2d (ISCO 2-digit), with the IMF exposure/complementarity occupation mapping",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_eisn2?geo=DK&unit=THS_PER&age=Y_GE15&sex=T&time=2025",
+      "note": "LFS employed 40.1k. Clerical alone 11.7%. See ai_exposed_share_total for the rule.",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_replace_real_estate": {
+      "label": "Exposed and at risk of replacement: real estate",
+      "value": 19.0195,
+      "unit": "percent",
+      "basis": "High exposure, low complementarity, share of employed, 2025",
+      "source": "Derived: Eurostat lfsa_eisn2 (EU-LFS 2025, NACE section x ISCO-08 major group, Denmark) and lfsa_egai2d (ISCO 2-digit), with the IMF exposure/complementarity occupation mapping",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_eisn2?geo=DK&unit=THS_PER&age=Y_GE15&sex=T&time=2025",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_exposed_persons_real_estate": {
+      "label": "Workers in AI-exposed jobs: real estate",
+      "value": 20.6,
+      "unit": "persons_thousands",
+      "basis": "Employed in ISCO 1-4, EU-LFS 2025",
+      "source": "Derived: Eurostat lfsa_eisn2 (EU-LFS 2025, NACE section x ISCO-08 major group, Denmark) and lfsa_egai2d (ISCO 2-digit), with the IMF exposure/complementarity occupation mapping",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_eisn2?geo=DK&unit=THS_PER&age=Y_GE15&sex=T&time=2025",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_exposure_public_services": {
+      "label": "Jobs highly exposed to AI: public administration, education and health",
+      "value": 65.0123,
+      "unit": "percent",
+      "basis": "Share of employed in NACE O+P+Q in ISCO 1-4, EU-LFS 2025",
+      "source": "Derived: Eurostat lfsa_eisn2 (EU-LFS 2025, NACE section x ISCO-08 major group, Denmark) and lfsa_egai2d (ISCO 2-digit), with the IMF exposure/complementarity occupation mapping",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_eisn2?geo=DK&unit=THS_PER&age=Y_GE15&sex=T&time=2025",
+      "note": "LFS employed 1,013.5k. Clerical alone 6.3%. See ai_exposed_share_total for the rule.",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_replace_public_services": {
+      "label": "Exposed and at risk of replacement: public administration, education and health",
+      "value": 14.7474,
+      "unit": "percent",
+      "basis": "High exposure, low complementarity, share of employed, 2025",
+      "source": "Derived: Eurostat lfsa_eisn2 (EU-LFS 2025, NACE section x ISCO-08 major group, Denmark) and lfsa_egai2d (ISCO 2-digit), with the IMF exposure/complementarity occupation mapping",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_eisn2?geo=DK&unit=THS_PER&age=Y_GE15&sex=T&time=2025",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_exposed_persons_public_services": {
+      "label": "Workers in AI-exposed jobs: public administration, education and health",
+      "value": 658.9,
+      "unit": "persons_thousands",
+      "basis": "Employed in ISCO 1-4, EU-LFS 2025",
+      "source": "Derived: Eurostat lfsa_eisn2 (EU-LFS 2025, NACE section x ISCO-08 major group, Denmark) and lfsa_egai2d (ISCO 2-digit), with the IMF exposure/complementarity occupation mapping",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_eisn2?geo=DK&unit=THS_PER&age=Y_GE15&sex=T&time=2025",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_exposure_agriculture": {
+      "label": "Jobs highly exposed to AI: agriculture, forestry & fishing",
+      "value": 0.0,
+      "unit": "percent",
+      "basis": "Share of employed in NACE A in ISCO 1-4, EU-LFS 2025",
+      "source": "Derived: Eurostat lfsa_eisn2 (EU-LFS 2025, NACE section x ISCO-08 major group, Denmark) and lfsa_egai2d (ISCO 2-digit), with the IMF exposure/complementarity occupation mapping",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_eisn2?geo=DK&unit=THS_PER&age=Y_GE15&sex=T&time=2025",
+      "note": "LFS employed 50.7k. Clerical alone 0.0%. See ai_exposed_share_total for the rule. All ISCO 1-4 cells are suppressed for agriculture (each below the LFS publication threshold); 7.5k of the 50.7k employed are in suppressed cells, so the true share is between 0% and about 15%.",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_replace_agriculture": {
+      "label": "Exposed and at risk of replacement: agriculture, forestry & fishing",
+      "value": 0.0,
+      "unit": "percent",
+      "basis": "High exposure, low complementarity, share of employed, 2025",
+      "source": "Derived: Eurostat lfsa_eisn2 (EU-LFS 2025, NACE section x ISCO-08 major group, Denmark) and lfsa_egai2d (ISCO 2-digit), with the IMF exposure/complementarity occupation mapping",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_eisn2?geo=DK&unit=THS_PER&age=Y_GE15&sex=T&time=2025",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_exposed_persons_agriculture": {
+      "label": "Workers in AI-exposed jobs: agriculture, forestry & fishing",
+      "value": 0.0,
+      "unit": "persons_thousands",
+      "basis": "Employed in ISCO 1-4, EU-LFS 2025",
+      "source": "Derived: Eurostat lfsa_eisn2 (EU-LFS 2025, NACE section x ISCO-08 major group, Denmark) and lfsa_egai2d (ISCO 2-digit), with the IMF exposure/complementarity occupation mapping",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_eisn2?geo=DK&unit=THS_PER&age=Y_GE15&sex=T&time=2025",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_exposure_other": {
+      "label": "Jobs highly exposed to AI: transport, business services, energy, water and other services",
+      "value": 61.9559,
+      "unit": "percent",
+      "basis": "Share of employed in NACE B+D+E+H+M+N+R+S+T+U in ISCO 1-4, EU-LFS 2025",
+      "source": "Derived: Eurostat lfsa_eisn2 (EU-LFS 2025, NACE section x ISCO-08 major group, Denmark) and lfsa_egai2d (ISCO 2-digit), with the IMF exposure/complementarity occupation mapping",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_eisn2?geo=DK&unit=THS_PER&age=Y_GE15&sex=T&time=2025",
+      "note": "LFS employed 661.6k. Clerical alone 9.4%. See ai_exposed_share_total for the rule.",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_replace_other": {
+      "label": "Exposed and at risk of replacement: transport, business services, energy, water and other services",
+      "value": 26.8203,
+      "unit": "percent",
+      "basis": "High exposure, low complementarity, share of employed, 2025",
+      "source": "Derived: Eurostat lfsa_eisn2 (EU-LFS 2025, NACE section x ISCO-08 major group, Denmark) and lfsa_egai2d (ISCO 2-digit), with the IMF exposure/complementarity occupation mapping",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_eisn2?geo=DK&unit=THS_PER&age=Y_GE15&sex=T&time=2025",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_exposed_persons_other": {
+      "label": "Workers in AI-exposed jobs: transport, business services, energy, water and other services",
+      "value": 409.9,
+      "unit": "persons_thousands",
+      "basis": "Employed in ISCO 1-4, EU-LFS 2025",
+      "source": "Derived: Eurostat lfsa_eisn2 (EU-LFS 2025, NACE section x ISCO-08 major group, Denmark) and lfsa_egai2d (ISCO 2-digit), with the IMF exposure/complementarity occupation mapping",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_eisn2?geo=DK&unit=THS_PER&age=Y_GE15&sex=T&time=2025",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_exposed_share_total": {
+      "label": "Jobs highly exposed to AI",
+      "value": 55.7936,
+      "unit": "percent",
+      "basis": "Share of employed persons (15+, 2025) in highly AI-exposed occupations (ISCO 1-4)",
+      "source": "Derived: Eurostat lfsa_eisn2 (EU-LFS 2025, NACE section x ISCO-08 major group, Denmark) and lfsa_egai2d (ISCO 2-digit), with the IMF exposure/complementarity occupation mapping",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_eisn2?geo=DK&unit=THS_PER&age=Y_GE15&sex=T&time=2025",
+      "note": "Own estimate from Eurostat EU-LFS 2025 for Denmark (employed persons 15+, NACE section x ISCO-08 major group, lfsa_eisn2), using the IMF exposure/complementarity framework (Felten et al. AIOE + Pizzinelli et al. 2023), as in the Netherlands and Sweden files: highly exposed = ISCO 1-4 (managers, professionals, technicians/associate professionals, clerical). At risk (high exposure, low complementarity) = clerical (ISCO 4) + business & administration and ICT professionals (ISCO 24+25 = 192.0k+103.4k = 56.0% of the 527.8k professionals outside health (ISCO 22, 155.5k) and teaching (ISCO 23, 216.8k), national 2-digit mix, lfsa_egai2d) + ICT technicians (ISCO 35 = 43.7k = 8.6% of ISCO 3's 509.9k). Health professionals are all placed in Q and teaching professionals in P. Sales workers (ISCO 52) are left in low exposure. Suppressed LFS cells counted as 0; 'no response' excluded. Total over NACE sections = 3,075.8k employed with known industry. Exposure measures what AI could do, not what it will do. Exposed 1,716.1k of 3,075.8k.",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_replace_share_total": {
+      "label": "Exposed, at risk of replacement",
+      "value": 19.0693,
+      "unit": "percent",
+      "basis": "High exposure, low complementarity, share of employed persons 2025",
+      "source": "Derived: Eurostat lfsa_eisn2 (EU-LFS 2025, NACE section x ISCO-08 major group, Denmark) and lfsa_egai2d (ISCO 2-digit), with the IMF exposure/complementarity occupation mapping",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_egai2d?geo=DK&unit=THS_PER&age=Y_GE15&sex=T&time=2025",
+      "note": "Industry sum. See ai_exposed_share_total.",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_helped_share_total": {
+      "label": "Exposed, likely helped by AI",
+      "value": 36.7243,
+      "unit": "percent",
+      "basis": "High exposure, high complementarity (exposed minus at risk), 2025",
+      "source": "Derived: Eurostat lfsa_eisn2 (EU-LFS 2025, NACE section x ISCO-08 major group, Denmark) and lfsa_egai2d (ISCO 2-digit), with the IMF exposure/complementarity occupation mapping",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_eisn2?geo=DK&unit=THS_PER&age=Y_GE15&sex=T&time=2025",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_exposed_persons_total": {
+      "label": "Workers in AI-exposed jobs",
+      "value": 1716.1,
+      "unit": "persons_thousands",
+      "basis": "EU-LFS 2025 head counts, employed with known industry",
+      "source": "Derived: Eurostat lfsa_eisn2 (EU-LFS 2025, NACE section x ISCO-08 major group, Denmark) and lfsa_egai2d (ISCO 2-digit), with the IMF exposure/complementarity occupation mapping",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_eisn2?geo=DK&unit=THS_PER&age=Y_GE15&sex=T&time=2025",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_replace_persons_total": {
+      "label": "Workers in exposed jobs at risk of replacement",
+      "value": 586.533,
+      "unit": "persons_thousands",
+      "basis": "EU-LFS 2025 head counts, employed with known industry",
+      "source": "Derived: Eurostat lfsa_eisn2 (EU-LFS 2025, NACE section x ISCO-08 major group, Denmark) and lfsa_egai2d (ISCO 2-digit), with the IMF exposure/complementarity occupation mapping",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_eisn2?geo=DK&unit=THS_PER&age=Y_GE15&sex=T&time=2025",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_helped_persons_total": {
+      "label": "Workers in exposed jobs likely helped by AI",
+      "value": 1129.567,
+      "unit": "persons_thousands",
+      "basis": "EU-LFS 2025 head counts, employed with known industry",
+      "source": "Derived: Eurostat lfsa_eisn2 (EU-LFS 2025, NACE section x ISCO-08 major group, Denmark) and lfsa_egai2d (ISCO 2-digit), with the IMF exposure/complementarity occupation mapping",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_eisn2?geo=DK&unit=THS_PER&age=Y_GE15&sex=T&time=2025",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_exposed_share_men": {
+      "label": "Men in AI-exposed jobs",
+      "value": 51.4235,
+      "unit": "percent",
+      "basis": "Share of employed men in ISCO 1-4, EU-LFS 2025",
+      "source": "Derived: Eurostat lfsa_eisn2 (EU-LFS 2025, NACE section x ISCO-08 major group, Denmark) and lfsa_egai2d (ISCO 2-digit), with the IMF exposure/complementarity occupation mapping",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_eisn2?geo=DK&unit=THS_PER&age=Y_GE15&sex=M&sex=F&nace_r2=TOTAL&time=2025",
+      "note": "845.3k of 1,643.8k.",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_exposed_share_women": {
+      "label": "Women in AI-exposed jobs",
+      "value": 61.3639,
+      "unit": "percent",
+      "basis": "Share of employed women in ISCO 1-4, EU-LFS 2025",
+      "source": "Derived: Eurostat lfsa_eisn2 (EU-LFS 2025, NACE section x ISCO-08 major group, Denmark) and lfsa_egai2d (ISCO 2-digit), with the IMF exposure/complementarity occupation mapping",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_eisn2?geo=DK&unit=THS_PER&age=Y_GE15&sex=M&sex=F&nace_r2=TOTAL&time=2025",
+      "note": "892.6k of 1,454.6k.",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_exposed_wagebill_total": {
+      "label": "Wages in AI-exposed jobs",
+      "value": 825.403,
+      "unit": "LCU_bn",
+      "basis": "Sum of industry D11 x exposure",
+      "source": "Derived from Eurostat nama_10_a64 and the AI exposure estimate",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_a64?geo=DK&unit=CP_MNAC&na_item=B1G&na_item=D11&na_item=D1&time=2025",
+      "note": "manufacturing 193.9 x 53.2%; construction 100.0 x 28.2%; wholesale_retail 213.5 x 33.6%; accommodation_food 32.7 x 33.6%; info_comm 72.2 x 92.5%; finance 55.0 x 96.4%; real_estate 21.7 x 51.4%; public_services 417.7 x 65.0%; agriculture 12.9 x 0.0%; business_services 192.4 x 62.0%; transport 73.2 x 62.0%; mining_energy 13.8 x 62.0%; other 57.7 x 62.0%.",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "personal_taxable_income_base": {
+      "label": "Pay, public transfers and private pensions",
+      "value": 2120.1685,
+      "unit": "LCU_bn",
+      "basis": "Compensation of employees + government cash transfers to households + pensions paid by pension funds, 2025",
+      "source": "Derived from nama_10_gdp, StatBank OFF3 and nasa_10_nf_tr",
+      "url": "https://www.statbank.dk/OFF3",
+      "note": "1,579.6 + 445.2 + 95.4. Used as a rough base for an average income-tax rate, since Danish income tax also falls on transfers and pensions.",
+      "derived": true,
+      "tier": "official"
+    },
+    "ai_income_tax_exposed": {
+      "label": "Income tax paid on wages in AI-exposed jobs",
+      "value": 299.8077,
+      "unit": "LCU_bn",
+      "basis": "Wages in AI-exposed jobs x average personal income tax rate on labour compensation",
+      "source": "Derived from StatBank OFF12, nama_10_gdp and the AI exposure estimate",
+      "url": "https://www.statbank.dk/OFF12",
+      "note": "825.4 x 36.3% (personal income taxes / (pay + public transfers + private pensions)). Income tax also falls on pensions, benefits and capital and is progressive, so this is rough.",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_firms_using_2025": {
+      "label": "Firms using AI, 2025",
+      "value": 42.03,
+      "unit": "percent",
+      "basis": "Share of enterprises with 10+ persons employed using at least one AI technology, NACE C10-S951_X_K, 2025",
+      "source": "Eurostat isoc_eb_ain2 (ICT usage in enterprises, 10+ persons employed), E_AI_TANY, 2025",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_eb_ain2?geo=DK&unit=PC_ENT&indic_is=E_AI_TANY&size_emp=GE10&time=2025",
+      "derived": false,
+      "tier": "official"
+    },
+    "ai_firms_using_manufacturing": {
+      "label": "Firms using AI: manufacturing, 2025",
+      "value": 38.55,
+      "unit": "percent",
+      "basis": "Share of enterprises with 10+ persons employed using at least one AI technology, NACE C, 2025",
+      "source": "Eurostat isoc_eb_ain2 (ICT usage in enterprises, 10+ persons employed), E_AI_TANY, 2025",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_eb_ain2?geo=DK&unit=PC_ENT&indic_is=E_AI_TANY&size_emp=GE10&time=2025",
+      "derived": false,
+      "tier": "official"
+    },
+    "ai_firms_using_pharma": {
+      "label": "Firms using AI: pharmaceuticals, 2025",
+      "value": 41.18,
+      "unit": "percent",
+      "basis": "Share of enterprises with 10+ persons employed using at least one AI technology, NACE C21, 2025",
+      "source": "Eurostat isoc_eb_ain2 (ICT usage in enterprises, 10+ persons employed), E_AI_TANY, 2025",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_eb_ain2?geo=DK&unit=PC_ENT&indic_is=E_AI_TANY&size_emp=GE10&time=2025",
+      "derived": false,
+      "tier": "official"
+    },
+    "ai_firms_using_construction": {
+      "label": "Firms using AI: construction, 2025",
+      "value": 23.93,
+      "unit": "percent",
+      "basis": "Share of enterprises with 10+ persons employed using at least one AI technology, NACE F, 2025",
+      "source": "Eurostat isoc_eb_ain2 (ICT usage in enterprises, 10+ persons employed), E_AI_TANY, 2025",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_eb_ain2?geo=DK&unit=PC_ENT&indic_is=E_AI_TANY&size_emp=GE10&time=2025",
+      "derived": false,
+      "tier": "official"
+    },
+    "ai_firms_using_wholesale_retail": {
+      "label": "Firms using AI: wholesale & retail, 2025",
+      "value": 44.8,
+      "unit": "percent",
+      "basis": "Share of enterprises with 10+ persons employed using at least one AI technology, NACE G, 2025",
+      "source": "Eurostat isoc_eb_ain2 (ICT usage in enterprises, 10+ persons employed), E_AI_TANY, 2025",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_eb_ain2?geo=DK&unit=PC_ENT&indic_is=E_AI_TANY&size_emp=GE10&time=2025",
+      "derived": false,
+      "tier": "official"
+    },
+    "ai_firms_using_information_communication": {
+      "label": "Firms using AI: information & communication, 2025",
+      "value": 79.08,
+      "unit": "percent",
+      "basis": "Share of enterprises with 10+ persons employed using at least one AI technology, NACE J, 2025",
+      "source": "Eurostat isoc_eb_ain2 (ICT usage in enterprises, 10+ persons employed), E_AI_TANY, 2025",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_eb_ain2?geo=DK&unit=PC_ENT&indic_is=E_AI_TANY&size_emp=GE10&time=2025",
+      "derived": false,
+      "tier": "official"
+    },
+    "ai_firms_using_professional": {
+      "label": "Firms using AI: professional, scientific & technical, 2025",
+      "value": 63.71,
+      "unit": "percent",
+      "basis": "Share of enterprises with 10+ persons employed using at least one AI technology, NACE M, 2025",
+      "source": "Eurostat isoc_eb_ain2 (ICT usage in enterprises, 10+ persons employed), E_AI_TANY, 2025",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_eb_ain2?geo=DK&unit=PC_ENT&indic_is=E_AI_TANY&size_emp=GE10&time=2025",
+      "derived": false,
+      "tier": "official"
+    },
+    "ai_firms_using_transport": {
+      "label": "Firms using AI: transport & storage, 2025",
+      "value": 26.9,
+      "unit": "percent",
+      "basis": "Share of enterprises with 10+ persons employed using at least one AI technology, NACE H, 2025",
+      "source": "Eurostat isoc_eb_ain2 (ICT usage in enterprises, 10+ persons employed), E_AI_TANY, 2025",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_eb_ain2?geo=DK&unit=PC_ENT&indic_is=E_AI_TANY&size_emp=GE10&time=2025",
+      "derived": false,
+      "tier": "official"
+    },
+    "ai_firms_using_accommodation_food": {
+      "label": "Firms using AI: accommodation & food, 2025",
+      "value": 25.2,
+      "unit": "percent",
+      "basis": "Share of enterprises with 10+ persons employed using at least one AI technology, NACE I, 2025",
+      "source": "Eurostat isoc_eb_ain2 (ICT usage in enterprises, 10+ persons employed), E_AI_TANY, 2025",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_eb_ain2?geo=DK&unit=PC_ENT&indic_is=E_AI_TANY&size_emp=GE10&time=2025",
+      "derived": false,
+      "tier": "official"
+    },
+    "ai_firms_using_admin_support": {
+      "label": "Firms using AI: administrative & support services, 2025",
+      "value": 33.06,
+      "unit": "percent",
+      "basis": "Share of enterprises with 10+ persons employed using at least one AI technology, NACE N, 2025",
+      "source": "Eurostat isoc_eb_ain2 (ICT usage in enterprises, 10+ persons employed), E_AI_TANY, 2025",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_eb_ain2?geo=DK&unit=PC_ENT&indic_is=E_AI_TANY&size_emp=GE10&time=2025",
+      "derived": false,
+      "tier": "official"
+    },
+    "ai_firms_using_ict_sector": {
+      "label": "Firms using AI: ICT sector, 2025",
+      "value": 77.76,
+      "unit": "percent",
+      "basis": "Share of enterprises with 10+ persons employed using at least one AI technology, NACE ICT, 2025",
+      "source": "Eurostat isoc_eb_ain2 (ICT usage in enterprises, 10+ persons employed), E_AI_TANY, 2025",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_eb_ain2?geo=DK&unit=PC_ENT&indic_is=E_AI_TANY&size_emp=GE10&time=2025",
+      "derived": false,
+      "tier": "official"
+    },
+    "ai_firms_using_energy_water": {
+      "label": "Firms using AI: manufacturing, energy and water, 2025",
+      "value": 39.4,
+      "unit": "percent",
+      "basis": "Share of enterprises with 10+ persons employed using at least one AI technology, NACE C-E, 2025",
+      "source": "Eurostat isoc_eb_ain2 (ICT usage in enterprises, 10+ persons employed), E_AI_TANY, 2025",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_eb_ain2?geo=DK&unit=PC_ENT&indic_is=E_AI_TANY&size_emp=GE10&time=2025",
+      "derived": false,
+      "tier": "official"
+    },
+    "ai_firms_using_real_estate": {
+      "label": "Firms using AI: real estate and professional services, 2025",
+      "value": 62.58,
+      "unit": "percent",
+      "basis": "Share of enterprises with 10+ persons employed using at least one AI technology, NACE L_M, 2025",
+      "source": "Eurostat isoc_eb_ain2 (ICT usage in enterprises, 10+ persons employed), E_AI_TANY, 2025",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_eb_ain2?geo=DK&unit=PC_ENT&indic_is=E_AI_TANY&size_emp=GE10&time=2025",
+      "derived": false,
+      "tier": "official"
+    },
+    "ai_firms_using_eu_2025": {
+      "label": "Firms using AI, EU-27, 2025",
+      "value": 19.95,
+      "unit": "percent",
+      "basis": "EU-27 average, 10+ persons employed, 2025",
+      "source": "Eurostat isoc_eb_ai, E_AI_TANY",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_eb_ai?geo=DK&geo=EU27_2020&geo=SE&unit=PC_ENT&indic_is=E_AI_TANY&size_emp=GE10&nace_r2=C10-S951_X_K&time=2025",
+      "note": "Denmark 42.03% is the highest share in the EU; Sweden 35.04%.",
+      "derived": false,
+      "tier": "official"
+    },
+    "ai_firms_using_large_2025": {
+      "label": "Large firms (250+) using AI, 2025",
+      "value": 74.52,
+      "unit": "percent",
+      "basis": "Enterprises with 250+ persons employed, Denmark, 2025",
+      "source": "Eurostat isoc_eb_ai, E_AI_TANY",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_eb_ai?geo=DK&unit=PC_ENT&indic_is=E_AI_TANY&nace_r2=C10-S951_X_K&time=2025",
+      "derived": false,
+      "tier": "official"
+    },
+    "ai_firms_using_tools_2026": {
+      "label": "Firms using AI tools, 2026 (Nationalbanken)",
+      "value": 59.0,
+      "unit": "percent",
+      "basis": "Share of Danish firms using AI tools, as reported by Danmarks Nationalbank (Analysis No. 16, 16 September 2026)",
+      "source": "Danmarks Nationalbank, \"Kunstig intelligens og arbejdsmarkedet: Omstillingen er begyndt\", Analyse nr. 16, 2026",
+      "url": "https://www.nationalbanken.dk/media/thjera0n/kunstig-intelligens-og-arbejdsmarkedet-omstillingen-er-begyndt.pdf",
+      "note": "Text: \"59 pct. af virksomhederne anvender nu AI-værktøjer\". The same analysis finds that firms that start using AI afterwards have lower employment growth than comparable firms, mainly through fewer new hires of young and highly educated staff; total employment has not changed much.",
+      "derived": false,
+      "tier": "official"
+    },
+    "ai_productivity_low": {
+      "label": "AI productivity boost, Nationalbanken low end",
+      "value": 0.1,
+      "unit": "pp_per_year",
+      "basis": "Range for AI's effect on annual total-factor productivity growth over a ten-year period",
+      "source": "Danmarks Nationalbank, \"Artificial intelligence can boost productivity in the Danish economy\", Analysis No. 6, 8 April 2026 (Abildgren and Jensen)",
+      "url": "https://www.nationalbanken.dk/media/cewlik5q/artificial-intelligence-can-boost-productivity-in-the-danish-economy.pdf",
+      "note": "Summarised in Nationalbanken Analyse nr. 16 (2026): \"AI kan øge den årlige vækst i totalfaktorproduktiviteten med 0,1-1,0 procentpoint over en tiårig periode\", against annual growth in productivity per hour of 1.4% since 2000.",
+      "derived": false,
+      "tier": "official"
+    },
+    "ai_productivity_high": {
+      "label": "AI productivity boost, Nationalbanken high end",
+      "value": 1.0,
+      "unit": "pp_per_year",
+      "basis": "See ai_productivity_low",
+      "source": "Danmarks Nationalbank, Analysis No. 6, 2026",
+      "url": "https://www.nationalbanken.dk/media/cewlik5q/artificial-intelligence-can-boost-productivity-in-the-danish-economy.pdf",
+      "note": "See ai_productivity_low.",
+      "derived": false,
+      "tier": "official"
+    },
+    "productivity_growth_since_2000": {
+      "label": "Productivity growth per hour since 2000",
+      "value": 1.4,
+      "unit": "percent",
+      "basis": "Average annual growth in productivity per hour worked since 2000, Denmark",
+      "source": "Danmarks Nationalbank, Analyse nr. 16, 2026",
+      "url": "https://www.nationalbanken.dk/media/thjera0n/kunstig-intelligens-og-arbejdsmarkedet-omstillingen-er-begyndt.pdf",
+      "derived": false,
+      "tier": "official"
+    },
+    "gefion_initial_funding": {
+      "label": "Gefion AI supercomputer: initial funding (2024)",
+      "value": 0.7,
+      "unit": "LCU_bn",
+      "basis": "Start-up funding of the Danish Centre for AI Innovation (DCAI), operator of the Gefion supercomputer, opened October 2024",
+      "source": "Novo Nordisk Foundation, \"Denmark's first AI supercomputer is now operational\" (2024)",
+      "url": "https://novonordiskfonden.dk/en/news/denmarks-first-ai-supercomputer-is-now-operational/",
+      "note": "About DKK 600 million from the Novo Nordisk Foundation and DKK 100 million from the state fund EIFO (15% stake); 1,528 NVIDIA H100 GPUs. In November 2026 a further DKK 500 million was announced (Netcompany, EIFO). Outside 2025; shown for context.",
+      "derived": false,
+      "tier": "industry"
+    },
+    "novo_sales_2025": {
+      "label": "Novo Nordisk sales, 2025",
+      "value": 309.064,
+      "unit": "LCU_bn",
+      "basis": "Group sales, 2025",
+      "source": "Novo Nordisk Annual Report 2025, Financial performance",
+      "url": "https://annualreport.novonordisk.com/2025/strategic-aspirations/financial-performance.html",
+      "note": "Up 6% in DKK, 10% at constant exchange rates. Ozempic alone 127.1 bn. Equal to about a tenth of Danish GDP, but most sales are made abroad and much of the production is outside Denmark.",
+      "derived": false,
+      "tier": "industry"
+    },
+    "novo_operating_profit_2025": {
+      "label": "Novo Nordisk operating profit, 2025",
+      "value": 127.658,
+      "unit": "LCU_bn",
+      "basis": "Group operating profit, 2025",
+      "source": "Novo Nordisk Annual Report 2025",
+      "url": "https://annualreport.novonordisk.com/2025/strategic-aspirations/financial-performance.html",
+      "note": "Down 1% in DKK; includes about 8 bn of restructuring costs. Effective tax rate 21.5%.",
+      "derived": false,
+      "tier": "industry"
+    },
+    "novo_net_profit_2025": {
+      "label": "Novo Nordisk net profit, 2025",
+      "value": 102.434,
+      "unit": "LCU_bn",
+      "basis": "Group net profit, 2025",
+      "source": "Novo Nordisk Annual Report 2025",
+      "url": "https://annualreport.novonordisk.com/2025/strategic-aspirations/financial-performance.html",
+      "derived": false,
+      "tier": "industry"
+    },
+    "novo_rnd_2025": {
+      "label": "Novo Nordisk research and development costs, 2025",
+      "value": 52.039,
+      "unit": "LCU_bn",
+      "basis": "Group R&D costs, 2025",
+      "source": "Novo Nordisk Annual Report 2025",
+      "url": "https://annualreport.novonordisk.com/2025/strategic-aspirations/financial-performance.html",
+      "derived": false,
+      "tier": "industry"
+    },
+    "novo_ozempic_sales_2025": {
+      "label": "Ozempic sales, 2025",
+      "value": 127.089,
+      "unit": "LCU_bn",
+      "basis": "Ozempic sales, 2025",
+      "source": "Novo Nordisk Annual Report 2025",
+      "url": "https://annualreport.novonordisk.com/2025/strategic-aspirations/financial-performance.html",
+      "derived": false,
+      "tier": "industry"
+    },
+    "novo_employees_2025": {
+      "label": "Novo Nordisk employees worldwide, end-2025",
+      "value": 69.505,
+      "unit": "persons_thousands",
+      "basis": "Employees, end-2025",
+      "source": "Novo Nordisk Annual Report 2025",
+      "url": "https://annualreport.novonordisk.com/2025/",
+      "note": "Denmark-only headcount not found; Statistics Denmark counts 43k people employed in the whole Danish pharmaceutical industry.",
+      "derived": false,
+      "tier": "industry"
+    },
+    "novo_sales_share_gdp": {
+      "label": "Novo Nordisk sales as share of Danish GDP",
+      "value": 9.9105,
+      "unit": "percent",
+      "basis": "Group sales / Danish GDP, 2025",
+      "source": "Derived from Novo Nordisk Annual Report 2025 and nama_10_gdp",
+      "url": "https://annualreport.novonordisk.com/2025/strategic-aspirations/financial-performance.html",
+      "note": "A size comparison only: sales are not value added and most are earned abroad.",
+      "derived": true,
+      "tier": "industry"
+    },
+    "maersk_revenue_2025": {
+      "label": "A.P. Moller-Maersk revenue, 2025",
+      "value": 54.0,
+      "unit": "USD_bn",
+      "basis": "Group revenue, 2025",
+      "source": "A.P. Moller-Maersk, \"Maersk delivered a strong performance in 2025\" (5 Feb 2026)",
+      "url": "https://www.maersk.com/news/articles/2026/02/05/maersk-strong-performance-2025-business-progress",
+      "note": "USD 55.5bn in 2024. EBITDA USD 9.5bn (12.1bn), EBIT USD 3.5bn (6.5bn) as freight rates fell back.",
+      "derived": false,
+      "tier": "industry"
+    },
+    "maersk_ebit_2025": {
+      "label": "A.P. Moller-Maersk EBIT, 2025",
+      "value": 3.5,
+      "unit": "USD_bn",
+      "basis": "Group EBIT, 2025",
+      "source": "A.P. Moller-Maersk full-year 2025 announcement",
+      "url": "https://www.maersk.com/news/articles/2026/02/05/maersk-strong-performance-2025-business-progress",
+      "derived": false,
+      "tier": "industry"
+    },
+    "vestas_revenue_2025": {
+      "label": "Vestas revenue, 2025",
+      "value": 140.4761,
+      "unit": "LCU_bn",
+      "basis": "Group revenue EUR 18,822m converted at the 2025 average EUR/DKK rate",
+      "source": "Vestas Annual Report 2025, company announcement",
+      "url": "https://www.vestas.com/en/media/company-news/2026/vestas-annual-report-2025---generating-value-amidst-gro-c4302973",
+      "note": "EUR 18,822m (record; 2024 EUR 17,295m) x 7.4634. Shipped 13,374 MW of turbines; order intake 16.3 GW. Most turbines are built in factories outside Denmark.",
+      "derived": true,
+      "tier": "industry"
+    },
+    "vestas_mw_shipped_2025": {
+      "label": "Vestas wind turbines shipped, 2025",
+      "value": 13374,
+      "unit": "count",
+      "basis": "Megawatts of wind turbines produced and shipped, 2025",
+      "source": "Vestas Annual Report 2025",
+      "url": "https://www.vestas.com/en/media/company-news/2026/vestas-annual-report-2025---generating-value-amidst-gro-c4302973",
+      "note": "Unit: MW.",
+      "derived": false,
+      "tier": "industry"
+    },
+    "wind_power_gwh_2025": {
+      "label": "Wind power produced, 2025",
+      "value": 19078.0,
+      "unit": "count",
+      "basis": "Wind power production in GWh, 2025",
+      "source": "Statistics Denmark, StatBank ENE1HO (energy account)",
+      "url": "https://www.statbank.dk/ENE1HO",
+      "note": "Unit: GWh.",
+      "derived": false,
+      "tier": "official"
+    },
+    "wind_share_electricity_2025": {
+      "label": "Wind share of Danish electricity production",
+      "value": 57.7456,
+      "unit": "percent",
+      "basis": "Wind power / total electricity production, 2025",
+      "source": "Derived from StatBank ENE1HO",
+      "url": "https://www.statbank.dk/ENE1HO",
+      "note": "19,078 of 33,038 GWh; solar 4,491 GWh. Imports 26,249 GWh, exports 18,834 GWh.",
+      "derived": true,
+      "tier": "official"
+    },
+    "renewable_share_energy_2025": {
+      "label": "Renewable share of gross energy consumption",
+      "value": 48.4,
+      "unit": "percent",
+      "basis": "2025",
+      "source": "Statistics Denmark, StatBank SDG07021",
+      "url": "https://www.statbank.dk/SDG07021",
+      "derived": false,
+      "tier": "official"
+    },
+    "defense_pct_gdp_nato": {
+      "label": "Defence expenditure (% of GDP, NATO estimate)",
+      "value": 3.22,
+      "unit": "percent",
+      "basis": "NATO definition incl. military aid to Ukraine, 2025 estimate",
+      "source": "NATO, Secretary General's Annual Report 2025, Annex: Defence Expenditure of NATO Countries (2014-2025)",
+      "url": "https://www.nato.int/content/dam/nato/webready/documents/publications-and-reports/annual-reports/sgar25-en.pdf",
+      "note": "The table could not be machine-read here; the value is as reported from the annex by secondary sources (e.g. CEPA). 2024: 2.37%.",
+      "derived": false,
+      "tier": "estimate"
+    },
+    "defense_expenditure": {
+      "label": "Defence expenditure, NATO definition (approx.)",
+      "value": 100.4169,
+      "unit": "LCU_bn",
+      "basis": "NATO share of GDP x 2025 GDP",
+      "source": "Derived from NATO SG Annual Report 2025 and nama_10_gdp",
+      "url": "https://www.nato.int/content/dam/nato/webready/documents/publications-and-reports/annual-reports/sgar25-en.pdf",
+      "note": "Approximation; NATO uses its own GDP figure. Includes donations to Ukraine, which are mostly not in COFOG defence.",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "defence_ministry_appropriations_2025": {
+      "label": "Ministry of Defence appropriations, 2025 Finance Act",
+      "value": 58.5,
+      "unit": "LCU_bn",
+      "basis": "Total appropriations of the Ministry of Defence in the 2025 Finance Act",
+      "source": "Danish Ministry of Defence, Defence expenditure",
+      "url": "https://www.fmn.dk/en/topics/agreements-and-economi/defence-expenditure/",
+      "note": "Plus supplementary appropriations incl. the Ukraine Fund. The Acceleration Fund (DKK 120 bn framework) allocated DKK 24.9 bn for 2025.",
+      "derived": false,
+      "tier": "official"
+    },
+    "acceleration_fund_2025": {
+      "label": "Acceleration Fund for defence, 2025",
+      "value": 24.9,
+      "unit": "LCU_bn",
+      "basis": "Allocated 2025 under the DKK 120 bn Acceleration Fund (2025 prices)",
+      "source": "Danish Ministry of Defence, Defence expenditure, Table 3",
+      "url": "https://www.fmn.dk/en/topics/agreements-and-economi/defence-expenditure/",
+      "derived": false,
+      "tier": "official"
+    },
+    "ukraine_support_pct_gdp_2022_2025": {
+      "label": "Danish commitments to Ukraine 2022-2025, share of GDP",
+      "value": 3.0,
+      "unit": "percent",
+      "basis": "Military, financial and humanitarian commitments 2022-2025 (\"more than 3 per cent of GDP\")",
+      "source": "Danmarks Nationalbank, \"Higher defence spending may increase capacity pressures moderately\" (2025)",
+      "url": "https://www.nationalbanken.dk/media/xf5ppsvx/higher-defence-spending-may-increase-capacity-pressures-moderately.pdf",
+      "note": "Lower bound: the source says more than 3 per cent. Around half of the military support materialises in 2025 or later.",
+      "derived": false,
+      "tier": "official"
+    },
+    "us_share_arms_imports_2020_24": {
+      "label": "US share of Danish arms imports, 2020-24",
+      "value": 79.0,
+      "unit": "percent",
+      "basis": "SIPRI, as cited by Danmarks Nationalbank",
+      "source": "Danmarks Nationalbank (2025), citing SIPRI",
+      "url": "https://www.nationalbanken.dk/media/xf5ppsvx/higher-defence-spending-may-increase-capacity-pressures-moderately.pdf",
+      "note": "Includes F-35 fighter aircraft. In 2025 the government decided to spend DKK 58 bn on European air-defence systems up to 2032.",
+      "derived": false,
+      "tier": "official"
+    },
+    "defence_employees_2024": {
+      "label": "Employees of the Danish defence, 2024",
+      "value": 25.0,
+      "unit": "persons_thousands",
+      "basis": "Military and civilian employees, 2024 (\"almost 25,000\")",
+      "source": "Danmarks Nationalbank (2025), citing the Danish Ministry of Defence Personnel Agency",
+      "url": "https://www.nationalbanken.dk/media/xf5ppsvx/higher-defence-spending-may-increase-capacity-pressures-moderately.pdf",
+      "note": "0.8% of the labour force; 22,000 in 2022.",
+      "derived": false,
+      "tier": "official"
+    },
+    "conscripts_2025": {
+      "label": "Conscripts, 2025",
+      "value": 4.6,
+      "unit": "persons_thousands",
+      "basis": "Number of conscripts in 2025; rising to 6,500 in 2033 with service extended from 4 to 11 months and women included from 2026",
+      "source": "Danmarks Nationalbank (2025), citing the Danish Ministry of Defence",
+      "url": "https://www.nationalbanken.dk/media/xf5ppsvx/higher-defence-spending-may-increase-capacity-pressures-moderately.pdf",
+      "derived": false,
+      "tier": "official"
+    },
+    "multiplier_defense_mona": {
+      "label": "GDP effect of raising defence to 3.5% of GDP (MONA)",
+      "value": 1.0,
+      "unit": "percent",
+      "basis": "Real GDP increase in each of 2025-29 in the standard import-content scenario (about +1.3% of GDP extra defence spending vs 2022 share)",
+      "source": "Danmarks Nationalbank (2025), MONA scenario",
+      "url": "https://www.nationalbanken.dk/media/xf5ppsvx/higher-defence-spending-may-increase-capacity-pressures-moderately.pdf",
+      "note": "Around 1 per cent of GDP; 0.7% in 2028 in the high-import scenario. A scenario result, not a measured effect.",
+      "derived": false,
+      "tier": "estimate"
+    },
+    "multiplier_public_employment_fm": {
+      "label": "GDP multiplier: public employment (ADAM, year 1)",
+      "value": 1.2,
+      "unit": "ratio",
+      "basis": "First-year GDP effect of a 0.1%-of-GDP increase in public employment, ADAM",
+      "source": "Finansministeriet, \"Opdaterede finanseffekter: dokumentationsnotat\" (December 2017), ADAM model, section 1.4 and Appendix A",
+      "url": "https://fm.dk/media/j2wjzt4o/opdaterede_finanseffekter_dokumentationsnotat_a.pdf",
+      "note": "Appendix A table: 0.12% of GDP in year 1 per 0.1% of GDP spent.",
+      "derived": false,
+      "tier": "official"
+    },
+    "multiplier_public_purchases_fm": {
+      "label": "GDP multiplier: public purchases (ADAM, year 1)",
+      "value": 0.8,
+      "unit": "ratio",
+      "basis": "First-year GDP effect of a 0.1%-of-GDP increase in real public purchases, ADAM",
+      "source": "Finansministeriet, \"Opdaterede finanseffekter: dokumentationsnotat\" (December 2017), ADAM model, section 1.4 and Appendix A",
+      "url": "https://fm.dk/media/j2wjzt4o/opdaterede_finanseffekter_dokumentationsnotat_a.pdf",
+      "note": "Appendix A table: 0.08% of GDP in year 1.",
+      "derived": false,
+      "tier": "official"
+    },
+    "multiplier_government_consumption_fm": {
+      "label": "GDP multiplier: public consumption (ADAM, year 1)",
+      "value": 1.0,
+      "unit": "ratio",
+      "basis": "First-year GDP effect of public consumption (weighted average of employment and purchases), ADAM",
+      "source": "Finansministeriet, \"Opdaterede finanseffekter: dokumentationsnotat\" (December 2017), ADAM model, section 1.4 and Appendix A",
+      "url": "https://fm.dk/media/j2wjzt4o/opdaterede_finanseffekter_dokumentationsnotat_a.pdf",
+      "note": "Text: a 0.1%-of-GDP increase in public consumption gives \"godt 0,1 pct. af BNP i år 1\" (a little over 0.1% of GDP); shown as 1.0.",
+      "derived": false,
+      "tier": "official"
+    },
+    "multiplier_transfers_households_fm": {
+      "label": "GDP multiplier: taxable transfers to households (ADAM, year 1)",
+      "value": 0.2,
+      "unit": "ratio",
+      "basis": "First-year GDP effect of a 0.1%-of-GDP increase in taxable transfers, ADAM",
+      "source": "Finansministeriet, \"Opdaterede finanseffekter: dokumentationsnotat\" (December 2017), ADAM model, section 1.4 and Appendix A",
+      "url": "https://fm.dk/media/j2wjzt4o/opdaterede_finanseffekter_dokumentationsnotat_a.pdf",
+      "note": "Appendix A table: 0.02% of GDP in year 1, rising over later years.",
+      "derived": false,
+      "tier": "official"
+    },
+    "multiplier_labour_income_tax_fm": {
+      "label": "GDP multiplier: personal income tax cut (ADAM, year 1)",
+      "value": 0.3,
+      "unit": "ratio",
+      "basis": "First-year GDP effect of a 0.1%-of-GDP personal tax cut before feedback, ADAM",
+      "source": "Finansministeriet, \"Opdaterede finanseffekter: dokumentationsnotat\" (December 2017), ADAM model, section 1.4 and Appendix A",
+      "url": "https://fm.dk/media/j2wjzt4o/opdaterede_finanseffekter_dokumentationsnotat_a.pdf",
+      "note": "Text: \"ca. 0,03 pct. af BNP\"; about 0.04 after feedback and behaviour for an earned-income tax credit.",
+      "derived": false,
+      "tier": "official"
+    }
+  },
+  "caveats": [
+    "AI exposure by industry is our estimate: the IMF framework applied to Eurostat LFS 2025 for Denmark; suppressed cells counted as zero. Exposure measures what AI could do, not what it will do.",
+    "Novo Nordisk, Maersk, Vestas and Gefion figures are company data (tier industry), not official statistics.",
+    "Fiscal multipliers are model results (Finansministeriet ADAM calculations from 2017; Nationalbanken MONA scenario), not measured effects for 2025.",
+    "Defence: NATO's 3.22% of GDP for 2025 is an estimate read from secondary reporting of NATO's annex; the DKK amount is derived from it."
+  ],
+  "gaps": [
+    "Venture capital raised by Danish AI start-ups in 2025: not found in official statistics; not included.",
+    "Data-centre share of Danish electricity use: no official 2025 figure found; not included.",
+    "Novo Nordisk corporate tax paid in Denmark and Denmark headcount: not found in the pages read.",
+    "Maersk headcount and Danish share of Maersk activity: not found.",
+    "Foreign-controlled share of value added (Eurostat FATS) not pulled for Denmark."
+  ],
+  "industry_breakdowns": {
+    "manufacturing": {
+      "emp": 348.0,
+      "exp": 53.2183908045977,
+      "rep": 20.861732417484998,
+      "cler": 7.040229885057471
+    },
+    "construction": {
+      "emp": 188.8,
+      "exp": 28.23093220338983,
+      "rep": 7.0743548961952,
+      "cler": 3.601694915254237
+    },
+    "trade": {
+      "emp": 560.6,
+      "exp": 33.606849803781664,
+      "rep": 13.06230874059751,
+      "cler": 7.902247591865858
+    },
+    "info_comm": {
+      "emp": 127.3,
+      "exp": 92.45875883739198,
+      "rep": 41.325061124095846,
+      "cler": 5.106048703849175
+    },
+    "finance": {
+      "emp": 85.2,
+      "exp": 96.36150234741784,
+      "rep": 47.1934631666144,
+      "cler": 15.610328638497652
+    },
+    "real_estate": {
+      "emp": 40.1,
+      "exp": 51.3715710723192,
+      "rep": 19.01947231412553,
+      "cler": 11.72069825436409
+    },
+    "public_services": {
+      "emp": 1013.5,
+      "exp": 65.01233349777998,
+      "rep": 14.747383429419205,
+      "cler": 6.334484459792797
+    },
+    "agriculture": {
+      "emp": 50.7,
+      "exp": 0.0,
+      "rep": 0.0,
+      "cler": 0.0
+    },
+    "other": {
+      "emp": 661.6,
+      "exp": 61.9558645707376,
+      "rep": 26.820332225875337,
+      "cler": 9.3863361547763
+    }
+  }
+}
