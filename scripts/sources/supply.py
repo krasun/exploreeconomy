@@ -41,9 +41,15 @@ def build(cc):
     supply = list(d["dimension"]["ind_ava"]["category"]["index"])
     assert use[:64] == supply[:64] and use[64] == "P3_S13" and supply[64] == "B2A3G"
     vals = [[0, 0, 0] for _ in origins]
+    output = 0
+    value_added = 0
     for k, v in d["value"].items():
         j, origin = divmod(int(k), 51)
         buyer, industry = divmod(j, 70)
+        if buyer < 64:
+            output += v
+            if industry in (64, 65, 67):
+                value_added += v
         if industry >= 64:
             continue
         vals[origin][0 if buyer < 64 else 1] += v
@@ -56,7 +62,15 @@ def build(cc):
         if s in codes and s != cc
     }
     total = sum(vals[j][0] for s, j in origins.items() if s not in [cc, "DOM"])
-    return codes[cc], dict(url=url, total=round(total, 3), flows=flows)
+    assert output > total + vals[origins[cc]][0] and value_added > 0
+    return codes[cc], dict(
+        url=url,
+        total=round(total, 3),
+        flows=flows,
+        domestic=round(vals[origins[cc]][0], 3),
+        output=round(output, 3),
+        valueAdded=round(value_added, 3),
+    )
 
 
 countries = read("AT")[1]["dimension"]["c_orig"]["category"]["index"]
