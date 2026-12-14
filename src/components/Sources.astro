@@ -4,7 +4,7 @@ import T from './T.astro';
 interface Props { rows: SourceRow[]; heading?: string; open?: boolean }
 const { rows, heading = 'Sources', open = false } = Astro.props;
 /** Official figures carry no badge; everything else says how far to trust it. */
-const TIER = { industry: 'Industry data', estimate: 'Estimate' } as const;
+const TIER = { industry: 'Industry / secondary', estimate: 'Estimate' } as const;
 const tierOf = (r: SourceRow): keyof typeof TIER | undefined =>
   r.tier === 'industry' ? 'industry' : r.tier === 'estimate' ? 'estimate' : undefined;
 ---
