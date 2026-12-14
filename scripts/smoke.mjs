@@ -94,6 +94,7 @@ try {
   await page.frameLocator('iframe').first().locator('[data-node=government]').first().waitFor({state:'attached'});
   await visit('/ireland/history/2023/map');
   await page.locator('[data-node=output]').first().evaluate(n=>n.click());
+  await page.locator('[data-sheet-toggle]').click();
   assert.match(await page.locator('[data-panel-body]').innerText(),/GDP/);
   await visit('/supply/germany');
   await page.locator('input[type=range]').press('Home');
