@@ -7,7 +7,7 @@ new = [
     s.split(" ", 2)
     for s in pathlib.Path(__file__).with_name("countries.txt").read_text().splitlines()
 ]
-wb = "BM.GSR.GNFS.CD NY.GNP.MKTP.CN NY.ADJ.DKAP.CD NY.GSR.NFCY.CD BX.KLT.DINV.CD.WD BM.KLT.DINV.CD.WD NY.GDP.MKTP.KD.ZG SL.UEM.TOTL.ZS NE.EXP.GNFS.ZS NE.IMP.GNFS.ZS NE.CON.PRVT.ZS NE.CON.GOVT.ZS NE.GDI.FTOT.ZS NY.GNP.MKTP.CD NY.ADJ.NNTY.PC.CD NY.GDP.PCAP.PP.CD NY.GNP.PCAP.PP.CD NE.CON.PRVT.PP.CD SL.GDP.PCAP.EM.KD NY.GDP.MKTP.CN NE.EXP.GNFS.CD NE.IMP.GNFS.CD NE.CON.PRVT.CD NE.CON.GOVT.CD NE.GDI.FTOT.CD NV.AGR.TOTL.CD NV.IND.TOTL.CD NV.SRV.TOTL.CD NV.IND.MANF.CD BX.GSR.NFSV.CD BM.GSR.NFSV.CD BX.GSR.GNFS.CD FM.LBL.BMNY.GD.ZS FS.AST.PRVT.GD.ZS FD.AST.PRVT.GD.ZS FP.CPI.TOTL.ZG TX.VAL.FUEL.ZS.UN TX.VAL.MANF.ZS.UN TX.VAL.FOOD.ZS.UN TX.VAL.MMTL.ZS.UN TX.VAL.AGRI.ZS.UN TX.VAL.MRCH.CD.WT TM.VAL.MRCH.CD.WT SL.TLF.TOTL.IN BX.TRF.PWKR.CD.DT BM.TRF.PWKR.CD.DT NY.GDP.MKTP.CD NY.GDP.PCAP.CD SP.POP.TOTL".split()
+wb = "BX.GSR.FCTY.CD BX.GSR.ROYL.CD BX.GSR.TRVL.ZS BX.GSR.TRAN.ZS BX.GSR.INSF.ZS BM.GSR.FCTY.CD BM.GSR.ROYL.CD BM.GSR.TRVL.ZS BM.GSR.TRAN.ZS BM.GSR.INSF.ZS BM.GSR.GNFS.CD NY.GNP.MKTP.CN NY.ADJ.DKAP.CD NY.GSR.NFCY.CD BX.KLT.DINV.CD.WD BM.KLT.DINV.CD.WD NY.GDP.MKTP.KD.ZG SL.UEM.TOTL.ZS NE.EXP.GNFS.ZS NE.IMP.GNFS.ZS NE.CON.PRVT.ZS NE.CON.GOVT.ZS NE.GDI.FTOT.ZS NY.GNP.MKTP.CD NY.ADJ.NNTY.PC.CD NY.GDP.PCAP.PP.CD NY.GNP.PCAP.PP.CD NE.CON.PRVT.PP.CD SL.GDP.PCAP.EM.KD NY.GDP.MKTP.CN NE.EXP.GNFS.CD NE.IMP.GNFS.CD NE.CON.PRVT.CD NE.CON.GOVT.CD NE.GDI.FTOT.CD NV.AGR.TOTL.CD NV.IND.TOTL.CD NV.SRV.TOTL.CD NV.IND.MANF.CD BX.GSR.NFSV.CD BM.GSR.NFSV.CD BX.GSR.GNFS.CD FM.LBL.BMNY.GD.ZS FS.AST.PRVT.GD.ZS FD.AST.PRVT.GD.ZS FP.CPI.TOTL.ZG TX.VAL.FUEL.ZS.UN TX.VAL.MANF.ZS.UN TX.VAL.FOOD.ZS.UN TX.VAL.MMTL.ZS.UN TX.VAL.AGRI.ZS.UN TX.VAL.MRCH.CD.WT TM.VAL.MRCH.CD.WT SL.TLF.TOTL.IN BX.TRF.PWKR.CD.DT BM.TRF.PWKR.CD.DT NY.GDP.MKTP.CD NY.GDP.PCAP.CD SP.POP.TOTL".split()
 
 eu = {
     "median": ("ilc_di03", "age=TOTAL&sex=T&statinfo=MED_EI&unit=PPS"),
@@ -139,6 +139,16 @@ for k, m in series.items():
         else 0
     ]
 for k, t, u, g in [
+    ("BX.GSR.FCTY.CD", "Primary income received", "USD", 1),
+    ("BX.GSR.ROYL.CD", "Intellectual property fees received", "USD", 3),
+    ("BX.GSR.TRVL.ZS", "Travel", "% of service exports", 3),
+    ("BX.GSR.TRAN.ZS", "Transport", "% of service exports", 3),
+    ("BX.GSR.INSF.ZS", "Financial and insurance services", "% of service exports", 3),
+    ("BM.GSR.FCTY.CD", "Primary income paid abroad", "USD", 1),
+    ("BM.GSR.ROYL.CD", "Intellectual property fees paid", "USD", 3),
+    ("BM.GSR.TRVL.ZS", "Travel", "% of service imports", 3),
+    ("BM.GSR.TRAN.ZS", "Transport", "% of service imports", 3),
+    ("BM.GSR.INSF.ZS", "Financial and insurance services", "% of service imports", 3),
     ("FD.AST.PRVT.GD.ZS", "Bank credit to private sector", "% of GDP", 0),
     ("FM.LBL.BMNY.GD.ZS", "Broad money", "% of GDP", 0),
     ("FP.CPI.TOTL.ZG", "Consumer price inflation", "% change", 2),

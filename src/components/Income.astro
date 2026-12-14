@@ -25,6 +25,12 @@ const note=special[slug];
     </div>)}
     <p>In {year}, GNI per person was {Math.abs((gni/gdp-1)*100).toFixed(1)}% {gni<gdp?'below':'above'} GDP per person. The gap reflects net income across borders, including wages and investment returns. It cannot isolate multinational profits.</p>
   </> : <p>There is no matching GDP and GNI pair in these series for {year}. No gap is estimated.</p>}
+  {row['BX.GSR.FCTY.CD']!=null && row['BM.GSR.FCTY.CD']!=null && <>
+    <h3>Primary income across borders</h3>
+    <p><a href={seriesURL(iso,'BX.GSR.FCTY.CD',year)}>World → {title} · {display(row['BX.GSR.FCTY.CD'],'USD')}</a><br/>
+    <a href={seriesURL(iso,'BM.GSR.FCTY.CD',year)}>{title} → World · {display(row['BM.GSR.FCTY.CD'],'USD')}</a></p>
+    <p>These balance-of-payments totals include labour and investment income. Accounting revisions can differ from the national accounts above.</p>
+  </>}
   <p>GNI includes businesses and government. For a typical household, look for median disposable income after taxes and transfers. A dash means the source has no matching observation.</p>
 </section>
 <style>h2{margin-top:0!important}.bar{height:10px;border-radius:3px;margin:5px 0 12px}</style>
