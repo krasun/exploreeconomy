@@ -378,6 +378,22 @@ def generate(i, n, t, cur):
         ["m_goods", "m_services"],
         "rest-of-world",
     )
+    # The money flows between the five sectors that the indicators support (all in current US dollars).
+    def has(*keys):
+        return all(k in f and f[k].get("value") is not None for k in keys)
+
+    if has("private_consumption"):
+        edges.append({"id": "spend", "from": "households:right@0.3", "to": "businesses:left@0.3",
+                      "value": "private_consumption", "label": "spending {private_consumption}"})
+    if has("government_consumption"):
+        edges.append({"id": "gov-buys", "from": "government:right@0.65", "to": "businesses:top@0.25",
+                      "value": "government_consumption", "label": "government consumption {government_consumption}"})
+    if has("general_government_total_revenue"):
+        edges.append({"id": "revenue", "from": "businesses:top@0.75", "to": "government:right@0.3",
+                      "value": "general_government_total_revenue", "label": "government revenue {general_government_total_revenue}"})
+    if has("exports", "imports"):
+        edges.append({"id": "trade", "from": "businesses:bottom@0.5", "to": "rest-of-world:top@0.55", "both": True,
+                      "value": "exports", "valueBack": "imports", "label": ["exports {exports}", "imports {imports}"]})
     if "sent" in f and f["sent"]["value"] > 0:
         edges.append(
             dict(

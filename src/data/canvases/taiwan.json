@@ -822,6 +822,13 @@
   ],
   "edges": [
     {
+      "id": "revenue",
+      "from": "businesses:top@0.75",
+      "to": "government:right@0.3",
+      "value": "general_government_total_revenue",
+      "label": "government revenue {general_government_total_revenue}"
+    },
+    {
       "from": "government",
       "to": "budget",
       "kind": "detail"

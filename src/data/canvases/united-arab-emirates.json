@@ -1698,6 +1698,25 @@
   ],
   "edges": [
     {
+      "id": "revenue",
+      "from": "businesses:top@0.75",
+      "to": "government:right@0.3",
+      "value": "general_government_total_revenue",
+      "label": "government revenue {general_government_total_revenue}"
+    },
+    {
+      "id": "trade",
+      "from": "businesses:bottom@0.5",
+      "to": "rest-of-world:top@0.55",
+      "both": true,
+      "value": "exports",
+      "valueBack": "imports",
+      "label": [
+        "exports {exports}",
+        "imports {imports}"
+      ]
+    },
+    {
       "from": "government",
       "to": "budget",
       "kind": "detail"

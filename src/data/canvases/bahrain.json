@@ -1267,6 +1267,39 @@
   ],
   "edges": [
     {
+      "id": "spend",
+      "from": "households:right@0.3",
+      "to": "businesses:left@0.3",
+      "value": "private_consumption",
+      "label": "spending {private_consumption}"
+    },
+    {
+      "id": "gov-buys",
+      "from": "government:right@0.65",
+      "to": "businesses:top@0.25",
+      "value": "government_consumption",
+      "label": "government consumption {government_consumption}"
+    },
+    {
+      "id": "revenue",
+      "from": "businesses:top@0.75",
+      "to": "government:right@0.3",
+      "value": "general_government_total_revenue",
+      "label": "government revenue {general_government_total_revenue}"
+    },
+    {
+      "id": "trade",
+      "from": "businesses:bottom@0.5",
+      "to": "rest-of-world:top@0.55",
+      "both": true,
+      "value": "exports",
+      "valueBack": "imports",
+      "label": [
+        "exports {exports}",
+        "imports {imports}"
+      ]
+    },
+    {
       "from": "government",
       "to": "budget",
       "kind": "detail"
