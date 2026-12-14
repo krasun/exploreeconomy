@@ -46,6 +46,9 @@ export function toText(s: string, currency: 'local' | 'usd' = 'local'): string {
 
 export { pct };
 
+/** A single amount in currency units (a wage, a price per m²): cents below 100, whole units above. */
+const smallMoney = (v: number) => group(v, Math.abs(v) < 100 && v % 1 ? 2 : 0);
+
 export function formatFigure(fig: Figure, ds: Dataset, mode: FormatMode = 'default'): string {
   const { value, unit } = fig;
   if (mode === 'raw') return String(value);
@@ -61,7 +64,8 @@ export function formatFigure(fig: Figure, ds: Dataset, mode: FormatMode = 'defau
       // keep a second decimal only when the source has one (e.g. a 4.25% policy rate)
       {
       const twoDecimals = Math.abs(value * 4 - Math.round(value * 4)) < 1e-9 && Math.round(value * 100) % 10 !== 0; // quarter points, e.g. a 4.25% rate
-      return `${group(value, twoDecimals ? 2 : 1)}%`;
+      // a whole-number source value (a 33% tax rate, an 85% loan-to-value cap) prints without ".0"
+      return `${group(value, twoDecimals ? 2 : Number.isInteger(value) ? 0 : 1)}%`;
     }
     case 'persons_thousands':
       return value >= 1000 ? `${group(value / 1000, 2)} million` : `${group(value)}k`;
@@ -74,6 +78,19 @@ export function formatFigure(fig: Figure, ds: Dataset, mode: FormatMode = 'defau
       }
     case 'jobs_per_LCU_million':
       return both(`${group(value, 1)} jobs per ${L}1m`, `${group(value * ds.usdRate, 1)} jobs per $1m`);
+    // high-denomination currencies (yen, won): per 1m of local currency would round to 0.1
+    case 'jobs_per_LCU_100m':
+      return both(`${group(value, 1)} jobs per ${L}100m`, `${group((value * ds.usdRate) / 100, 1)} jobs per $1m`);
+    case 'jobs_per_LCU_bn':
+      return both(`${group(value, 1)} jobs per ${L}1bn`, `${group((value * ds.usdRate) / 1000, 1)} jobs per $1m`);
+    case 'LCU':
+      return both(`${L}${smallMoney(value)}`, `$${smallMoney(value / ds.usdRate)}`);
+    case 'LCU_per_hour':
+      return both(`${L}${smallMoney(value)} an hour`, `$${smallMoney(value / ds.usdRate)} an hour`);
+    case 'LCU_per_m2':
+      return both(`${L}${smallMoney(value)}/m²`, `$${smallMoney(value / ds.usdRate)}/m²`);
+    case 'LCU_per_m2_month':
+      return both(`${L}${smallMoney(value)}/m² a month`, `$${smallMoney(value / ds.usdRate)}/m² a month`);
     case 'ratio':
       return `${value < 0 ? '−' : ''}${group(Math.abs(value), 1)}×`;
     case 'LCU_per_month':
@@ -89,7 +106,8 @@ export function formatFigure(fig: Figure, ds: Dataset, mode: FormatMode = 'defau
     case 'LCU_per_USD':
       return `${L}${group(value, 2)}`;
     default:
-      return `${group(value, value % 1 ? 1 : 0)} ${unit}`;
+      // free-text units (TWh, children per woman): keep two decimals for small values such as 0.75
+      return `${group(value, value % 1 ? (Math.abs(value) < 10 ? 2 : 1) : 0)} ${unit}`;
   }
 }
 

@@ -90,7 +90,8 @@ no people count is not finished.
    }
    ```
    Money is in the local currency: `LCU_bn` (billions), `LCU_thousands`, `LCU_per_month`, `LCU_per_USD`,
-   `jobs_per_LCU_million`, or `USD_bn` for figures published in dollars (converted with `usdRate`). Other units:
+   `LCU` (a single amount, e.g. a yearly wage), `LCU_per_hour`, `LCU_per_m2`, `LCU_per_m2_month`,
+   `jobs_per_LCU_million` (`jobs_per_LCU_100m` or `jobs_per_LCU_bn` for yen- or won-sized currencies), or `USD_bn` for figures published in dollars (converted with `usdRate`). Other units:
    `percent`, `persons_thousands`, `persons_millions`, `count`, `count_thousands`, `ratio`, `years`, `pp_per_year`.
    Every money amount is shown in both currencies; the switch picks one.
 3. **Canvas** `src/data/canvases/<slug>.json`: copy `israel.json`, set `slug`, `title`, `description`, `dataset`,
