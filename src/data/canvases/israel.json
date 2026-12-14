@@ -16,7 +16,7 @@
       "summary": "State, local authorities and National Insurance. Collects taxes, pays benefits, buys and employs",
       "body": [
         "General government spent {general_government_total_expenditure} in 2025 and took in {general_government_total_revenue}, leaving a deficit of {general_government_deficit} ({general_government_deficit_pct_gdp} of GDP).",
-        "Defence cost {defense_expenditure}, {defense_expenditure%gdp_nominal} of GDP, far above the pre-war level, because of the Gaza war and the June 2025 war with Iran."
+        "Defence cost {defense_expenditure}, {defense_expenditure%gdp_nominal} of GDP, against {defense_expenditure_2022} ({defense_expenditure_2022%gdp_nominal_2022} of GDP) in 2022."
       ],
       "stats": [
         {
@@ -96,7 +96,7 @@
       "h": 220,
       "summary": "They earn, spend, save, borrow and pay taxes",
       "body": [
-        "Households spent {private_consumption} on goods and services, close to half of GDP.",
+        "Households spent {private_consumption} on goods and services, {private_consumption%gdp_nominal} of GDP.",
         "They owed {household_debt} at the end of the year, of which {household_housing_debt} was mortgages."
       ],
       "stats": [
@@ -215,7 +215,7 @@
       "body": [
         "The Bank of Israel's rate was {policy_rate_year_end} at the end of 2025, after a cut in November.",
         "Banks lent {bank_credit_nonfinancial_private} to the private sector (outstanding, end of year). Households took {new_mortgages} in new mortgages during the year.",
-        "Construction and real estate hold {housing_credit_construction_real_estate} of bank credit, the largest share by industry, on top of {household_housing_debt} of household mortgages: much of the banking system rests on housing."
+        "Construction and real estate hold {housing_credit_construction_real_estate} of bank business credit, more than any other industry ({credit_construction} construction, {credit_real_estate} real estate), on top of {household_housing_debt} of household mortgages."
       ],
       "stats": [
         {
@@ -247,7 +247,7 @@
       "h": 210,
       "summary": "Buys {exports_goods_services} of Israeli goods and services a year and sells Israel {imports_goods_services}",
       "body": [
-        "Israel exports more than it imports, so it runs a current-account surplus: {current_account_balance} in 2025. High-tech services are the largest export.",
+        "Exports were larger than imports, and the current account had a surplus of {current_account_balance} in 2025. High-tech services exports were {exports_hightech_services_usd}.",
         "High-tech goods and services made up {exports_hightech_share_pct} of exports. Of goods exports, {exports_goods_share_us} went to the US and {exports_goods_share_eu} to the EU.",
         "{emp_nonisraeli_total} non-Israeli workers were employed in Israel, {emp_nonisraeli_construction} of them in construction."
       ],
@@ -335,7 +335,7 @@
       "x": 623,
       "y": -628,
       "value": "{budget_defense}",
-      "summary": "Army, reserves, procurement; war years",
+      "summary": "Army, reserves, procurement",
       "share": "budget_defense/budget_total",
       "body": [
         "This functional figure includes defence capital spending and imports, so it is larger than the national-accounts defence consumption of {defense_expenditure}."
@@ -1021,7 +1021,7 @@
       "x": -283,
       "y": 1570,
       "value": "{exports_services}",
-      "summary": "Mostly software and R&D",
+      "summary": "Including high-tech services of {exports_hightech_services_usd}",
       "share": "exports_services/exports_goods_services",
       "w": 300,
       "h": 196
@@ -1175,7 +1175,7 @@
       "x": 2721,
       "y": 1350,
       "value": "{imports_defense}",
-      "summary": "Mostly US-financed equipment",
+      "summary": "Defence goods and services bought abroad",
       "share": "imports_defense/imports_goods_services",
       "w": 300,
       "h": 196
@@ -1281,7 +1281,7 @@
       "y": 31,
       "value": "{cons_food_bev_tobacco}",
       "share": "cons_food_bev_tobacco/private_consumption",
-      "summary": "Mostly bought in shops and supermarkets",
+      "summary": "Groceries, drinks and tobacco for the home",
       "w": 300,
       "h": 196
     },
@@ -1416,7 +1416,7 @@
       "y": 691,
       "value": "{cons_vehicles}",
       "share": "cons_vehicles/private_consumption",
-      "summary": "Almost all imported",
+      "summary": "Cars and other vehicles for personal use",
       "w": 300,
       "h": 196
     },
@@ -1446,7 +1446,7 @@
       "y": 911,
       "value": "{cons_clothing_footwear}",
       "share": "cons_clothing_footwear/private_consumption",
-      "summary": "Mostly imported",
+      "summary": "Clothes and shoes bought by households",
       "w": 300,
       "h": 196
     },
@@ -1591,7 +1591,7 @@
       "body": [
         "Core AI companies (models, AI infrastructure, chips and compute) raised about {ai_core_capital_2025}. Counting every company that builds on AI, it was {ai_capital_broad_2025}, {ai_capital_broad_share} of all the money raised.",
         "Exits announced in 2025 were worth {ai_exits_2025}, including Google's {wiz_deal_value} purchase of Wiz. Without Wiz, CyberArk and Armis they were {ai_exits_excl_mega_2025}. The three large deals closed in 2026, so their money and tax land in 2026.",
-        "The tax on the Wiz sale was {wiz_tax_paid}, paid in March 2026, and the Tax Authority is seeking more. In 2025, tax withheld on securities gains roughly doubled, to {tax_withheld_securities_2025}."
+        "The tax on the Wiz sale was {wiz_tax_paid}, paid in March 2026. Tax withheld on securities gains was {tax_withheld_securities_2025} in 2025, against {tax_withheld_securities_2024} in 2024."
       ],
       "stats": [
         {
@@ -1625,9 +1625,9 @@
       "value": "{hightech_goods_imports_usd}",
       "summary": "High-tech goods imported in 2025; foreign owners' income from Israel rose {nonresident_income_increase_usd}",
       "body": [
-        "AI runs on imported chips, servers and cloud capacity. Israel imported {hightech_goods_imports_usd} of high-tech goods in 2025. There is no official split for AI hardware or cloud services.",
-        "Many of the largest R&D employers are foreign-owned: {multinationals_in_israel} multinationals have opened in Israel since 2000, and {foreign_funded_rnd_share} of business R&D is paid for from abroad. Nvidia alone employs about {nvidia_israel_employees} people here.",
-        "Their profits belong to foreign owners. In 2025 non-residents' income from Israel rose by {nonresident_income_increase_usd} and the net income account was {net_income_account_gdp} of GDP, the main reason the current-account surplus shrank."
+        "Israel imported {hightech_goods_imports_usd} of high-tech goods in 2025. There is no official split for AI hardware or cloud services.",
+        "{multinationals_in_israel} multinationals have opened in Israel since 2000, and {foreign_funded_rnd_share} of business R&D is paid for from abroad (2023).",
+        "In 2025 non-residents' income from Israel rose by {nonresident_income_increase_usd}, and the net income account was {net_income_account_gdp} of GDP."
       ],
       "stats": [
         {
@@ -1737,7 +1737,7 @@
         "borrows {general_government_deficit};",
         "interest {government_interest_payments_domestic}"
       ],
-      "note": "The deficit was financed mostly by selling bonds to banks, pension funds and other investors. Gross public debt reached {gross_public_debt} ({gross_public_debt_pct_gdp} of GDP). Interest shown is on domestic debt.",
+      "note": "Gross public debt reached {gross_public_debt} ({gross_public_debt_pct_gdp} of GDP). Interest shown is on domestic debt.",
       "value": "government_interest_payments_domestic",
       "valueBack": "general_government_deficit"
     },
@@ -2068,7 +2068,7 @@
       "label": [
         "consumer goods {imports_consumer_goods}"
       ],
-      "note": "Households buy imported cars, appliances, food and clothing, mostly through Israeli importers and shops (customs basis).",
+      "note": "Imported consumer goods such as cars, appliances, food and clothing (customs basis).",
       "labelAt": 0.86
     },
     {
@@ -2107,7 +2107,7 @@
       "label": [
         "fuel {imports_fuel}"
       ],
-      "note": "Fuel is imported mainly by refineries and power producers; households pay for it at the pump and in electricity bills.",
+      "note": "Imported oil, oil products and coal (customs basis).",
       "labelAt": 0.86
     },
     {
@@ -2120,7 +2120,7 @@
       "label": [
         "imports {split_defense_imports}"
       ],
-      "note": "Defence imports in the budget split ({split_defense_imports}) versus {imports_defense} in the national accounts: the two sources classify purchases abroad slightly differently. A large part is financed by US military aid.",
+      "note": "Defence imports in the budget split ({split_defense_imports}) versus {imports_defense} in the national accounts: the two sources classify purchases abroad slightly differently.",
       "labelAt": 0.12
     },
     {
@@ -2208,9 +2208,9 @@
       "from": "government",
       "to": "i-public",
       "label": [
-        "runs most public services"
+        "public-service workers"
       ],
-      "note": "Public administration, education and health are mostly produced by general government, which employs {general_government_employees} people."
+      "note": "Public administration, education and health employ {emp_public_services} people; general-government industries employ {general_government_employees}."
     },
     {
       "id": "link-banks-finance",
@@ -2231,7 +2231,7 @@
       "label": [
         "of which transport works {budget_transport_infrastructure}"
       ],
-      "note": "Part of the purchases above: government investment in transport infrastructure, mostly built by construction firms.",
+      "note": "Part of the purchases above: government investment in transport infrastructure.",
       "kind": "detail"
     },
     {
@@ -2241,9 +2241,9 @@
       "from": "i-infocomm",
       "to": "i-hightech",
       "label": [
-        "largest part of high-tech"
+        "overlaps high-tech"
       ],
-      "note": "Most high-tech output comes from information and communication (software, telecom) and R&D services; high-tech overlaps these industries."
+      "note": "High-tech output ({va_hightech}) overlaps information and communication (software, telecom), R&D services and parts of manufacturing, so the two are not added."
     },
     {
       "id": "link-diamonds",
@@ -2371,9 +2371,9 @@
       "reveal": true,
       "showFor": "from",
       "label": [
-        "mostly imported"
+        "part of consumer imports"
       ],
-      "note": "Most of this is imported, sold through Israeli importers and shops.",
+      "note": "Imported consumer goods ({imports_consumer_goods}, customs basis) include vehicles and clothing. CBS does not publish what share of this household spending is imported.",
       "kind": "detail",
       "tone": "violet"
     },
@@ -2396,9 +2396,9 @@
       "reveal": true,
       "showFor": "from",
       "label": [
-        "mostly imported"
+        "part of consumer imports"
       ],
-      "note": "Most of this is imported, sold through Israeli importers and shops.",
+      "note": "Imported consumer goods ({imports_consumer_goods}, customs basis) include vehicles and clothing. CBS does not publish what share of this household spending is imported.",
       "kind": "detail",
       "tone": "violet"
     },
@@ -2440,7 +2440,7 @@
       "label": [
         "pays for homes"
       ],
-      "note": "Mortgage money pays for new homes (to developers and builders) and existing ones (to sellers)."
+      "note": "New mortgages of {new_mortgages_volume_2025} pay for new homes (to developers and builders) and existing ones (to sellers); the split between them is not published."
     },
     {
       "id": "mg-builders-banks",
@@ -2451,7 +2451,7 @@
       "label": [
         "{housing_credit_construction_real_estate} of bank credit"
       ],
-      "note": "Builders and real-estate firms are the banks' largest business borrowers, so the same housing market drives both household and business credit."
+      "note": "Construction ({credit_construction}) and real-estate firms ({credit_real_estate}) owe banks more than any other industry."
     },
     {
       "id": "mg-realestate-builders",
@@ -2883,7 +2883,7 @@
   "about": {
     "intro": [
       "A map of how money moves through Israel's economy: between households, businesses, government, banks and the rest of the world, and down into the budget, industries, trade, household spending and mortgages.",
-      "Every number is for 2025 and comes from official open data. Click any box or flow to see its sources."
+      "Numbers are for 2025 unless labelled with another year, and come from official open data unless marked as industry data. Click any box or flow to see its sources."
     ],
     "sources": [
       {
@@ -2941,8 +2941,8 @@
       "A few figures are older because nothing newer is published: the spending split by type (2023 shares), ripple-effect ratios (2014 input-output table) and some survey data on homes and taxes (2023–2024). Each one is labelled with its year.",
       "Some numbers are calculated here from published ones, such as wage bills, shares and chain effects. They are marked “derived” in the source list.",
       "Flows are gross amounts from different accounts, so they do not add up to a balanced total.",
-      "2025 was a war year: defence spending, reserve-duty pay and the deficit were far above normal.",
-      "National-accounts totals come from CBS's mid-2026 revision; the Bank of Israel's fiscal tables use slightly earlier data, so some ratios to GDP differ by up to 0.7 points."
+      "Defence spending in 2025 was far above its 2022 level (see Government), so 2025 is not a typical year for the budget.",
+      "National-accounts totals come from CBS's mid-2026 revision; the Bank of Israel's fiscal tables use slightly earlier data, so some ratios to GDP differ slightly."
     ]
   },
   "lenses": [
@@ -3261,7 +3261,7 @@
             "i-hightech"
           ],
           "body": [
-            "Israeli tech raised {ai_capital_raised_2025} in 2025, and {ai_core_share_of_capital} of it went to companies building AI itself. Exits announced that year were worth {ai_exits_2025}, led by Google's {wiz_deal_value} purchase of Wiz."
+            "Israeli tech raised {ai_capital_raised_2025} in 2025, and {ai_core_share_of_capital} of it went to companies building AI itself. Exits announced that year were worth {ai_exits_2025}, including Google's {wiz_deal_value} purchase of Wiz."
           ],
           "stats": [
             {
@@ -3325,7 +3325,7 @@
             "i-hightech"
           ],
           "body": [
-            "Not all of it stays. The chips and servers are imported, and foreign-owned companies send profits home: in 2025 non-residents' income from Israel rose by {nonresident_income_increase_usd}. {foreign_funded_rnd_share} of business R&D is paid for from abroad."
+            "Not all of it stays: Israel imported {hightech_goods_imports_usd} of high-tech goods in 2025, and non-residents' income from Israel rose by {nonresident_income_increase_usd}. {foreign_funded_rnd_share} of business R&D is paid for from abroad."
           ],
           "stats": [
             {
@@ -3356,7 +3356,7 @@
           "body": [
             "{ai_exposed_share_total} of employees work in jobs highly exposed to AI, about {ai_exposed_persons_total} people earning {ai_exposed_wagebill_total} a year. For most of them AI is more likely to help than to replace; {ai_replace_share_total} of all employees, about {ai_replace_persons_total}, are exposed with a real risk of replacement.",
             "Exposure is highest in finance ({ai_exposure_finance}) and information and communication ({ai_exposure_info_comm}), lowest in construction ({ai_exposure_construction}) and agriculture ({ai_exposure_agriculture}).",
-            "There is no sign yet of AI job cuts: {ai_hightech_no_job_cuts} of high-tech firms report none."
+            "{ai_hightech_no_job_cuts} of high-tech firms reported no job cuts due to AI (June 2025 survey)."
           ],
           "stats": [
             {
