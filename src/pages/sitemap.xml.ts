@@ -30,7 +30,7 @@ export const GET: APIRoute = ({ site }) => {
     ...canvases.flatMap(({canvas:{slug}}) => Object.keys(annual(slug)?.years ?? {}).flatMap(year => ['', '/map'].map(suffix=>({
       path: `/${slug}/history/${year}${suffix}`, files: [`src/data/history/${slug}.json`, 'src/data/indicators.json','src/lib/edition.ts'],
     })))),
-    ...canvases.flatMap((c) => ['', '/read', '/data'].map(section => ({
+    ...canvases.flatMap((c) => ['', '/read'].map(section => ({
       path: `/${c.canvas.slug}${section}`,
       files: [`src/data/canvases/${c.canvas.slug}.json`, `src/data/datasets/${c.canvas.dataset}.json`],
     }))),

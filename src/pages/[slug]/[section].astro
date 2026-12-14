@@ -20,28 +20,18 @@ const title = canvas.title + ' · ' + (dataset.referencePeriod?.label ?? dataset
 const figures = Object.entries(dataset.figures);
 const text = (s:string) => toText(s);
 ---
-<Base title={title + (dataPage ? ' economic data and sources' : ' economy explained')} bodyClass="page"
-  canonical={path + '/' + Astro.params.section} image={'/og/'+canvas.slug+'.png'}
-  description={dataPage ? `Search and download ${figures.length} figures for ${canvas.title} with units, observation periods and source links.` : canvas.description}>
+<Base title={title + ' economy explained, with all figures and sources'} bodyClass="page"
+  canonical={path + '/read'} image={'/og/'+canvas.slug+'.png'} noindex={dataPage}
+  description={`${canvas.description} Search and download ${figures.length} figures with units, periods and source links.`}>
   <main class="home guide">
-    <SiteNav current={dataPage ? "data" : "guide"} country={{slug: canvas.slug, title: canvas.title}} />
+    <SiteNav current="guide" country={{slug: canvas.slug, title: canvas.title}} />
     <Languages slug={canvas.slug} />
     <h1>{title}</h1>
     {dataPage ? <>
-      <p>Search by figure, unit, period or source. Values use {dataset.currency.code} unless the unit specifies another currency. Downloads include all figures.</p>
-      <p class="links"><a download href={path+'/figures.csv'}>Download CSV</a><a download href={path+'/figures.json'}>Download JSON</a></p>
-      <input type="search" id="search" aria-label="Search figures" placeholder="Search figures and sources" />
-      <small role="status" id="count">{figures.length} figures</small>
-      <section class="paper">
-        {figures.map(([key,v]) => <details id={key}>
-          <summary><span class="fig-label">{v.label || key}</span><span class="fig">{toText(formatFigure(v,dataset), v.unit==='USD_bn'?'usd':'local')}</span></summary>
-          <small>{key} · {v.value} {v.unit} · {v.period} · {v.tier ?? 'official'}{v.derived && ' · derived'}{v.status!=='unspecified' && ' · '+v.status}</small>
-          <p>{v.basis}</p><p>{v.note}</p><a href={v.url}>{v.source} ↗</a> · <a href={'#'+key}>Permalink</a>
-        </details>)}
-      </section>
+      <p>This page has moved to <a href={path+'/read#figures'}>the {canvas.title} guide</a>.</p>
     </> : <>
-      <p>{canvas.description} Select a topic to open it on the map. Figures use {dataset.currency.code}, with dates and calculations in the data view.</p>
-      <nav>{groups.map(g=><a href={'#'+g.id}>{g.title}</a>)}</nav>
+      <p>{canvas.description} Select a topic to open it on the map. Figures use {dataset.currency.code}, with dates and calculations under All figures.</p>
+      <nav>{groups.map(g=><a href={'#'+g.id}>{g.title}</a>)}<a href="#figures">All figures</a></nav>
       <Explorer slug={canvas.slug} lang="en"/>
       <h2>Output and resident income</h2>
       <a href={path+'/history/2024#income'}>What GDP misses in {canvas.title} →</a>
@@ -59,18 +49,38 @@ const text = (s:string) => toText(s);
             {n.peopleText && <p>{text(n.peopleText)}</p>}
             {n.bodyText.map(t=><p>{text(t)}</p>)}
             {n.statsText.map(s=><div>{s.label} · <strong>{text(s.value)}</strong></div>)}
-            <p class="links"><a href={path+'#node:'+n.id}>Show on map</a>{n.refs[0] && <a href={path+'/data#'+n.refs[0]}>View source data</a>}</p>
+            <p class="links"><a href={path+'#node:'+n.id}>Show on map</a>{n.refs[0] && <a href={'#fig-'+n.refs[0]}>View source data</a>}</p>
           </details>)}</div>
       </section>)}
       <h2>Reading notes</h2>{[...new Set([...(canvas.about?.caveats ?? []),...dataset.caveats])].map(t=><p>{t}</p>)}
+      <section id="figures">
+
+      <h2>All figures</h2>
+      <p>Search by figure, unit, period or source. Values use {dataset.currency.code} unless the unit specifies another currency. Downloads include all figures.</p>
+      <p class="links"><a download href={path+'/figures.csv'}>Download CSV</a><a download href={path+'/figures.json'}>Download JSON</a></p>
+      <input type="search" id="search" aria-label="Search figures" placeholder="Search figures and sources" />
+      <small role="status" id="count">{figures.length} figures</small>
+      <section class="paper figures">
+        {figures.map(([key,v]) => <details id={'fig-'+key}>
+          <summary><span class="fig-label">{v.label || key}</span><span class="fig">{toText(formatFigure(v,dataset), v.unit==='USD_bn'?'usd':'local')}</span></summary>
+          <small>{key} · {v.value} {v.unit} · {v.period} · {v.tier ?? 'official'}{v.derived && ' · derived'}{v.status!=='unspecified' && ' · '+v.status}</small>
+          <p>{v.basis}</p><p>{v.note}</p><a href={v.url}>{v.source} ↗</a> · <a href={'#fig-'+key}>Permalink</a>
+        </details>)}
+      </section>
+      </section>
     </>}
     <footer><a href="/methodology">Methodology and corrections</a></footer>
   </main>
 </Base>
 <script>
+  // /<country>/data was merged into /<country>/read: forward, mapping old #key permalinks to #fig-key
+  if (location.pathname.endsWith('/data')) {
+    const key = location.hash.slice(1);
+    location.replace(location.pathname.replace(/\/data$/, '/read') + (key ? '#fig-' + key : '#figures'));
+  }
   const input = document.querySelector<HTMLInputElement>('#search');
   if (input) {
-    const rows = [...document.querySelectorAll('details')].map(el => ({ el, text: el.textContent!.toLowerCase() }));
+    const rows = [...document.querySelectorAll('.figures details')].map(el => ({ el, text: el.textContent!.toLowerCase() }));
     const filter = () => {
       const q = input.value.trim().toLowerCase();
       let count = 0;

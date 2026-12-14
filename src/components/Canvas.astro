@@ -91,8 +91,7 @@ const payload = Object.fromEntries(nodes.map((n) => [n.id, impactPayload(n)]));
           {annualYear && <a href={'/'+canvas.slug}>Current map</a>}
           <a href={`/${canvas.slug}/history/${annualYear??'2024'}#income`}>What GDP misses ↗</a>
           <a href={`/trade/${canvas.slug}`}>Goods by partner ↗</a>
-          <a href={`/${canvas.slug}/read`}>Read the guide</a>
-          <a href={`/${canvas.slug}/data`}>Current map data</a>
+          <a href={`/${canvas.slug}/read`}>Guide and all figures</a>
           <a href={`/compare?left=${canvas.slug}&year=${annualYear??'2025'}`}>Compare countries</a>
           <button type="button" data-open="about">About &amp; sources</button>
         </div>

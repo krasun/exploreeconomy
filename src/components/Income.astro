@@ -17,7 +17,7 @@ const note=special[slug];
 <section class="paper" id="income">
   <h2>What GDP misses in {title}</h2>
   {note && <p>{note[0]} <a href={note[1]}>Source ↗</a></p>}
-  {slug==='ireland' && <a href="/ireland/data#gni_star_per_capita">See Ireland’s GNI* per person</a>}
+  {slug==='ireland' && <a href="/ireland/read#fig-gni_star_per_capita">See Ireland’s GNI* per person</a>}
   {gdp!=null && gni!=null && gdp>0 ? <>
     {['NY.GDP.PCAP.CD','gni'].map((key,i)=><div>
       <a href={seriesURL(iso,key,year)}>{i?'GNI':'GDP'} per person · {display(row[key],'USD/person')}</a>

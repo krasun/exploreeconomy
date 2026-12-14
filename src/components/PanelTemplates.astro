@@ -205,7 +205,7 @@ const money = (bn: number) => dualMoney(bn, dataset);
   <template data-tpl="about">
     <p class="eyebrow">About</p>
     <h2>{canvas.title}, {dataset.referencePeriod?.label ?? dataset.year}</h2>
-    <p class="credit"><a href={`/${canvas.slug}/read`}>Read the map</a> · <a href={`/${canvas.slug}/data`}>Search and download data</a></p>
+    <p class="credit"><a href={`/${canvas.slug}/read`}>Read the guide</a> · <a href={`/${canvas.slug}/read#figures`}>Search and download data</a></p>
     <p class="credit"><a href="/methodology">Methodology and corrections</a> · Made by <a href="https://dmytrokrasun.com" target="_blank" rel="noopener">Dmytro Krasun</a> · <a href="https://github.com/krasun/exploreeconomy" target="_blank" rel="noopener">Source on GitHub</a></p>
     {(canvas.about?.intro ?? []).map((t) => <p><T t={t} /></p>)}
     {dataset.currency.code === 'USD' ? (

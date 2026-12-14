@@ -8,7 +8,7 @@ import { annual } from '../lib/annual';
 import { trade } from '../lib/trade';
 
 type Site = 'home' | 'compare' | 'network' | 'methodology';
-type View = 'map' | 'guide' | 'data' | 'history' | 'trade' | 'supply';
+type View = 'map' | 'guide' | 'history' | 'trade' | 'supply';
 interface Props { current?: Site | View; country?: { slug: string; title: string } }
 const { current, country } = Astro.props;
 const site: [Site, string, string][] = [
@@ -21,8 +21,7 @@ const latest = country ? Object.keys(annual(country.slug)?.years ?? {}).at(-1) :
 const views: [View, string, string][] = country
   ? ([
       ['map', `/${country.slug}`, 'Map'],
-      ['guide', `/${country.slug}/read`, 'Guide'],
-      ['data', `/${country.slug}/data`, 'Data'],
+      ['guide', `/${country.slug}/read`, 'Guide and data'],
       latest ? ['history', `/${country.slug}/history/${latest}`, 'History'] : null,
       trade[country.slug] ? ['trade', `/trade/${country.slug}`, 'Trade partners'] : null,
       Object.hasOwn(supply, country.slug) ? ['supply', `/supply/${country.slug}`, 'Suppliers'] : null,
