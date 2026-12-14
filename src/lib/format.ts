@@ -3,6 +3,11 @@ import type { Dataset, Figure } from './schema';
 const group = (n: number, digits = 0) =>
   n.toLocaleString('en-US', { minimumFractionDigits: digits, maximumFractionDigits: digits });
 
+// Retain two significant digits below one percent, even for very small shares.
+const precise = (v: number) => v.toLocaleString('en-US', {
+  maximumSignificantDigits: Math.abs(v) < 0.1 ? 1 : Math.abs(v) < 1 ? 2 : 8,
+});
+
 /** A currency symbol before an amount: "₪612bn", "€1.2T", but "CHF 612bn" for letter codes. */
 export const sym = (symbol: string) => (/^[A-Za-z]+$/.test(symbol) ? `${symbol} ` : symbol);
 
@@ -13,7 +18,10 @@ export function money(bn: number, symbol: string) {
   const s = sym(symbol);
   if (abs >= 1000) return `${sign}${s}${group(abs / 1000, 2)}T`;
   if (abs >= 100) return `${sign}${s}${group(abs)}bn`;
-  return `${sign}${s}${group(abs, 1)}bn`;
+  if (abs >= 1) return `${sign}${s}${group(abs, 1)}bn`;
+  if (abs >= 0.001) return `${sign}${s}${group(abs * 1e3)}m`;
+  if (abs >= 0.000001) return `${sign}${s}${group(abs * 1e6)}k`;
+  return `${sign}${s}${precise(abs * 1e9)}`;
 }
 
 /** What the formatter needs from a dataset to print money. */
@@ -61,12 +69,8 @@ export function formatFigure(fig: Figure, ds: Dataset, mode: FormatMode = 'defau
       return dualMoney(value * ds.usdRate, ds);
     case 'percent':
     case 'percent_gdp':
-      // keep a second decimal only when the source has one (e.g. a 4.25% policy rate)
-      {
-      const twoDecimals = Math.abs(value * 4 - Math.round(value * 4)) < 1e-9 && Math.round(value * 100) % 10 !== 0; // quarter points, e.g. a 4.25% rate
-      // a whole-number source value (a 33% tax rate, an 85% loan-to-value cap) prints without ".0"
-      return `${group(value, twoDecimals ? 2 : Number.isInteger(value) ? 0 : 1)}%`;
-    }
+      if (Math.abs(value) < 1) return `${precise(value)}%`;
+      return `${value.toLocaleString('en-US', { maximumFractionDigits: 2 })}%`;
     case 'persons_thousands':
       return value >= 1000 ? `${group(value / 1000, 2)} million` : `${group(value)}k`;
     case 'persons_millions':
@@ -121,10 +125,13 @@ export function ratio(part: string, total: string, ds: Dataset, where: string): 
   const a = ds.figures[part], b = ds.figures[total];
   if (!a || !b) throw new Error(`[canvas] Unknown figure in share "${part}/${total}" in ${where}`);
   if (a.unit !== b.unit) throw new Error(`[canvas] Share "${part}/${total}" mixes units ${a.unit} and ${b.unit} in ${where}`);
+  if (!b.value) throw new Error(`[canvas] Zero denominator "${total}" in ${where}`);
   return a.value / b.value;
 }
 
-const pct = (r: number) => `${(r * 100).toFixed(r < 0.1 ? 1 : 0)}%`;
+const pct = (r: number) => Math.abs(r) < 0.01
+  ? `${precise(r * 100)}%`
+  : `${(r * 100).toLocaleString('en-US', { maximumFractionDigits: Math.abs(r) < 0.1 ? 1 : 0 })}%`;
 
 /** Replace "{key}" / "{key:usd}" with formatted dataset figures. Throws on unknown keys so typos fail the build. */
 export function fill(template: string, ds: Dataset, where: string): string {

@@ -6,7 +6,7 @@
  * State lives in the URL (?view=ai&gain=2), so a link reproduces the view.
  */
 import type { ScenarioPayload } from '../lib/load';
-import { both, money as fmtMoney, sym, toHtml } from '../lib/format';
+import { both, money as fmtMoney, toHtml } from '../lib/format';
 import { SHEET_QUERY } from './sheet';
 
 export interface ScenarioResult {
@@ -61,11 +61,6 @@ export function initLens(root: HTMLElement, hooks: Hooks) {
   let gain = 0;
 
   const money = (bn: number, p: ScenarioPayload) => {
-    // amounts under 1bn read better in millions
-    if (Math.abs(bn) < 1) {
-      const m = (v: number, s: string) => `+${sym(s)}${Math.round(v * 1000).toLocaleString('en-US')}m`;
-      return toHtml(both(m(bn, p.currency.symbol), m(bn / p.usdRate, '$')));
-    }
     return toHtml(both(`+${fmtMoney(bn, p.currency.symbol)}`, `+${fmtMoney(bn / p.usdRate, '$')}`));
   };
 
