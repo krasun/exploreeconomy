@@ -1,0 +1,52 @@
+---
+import Base from '../../layouts/Base.astro';
+import supply from '../../data/supply.json';
+import {canvases} from '../../lib/load';
+import {money} from '../../lib/format';
+import '../../styles/home.css';
+import '../../styles/guide.css';
+export function getStaticPaths(){
+  return Object.entries(supply).map(([slug,record])=>({params:{slug},props:{record}}));
+}
+const {slug}=Astro.params;
+const {record}=Astro.props;
+const names=Object.fromEntries(canvases.map(c=>[c.canvas.slug,c.canvas.title]));
+const title=names[slug!];
+const rows=Object.entries(record.flows).sort((a,b)=>b[1][0]-a[1][0]);
+const eur=(v:number)=>money(v/1000,'€');
+---
+<Base canonical={'/supply/'+slug} bodyClass="page" title={title+' supply chains · Where imported inputs come from'} image={'/og/'+slug+'.png'} description={'Explore foreign inputs into production in '+title+', goods and services, final demand and bilateral supply risks from the 2024 Eurostat FIGARO tables.'}>
+<main class="home guide">
+  <nav><a href="/network">World trade</a><a href={'/'+slug}>{title}</a><a href={'/trade/'+slug}>2025 goods</a></nav>
+  <h1>Who supplies {title}?</h1>
+  <p>In 2024, industries in {title} used <strong>{eur(record.total)}</strong> of imported inputs. Each percentage is a supplier’s share of that total, including origins outside this site.</p>
+  <div class="paper">
+    <h2>Direct supply exposure</h2>
+    <label>Reduce supply from <select>{rows.map(([id,[v]])=><option value={v}>{names[id]}</option>)}</select></label>
+    <label> by <output>10%</output><input type="range" min="0" max="100" step="5" value="10"/></label>
+    <p aria-live="polite" id="impact"></p>
+    <small>Fixed 2024 prices and quantities before the shock. The calculation multiplies imported input value by the selected reduction. Substitution, inventory use, indirect losses and downstream changes in GDP are outside this scenario.</small>
+  </div>
+  <h2>Production and final demand</h2>
+  <p>Inputs go into production. Final purchases include consumption and investment. The last column counts service industries across both uses and overlaps the first two amounts.</p>
+  <table>
+    <thead><tr><th>Origin</th><th>Inputs</th><th>Final uses</th><th>Of which services</th></tr></thead>
+    <tbody>{rows.map(([id,[inputs,final,services]])=><tr id={id}>
+      <th scope="row"><a href={'/supply/'+id+'#'+slug}>{names[id]}</a><small>{(100*inputs/record.total).toFixed(2)}% of inputs</small></th>
+      <td>{eur(inputs)}</td><td>{eur(final)}</td><td>{eur(services)}</td>
+    </tr>)}</tbody>
+  </table>
+  <p><a href={record.url}>Eurostat FIGARO · 2024 table ↗</a>. Calculated at basic prices by summing origin industries across 64 using industries and five final demand categories. Services cover NACE G–U. These estimates differ from customs and balance-of-payments statistics.</p>
+</main>
+</Base>
+<style>input{display:block;width:100%;margin:18px 0}select{max-width:100%}.guide th:first-child{width:31%}tr:target{background:#eef6ff}</style>
+<script>
+import {money} from '../../lib/format';
+const origin=document.querySelector('select')!,range=document.querySelector('input')!;
+function update(){
+ document.querySelector('output')!.textContent=range.value+'%';
+ document.querySelector('#impact')!.textContent='Imported inputs affected · '+money(Number(origin.value)*Number(range.value)/100000,'€');
+}
+origin.oninput=range.oninput=update;
+update();
+</script>

@@ -22,6 +22,7 @@ const rows=Object.fromEntries(Object.entries(trade).map(([s,r])=>[s,r.flows]));
   <nav><a href="/">Economies</a><a href="/compare">Compare</a><a href="/methodology">Sources</a></nav>
   <h1>Where goods cross borders</h1>
   <p>Select an economy on the map or in the list. The lines show its ten largest recorded relationships in this selection, by value in 2025.</p>
+  <p><a href="/supply/germany#china">Explore production inputs and services across 44 economies →</a></p>
   <div class="links">
     <label>Economy <select id="economy">{Object.entries(names).map(([s,title])=><option value={s} selected={s==='china'}>{title}</option>)}</select></label>
     <label>Direction <select id="flow"><option value="X">Exports to</option><option value="M">Imports from</option></select></label>

@@ -44,7 +44,7 @@ test('directional trade shares and amounts differ in the UK business panel', () 
 
 test('every public page has a canonical URL and a sitemap entry', () => {
   const sitemap = read('dist/sitemap.xml');
-  assert.equal(sitemap.match(/<loc>/g).length, countries.length * 10 + 4 + 8*(countries.length+1));
+  assert.equal(sitemap.match(/<loc>/g).length, countries.length * 10 + 4 + 8*(countries.length+1) + 44);
   for (const slug of ['index', 'methodology', ...countries]) {
     const page = html(slug);
     const url = 'https://exploreeconomy.com/' + (slug === 'index' ? '' : slug);
@@ -164,6 +164,18 @@ test('each regional directory and localized profile has a language and direction
       assert.equal(page.match(/rel="alternate"/g)?.length,8);
       if(slug) assert.equal(page.match(/<dt[ >]/g)?.length,72);
       assert.doesNotMatch(page,/\bundefined\b|\bNaN\b/);
+    }
+  }
+});
+
+test('supply tables reconcile foreign inputs and link the reverse pair',()=>{
+  const all=JSON.parse(read('src/data/supply.json'));
+  for(const [s,{flows,total}] of Object.entries(all)){
+    assert.ok(Object.values(flows).reduce((n,[v])=>n+v,0)<=total);
+    assert.equal(Object.keys(flows).length,43);
+    for(const [partner,values] of Object.entries(flows)){
+      assert.ok(all[partner].flows[s]);
+      assert.ok(values.every(Number.isFinite));
     }
   }
 });
