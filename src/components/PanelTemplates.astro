@@ -183,7 +183,7 @@ const money = (bn: number) => dualMoney(bn, dataset);
             <div><dt>Extra imports</dt><dd data-out="imports">—</dd></div>
           </dl>
           <p class="scenario-hint" data-scenario-hint>Move the slider: the cards on the map show where the extra money lands.</p>
-          <button type="button" class="scenario-reset" data-scenario-reset hidden>Reset to {dataset.year}</button>
+          <button type="button" class="scenario-reset" data-scenario-reset hidden>Reset to {dataset.referencePeriod?.label ?? dataset.year}</button>
           {l.scenario.note && <p class="fine"><T t={l.scenario.note} /></p>}
         </section>
       )}
@@ -199,7 +199,7 @@ const money = (bn: number) => dualMoney(bn, dataset);
 
   <template data-tpl="about">
     <p class="eyebrow">About</p>
-    <h2>{canvas.title}, {dataset.year}</h2>
+    <h2>{canvas.title}, {dataset.referencePeriod?.label ?? dataset.year}</h2>
     <p class="credit">Made by <a href="https://dmytrokrasun.com" target="_blank" rel="noopener">Dmytro Krasun</a> · <a href="https://github.com/krasun/exploreeconomy" target="_blank" rel="noopener">Source on GitHub</a></p>
     {(canvas.about?.intro ?? []).map((t) => <p><T t={t} /></p>)}
     {dataset.currency.code === 'USD' ? (
@@ -207,7 +207,7 @@ const money = (bn: number) => dualMoney(bn, dataset);
     ) : (
     <p>
       Amounts are in current prices. Switch between {dataset.currency.name} and USD at the bottom right; dollars use
-      {sym(dataset.currency.symbol)}{dataset.usdRate.toFixed(3)} per $1{dataset.usdRateBasis ? `, ${dataset.usdRateBasis}` : `, the ${dataset.year} average`}.
+      {sym(dataset.currency.symbol)}{dataset.usdRate.toFixed(3)} per $1{dataset.usdRateBasis ? `, ${dataset.usdRateBasis}` : `, the ${dataset.referencePeriod?.label ?? dataset.year} average`}.
     </p>
     )}
     {(canvas.about?.sources.length ?? 0) > 0 && (

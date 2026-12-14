@@ -19,7 +19,7 @@ const flowLine = (e: (typeof edges)[number]) =>
   `${title[e.from]} ${e.kind === 'stock' ? 'and (outstanding balance)' : e.both ? 'and' : 'to'} ${title[e.to]}${e.lines.length ? `: ${txt(e.lines.join(' '))}` : ''}`;
 ---
 <article class="text-version" aria-labelledby="tv-title">
-  <h2 id="tv-title">{canvas.title}'s economy in {ds.year}: sectors and money flows ({view})</h2>
+  <h2 id="tv-title">{canvas.title}'s economy in {ds.referencePeriod?.label ?? ds.year}: sectors and money flows ({view})</h2>
   <p>{canvas.description}</p>
   {(canvas.about?.intro ?? []).map((t) => <p>{txt(t)}</p>)}
 

@@ -5,6 +5,8 @@ import { z } from 'astro/zod';
 export const figureSchema = z.object({
   /** Human-readable name; falls back to the key. */
   label: z.string().optional(),
+  period: z.string().trim().min(1),
+  status: z.enum(['preliminary', 'revised', 'final', 'unspecified']).default('unspecified'),
   value: z.number(),
   /** LCU_bn (local currency, billions) | USD_bn | percent | persons_thousands | ... */
   unit: z.string(),
@@ -26,6 +28,7 @@ export const figureSchema = z.object({
 
 export const datasetSchema = z.object({
   year: z.number().int(),
+  referencePeriod: z.object({ label: z.string(), start: z.iso.date(), end: z.iso.date() }).optional(),
   /** The country's currency: ISO code, symbol printed before amounts (e.g. "₪", "€", "CHF") and short name for the switch. */
   currency: z.object({ code: z.string(), symbol: z.string(), name: z.string() }),
   /** Local currency units per US dollar, the year's average; converts every LCU_* amount for the USD switch. */

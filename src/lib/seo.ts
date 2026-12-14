@@ -21,16 +21,17 @@ export function canvasImages(slug: string) {
 export function canvasMeta(data: RenderCanvas, site: URL | undefined) {
   const { canvas, dataset: ds, sources } = data;
   const path = `/${canvas.slug}`;
-  const title = `${canvas.title}'s economy in ${ds.year}: sectors and money flows · ${SITE_NAME}`;
+  const period = ds.referencePeriod?.label ?? ds.year;
+  const title = `${canvas.title}'s economy in ${period}: sectors and money flows · ${SITE_NAME}`;
   const description = `${canvas.description} An interactive map of government, households, businesses, banks and trade, with every figure linked to its source.`;
   const url = site ? new URL(path, site).href : path;
   const jsonLd = {
     '@context': 'https://schema.org',
     '@type': 'Dataset',
-    name: `${canvas.title} economy, ${ds.year}`,
+    name: `${canvas.title} economy, ${period}`,
     description: canvas.description,
     url,
-    temporalCoverage: String(ds.year),
+    temporalCoverage: ds.referencePeriod ? `${ds.referencePeriod.start}/${ds.referencePeriod.end}` : String(ds.year),
     spatialCoverage: { '@type': 'Place', name: canvas.title },
     isAccessibleForFree: true,
     creator: { '@type': 'Person', name: 'Dmytro Krasun', url: 'https://dmytrokrasun.com' },
