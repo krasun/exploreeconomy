@@ -15,9 +15,9 @@
       "h": 210,
       "summary": "The state, municipalities, the Health Insurance Fund and the Unemployment Insurance Fund. Collects a flat income tax, the {social_tax_rate} social tax and VAT",
       "body": [
-        "In 2025 general government took in {general_government_total_revenue} and spent {general_government_total_expenditure}, a deficit of {general_government_deficit_m} ({general_government_deficit_pct_gdp} of GDP). Gross debt is {gross_public_debt}, {gross_public_debt_pct_gdp} of GDP: the lowest in the EU, where the average is {eu_public_debt_pct_gdp}.",
-        "Taxes and social contributions came to {total_tax_revenue}, {tax_burden_pct_gdp} of GDP. The biggest is the social tax employers pay on top of wages ({social_tax}), which funds state pensions and health insurance. Then come VAT ({vat}) and the flat personal income tax ({income_tax_on_wages}), most of which ({income_tax_to_local_governments}) goes to the municipalities where people live. Companies pay income tax only on profits they distribute ({corporate_tax_m}).",
-        "Taxes went up in 2025 to pay for defence: the flat income tax from 20% to {income_tax_rate_2025}, VAT from 22% to {vat_standard_rate_2025} on 1 July, and a new annual car tax brought {motor_vehicle_tax_2025}. A planned \"security tax\" on income and profits was dropped before it took effect. Defence took {budget_defense} in the national accounts ({defense_pct_gdp_cofog} of GDP, counting ammunition stocks as delivered); NATO estimated {defense_pct_gdp_nato}.",
+        "In 2025 general government took in {general_government_total_revenue} and spent {general_government_total_expenditure}, a deficit of {general_government_deficit_m} ({general_government_deficit_pct_gdp} of GDP). Gross debt is {gross_public_debt}, {gross_public_debt_pct_gdp} of GDP: the lowest in the EU, ahead of Luxembourg ({public_debt_pct_gdp_next_lowest_lu}), against an EU average of {eu_public_debt_pct_gdp}.",
+        "Taxes and social contributions came to {total_tax_revenue}, {tax_burden_pct_gdp} of GDP. The biggest is the social tax employers pay on top of wages ({social_tax}). Then come VAT ({vat}) and the flat personal income tax ({income_tax_on_wages}), most of which ({income_tax_to_local_governments}) goes to the municipalities where people live. Corporate income tax, on distributed profits, brought {corporate_tax_m}.",
+        "Tax rates went up in 2025: the flat income tax from 20% to {income_tax_rate_2025}, VAT from 22% to {vat_standard_rate_2025} on 1 July, and a new annual car tax brought {motor_vehicle_tax_2025}. Defence took {budget_defense} in the national accounts ({defense_pct_gdp_cofog} of GDP, counting ammunition stocks as delivered); NATO estimated {defense_pct_gdp_nato}.",
         "EU funds brought {eu_funds_received} to the budget in 2025."
       ],
       "stats": [
@@ -89,7 +89,7 @@
       "summary": "{population_mean} people. They earn, spend, pay income tax, save in pension funds and borrow for homes",
       "body": [
         "{population_mean} people live in Estonia and {employed_persons} work, {self_employed_persons} of them self-employed. The average gross wage in 2025 was {wage_total}, the median {wage_median_total}.",
-        "Households spent {private_consumption}, {private_consumption%gdp_nominal} of GDP, and saved {household_saving_rate} of their disposable income. Most own their homes, many outright: {owner_no_mortgage_share_2025} of people live in an owned home without a loan, a legacy of the 1990s, when tenants could buy their flats cheaply.",
+        "Households spent {private_consumption}, {private_consumption%gdp_nominal} of GDP, and saved {household_saving_rate} of their disposable income. {owner_households_share_2025} of people live in a home they own, {owner_no_mortgage_share_2025} without a loan.",
         "They owe {household_debt}, {household_housing_debt} of it housing loans, about {household_debt%gdp_nominal} of GDP. Their financial assets exceed their debts by {household_financial_net_worth}."
       ],
       "stats": [
@@ -160,11 +160,11 @@
       "y": 420,
       "w": 470,
       "h": 220,
-      "summary": "From sawmills, wooden-house makers and the Ericsson factory to Bolt and Wise. Profits are taxed only when paid out",
+      "summary": "Firms of every size, from sawmills and wooden-house makers to tech companies such as Bolt and Wise",
       "body": [
         "Businesses paid {compensation_of_employees_business_sector} to employees, including the social tax. Their operating surplus, which includes the income of the self-employed and the imputed rent of owner-occupiers, was {gross_operating_surplus_and_mixed_income}.",
-        "Because profits kept in the company are not taxed, firms save a lot: non-financial companies' gross saving was {corporate_gross_saving}. Corporate income tax, due when dividends are paid, brought in {corporate_tax_m}.",
-        "Foreign-owned firms employ {foreign_owned_employees} people, {foreign_owned_emp_share} of employees, and pay more: {foreign_owned_wage} against {estonian_private_wage} at Estonian-owned private firms. The startup scene that grew from Skype, and includes Wise and Bolt, counts {startups_count} companies employing about {startup_employees_2025} people."
+        "Non-financial companies' gross saving was {corporate_gross_saving}. Corporate income tax, charged on distributed profits, brought in {corporate_tax_m}.",
+        "Foreign-owned firms employ {foreign_owned_employees} people, {foreign_owned_emp_share} of employees, and pay more: {foreign_owned_wage} against {estonian_private_wage} at Estonian-owned private firms. Startup Estonia counts {startups_count} startups employing about {startup_employees_2025} people."
       ],
       "stats": [
         {
@@ -222,11 +222,11 @@
       "y": 860,
       "w": 470,
       "h": 210,
-      "summary": "Swedish-owned banks lend most of the money; second-pillar funds hold {pension_fund_assets} of pension savings",
+      "summary": "Swedbank lends {swedbank_loan_share} of bank loans and SEB {seb_loan_share}; second-pillar funds hold {pension_fund_assets} of pension savings",
       "body": [
-        "Interest rates are set in Frankfurt: the European Central Bank's deposit rate was {policy_rate_year_end} at the end of 2025. Almost every Estonian loan floats on Euribor, so rate cuts reach borrowers within months. New housing loans cost {mortgage_rate_new_dec_2025} in December 2025.",
-        "Swedbank ({swedbank_loan_share} of bank loans) and SEB ({seb_loan_share}), both Swedish, dominate; with Luminor the three hold {nordic_banks_loan_share}. Estonian-owned LHV, Coop and Bigbank are growing. Banks lent {bank_credit_nonfinancial_private} to households and companies and hold {bank_deposits_total} of deposits.",
-        "The second pillar is a funded pension: workers add 2% of pay (or 4% or 6%) and the state adds 4 points of the social tax. The funds hold {pension_fund_assets} for {pension_ii_investors} active savers. A 2021 reform made it voluntary: in the first exit round {pension_ii_withdrawn_people} people took out {pension_ii_withdrawn_2021}."
+        "Interest rates are set in Frankfurt: the European Central Bank's deposit rate was {policy_rate_year_end} at the end of 2025. New housing loans cost {mortgage_rate_new_dec_2025} in December 2025.",
+        "Swedbank holds {swedbank_loan_share} of bank loans and SEB {seb_loan_share}; with Luminor the three hold {nordic_banks_loan_share}. Banks lent {bank_credit_nonfinancial_private} to households and companies and hold {bank_deposits_total} of deposits.",
+        "The second pillar is a funded pension: workers pay in 2%, 4% or 6% of gross pay ({pension_contributions_received} in 2025). The funds hold {pension_fund_assets} for {pension_ii_investors} active savers. Since 2021 savers may leave it: in the first exit round {pension_ii_withdrawn_people} people took out {pension_ii_withdrawn_2021}."
       ],
       "stats": [
         {
@@ -267,8 +267,8 @@
       "tone": "violet",
       "summary": "Buys {exports_goods_services} of Estonian goods and services, {exports_goods_services%gdp_nominal} of GDP, and sells {imports_goods_services} to Estonia",
       "body": [
-        "Estonia trades mostly with its neighbours: Finland takes {exports_goods_share_finland} of goods exports, Latvia {exports_goods_share_latvia}, Sweden {exports_goods_share_sweden} and Lithuania {exports_goods_share_lithuania}; {exports_goods_share_eu} goes to the EU. Russia, once a main partner, takes {exports_goods_share_russia}.",
-        "Goods trade is in deficit and services in surplus. Telecom, computer and information services earned {svc_exp_ict} abroad, {exports_ict_share_services} of services exports.",
+        "Of goods exports, {exports_goods_share_eu} goes to the EU. Finland takes {exports_goods_share_finland}, Latvia {exports_goods_share_latvia}, Sweden {exports_goods_share_sweden} and Lithuania {exports_goods_share_lithuania}. Russia takes {exports_goods_share_russia}.",
+        "Goods trade is in deficit (exports {exports_goods}, imports {imports_goods}) and services in surplus (exports {exports_services}, imports {imports_services}). Telecom, computer and information services earned {svc_exp_ict} abroad, {exports_ict_share_services} of services exports.",
         "More income goes out than comes in: {fdi_income_payments} was paid to foreign direct investors (dividends, reinvested profits, interest), and net {net_income_account_gdp} of GDP left the country. Direct investment into Estonia was {fdi_into_country} in 2025: foreign owners took out a little more than they put in. The current account was about balanced ({current_account_balance})."
       ],
       "stats": [
@@ -335,7 +335,7 @@
       "summary": "State pensions, family and parental benefits, sickness, disability and unemployment benefits",
       "share": "budget_welfare/budget_total",
       "body": [
-        "Old age, mostly state pensions paid from the pension part of the social tax, took {budget_old_age}; families and children {budget_family}; sickness and disability {budget_sickness_disability}; unemployment {budget_unemployment}.",
+        "Old age took {budget_old_age}, of which state pensions and other old-age cash benefits {state_pension_paid}; families and children {budget_family}; sickness and disability {budget_sickness_disability}; unemployment {budget_unemployment}.",
         "Second-pillar pensions are paid by the pension funds, not by government, and are not in this total."
       ],
       "flowsOf": "budget_welfare",
@@ -368,8 +368,8 @@
       "summary": "The Health Insurance Fund (Tervisekassa) pays hospitals, family doctors and medicines",
       "share": "budget_health/budget_total",
       "body": [
-        "The health part of the social tax (13 of 33 points) goes to the Health Insurance Fund, which buys care for everyone insured. {split_health_in_kind_care_m} of care was bought from providers and given in kind; hospital services cost {budget_hospital} in all.",
-        "The large public hospitals are foundations counted in government, so their staff are government wages ({split_health_wages})."
+        "{split_health_in_kind_care_m} of care was bought from providers and given in kind; hospital services cost {budget_hospital} in all.",
+        "Wages of health staff employed by government came to {split_health_wages}."
       ],
       "flowsOf": "budget_health",
       "effects": [
@@ -401,7 +401,7 @@
       "summary": "Schools, vocational schools and universities; teachers' pay",
       "share": "budget_education/budget_total",
       "body": [
-        "Most schools are run by municipalities, paid largely by the state. Wages are {split_education_wages} of the {budget_education}."
+        "Wages are {split_education_wages} of the {budget_education}."
       ],
       "flowsOf": "budget_education",
       "effects": [
@@ -433,7 +433,7 @@
       "summary": "Ministries, municipalities, the digital state, police, rescue and courts",
       "share": "budget_public_order/budget_total",
       "body": [
-        "General public services and public order, without debt interest. Police cost {budget_police}. The digital state (e-ID, the X-Road data exchange, online tax returns) is run from here.",
+        "General public services and public order, without debt interest. Police cost {budget_police}.",
         "Includes {split_public_order_other} not split by type, mainly transfers abroad and to other bodies."
       ],
       "flowsOf": "budget_public_order",
@@ -466,7 +466,7 @@
       "summary": "Roads, Rail Baltica, public transport, energy, farming support",
       "share": "budget_infrastructure/budget_total",
       "body": [
-        "Transport took {budget_transport}, of which {budget_transport_infrastructure} was investment, including the Rail Baltica line to Poland. Subsidies to firms were {split_infrastructure_transfers_business_m}; R&D spending across functions was {budget_basic_research}."
+        "Transport took {budget_transport}, of which {budget_transport_infrastructure} was investment. Subsidies to firms were {split_infrastructure_transfers_business_m}; R&D spending across functions was {budget_basic_research}."
       ],
       "flowsOf": "budget_infrastructure",
       "effects": [
@@ -527,7 +527,7 @@
       "summary": "Armed forces, weapons and ammunition, aid to Ukraine",
       "share": "budget_defense/budget_total",
       "body": [
-        "National accounts put defence at {budget_defense}, {defense_pct_gdp_cofog} of GDP, counting ammunition and equipment stocks when delivered ({budget_defense_investment} of investment and stocks). NATO's estimate, made in mid-2025, was {defense_expenditure} ({defense_pct_gdp_nato} of GDP). Military aid abroad, mostly to Ukraine, was {budget_foreign_military_aid}.",
+        "National accounts put defence at {budget_defense}, {defense_pct_gdp_cofog} of GDP, counting ammunition and equipment stocks when delivered ({budget_defense_investment} of investment and stocks). NATO's estimate, made in mid-2025, was {defense_expenditure} ({defense_pct_gdp_nato} of GDP). Foreign military aid was {budget_foreign_military_aid}.",
         "The armed forces have {military_personnel} professional personnel, plus conscripts and the volunteer Defence League."
       ],
       "flowsOf": "budget_defense",
@@ -557,7 +557,7 @@
       "x": 1271,
       "y": -408,
       "value": "{budget_interest_m}",
-      "summary": "On a small public debt; Estonia issued its first euro bond only in 2020",
+      "summary": "On a public debt of {gross_public_debt_pct_gdp} of GDP",
       "share": "budget_interest/budget_total",
       "body": [
         "Interest was {government_interest_payments_total_m}, about {government_interest_payments_total%gdp_nominal} of GDP, paid to bondholders and lenders such as the Nordic Investment Bank and the European Investment Bank."
@@ -579,8 +579,8 @@
       "summary": "IT services, telecoms, electronics, pharma and R&D; {va_hightech_share_pct} of GDP",
       "share": "va_hightech/va_total",
       "body": [
-        "Estonia has no official high-tech series. This estimate applies the OECD list of high-tech industries used for Israel to Statistics Estonia's industry data. IT services (programming, consultancy, data) are two-thirds of it ({va_it_services}). It cuts across the other cards and is not added to the total.",
-        "{employees_hightech} employees earn on average {wage_hightech} per job, against {wage_total} across all industries. Skype, Wise, Bolt and most of the startups are counted here."
+        "Estonia has no official high-tech series. This estimate applies the OECD list of high-tech industries used for Israel to Statistics Estonia's industry data. IT services (programming, consultancy, data) are about two-thirds of it ({va_it_services}). It cuts across the other cards and is not added to the total.",
+        "{employees_hightech} employees earn on average {wage_hightech} per job, against {wage_total} across all industries."
       ],
       "effects": [
         {
@@ -646,7 +646,7 @@
       "summary": "Public administration, defence, schools, hospitals and care",
       "share": "va_public_services/va_total",
       "body": [
-        "Public administration and defence added {va_public_admin_defence}, education {va_education} and health and social care {va_health_social}. Most of it is paid for by government and the Health Insurance Fund."
+        "Public administration and defence added {va_public_admin_defence}, education {va_education} and health and social care {va_health_social}."
       ],
       "effects": [
         {
@@ -757,7 +757,7 @@
       "summary": "Shops, wholesalers and car dealers",
       "share": "va_wholesale_retail/va_total",
       "body": [
-        "Wholesale added {va_wholesale} and retail {va_retail}. Shops sell mostly imported goods; their value added is the margin."
+        "Wholesale added {va_wholesale} and retail {va_retail}. Their value added is the trade margin, not the value of the goods sold."
       ],
       "effects": [
         {
@@ -823,7 +823,7 @@
       "summary": "Wood and furniture, electronics, metal products and food",
       "share": "va_manufacturing/va_total",
       "body": [
-        "The wood industry is the largest branch: sawmills, plywood, windows and factory-built wooden houses added {va_mfg_wood} with {emp_mfg_wood} workers, furniture {va_mfg_furniture}. Electronics added {va_mfg_electronics}, electrical equipment {va_mfg_electrical} (Ericsson's Tallinn plant makes network equipment), fabricated metal {va_mfg_metal} and food {va_mfg_food}.",
+        "The wood industry is the largest branch shown here: sawmills, plywood, windows and factory-built wooden houses added {va_mfg_wood} with {emp_mfg_wood} workers, furniture {va_mfg_furniture}. Electronics added {va_mfg_electronics}, electrical equipment {va_mfg_electrical}, fabricated metal {va_mfg_metal} and food {va_mfg_food}.",
         "Shale-oil refining, counted with petroleum products, added only {va_mfg_refining} in 2025."
       ],
       "effects": [
@@ -998,7 +998,7 @@
       "summary": "Banks, insurers, pension funds and fintech",
       "share": "va_finance/va_total",
       "body": [
-        "Banking added {va_banks} with {emp_banks} people. Swedbank runs its Baltic banking group from Tallinn, and fintechs such as Wise have large offices here, partly counted under IT."
+        "Banking added {va_banks} with {emp_banks} people."
       ],
       "effects": [
         {
@@ -1064,7 +1064,7 @@
       "summary": "Software, IT services, telecoms, media",
       "share": "va_info_comm/va_total",
       "body": [
-        "IT services added {va_it_services} with {emp_it_services} people, paying {wagebill_it_services} in wages; telecoms {va_telecom}. Much of it is sold abroad: computer services exports were {svc_exp_computer}."
+        "IT services added {va_it_services} with {emp_it_services} people, paying {wagebill_it_services} in wages; telecoms {va_telecom}. Computer services exports were {svc_exp_computer}."
       ],
       "effects": [
         {
@@ -1196,8 +1196,8 @@
       "summary": "Oil-shale mining, power and heat; {electricity_oil_shale_share} of power still from oil shale",
       "share": "va_mining_energy/va_total",
       "body": [
-        "Mining, nearly all of it oil shale in Ida-Viru county, added {va_mining}; electricity, gas and heat supply {va_energy_supply}. Oil shale made {electricity_oil_shale_share} of Estonia's electricity in 2025; wind, sun and wood made {electricity_renewable_share}.",
-        "Estonia now imports much of its power: {electricity_imports_gwh} GWh came in from Finland and Latvia in 2025, against {electricity_production_gwh} GWh made at home. In February 2025 the Baltic grids left the Russian system and joined the European one."
+        "Mining added {va_mining}; electricity, gas and heat supply {va_energy_supply}. Oil shale made {electricity_oil_shale_share} of Estonia's electricity in 2025; wind, sun and wood made {electricity_renewable_share}.",
+        "Estonia imported more electricity than it made in 2025: {electricity_imports_gwh} GWh came in, against {electricity_production_gwh} GWh made at home."
       ],
       "effects": [
         {
@@ -1302,7 +1302,7 @@
       "x": 2082,
       "y": 911,
       "value": "{va_accommodation_food_m}",
-      "summary": "Tourism from Finland, restaurants and cafés",
+      "summary": "Hotels, restaurants and cafés",
       "share": "va_accommodation_food/va_total",
       "effects": [
         {
@@ -1347,7 +1347,7 @@
       "summary": "Farms, forests and fishing",
       "share": "va_agriculture/va_total",
       "body": [
-        "Forestry and logging added {va_forestry}, nearly half of the total, and feeds the sawmills and wooden-house factories; farming is mostly dairy and grain."
+        "Forestry and logging added {va_forestry}, nearly half of the total."
       ],
       "effects": [
         {
@@ -1392,7 +1392,7 @@
       "summary": "National accounts; trade statistics count {exports_goods_customs_total}",
       "share": "exports_goods/exports_goods_services",
       "body": [
-        "Goods trade statistics include goods passing through Estonia, such as used cars and fuel in transit, so they differ from the national accounts."
+        "Goods trade statistics include goods passing through Estonia, so they differ from the national accounts."
       ],
       "w": 300,
       "h": 196
@@ -1422,10 +1422,10 @@
       "x": 527,
       "y": 1350,
       "value": "{exports_electrical}",
-      "summary": "Mobile-network equipment, transformers, cables; largest goods export",
+      "summary": "Mobile-network equipment, transformers, cables (HS 85)",
       "share": "exports_electrical/exports_goods_customs_total",
       "body": [
-        "Telephone and network equipment alone was {exports_telecom_equipment}, much of it from Ericsson's Tallinn factory."
+        "Telephone and network equipment alone was {exports_telecom_equipment}."
       ],
       "w": 300,
       "h": 196
@@ -1476,7 +1476,7 @@
       "summary": "Shale oil, fuels in transit, electricity",
       "share": "exports_fuels/exports_goods_customs_total",
       "body": [
-        "Shale oil made in Ida-Viru county ({exports_shale_oil_m}) is sold mainly as ship fuel. Petroleum products ({exports_refined_oil}) include fuel shipped on through Estonian ports."
+        "Shale oil ({exports_shale_oil_m}) and petroleum products ({exports_refined_oil}), trade statistics."
       ],
       "w": 300,
       "h": 196
@@ -1491,7 +1491,7 @@
       "x": 527,
       "y": 1570,
       "value": "{exports_machinery}",
-      "summary": "Machinery; vehicles ({exports_vehicles}) are partly used cars sold on",
+      "summary": "Machinery; vehicles and parts ({exports_vehicles})",
       "share": "exports_machinery/exports_goods_customs_total",
       "w": 300,
       "h": 196
@@ -1524,7 +1524,7 @@
       "summary": "Software, IT services, data; {exports_ict_share_services} of services exports",
       "share": "svc_exp_ict/svc_exp_total_its",
       "body": [
-        "Computer services were {svc_exp_computer}. In the 2024 input-output table, IT services were the largest single exporting industry ({io_exports_it_services_2024})."
+        "Computer services were {svc_exp_computer}. In the 2024 input-output table, IT services exported {io_exports_it_services_2024}, against {io_exports_electronics_2024} for electronics makers and {io_exports_wood_2024} for the wood industry."
       ],
       "w": 300,
       "h": 196
@@ -1614,7 +1614,7 @@
       "x": 1911,
       "y": 1350,
       "value": "{imports_electrical}",
-      "summary": "Components for Estonian factories, phones, electronics",
+      "summary": "Components, phones, electronics",
       "share": "imports_electrical/imports_goods_customs_total",
       "w": 300,
       "h": 196
@@ -1629,7 +1629,7 @@
       "x": 2235,
       "y": 1350,
       "value": "{imports_vehicles}",
-      "summary": "Cars ({imports_cars}), many sold on to other countries",
+      "summary": "Cars ({imports_cars})",
       "share": "imports_vehicles/imports_goods_customs_total",
       "w": 300,
       "h": 196
@@ -1706,9 +1706,6 @@
       "value": "{hightech_goods_imports}",
       "summary": "Computers, phones, network equipment, chips",
       "share": "hightech_goods_imports/imports_goods_customs_total",
-      "body": [
-        "Chips and network parts are also inputs for the electronics factories, whose output is exported."
-      ],
       "w": 300,
       "h": 196
     },
@@ -1791,7 +1788,7 @@
       "summary": "Groceries, alcohol and tobacco for home",
       "share": "cons_food_bev_tobacco/private_consumption",
       "body": [
-        "Alcohol and tobacco are {cons_alcohol_tobacco}; high excise duties make them a large item."
+        "Alcohol and tobacco are {cons_alcohol_tobacco}."
       ],
       "w": 300,
       "h": 196
@@ -1887,7 +1884,7 @@
       "x": -836,
       "y": 141,
       "value": "{cons_clothing_footwear}",
-      "summary": "Mostly imported",
+      "summary": "Clothes and shoes",
       "share": "cons_clothing_footwear/private_consumption",
       "w": 300,
       "h": 196
@@ -1920,7 +1917,7 @@
       "summary": "Medicines, dentists, co-payments",
       "share": "cons_health/private_consumption",
       "body": [
-        "Most care is paid by the Health Insurance Fund; households pay for medicines, dental care and some visits."
+        "What households pay themselves for medicines, dental care and visits."
       ],
       "w": 300,
       "h": 196
@@ -2085,7 +2082,7 @@
       "x": -512,
       "y": 1021,
       "value": "{cons_education_m}",
-      "summary": "Fees and courses; schooling is mostly free",
+      "summary": "Fees and courses",
       "share": "cons_education/private_consumption",
       "w": 300,
       "h": 196
@@ -2117,7 +2114,7 @@
       "value": "{owner_households_share_2025}",
       "summary": "of people live in a home they own; {owner_no_mortgage_share_2025} without any loan",
       "body": [
-        "Most Estonians own because in the 1990s tenants could buy their state flats for privatisation vouchers. Even below the poverty line {owner_share_poor_2025} own their home. EU-SILC survey, share of people."
+        "Even below the poverty line {owner_share_poor_2025} own their home. EU-SILC survey, share of people."
       ],
       "w": 300,
       "h": 196
@@ -2150,9 +2147,9 @@
       "x": -608,
       "y": 1665,
       "value": "{renter_share_2025}",
-      "summary": "of people rent; fewer than half of them at market rent",
+      "summary": "of people rent; {renter_market_share_2025} at market rent",
       "body": [
-        "Market rent: tenants who pay a reduced rent or live free, often in a relative's flat, outnumber market renters."
+        "Tenants who pay a reduced rent or live free ({renter_reduced_free_share_2025} of people) outnumber those paying market rent ({renter_market_share_2025})."
       ],
       "w": 300,
       "h": 196
@@ -2169,7 +2166,7 @@
       "value": "{household_housing_debt}",
       "summary": "owed on housing loans at the end of 2025, {household_housing_debt%gdp_nominal} of GDP",
       "body": [
-        "Up {new_mortgages%household_housing_debt} of the stock in new lending in 2025. Housing loans are about nine-tenths of what private persons owe banks."
+        "Up {new_mortgages%household_housing_debt} of the stock in new lending in 2025. Housing loans are {household_housing_debt%household_debt} of household debt."
       ],
       "w": 300,
       "h": 196
@@ -2184,9 +2181,9 @@
       "x": -932,
       "y": 1885,
       "value": "{swedbank_mortgage_share}",
-      "summary": "of housing loans are Swedbank's; SEB has 27%, LHV 14%",
+      "summary": "of housing loans are Swedbank's",
       "body": [
-        "Two Swedish-owned banks hold two-thirds of Estonian mortgages. Nearly all loans float on six-month Euribor plus a margin of about 1.5%, so ECB rates feed straight into monthly payments."
+        "Across all bank lending, Swedbank holds {swedbank_loan_share} and SEB {seb_loan_share}; with Luminor the three hold {nordic_banks_loan_share}."
       ],
       "w": 300,
       "h": 196
@@ -2203,7 +2200,7 @@
       "value": "{new_mortgages_volume_2025}",
       "summary": "{new_mortgages_count_2025} contracts in 2025; {new_mortgage_avg_size_2025} on average at year end",
       "body": [
-        "The average new loan has doubled since 2017 and runs {new_mortgage_term_years}."
+        "New loans run {new_mortgage_term_years} on average."
       ],
       "w": 300,
       "h": 196
@@ -2218,7 +2215,7 @@
       "x": -1256,
       "y": 2105,
       "value": "{mortgage_rate_new_dec_2025}",
-      "summary": "on new housing loans in December 2025, down from 4.4% in January",
+      "summary": "on new housing loans in December 2025",
       "w": 300,
       "h": 196
     },
@@ -2251,7 +2248,7 @@
       "value": "{home_price_sqm_harju_2025}",
       "summary": "euros per m² in the Tallinn region, against {home_price_sqm_idaviru_2025} in Ida-Viru county",
       "body": [
-        "The national average is {home_price_sqm_2025} euros per m². In the oil-shale towns of the north-east, Soviet-era flats sell for about an eighth of Tallinn prices."
+        "The national average is {home_price_sqm_2025} euros per m²."
       ],
       "w": 300,
       "h": 196
@@ -2266,10 +2263,7 @@
       "x": -932,
       "y": 2325,
       "value": "{apartment_association_loans}",
-      "summary": "owed by apartment associations, mostly for renovating Soviet-era blocks",
-      "body": [
-        "Each block of flats is run by an apartment association that borrows for insulation, heating and new facades; about 4,700 of them have bank loans."
-      ],
+      "summary": "owed to banks by apartment associations, which run blocks of flats",
       "w": 300,
       "h": 196
     },
@@ -2285,7 +2279,7 @@
       "value": "{max_ltv_rule}",
       "summary": "of a home's value is the most a buyer may borrow",
       "body": [
-        "Eesti Pank's rules since 2015: loans up to {max_ltv_rule} of value (90% with a state guarantee), repayments at most {max_dsti_rule} of net income, terms at most {max_maturity_rule}."
+        "Eesti Pank's rules since 2015: loans up to {max_ltv_rule} of value ({max_ltv_guaranteed_rule} with a state guarantee), repayments at most {max_dsti_rule} of net income, terms at most {max_maturity_rule}."
       ],
       "w": 300,
       "h": 196
@@ -2317,9 +2311,9 @@
       "value": "{ai_capital_raised_2025_m}",
       "summary": "raised by Estonian startups in 2025; {deeptech_share_of_capital} of it went to deep tech",
       "body": [
-        "Estonia's tech scene grew from Skype, sold to eBay and then Microsoft, whose founders and staff went on to start and fund others. Wise and Bolt are the best known. Startup Estonia counts {startups_count} startups; they employed about {startup_employees_2025} people and paid {startup_labour_taxes_ytd_q3_2025_m} in labour taxes in the first nine months of 2025.",
+        "Startup Estonia counts {startups_count} startups; they employed about {startup_employees_2025} people and paid {startup_labour_taxes_ytd_q3_2025_m} in labour taxes in the first nine months of 2025.",
         "Investment came to {ai_capital_raised_2025_m}; deep tech (defence, energy, robotics, AI) took {deeptech_share_of_capital}. Startup Estonia does not split out AI.",
-        "The digital state lets anyone run a company online: e-residents, foreigners with an Estonian digital ID, set up {eresidency_companies_2025} companies in 2025 and brought {eresidency_revenue_2025} of state revenue.",
+        "e-Residents, foreigners with an Estonian digital ID, set up {eresidency_companies_2025} companies in 2025 and brought {eresidency_revenue_2025} of state revenue.",
         "Startup and e-Residency figures come from the programmes themselves, using Tax and Customs Board data."
       ],
       "stats": [
@@ -2358,8 +2352,8 @@
       "value": "{hightech_goods_imports}",
       "summary": "of computers, network gear and chips imported; foreign-owned firms employ {foreign_owned_emp_share} of workers",
       "body": [
-        "AI runs on imported hardware and foreign cloud services: computers, network equipment and chips worth {hightech_goods_imports} were imported in 2025, many of them parts for Estonian electronics factories.",
-        "Much of the profit from AI will go to owners abroad. Foreign-owned firms employ {foreign_owned_employees} people, and {fdi_income_payments} of income went to foreign direct investors in 2025; net income paid abroad was {net_income_account_gdp} of GDP."
+        "Computers, network equipment and chips worth {hightech_goods_imports} were imported in 2025.",
+        "Foreign-owned firms employ {foreign_owned_employees} people, and {fdi_income_payments} of income went to foreign direct investors in 2025; net income paid abroad was {net_income_account_gdp} of GDP."
       ],
       "stats": [
         {
@@ -2407,7 +2401,7 @@
         "{household_direct_taxes_and_contributions}"
       ],
       "value": "household_direct_taxes_and_contributions",
-      "note": "Personal income tax ({income_tax_on_wages}) and social contributions ({social_security_and_health_contributions}). In the national accounts the 33% social tax employers pay on wages counts as part of employees' pay, so it is shown here. Second-pillar pension contributions go to the pension funds (see the pensions flow)."
+      "note": "Personal income tax ({income_tax_on_wages}) and social contributions ({social_security_and_health_contributions}). In the national accounts the {social_tax_rate} social tax employers pay on wages counts as part of employees' pay, so it is shown here. Second-pillar pension contributions go to the pension funds (see the pensions flow)."
     },
     {
       "id": "purchases",
@@ -2473,7 +2467,7 @@
         "{pension_contributions_received_m}"
       ],
       "value": "pension_contributions_received",
-      "note": "Employees' own second-pillar contributions (2% of gross pay, or 4% or 6% by choice), collected by the Tax and Customs Board and passed to the pension funds. The state adds 4 points of the social tax for members, inside the social tax. Payouts from the funds are not published as an annual total."
+      "note": "Employees' own second-pillar contributions (2% of gross pay, or 4% or 6% by choice), collected by the Tax and Customs Board and passed to the pension funds. Payouts from the funds are not published as an annual total."
     },
     {
       "id": "loans",
@@ -2499,7 +2493,7 @@
       ],
       "value": "government_interest_payments_total",
       "valueBack": "general_government_deficit",
-      "note": "Interest on the public debt in 2025, and the deficit borrowed by selling bonds and taking loans from the Nordic Investment Bank and the European Investment Bank. Most bonds are held abroad."
+      "note": "Interest on the public debt in 2025, and the deficit, financed with bonds and loans."
     },
     {
       "id": "business-credit",
@@ -2544,7 +2538,7 @@
         "{fdi_income_payments}"
       ],
       "value": "fdi_income_payments",
-      "note": "Dividends, reinvested profits and interest earned by foreign direct investors in Estonian firms, 2025. Estonia also received {primary_income_received_abroad} of income from abroad, including wages of Estonians working in Finland; net, {net_primary_income_paid} ({net_income_account_gdp} of GDP) left the country."
+      "note": "Dividends, reinvested profits and interest earned by foreign direct investors in Estonian firms, 2025. Estonia also received {primary_income_received_abroad} of income from abroad, net, {net_primary_income_paid} ({net_income_account_gdp} of GDP) left the country."
     },
     {
       "id": "fdi",
@@ -2556,21 +2550,7 @@
         "direct investment",
         "{fdi_into_country}"
       ],
-      "note": "Direct investment into Estonia was slightly negative in 2025: foreign owners, many of them Nordic, took out a little more than they put in. Estonian firms invested {country_fdi_abroad} abroad, much of it in Latvia and Lithuania."
-    },
-    {
-      "id": "pensions-abroad",
-      "from": "banks:bottom@0.5",
-      "to": "rest-of-world:bottom@0.5",
-      "labelAt": 0.5,
-      "bend": 420,
-      "tone": "violet",
-      "kind": "detail",
-      "reveal": true,
-      "label": [
-        "pension savings invested abroad"
-      ],
-      "note": "Second-pillar funds hold {pension_fund_assets}, most of it in foreign shares and bonds (index funds), so a large part of future pensions will come from abroad."
+      "note": "Direct investment into Estonia was slightly negative in 2025: foreign owners took out a little more than they put in. Estonian firms invested {country_fdi_abroad} abroad."
     },
     {
       "id": "budget-detail",
@@ -2617,7 +2597,7 @@
       "to": "mortgages:right@0.12",
       "kind": "detail",
       "label": [
-        "homes and mortgages"
+        "housing loans {household_housing_debt}"
       ]
     },
     {
@@ -3043,9 +3023,9 @@
       "kind": "detail",
       "reveal": true,
       "label": [
-        "pays for most public services"
+        "public pay {compensation_of_employees_general_government}"
       ],
-      "note": "Public administration, defence and schools are government; many hospitals are public foundations paid by the Health Insurance Fund."
+      "note": "General-government compensation of employees, 2025."
     },
     {
       "id": "link-banks-finance",
@@ -3054,7 +3034,7 @@
       "kind": "detail",
       "reveal": true,
       "label": [
-        "the industry behind it"
+        "value added {va_finance}"
       ]
     },
     {
@@ -3075,9 +3055,9 @@
       "kind": "detail",
       "reveal": true,
       "label": [
-        "core of high-tech"
+        "IT services {va_it_services}"
       ],
-      "note": "IT services and telecoms are most of the high-tech estimate; electronics, pharmaceuticals and R&D make up the rest."
+      "note": "IT services (J62-J63) are part of the high-tech estimate; telecoms, electronics, pharmaceuticals and R&D make up the rest."
     },
     {
       "id": "link-accommodation-tourism",
@@ -3086,7 +3066,7 @@
       "kind": "detail",
       "reveal": true,
       "label": [
-        "visitors pay"
+        "visitors pay {exports_tourism}"
       ],
       "note": "Spending by foreign visitors in hotels, restaurants and shops counts as a service export ({exports_tourism})."
     },
@@ -3097,42 +3077,9 @@
       "kind": "detail",
       "reveal": true,
       "label": [
-        "the same trips, counted as imports"
+        "travel imports {svc_imp_travel}"
       ],
       "note": "Residents' spending abroad is part of household consumption ({cons_abroad}) and appears in trade in services as travel imports ({svc_imp_travel}); the two measures differ."
-    },
-    {
-      "id": "mg-new-builders",
-      "from": "h-new",
-      "to": "i-construction",
-      "kind": "detail",
-      "reveal": true,
-      "label": [
-        "pays for homes"
-      ],
-      "note": "Loan money pays for new homes (to builders and developers) and existing ones (to sellers)."
-    },
-    {
-      "id": "mg-assoc-construction",
-      "from": "h-associations",
-      "to": "i-construction",
-      "kind": "detail",
-      "reveal": true,
-      "label": [
-        "renovation work"
-      ],
-      "note": "Apartment associations pay builders to insulate and renovate blocks of flats, often with state renovation grants."
-    },
-    {
-      "id": "link-forest-wood",
-      "from": "i-agriculture",
-      "to": "i-manufacturing",
-      "kind": "detail",
-      "reveal": true,
-      "label": [
-        "logs for sawmills"
-      ],
-      "note": "Forestry supplies the wood industry, the largest branch of manufacturing."
     },
     {
       "id": "trade-link-i-manufacturing-x-electrical",
@@ -3168,22 +3115,9 @@
       "tone": "violet",
       "labelAt": 0.86,
       "label": [
-        "food industry"
+        "food industry {va_mfg_food}"
       ],
-      "note": "Dairies, bakeries, fish processors and drinks makers.",
-      "kind": "detail"
-    },
-    {
-      "id": "trade-link-i-agriculture-x-food",
-      "from": "i-agriculture",
-      "to": "x-food",
-      "reveal": true,
-      "tone": "violet",
-      "labelAt": 0.86,
-      "label": [
-        "from farms"
-      ],
-      "note": "Grain, milk and fish.",
+      "note": "Value added of food, drink and tobacco makers, 2025. Food exports in trade statistics include farm products.",
       "kind": "detail"
     },
     {
@@ -3479,19 +3413,6 @@
       ]
     },
     {
-      "id": "sp-s-clothing",
-      "from": "s-clothing",
-      "to": "m-goods",
-      "reveal": true,
-      "showFor": "from",
-      "kind": "detail",
-      "tone": "violet",
-      "label": [
-        "mostly imported"
-      ],
-      "note": "Most clothing and footwear is imported and sold through Estonian shops."
-    },
-    {
       "id": "sp-s-vehicles",
       "from": "s-vehicles",
       "to": "m-vehicles",
@@ -3500,9 +3421,9 @@
       "kind": "detail",
       "tone": "violet",
       "label": [
-        "imported cars"
+        "car imports {imports_cars}"
       ],
-      "note": "Estonia makes no cars; all are imported, many second-hand."
+      "note": "Imports of passenger cars (HS 8703), 2025, trade statistics."
     },
     {
       "id": "mg-banks-new",
@@ -3522,7 +3443,7 @@
       "reveal": true,
       "kind": "detail",
       "label": [
-        "renovation loans"
+        "loans {apartment_association_loans}"
       ],
       "note": "Loans to apartment associations outstanding at the end of 2025: {apartment_association_loans}."
     },
@@ -3539,7 +3460,7 @@
         "{deeptech_share_of_capital} to deep tech"
       ],
       "value": "ai_capital_raised_2025",
-      "note": "Investment into Estonian startups in 2025 (Startup Estonia, industry data). Much of it comes from foreign venture funds, but the share is not published."
+      "note": "Investment into Estonian startups in 2025 (Startup Estonia, industry data)."
     },
     {
       "id": "ai-startup-link",
@@ -3549,8 +3470,8 @@
       "kind": "detail",
       "tone": "blue",
       "labelAt": 0.2,
-      "label": "startups, IT and the digital state",
-      "note": "Most startups are classed as IT services, so they sit inside the high-tech estimate."
+      "label": "{startup_employees_2025} startup employees",
+      "note": "Startups are counted in the industries they work in; Startup Estonia does not publish the split."
     },
     {
       "id": "ai-startup-tax",
@@ -3576,8 +3497,8 @@
         120,
         0
       ],
-      "label": "hardware, cloud, profits abroad",
-      "note": "Imported computers and chips, foreign cloud services and the profits of foreign-owned firms leave the economy."
+      "label": "hardware {hightech_goods_imports}, profits abroad",
+      "note": "Imported computers, network gear and chips ({hightech_goods_imports}) and income paid to foreign direct investors ({fdi_income_payments})."
     },
     {
       "id": "cr-detail",
@@ -3818,11 +3739,11 @@
       }
     ],
     "caveats": [
-      "Estonia is small: GDP was about 42 billion euros. Many flows are tens or hundreds of millions, and survey-based figures (home ownership, AI exposure) rest on small samples.",
-      "Taxes changed in 2025 to fund defence: income tax went to 22% in January and VAT to 24% in July, so 2025 revenue mixes old and new rates. The planned security tax on income and profits was repealed.",
+      "Estonia is small: many flows are tens or hundreds of millions, and survey-based figures (home ownership, AI exposure) rest on small samples.",
+      "Tax rates went up in 2025, income tax in January and VAT in July, so 2025 revenue mixes old and new rates.",
       "Companies pay income tax only on distributed profits, so corporate tax is low relative to profits and swings with dividend decisions.",
       "Defence spending differs by source: national accounts (COFOG) record ammunition and equipment stocks when delivered and show more than NATO's mid-2025 estimate.",
-      "The second pillar is a private funded pension, not government. Its contributions are shown as the part employees pay; the state's 4-point share is inside the social tax.",
+      "The second pillar is a private funded pension, not government. Its contributions are shown as the part employees pay.",
       "Ripple effects use Eurostat's FIGARO table for 2024, which covers only goods and services made in Estonia; goods passing through unchanged are not in it.",
       "Goods trade by product and partner uses trade statistics, which include goods in transit (used cars, fuels) and differ from national-accounts exports.",
       "Bank lending by industry and second-pillar payouts are not shown: no scriptable annual source was found.",
@@ -3891,7 +3812,7 @@
             }
           ],
           "body": [
-            "Electronics makers use AI most ({ai_firms_using_electronics} of firms); wood and paper firms {ai_firms_using_wood_paper}."
+            "In electronics {ai_firms_using_electronics} of firms used AI; in wood and paper {ai_firms_using_wood_paper}."
           ]
         },
         "i-construction": {
@@ -4158,7 +4079,7 @@
             }
           ],
           "body": [
-            "Most exposed jobs here are teachers, doctors and nurses, whom AI is more likely to help than replace. {ai_firms_using_education} of education employers used AI in 2025. Left out of the what-if totals: public services are measured by what they cost."
+            "The IMF framework counts professionals such as teachers, doctors and nurses as more likely helped than replaced. {ai_firms_using_education} of education employers used AI in 2025. Left out of the what-if totals: public services are measured by what they cost."
           ]
         },
         "i-hightech": {
@@ -4188,7 +4109,7 @@
           "barText": "{ai_exposed_persons_total} workers in AI-exposed jobs · {ai_exposed_share_total}",
           "body": [
             "By our estimate, following the IMF's method, {ai_exposed_share_total} of workers are in jobs highly exposed to AI. For most of them AI is more likely to help: {ai_helped_share_total} of all workers are likely helped and {ai_replace_share_total} are exposed with a real risk of replacement.",
-            "Women are much more exposed than men ({ai_exposed_share_women} against {ai_exposed_share_men}): they are more often professionals and clerks."
+            "Women are more exposed than men ({ai_exposed_share_women} against {ai_exposed_share_men})."
           ],
           "stats": [
             {
@@ -4216,8 +4137,8 @@
         "government": {
           "barText": "Income tax from exposed jobs: {ai_income_tax_exposed}",
           "body": [
-            "Workers in AI-exposed jobs pay about {ai_income_tax_exposed} of income tax (estimate), and the social tax on their pay is larger still, so what AI does to their pay matters for the budget.",
-            "The digital state is Estonia's own AI testbed: public services run on the X-Road data exchange, and e-Residency brought {eresidency_revenue_2025} of revenue in 2025."
+            "Workers in AI-exposed jobs pay about {ai_income_tax_exposed} of income tax (estimate), so what AI does to their pay matters for the budget.",
+            "e-Residency brought {eresidency_revenue_2025} of revenue in 2025."
           ],
           "stats": [
             {
@@ -4242,7 +4163,7 @@
             "x-ict"
           ],
           "body": [
-            "Estonia earns from software more than from hardware: telecom, computer and information services brought {svc_exp_ict} from abroad in 2025, and IT services were the biggest exporting industry in the 2024 input-output table.",
+            "Telecom, computer and information services brought {svc_exp_ict} from abroad in 2025, more than electronics goods exports ({exports_electrical}). In the 2024 input-output table IT services exported {io_exports_it_services_2024}.",
             "Startups raised {ai_capital_raised_2025_m}; {deeptech_share_of_capital} went to deep tech. No AI share is published."
           ],
           "stats": [
@@ -4272,7 +4193,7 @@
           ],
           "body": [
             "High-tech industries added {va_hightech} by our estimate; their {employees_hightech} employees earn on average {wage_hightech} per job, against {wage_total} across the economy.",
-            "{ai_firms_using_2025} of Estonian firms with 10 or more staff used AI in 2025, up from 13.9% a year before, and {ai_firms_using_information_communication} in information and communication. On Eurostat's basis Estonia ({ai_firms_using_ee_eurostat_2025}) is above the EU average ({ai_firms_using_eu_2025}).",
+            "{ai_firms_using_2025} of Estonian firms with 10 or more staff used AI in 2025, and {ai_firms_using_information_communication} in information and communication. On Eurostat's basis Estonia ({ai_firms_using_ee_eurostat_2025}) is above the EU average ({ai_firms_using_eu_2025}).",
             "Wages come back as income tax and social tax; startups paid {startup_labour_taxes_ytd_q3_2025_m} of labour taxes in January-September 2025."
           ],
           "stats": [
@@ -4304,7 +4225,7 @@
             "rest-of-world"
           ],
           "body": [
-            "Estonia makes no chips or servers: computers, network gear and chips worth {hightech_goods_imports} were imported in 2025, and cloud services come from abroad.",
+            "Computers, network gear and chips worth {hightech_goods_imports} were imported in 2025.",
             "Foreign-owned firms employ {foreign_owned_emp_share} of employees, and {fdi_income_payments} of income went to foreign direct investors in 2025. Net, {net_income_account_gdp} of GDP was paid abroad."
           ],
           "stats": [
@@ -4443,7 +4364,7 @@
           "profits": "businesses",
           "imports": "ai-foreign"
         },
-        "note": "A scenario, not a forecast: one year, first round only. It leaves out job losses, prices and who captures the gain. Some industries share one exposure estimate (trade with hotels and restaurants; energy with water, arts and other services). The wage part uses wages and salaries without the social tax, and the operating surplus includes the self-employed. Corporate tax is low because Estonia taxes only distributed profits. Real estate, public services and high-tech are left out of the totals (see their cards)."
+        "note": "A scenario, not a forecast: one year, first round only. It leaves out job losses, prices and who captures the gain. Some industries share one exposure estimate (trade with hotels and restaurants; energy with water, arts and other services). The wage part uses wages and salaries without the social tax, and the operating surplus includes the self-employed. Corporate tax is low: Estonia taxes distributed profits. Real estate, public services and high-tech are left out of the totals (see their cards)."
       },
       "method": [
         "Exposure: our estimate. No IMF, OECD or Eesti Pank study publishes AI exposure by industry for Estonia, so we apply the IMF's occupation framework (managers, professionals, technicians and clerks are highly exposed; clerks, business and ICT professionals and ICT technicians are at risk of replacement) to Eurostat's 2025 Labour Force Survey by industry and occupation: {ai_exposed_share_total} of workers in all. Estonia's survey sample is small and many industry-by-occupation cells are suppressed; we fill them from each industry's total in proportion to national occupation shares, so industry figures are rough.",

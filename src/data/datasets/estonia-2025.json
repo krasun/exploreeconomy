@@ -9,6 +9,47 @@
   "usdRateSource": "ECB Data Portal, EXR.D.USD.EUR.SP00.A (annual EXR.A.USD.EUR.SP00.A = 1.1299831); https://data-api.ecb.europa.eu/service/data/EXR/D.USD.EUR.SP00.A?startPeriod=2025-01-01&endPeriod=2025-12-31&format=csvdata",
   "usdRateBasis": "the average of the ECB's daily euro reference rates in 2025 (1.1300 USD per euro), inverted",
   "figures": {
+    "public_debt_pct_gdp_next_lowest_lu": {
+      "label": "Public debt, Luxembourg (% of GDP), the next lowest in the EU",
+      "value": 26.0,
+      "unit": "percent",
+      "basis": "End-2025, general government gross debt (Maastricht)",
+      "source": "Eurostat gov_10dd_edpt1, all EU countries, PC_GDP",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10dd_edpt1?time=2025&sector=S13&unit=PC_GDP&na_item=GD",
+      "note": "Lowest five in 2025: Estonia 24.0, Luxembourg 26.0, Denmark 27.2, Bulgaria 29.9, Ireland 34.8; EU-27 81.5. Estonia is the lowest.",
+      "derived": false,
+      "tier": "official"
+    },
+    "renter_market_share_2025": {
+      "label": "People renting at market price",
+      "value": 8.5,
+      "unit": "percent",
+      "basis": "Share of population, 2025",
+      "source": "Eurostat ilc_lvho02 (EU-SILC), tenure RENT_MKT",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/ilc_lvho02?geo=EE&hhcomp=TOTAL&rskpovth=TOTAL&time=2025",
+      "derived": false,
+      "tier": "official"
+    },
+    "renter_reduced_free_share_2025": {
+      "label": "People renting at a reduced price or living free",
+      "value": 11.8,
+      "unit": "percent",
+      "basis": "Share of population, 2025",
+      "source": "Eurostat ilc_lvho02 (EU-SILC), tenure RENT_FR",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/ilc_lvho02?geo=EE&hhcomp=TOTAL&rskpovth=TOTAL&time=2025",
+      "derived": false,
+      "tier": "official"
+    },
+    "max_ltv_guaranteed_rule": {
+      "label": "Maximum loan-to-value with a state guarantee",
+      "value": 90,
+      "unit": "percent",
+      "basis": "Housing loans with a state guarantee, rule in force since 1 March 2015",
+      "source": "Eesti Pank, requirements for housing loans",
+      "url": "https://www.eestipank.ee/en/financial-stability/requirements-housing-loans",
+      "derived": false,
+      "tier": "official"
+    },
     "gdp_nominal": {
       "label": "GDP (nominal)",
       "value": 41.875,
