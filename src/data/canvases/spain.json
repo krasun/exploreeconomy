@@ -13,10 +13,10 @@
       "y": 0,
       "w": 470,
       "h": 210,
-      "summary": "The state, 17 regions, councils and Social Security. Regions run hospitals and schools; Social Security pays pensions",
+      "summary": "The state, 17 regions, councils and Social Security, which pays pensions",
       "body": [
         "In 2025 general government took in {general_government_total_revenue} and spent {general_government_total_expenditure}, a deficit of {general_government_deficit} ({general_government_deficit_pct_gdp} of GDP). Gross debt is {gross_public_debt}, {gross_public_debt_pct_gdp} of GDP.",
-        "Spain is one of the most decentralised countries in Europe. The 17 autonomous communities (comunidades autónomas) spent {regions_expenditure}, about {regions_share_of_spending} of all public spending before transfers between levels are netted out, mostly on health and schools; the central state sent them {regional_transfers_from_central}. Councils spent {local_expenditure}. Social Security spent {social_security_expenditure}, most of it on pensions.",
+        "The 17 autonomous communities (comunidades autónomas) spent {regions_expenditure}, about {regions_share_of_spending} of all public spending before transfers between levels are netted out, {regions_health_expenditure} of it on health; the central state sent them {regional_transfers_from_central}. Councils spent {local_expenditure}. Social Security spent {social_security_expenditure}, {contributory_pensions_spending_2025} of it on contributory pensions.",
         "Taxes and social contributions came to {total_tax_revenue}, {tax_burden_pct_gdp} of GDP. The largest are personal income tax (IRPF, {personal_income_tax_total}), VAT (IVA, {vat}) and corporate tax ({corporate_tax}). Social contributions ({social_security_and_health_contributions}) pay for Social Security."
       ],
       "stats": [
@@ -97,8 +97,8 @@
       "summary": "They earn, spend, pay taxes and contributions, draw pensions and borrow for homes",
       "body": [
         "{population_mean} people live in Spain. The population grew by {population_growth_2025} in 2025, all of it through immigration: net migration was {net_migration_2025}, while deaths outnumbered births. {foreign_born_share_jan_2026} of residents were born abroad.",
-        "{employed_persons} people work, {self_employed_persons} of them self-employed. Unemployment is the highest in the EU: {unemployment_rate} of the labour force, {unemployed_persons} people, and {youth_unemployment_rate} of under-25s. Temporary contracts fell to {temporary_contract_share} of employees after the 2022 labour reform.",
-        "Households spent {private_consumption}, {private_consumption%gdp_nominal} of GDP, and saved {household_saving_rate} of disposable income. They owe {household_debt}, {household_housing_debt} of it on mortgages. Most of their wealth is their home: {owner_households_share_2025} of households own one."
+        "{employed_persons} people work, {self_employed_persons} of them self-employed. Unemployment is the highest in the EU: {unemployment_rate} of the labour force, {unemployed_persons} people, and {youth_unemployment_rate} of under-25s. {temporary_contract_share} of employees were on temporary contracts.",
+        "Households spent {private_consumption}, {private_consumption%gdp_nominal} of GDP, and saved {household_saving_rate} of disposable income. They owe {household_debt}, {household_housing_debt} of it on mortgages. {owner_households_share_2025} of households own their home."
       ],
       "stats": [
         {
@@ -168,11 +168,11 @@
       "y": 420,
       "w": 470,
       "h": 220,
-      "summary": "From farms and family bars to car plants, Inditex, Santander and the hotel chains",
+      "summary": "Farms, family bars, car plants and groups such as Inditex, Santander and the hotel chains",
       "body": [
         "Businesses paid {compensation_of_employees_business_sector} to employees, including employers' social contributions. Their operating surplus, which includes the income of the self-employed, was {gross_operating_surplus_and_mixed_income}.",
-        "Affiliates of foreign multinationals employ {foreign_controlled_emp_share} of workers in industry, construction, trade and market services and make {foreign_controlled_turnover_share} of their turnover (2024). In car and transport-equipment making it is {foreign_controlled_transport_equipment_share}: Spain is Europe's second-largest car maker, but the factories belong to Stellantis, Renault, Volkswagen and others.",
-        "Firms borrow mostly from banks: {business_bank_credit} of bank loans, {business_debt} of debt in all."
+        "Affiliates of foreign multinationals employ {foreign_controlled_emp_share} of workers in industry, construction, trade and market services and make {foreign_controlled_turnover_share} of their turnover (2024). In car and transport-equipment making foreign-owned firms, such as Stellantis, Renault and Volkswagen, make {foreign_controlled_transport_equipment_share} of turnover.",
+        "Firms owe {business_debt} in loans and bonds, {business_bank_credit} of it to banks."
       ],
       "stats": [
         {
@@ -237,9 +237,9 @@
       "h": 210,
       "summary": "Banks lend for homes and firms; the Euribor sets the payments on variable-rate mortgages",
       "body": [
-        "Interest rates are set in Frankfurt. The European Central Bank's deposit facility rate was {policy_rate_year_end} at the end of 2025. What Spanish borrowers feel is the 12-month Euribor, which averaged {euribor_12m_avg_2025} in 2025: most older mortgages are variable and reset to it once or twice a year.",
+        "The European Central Bank sets interest rates for the euro area: its deposit facility rate was {policy_rate_year_end} at the end of 2025. What Spanish borrowers feel is the 12-month Euribor, which averaged {euribor_12m_avg_2025} in 2025: variable-rate mortgages reset to it, and {mortgage_variable_share_2025} of new home mortgages in 2025 were variable.",
         "Banks lent {bank_credit_nonfinancial_private} to Spanish households and firms: {household_housing_debt} in mortgages, {household_consumer_credit} in consumer credit and {business_bank_credit} to companies. New mortgages cost {mortgage_rate_new_dec_2025} in December 2025, below the euro-area average ({mortgage_rate_new_ea_dec_2025}).",
-        "Households keep {household_deposits} in bank deposits. Unlike the Netherlands, Spain has few pension funds: pension entitlements are only {household_pension_entitlements}, because retirement income comes from Social Security, paid out of current contributions (see Government). Its reserve fund holds just {pension_reserve_fund}."
+        "Households keep {household_deposits} in bank deposits. Their pension entitlements are {household_pension_entitlements}; public pensions are paid by Social Security out of current contributions (see Government), and its reserve fund holds {pension_reserve_fund}."
       ],
       "stats": [
         {
@@ -280,9 +280,9 @@
       "h": 210,
       "summary": "Buys {exports_goods_services} of Spanish goods and services, {exports_goods_services%gdp_nominal} of GDP, and sells {imports_goods_services} to Spain",
       "body": [
-        "Tourism is Spain's biggest export. A record {tourist_arrivals} foreign tourists came in 2025 and spent {tourist_spending_egatur} (INE's EGATUR survey, travel included); the balance of payments counts {exports_tourism} of travel receipts. The tourism surplus, {tourism_net_surplus}, more than pays for the deficit in goods ({bop_goods_balance}), most of it energy ({energy_trade_balance}).",
+        "Tourism earns {exports_tourism%exports_goods_services} of all exports. A record {tourist_arrivals} foreign tourists came in 2025 and spent {tourist_spending_egatur} (INE's EGATUR survey, travel included); the balance of payments counts {exports_tourism} of travel receipts. The tourism surplus, {tourism_net_surplus}, more than pays for the deficit in goods ({bop_goods_balance}); energy alone ran a {energy_trade_balance} deficit (customs).",
         "The current-account surplus was {current_account_balance}, {current_account_pct_gdp} of GDP. France ({exports_goods_share_france}), Germany ({exports_goods_share_germany}) and Portugal ({exports_goods_share_portugal}) buy the most Spanish goods; Germany ({imports_goods_share_germany}) and China ({imports_goods_share_china}) sell the most to Spain.",
-        "The EU sent {rrf_disbursement_2025_gross} from its NextGenerationEU recovery fund in 2025. Foreign firms invested {fdi_into_country} directly in Spain, and Spanish firms {country_fdi_abroad} abroad. Spanish banks and multinationals earn a lot abroad, so net income from abroad was slightly positive, {net_income_received_gdp} of GDP."
+        "The EU sent {rrf_disbursement_2025_gross} from its NextGenerationEU recovery fund in 2025. Foreign firms invested {fdi_into_country} directly in Spain, and Spanish firms {country_fdi_abroad} abroad. Spanish firms earned {fdi_income_receipts} on their direct investment abroad, and net income from abroad was slightly positive, {net_income_received_gdp} of GDP."
       ],
       "stats": [
         {
@@ -389,7 +389,7 @@
       "share": "budget_health/budget_total",
       "flowsOf": "budget_health",
       "body": [
-        "The national health system is run by the regions, which pay about {regions_health_expenditure} of it. Most care is given in public hospitals and health centres by public staff ({split_health_wages} of pay).",
+        "The national health system is run by the regions, which pay about {regions_health_expenditure} of it. Public health staff were paid {split_health_wages}.",
         "{split_health_in_kind_care} is care bought for patients, mostly prescriptions dispensed by private pharmacies. Hospitals spent {budget_hospital_services} and outpatient care {budget_outpatient_services}. Households also pay {cons_health} out of their own pockets."
       ],
       "effects": [
@@ -423,7 +423,7 @@
       "flowsOf": "budget_education",
       "body": [
         "Schools took {budget_school_education} and universities {budget_tertiary_education}. Teachers' pay is the wage part ({split_education_wages}).",
-        "{split_education_in_kind_concerted_schools} pays privately run, state-funded schools (colegios concertados), many of them Catholic, which teach about a quarter of pupils."
+        "{split_education_in_kind_concerted_schools} pays privately run, state-funded schools (colegios concertados), which teach for free under agreements with the regions."
       ],
       "effects": [
         {
@@ -487,7 +487,7 @@
       "share": "budget_infrastructure/budget_total",
       "flowsOf": "budget_infrastructure",
       "body": [
-        "Transport took {budget_transport}, of which {budget_transport_infrastructure} was investment in rail and roads. Subsidies to businesses came to {split_infrastructure_transfers_business}. Much of the recovery-fund money for green and digital projects passes through here."
+        "Transport took {budget_transport}, of which {budget_transport_infrastructure} was investment in rail and roads. Subsidies to businesses came to {split_infrastructure_transfers_business}."
       ],
       "effects": [
         {
@@ -549,7 +549,7 @@
       "share": "budget_defense/budget_total",
       "flowsOf": "budget_defense",
       "body": [
-        "National accounts put defence at {budget_defense}. NATO's wider definition, which adds items such as military pensions, the Guardia Civil's military tasks and arms programmes, gives {defense_expenditure}, {defense_pct_gdp_nato} of GDP: Spain reached NATO's 2% target in 2025 but refused the new 5% goal agreed at The Hague.",
+        "National accounts put defence at {budget_defense}. NATO's wider definition, which adds items such as military pensions, the Guardia Civil's military tasks and arms programmes, gives {defense_expenditure}, {defense_pct_gdp_nato} of GDP.",
         "{military_personnel} military personnel. Equipment was {defense_equipment_share_2025} of NATO-defined spending."
       ],
       "effects": [
@@ -600,9 +600,9 @@
       "summary": "spent by the 17 autonomous communities, {regions_share_of_spending} of the total",
       "share": "regions_expenditure/general_government_total_expenditure",
       "body": [
-        "The regions run health, schools and social care, so their spending is spread across the function cards. They pay {regions_compensation_of_employees} of wages, most of the public payroll, and spent {regions_health_expenditure} on health.",
-        "Most of their money comes from the state: shares of IRPF, VAT and excise duties collected for them ({regions_share_of_state_taxes_aeat}) and other transfers, {regional_transfers_from_central} in all. They ran a deficit of {regions_deficit} and owe {regions_debt}, much of it to the state's own liquidity funds.",
-        "The largest are Catalonia ({regions_expenditure_cataluna}), Madrid ({regions_expenditure_madrid}) and Andalusia ({regions_expenditure_andalucia}). The Basque Country and Navarre collect their own taxes under historical charters.",
+        "The regions run health, schools and social care, so their spending is spread across the function cards. They pay {regions_compensation_of_employees} of wages, {regions_compensation_of_employees%compensation_of_employees_general_government} of the public payroll, and spent {regions_health_expenditure} on health.",
+        "The state passes them shares of IRPF, VAT and excise duties collected for them ({regions_share_of_state_taxes_aeat}) and other transfers, {regional_transfers_from_central} in all. They ran a deficit of {regions_deficit} and owe {regions_debt}, part of it to central government.",
+        "The largest are Catalonia ({regions_expenditure_cataluna}), Madrid ({regions_expenditure_madrid}) and Andalusia ({regions_expenditure_andalucia}).",
         "Amounts are before transfers between levels of government are netted out, so the share is approximate."
       ],
       "w": 300,
@@ -622,7 +622,7 @@
       "share": "social_security_expenditure/general_government_total_expenditure",
       "body": [
         "A pay-as-you-go system: today's workers and employers pay contributions ({social_security_contributions_received}) and Social Security pays today's pensions ({contributory_pensions_spending_2025}), sick pay ({sick_pay_spending_2025}) and other benefits. The state tops it up with {social_security_transfers_from_state} from taxes, and it still ran a deficit of {social_security_system_deficit}.",
-        "{social_security_affiliates_2025} people were registered as paying in (December 2025), about two for every pension. Since 2023 an extra intergenerational-equity levy ({mei_rate_2025} of wages in 2025) builds up the reserve fund ({pension_reserve_fund}).",
+        "{social_security_affiliates_2025} people were registered as paying in (December 2025), against {pensions_count_2025} pensions. Since 2023 an extra intergenerational-equity levy ({mei_rate_2025} of wages in 2025) builds up the reserve fund ({pension_reserve_fund}).",
         "Amounts are before transfers between levels of government are netted out."
       ],
       "w": 300,
@@ -640,8 +640,8 @@
       "value": "{rrf_disbursement_2025_gross}",
       "summary": "received from the EU recovery fund in 2025; {rrf_grants_disbursed_2025} grants, {rrf_loans_disbursed_2025} loans",
       "body": [
-        "Spain is one of the largest recipients of the EU's Recovery and Resilience Facility, created after COVID-19. Payments come when reforms and investment milestones are met; the fifth payment arrived in August 2025.",
-        "By then Spain had received over {rrf_grants_received_cumulative_2025} of grants in all. The money pays for green energy, electric-car and chip projects (PERTE), digitalisation and housing renovation, spent through the function cards above, including {ai_national_program_budget} for the national AI strategy.",
+        "Payments from the EU's Recovery and Resilience Facility come when reforms and investment milestones are met; the only one in 2025, the fifth, arrived in August.",
+        "By then Spain had received over {rrf_grants_received_cumulative_2025} of grants in all. The money is spent through the function cards above, including {ai_national_program_budget} for the national AI strategy.",
         "Spain also receives other EU funds ({eu_capital_transfers_received} of capital transfers in 2025) and pays {eu_own_resources_paid} into the EU budget."
       ],
       "w": 300,
@@ -661,7 +661,7 @@
       "summary": "Pharma, electronics, telecoms, IT and R&D; {va_hightech_share_pct} of GDP (2024)",
       "body": [
         "Spain has no official high-tech series. This estimate applies the OECD list of high-tech industries used for Israel (pharmaceuticals, electronics, telecoms, IT services and scientific R&D) to INE industry data for 2024, the latest year with that detail. It cuts across the other cards and is not added to the total.",
-        "Airbus's Spanish plants (aircraft, {va_mfg_other_transport} with ships and trains) are not in it.",
+        "Aircraft making ({va_mfg_other_transport} with ships and trains) is not in it.",
         "{employees_hightech} employees earn on average {wage_hightech} per job, against {wage_total} across all industries."
       ],
       "stats": [
@@ -715,8 +715,8 @@
       "share": "va_manufacturing/va_total",
       "summary": "Cars, food and drink, chemicals, pharma, metals",
       "body": [
-        "Spain built {vehicles_produced} vehicles in 2025 and exported {vehicles_exported} of them (industry data, ANFAC). Car making added {va_mfg_motor_vehicles} with {emp_mfg_motor_vehicles} workers in 2024; the plants belong to foreign groups.",
-        "Food and drink is the largest branch: {va_mfg_food} with {emp_mfg_food} workers (2024), processing Spanish meat, fruit, olive oil and wine. Chemicals added {va_mfg_chemicals} and pharmaceuticals {va_mfg_pharma} (2024).",
+        "Spain built {vehicles_produced} vehicles in 2025 and exported {vehicles_exported} of them (industry data, ANFAC). Car making added {va_mfg_motor_vehicles} with {emp_mfg_motor_vehicles} workers in 2024; foreign-owned firms make {foreign_controlled_transport_equipment_share} of the turnover of car and transport-equipment making.",
+        "Food and drink is the largest branch: {va_mfg_food} with {emp_mfg_food} workers (2024). Chemicals added {va_mfg_chemicals} and pharmaceuticals {va_mfg_pharma} (2024).",
         "Bank credit is published for all industry together, manufacturing, energy, mining and water: {credit_industry} at the end of 2025."
       ],
       "stats": [
@@ -860,11 +860,11 @@
       "y": 31,
       "value": "{va_accommodation_food}",
       "share": "va_accommodation_food/va_total",
-      "summary": "Hotels, bars and restaurants: the heart of tourism",
+      "summary": "Hotels, bars and restaurants",
       "body": [
         "Foreign tourists spent {exports_tourism} in Spain (balance of payments). Hotels and restaurants are only part of tourism: counting transport, shops and everything tourists buy, INE's tourism accounts put tourism at {tourism_gdp_share_2024} of GDP and {tourism_employment_share_2024} of jobs (2024).",
-        "Pay per job is among the lowest, {wage_accommodation_food}, and much of the work is seasonal.",
-        "A euro spent here keeps more value in Spain than almost any other industry and supports the most jobs."
+        "Pay per job is among the lowest, {wage_accommodation_food}.",
+        "A euro spent here keeps {io_domestic_va_share_industry_accommodation_food} as Spanish value added and supports {io_jobs_per_million_industry_accommodation_food}, more jobs than any industry but farming."
       ],
       "stats": [
         {
@@ -1047,8 +1047,8 @@
       "share": "va_real_estate/va_total",
       "summary": "Landlords, agents, and the rent owners would pay themselves",
       "body": [
-        "Includes {va_ownership_dwellings} of imputed rent (2024), what owner-occupiers would pay if they rented their own homes. In a country where three in four households own, it is most of the industry.",
-        "Real estate firms owe banks {credit_real_estate}, and builders {credit_construction} (end-2025), far less than before the 2008 property crash."
+        "Includes {va_ownership_dwellings} of imputed rent (2024), what owner-occupiers would pay if they rented their own homes; {owner_households_share_2025} of households own their home.",
+        "Real estate firms owe banks {credit_real_estate}, and builders {credit_construction} (end-2025)."
       ],
       "stats": [
         {
@@ -1098,7 +1098,7 @@
       "summary": "Homes, rail, roads and renovation; many builders work for themselves",
       "body": [
         "{emp_construction} people work in construction, but there are only {empjobs_construction} employee jobs: many builders are self-employed, so their income counts as profit, not wages.",
-        "Home building is slow next to demand: about {new_home_sales_2025} new homes were sold in 2025, against {home_sales_2025} sales in all."
+        "About {new_home_sales_2025} new homes were sold in 2025, against {home_sales_2025} sales in all."
       ],
       "stats": [
         {
@@ -1168,7 +1168,7 @@
       "share": "va_finance/va_total",
       "summary": "Banks such as Santander, BBVA and CaixaBank, insurers",
       "body": [
-        "Banking added {va_banking} and insurance {va_insurance} (2024). The largest Spanish banks earn most of their profits abroad, in Latin America, the UK and Turkey."
+        "Banking added {va_banking} and insurance {va_insurance} (2024)."
       ],
       "stats": [
         {
@@ -1376,8 +1376,8 @@
       "summary": "Power from sun and wind: {elec_renewable_share} of electricity",
       "body": [
         "Electricity and gas supply added {va_energy_supply}, mining only {va_mining}.",
-        "Spain makes more of its electricity from renewables than most of Europe: {elec_renewable_share} in 2025. Solar panels produced {elec_solar_pv_gwh} ({elec_solar_share} of generation), wind {elec_wind_gwh} and nuclear {elec_nuclear_gwh}. Spain was a net exporter of electricity ({elec_net_exports_gwh}), mostly to Portugal and Morocco.",
-        "Oil and gas are still almost all imported: energy imports were {imports_energy_products}. A nationwide blackout on 28 April 2025 put the grid's stability under scrutiny."
+        "Renewables made {elec_renewable_share} of electricity in 2025. Solar panels produced {elec_solar_pv_gwh} ({elec_solar_share} of generation), wind {elec_wind_gwh} and nuclear {elec_nuclear_gwh}. Spain was a net exporter of electricity ({elec_net_exports_gwh}), mostly to Portugal and Morocco.",
+        "Energy imports were {imports_energy_products}."
       ],
       "stats": [
         {
@@ -1423,7 +1423,7 @@
       "summary": "Water and waste, arts, sport, hairdressers, domestic workers",
       "body": [
         "Water supply and waste management added {va_utilities_water_waste} and arts and recreation {va_arts_recreation}.",
-        "Households employ {emp_households_employers} domestic workers, cleaners and carers, many of them immigrant women."
+        "Households employ {emp_households_employers} domestic workers, cleaners and carers."
       ],
       "stats": [
         {
@@ -1466,10 +1466,10 @@
       "y": 911,
       "value": "{va_agriculture}",
       "share": "va_agriculture/va_total",
-      "summary": "Fruit and vegetables, olive oil, pork, wine: Europe's orchard",
+      "summary": "Fruit and vegetables, olive oil, pork, wine",
       "body": [
         "Farms produced {agri_output_total}: fruit {agri_output_fruit}, vegetables {agri_output_vegetables}, olive oil {agri_output_olive_oil} and livestock {agri_output_animals}. They received {agri_other_subsidies} of EU and national subsidies.",
-        "Food and farm exports came to {exports_agrifood_hs01_24}: fruit and nuts {exports_fruit_nuts_hs08}, pork {exports_pork_hs0203}, olive oil {exports_olive_oil_hs1509}. Farm pay is the lowest of any industry, {wage_agriculture} per job, much of it seasonal."
+        "Food and farm exports came to {exports_agrifood_hs01_24}: fruit and nuts {exports_fruit_nuts_hs08}, pork {exports_pork_hs0203}, olive oil {exports_olive_oil_hs1509}. Farm pay is the lowest of any industry, {wage_agriculture} per job."
       ],
       "stats": [
         {
@@ -1536,7 +1536,7 @@
       "x": 203,
       "y": 1350,
       "value": "{exports_tourism}",
-      "summary": "{tourist_arrivals} foreign tourists, a record; the biggest single export",
+      "summary": "{tourist_arrivals} foreign tourists, a record; {exports_tourism%exports_goods_services} of all exports",
       "share": "exports_tourism/exports_goods_services",
       "body": [
         "What foreign visitors spent in Spain, a service export (balance of payments, travel). INE's visitor survey (EGATUR), which also counts their flights and package trips, puts tourist spending at {tourist_spending_egatur}, {tourist_spend_per_trip} per trip.",
@@ -1577,7 +1577,7 @@
       "summary": "Cars {exports_cars_motorcycles}, components {exports_auto_components}",
       "share": "exports_sector_autos_sector/exports_goods_customs_total",
       "body": [
-        "Spain is Europe's second-largest car maker after Germany: {vehicles_produced} vehicles in 2025 (ANFAC), most of them exported, largely to France, Germany and the UK. Foreign groups own the plants, so profits flow to them."
+        "{vehicles_produced} vehicles were built in 2025 and {vehicles_exported} exported (ANFAC, industry data). Foreign-owned firms make {foreign_controlled_transport_equipment_share} of the turnover of car and transport-equipment making (2024)."
       ],
       "w": 300,
       "h": 196
@@ -1595,7 +1595,7 @@
       "summary": "Fruit and vegetables {exports_fruit_veg}, meat {exports_meat}, olive oil {exports_olive_oil_hs1509}",
       "share": "exports_sector_food_bev_tobacco/exports_goods_customs_total",
       "body": [
-        "Spain is the world's largest olive-oil producer and a top exporter of pork, citrus and vegetables. Wine exports were {exports_wine_hs2204}."
+        "Wine exports were {exports_wine_hs2204}."
       ],
       "w": 300,
       "h": 196
@@ -1640,7 +1640,7 @@
       "x": 851,
       "y": 1570,
       "value": "{exports_sector_consumer_manufactures}",
-      "summary": "Clothing {exports_clothing} (Inditex, Mango), shoes, toys, ceramics",
+      "summary": "Clothing {exports_clothing} from groups such as Inditex and Mango, shoes, toys, ceramics",
       "share": "exports_sector_consumer_manufactures/exports_goods_customs_total",
       "w": 300,
       "h": 196
@@ -1658,7 +1658,7 @@
       "summary": "Refined oil products made from imported crude",
       "share": "exports_energy_products/exports_goods_customs_total",
       "body": [
-        "Refineries in Cartagena, Huelva, Tarragona and elsewhere turn imported crude into diesel and jet fuel; refined products were {exports_oil_products_hs2710}."
+        "Refineries turn imported crude into fuels; refined products were {exports_oil_products_hs2710}."
       ],
       "w": 300,
       "h": 196
@@ -1694,7 +1694,7 @@
       "summary": "Engineering, consulting, R&D, back offices",
       "share": "svc_exp_business/exports_services",
       "body": [
-        "Spanish engineering and construction groups design and build abroad; multinationals run regional hubs from Madrid and Barcelona."
+        "Other business services sold abroad: engineering, consulting, R&D and head-office services (balance of payments)."
       ],
       "w": 300,
       "h": 196
@@ -1754,10 +1754,10 @@
       "x": 1911,
       "y": 1350,
       "value": "{imports_energy_products}",
-      "summary": "Crude oil {imports_crude_oil}, LNG {imports_lng}, pipeline gas from Algeria",
+      "summary": "Crude oil {imports_crude_oil}, LNG {imports_lng}, pipeline gas {imports_pipeline_gas}",
       "share": "imports_energy_products/imports_goods_customs_total",
       "body": [
-        "Spain produces almost no oil or gas. Energy imports left a deficit of {energy_trade_balance} after fuel exports. LNG arrives at six regasification terminals, the most in Europe; pipeline gas comes from Algeria ({imports_pipeline_gas})."
+        "Energy imports left a deficit of {energy_trade_balance} after fuel exports. Gas arrives as LNG by ship ({imports_lng}) and by pipeline ({imports_pipeline_gas})."
       ],
       "w": 300,
       "h": 196
@@ -1808,7 +1808,7 @@
       "summary": "Parts for Spanish plants and cars for Spanish buyers",
       "share": "imports_sector_autos_sector/imports_goods_customs_total",
       "body": [
-        "Car plants import many components, and most cars sold in Spain are made elsewhere: Spain exports the models it builds and imports the ones it buys."
+        "Vehicles and parts imported in 2025 (HS 87): {imports_vehicles_hs87}."
       ],
       "w": 300,
       "h": 196
@@ -1853,9 +1853,9 @@
       "x": 2559,
       "y": 1570,
       "value": "{hightech_goods_imports}",
-      "summary": "Servers, computers and chips; data centres are buying",
+      "summary": "Servers, computers and chips",
       "body": [
-        "Computers, servers and chips (Eurostat Comext, HS 8471, 8473, 8542), up from 2024 as data centres were fitted out."
+        "Computers, servers and chips (Eurostat Comext, HS 8471, 8473, 8542), up from 2024."
       ],
       "w": 300,
       "h": 196
@@ -1921,7 +1921,7 @@
       "x": 2559,
       "y": 1790,
       "value": "{svc_imp_travel}",
-      "summary": "Spaniards' spending on trips abroad, a third of what tourists spend here",
+      "summary": "Spaniards' spending on trips abroad, {svc_imp_travel%exports_tourism} of what tourists spend here",
       "share": "svc_imp_travel/imports_services",
       "body": [
         "Services by type come from the balance of payments; the share is of national-accounts services imports."
@@ -2056,7 +2056,7 @@
       "summary": "Dentists, glasses, private insurance-free care, medicines",
       "share": "cons_health/private_consumption",
       "body": [
-        "Only what households pay themselves: dentists and glasses, which the public system mostly does not cover, private doctors, and the patient's share of prescriptions. Public health care is government spending (see Health in the budget)."
+        "Only what households pay themselves: dentists and glasses, private doctors, and the patient's share of prescriptions. Public health care is government spending (see Health in the budget)."
       ],
       "w": 300,
       "h": 196
@@ -2086,7 +2086,7 @@
       "x": -1160,
       "y": 471,
       "value": "{cons_clothing_footwear}",
-      "summary": "Much of it imported",
+      "summary": "Clothes and shoes",
       "share": "cons_clothing_footwear/private_consumption",
       "w": 300,
       "h": 196
@@ -2209,7 +2209,7 @@
       "summary": "Own payments for nurseries and elderly care",
       "share": "cons_social_work/private_consumption",
       "body": [
-        "Families' own payments for nurseries, day centres and care homes; most care for the elderly is still given unpaid by relatives."
+        "Families' own payments for nurseries, day centres and care homes."
       ],
       "w": 300,
       "h": 196
@@ -2244,7 +2244,7 @@
       "value": "{owner_households_share_2025}",
       "summary": "of households own their home; {outright_owner_households_share_2025} own it outright",
       "body": [
-        "One of the highest ownership rates in western Europe ({owner_households_count_2025} households, INE living-conditions survey 2025). Ownership rises with age: {owner_share_age_16_29_2025} of households headed by someone under 30 own, {owner_share_age_65plus_2025} of those over 65.",
+        "{owner_households_count_2025} owner households (INE living-conditions survey 2025). Ownership rises with age: {owner_share_age_16_29_2025} of households headed by someone under 30 own, {owner_share_age_65plus_2025} of those over 65.",
         "Among households of non-EU foreigners, only {owner_share_foreign_noneu_2025} own, against {owner_share_spanish_2025} of Spanish households."
       ],
       "w": 300,
@@ -2260,9 +2260,9 @@
       "x": -932,
       "y": 1555,
       "value": "{mortgage_households_count_2025}",
-      "summary": "{mortgage_households_share_2025} of all households; a third of owners",
+      "summary": "{mortgage_households_share_2025} of all households",
       "body": [
-        "Estimate: the survey share of households paying a mortgage ({mortgage_households_share_2025}) times INE's count of households ({households_count_mid_2025}). Most owners, many of them older, have paid theirs off."
+        "Estimate: the survey share of households paying a mortgage ({mortgage_households_share_2025}) times INE's count of households ({households_count_mid_2025}). {outright_owner_households_share_2025} of households own outright, with no mortgage."
       ],
       "w": 300,
       "h": 196
@@ -2279,7 +2279,7 @@
       "value": "{household_housing_debt}",
       "summary": "owed at the end of 2025, {household_housing_debt%gdp_nominal} of GDP",
       "body": [
-        "Bank lending to households for home purchase (Banco de España). It has fallen relative to income since the 2008 crash; only {housing_npl_ratio_dec_2025} of home loans are doubtful."
+        "Bank lending to households for home purchase (Banco de España). Only {housing_npl_ratio_dec_2025} of home loans are doubtful."
       ],
       "w": 300,
       "h": 196
@@ -2296,7 +2296,7 @@
       "value": "{mortgage_fixed_share_2025}",
       "summary": "of new home mortgages were fixed-rate in 2025; the rest follow the Euribor",
       "body": [
-        "For decades most Spanish mortgages were variable, reset every six or twelve months to the 12-month Euribor plus a margin, so ECB rate rises hit monthly payments within a year. Since 2022 most new loans are fixed: {mortgage_fixed_share_2025} in 2025, against {mortgage_variable_share_2025} variable.",
+        "Of new home mortgages in 2025, {mortgage_fixed_share_2025} were fixed-rate and {mortgage_variable_share_2025} variable; variable loans reset to the 12-month Euribor plus a margin.",
         "The Euribor averaged {euribor_12m_avg_2025} in 2025 and was {euribor_12m_dec_2025} in December. No official figure splits the whole stock of mortgages by rate type."
       ],
       "w": 300,
@@ -2331,7 +2331,7 @@
       "value": "{house_price_growth_2025}",
       "summary": "rise in home prices in 2025; an average home costs about {home_avg_price_2025}",
       "body": [
-        "INE's house price index rose {house_price_growth_2025} on average in 2025, second-hand homes {house_price_growth_secondhand_2025}. Prices are pushed up by immigration-driven population growth, few new homes and buyers from abroad.",
+        "INE's house price index rose {house_price_growth_2025} on average in 2025, second-hand homes {house_price_growth_secondhand_2025}.",
         "The average price is our estimate: the ministry's appraised value per square metre ({home_price_m2_2025}) times 90 m². It is {mortgage_years_pay_total} of average pay per job, from {mortgage_years_pay_finance} in finance to {mortgage_years_pay_agriculture} in farming."
       ],
       "w": 300,
@@ -2349,7 +2349,7 @@
       "value": "{home_sales_2025}",
       "summary": "homes sold in 2025, {new_home_sales_2025} of them new",
       "body": [
-        "Sales registered with the property registries (INE). Another {home_inheritances_2025} homes changed hands by inheritance: much Spanish housing wealth is passed down, not bought."
+        "Sales registered with the property registries (INE). Another {home_inheritances_2025} homes changed hands by inheritance."
       ],
       "w": 300,
       "h": 196
@@ -2383,7 +2383,7 @@
       "value": "{market_renter_households_share_2025}",
       "summary": "of households rent at market prices; {housing_cost_overburden_market_renters_2025} of them spend over 40% of income on housing",
       "body": [
-        "{renter_households_count_2025} renting households. Rents have risen faster than wages, especially in Madrid, Barcelona, the islands and tourist areas, where short-term holiday lets compete for flats. In the EU as a whole, {housing_cost_overburden_market_renters_2025} compares with about one renter in five."
+        "{renter_households_count_2025} households rent at market prices."
       ],
       "w": 300,
       "h": 196
@@ -2400,7 +2400,7 @@
       "value": "{owner_share_age_16_29_2025}",
       "summary": "of households headed by someone under 30 own their home",
       "body": [
-        "Young Spaniards leave home later than almost anyone else in Europe; high rents, temporary jobs and youth unemployment ({youth_unemployment_rate}) keep ownership out of reach."
+        "Among households headed by someone over 65 the share is {owner_share_age_65plus_2025}. Youth unemployment was {youth_unemployment_rate}."
       ],
       "w": 300,
       "h": 196
@@ -2434,7 +2434,7 @@
       "value": "{home_foreclosures_2025}",
       "summary": "foreclosures started on homes in 2025; {primary_home_foreclosures_individuals_2025} on family homes",
       "body": [
-        "A fraction of the wave after 2008, when variable-rate mortgages and mass unemployment cost hundreds of thousands of families their homes."
+        "Foreclosures started in 2025 (INE), including those on family homes."
       ],
       "w": 300,
       "h": 196
@@ -2450,10 +2450,10 @@
       "x": 2082,
       "y": -330,
       "value": "{aragon_datacentre_investment_announced}",
-      "summary": "of data-centre investment announced in Aragon; few jobs, imported servers, profits abroad",
+      "summary": "of data-centre investment announced in Aragon, over a decade",
       "body": [
-        "US cloud firms are building some of Europe's largest data-centre campuses in Aragon, drawn by cheap land, water and solar and wind power. Announced projects add up to about {aragon_datacentre_investment_announced}, {aragon_datacentre_investment_filed} of it with an official regional file, for some {aragon_datacentre_capacity_mw} MW of capacity. Amazon Web Services alone plans {aws_spain_investment} by 2033.",
-        "These are announcements over a decade, not 2025 spending. Building them brings construction work; running them needs about {aragon_datacentre_jobs_operation} permanent jobs. The servers and chips are imported ({hightech_goods_imports} of computers and chips in 2025), and the profits go to owners abroad.",
+        "Cloud firms such as Amazon Web Services and Microsoft have announced data-centre projects in Aragon. Announced projects add up to about {aragon_datacentre_investment_announced}, {aragon_datacentre_investment_filed} of it with an official regional file, for some {aragon_datacentre_capacity_mw} MW of capacity. Amazon Web Services alone plans {aws_spain_investment} by 2033.",
+        "These are announcements over a decade, not 2025 spending. Building them brings construction work; running them needs about {aragon_datacentre_jobs_operation} permanent jobs. The servers and chips are imported ({hightech_goods_imports} of computers and chips in 2025).",
         "Industry and company data, not official statistics."
       ],
       "stats": [
@@ -2554,7 +2554,7 @@
         "Social Security: contributions {social_security_contributions_received};",
         "pensions {contributory_pensions_spending_2025}"
       ],
-      "note": "The pension loop inside the two flows above: workers and employers pay contributions to Social Security, which pays them out at once as pensions to today's retirees. There is no big pension fund in between; the state tops up the gap from taxes ({social_security_transfers_from_state}). Not drawn to scale because it is already in the other two flows."
+      "note": "The pension loop inside the two flows above: workers and employers pay contributions to Social Security, which pays them out at once as pensions to today's retirees. The reserve fund holds only {pension_reserve_fund}; the state tops up the gap from taxes ({social_security_transfers_from_state}). Not drawn to scale because it is already in the other two flows."
     },
     {
       "id": "purchases",
@@ -2630,7 +2630,7 @@
       "label": [
         "deposits {household_deposits}"
       ],
-      "note": "Households' bank deposits at the end of 2025, a stock. Spaniards keep much of their financial savings in banks, earning {household_deposit_rate_dec_2025} on new deposits in December 2025."
+      "note": "Households' bank deposits at the end of 2025, a stock. Deposits are about a third of households' financial assets, earning {household_deposit_rate_dec_2025} on new deposits in December 2025."
     },
     {
       "id": "public-debt",
@@ -2644,7 +2644,7 @@
       ],
       "value": "government_interest_payments_total",
       "valueBack": "general_government_deficit",
-      "note": "Interest on the public debt in 2025, and the deficit borrowed, mostly by selling state bonds. Much of the debt is held by the ECB and investors abroad; no split of the interest by creditor is published."
+      "note": "Interest on the public debt in 2025, and the deficit borrowed, mostly by selling state bonds. No split of the interest by creditor is published."
     },
     {
       "id": "business-credit",
@@ -2688,7 +2688,7 @@
         "net income from abroad",
         "{net_income_received_gdp} of GDP"
       ],
-      "note": "Net primary income in 2025. Gross, {primary_income_received_abroad} was received from abroad, much of it profits of Spanish banks and firms abroad ({fdi_income_receipts} of direct-investment income), and {primary_income_paid_abroad} was paid abroad, {fdi_income_payments} to foreign direct investors and much of the rest as interest on debt held abroad."
+      "note": "Net primary income in 2025. Gross, {primary_income_received_abroad} was received from abroad, much of it profits of Spanish banks and firms abroad ({fdi_income_receipts} of direct-investment income), and {primary_income_paid_abroad} was paid abroad, {fdi_income_payments} of it to foreign direct investors."
     },
     {
       "id": "fdi",
@@ -2793,7 +2793,7 @@
       "label": [
         "pays for most public services"
       ],
-      "note": "Public administration, defence, public schools and hospitals are government, most of them run by the regions; state-funded private schools, pharmacies and care homes are paid with public money."
+      "note": "Public administration, defence, public schools and hospitals are government; state-funded private schools, pharmacies and care homes are paid with public money."
     },
     {
       "id": "link-banks-finance",
@@ -2815,7 +2815,7 @@
       "label": [
         "of which transport investment {budget_transport_infrastructure}"
       ],
-      "note": "Investment in high-speed rail and roads, built mostly by construction firms."
+      "note": "Government investment in transport, such as rail and roads."
     },
     {
       "id": "link-infocomm-hightech",
@@ -2826,7 +2826,7 @@
       "label": [
         "core of high-tech"
       ],
-      "note": "IT services and telecoms are most of the high-tech estimate; pharmaceuticals, electronics and R&D make up the rest."
+      "note": "IT services ({va_it_services}) and telecoms ({va_telecom}) are most of the high-tech estimate ({va_hightech}); pharmaceuticals, electronics and R&D make up the rest."
     },
     {
       "id": "link-socsec-households",
@@ -2849,7 +2849,7 @@
       "label": [
         "from the EU"
       ],
-      "note": "Paid by the European Commission, which borrows on markets to fund NextGenerationEU."
+      "note": "Paid by the European Commission from NextGenerationEU."
     },
     {
       "id": "trade-link-i-manufacturing-x-cars",
@@ -2950,7 +2950,7 @@
       "label": [
         "oil and gas bought abroad"
       ],
-      "note": "Sun and wind make most electricity, but oil for transport and gas for industry and heating are imported."
+      "note": "Renewables made {elec_renewable_share} of electricity in 2025; oil and gas are imported ({imports_energy_products} of energy imports)."
     },
     {
       "id": "link-energy-fuels",
@@ -2997,7 +2997,7 @@
       "label": [
         "parts for Spanish plants"
       ],
-      "note": "Car plants import engines, electronics and other components and export finished cars."
+      "note": "Vehicles and parts go both ways: Spain imported {imports_vehicles_hs87} of them (HS 87)."
     },
     {
       "id": "b-welfare-to-households",
@@ -3731,7 +3731,7 @@
       "label": [
         "mostly imported"
       ],
-      "note": "Most clothing is made in Asia, Morocco and Turkey, including much of what Spanish fashion groups sell."
+      "note": "Part of what households spend on clothing pays for imported goods."
     },
     {
       "id": "sp-s-vehicles",
@@ -3744,7 +3744,7 @@
       "label": [
         "mostly imported models"
       ],
-      "note": "Spain exports most of the cars it builds and imports most of the cars it buys."
+      "note": "Part of what households spend on cars pays for imports ({imports_vehicles_hs87} of vehicles and parts imported)."
     },
     {
       "id": "mg-banks-new",
@@ -3755,7 +3755,7 @@
       "label": [
         "lends {new_mortgages_volume_2025}"
       ],
-      "note": "Home mortgages registered in 2025 (INE), almost all from banks."
+      "note": "Home mortgages registered in 2025 (INE)."
     },
     {
       "id": "mg-euribor",
@@ -3766,7 +3766,7 @@
       "label": [
         "Euribor resets payments"
       ],
-      "note": "Variable-rate payments follow the 12-month Euribor, which follows ECB rates."
+      "note": "Variable-rate payments follow the 12-month Euribor ({euribor_12m_avg_2025} on average in 2025)."
     },
     {
       "id": "mg-new-builders",
@@ -3844,7 +3844,7 @@
         0
       ],
       "label": "cloud, chips, profits abroad",
-      "note": "Cloud services, imported hardware and the profits of foreign-owned firms leave the economy. Affiliates of foreign multinationals make {foreign_controlled_turnover_share} of business turnover (2024)."
+      "note": "Spain imported {hightech_goods_imports} of computers and chips and paid {svc_imp_ip_charges} in licences and royalties. Affiliates of foreign multinationals make {foreign_controlled_turnover_share} of business turnover (2024)."
     }
   ],
   "groups": [
@@ -4170,7 +4170,7 @@
             }
           ],
           "body": [
-            "Car makers use AI the most in manufacturing ({ai_firms_using_motor_vehicles} of firms)."
+            "{ai_firms_using_motor_vehicles} of car and transport-equipment makers used AI in 2025."
           ]
         },
         "i-construction": {
@@ -4242,7 +4242,7 @@
             }
           ],
           "body": [
-            "Waiters, cooks and cleaners do work AI barely touches, so Spain's biggest tourism industry is among the least exposed. Hotels use AI more ({ai_firms_using_accommodation}), for pricing and bookings."
+            "Hotels and restaurants are among the least exposed industries ({ai_exposure_accommodation_food}). {ai_firms_using_accommodation} of hotels used AI in 2025."
           ]
         },
         "i-infocomm": {
@@ -4426,7 +4426,7 @@
             }
           ],
           "body": [
-            "Most exposed jobs here are teachers, doctors and nurses, whom AI is more likely to help than replace. Left out of the what-if totals: public services are measured by what they cost, so time AI saves here does not show up as GDP."
+            "On the same method most exposed jobs here are ones AI is more likely to help than replace: {ai_replace_public_services} of jobs are at risk of replacement. Left out of the what-if totals: public services are measured by what they cost, so time AI saves here does not show up as GDP."
           ]
         },
         "i-hightech": {
@@ -4455,7 +4455,7 @@
           "bar": "ai_exposed_share_total",
           "barText": "{ai_exposed_persons_total} workers in AI-exposed jobs · {ai_exposed_share_total}",
           "body": [
-            "By our estimate, following the IMF's method, {ai_exposed_share_total} of workers are in jobs highly exposed to AI, well below the Netherlands, because more Spaniards work in hospitality, shops, building, farming and care. For most of the exposed AI is more likely to help: {ai_helped_share_total} of all workers are likely helped and {ai_replace_share_total} are exposed with a real risk of replacement."
+            "By our estimate, following the IMF's method, {ai_exposed_share_total} of workers are in jobs highly exposed to AI. For most of the exposed AI is more likely to help: {ai_helped_share_total} of all workers are likely helped and {ai_replace_share_total} are exposed with a real risk of replacement."
           ],
           "stats": [
             {
@@ -4510,7 +4510,7 @@
             "i-hightech"
           ],
           "body": [
-            "The biggest AI money coming to Spain is for data centres: about {aragon_datacentre_investment_announced} of projects announced in Aragon, led by Amazon Web Services, drawn by cheap solar and wind power. These are plans over a decade, not 2025 spending.",
+            "About {aragon_datacentre_investment_announced} of data-centre projects have been announced in Aragon, Amazon Web Services alone planning {aws_spain_investment} by 2033. These are plans over a decade, not 2025 spending.",
             "The state put {ai_national_program_budget} of EU recovery money into its AI strategy. Spanish start-ups raised {ai_capital_raised_2025} of venture capital, {ai_core_capital_2025} of it for AI companies."
           ],
           "stats": [
@@ -4545,7 +4545,7 @@
           ],
           "body": [
             "High-tech industries added {va_hightech} in 2024 by our estimate; their {employees_hightech} employees earn on average {wage_hightech} per job, against {wage_total} across the economy.",
-            "{ai_firms_using_2025} of Spanish firms used AI in 2025, up from {ai_firms_using_2024} a year earlier and level with the EU ({ai_firms_using_eu_2025}); in information and communication it was {ai_firms_using_information_communication}. In the Banco de España's own survey, most firms using AI do not expect it to cut jobs."
+            "{ai_firms_using_2025} of Spanish firms used AI in 2025, up from {ai_firms_using_2024} a year earlier and level with the EU ({ai_firms_using_eu_2025}); in information and communication it was {ai_firms_using_information_communication}. In a Banco de España survey of late 2024, {bde_firms_using_ai_ebae} of firms used AI and most did not expect it to affect their employment."
           ],
           "stats": [
             {
@@ -4577,8 +4577,8 @@
             "rest-of-world"
           ],
           "body": [
-            "Computers and chips worth {hightech_goods_imports} were imported in 2025. The data centres' profits, like those of other foreign-owned firms ({foreign_controlled_turnover_share} of business turnover), mostly go to owners abroad, and Spain pays {svc_imp_ip_charges} a year in licences and royalties.",
-            "Spanish banks and multinationals earn even more abroad, so net income from abroad stayed slightly positive ({net_income_received_gdp} of GDP)."
+            "Computers and chips worth {hightech_goods_imports} were imported in 2025. Foreign-owned firms make {foreign_controlled_turnover_share} of business turnover, foreign direct investors received {fdi_income_payments} of income, and Spain pays {svc_imp_ip_charges} a year in licences and royalties.",
+            "Spanish firms earned {fdi_income_receipts} on their investment abroad, and net income from abroad stayed slightly positive ({net_income_received_gdp} of GDP)."
           ],
           "stats": [
             {
@@ -4608,7 +4608,7 @@
           ],
           "body": [
             "By our estimate {ai_exposed_share_total} of workers, about {ai_exposed_persons_total} people, are in jobs highly exposed to AI. For most AI is more likely to help: {ai_helped_share_total} of all workers are likely helped and {ai_replace_share_total}, about {ai_replace_persons_total}, are exposed with a real risk of replacement.",
-            "Exposure is highest in finance ({ai_exposure_finance}) and information and communication ({ai_exposure_info_comm}), lowest in agriculture ({ai_exposure_agriculture}) and hotels and restaurants ({ai_exposure_accommodation_food}). Spain's large tourism and building sectors shield it more than most rich economies; public services ({ai_exposure_public_services}) are highly exposed, but mostly teachers and health staff, whom AI is more likely to help."
+            "Exposure is highest in finance ({ai_exposure_finance}) and information and communication ({ai_exposure_info_comm}), lowest in agriculture ({ai_exposure_agriculture}) and hotels and restaurants ({ai_exposure_accommodation_food}). Construction is {ai_exposure_construction}. Public services ({ai_exposure_public_services}) are highly exposed, but only {ai_replace_public_services} of their jobs are at risk of replacement on the same method."
           ],
           "stats": [
             {
