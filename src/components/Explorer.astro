@@ -1,0 +1,71 @@
+---
+import { labels } from '../lib/explorer';
+import { keys, translations } from '../lib/languages';
+import { canvases } from '../lib/load';
+import { annual, seriesURL } from '../lib/annual';
+import { balances } from '../lib/products';
+import regions from '../data/regions.json';
+import indicators from '../data/indicators.json';
+interface Props {slug:string;lang:keyof typeof labels}
+const {slug,lang}=Astro.props;
+const t=labels[lang].split('|');
+const names=new Intl.DisplayNames(lang,{type:'region'});
+const name=(s:string)=>names.of(regions[annual(s).iso as keyof typeof regions])!;
+const choices=canvases.map(d=>d.canvas.slug).filter(s=>s!==slug).sort((a,b)=>name(a).localeCompare(name(b),lang));
+const peer=slug==='germany'?'france':'germany';
+const fields=[...keys,...'NE.CON.PRVT.ZS NE.GDI.FTOT.ZS NE.CON.GOVT.ZS FD.AST.PRVT.GD.ZS property wealth debt NE.CON.PRVT.PC.KD.ZG NY.GDP.PCAP.KD.ZG NY.GSR.NFCY.CD BM.TRF.PWKR.CD.DT BX.TRF.PWKR.CD.DT'.split(' ')];
+const titles=[...(lang==='en'?keys.map(k=>indicators[k as keyof typeof indicators].title):translations[lang].slice(6)),...t.slice(15,27)];
+const groups=[[10,0,3,12,16,17,18,19],[11,1,2,4,6,9,13,20],[12,14],[13,15],[14,7,8,10,11,21,22,23],[27,5]];
+const values=Object.fromEntries([slug,...choices].map(s=>[s,fields.map(k=>annual(s).years['2024'][k]??null)]));
+import {formatExplorer} from '../lib/explorer-format';
+const format=(v:number|null,i:number)=>formatExplorer(v,i,lang);
+const gdp=values[slug][1];
+---
+<section id="explore" data-lang={lang} data-gdp={gdp}>
+<h2>{t[0]} · 2024</h2>
+<label>{name(slug)} ↔ <select aria-label={t[0]}>{choices.map(s=><option value={s} selected={peer===s}>{name(s)}</option>)}</select></label>
+<p>{t[28]}</p>
+{groups.map(([group,...ids])=><details open={group===10}>
+ <summary>{t[group]}</summary>
+ <div class="pair"><strong>{t[29]} 2024</strong><strong>{name(slug)}</strong><strong data-peer>{name(peer)}</strong></div>
+ {ids.map(i=><div class="pair"><a href={seriesURL(annual(slug).iso,fields[i],'2024')}>{titles[i]}</a><bdi>{format(values[slug][i],i)}</bdi><bdi data-index={i}>{format(values[peer][i],i)}</bdi></div>)}
+</details>)}
+<h3>{t[1]} · 2025 · IMF</h3>
+<p>{name(slug)} ↔ <strong data-peer>{name(peer)}</strong></p>
+{(['exports','imports'] as const).map((k,i)=><p>{t[2+i]} <bdi data-side={k}>{format(balances[slug]?.[peer]?.[k]??null,1)}</bdi></p>)}
+<a href={'/trade/'+slug}>{t[30]} →</a>
+{gdp!=null&&<>
+<h3>{t[4]} · 2024</h3>
+{[31,5].map((id,i)=><label>{t[id]} <bdi>{i?20:5}%</bdi><input type="range" min="0" max={i?100:30} value={i?20:5}/></label>)}
+<p>{t[6]} <output>{format(gdp*.01,1)}</output></p><p>{t[7]}</p></>}
+<h3>{t[8]}</h3><p>{t[9]}</p>
+<script type="application/json" is:inline set:html={JSON.stringify({values,trade:balances[slug]??{}}).replace(/</g,'\\u003c')}/>
+</section>
+<style>
+select,input{max-width:100%;font:inherit}input{display:block;width:100%}label{display:block;margin:1rem 0}
+.pair{display:grid;grid-template-columns:40% 1fr 1fr;gap:5px;padding:.6rem 0;border-top:1px solid var(--border);overflow-wrap:anywhere}
+.pair>:nth-child(n+2){text-align:end}summary{cursor:pointer;font-weight:600;padding:.6rem 0}
+</style>
+<script>
+import { formatExplorer } from '../lib/explorer-format';
+const root=document.querySelector<HTMLElement>('#explore')!;
+const {values,trade}=JSON.parse(root.querySelector('script')!.textContent!);
+const lang=root.dataset.lang!;
+const select=root.querySelector('select')!;
+function update(){
+ const s=select.value;
+ root.querySelectorAll('[data-peer]').forEach(el=>el.textContent=select.selectedOptions[0].text);
+ root.querySelectorAll<HTMLElement>('[data-index]').forEach(el=>{
+  const i=Number(el.dataset.index);
+  el.textContent=formatExplorer(values[s][i],i,lang);
+ });
+ root.querySelectorAll<HTMLElement>('[data-side]').forEach(el=>el.textContent=formatExplorer(trade[s]?.[el.dataset.side!],1,lang));
+}
+select.onchange=update;
+update();
+const inputs=[...root.querySelectorAll('input')];
+inputs.forEach(input=>input.oninput=()=>{
+ input.previousElementSibling!.textContent=(+input.value/100).toLocaleString(lang,{style:'percent'});
+ root.querySelector('output')!.textContent=formatExplorer(Number(root.dataset.gdp)*+inputs[0].value*+inputs[1].value/10000,1,lang);
+});
+</script>

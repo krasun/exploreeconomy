@@ -1,5 +1,6 @@
 ---
 import { annual } from '../../lib/annual';
+import Explorer from '../../components/Explorer.astro';
 import Languages from '../../components/Languages.astro';
 import Base from '../../layouts/Base.astro';
 import { canvases, type RenderCanvas } from '../../lib/load';
@@ -42,6 +43,7 @@ const text = (s:string) => toText(s);
     </> : <>
       <p>{canvas.description} Select a topic to open it on the map. Figures use {dataset.currency.code}, with dates and calculations in the data view.</p>
       <nav>{groups.map(g=><a href={'#'+g.id}>{g.title}</a>)}</nav>
+      <Explorer slug={canvas.slug} lang="en"/>
       <h2>Output and resident income</h2>
       <a href={path+'/history/2024#income'}>What GDP misses in {canvas.title} →</a>
       <img loading="lazy" src={'/charts/'+canvas.slug+'.svg'} alt={'2024 GDP and GNI per person in '+canvas.title} width="1200" height="630" style="width:100%;height:auto"/>

@@ -1,0 +1,1 @@
+export const formatExplorer=(v:number|null,i:number,lang:string)=>v==null?'—':i===0?v.toLocaleString(lang):[1,2,3,10,11,21,22,23].includes(i)?v.toLocaleString(lang,{style:'currency',currency:'USD',notation:'compact',maximumFractionDigits:2}):(v/100).toLocaleString(lang,{style:'percent',maximumFractionDigits:2});
