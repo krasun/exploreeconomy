@@ -13,7 +13,7 @@ const defaults = ['germany','france'].map(slug=>options.find(c=>c.slug===slug)!)
   <main class="home guide">
     <nav><a href="/">← Economies</a><a href="/methodology">Methodology</a></nav>
     <h1>Compare economies</h1>
-    <p>Choose two countries and a common year. Follow any value to the source series behind it.</p>
+    <p>Choose two countries and a common year. Follow a value to its source. World Bank links download ZIP archives of the full CSV series.</p>
     <form class="links">
       {defaults.map((country,i)=><label>{i?'Second country':'First country'}
         <select name={i?'right':'left'}>{options.map(c=><option value={c.slug} selected={c===country}>{c.title}</option>)}</select>

@@ -5,41 +5,17 @@ between households, businesses, government, banks and the rest of the world, and
 industries, trade, household spending and mortgages. Each map has a reference period. Sources include official statistics, industry data and estimates.
 Figures link to sources and may use different observation periods.
 
-Countries, each an interactive map of sectors and money flows:
-
-- **Australia, FY 2024–25**: [ExploreEconomy.com/australia](https://ExploreEconomy.com/australia)
-- **Austria, 2025**: [ExploreEconomy.com/austria](https://ExploreEconomy.com/austria)
-- **Belgium, 2025**: [ExploreEconomy.com/belgium](https://ExploreEconomy.com/belgium)
-- **Canada, 2025**: [ExploreEconomy.com/canada](https://ExploreEconomy.com/canada)
-- **Denmark, 2025**: [ExploreEconomy.com/denmark](https://ExploreEconomy.com/denmark)
-- **Estonia, 2025**: [ExploreEconomy.com/estonia](https://ExploreEconomy.com/estonia)
-- **Finland, 2025**: [ExploreEconomy.com/finland](https://ExploreEconomy.com/finland)
-- **France, 2025**: [ExploreEconomy.com/france](https://ExploreEconomy.com/france)
-- **Germany, 2025**: [ExploreEconomy.com/germany](https://ExploreEconomy.com/germany)
-- **Greece, 2025**: [ExploreEconomy.com/greece](https://ExploreEconomy.com/greece)
-- **Ireland, 2025**: [ExploreEconomy.com/ireland](https://ExploreEconomy.com/ireland)
-- **Israel, 2025**: [ExploreEconomy.com/israel](https://ExploreEconomy.com/israel)
-- **Italy, 2025**: [ExploreEconomy.com/italy](https://ExploreEconomy.com/italy)
-- **Japan, 2024**: [ExploreEconomy.com/japan](https://ExploreEconomy.com/japan)
-- **Netherlands, 2025**: [ExploreEconomy.com/netherlands](https://ExploreEconomy.com/netherlands)
-- **Norway, 2025**: [ExploreEconomy.com/norway](https://ExploreEconomy.com/norway)
-- **Poland, 2025**: [ExploreEconomy.com/poland](https://ExploreEconomy.com/poland)
-- **Portugal, 2025**: [ExploreEconomy.com/portugal](https://ExploreEconomy.com/portugal)
-- **Singapore, 2025**: [ExploreEconomy.com/singapore](https://ExploreEconomy.com/singapore)
-- **South Korea, 2025**: [ExploreEconomy.com/south-korea](https://ExploreEconomy.com/south-korea)
-- **Spain, 2025**: [ExploreEconomy.com/spain](https://ExploreEconomy.com/spain)
-- **Sweden, 2025**: [ExploreEconomy.com/sweden](https://ExploreEconomy.com/sweden)
-- **Switzerland, 2025**: [ExploreEconomy.com/switzerland](https://ExploreEconomy.com/switzerland)
-- **United Kingdom, 2025**: [ExploreEconomy.com/united-kingdom](https://ExploreEconomy.com/united-kingdom)
-- **United States, 2025**: [ExploreEconomy.com/united-states](https://ExploreEconomy.com/united-states)
+[Browse 65 economies](https://exploreeconomy.com/). The country directory and six-year profiles are available in eight additional languages. Detailed map narratives are in English.
 
 ### Ways to explore
 
 - Open a country, then choose **Explore** for its three-stop introduction, housing guide, trade guide, data and sources. The AI scenario is available only where the research supports it.
 - Use `/<country>/read` for a readable guide and `/<country>/data` to search figure notes or download the complete country dataset in CSV and JSON.
-- Compare two countries with `/compare?left=canada&right=united-states&year=2024`. The annual editions at `/<country>/history/<year>` use World Bank indicators from 2020 through 2025. These snapshots can differ from the national releases on each detailed map.
+- Compare two countries with `/compare?left=canada&right=united-states&year=2024`. The annual editions at `/<country>/history/<year>` use World Bank, IMF, Eurostat and ILOSTAT indicators from 2020 through 2025. These snapshots can differ from the national releases on each detailed map.
 - Follow merchandise between two countries at `/trade/germany#france`. The page compares each side’s 2025 UN Comtrade record and links to the other country’s trade page. Services are excluded.
-- Austria, Belgium and Finland are focused editions. They cover six groups with Eurostat data, including 2024 functional budgets. They omit industry ripple effects, detailed mortgage lending and the AI scenario.
+- Open `/network` for merchandise relationships, concentration and direct shocks. `/supply/germany` covers intermediate inputs and services from the FIGARO tables.
+- Austria, Belgium and Finland use 2025 ECB mortgage data, 2024 FIGARO supplier effects and a two-sector enterprise adoption scenario. Read the proxy assumptions in Methodology.
+- See [maintenance](docs/maintenance.md) for data refreshes and production checks.
 
 ### Canvas view
 
