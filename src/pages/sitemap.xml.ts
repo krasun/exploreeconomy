@@ -1,10 +1,32 @@
 import type { APIRoute } from 'astro';
+import { execFileSync } from 'node:child_process';
 import { canvases } from '../lib/load';
 
-/** Every page: the home page and each country. */
+/** Date of the last commit touching these files (YYYY-MM-DD), or undefined outside a git checkout. */
+function lastmod(files: string[]): string | undefined {
+  try {
+    const d = execFileSync('git', ['log', '-1', '--format=%cs', '--', ...files], { encoding: 'utf8', stdio: ['ignore', 'pipe', 'ignore'] }).trim();
+    return d || undefined;
+  } catch {
+    return undefined;
+  }
+}
+
+/** Every page: the home page and each country, with the date its data last changed. */
 export const GET: APIRoute = ({ site }) => {
-  const paths = ['/', ...canvases.map((c) => `/${c.canvas.slug}`)];
-  const urls = paths.map((p) => `  <url><loc>${new URL(p, site).href}</loc></url>`).join('\n');
+  const pages = [
+    { path: '/', files: ['src/data', 'src/pages/index.astro'] },
+    ...canvases.map((c) => ({
+      path: `/${c.canvas.slug}`,
+      files: [`src/data/canvases/${c.canvas.slug}.json`, `src/data/datasets/${c.canvas.dataset}.json`],
+    })),
+  ];
+  const urls = pages
+    .map(({ path, files }) => {
+      const mod = lastmod(files);
+      return `  <url><loc>${new URL(path, site).href}</loc>${mod ? `<lastmod>${mod}</lastmod>` : ''}</url>`;
+    })
+    .join('\n');
   return new Response(`<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls}\n</urlset>\n`, {
     headers: { 'Content-Type': 'application/xml' },
   });
