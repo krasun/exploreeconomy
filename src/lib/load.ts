@@ -271,7 +271,9 @@ export function resolve(canvas: Canvas, file: string, ds: Dataset = datasets[can
   const guides: Lens[] = [];
   if (canvas.tour) guides.push(guide('tour', canvas.tour.title, canvas.tour.nodes, `Explore ${canvas.title} in three stops. Choose a step to find its card on the map.`));
   for (const [id, title, group, anchor, intro] of [
-    ['housing', 'Homes and borrowing', 'mortgages', 'households', 'Start with household finances, then examine occupancy and lending. Check whether the unit is people, households or homes.'],
+    Object.hasOwn(ds.figures,'detail_wealth')
+      ? ['housing', 'Household finances', 'mortgages', 'households', 'Compare the household indicators available here. Check the reference year and whether each measure covers people, households or adults.']
+      : ['housing', 'Homes and borrowing', 'mortgages', 'households', 'Start with household finances, then examine occupancy and lending. Check whether the unit is people, households or homes.'],
     ['trade', 'Exports and imports', 'exports', 'rest-of-world', 'Follow sales abroad and purchases from overseas. Goods and services use different statistical definitions.'],
   ]) {
     const parts = sized.filter(n => n.group === group && !n.lens).slice(0, 3);
