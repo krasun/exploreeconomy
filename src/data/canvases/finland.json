@@ -1,0 +1,1123 @@
+{
+  "slug": "finland",
+  "title": "Finland",
+  "dataset": "finland-2025",
+  "description": "Explore Finland through GDP, public finances, industries, trade and housing from Eurostat.",
+  "caption": "2025 · GDP {gdp_nominal}",
+  "tour": {
+    "title": "Forestry, industry and housing",
+    "nodes": [
+      "i-agriculture",
+      "i-manufacturing",
+      "h-prices"
+    ]
+  },
+  "nodes": [
+    {
+      "id": "government",
+      "x": 700,
+      "y": 0,
+      "w": 470,
+      "h": 210,
+      "icon": "landmark",
+      "title": "Government",
+      "summary": "Revenue {general_government_total_revenue} · spending {general_government_total_expenditure}",
+      "body": [
+        "The borrowing requirement was {general_government_deficit}. Interest cost {interest}. The budget breakdown uses 2024, while these headline amounts cover 2025."
+      ],
+      "stats": [
+        {
+          "label": "Net lending (+) or borrowing (−)",
+          "value": "{government_net_lending}"
+        },
+        {
+          "label": "Gross government debt",
+          "value": "{gross_public_debt}"
+        },
+        {
+          "label": "Government consumption",
+          "value": "{government_consumption}"
+        },
+        {
+          "label": "Public compensation",
+          "value": "{gov_wages}"
+        },
+        {
+          "label": "Debt interest",
+          "value": "{interest}"
+        }
+      ],
+      "people": "{population_mean} residents"
+    },
+    {
+      "id": "households",
+      "x": 0,
+      "y": 420,
+      "w": 470,
+      "h": 220,
+      "icon": "users",
+      "title": "Households",
+      "summary": "Households consumed {private_consumption} in 2025.",
+      "body": [
+        "Including nonprofits serving households, disposable income was {income} and gross saving was {saving}. The spending breakdown includes visitors’ local purchases and excludes residents’ purchases abroad."
+      ],
+      "stats": [
+        {
+          "label": "Gross disposable income of households and nonprofits",
+          "value": "{income}"
+        },
+        {
+          "label": "Household consumption",
+          "value": "{private_consumption}"
+        },
+        {
+          "label": "Gross saving of households and nonprofits",
+          "value": "{saving}"
+        },
+        {
+          "label": "Current income and wealth taxes paid by households and nonprofits",
+          "value": "{taxes}"
+        }
+      ],
+      "people": "{population_mean} residents"
+    },
+    {
+      "id": "businesses",
+      "x": 1400,
+      "y": 420,
+      "w": 470,
+      "h": 220,
+      "icon": "factory",
+      "title": "Production and sales",
+      "summary": "Economy-wide value added reached {va_total}.",
+      "body": [
+        "The industry accounts include government and other non-market producers. GDP of {gdp_nominal} also includes taxes less subsidies on products."
+      ],
+      "stats": [
+        {
+          "label": "GDP at current prices",
+          "value": "{gdp_nominal}"
+        },
+        {
+          "label": "Gross value added",
+          "value": "{va_total}"
+        },
+        {
+          "label": "Employee compensation",
+          "value": "{compensation}"
+        },
+        {
+          "label": "Gross fixed capital formation",
+          "value": "{investment}"
+        }
+      ],
+      "people": "{emp_total} employed"
+    },
+    {
+      "id": "banks",
+      "x": 700,
+      "y": 860,
+      "w": 470,
+      "h": 210,
+      "icon": "vault",
+      "title": "Loans outstanding",
+      "summary": "Household and nonprofit loans {household_debt} · company loans {business_debt}",
+      "body": [
+        "These are year-end liabilities to all lenders. Company loans exclude lending within the domestic nonfinancial corporate sector. Household loans include more than mortgages."
+      ],
+      "stats": [
+        {
+          "label": "Household and nonprofit loans outstanding",
+          "value": "{household_debt}"
+        },
+        {
+          "label": "Nonfinancial companies’ consolidated loan liabilities",
+          "value": "{business_debt}"
+        }
+      ],
+      "people": "{population_mean} residents across the economy"
+    },
+    {
+      "id": "rest-of-world",
+      "x": 1400,
+      "y": 860,
+      "w": 470,
+      "h": 210,
+      "icon": "globe",
+      "title": "Rest of the world",
+      "summary": "Exports {exports_goods_services} · imports {imports_goods_services}",
+      "body": [
+        "Goods and services here follow national accounts. Partner figures in the trade explorer cover merchandise at customs values."
+      ],
+      "stats": [
+        {
+          "label": "Exports",
+          "value": "{exports_goods_services}"
+        },
+        {
+          "label": "Imports",
+          "value": "{imports_goods_services}"
+        }
+      ],
+      "people": "{emp_total} employed domestically"
+    },
+    {
+      "id": "b-1",
+      "group": "budget",
+      "variant": "item",
+      "title": "General public services",
+      "value": "{budget_1}",
+      "summary": "Share of {budget_total} in government expenditure by function, 2024.",
+      "stats": [],
+      "tone": "blue",
+      "share": "budget_1/budget_total",
+      "x": 299,
+      "y": -848,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "b-2",
+      "group": "budget",
+      "variant": "item",
+      "title": "Defence",
+      "value": "{budget_2}",
+      "summary": "Share of {budget_total} in government expenditure by function, 2024.",
+      "stats": [],
+      "tone": "blue",
+      "share": "budget_2/budget_total",
+      "x": 623,
+      "y": -848,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "b-3",
+      "group": "budget",
+      "variant": "item",
+      "title": "Public order and safety",
+      "value": "{budget_3}",
+      "summary": "Share of {budget_total} in government expenditure by function, 2024.",
+      "stats": [],
+      "tone": "blue",
+      "share": "budget_3/budget_total",
+      "x": 947,
+      "y": -848,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "b-4",
+      "group": "budget",
+      "variant": "item",
+      "title": "Economic affairs",
+      "value": "{budget_4}",
+      "summary": "Share of {budget_total} in government expenditure by function, 2024.",
+      "stats": [],
+      "tone": "blue",
+      "share": "budget_4/budget_total",
+      "x": 1271,
+      "y": -848,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "b-5",
+      "group": "budget",
+      "variant": "item",
+      "title": "Environment",
+      "value": "{budget_5}",
+      "summary": "Share of {budget_total} in government expenditure by function, 2024.",
+      "stats": [],
+      "tone": "blue",
+      "share": "budget_5/budget_total",
+      "x": 299,
+      "y": -628,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "b-6",
+      "group": "budget",
+      "variant": "item",
+      "title": "Housing and community",
+      "value": "{budget_6}",
+      "summary": "Share of {budget_total} in government expenditure by function, 2024.",
+      "stats": [],
+      "tone": "blue",
+      "share": "budget_6/budget_total",
+      "x": 623,
+      "y": -628,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "b-7",
+      "group": "budget",
+      "variant": "item",
+      "title": "Health",
+      "value": "{budget_7}",
+      "summary": "Share of {budget_total} in government expenditure by function, 2024.",
+      "stats": [],
+      "tone": "blue",
+      "share": "budget_7/budget_total",
+      "x": 947,
+      "y": -628,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "b-8",
+      "group": "budget",
+      "variant": "item",
+      "title": "Recreation and culture",
+      "value": "{budget_8}",
+      "summary": "Share of {budget_total} in government expenditure by function, 2024.",
+      "stats": [],
+      "tone": "blue",
+      "share": "budget_8/budget_total",
+      "x": 1271,
+      "y": -628,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "b-9",
+      "group": "budget",
+      "variant": "item",
+      "title": "Education",
+      "value": "{budget_9}",
+      "summary": "Share of {budget_total} in government expenditure by function, 2024.",
+      "stats": [],
+      "tone": "blue",
+      "share": "budget_9/budget_total",
+      "x": 299,
+      "y": -408,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "b-10",
+      "group": "budget",
+      "variant": "item",
+      "title": "Social protection",
+      "value": "{budget_10}",
+      "summary": "Share of {budget_total} in government expenditure by function, 2024.",
+      "stats": [],
+      "tone": "blue",
+      "share": "budget_10/budget_total",
+      "x": 623,
+      "y": -408,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "i-agriculture",
+      "group": "industries",
+      "variant": "item",
+      "title": "Farming, forestry and fishing",
+      "value": "{va_agriculture}",
+      "summary": "Wages and salaries {pay_agriculture}.",
+      "stats": [
+        {
+          "label": "Employees · Farming, forestry and fishing",
+          "value": "{staff_agriculture}"
+        },
+        {
+          "label": "Wages and salaries · Farming, forestry and fishing",
+          "value": "{pay_agriculture}"
+        }
+      ],
+      "tone": "green",
+      "share": "va_agriculture/va_total",
+      "people": "{emp_agriculture} employed",
+      "x": 2082,
+      "y": 141,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "i-industry",
+      "group": "industries",
+      "variant": "item",
+      "title": "Industry including energy",
+      "value": "{va_industry}",
+      "summary": "Wages and salaries {pay_industry}.",
+      "stats": [
+        {
+          "label": "Employees · Industry including energy",
+          "value": "{staff_industry}"
+        },
+        {
+          "label": "Wages and salaries · Industry including energy",
+          "value": "{pay_industry}"
+        }
+      ],
+      "tone": "green",
+      "share": "va_industry/va_total",
+      "people": "{emp_industry} employed",
+      "x": 2406,
+      "y": 141,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "i-construction",
+      "group": "industries",
+      "variant": "item",
+      "title": "Construction",
+      "value": "{va_construction}",
+      "summary": "Wages and salaries {pay_construction}.",
+      "stats": [
+        {
+          "label": "Employees · Construction",
+          "value": "{staff_construction}"
+        },
+        {
+          "label": "Wages and salaries · Construction",
+          "value": "{pay_construction}"
+        }
+      ],
+      "tone": "green",
+      "share": "va_construction/va_total",
+      "people": "{emp_construction} employed",
+      "x": 2730,
+      "y": 141,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "i-trade",
+      "group": "industries",
+      "variant": "item",
+      "title": "Trade, transport and hospitality",
+      "value": "{va_trade}",
+      "summary": "Wages and salaries {pay_trade}.",
+      "stats": [
+        {
+          "label": "Employees · Trade, transport and hospitality",
+          "value": "{staff_trade}"
+        },
+        {
+          "label": "Wages and salaries · Trade, transport and hospitality",
+          "value": "{pay_trade}"
+        }
+      ],
+      "tone": "green",
+      "share": "va_trade/va_total",
+      "people": "{emp_trade} employed",
+      "x": 2082,
+      "y": 361,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "i-tech",
+      "group": "industries",
+      "variant": "item",
+      "title": "Information and communication",
+      "value": "{va_tech}",
+      "summary": "Wages and salaries {pay_tech}.",
+      "stats": [
+        {
+          "label": "Employees · Information and communication",
+          "value": "{staff_tech}"
+        },
+        {
+          "label": "Wages and salaries · Information and communication",
+          "value": "{pay_tech}"
+        }
+      ],
+      "tone": "green",
+      "share": "va_tech/va_total",
+      "people": "{emp_tech} employed",
+      "x": 2406,
+      "y": 361,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "i-finance",
+      "group": "industries",
+      "variant": "item",
+      "title": "Finance and insurance",
+      "value": "{va_finance}",
+      "summary": "Wages and salaries {pay_finance}.",
+      "stats": [
+        {
+          "label": "Employees · Finance and insurance",
+          "value": "{staff_finance}"
+        },
+        {
+          "label": "Wages and salaries · Finance and insurance",
+          "value": "{pay_finance}"
+        }
+      ],
+      "tone": "green",
+      "share": "va_finance/va_total",
+      "people": "{emp_finance} employed",
+      "x": 2730,
+      "y": 361,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "i-realestate",
+      "group": "industries",
+      "variant": "item",
+      "title": "Real estate",
+      "value": "{va_realestate}",
+      "summary": "Wages and salaries {pay_realestate}.",
+      "stats": [
+        {
+          "label": "Employees · Real estate",
+          "value": "{staff_realestate}"
+        },
+        {
+          "label": "Wages and salaries · Real estate",
+          "value": "{pay_realestate}"
+        }
+      ],
+      "tone": "green",
+      "share": "va_realestate/va_total",
+      "people": "{emp_realestate} employed",
+      "x": 2082,
+      "y": 581,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "i-business",
+      "group": "industries",
+      "variant": "item",
+      "title": "Professional and admin services",
+      "value": "{va_business}",
+      "summary": "Wages and salaries {pay_business}.",
+      "stats": [
+        {
+          "label": "Employees · Professional and admin services",
+          "value": "{staff_business}"
+        },
+        {
+          "label": "Wages and salaries · Professional and admin services",
+          "value": "{pay_business}"
+        }
+      ],
+      "tone": "green",
+      "share": "va_business/va_total",
+      "people": "{emp_business} employed",
+      "x": 2406,
+      "y": 581,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "i-public",
+      "group": "industries",
+      "variant": "item",
+      "title": "Public services, health and education",
+      "value": "{va_public}",
+      "summary": "Wages and salaries {pay_public}.",
+      "stats": [
+        {
+          "label": "Employees · Public services, health and education",
+          "value": "{staff_public}"
+        },
+        {
+          "label": "Wages and salaries · Public services, health and education",
+          "value": "{pay_public}"
+        }
+      ],
+      "tone": "green",
+      "share": "va_public/va_total",
+      "people": "{emp_public} employed",
+      "x": 2730,
+      "y": 581,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "i-other",
+      "group": "industries",
+      "variant": "item",
+      "title": "Arts and other services",
+      "value": "{va_other}",
+      "summary": "Wages and salaries {pay_other}.",
+      "stats": [
+        {
+          "label": "Employees · Arts and other services",
+          "value": "{staff_other}"
+        },
+        {
+          "label": "Wages and salaries · Arts and other services",
+          "value": "{pay_other}"
+        }
+      ],
+      "tone": "green",
+      "share": "va_other/va_total",
+      "people": "{emp_other} employed",
+      "x": 2082,
+      "y": 801,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "i-manufacturing",
+      "group": "industries",
+      "variant": "item",
+      "title": "Manufacturing",
+      "value": "{manufacturing}",
+      "summary": "Part of industry above. Do not add twice.",
+      "stats": [],
+      "tone": "green",
+      "share": "manufacturing/va_total",
+      "people": "{emp_manufacturing} employed",
+      "x": 2406,
+      "y": 801,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "x-goods",
+      "group": "exports",
+      "variant": "item",
+      "title": "Goods",
+      "value": "{exports_goods}",
+      "summary": "Total exports {exports_goods_services}.",
+      "stats": [],
+      "tone": "violet",
+      "share": "exports_goods/exports_goods_services",
+      "x": 851,
+      "y": 1350,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "x-services",
+      "group": "exports",
+      "variant": "item",
+      "title": "Services",
+      "value": "{exports_services}",
+      "summary": "Total exports {exports_goods_services}.",
+      "stats": [],
+      "tone": "violet",
+      "share": "exports_services/exports_goods_services",
+      "x": 1175,
+      "y": 1350,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "m-goods",
+      "group": "imports",
+      "variant": "item",
+      "title": "Goods",
+      "value": "{imports_goods}",
+      "summary": "Total imports {imports_goods_services}.",
+      "stats": [],
+      "tone": "violet",
+      "share": "imports_goods/imports_goods_services",
+      "x": 1587,
+      "y": 1350,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "m-services",
+      "group": "imports",
+      "variant": "item",
+      "title": "Services",
+      "value": "{imports_services}",
+      "summary": "Total imports {imports_goods_services}.",
+      "stats": [],
+      "tone": "violet",
+      "share": "imports_services/imports_goods_services",
+      "x": 1911,
+      "y": 1350,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "c-1",
+      "group": "spending",
+      "variant": "item",
+      "title": "Food and soft drinks",
+      "value": "{cons_1}",
+      "summary": "Domestic household spending, including visitors, 2025.",
+      "stats": [],
+      "tone": "blue",
+      "share": "cons_1/domestic_consumption",
+      "x": -1160,
+      "y": 31,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "c-2",
+      "group": "spending",
+      "variant": "item",
+      "title": "Alcohol and tobacco",
+      "value": "{cons_2}",
+      "summary": "Domestic household spending, including visitors, 2025.",
+      "stats": [],
+      "tone": "blue",
+      "share": "cons_2/domestic_consumption",
+      "x": -836,
+      "y": 31,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "c-3",
+      "group": "spending",
+      "variant": "item",
+      "title": "Clothing and footwear",
+      "value": "{cons_3}",
+      "summary": "Domestic household spending, including visitors, 2025.",
+      "stats": [],
+      "tone": "blue",
+      "share": "cons_3/domestic_consumption",
+      "x": -512,
+      "y": 31,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "c-4",
+      "group": "spending",
+      "variant": "item",
+      "title": "Housing and utilities",
+      "value": "{cons_4}",
+      "summary": "Domestic household spending, including visitors, 2025.",
+      "stats": [],
+      "tone": "blue",
+      "share": "cons_4/domestic_consumption",
+      "x": -1160,
+      "y": 251,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "c-5",
+      "group": "spending",
+      "variant": "item",
+      "title": "Furnishings and upkeep",
+      "value": "{cons_5}",
+      "summary": "Domestic household spending, including visitors, 2025.",
+      "stats": [],
+      "tone": "blue",
+      "share": "cons_5/domestic_consumption",
+      "x": -836,
+      "y": 251,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "c-6",
+      "group": "spending",
+      "variant": "item",
+      "title": "Health",
+      "value": "{cons_6}",
+      "summary": "Domestic household spending, including visitors, 2025.",
+      "stats": [],
+      "tone": "blue",
+      "share": "cons_6/domestic_consumption",
+      "x": -512,
+      "y": 251,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "c-7",
+      "group": "spending",
+      "variant": "item",
+      "title": "Transport",
+      "value": "{cons_7}",
+      "summary": "Domestic household spending, including visitors, 2025.",
+      "stats": [],
+      "tone": "blue",
+      "share": "cons_7/domestic_consumption",
+      "x": -1160,
+      "y": 471,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "c-8",
+      "group": "spending",
+      "variant": "item",
+      "title": "Information and communication",
+      "value": "{cons_8}",
+      "summary": "Domestic household spending, including visitors, 2025.",
+      "stats": [],
+      "tone": "blue",
+      "share": "cons_8/domestic_consumption",
+      "x": -836,
+      "y": 471,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "c-9",
+      "group": "spending",
+      "variant": "item",
+      "title": "Recreation and culture",
+      "value": "{cons_9}",
+      "summary": "Domestic household spending, including visitors, 2025.",
+      "stats": [],
+      "tone": "blue",
+      "share": "cons_9/domestic_consumption",
+      "x": -512,
+      "y": 471,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "c-10",
+      "group": "spending",
+      "variant": "item",
+      "title": "Education",
+      "value": "{cons_10}",
+      "summary": "Domestic household spending, including visitors, 2025.",
+      "stats": [],
+      "tone": "blue",
+      "share": "cons_10/domestic_consumption",
+      "x": -1160,
+      "y": 691,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "c-11",
+      "group": "spending",
+      "variant": "item",
+      "title": "Restaurants and hotels",
+      "value": "{cons_11}",
+      "summary": "Domestic household spending, including visitors, 2025.",
+      "stats": [],
+      "tone": "blue",
+      "share": "cons_11/domestic_consumption",
+      "x": -836,
+      "y": 691,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "c-12",
+      "group": "spending",
+      "variant": "item",
+      "title": "Insurance and finance",
+      "value": "{cons_12}",
+      "summary": "Domestic household spending, including visitors, 2025.",
+      "stats": [],
+      "tone": "blue",
+      "share": "cons_12/domestic_consumption",
+      "x": -512,
+      "y": 691,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "c-13",
+      "group": "spending",
+      "variant": "item",
+      "title": "Personal care and other",
+      "value": "{cons_13}",
+      "summary": "Domestic household spending, including visitors, 2025.",
+      "stats": [],
+      "tone": "blue",
+      "share": "cons_13/domestic_consumption",
+      "x": -1160,
+      "y": 911,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "h-owners",
+      "group": "mortgages",
+      "variant": "item",
+      "title": "Owner-occupied homes",
+      "value": "{owners}",
+      "summary": "Share of people by housing tenure. Owners with loans are included in owners.",
+      "stats": [],
+      "tone": "amber",
+      "x": -932,
+      "y": 1335,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "h-mortgaged",
+      "group": "mortgages",
+      "variant": "item",
+      "title": "Owners with loans",
+      "value": "{mortgaged}",
+      "summary": "Share of people by housing tenure. Owners with loans are included in owners.",
+      "stats": [],
+      "tone": "amber",
+      "x": -608,
+      "y": 1335,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "h-renters",
+      "group": "mortgages",
+      "variant": "item",
+      "title": "Renters",
+      "value": "{renters}",
+      "summary": "Share of people by housing tenure. Owners with loans are included in owners.",
+      "stats": [],
+      "tone": "amber",
+      "x": -932,
+      "y": 1555,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "h-prices",
+      "group": "mortgages",
+      "variant": "item",
+      "title": "House prices",
+      "value": "{prices}",
+      "summary": "Annual average price index change for new and existing homes.",
+      "stats": [],
+      "tone": "amber",
+      "x": -608,
+      "y": 1555,
+      "w": 300,
+      "h": 196
+    }
+  ],
+  "groups": [
+    {
+      "id": "budget",
+      "title": "Budget",
+      "subtitle": "Government spending by function · 2024",
+      "tone": "blue",
+      "y": -948,
+      "w": 1336,
+      "h": 768,
+      "layout": {
+        "side": "top",
+        "cols": 4
+      },
+      "x": 267
+    },
+    {
+      "id": "industries",
+      "title": "Industries",
+      "subtitle": "Value added and jobs · 2025",
+      "tone": "green",
+      "y": 41,
+      "w": 1012,
+      "h": 988,
+      "layout": {
+        "side": "right",
+        "cols": 3
+      },
+      "x": 2050
+    },
+    {
+      "id": "exports",
+      "title": "Exports",
+      "subtitle": "National accounts · 2025",
+      "tone": "violet",
+      "y": 1250,
+      "w": 688,
+      "h": 328,
+      "layout": {
+        "side": "bottom",
+        "cols": 2
+      },
+      "x": 819
+    },
+    {
+      "id": "imports",
+      "title": "Imports",
+      "subtitle": "National accounts · 2025",
+      "tone": "violet",
+      "y": 1250,
+      "w": 688,
+      "h": 328,
+      "layout": {
+        "side": "bottom",
+        "cols": 2
+      },
+      "x": 1555
+    },
+    {
+      "id": "spending",
+      "title": "Household spending",
+      "subtitle": "Domestic market · 2025",
+      "tone": "blue",
+      "y": -69,
+      "w": 1012,
+      "h": 1208,
+      "layout": {
+        "side": "left",
+        "cols": 3
+      },
+      "x": -1192
+    },
+    {
+      "id": "mortgages",
+      "title": "Homes, rents and mortgages",
+      "subtitle": "Tenure and prices · 2025",
+      "tone": "amber",
+      "y": 1235,
+      "w": 688,
+      "h": 548,
+      "layout": {
+        "side": "left",
+        "cols": 2
+      },
+      "x": -964
+    }
+  ],
+  "edges": [
+    {
+      "id": "benefits",
+      "from": "government:left@0.25",
+      "to": "households:top@0.3",
+      "labelAt": 0.3,
+      "label": [
+        "cash benefits {benefits}"
+      ],
+      "value": "benefits"
+    },
+    {
+      "id": "household-taxes",
+      "from": "households:top@0.75",
+      "to": "government:left@0.75",
+      "labelAt": 0.3,
+      "label": [
+        "income and wealth taxes {taxes}"
+      ],
+      "value": "taxes",
+      "note": "Includes nonprofits serving households. Current taxes on income and wealth, excluding social contributions."
+    },
+    {
+      "id": "purchases",
+      "from": "government:right@0.25",
+      "to": "businesses:top@0.7",
+      "labelAt": 0.7,
+      "label": [
+        "public purchases {purchases}"
+      ],
+      "value": "purchases"
+    },
+    {
+      "id": "spending",
+      "from": "households:right@0.25",
+      "to": "businesses:left@0.25",
+      "labelAt": 0.32,
+      "label": [
+        "consumption {private_consumption}"
+      ],
+      "value": "private_consumption"
+    },
+    {
+      "id": "loans",
+      "from": "banks:left@0.75",
+      "to": "households:bottom@0.3",
+      "labelAt": 0.55,
+      "label": [
+        "household loans {household_debt}"
+      ],
+      "kind": "stock",
+      "note": "Outstanding at year end, across all lenders."
+    },
+    {
+      "id": "business-credit",
+      "from": "banks:right@0.2",
+      "to": "businesses:bottom@0.25",
+      "labelAt": 0.4,
+      "labelOffset": [
+        10,
+        -46
+      ],
+      "label": [
+        "corporate loans {business_debt}"
+      ],
+      "kind": "stock",
+      "note": "Outstanding at year end, across all lenders."
+    },
+    {
+      "id": "trade",
+      "from": "businesses:bottom@0.7",
+      "to": "rest-of-world:top@0.7",
+      "labelAt": 0.5,
+      "label": [
+        "imports {imports_goods_services}",
+        "exports {exports_goods_services}"
+      ],
+      "value": "imports_goods_services",
+      "both": true,
+      "valueBack": "exports_goods_services"
+    },
+    {
+      "id": "budget-detail",
+      "from": "government:top",
+      "to": "budget:bottom",
+      "kind": "detail"
+    },
+    {
+      "id": "industries-detail",
+      "from": "businesses:right",
+      "to": "industries:left",
+      "kind": "detail"
+    },
+    {
+      "id": "exports-detail",
+      "from": "rest-of-world:bottom@0.3",
+      "to": "exports:top@0.75",
+      "kind": "detail"
+    },
+    {
+      "id": "imports-detail",
+      "from": "rest-of-world:bottom@0.7",
+      "to": "imports:top@0.25",
+      "kind": "detail"
+    },
+    {
+      "id": "mg-hh",
+      "from": "households:bottom@0.12",
+      "to": "mortgages:right@0.12",
+      "kind": "detail"
+    },
+    {
+      "id": "mg-hh-spend",
+      "from": "households:left@0.5",
+      "to": "spending:right@0.45",
+      "kind": "detail"
+    }
+  ],
+  "about": {
+    "intro": [
+      "A focused 2025 edition based on Eurostat national accounts and housing statistics."
+    ],
+    "sources": [
+      {
+        "name": "Eurostat · nama_10_gdp",
+        "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_gdp?geo=FI&time=2025&unit=CP_MEUR"
+      },
+      {
+        "name": "Eurostat · gov_10a_main",
+        "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10a_main?geo=FI&time=2025&unit=MIO_EUR&sector=S13"
+      },
+      {
+        "name": "Eurostat · gov_10a_exp",
+        "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10a_exp?geo=FI&time=2024&unit=MIO_EUR&sector=S13&na_item=TE"
+      },
+      {
+        "name": "Eurostat · nama_10_a10",
+        "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_a10?geo=FI&time=2025&unit=CP_MEUR&na_item=B1G"
+      },
+      {
+        "name": "Eurostat · tenure",
+        "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/ilc_lvho02?geo=FI&time=2025"
+      }
+    ]
+  }
+}

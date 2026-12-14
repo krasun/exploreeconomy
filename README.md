@@ -13,6 +13,7 @@ Countries, each an interactive map of sectors and money flows:
 - **Canada, 2025**: [ExploreEconomy.com/canada](https://ExploreEconomy.com/canada)
 - **Denmark, 2025**: [ExploreEconomy.com/denmark](https://ExploreEconomy.com/denmark)
 - **Estonia, 2025**: [ExploreEconomy.com/estonia](https://ExploreEconomy.com/estonia)
+- **Finland, 2025**: [ExploreEconomy.com/finland](https://ExploreEconomy.com/finland)
 - **France, 2025**: [ExploreEconomy.com/france](https://ExploreEconomy.com/france)
 - **Germany, 2025**: [ExploreEconomy.com/germany](https://ExploreEconomy.com/germany)
 - **Greece, 2025**: [ExploreEconomy.com/greece](https://ExploreEconomy.com/greece)
