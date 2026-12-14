@@ -120,7 +120,7 @@
       "tone": "blue",
       "value": "{revenue}",
       "body": [
-        "Government revenue / GDP in 2024 · {revenue}"
+        "Government revenue / GDP · 2024 · {revenue}"
       ],
       "x": 461,
       "y": -628,
@@ -136,7 +136,7 @@
       "tone": "blue",
       "value": "{spending}",
       "body": [
-        "Government spending / GDP in 2024 · {spending}"
+        "Government spending / GDP · 2024 · {spending}"
       ],
       "x": 785,
       "y": -628,
@@ -152,7 +152,7 @@
       "tone": "blue",
       "value": "{debt}",
       "body": [
-        "Gross public debt / GDP in 2024 · {debt}"
+        "Gross public debt / GDP · 2024 · {debt}"
       ],
       "x": 1109,
       "y": -628,
@@ -168,7 +168,7 @@
       "tone": "blue",
       "value": "{general_government_surplus}",
       "body": [
-        "Surplus in 2024 · {general_government_surplus}"
+        "Surplus · 2024 · {general_government_surplus}"
       ],
       "x": 461,
       "y": -408,
@@ -184,7 +184,7 @@
       "tone": "green",
       "value": "{inflation}",
       "body": [
-        "Consumer price inflation in 2024 · {inflation}"
+        "Consumer price inflation · 2024 · {inflation}"
       ],
       "x": -836,
       "y": 476,
@@ -200,7 +200,7 @@
       "tone": "green",
       "value": "{unemployment}",
       "body": [
-        "Unemployment in 2024 · {unemployment}"
+        "Unemployment · 2024 · {unemployment}"
       ],
       "x": -512,
       "y": 476,
@@ -216,7 +216,7 @@
       "tone": "violet",
       "value": "{growth}",
       "body": [
-        "Real GDP growth in 2024 · {growth}"
+        "Real GDP growth · 2024 · {growth}"
       ],
       "x": 2082,
       "y": 476,
@@ -232,9 +232,9 @@
       "tone": "blue",
       "value": "{x_goods}",
       "body": [
-        "Merchandise exports in 2024 · {x_goods}"
+        "Merchandise exports · 2024 · {x_goods}"
       ],
-      "x": 851,
+      "x": 1013,
       "y": 1360,
       "w": 300,
       "h": 196
@@ -248,10 +248,74 @@
       "tone": "amber",
       "value": "{m_goods}",
       "body": [
-        "Merchandise imports in 2024 · {m_goods}"
+        "Merchandise imports · 2024 · {m_goods}"
       ],
-      "x": 1263,
+      "x": 1425,
       "y": 1360,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "item-detail-wealth",
+      "title": "Top tenth wealth share · 2024",
+      "summary": "WID estimates · net personal wealth of the top 10% of equal-split adults, including extrapolated years. shweal992j, p90p100. TWN, 2024.",
+      "variant": "item",
+      "group": "mortgages",
+      "tone": "green",
+      "value": "{detail_wealth}",
+      "body": [
+        "Top tenth wealth share · 2024 · 2024 · {detail_wealth}"
+      ],
+      "x": -932,
+      "y": 900,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "item-detail-icp",
+      "title": "Actual individual consumption (ICP) · 2021",
+      "summary": "World Bank ICP 2021 · individual consumption including publicly funded services at purchasing power parity TWN, 2021.",
+      "variant": "item",
+      "group": "mortgages",
+      "tone": "green",
+      "value": "{detail_icp}",
+      "body": [
+        "Actual individual consumption (ICP) · 2021 · 2021 · {detail_icp}"
+      ],
+      "x": -608,
+      "y": 900,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "item-detail-labour",
+      "title": "Labour income share · 2024",
+      "summary": "ILOSTAT modelled estimate · Labour income share TWN, 2024.",
+      "variant": "item",
+      "group": "jobs",
+      "tone": "violet",
+      "value": "{detail_labour}",
+      "body": [
+        "Labour income share · 2024 · 2024 · {detail_labour}"
+      ],
+      "x": 2082,
+      "y": 900,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "item-detail-hours",
+      "title": "Output per hour worked · 2024",
+      "summary": "ILOSTAT modelled estimate · Output per hour worked TWN, 2024.",
+      "variant": "item",
+      "group": "jobs",
+      "tone": "violet",
+      "value": "{detail_hours}",
+      "body": [
+        "Output per hour worked · 2024 · 2024 · {detail_hours}"
+      ],
+      "x": 2406,
+      "y": 900,
       "w": 300,
       "h": 196
     }
@@ -306,7 +370,7 @@
       },
       "w": 364,
       "h": 328,
-      "x": 819,
+      "x": 981,
       "y": 1260
     },
     {
@@ -319,8 +383,34 @@
       },
       "w": 364,
       "h": 328,
-      "x": 1231,
+      "x": 1393,
       "y": 1260
+    },
+    {
+      "id": "mortgages",
+      "title": "Household finances and housing",
+      "tone": "green",
+      "layout": {
+        "side": "left",
+        "cols": 2
+      },
+      "w": 688,
+      "h": 328,
+      "x": -964,
+      "y": 800
+    },
+    {
+      "id": "jobs",
+      "title": "Work and productivity",
+      "tone": "violet",
+      "layout": {
+        "side": "right",
+        "cols": 2
+      },
+      "w": 688,
+      "h": 328,
+      "x": 2050,
+      "y": 800
     }
   ],
   "edges": [

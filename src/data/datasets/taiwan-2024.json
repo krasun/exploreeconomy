@@ -164,6 +164,54 @@
       "note": "Derived government revenue less expenditure, shown as an absolute amount for surplus or deficit. Inputs use IMF fiscal ratios and IMF GDP.",
       "derived": true,
       "tier": "estimate"
+    },
+    "detail_wealth": {
+      "value": 61.82000000000001,
+      "unit": "percent",
+      "label": "Top tenth wealth share · 2024",
+      "source": "World Inequality Database · wealth",
+      "url": "https://wid.world/bulk_download/WID_data_TW.csv",
+      "note": "WID estimates · net personal wealth of the top 10% of equal-split adults, including extrapolated years. shweal992j, p90p100. TWN, 2024.",
+      "period": "2024",
+      "derived": false,
+      "tier": "estimate",
+      "measure": "ratio"
+    },
+    "detail_icp": {
+      "value": 33060.9203688759,
+      "unit": "PPP $/person",
+      "label": "Actual individual consumption (ICP) · 2021",
+      "source": "World Bank ICP · icp",
+      "url": "https://api.worldbank.org/v2/sources/90/country/all/series/9020000/time/yr2021/classification/PCAP.PP/data?format=json&per_page=500",
+      "note": "World Bank ICP 2021 · individual consumption including publicly funded services at purchasing power parity TWN, 2021.",
+      "period": "2021",
+      "derived": false,
+      "tier": "official",
+      "measure": "ratio"
+    },
+    "detail_labour": {
+      "value": 51.902,
+      "unit": "percent",
+      "label": "Labour income share · 2024",
+      "source": "ILOSTAT · labour",
+      "url": "https://rplumber.ilo.org/data/indicator/?id=SDG_1041_NOC_RT_A&format=.csv",
+      "note": "ILOSTAT modelled estimate · Labour income share TWN, 2024.",
+      "period": "2024",
+      "derived": false,
+      "tier": "official",
+      "measure": "ratio"
+    },
+    "detail_hours": {
+      "value": 67.4,
+      "unit": "2021 PPP $",
+      "label": "Output per hour worked · 2024",
+      "source": "ILOSTAT · hours",
+      "url": "https://rplumber.ilo.org/data/indicator/?id=GDP_2HRW_NOC_NB_A&format=.csv",
+      "note": "ILOSTAT modelled estimate · Output per hour worked TWN, 2024.",
+      "period": "2024",
+      "derived": false,
+      "tier": "official",
+      "measure": "ratio"
     }
   },
   "caveats": [
