@@ -435,13 +435,7 @@ def generate(i, n, t, cur):
     choices = ["industry", "services", "agriculture"]
     lead = max(choices, key=lambda k: f.get(k, {}).get("value", 0))
     stop = "item-" + lead if lead in f else "businesses"
-    tour = dict(
-        title=t
-        + " · "
-        + (f[lead]["label"] if lead in f else "GDP")
-        + ", trade and residents",
-        nodes=[stop, "item-x-goods", "households"],
-    )
+    tour = dict(title=tour_title(f), nodes=[stop, "item-x-goods", "households"])
     p = data / "canvases" / (s + ".json")
     save(
         p,
@@ -477,3 +471,19 @@ def generate(i, n, t, cur):
 
 for item, cur in zip(new, currencies, strict=True):
     generate(*item, cur)
+
+
+def tour_title(f):
+    """A tour title stated by the data: the largest branch's share of GDP, then the largest goods-export category."""
+    gdp = f.get("gdp_nominal", {}).get("value")
+    parts = []
+    lead = max(["industry", "services", "agriculture"], key=lambda k: f.get(k, {}).get("value") or 0)
+    if gdp and f.get(lead, {}).get("value"):
+        parts.append(f"{f[lead]['label']} {round(f[lead]['value'] / gdp * 100)}% of GDP")
+    cats = [(k, f[k]["value"]) for k in ("fuel", "food", "manufactures") if f.get(k, {}).get("value") is not None]
+    if cats:
+        k, v = max(cats, key=lambda kv: kv[1])
+        parts.append(f"{k} {round(v)}% of goods exports")
+    elif gdp and f.get("exports", {}).get("value"):
+        parts.append(f"exports {round(f['exports']['value'] / gdp * 100)}% of GDP")
+    return " · ".join(parts) or "GDP, trade and residents"
