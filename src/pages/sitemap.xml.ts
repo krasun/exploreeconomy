@@ -17,10 +17,10 @@ export const GET: APIRoute = ({ site }) => {
   const pages = [
     { path: '/', files: ['src/data', 'src/pages/index.astro'] },
     { path: '/methodology', files: ['src/pages/methodology.astro'] },
-    ...canvases.map((c) => ({
-      path: `/${c.canvas.slug}`,
+    ...canvases.flatMap((c) => ['', '/read', '/data'].map(section => ({
+      path: `/${c.canvas.slug}${section}`,
       files: [`src/data/canvases/${c.canvas.slug}.json`, `src/data/datasets/${c.canvas.dataset}.json`],
-    })),
+    }))),
   ];
   const urls = pages
     .map(({ path, files }) => {

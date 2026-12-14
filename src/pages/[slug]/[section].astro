@@ -1,0 +1,74 @@
+---
+import Base from '../../layouts/Base.astro';
+import { canvases, type RenderCanvas } from '../../lib/load';
+import { formatFigure, toText } from '../../lib/format';
+import '../../styles/home.css';
+import '../../styles/guide.css';
+
+export function getStaticPaths() {
+  return canvases.flatMap(data => ['read','data'].map(section => ({
+    params: { slug: data.canvas.slug, section }, props: { data },
+  })));
+}
+const { canvas, dataset, nodes, groups, lenses } = Astro.props.data as RenderCanvas;
+const path = '/' + canvas.slug;
+const dataPage = Astro.params.section === 'data';
+const title = canvas.title + ' · ' + (dataset.referencePeriod?.label ?? dataset.year);
+const figures = Object.entries(dataset.figures);
+const text = (s:string) => toText(s);
+---
+<Base title={title + (dataPage ? ' economic data and sources' : ' economy explained')} bodyClass="page"
+  canonical={path + '/' + Astro.params.section} image={'/og/'+canvas.slug+'.png'}
+  description={dataPage ? `Search and download ${figures.length} figures for ${canvas.title} with units, observation periods and source links.` : canvas.description}>
+  <main class="home guide">
+    <nav><a href="/">Economies</a><a href={path}>Map</a><a href={path+'/read'} aria-current={!dataPage?'page':undefined}>Read</a><a href={path+'/data'} aria-current={dataPage?'page':undefined}>Data</a></nav>
+    <h1>{title}</h1>
+    {dataPage ? <>
+      <p>Search by figure, unit, period or source. Values use {dataset.currency.code} unless the unit specifies another currency. Downloads include all figures.</p>
+      <p class="links"><a download href={path+'/figures.csv'}>Download CSV</a><a download href={path+'/figures.json'}>Download JSON</a></p>
+      <input type="search" id="search" aria-label="Search figures" placeholder="Search figures and sources" />
+      <small role="status" id="count">{figures.length} figures</small>
+      <section class="paper">
+        {figures.map(([key,v]) => <details id={key}>
+          <summary><span class="fig">{text(formatFigure(v,dataset))}</span>{v.label || key}</summary>
+          <small>{key} · {v.value} {v.unit} · {v.period} · {v.tier ?? 'official'}{v.derived && ' · derived'}{v.status!=='unspecified' && ' · '+v.status}</small>
+          <p>{v.basis}</p><p>{v.note}</p><a href={v.url}>{v.source} ↗</a>
+        </details>)}
+      </section>
+    </> : <>
+      <p>{canvas.description} Select a topic to open it on the map. Figures use {dataset.currency.code}, with dates and calculations in the data view.</p>
+      <nav>{groups.map(g=><a href={'#'+g.id}>{g.title}</a>)}</nav>
+      <h2>Where to start</h2>
+      <div class="paper">{lenses.map(l=><p><a href={path+'?view='+l.id+'#lens:'+l.id}>{l.title} →</a></p>)}</div>
+      {[{id:'sectors',title:'The five sectors'},...groups].map(g=><section id={g.id}>
+        <h2>{g.title}</h2>
+        <div class="paper">{nodes.filter(n=>!n.lens && (n.group ?? 'sectors')===g.id).map(n=>
+          <details open={!n.group}>
+            <summary>{n.title} {n.valueText && ' · '+text(n.valueText)}</summary>
+            <p><strong>{text(n.summaryText)}</strong></p>
+            {n.peopleText && <p>{text(n.peopleText)}</p>}
+            {n.bodyText.map(t=><p>{text(t)}</p>)}
+            {n.statsText.map(s=><div>{s.label} · <strong>{text(s.value)}</strong></div>)}
+            <p class="links"><a href={path+'#node:'+n.id}>Show on map</a>{n.refs[0] && <a href={path+'/data#'+n.refs[0]}>View source data</a>}</p>
+          </details>)}</div>
+      </section>)}
+      <h2>Reading notes</h2>{[...new Set([...(canvas.about?.caveats ?? []),...dataset.caveats])].map(t=><p>{t}</p>)}
+    </>}
+    <footer><a href="/methodology">Methodology and corrections</a></footer>
+  </main>
+</Base>
+<script>
+  const input = document.querySelector<HTMLInputElement>('#search');
+  if (input) {
+    const rows = [...document.querySelectorAll('details')].map(el => ({ el, text: el.textContent!.toLowerCase() }));
+    const filter = () => {
+      const q = input.value.trim().toLowerCase();
+      let count = 0;
+      for (const r of rows) if (!(r.el.hidden = !r.text.includes(q))) count++;
+      document.getElementById('count')!.textContent = count + (count === 1 ? ' figure' : ' figures');
+    };
+    input.addEventListener('input', filter);
+    const target = document.getElementById(location.hash.slice(1));
+    if (target instanceof HTMLDetailsElement) { target.open = true; target.scrollIntoView(); }
+  }
+</script>
