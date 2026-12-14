@@ -15,9 +15,9 @@ const rows = canvases.map(({ canvas, caption, dataset }) => ({
 }));
 // the home page shares the first country's social image
 const homeImage = rows.find((c) => c.og)?.og;
-const description = 'Interactive maps of how money moves through an economy, from official open data.';
+const description = 'Interactive maps of how money moves through an economy, using public statistics, industry data and estimates.';
 // the meta description names every country, so searches for a country's economy can match the home page too
-const metaDescription = `Interactive maps of how money moves through ${rows.length} economies, from official open data: ${rows.map((r) => r.title).join(', ')}.`;
+const metaDescription = `Interactive maps of how money moves through ${rows.length} economies using public statistics and estimates: ${rows.map((r) => r.title).join(', ')}.`;
 ---
 <Base title={`${SITE_NAME}: interactive maps of how money moves through an economy`} description={metaDescription} canonical="/" image={homeImage} bodyClass="page">
   <main class="home">

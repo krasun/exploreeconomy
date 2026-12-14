@@ -2,8 +2,8 @@
 
 **[ExploreEconomy.com](https://ExploreEconomy.com)** shows how money moves through a country's economy:
 between households, businesses, government, banks and the rest of the world, and down into the budget,
-industries, trade, household spending and mortgages. Every number is from official open data for one year,
-and every figure links to its source.
+industries, trade, household spending and mortgages. Each map has a reference period. Sources include official statistics, industry data and estimates.
+Figures link to sources and may use different observation periods.
 
 Countries, each an interactive map of sectors and money flows:
 
@@ -62,7 +62,7 @@ Two cards exist only in this view (marked *AI*). Every figure has a source; non-
 ## Run it locally
 
 A static [Astro](https://astro.build) site. Everything on the map comes from config files;
-every number comes from one open-data dataset for a single reference year.
+each country has a dataset of sourced figures and calculations.
 
 ```sh
 npm install
@@ -194,4 +194,4 @@ A lens is a second story told over the same map, switched on from a header butto
 
 ## License
 
-[MIT](LICENSE). The license covers the code and the configs in this repository. The figures come from the official sources linked next to each one, and those sources' own terms apply to the data.
+[MIT](LICENSE). The license covers the code and the configs in this repository. The figures come from the sources linked next to each one, and those sources' own terms apply to the data.

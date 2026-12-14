@@ -50,6 +50,6 @@ const flowLine = (e: (typeof edges)[number]) =>
   <ul>
     {(canvas.about?.sources ?? []).map((s) => <li><a href={s.url}>{s.name}</a>{s.what && `: ${s.what}`}</li>)}
   </ul>
-  <p>{sources.length} figures, each from official open data for {ds.year}. Dollar amounts use {sym(ds.currency.symbol)}{ds.usdRate.toFixed(3)} per $1.</p>
+  <p>{sources.length} figures from public statistics, industry sources and calculations. Periods vary by figure. {ds.currency.code !== 'USD' && <>Dollar amounts use {sym(ds.currency.symbol)}{ds.usdRate.toFixed(3)} per $1.</>}</p>
   <p>Made by <a href="https://dmytrokrasun.com">Dmytro Krasun</a>.</p>
 </article>
