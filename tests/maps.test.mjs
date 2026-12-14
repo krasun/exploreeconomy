@@ -162,7 +162,7 @@ test('each regional directory and localized profile has a language and direction
       const page=html(lang+slug);
       assert.ok(page.includes('lang="'+lang+'" dir="'+dir+'"'));
       assert.equal(page.match(/rel="alternate"/g)?.length,8);
-      if(slug) assert.equal(page.match(/<dt>/g)?.length,72);
+      if(slug) assert.equal(page.match(/<dt[ >]/g)?.length,72);
       assert.doesNotMatch(page,/\bundefined\b|\bNaN\b/);
     }
   }
