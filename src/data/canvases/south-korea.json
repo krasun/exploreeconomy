@@ -13,12 +13,12 @@
       "y": 0,
       "w": 470,
       "h": 210,
-      "summary": "Central government, 243 local governments and the social security funds, including the National Pension fund",
+      "summary": "Central and local government and the social security funds, including the National Pension fund",
       "body": [
-        "In 2025 general government took in {general_government_total_revenue} and spent {general_government_total_expenditure}, a deficit of {general_government_deficit} ({general_government_deficit_pct_gdp} of GDP) in the national accounts. That figure is flattered by the pension fund's surplus: the government's own target measure, the managed fiscal balance, which leaves out the social security funds, was {managed_fiscal_balance} ({managed_fiscal_balance_pct_gdp} of GDP).",
-        "National debt was {gross_public_debt}, {gross_public_debt_pct_gdp} of GDP: low next to most rich countries, though rising fast as spending on pensions and health grows. Counting the National Pension fund's assets, government is a net lender: its financial assets exceed its debts by {general_government_net_financial_assets}.",
-        "National taxes brought in {national_tax_revenue}: income tax {income_tax_total} (of which {income_tax_on_wages} withheld on wages), corporate tax {corporate_tax} and VAT {vat}. Corporate tax jumped as Samsung and SK hynix profits recovered. With local taxes and social contributions ({government_actual_social_contributions}) the tax burden was {tax_burden_pct_gdp} of GDP, low for the OECD.",
-        "National Health Insurance, one single insurer for everyone, is government too: the {social_transfers_in_kind_purchased} it and long-term care insurance paid to mostly private hospitals, clinics, pharmacies and care homes is government spending."
+        "In 2025 general government took in {general_government_total_revenue} and spent {general_government_total_expenditure}, a deficit of {general_government_deficit} ({general_government_deficit_pct_gdp} of GDP) in the national accounts, after a surplus of {social_security_funds_net_lending} in the social security funds. The government's own target measure, the managed fiscal balance, which leaves out the social security funds, was {managed_fiscal_balance} ({managed_fiscal_balance_pct_gdp} of GDP).",
+        "National debt was {gross_public_debt}, {gross_public_debt_pct_gdp} of GDP. Counting the National Pension fund's assets, government's financial assets exceed its liabilities by {general_government_net_financial_assets}.",
+        "National taxes brought in {national_tax_revenue}: income tax {income_tax_total} (of which {income_tax_on_wages} withheld on wages), corporate tax {corporate_tax} and VAT {vat}. With local taxes and social contributions ({government_actual_social_contributions}) the tax burden was {tax_burden_pct_gdp} of GDP.",
+        "National Health Insurance is part of government too: the {social_transfers_in_kind_purchased} it and long-term care insurance paid to hospitals, clinics, pharmacies and care homes is government spending."
       ],
       "stats": [
         {
@@ -78,7 +78,7 @@
           "note": "if all spent"
         }
       ],
-      "effectsNote": "Per won of government consumption (public services, health insurance care, defence). Ratios computed here from the Bank of Korea's 2024 input-output table (33 sectors, the latest), including supply chains; jobs are head counts per ₩1bn (employees and the self-employed) at 2024 prices, about 1.4 times that per US$1m.",
+      "effectsNote": "Per won of government consumption (public services, health insurance care, defence). Ratios computed here from the Bank of Korea's 2024 input-output table (33 sectors, the latest), including supply chains; jobs are head counts per ₩1bn (employees and the self-employed) at 2024 prices.",
       "people": "{emp_public_services} in public administration, education, health and care"
     },
     {
@@ -89,11 +89,11 @@
       "y": 420,
       "w": 470,
       "h": 220,
-      "summary": "They work, spend, pay taxes and contributions, and borrow heavily for homes and jeonse deposits",
+      "summary": "They work, spend, pay taxes and contributions, and borrow for homes and jeonse deposits",
       "body": [
-        "{population_mean} people live in South Korea in {households_total} households, {one_person_household_share} of them one person living alone. {employed_persons} work; {self_employed_persons} are self-employed, one of the highest shares in the OECD, many running small restaurants, shops and taxis, and {temporary_employees} are on temporary contracts.",
-        "Households and non-profits spent {private_consumption}, {private_consumption%gdp_nominal} of GDP, a low share by international standards: firms and exports carry the economy. They saved {household_saving_rate} of their income.",
-        "They owe {household_debt} in household credit, {household_debt_pct_gdp} of GDP, among the highest in the world, {household_housing_debt} of it for homes and jeonse deposits. On top, landlord households hold about {jeonse_deposits_owed_total_est} of tenants' jeonse and rent deposits that they must pay back: a private, interest-free loan system found nowhere else.",
+        "{population_mean} people live in South Korea in {households_total} households, {one_person_household_share} of them one person living alone. {employed_persons} work; {self_employed_persons} are self-employed and {temporary_employees} are on temporary contracts.",
+        "Households and non-profits spent {private_consumption}, {private_consumption%gdp_nominal} of GDP. They saved {household_saving_rate} of their income.",
+        "They owe {household_debt} in household credit, {household_debt_pct_gdp} of GDP, {household_housing_debt} of it for homes and jeonse deposits. On top, landlord households hold about {jeonse_deposits_owed_total_est} of tenants' jeonse and rent deposits that they must pay back (our estimate).",
         "Wealth is mostly property: {hh_property_share_assets} of the average household's assets are real estate. Net worth of households was {household_net_worth} at the end of 2025."
       ],
       "stats": [
@@ -153,7 +153,7 @@
           "value": "{private_consumption*io_import_content_private_consumption}"
         }
       ],
-      "effectsNote": "Per won households spend. Ratios computed here from the Bank of Korea's 2024 input-output table (33 sectors, the latest), including supply chains; jobs are head counts per ₩1bn (employees and the self-employed) at 2024 prices, about 1.4 times that per US$1m. Imported and domestic parts of each product are split in proportion to its import share (estimate).",
+      "effectsNote": "Per won households spend. Ratios computed here from the Bank of Korea's 2024 input-output table (33 sectors, the latest), including supply chains; jobs are head counts per ₩1bn (employees and the self-employed) at 2024 prices. Imported and domestic parts of each product are split in proportion to its import share (estimate).",
       "people": "{employed_persons} employed of {population_mean} people"
     },
     {
@@ -164,11 +164,11 @@
       "y": 420,
       "w": 470,
       "h": 220,
-      "summary": "From chaebol giants (Samsung, SK, Hyundai, LG) to {self_employed_persons} self-employed in shops, restaurants and cabs",
+      "summary": "Business groups such as Samsung, SK, Hyundai and LG, smaller firms and {self_employed_persons} self-employed",
       "body": [
         "Businesses paid {compensation_of_employees_business_sector} to employees, including employers' contributions. Their operating surplus, including the income of the self-employed, was {gross_operating_surplus_and_mixed_income}.",
-        "A handful of family-controlled groups, the chaebol, dominate exports, research and the stock market: Samsung Electronics alone sold {samsung_revenue_2025} in 2025 and SK hynix {skhynix_revenue_2025}. Most people, though, work in small firms that pay far less: average pay in hotels and restaurants is {wage_accommodation_food} against {wage_hightech} in chips and electronics.",
-        "Manufacturing makes {va_manufacturing_share_pct} of value added, one of the highest shares among rich countries, and chips drove 2025: manufacturing supplied {manufacturing_contribution_growth} of the year's {gdp_real_growth} real growth while construction investment fell {construction_investment_growth}."
+        "Samsung Electronics sold {samsung_revenue_2025} in 2025 and SK hynix {skhynix_revenue_2025} (company accounts). Average pay in hotels and restaurants is {wage_accommodation_food} against {wage_hightech} in chips and electronics.",
+        "Manufacturing makes {va_manufacturing_share_pct} of value added. Manufacturing supplied {manufacturing_contribution_growth} of the year's {gdp_real_growth} real growth while construction investment fell {construction_investment_growth}."
       ],
       "stats": [
         {
@@ -215,7 +215,7 @@
           "note": "head counts, 2024 prices"
         }
       ],
-      "effectsNote": "Per won of fixed investment (factories, equipment, buildings). Ratios computed here from the Bank of Korea's 2024 input-output table (33 sectors, the latest), including supply chains; jobs are head counts per ₩1bn (employees and the self-employed) at 2024 prices, about 1.4 times that per US$1m.",
+      "effectsNote": "Per won of fixed investment (factories, equipment, buildings). Ratios computed here from the Bank of Korea's 2024 input-output table (33 sectors, the latest), including supply chains; jobs are head counts per ₩1bn (employees and the self-employed) at 2024 prices.",
       "people": "{employed_persons} at work in all industries"
     },
     {
@@ -228,9 +228,9 @@
       "h": 210,
       "summary": "Banks and co-ops lend for homes and firms; the National Pension fund invests {pension_fund_assets}",
       "body": [
-        "The Bank of Korea cut its base rate from 3.00% to {policy_rate_year_end} in the first half of 2025 and then held it, worried that cheaper money would push up Seoul flat prices and household debt. New bank home loans cost {mortgage_rate_new_dec_2025} in December 2025, jeonse loans {jeonse_loan_rate_dec_2025}.",
-        "Banks hold {household_loans_banks} of household loans; savings banks, credit unions and farm and fishery co-ops another {household_loans_nonbank_depository}, and insurers, card firms and state lenders {household_loans_other_fin}. Deposit takers lent {business_bank_credit} to firms, and more of it to real estate ({credit_real_estate}) than to any other industry, factories included.",
-        "The National Pension fund, the world's third-largest, held {pension_fund_assets} ({pension_assets_pct_gdp} of GDP) at the end of 2025 and returned {nps_return_2025} as Korean shares soared on the chip boom. It belongs to government in the accounts but invests like a market player, more than half of it abroad."
+        "The Bank of Korea's base rate ended 2025 at {policy_rate_year_end}. New bank home loans cost {mortgage_rate_new_dec_2025} in December 2025, jeonse loans {jeonse_loan_rate_dec_2025}.",
+        "Banks hold {household_loans_banks} of household loans; savings banks, credit unions and farm and fishery co-ops another {household_loans_nonbank_depository}, and insurers, card firms and state lenders {household_loans_other_fin}. Deposit takers lent {business_bank_credit} to firms: the most to manufacturing ({credit_manufacturing}), then real estate ({credit_real_estate}).",
+        "The National Pension fund held {pension_fund_assets} ({pension_assets_pct_gdp} of GDP) at the end of 2025 and returned {nps_return_2025}. It belongs to government in the accounts but invests through markets."
       ],
       "stats": [
         {
@@ -271,9 +271,9 @@
       "h": 210,
       "summary": "Buys {exports_goods_services} of Korean goods and services, {exports_share_gdp} of GDP, and sells {imports_goods_services} to Korea",
       "body": [
-        "Korea lives off exports. Customs counted a record {exports_goods_customs_total} of goods exports in 2025, first time above $700bn, with a trade surplus of about $78bn. Semiconductors were {exports_semiconductors_share} of them as AI data centres bought high-bandwidth memory.",
-        "China ({exports_goods_share_china}) and the US ({exports_goods_share_us}) are the two biggest markets, both shrinking as a share. US tariffs of 25% on Korean cars from April 2025 were cut to {us_tariff_cars} in a November deal for which Korea pledged {us_investment_pledge} of US investment. Korea now runs a trade deficit with China ({trade_balance_china}) and a big surplus with the US ({trade_surplus_us}).",
-        "Unlike many small open economies, Korea earns more abroad than it pays: net income from abroad was {net_income_received_gdp} of GDP, from Korean factories in China, Vietnam and the US and the National Pension fund's foreign assets. The current-account surplus was {current_account_balance}; Koreans invested {country_fdi_abroad} directly abroad, foreigners {fdi_into_country} in Korea."
+        "Customs counted {exports_goods_customs_total} of goods exports in 2025, up {exports_goods_growth_2025}, and a goods trade surplus of {trade_balance_goods_2025}. Semiconductors were {exports_semiconductors_share} of them.",
+        "China takes {exports_goods_share_china} of goods exports and the US {exports_goods_share_us}. Under the 2025 tariff deal the US tariff on Korean cars is {us_tariff_cars}, and Korea pledged {us_investment_pledge} of investment in the US. Korea runs a trade deficit with China ({trade_balance_china}) and a surplus with the US ({trade_surplus_us}).",
+        "Korea earns more income abroad than it pays: net income from abroad was {net_income_received_gdp} of GDP. The current-account surplus was {current_account_balance}; Koreans invested {country_fdi_abroad} directly abroad, foreigners {fdi_into_country} in Korea."
       ],
       "stats": [
         {
@@ -320,7 +320,7 @@
           "note": "head counts, 2024 prices"
         }
       ],
-      "effectsNote": "Per won of exports. Ratios computed here from the Bank of Korea's 2024 input-output table (33 sectors, the latest), including supply chains; jobs are head counts per ₩1bn (employees and the self-employed) at 2024 prices, about 1.4 times that per US$1m. Exports are treated as wholly Korean-made (re-exports are small).",
+      "effectsNote": "Per won of exports. Ratios computed here from the Bank of Korea's 2024 input-output table (33 sectors, the latest), including supply chains; jobs are head counts per ₩1bn (employees and the self-employed) at 2024 prices. Exports are treated as wholly Korean-made.",
       "people": "{exports_goods_share_china} of goods exports go to China, {exports_goods_share_us} to the US"
     },
     {
@@ -335,9 +335,9 @@
       "value": "{budget_welfare}",
       "summary": "Pensions, the basic pension, jobless pay, livelihood aid, child benefits",
       "body": [
-        "Most of it, {split_welfare_transfers_households}, is cash: the National Pension, pensions of civil servants, soldiers and teachers, the tax-funded basic pension for the poorer 70% of over-65s, unemployment benefit and livelihood aid.",
-        "Long-term care insurance paid {split_welfare_in_kind_care} for care homes and home helpers. Welfare is still small for a rich country, but grows fastest of all functions as the population ages.",
-        "{nps_beneficiaries} people draw a National Pension; the average old-age pension is only {nps_avg_old_age_pension}."
+        "Most of it, {split_welfare_transfers_households}, is cash: the National Pension, pensions of civil servants, soldiers and teachers, the tax-funded basic pension, unemployment benefit and livelihood aid.",
+        "Long-term care insurance paid {split_welfare_in_kind_care} for care homes and home helpers.",
+        "{nps_beneficiaries} people draw a National Pension; the average old-age pension is {nps_avg_old_age_pension}."
       ],
       "share": "budget_welfare/budget_total",
       "effects": [
@@ -365,8 +365,8 @@
       "value": "{budget_health}",
       "summary": "National Health Insurance paying hospitals, clinics and pharmacies",
       "body": [
-        "Almost all of it, {split_health_in_kind_care}, is care that the single National Health Insurance Service pays for: hospitals, clinics and pharmacies, nine in ten of them private. On this map it flows to the care providers in public services.",
-        "Households pay another {cons_health} out of pocket in co-payments and uncovered treatment, one of the highest private shares in the OECD (see household spending)."
+        "Almost all of it, {split_health_in_kind_care}, is care that the single National Health Insurance Service pays for: hospitals, clinics and pharmacies. On this map it flows to the care providers in public services.",
+        "Households pay another {cons_health} out of pocket in co-payments and uncovered treatment (see household spending)."
       ],
       "share": "budget_health/budget_total",
       "effectsNote": "Split by type of spending: Bank of Korea national accounts, general government 2024 (the latest by function).",
@@ -387,8 +387,8 @@
       "value": "{budget_education}",
       "summary": "Teachers, schools and universities, childcare and school meals",
       "body": [
-        "Mostly teachers' pay ({split_education_wages}): schools are funded by a fixed share of national taxes passed to provincial education offices. Benefits ({split_education_transfers_households}) are scholarships, childcare and free school meals.",
-        "Families spend another {cons_education} on private education, much of it on hagwon cram schools, one reason couples say they cannot afford children."
+        "Pay is the largest part ({split_education_wages}), ahead of purchases ({split_education_purchases}). Benefits ({split_education_transfers_households}) are scholarships, childcare and free school meals.",
+        "Families spend another {cons_education} on private education, including hagwon cram schools."
       ],
       "share": "budget_education/budget_total",
       "effectsNote": "Split by type of spending: Bank of Korea national accounts, general government 2024 (the latest by function).",
@@ -408,7 +408,7 @@
       "value": "{budget_public_order}",
       "summary": "Ministries, local offices, police, courts, fire services",
       "body": [
-        "General public services without interest, plus police, courts, prisons and fire services. About half is pay ({split_public_order_wages}).",
+        "General public services without interest, plus police, courts, prisons and fire services. More than half is pay ({split_public_order_wages}).",
         "Transfers between levels of government are netted out: this is what all of general government spends, not the central budget."
       ],
       "share": "budget_public_order/budget_total",
@@ -429,8 +429,7 @@
       "value": "{budget_infrastructure}",
       "summary": "Roads, rail, ports, R&D, farm and industry support",
       "body": [
-        "Investment in roads, railways and ports came to {budget_economic_investment_2024}; transfers and grants for R&D, industry, SMEs, farms and fisheries another {budget_economic_transfers_2024}, and subsidies {split_infrastructure_transfers_business}.",
-        "Korea spends more here than most OECD countries, a legacy of state-led industrialisation."
+        "Investment in roads, railways and ports came to {budget_economic_investment_2024}; transfers and grants for R&D, industry, SMEs, farms and fisheries another {budget_economic_transfers_2024}, and subsidies {split_infrastructure_transfers_business}."
       ],
       "share": "budget_infrastructure/budget_total",
       "effectsNote": "Split by type of spending: Bank of Korea national accounts, general government 2024 (the latest by function).",
@@ -468,10 +467,10 @@
       "x": 417,
       "y": -408,
       "value": "{budget_defense}",
-      "summary": "Armed forces facing North Korea, with conscription",
+      "summary": "Armed forces, equipment and defence research",
       "body": [
-        "Defence in the national accounts, 2024. The Ministry of National Defense's 2025 budget was {defense_expenditure}, {defense_pct_gdp} of GDP, high for a rich country; the 2026 budget rises 8%.",
-        "Pay is low because most soldiers are conscripts serving 18 months; equipment ({split_defense_purchases} of purchases and investment) goes largely to Korean makers (Hanwha, Hyundai Rotem, KAI), whose own arms exports boomed."
+        "Defence in the national accounts, 2024. The Ministry of National Defense's 2025 budget was {defense_expenditure}, {defense_pct_gdp} of GDP.",
+        "Purchases and investment ({split_defense_purchases}) are larger than pay ({split_defense_wages})."
       ],
       "share": "budget_defense/budget_total",
       "effectsNote": "Split by type of spending: Bank of Korea national accounts, general government 2024 (the latest by function).",
@@ -491,7 +490,7 @@
       "value": "{budget_interest}",
       "summary": "Interest on government bonds",
       "body": [
-        "Interest on government bonds, mostly to Korean banks, insurers and the National Pension fund. Low by international standards ({interest_share_of_spending} of 2025 spending), because debt is moderate and rates were low."
+        "Interest on government bonds and loans: {interest_share_of_spending} of general-government spending in 2025."
       ],
       "share": "budget_interest/budget_total",
       "effectsNote": "Split by type of spending: Bank of Korea national accounts, general government 2024 (the latest by function).",
@@ -509,10 +508,10 @@
       "x": 1153,
       "y": -628,
       "value": "{total_fertility_rate}",
-      "summary": "children per woman in 2025, the lowest fertility rate in the world; {births_2025} babies were born",
+      "summary": "children per woman in 2025; {births_2025} babies were born",
       "body": [
-        "Korea's fertility rate fell to 0.72 in 2023, the lowest ever recorded for a country, and recovered a little to {total_fertility_rate} in 2025 as the large early-1990s cohorts married. Seoul is lowest at {seoul_fertility_rate}. Replacement is about 2.1.",
-        "Only {births_2025} babies were born, about a third of the early-1990s number. Mothers' average age is {mother_avg_age_birth}. Housing costs, long hours, cram-school costs and women's career penalty are the usual explanations."
+        "Korea's fertility rate was {total_fertility_rate} in 2025; in Seoul it was {seoul_fertility_rate}.",
+        "{births_2025} babies were born. Mothers' average age is {mother_avg_age_birth}."
       ],
       "stats": [
         {
@@ -542,10 +541,9 @@
       "x": 1477,
       "y": -628,
       "value": "{aged_65_share}",
-      "summary": "of the population on 1 November 2025: Korea became a \"super-aged\" society",
+      "summary": "of the population on 1 November 2025",
       "body": [
-        "{aged_65_persons} people are 65 or older, up 0.6 million in one year. No rich country is ageing faster: by the 2040s Korea is projected to be the oldest in the OECD.",
-        "Old-age poverty is the highest in the OECD, because the National Pension started only in 1988 and many of today's elderly paid in little."
+        "{aged_65_persons} people are 65 or older."
       ],
       "people": "{aged_65_persons} aged 65+",
       "w": 300,
@@ -563,8 +561,7 @@
       "value": "{pension_fund_assets}",
       "summary": "{pension_assets_pct_gdp} of GDP at the end of 2025; it returned {nps_return_2025}",
       "body": [
-        "The world's third-largest pension fund earned {nps_gain_2025} in 2025, its best year, as Korean shares returned {nps_domestic_equity_return_2025}. Workers pay {nps_contribution_rate_2025} of pay, half from the employer.",
-        "Contributions still exceed pensions, but ageing reverses that: before the 2025 reform the fund was projected to run out in the mid-2050s. The reform raises contributions by half a point a year to 13% from 2026 and the replacement rate to 43%, delaying depletion by about a decade.",
+        "The fund earned {nps_gain_2025} in 2025; its Korean shares returned {nps_domestic_equity_return_2025}. Contributions are {nps_contribution_rate_2025} of pay.",
         "In the national accounts it is part of government: its surplus ({social_security_funds_net_lending}) shrinks the general-government deficit."
       ],
       "stats": [
@@ -601,7 +598,6 @@
       "value": "{nps_beneficiaries}",
       "summary": "draw a National Pension; the average old-age pension is {nps_avg_old_age_pension}",
       "body": [
-        "Most get far less than they need, so the tax-funded basic pension (about ₩340,000 a month for a single person) tops up the poorer 70% of over-65s, and many keep working: Korea's over-65 employment rate is the highest in the OECD.",
         "Social security funds paid {social_security_benefits_paid_ssf} in cash benefits in 2025; all government cash benefits were {social_transfers_to_households}."
       ],
       "people": "{nps_beneficiaries} beneficiaries",
@@ -618,9 +614,9 @@
       "x": 1477,
       "y": -408,
       "value": "{one_person_household_share}",
-      "summary": "of households are one person, a record {one_person_households}",
+      "summary": "of households are one person, {one_person_households}",
       "body": [
-        "{households_total} households in 2025, still growing while the population stalls: more people live alone, many of them elderly widows and young workers in Seoul's studio flats (one-room)."
+        "{households_total} households in 2025, {one_person_households} of them one person living alone."
       ],
       "people": "{one_person_households} one-person households",
       "w": 300,
@@ -638,8 +634,7 @@
       "value": "{employment_rate}",
       "summary": "of people 15 and over work; unemployment {unemployment_rate}",
       "body": [
-        "{employed_persons} people work, {employed_women} of them women. {wage_workers} are employees and {self_employed_persons} self-employed, plus {unpaid_family_workers} unpaid family workers.",
-        "Labour supply is shrinking: the working-age population peaked in 2019, and growth now depends on older workers, women and a slowly rising number of foreign workers."
+        "{employed_persons} people work, {employed_women} of them women. {wage_workers} are employees and {self_employed_persons} self-employed, plus {unpaid_family_workers} unpaid family workers."
       ],
       "people": "{employed_persons} employed",
       "w": 300,
@@ -655,10 +650,10 @@
       "x": 2082,
       "y": 31,
       "value": "{va_hightech}",
-      "summary": "Samsung, SK hynix and suppliers; {va_hightech_share_pct} of value added, part of manufacturing",
+      "summary": "Chipmakers such as Samsung and SK hynix, and suppliers; {va_hightech_share_pct} of value added, part of manufacturing",
       "body": [
-        "Computer, electronic and optical products, mostly memory chips. Value added rose {va_hightech_growth_nominal} in a year as AI data centres bought high-bandwidth memory (HBM) and memory prices quadrupled during the year.",
-        "It is part of manufacturing and is not added to the total. {employees_hightech} people worked in it in 2024; average pay is {wage_hightech}, against {wage_total} across all industries, swollen by record profit-sharing bonuses at SK hynix.",
+        "Computer, electronic and optical products, including memory chips. Value added rose {va_hightech_growth_nominal} in a year.",
+        "It is part of manufacturing and is not added to the total. {employees_hightech} people worked in it in 2024; average pay is {wage_hightech}, against {wage_total} across all industries.",
         "Chip plants need few workers per won: {io_jobs_per_bn_industry_chips_electronics} of output against {io_jobs_per_bn_industry_wholesale} in trade."
       ],
       "share": "va_hightech/va_total",
@@ -719,8 +714,7 @@
       "value": "{va_manufacturing}",
       "summary": "Chips, cars, ships, chemicals, steel, batteries; {va_manufacturing_share_pct} of value added",
       "body": [
-        "The biggest industry by far. Besides chips ({va_hightech}): transport equipment, cars and ships ({va_mfg_transport_equipment}), chemicals ({va_mfg_chemicals}), machinery ({va_mfg_machinery}), electrical equipment including batteries ({va_mfg_electrical}) and steel ({va_mfg_basic_metals}).",
-        "Chemicals and steel struggle against Chinese overcapacity; shipyards are booming on LNG carriers and US naval demand; carmakers shifted to hybrids and US plants under tariffs."
+        "The biggest industry by far. Besides chips ({va_hightech}): transport equipment, cars and ships ({va_mfg_transport_equipment}), chemicals ({va_mfg_chemicals}), machinery ({va_mfg_machinery}), electrical equipment including batteries ({va_mfg_electrical}) and steel ({va_mfg_basic_metals})."
       ],
       "share": "va_manufacturing/va_total",
       "stats": [
@@ -788,8 +782,7 @@
       "value": "{va_public_services}",
       "summary": "Administration and defence, education, health and social care",
       "body": [
-        "Public administration and defence ({va_public_admin_defence}), education ({va_education}) and health and social work ({va_health_social}). Hospitals and care homes are mostly private but paid by National Health Insurance; private universities and hagwon are here too.",
-        "Health and care is the fastest-growing employer as the population ages."
+        "Public administration and defence ({va_public_admin_defence}), education ({va_education}) and health and social work ({va_health_social}). Public and private hospitals, care homes, universities and hagwon are all here."
       ],
       "share": "va_public_services/va_total",
       "stats": [
@@ -847,9 +840,9 @@
       "x": 2082,
       "y": 251,
       "value": "{va_wholesale_retail}",
-      "summary": "Trading arms of the chaebol, Coupang, department stores and corner shops",
+      "summary": "Wholesalers, online retailers such as Coupang, department stores and corner shops",
       "body": [
-        "Wholesale and retail trade. Online retail (Coupang, Naver) keeps squeezing small shops, many run by the self-employed."
+        "Wholesale and retail trade, online and in shops."
       ],
       "share": "va_wholesale_retail/va_total",
       "stats": [
@@ -969,7 +962,7 @@
       "value": "{va_real_estate}",
       "summary": "Rents, including the imputed rent of owner-occupiers, agents and developers",
       "body": [
-        "Most of it is the rent owner-occupiers would pay themselves, which the accounts impute. Real-estate firms borrowed {credit_real_estate} from deposit takers, more than all of manufacturing, much of it for small landlords' buildings and project finance."
+        "Includes the rent owner-occupiers would pay themselves, which the accounts impute. Real-estate firms borrowed {credit_real_estate} from deposit takers, second only to manufacturing ({credit_manufacturing})."
       ],
       "share": "va_real_estate/va_total",
       "stats": [
@@ -1027,9 +1020,9 @@
       "x": 2082,
       "y": 471,
       "value": "{va_finance}",
-      "summary": "Banks (KB, Shinhan, Hana, Woori), insurers, card firms, brokers",
+      "summary": "Banks such as KB, Shinhan, Hana and Woori, insurers, card firms, brokers",
       "body": [
-        "Banks, insurers, card companies and securities firms; the four big financial groups earn most of their profit from household lending."
+        "Banks, insurers, card companies and securities firms."
       ],
       "share": "va_finance/va_total",
       "stats": [
@@ -1087,9 +1080,9 @@
       "x": 2406,
       "y": 471,
       "value": "{va_info_comm}",
-      "summary": "Naver, Kakao, games, telecoms, K-pop and drama studios",
+      "summary": "Platforms such as Naver and Kakao, games, telecoms, music and drama studios",
       "body": [
-        "Telecoms ({va_telecom}) and publishing, broadcasting, film, software and information services ({va_publishing_it}). Korea is one of few countries with its own big search and messaging platforms (Naver, Kakao) and a large games industry (Nexon, Krafton, NCSoft)."
+        "Telecoms ({va_telecom}) and publishing, broadcasting, film, software and information services ({va_publishing_it})."
       ],
       "share": "va_info_comm/va_total",
       "stats": [
@@ -1149,7 +1142,7 @@
       "value": "{va_construction}",
       "summary": "Apartment blocks, plants and infrastructure; in a slump",
       "body": [
-        "Construction investment fell {construction_investment_growth} in real terms in 2025, the deepest drop in decades, after project-finance troubles at builders and fewer housing starts outside Seoul."
+        "Construction investment fell {construction_investment_growth} in real terms in 2025."
       ],
       "share": "va_construction/va_total",
       "stats": [
@@ -1207,9 +1200,9 @@
       "x": 2082,
       "y": 691,
       "value": "{va_transport}",
-      "summary": "Shipping (HMM), Korean Air, logistics, buses and taxis",
+      "summary": "Shipping lines such as HMM, airlines such as Korean Air, logistics, buses and taxis",
       "body": [
-        "Shipping lines, airlines, ports (Busan is one of the world's largest container ports), trucking, delivery and taxis."
+        "Shipping lines, airlines, ports, trucking, delivery and taxis."
       ],
       "share": "va_transport/va_total",
       "stats": [
@@ -1307,9 +1300,9 @@
       "x": 2730,
       "y": 691,
       "value": "{va_accommodation_food}",
-      "summary": "Fried-chicken shops, cafés and hotels; many self-employed",
+      "summary": "Restaurants, fried-chicken shops, cafés and hotels",
       "body": [
-        "Korea has one of the highest numbers of restaurants per person in the OECD; many are run by retirees with their severance pay, and many close within a few years. Pay is the lowest of any industry."
+        "Pay is the lowest of any industry on this map: {wage_accommodation_food} on average, against {wage_total} across all industries."
       ],
       "share": "va_accommodation_food/va_total",
       "stats": [
@@ -1367,9 +1360,9 @@
       "x": 2082,
       "y": 911,
       "value": "{va_mining_energy}",
-      "summary": "KEPCO power, gas, water and waste; nuclear about a third of power",
+      "summary": "Power companies such as KEPCO, gas, water and waste",
       "body": [
-        "Electricity, gas, water and waste ({va_utilities}), plus a little mining. Korea imports almost all its fuel; the state-run KEPCO kept power prices below cost after 2022 and built up large debts."
+        "Electricity, gas, water and waste ({va_utilities}), plus a little mining ({va_mining}). Korea imported {imports_energy} of oil, gas and coal in 2025."
       ],
       "share": "va_mining_energy/va_total",
       "stats": [
@@ -1407,9 +1400,9 @@
       "x": 2406,
       "y": 911,
       "value": "{va_agriculture}",
-      "summary": "Rice, vegetables, livestock and fishing; mostly older farmers",
+      "summary": "Rice, vegetables, livestock and fishing",
       "body": [
-        "Small family farms, heavily protected and subsidised. The average farmer is over 65. Pay is not in the wage survey; the all-industry figure is shown."
+        "Pay is not in the wage survey; the all-industry figure is shown."
       ],
       "share": "va_agriculture/va_total",
       "stats": [
@@ -1447,10 +1440,9 @@
       "x": 203,
       "y": 1350,
       "value": "{exports_semiconductors}",
-      "summary": "{exports_semiconductors_share} of goods exports, a record, on AI memory demand",
+      "summary": "{exports_semiconductors_share} of goods exports, up {exports_semiconductors_growth_2025} in 2025",
       "body": [
-        "Memory chips from Samsung and SK hynix: DRAM, NAND and high-bandwidth memory (HBM) stacked next to Nvidia's AI processors. Exports rose 22% and the price of a standard DDR5 chip quadrupled during the year.",
-        "Most go to China, Taiwan, Vietnam and Hong Kong for assembly into phones, servers and AI accelerators; chips were exempt from the US reciprocal tariff."
+        "Memory chips such as DRAM, NAND and high-bandwidth memory (HBM), and other chips. Exports rose {exports_semiconductors_growth_2025} in 2025."
       ],
       "share": "exports_semiconductors/exports_goods_customs_total",
       "w": 300,
@@ -1466,9 +1458,9 @@
       "x": 527,
       "y": 1350,
       "value": "{exports_cars}",
-      "summary": "a record despite US tariffs: hybrids and used cars up, exports to the US down",
+      "summary": "passenger cars, new and used",
       "body": [
-        "Hyundai and Kia (and GM Korea). Exports to the US, the biggest market, fell about 13% under a 25% tariff from April, cut to {us_tariff_cars} from November; hybrids rose 30%, electric cars fell 14%. Car parts added {exports_auto_parts}."
+        "Carmakers such as Hyundai and Kia. Under the 2025 tariff deal the US tariff on Korean cars is {us_tariff_cars}. Car parts added {exports_auto_parts}."
       ],
       "share": "exports_cars/exports_goods_customs_total",
       "w": 300,
@@ -1486,7 +1478,7 @@
       "value": "{exports_machinery}",
       "summary": "construction machinery, engines, factory equipment",
       "body": [
-        "General machinery, from excavators to chip-making equipment parts. Electrical equipment such as power transformers, booming on grid and data-centre demand, added a record {exports_electrical_equipment}."
+        "General machinery, from excavators to engines. Electrical equipment such as power transformers added {exports_electrical_equipment}."
       ],
       "share": "exports_machinery/exports_goods_customs_total",
       "w": 300,
@@ -1504,7 +1496,7 @@
       "value": "{exports_petroleum_products}",
       "summary": "refined fuels, plus {exports_petrochemicals} of petrochemicals",
       "body": [
-        "Korea imports crude oil and exports refined fuels from Ulsan, Yeosu and Seosan, among the world's largest refineries. Petrochemicals fell 11% under Chinese overcapacity and are being restructured."
+        "Korea imports crude oil ({imports_crude_oil}) and exports refined fuels ({exports_petroleum_products})."
       ],
       "share": "exports_petroleum_products/exports_goods_customs_total",
       "w": 300,
@@ -1520,9 +1512,9 @@
       "x": 203,
       "y": 1570,
       "value": "{exports_ships}",
-      "summary": "LNG carriers and offshore plants, highest since 2018",
+      "summary": "LNG carriers, other ships and offshore plants",
       "body": [
-        "HD Hyundai, Samsung Heavy and Hanwha Ocean build most of the world's LNG carriers. Ships are paid in instalments and counted when delivered, so 2025 reflects orders at the high prices of 2022-23. US-Korea shipbuilding cooperation (MASGA) is part of the tariff deal."
+        "Ships are paid in instalments and counted in exports when delivered."
       ],
       "share": "exports_ships/exports_goods_customs_total",
       "w": 300,
@@ -1538,10 +1530,8 @@
       "x": 527,
       "y": 1570,
       "value": "{exports_steel}",
-      "summary": "POSCO and Hyundai Steel; down 9% under US tariffs and Chinese competition",
-      "body": [
-        "Steel faces a 50% US tariff and cheap Chinese steel; exports fell 9%."
-      ],
+      "summary": "Steelmakers such as POSCO and Hyundai Steel",
+      "body": [],
       "share": "exports_steel/exports_goods_customs_total",
       "w": 300,
       "h": 196
@@ -1556,10 +1546,8 @@
       "x": 851,
       "y": 1570,
       "value": "{exports_batteries}",
-      "summary": "down 12%: production moved to US and European plants",
-      "body": [
-        "LG Energy Solution, Samsung SDI and SK On are among the world's biggest battery makers, but most of their output is now made abroad, near car plants in the US, Poland and Hungary, so exports from Korea shrink."
-      ],
+      "summary": "rechargeable batteries made in Korea",
+      "body": [],
       "share": "exports_batteries/exports_goods_customs_total",
       "w": 300,
       "h": 196
@@ -1574,10 +1562,8 @@
       "x": 1175,
       "y": 1570,
       "value": "{exports_cosmetics}",
-      "summary": "cosmetics, both records; food and farm products {exports_food_agri}",
-      "body": [
-        "Cosmetics rose 12% and food (ramyeon, snacks, laver) 7% on the pull of Korean pop culture. Small next to chips, but made by smaller firms."
-      ],
+      "summary": "of cosmetics; food and farm products {exports_food_agri}",
+      "body": [],
       "share": "exports_cosmetics/exports_goods_customs_total",
       "w": 300,
       "h": 196
@@ -1592,9 +1578,9 @@
       "x": 203,
       "y": 1790,
       "value": "{exports_to_china}",
-      "summary": "the largest market, {exports_goods_share_china} of goods exports, shrinking",
+      "summary": "the largest market, {exports_goods_share_china} of goods exports",
       "body": [
-        "Mostly chips and materials for factories, many of them Korean-owned. China now makes more of these inputs itself, and Korea bought {imports_from_cn} from China, more than it sold: a trade deficit of {trade_balance_china}."
+        "Korea bought {imports_from_cn} from China, more than it sold: a trade deficit of {trade_balance_china}."
       ],
       "share": "exports_to_china/exports_goods_customs_total",
       "w": 300,
@@ -1610,9 +1596,9 @@
       "x": 527,
       "y": 1790,
       "value": "{exports_to_us}",
-      "summary": "{exports_goods_share_us} of goods exports; down 4% under tariffs",
+      "summary": "{exports_goods_share_us} of goods exports",
       "body": [
-        "Cars, chips, machinery and batteries. The trade surplus with the US ({trade_surplus_us}) put Korea in the line of 2025 tariffs; the deal settled on 15% tariffs and {us_investment_pledge} of Korean investment in the US."
+        "Korea's goods trade surplus with the US was {trade_surplus_us}. Under the 2025 tariff deal Korea pledged {us_investment_pledge} of investment in the US, and the US tariff on Korean cars is {us_tariff_cars}."
       ],
       "share": "exports_to_us/exports_goods_customs_total",
       "w": 300,
@@ -1648,7 +1634,7 @@
       "value": "{exports_tourism}",
       "summary": "spending by visitors in Korea, below what Koreans spend abroad",
       "body": [
-        "Visitors from China, Japan, Taiwan and the US, drawn by K-pop, dramas and beauty; still less than Koreans spend travelling ({svc_imp_travel})."
+        "Less than Koreans spend travelling abroad ({svc_imp_travel})."
       ],
       "w": 300,
       "h": 196
@@ -1663,7 +1649,7 @@
       "x": 203,
       "y": 2010,
       "value": "{svc_exp_transport}",
-      "summary": "freight and fares earned abroad by HMM, Korean Air and others",
+      "summary": "freight and fares earned abroad by Korean shipping lines and airlines",
       "body": [
         "Sea transport {svc_exp_sea_transport}, air {svc_exp_air_transport}."
       ],
@@ -1697,9 +1683,9 @@
       "x": 1587,
       "y": 1350,
       "value": "{imports_energy}",
-      "summary": "{imports_energy_share} of goods imports; Korea has almost no fuel of its own",
+      "summary": "{imports_energy_share} of goods imports",
       "body": [
-        "Crude oil {imports_crude_oil} (mostly from Saudi Arabia and the Middle East), LNG {imports_gas}, coal {imports_coal}. Cheaper oil cut the bill by 13% in 2025."
+        "Crude oil {imports_crude_oil}, LNG {imports_gas}, coal {imports_coal}."
       ],
       "share": "imports_energy/imports_goods_customs_total",
       "w": 300,
@@ -1715,10 +1701,8 @@
       "x": 1911,
       "y": 1350,
       "value": "{hightech_goods_imports}",
-      "summary": "chips Korea does not make: logic, processors, analogue",
-      "body": [
-        "Korea makes memory but imports most processors and other chips, from Taiwan, China and Japan, for phones, PCs and cars, and memory for assembly."
-      ],
+      "summary": "processors, logic, analogue and memory chips",
+      "body": [],
       "share": "hightech_goods_imports/imports_goods_customs_total",
       "w": 300,
       "h": 196
@@ -1733,9 +1717,9 @@
       "x": 2235,
       "y": 1350,
       "value": "{imports_chip_equipment}",
-      "summary": "up 17%: tools for new memory fabs",
+      "summary": "tools for chip fabs",
       "body": [
-        "Lithography machines from ASML in the Netherlands, and US and Japanese etching and deposition tools, for the fabs being built at Pyeongtaek and Yongin."
+        "Lithography, etching and deposition tools."
       ],
       "share": "imports_chip_equipment/imports_goods_customs_total",
       "w": 300,
@@ -1786,7 +1770,7 @@
       "value": "{imports_from_cn}",
       "summary": "the largest supplier, {imports_goods_share_china} of goods imports",
       "body": [
-        "Battery materials, chemicals, steel, electronics and consumer goods. The US supplied {imports_from_us} ({imports_goods_share_us}), Japan {imports_from_jp}."
+        "The US supplied {imports_from_us} ({imports_goods_share_us}), Japan {imports_from_jp}."
       ],
       "w": 300,
       "h": 196
@@ -1819,7 +1803,7 @@
       "value": "{svc_imp_travel}",
       "summary": "spending by Koreans abroad, above what visitors spend in Korea",
       "body": [
-        "Japan, Vietnam and Southeast Asia are favourite destinations; the travel deficit was about $13bn."
+        "Koreans spent {svc_imp_travel} abroad; foreign visitors spent {exports_tourism} in Korea."
       ],
       "w": 300,
       "h": 196
@@ -1835,9 +1819,7 @@
       "y": 1790,
       "value": "{svc_imp_ip_charges}",
       "summary": "paid for foreign patents, software and brands",
-      "body": [
-        "Chip, phone and car makers pay for US and European patents and software licences."
-      ],
+      "body": [],
       "w": 300,
       "h": 196
     },
@@ -1885,7 +1867,7 @@
       "value": "{svc_imp_processing}",
       "summary": "paid to factories abroad that process Korean-owned parts",
       "body": [
-        "Korean firms pay their own plants in Vietnam, China and elsewhere to assemble phones and electronics from parts they still own."
+        "Fees paid to factories abroad for assembling goods from Korean-owned parts: {svc_imp_processing}."
       ],
       "w": 300,
       "h": 196
@@ -1902,7 +1884,7 @@
       "value": "{cons_housing}",
       "summary": "rent, imputed rent of owners, power, gas and water",
       "body": [
-        "Mostly the rent owner-occupiers would pay themselves, imputed in the accounts. Jeonse tenants pay no monthly rent but tie up a large deposit; the accounts impute a rent for them too."
+        "Includes the rent owner-occupiers would pay themselves, imputed in the accounts. Jeonse tenants pay no monthly rent but tie up a large deposit; the accounts impute a rent for them too."
       ],
       "share": "cons_housing/cons_domestic_territory",
       "w": 300,
@@ -1919,9 +1901,7 @@
       "y": 31,
       "value": "{cons_food_bev_tobacco}",
       "summary": "groceries, alcohol and cigarettes",
-      "body": [
-        "Food prices are high: much farm produce is protected from imports."
-      ],
+      "body": [],
       "share": "cons_food_bev_tobacco/cons_domestic_territory",
       "w": 300,
       "h": 196
@@ -1937,9 +1917,7 @@
       "y": 31,
       "value": "{cons_restaurants_hotels}",
       "summary": "eating out, delivery, cafés and hotels",
-      "body": [
-        "Koreans eat out and order delivery more than most; an industry crowded with small owners."
-      ],
+      "body": [],
       "share": "cons_restaurants_hotels/cons_domestic_territory",
       "w": 300,
       "h": 196
@@ -1987,9 +1965,7 @@
       "y": 251,
       "value": "{cons_finance_insurance}",
       "summary": "insurance premiums and bank fees",
-      "body": [
-        "Koreans hold many private health and life insurance policies on top of the public system."
-      ],
+      "body": [],
       "share": "cons_finance_insurance/cons_domestic_territory",
       "w": 300,
       "h": 196
@@ -2006,7 +1982,7 @@
       "value": "{cons_health}",
       "summary": "co-payments, medicines, uncovered treatment",
       "body": [
-        "Out-of-pocket spending on top of National Health Insurance, a high share by OECD standards."
+        "Out-of-pocket spending on top of National Health Insurance."
       ],
       "share": "cons_health/cons_domestic_territory",
       "w": 300,
@@ -2039,9 +2015,7 @@
       "y": 471,
       "value": "{cons_education}",
       "summary": "hagwon, tutoring, tuition",
-      "body": [
-        "Spending on cram schools and tutoring for school pupils alone is about ₩29tn a year; most children attend a hagwon."
-      ],
+      "body": [],
       "share": "cons_education/cons_domestic_territory",
       "w": 300,
       "h": 196
@@ -2056,7 +2030,7 @@
       "x": -1160,
       "y": 691,
       "value": "{cons_clothing_footwear}",
-      "summary": "much of it imported",
+      "summary": "clothes and shoes",
       "body": [],
       "share": "cons_clothing_footwear/cons_domestic_territory",
       "w": 300,
@@ -2142,7 +2116,7 @@
       "value": "{seoul_apt_avg_price_dec_2025}",
       "summary": "average Seoul flat in December 2025, up from {seoul_apt_avg_price_dec_2024} a year before",
       "body": [
-        "KB's survey average passed ₩1.5bn for the first time; the official REB index rose {seoul_apt_price_growth_2025_reb} in 2025, the most since 2006, led by Gangnam. Prices outside the capital region barely moved, and the gap between the dearest and cheapest fifth of Seoul flats reached a record {seoul_apt_top_bottom_ratio} times.",
+        "The official REB index for Seoul flats rose {seoul_apt_price_growth_2025_reb} in 2025. The dearest fifth of Seoul flats cost {seoul_apt_top_bottom_ratio} the price of the cheapest fifth on average (KB).",
         "An average Seoul flat costs {mortgage_years_pay_total} of average pay."
       ],
       "w": 300,
@@ -2161,7 +2135,7 @@
       "summary": "owed at the end of 2025, {household_debt_pct_gdp} of GDP",
       "body": [
         "Housing loans, mortgages plus jeonse loans, are {household_housing_debt}; the rest is credit loans, deposit-backed loans and card purchases. It rose {household_debt_increase_2025} in 2025.",
-        "On the BIS-style core-debt measure households owe {household_debt_gdp_core} of GDP, among the highest anywhere, though falling slowly since 2021."
+        "On the BIS-style core-debt measure households owe {household_debt_gdp_core} of GDP."
       ],
       "share": "household_housing_debt/household_debt",
       "w": 300,
@@ -2179,8 +2153,8 @@
       "value": "{jeonse_deposits_owed_avg_2025}",
       "summary": "tenant deposits held per household, {jeonse_share_of_hh_liabilities} of all household debts",
       "body": [
-        "Jeonse tenants hand the landlord a lump sum, often 50-80% of the home's price, instead of paying rent, and get it back when they leave. Landlords use it to buy more homes: a private, interest-free loan that never shows up in bank statistics.",
-        "Across all households that is roughly {jeonse_deposits_owed_total_est} (our rough estimate). When prices fall, landlords cannot repay; the 2022-23 'jeonse fraud' wave left thousands of tenants unpaid."
+        "Jeonse tenants hand the landlord a lump sum instead of paying rent, and get it back when they leave. The deposits are not part of household credit.",
+        "Across all households that is roughly {jeonse_deposits_owed_total_est} (our rough estimate)."
       ],
       "w": 300,
       "h": 196
@@ -2197,7 +2171,7 @@
       "value": "{jeonse_loans_banks}",
       "summary": "lent by banks to tenants to pay jeonse deposits",
       "body": [
-        "Most of it guaranteed by state agencies; from October 2025 one-home owners' jeonse loans count towards their debt-service limit. New jeonse loans cost {jeonse_loan_rate_dec_2025}."
+        "New jeonse loans cost {jeonse_loan_rate_dec_2025}."
       ],
       "w": 300,
       "h": 196
@@ -2214,7 +2188,7 @@
       "value": "{household_mortgage_debt_banks}",
       "summary": "of housing loans held by commercial banks",
       "body": [
-        "Savings banks and co-ops hold {household_housing_debt_nonbank}, insurers, state funds and others {household_housing_debt_other_fin}. Most Korean mortgages are amortising, and a growing share are fixed-rate."
+        "Savings banks and co-ops hold {household_housing_debt_nonbank}, insurers, state funds and others {household_housing_debt_other_fin}."
       ],
       "w": 300,
       "h": 196
@@ -2231,7 +2205,7 @@
       "value": "{policy_home_loans}",
       "summary": "Bogeumjari, Didimdol and newborn-family loans",
       "body": [
-        "Cheap loans from the Korea Housing Finance Corporation and the Housing and Urban Fund for first-time buyers, newlyweds and families with a new baby, a pro-natalist policy that also fed the 2024-25 debt rise."
+        "Loans from the Korea Housing Finance Corporation and the Housing and Urban Fund for first-time buyers, newlyweds and families with a new baby."
       ],
       "w": 300,
       "h": 196
@@ -2248,7 +2222,7 @@
       "value": "{new_mortgages}",
       "summary": "rise in housing loans in 2025",
       "body": [
-        "The stock of housing loans grew by this much after repayments. Gross new lending is several times larger but not published as a total."
+        "The stock of housing loans grew by this much after repayments. Gross new lending is larger but not published as a total."
       ],
       "w": 300,
       "h": 196
@@ -2263,9 +2237,9 @@
       "x": -608,
       "y": 1775,
       "value": "{max_ltv_rule}",
-      "summary": "maximum loan-to-value in Seoul and 12 nearby cities since October 2025",
+      "summary": "maximum loan-to-value in regulated areas, all of Seoul from October 2025",
       "body": [
-        "From June 2025 a mortgage in the Seoul region was capped at {mortgage_cap_capital_area}; in October all of Seoul became a regulated area, with loan-to-value cut from 70% to 40% and caps of ₩400m on homes over ₩1.5bn and ₩200m over ₩2.5bn. Buyers must also live in the flat (land-transaction permits)."
+        "A mortgage in the Seoul region is capped at {mortgage_cap_capital_area} for homes up to ₩1.5bn."
       ],
       "w": 300,
       "h": 196
@@ -2282,7 +2256,7 @@
       "value": "{mortgage_rate_new_dec_2025}",
       "summary": "on new bank home loans, December 2025; base rate {policy_rate_year_end}",
       "body": [
-        "Home-loan rates averaged {mortgage_rate_avg_2025} in 2025, following the base-rate cuts with a lag."
+        "Home-loan rates averaged {mortgage_rate_avg_2025} in 2025."
       ],
       "w": 300,
       "h": 196
@@ -2315,9 +2289,7 @@
       "y": 1995,
       "value": "{youth_owner_occupier_share_2024}",
       "summary": "of households headed by 19-34-year-olds live in their own home (2024)",
-      "body": [
-        "Down from 14.6% a year before: young people rent, mostly small studios, and many put off marriage and children until they can afford a flat."
-      ],
+      "body": [],
       "w": 300,
       "h": 196
     },
@@ -2336,9 +2308,9 @@
       "value": "{exports_semiconductors}",
       "summary": "of chip exports in 2025; SK hynix earned {skhynix_operating_profit_2025} of operating profit",
       "body": [
-        "AI reaches Korea first through memory. Every Nvidia AI accelerator needs stacks of high-bandwidth memory (HBM), and SK hynix makes about {skhynix_hbm_share} of it; Samsung and SK hynix together make most of the world's DRAM.",
+        "SK hynix makes about {skhynix_hbm_share} of high-bandwidth memory (HBM), the memory used in AI accelerators (Counterpoint).",
         "SK hynix's sales rose to {skhynix_revenue_2025} and its operating profit to {skhynix_operating_profit_2025}, more than all of Samsung Electronics ({samsung_operating_profit_2025}). Samsung's chip division sold {samsung_ds_revenue_2025}.",
-        "Their profits come back to the state as corporate tax (national corporate tax rose to {corporate_tax}), to staff as record bonuses, and to the National Pension fund and millions of small investors through soaring share prices.",
+        "National corporate tax brought in {corporate_tax} in 2025, and the National Pension fund returned {nps_return_2025}.",
         "Company accounts, not national statistics."
       ],
       "stats": [
@@ -2377,11 +2349,11 @@
       "w": 300,
       "h": 196,
       "value": "{imports_chip_equipment}",
-      "summary": "of chip-making tools imported in 2025, up 17%",
+      "summary": "of chip-making tools imported in 2025",
       "body": [
-        "Memory fabs run on foreign machines: ASML lithography from the Netherlands and US and Japanese etching and deposition tools. Korea paid {svc_imp_ip_charges} in licences and royalties and imported {hightech_goods_imports} of chips it does not make.",
-        "Part of the chip money is invested abroad: Korean direct investment abroad was {country_fdi_abroad} in 2025, including Samsung's fab in Texas and SK hynix's packaging plant in Indiana, and the tariff deal pledges {us_investment_pledge} more in the US.",
-        "Unlike in many countries, most of the profit stays with Korean-controlled firms, though dividends also go to foreign shareholders (income paid to foreign direct investors was {fdi_income_payments})."
+        "Korea paid {svc_imp_ip_charges} in licences and royalties and imported {hightech_goods_imports} of semiconductors.",
+        "Korean direct investment abroad was {country_fdi_abroad} in 2025, and the tariff deal pledges {us_investment_pledge} more in the US.",
+        "Income paid to foreign direct investors was {fdi_income_payments}."
       ],
       "stats": [
         {
@@ -2440,7 +2412,7 @@
         "government_purchases_from_businesses",
         "social_transfers_in_kind_purchased"
       ],
-      "note": "Intermediate consumption and investment, plus health and long-term care insurance paying private hospitals, clinics, pharmacies and care homes."
+      "note": "Intermediate consumption and investment, plus health and long-term care insurance paying hospitals, clinics, pharmacies and care homes."
     },
     {
       "id": "business-taxes",
@@ -2569,7 +2541,7 @@
         "{net_income_received_gdp} of GDP"
       ],
       "value": "net_factor_income_abroad",
-      "note": "Primary income received {primary_income_received_abroad}, paid {primary_income_paid_abroad}: dividends from Korean factories abroad and returns on the pension fund's and insurers' foreign assets."
+      "note": "Primary income received {primary_income_received_abroad}, paid {primary_income_paid_abroad}: dividends, interest and other investment income."
     },
     {
       "id": "fdi",
@@ -2582,7 +2554,7 @@
         "{country_fdi_abroad}"
       ],
       "value": "country_fdi_abroad",
-      "note": "Korean firms building plants abroad, increasingly in the US (chips, batteries, cars). Foreigners invested {fdi_into_country} in Korea."
+      "note": "Korean firms buying and building companies and plants abroad. Foreigners invested {fdi_into_country} in Korea."
     },
     {
       "id": "budget-detail",
@@ -2887,7 +2859,7 @@
       "kind": "detail",
       "reveal": true,
       "label": [
-        "pays for most public services"
+        "pays for public services"
       ]
     },
     {
@@ -3367,7 +3339,7 @@
       "kind": "detail",
       "reveal": true,
       "label": [
-        "tools for new fabs"
+        "tools for chip fabs"
       ]
     },
     {
@@ -3397,7 +3369,7 @@
       "kind": "detail",
       "reveal": true,
       "label": [
-        "now a deficit {trade_balance_china}"
+        "deficit {trade_balance_china}"
       ]
     },
     {
@@ -3670,7 +3642,7 @@
     {
       "id": "ageing",
       "title": "Ageing",
-      "subtitle": "Fewest births in the world, pensions · 2025",
+      "subtitle": "Births, older people and pensions · 2025",
       "tone": "amber",
       "layout": {
         "side": "top",
@@ -3894,12 +3866,12 @@
     ],
     "caveats": [
       "Budget by function is for 2024, the latest year the Bank of Korea splits by function and type; all other government flows are 2025.",
-      "Korea has three deficit measures; the map's flows use the national-accounts deficit (₩60.1 trillion, 2.2% of GDP), which the National Pension fund's surplus shrinks. The government's own target, the managed fiscal balance, was a deficit of ₩104.2 trillion (3.9% of GDP).",
+      "Korea has three deficit measures; the map's flows use the national-accounts deficit, which the social security funds' surplus shrinks. The government's own target, the managed fiscal balance, shows a larger deficit; the Government card shows both.",
       "Industry pay bills are estimates (2025 value added × 2024 compensation share); the 2025 table by industry is not yet out.",
       "Jeonse deposits owed to tenants are a private loan system outside the banks; the national total shown is a rough survey-based estimate.",
       "Ripple effects are computed here from the Bank of Korea's 2024 input-output table, splitting imported and domestic parts of each product in proportion. Jobs are shown per ₩1bn because a won is small.",
       "Seoul flat prices are KB Kookmin Bank survey data (industry), shown with the official REB index rise.",
-      "Money is converted to dollars at ₩1,422 per dollar, the 2025 average of the Bank of Korea's daily rates."
+      "Money is converted to dollars at the 2025 average of the Bank of Korea's daily rates."
     ]
   },
   "lenses": [
@@ -4176,7 +4148,7 @@
             }
           ],
           "body": [
-            "Most exposed jobs here are teachers, doctors and nurses, whom AI is more likely to help than replace. Left out of the what-if totals: public services are measured by what they cost."
+            "Exposed jobs here include teachers, doctors and nurses, counted as likely helped. Left out of the what-if totals: public services are measured by what they cost."
           ]
         },
         "i-hightech": {
@@ -4195,14 +4167,14 @@
             }
           ],
           "body": [
-            "Shown with the manufacturing exposure; chip makers employ more engineers than the factory average, so the true share is likely higher. Left out of the what-if totals because it is part of manufacturing."
+            "Shown with the manufacturing exposure; there is no separate estimate for chips. Left out of the what-if totals because it is part of manufacturing."
           ]
         },
         "households": {
           "bar": "ai_exposed_share_total",
           "barText": "{ai_exposed_persons_total} workers in AI-exposed jobs · {ai_exposed_share_total}",
           "body": [
-            "By our estimate {ai_exposed_share_total} of workers are in jobs highly exposed to AI; the Bank of Korea, with a finer index, puts it at {ai_exposed_share_bok}. It finds {ai_helped_share_bok} likely helped and {ai_replace_share_bok} at risk of replacement or lower pay, mostly clerks; women, the young and graduates are the most exposed."
+            "By our estimate {ai_exposed_share_total} of workers are in jobs highly exposed to AI; the Bank of Korea, with a finer index, puts it at {ai_exposed_share_bok}. It finds {ai_helped_share_bok} likely helped and {ai_replace_share_bok} at risk of replacement or lower pay."
           ],
           "stats": [
             {
@@ -4229,7 +4201,7 @@
         },
         "government": {
           "body": [
-            "Earned income tax on pay in exposed jobs is about {ai_income_tax_exposed} (estimate). The state put {ai_national_program_budget} into AI in the 2025 supplementary budget, mostly GPUs and talent, and plans about {ai_budget_2026} for 2026."
+            "Earned income tax on pay in exposed jobs is about {ai_income_tax_exposed} (estimate). The state put {ai_national_program_budget} into AI in the 2025 supplementary budget and plans about {ai_budget_2026} for 2026."
           ],
           "stats": [
             {
@@ -4254,8 +4226,8 @@
             "x-chips"
           ],
           "body": [
-            "The biggest AI money reaching Korea is not start-up funding but orders for memory chips: chip exports hit {exports_semiconductors} in 2025, {exports_semiconductors_share} of goods exports, and chips and electronics value added rose {va_hightech_growth_nominal}.",
-            "SK hynix, the leading HBM maker, earned {skhynix_operating_profit_2025} of operating profit. Korean start-ups raised {ai_capital_raised_2025} of venture money, about {ai_core_capital_2025} of it for AI companies, among them AI-chip designers Rebellions and FuriosaAI."
+            "Chip exports reached {exports_semiconductors} in 2025, {exports_semiconductors_share} of goods exports, and chips and electronics value added rose {va_hightech_growth_nominal}.",
+            "SK hynix earned {skhynix_operating_profit_2025} of operating profit. Korean start-ups raised {ai_capital_raised_2025} of venture money, about {ai_core_capital_2025} of it for AI companies such as the AI-chip designers Rebellions and FuriosaAI."
           ],
           "stats": [
             {
@@ -4288,8 +4260,8 @@
             "banks"
           ],
           "body": [
-            "Chips and electronics pay {wage_hightech} on average, against {wage_total} across the economy, swollen by record bonuses. But chip plants employ few: {io_jobs_per_bn_industry_chips_electronics} of output, a third of trade's.",
-            "Corporate tax rose to {corporate_tax}, and the chip rally lifted Korean shares, giving the National Pension fund a {nps_return_2025} return. Only {ai_firms_using_2022} of Korean firms used AI in 2022, {ai_firms_using_info_comm_2022} in ICT; large firms are far ahead ({ai_large_firms_using_ibm} in an IBM survey)."
+            "Chips and electronics pay {wage_hightech} on average, against {wage_total} across the economy. Chip plants employ few: {io_jobs_per_bn_industry_chips_electronics} of output, against {io_jobs_per_bn_industry_wholesale} in trade.",
+            "Corporate tax brought in {corporate_tax}, and the National Pension fund returned {nps_return_2025}. Only {ai_firms_using_2022} of Korean firms used AI in 2022, {ai_firms_using_info_comm_2022} in ICT; {ai_large_firms_using_ibm} of large firms said they used AI in a 2023 IBM survey."
           ],
           "stats": [
             {
@@ -4320,7 +4292,7 @@
           ],
           "body": [
             "Memory fabs need imported tools ({imports_chip_equipment} in 2025) and licences ({svc_imp_ip_charges}); each won of chip output needs {io_import_content_industry_chips_electronics} of imports along the supply chain.",
-            "Part of the profit is reinvested abroad, as US tariffs and subsidies pull fabs and battery plants to America ({country_fdi_abroad} of direct investment abroad, plus the {us_investment_pledge} pledge)."
+            "Korean direct investment abroad was {country_fdi_abroad}, and Korea pledged {us_investment_pledge} of investment in the US."
           ],
           "stats": [
             {
@@ -4345,7 +4317,7 @@
           ],
           "body": [
             "By our estimate {ai_exposed_share_total} of workers, about {ai_exposed_persons_total} people, are in jobs highly exposed to AI; the Bank of Korea finds {ai_exposed_share_bok}. {ai_helped_share_total} are likely helped and {ai_replace_share_total}, about {ai_replace_persons_total}, exposed with a real risk of replacement (calibrated to the BOK's split).",
-            "Exposure is highest in information and communication ({ai_exposure_info_comm}) and finance ({ai_exposure_finance}), lowest in agriculture ({ai_exposure_agriculture}) and construction ({ai_exposure_construction}). The BOK expects AI to lift productivity by {ai_productivity_low} to {ai_productivity_high} and GDP by {ai_gdp_low} to {ai_gdp_high} in the long run, enough to offset much of the drag from ageing."
+            "Exposure is highest in information and communication ({ai_exposure_info_comm}) and finance ({ai_exposure_finance}), lowest in agriculture ({ai_exposure_agriculture}) and construction ({ai_exposure_construction}). The BOK expects AI to lift productivity by {ai_productivity_low} to {ai_productivity_high} and GDP by {ai_gdp_low} to {ai_gdp_high} in the long run."
           ],
           "stats": [
             {
