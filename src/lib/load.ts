@@ -145,6 +145,7 @@ function resolve(canvas: Canvas, file: string): RenderCanvas {
     return (Array.isArray(keys) ? keys : [keys]).reduce((sum, k) => {
       const f = ds.figures[k];
       if (!f) throw new Error(`[canvas] Unknown figure "${k}" in value of ${where}`);
+      if (f.value < 0) throw new Error(`[canvas] Negative directed amount "${k}" in ${where}`);
       if (f.unit === 'LCU_bn') return sum + f.value;
       if (f.unit === 'USD_bn') return sum + f.value * ds.usdRate;
       throw new Error(`[canvas] value "${k}" in ${where} must be money (LCU_bn/USD_bn), got ${f.unit}`);
