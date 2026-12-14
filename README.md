@@ -33,6 +33,14 @@ Countries, each an interactive map of sectors and money flows:
 - **United Kingdom, 2025**: [ExploreEconomy.com/united-kingdom](https://ExploreEconomy.com/united-kingdom)
 - **United States, 2025**: [ExploreEconomy.com/united-states](https://ExploreEconomy.com/united-states)
 
+### Ways to explore
+
+- Open a country, then choose **Explore** for its three-stop introduction, housing guide, trade guide, data and sources. The AI scenario is available only where the research supports it.
+- Use `/<country>/read` for a readable guide and `/<country>/data` to search figure notes or download the complete country dataset in CSV and JSON.
+- Compare two countries with `/compare?left=canada&right=united-states&year=2024`. The annual editions at `/<country>/history/<year>` use World Bank indicators from 2020 through 2025. These snapshots can differ from the national releases on each detailed map.
+- Follow merchandise between two countries at `/trade/germany#france`. The page compares each side’s 2025 UN Comtrade record and links to the other country’s trade page. Services are excluded.
+- Austria, Belgium and Finland are focused editions. They cover six groups with Eurostat data, including 2024 functional budgets. They omit industry ripple effects, detailed mortgage lending and the AI scenario.
+
 ### Canvas view
 
 [![Canvas view: sectors of the Israeli economy and the money flowing between them](docs/screenshots/canvas.png)](https://ExploreEconomy.com/israel)

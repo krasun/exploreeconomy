@@ -85,6 +85,22 @@ no people count is not finished.
 - High-tech goods imports and income paid to foreign owners (balance of payments).
 - A published range for AI's productivity effect, for the slider's context.
 
+## Discovery and comparison data
+
+Give the canvas a `tour` with a country-specific `title` and three existing card IDs in `nodes`.
+The housing and trade guides use the `mortgages`, `exports` and `imports` groups. Pick the first cards
+in these groups with the walkthrough in mind. The guides reuse the cards’ text and source references.
+
+For comparison coverage, add `src/data/history/<slug>.json` with the World Bank ISO3 code and a
+`years` object keyed by year. The series IDs, labels, units, release dates and query URLs live in
+`src/data/indicators.json`. Use the same release across countries. Keep unavailable values as JSON null.
+
+For partner coverage, extend `src/data/trade.json` in both directions. Match the UN Comtrade reporter
+and partner codes for the reference year. Use annual HS TOTAL merchandise records with partner2 0,
+customs C00 and transport mode 0. Capture primaryValue in USD for imports (M) and exports (X).
+Check the response limit and request flows separately if the preview is truncated. Preserve each
+reporter’s values and query URLs independently. Run `npm test` and `npm run smoke` after adding the map.
+
 ## Workflow
 
 1. **Research** into `research/<slug>-data*.json`: raw notes with every candidate value, source, URL, vintage and
