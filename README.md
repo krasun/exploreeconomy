@@ -54,7 +54,7 @@ a *Show on map* button:
    showing where the extra value added, wages, profits, tax and imports land.
 
 Two cards exist only in this view (marked *AI*). Every figure has a source; non-official ones are marked
-*Industry data* (IVC, press reports) or *Estimate* (derived here, with the formula), and the slider is marked
+*Industry / secondary* (IVC, press reports) or *Estimate* (derived here, with the formula), and the slider is marked
 *Scenario*, not a forecast. Links keep the view: [`/israel?view=ai&gain=2`](https://ExploreEconomy.com/israel?view=ai&gain=2).
 
 [![AI impact view: AI funding, exposure of jobs by industry and the what-if slider](docs/screenshots/ai-impact.png)](https://ExploreEconomy.com/israel?view=ai)
@@ -125,8 +125,7 @@ The build fails on schema errors, unknown node ids, unknown icons and unknown fi
 }
 ```
 
-Rule: a dataset holds one year only, on one accounting basis. A new year is a new dataset file;
-point a canvas at it with `"dataset"`.
+Each dataset represents one edition. Record a separate observation period for each figure and explain differences in accounting basis. Start a new file for a new edition.
 
 ### Canvas
 

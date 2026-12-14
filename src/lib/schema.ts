@@ -1,6 +1,6 @@
 import { z } from 'astro/zod';
 
-/* ---------- Datasets: one file per reference year, all figures from open data ---------- */
+/* ---------- Datasets: one file per edition with figure-level periods and provenance ---------- */
 
 export const figureSchema = z.object({
   /** Human-readable name; falls back to the key. */
