@@ -18,7 +18,8 @@
         "In 2025 general government took in {general_government_total_revenue} and spent {general_government_total_expenditure}, a deficit of {general_government_deficit} ({general_government_deficit_pct_gdp} of GDP). Gross debt reached {gross_public_debt}, {gross_public_debt_pct_gdp} of GDP.",
         "Taxes and contributions came to {total_tax_revenue}; the tax burden is {tax_burden_pct_gdp} of GDP. The largest items are social and health contributions ({social_security_and_health_contributions}), VAT ({vat}), personal income tax ({income_tax_on_wages}), excise duties ({excise_duties}) and corporate tax ({corporate_tax}).",
         "Large spending items include pensions (ZUS paid {zus_pensions_paid} in old-age and disability pensions), the 800+ child benefit ({benefit_800_plus}) and defence, which NATO puts at {defense_expenditure}, {defense_pct_gdp_nato} of GDP.",
-        "Government received {eu_transfers_to_government} from EU institutions in 2025, and Poland as a whole {eu_funds_total_in} (see the flow from the rest of the world)."
+        "Government received {eu_transfers_to_government} from EU institutions in 2025, and Poland as a whole {eu_funds_total_in} (see the flow from the rest of the world).",
+        "The budget balance and debt interest are government totals. They do not identify individual lenders or interest recipients, so the map excludes them from bank flows."
       ],
       "stats": [
         {
@@ -44,6 +45,10 @@
         {
           "label": "Defence, NATO definition",
           "value": "{defense_pct_gdp_nato} of GDP"
+        },
+        {
+          "label": "Government interest paid (total)",
+          "value": "{government_interest_payments_total}"
         }
       ],
       "effects": [
@@ -585,7 +590,13 @@
       ],
       "flowsOf": "budget_interest",
       "w": 300,
-      "h": 196
+      "h": 196,
+      "stats": [
+        {
+          "label": "Public debt interest: interest to bondholders (2024)",
+          "value": "{split_interest_interest}"
+        }
+      ]
     },
     {
       "id": "i-hightech",
@@ -2538,20 +2549,6 @@
       "note": "Housing loans granted in 2025 by banks and credit unions (BIK), refinancing of existing loans included. Households owed {household_housing_debt} on mortgages at the end of 2025."
     },
     {
-      "id": "public-debt",
-      "from": "government:bottom@0.7",
-      "to": "banks:top@0.7",
-      "both": true,
-      "labelAt": 0.75,
-      "label": [
-        "interest {government_interest_payments_total};",
-        "borrows {general_government_deficit}"
-      ],
-      "value": "government_interest_payments_total",
-      "valueBack": "general_government_deficit",
-      "note": "Interest on the public debt in 2025, and the deficit borrowed by selling treasury bonds and bonds of the state development bank BGK. No split of the interest by creditor is published."
-    },
-    {
       "id": "business-credit",
       "from": "banks:right@0.2",
       "to": "businesses:bottom@0.25",
@@ -2939,17 +2936,6 @@
         "care bought {split_health_in_kind_care}"
       ],
       "note": "Care and medicines the NFZ buys from private providers for patients (social transfers in kind, 2024)."
-    },
-    {
-      "id": "b-interest-to-banks",
-      "from": "b-interest:bottom@0.45",
-      "to": "banks:top@0.5",
-      "reveal": true,
-      "value": "split_interest_interest",
-      "label": [
-        "interest {split_interest_interest}"
-      ],
-      "note": "Interest paid to bondholders, 2024."
     },
     {
       "id": "wb-i-hightech",

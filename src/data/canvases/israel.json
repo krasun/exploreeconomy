@@ -16,7 +16,8 @@
       "summary": "State, local authorities and National Insurance. Collects taxes, pays benefits, buys and employs",
       "body": [
         "General government spent {general_government_total_expenditure} in 2025 and took in {general_government_total_revenue}, leaving a deficit of {general_government_deficit} ({general_government_deficit_pct_gdp} of GDP).",
-        "Defence cost {defense_expenditure}, {defense_expenditure%gdp_nominal} of GDP, against {defense_expenditure_2022} ({defense_expenditure_2022%gdp_nominal_2022} of GDP) in 2022."
+        "Defence cost {defense_expenditure}, {defense_expenditure%gdp_nominal} of GDP, against {defense_expenditure_2022} ({defense_expenditure_2022%gdp_nominal_2022} of GDP) in 2022.",
+        "The budget balance and debt interest are government totals. They do not identify individual lenders or interest recipients, so the map excludes them from bank flows."
       ],
       "stats": [
         {
@@ -42,6 +43,10 @@
         {
           "label": "Public debt",
           "value": "{gross_public_debt_pct_gdp} of GDP"
+        },
+        {
+          "label": "Government interest on domestic debt",
+          "value": "{government_interest_payments_domestic}"
         }
       ],
       "effects": [
@@ -418,7 +423,13 @@
       "share": "budget_interest/budget_total",
       "flowsOf": "budget_interest",
       "w": 300,
-      "h": 196
+      "h": 196,
+      "stats": [
+        {
+          "label": "Financing expenses (interest): interest (to bondholders)",
+          "value": "{split_interest_interest}"
+        }
+      ]
     },
     {
       "id": "b-economic",
@@ -1728,20 +1739,6 @@
       "value": "compensation_of_employees_business_sector"
     },
     {
-      "id": "public-borrowing",
-      "from": "government:bottom",
-      "to": "banks:top",
-      "both": true,
-      "labelAt": 0.84,
-      "label": [
-        "borrows {general_government_deficit};",
-        "interest {government_interest_payments_domestic}"
-      ],
-      "note": "Gross public debt reached {gross_public_debt} ({gross_public_debt_pct_gdp} of GDP). Interest shown is on domestic debt.",
-      "value": "government_interest_payments_domestic",
-      "valueBack": "general_government_deficit"
-    },
-    {
       "id": "saving",
       "from": "households:bottom@0.75",
       "to": "banks:left@0.3",
@@ -1960,18 +1957,6 @@
       ],
       "labelAt": 0.42,
       "note": "Split by type uses CBS 2023 shares (latest function-by-type table) applied to 2025 totals, so it is an estimate. The rest, {split_welfare_other}, is mostly payroll tax and transfers to non-profits."
-    },
-    {
-      "id": "b-interest-to-banks",
-      "from": "b-interest:bottom@0.45",
-      "to": "banks:top@0.25",
-      "reveal": true,
-      "value": "split_interest_interest",
-      "label": [
-        "interest {split_interest_interest}"
-      ],
-      "labelAt": 0.42,
-      "note": "Split by type uses CBS 2023 shares (latest function-by-type table) applied to 2025 totals, so it is an estimate."
     },
     {
       "id": "b-economic-to-households",

@@ -18,7 +18,8 @@
         "In 2025 general government took in {general_government_total_revenue} and spent {general_government_total_expenditure}, a surplus of {general_government_surplus} ({general_government_surplus_pct_gdp} of GDP). Gross debt is {gross_public_debt_pct_gdp} of GDP.",
         "Taxes came to {total_tax_revenue}, {tax_burden_pct_gdp} of GDP. Income tax ({income_tax_on_wages}, including the labour-market contribution of {labour_market_contribution}), VAT ({vat}) and corporate tax ({corporate_tax}) bring in most of it. Social contributions to government came to only {social_security_and_health_contributions}.",
         "Municipalities (kommuner) run schools, day care, elderly care and job centres; regions (regioner) run hospitals and pay GPs. Together they pay {compensation_of_employees_local_government} of wages, {local_government_share_of_public_wages} of all public pay. Municipalities levy their own flat income tax, on average {average_municipal_tax_rate_2025} of income ({local_income_tax_revenue} in all); the regions received {state_grants_to_regions} from the state.",
-        "Municipalities employ {employees_municipalities} people and regions {employees_regions}, against {employees_central_government} for the state."
+        "Municipalities employ {employees_municipalities} people and regions {employees_regions}, against {employees_central_government} for the state.",
+        "The budget balance and debt interest are government totals. They do not identify individual lenders or interest recipients, so the map excludes them from bank flows."
       ],
       "stats": [
         {
@@ -52,6 +53,10 @@
         {
           "label": "Interest received",
           "value": "{government_interest_received}"
+        },
+        {
+          "label": "Interest paid by government",
+          "value": "{government_interest_payments_total}"
         }
       ],
       "effects": [
@@ -582,7 +587,13 @@
       ],
       "flowsOf": "budget_interest",
       "w": 300,
-      "h": 196
+      "h": 196,
+      "stats": [
+        {
+          "label": "Public debt interest: interest paid",
+          "value": "{split_interest_interest}"
+        }
+      ]
     },
     {
       "id": "i-pharma",
@@ -2558,19 +2569,6 @@
       "note": "New mortgage-bank loans to households in 2025, including refinancing. Households owed {household_housing_debt} of housing debt at the end of 2025."
     },
     {
-      "id": "public-debt",
-      "from": "government:bottom@0.7",
-      "to": "banks:top@0.7",
-      "both": true,
-      "labelAt": 0.75,
-      "label": [
-        "interest {government_interest_payments_total};",
-        "surplus {general_government_surplus}"
-      ],
-      "value": "government_interest_payments_total",
-      "note": "Interest on government bonds in 2025. Government received {government_interest_received} of interest and dividends. Gross debt is {gross_public_debt} ({gross_public_debt_pct_gdp} of GDP)."
-    },
-    {
       "id": "business-credit",
       "from": "banks:right@0.2",
       "to": "businesses:bottom@0.25",
@@ -2930,17 +2928,6 @@
         "day care and elderly care"
       ],
       "note": "Day care and elderly care are public services; municipal staff wages are on the households flow."
-    },
-    {
-      "id": "b-interest-to-banks",
-      "from": "b-interest:bottom@0.45",
-      "to": "banks:top@0.5",
-      "reveal": true,
-      "value": "split_interest_interest",
-      "label": [
-        "interest {split_interest_interest}"
-      ],
-      "note": "Interest on government debt, 2025."
     },
     {
       "id": "b-admin-abroad",

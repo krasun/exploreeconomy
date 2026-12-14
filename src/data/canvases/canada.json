@@ -18,7 +18,8 @@
         "In 2025 all levels of government together took in {general_government_total_revenue} and spent {general_government_total_expenditure} on current spending; after investment they borrowed {general_government_deficit}, {general_government_deficit_pct_gdp} of GDP (national accounts, calendar year).",
         "Provinces, territories and local governments do {provincial_local_share_of_spending} of all government spending, including {provincial_share_health} of health and {provincial_share_education} of education (fiscal year 2025/26). Ottawa sends the provinces the Canada Health Transfer ({cht_2025_26}), the Canada Social Transfer ({cst_2025_26}) and Equalization ({equalization_2025_26}) for poorer provinces, {major_transfers_2025_26} in 2025-26.",
         "Taxes and social contributions came to {total_tax_revenue}, {tax_burden_pct_gdp} of GDP. Personal income tax ({income_tax_on_wages}) is the largest, then sales taxes ({vat}: GST, HST and provincial sales taxes) and corporate income tax ({corporate_tax}).",
-        "The federal government ran a deficit of {federal_deficit_2025_26} in fiscal 2025-26 (preliminary). Gross debt of all governments is {gross_public_debt_pct_gdp} of GDP, but net of the assets that the CPP, QPP and other public funds hold it is only {net_public_debt_pct_gdp}."
+        "The federal government ran a deficit of {federal_deficit_2025_26} in fiscal 2025-26 (preliminary). Gross debt of all governments is {gross_public_debt_pct_gdp} of GDP, but net of the assets that the CPP, QPP and other public funds hold it is only {net_public_debt_pct_gdp}.",
+        "The budget balance and debt interest are government totals. They do not identify individual lenders or interest recipients, so the map excludes them from bank flows."
       ],
       "stats": [
         {
@@ -44,6 +45,10 @@
         {
           "label": "Net debt",
           "value": "{net_public_debt_pct_gdp} of GDP"
+        },
+        {
+          "label": "Interest on public debt",
+          "value": "{government_interest_payments_total}"
         }
       ],
       "effects": [
@@ -2459,20 +2464,6 @@
       "note": "Residential mortgage funds advanced by chartered banks in 2025, including renewals and refinancings, so it is much more than lending for home purchases. Households owed {household_housing_debt} on mortgages at the end of 2025."
     },
     {
-      "id": "public-debt",
-      "from": "government:bottom@0.7",
-      "to": "banks:top@0.7",
-      "both": true,
-      "labelAt": 0.75,
-      "label": [
-        "interest {government_interest_payments_total};",
-        "borrows {general_government_deficit}"
-      ],
-      "value": "government_interest_payments_total",
-      "valueBack": "general_government_deficit",
-      "note": "Interest paid by all governments in calendar 2025 and their net borrowing."
-    },
-    {
       "id": "business-credit",
       "from": "banks:right@0.2",
       "to": "businesses:bottom@0.25",
@@ -2749,18 +2740,6 @@
       ],
       "labelAt": 0.42,
       "note": "Fiscal year 2025/26, all governments consolidated (COFOG subfunctions). The subfunction totals include the programs' own staff and administration. Pay of the Canadian Armed Forces and purchases of equipment, fuel and services."
-    },
-    {
-      "id": "b-interest-to-banks",
-      "from": "b-interest:bottom@0.45",
-      "to": "banks:top@0.5",
-      "reveal": true,
-      "value": "budget_interest",
-      "label": [
-        "interest {budget_interest}"
-      ],
-      "labelAt": 0.42,
-      "note": "Interest on federal and provincial debt, fiscal year 2025/26, paid to bondholders in Canada and abroad."
     },
     {
       "id": "link-gov-public",

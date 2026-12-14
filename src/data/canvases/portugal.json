@@ -17,7 +17,8 @@
       "body": [
         "In 2025 general government took in {general_government_total_revenue} and spent {general_government_total_expenditure}, a surplus of {general_government_surplus} ({general_government_surplus_pct_gdp} of GDP). Gross debt was {gross_public_debt}, {gross_public_debt_pct_gdp} of GDP.",
         "Of {general_government_employees} public-sector jobs, {local_government_employees} are in local government. Social security ({social_security_expenditure}) pays pensions and benefits and ran a surplus of {social_security_surplus}. Municipalities and the Azores and Madeira spent {local_expenditure}, including {local_transfers_from_central} of state transfers.",
-        "Taxes and social contributions came to {total_tax_revenue}, {tax_burden_pct_gdp} of GDP. The largest are VAT ({vat}), social contributions ({social_security_and_health_contributions}), income tax (IRS, {personal_income_tax_total}) and corporate tax (IRC, {corporate_tax}). A special flat-rate regime for new residents (NHR) cost {nhr_tax_expenditure_2025} in tax given up."
+        "Taxes and social contributions came to {total_tax_revenue}, {tax_burden_pct_gdp} of GDP. The largest are VAT ({vat}), social contributions ({social_security_and_health_contributions}), income tax (IRS, {personal_income_tax_total}) and corporate tax (IRC, {corporate_tax}). A special flat-rate regime for new residents (NHR) cost {nhr_tax_expenditure_2025} in tax given up.",
+        "The budget balance and debt interest are government totals. They do not identify individual lenders or interest recipients, so the map excludes them from bank flows."
       ],
       "stats": [
         {
@@ -43,6 +44,10 @@
         {
           "label": "Defence, NATO definition",
           "value": "{defense_expenditure}"
+        },
+        {
+          "label": "Interest paid by government",
+          "value": "{government_interest_payments_total}"
         }
       ],
       "effects": [
@@ -526,7 +531,13 @@
         "Interest was {government_interest_payments_total} in 2025, {government_interest_payments_total%gdp_nominal} of GDP. It is paid to holders at home and abroad."
       ],
       "w": 300,
-      "h": 196
+      "h": 196,
+      "stats": [
+        {
+          "label": "Public debt transactions: interest, 2024",
+          "value": "{split_interest_interest}"
+        }
+      ]
     },
     {
       "id": "b-socsec",
@@ -2610,19 +2621,6 @@
       "note": "Households' bank deposits and cash at the end of 2025, a stock (financial accounts)."
     },
     {
-      "id": "public-debt",
-      "from": "government:bottom@0.7",
-      "to": "banks:top@0.7",
-      "both": true,
-      "labelAt": 0.75,
-      "label": [
-        "interest {government_interest_payments_total};",
-        "surplus {general_government_surplus}"
-      ],
-      "value": "government_interest_payments_total",
-      "note": "Interest on the public debt in 2025. With a surplus of {general_government_surplus}, the state borrowed no new money overall; debt rose slightly in euros ({gross_public_debt}) but fell to {gross_public_debt_pct_gdp} of GDP."
-    },
-    {
       "id": "business-credit",
       "from": "banks:right@0.2",
       "to": "businesses:bottom@0.25",
@@ -3210,18 +3208,6 @@
       ],
       "labelAt": 0.42,
       "note": "General government, 2024, national accounts by function (COFOG) and transaction (Eurostat), the latest year with this detail. Purchases are goods and services used plus investment; subsidies go to businesses."
-    },
-    {
-      "id": "b-interest-to-banks",
-      "from": "b-interest:bottom@0.45",
-      "to": "banks:top@0.5",
-      "reveal": true,
-      "value": "split_interest_interest",
-      "label": [
-        "interest {split_interest_interest}"
-      ],
-      "labelAt": 0.42,
-      "note": "Interest on Portuguese state bonds (OT), treasury bills and savings certificates, 2024 (COFOG)."
     },
     {
       "id": "b-health-care",

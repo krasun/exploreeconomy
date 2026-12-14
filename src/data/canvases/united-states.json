@@ -18,7 +18,8 @@
         "All US governments together took in {general_government_total_revenue} in 2025 and spent {general_government_total_expenditure}, borrowing {general_government_deficit} ({general_government_deficit_pct_gdp} of GDP) on the national-accounts basis. In the federal fiscal year to September 2025 Washington ran a deficit of {federal_deficit_fy2025}, about {federal_deficit_fy2025_pct_gdp} of GDP.",
         "Most federal money goes to people, not to services: Social Security ({social_security_benefits}), Medicare ({medicare_benefits}) and Medicaid ({medicaid_benefits}) are the largest programmes. Interest on the debt came to {federal_interest_payments}, more than the {defense_consumption_investment} spent on defence; in the fiscal year, net interest ({mts_fy_net_interest}) also exceeded defence outlays ({mts_fy_defense}).",
         "Taxes and social contributions were {total_tax_revenue}, {tax_burden_pct_gdp} of GDP. Income taxes bring in the most ({income_tax_on_wages} federal, state and local); payroll taxes for Social Security and Medicare bring in {social_security_and_health_contributions}. States and cities levy sales taxes ({sales_taxes}) and property taxes ({property_taxes}).",
-        "Federal debt held by the public reached {federal_debt_held_by_public} at the end of 2025, {federal_debt_held_by_public_pct_gdp} of GDP; {debt_held_by_foreigners} of Treasuries are held abroad."
+        "Federal debt held by the public reached {federal_debt_held_by_public} at the end of 2025, {federal_debt_held_by_public_pct_gdp} of GDP; {debt_held_by_foreigners} of Treasuries are held abroad.",
+        "The budget balance and debt interest are government totals. They do not identify individual lenders or interest recipients, so the map excludes them from bank flows."
       ],
       "stats": [
         {
@@ -596,7 +597,13 @@
       "h": 196,
       "flowsOf": "budget_interest",
       "effects": [],
-      "effectsNote": "Split by type: pay and purchases are our estimate from cost shares (NIPA Table 3.10.5); benefits and subsidies are NIPA Table 3.17. All governments together, 2025. Multipliers are CBO's ranges for the 2009 Recovery Act."
+      "effectsNote": "Split by type: pay and purchases are our estimate from cost shares (NIPA Table 3.10.5); benefits and subsidies are NIPA Table 3.17. All governments together, 2025. Multipliers are CBO's ranges for the 2009 Recovery Act.",
+      "stats": [
+        {
+          "label": "Interest paid",
+          "value": "{split_interest_interest}"
+        }
+      ]
     },
     {
       "id": "g-federal",
@@ -3141,20 +3148,6 @@
       "note": "First-lien mortgages originated in 2025 (FHFA National Mortgage Database), {new_mortgages_count_2025} loans, including refinancing. Net of repayments, mortgage debt grew by {household_new_mortgage_borrowing}."
     },
     {
-      "id": "public-debt",
-      "from": "government:bottom@0.7",
-      "to": "banks:top@0.7",
-      "both": true,
-      "labelAt": 0.75,
-      "label": [
-        "interest {government_interest_payments_total};",
-        "borrows {general_government_deficit}"
-      ],
-      "value": "government_interest_payments_total",
-      "valueBack": "general_government_deficit",
-      "note": "Interest paid by all governments in 2025, and net borrowing financed by selling Treasury and municipal bonds, to US investors, the Federal Reserve and foreigners. {government_interest_to_nonresidents} of the interest went abroad."
-    },
-    {
       "id": "business-credit",
       "from": "banks:right@0.2",
       "to": "businesses:bottom@0.25",
@@ -3491,18 +3484,6 @@
       ],
       "labelAt": 0.42,
       "note": "Weapons, equipment, fuel, services and R&D bought from defence contractors, and defence investment (NIPA Table 3.11.5)."
-    },
-    {
-      "id": "b-interest-to-banks",
-      "from": "b-interest:bottom@0.45",
-      "to": "banks:top@0.5",
-      "reveal": true,
-      "value": "split_interest_interest",
-      "label": [
-        "interest {split_interest_interest}"
-      ],
-      "labelAt": 0.42,
-      "note": "Interest on Treasury and municipal bonds, paid to holders at home and abroad."
     },
     {
       "id": "wb-i-hightech",

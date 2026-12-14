@@ -18,7 +18,8 @@
         "In 2025 general government took in {general_government_total_revenue} and spent {general_government_total_expenditure}, a deficit of {general_government_deficit} ({general_government_deficit_pct_gdp} of GDP, against {deficit_pct_gdp_eu27} across the EU). Gross debt reached {gross_public_debt}, {gross_public_debt_pct_gdp} of GDP; {debt_held_by_non_residents} of it is held abroad.",
         "Spending was {public_spending_pct_gdp} of GDP against an EU average of {public_spending_pct_gdp_eu27}, second only to Finland in 2025. Taxes and social contributions took {tax_burden_pct_gdp_eurostat} of GDP on Eurostat's measure, the highest in the EU (EU {tax_burden_pct_gdp_eu27}). INSEE's own count of compulsory levies is {total_tax_revenue}, {tax_burden_pct_gdp} of GDP.",
         "The biggest revenues are social contributions ({cotisations_sociales}, of which employers pay {cotisations_employeurs}), VAT ({vat}), the CSG, a flat levy on almost all income ({csg}), income tax ({income_tax_ir}) and corporate tax ({corporate_tax}). Social protection is mostly paid from contributions and the CSG through the Sécurité sociale, which runs pensions, health insurance and family benefits: {social_security_expenditure} of spending in 2025.",
-        "The basic Sécurité sociale schemes ended 2025 at {securite_sociale_balance_robss_fsv}; health insurance alone at {securite_sociale_balance_maladie}. Past social deficits are repaid by CADES, funded by the CRDS levy: it paid off {cades_debt_amortised_2025} in 2025 and still owes {cades_debt_remaining}."
+        "The basic Sécurité sociale schemes ended 2025 at {securite_sociale_balance_robss_fsv}; health insurance alone at {securite_sociale_balance_maladie}. Past social deficits are repaid by CADES, funded by the CRDS levy: it paid off {cades_debt_amortised_2025} in 2025 and still owes {cades_debt_remaining}.",
+        "The budget balance and debt interest are government totals. They do not identify individual lenders or interest recipients, so the map excludes them from bank flows."
       ],
       "stats": [
         {
@@ -598,7 +599,13 @@
       ],
       "flowsOf": "budget_interest",
       "w": 300,
-      "h": 196
+      "h": 196,
+      "stats": [
+        {
+          "label": "Public debt interest: interest (D41, to bondholders)",
+          "value": "{split_interest_interest}"
+        }
+      ]
     },
     {
       "id": "i-hightech",
@@ -2641,20 +2648,6 @@
       "note": "Home loans made to individuals in 2025, without the {mortgages_renegotiated} of renegotiated loans (ACPR). Households owed {household_housing_debt} on home loans at the end of 2025."
     },
     {
-      "id": "public-debt",
-      "from": "government:bottom@0.7",
-      "to": "banks:top@0.7",
-      "both": true,
-      "labelAt": 0.75,
-      "label": [
-        "interest {government_interest_payments_total};",
-        "borrows {general_government_deficit}"
-      ],
-      "value": "government_interest_payments_total",
-      "valueBack": "general_government_deficit",
-      "note": "Interest on the public debt in 2025, and the deficit borrowed, mostly by selling government bonds (OATs) through the Agence France Trésor. {debt_held_by_non_residents} of the debt is held abroad, so much of the interest leaves France; the Banque de France holds {debt_held_by_banque_de_france}."
-    },
-    {
       "id": "business-credit",
       "from": "banks:right@0.2",
       "to": "businesses:bottom@0.25",
@@ -3006,18 +2999,6 @@
       ],
       "labelAt": 0.42,
       "note": "General government, 2025, INSEE national accounts: spending by function (COFOG) and by transaction. Purchases are goods and services used plus investment; subsidies are paid to producers."
-    },
-    {
-      "id": "b-interest-to-banks",
-      "from": "b-interest:bottom@0.45",
-      "to": "banks:top@0.5",
-      "reveal": true,
-      "value": "split_interest_interest",
-      "label": [
-        "interest {split_interest_interest}"
-      ],
-      "labelAt": 0.42,
-      "note": "Interest on French government bonds and other public debt, paid to holders at home and abroad."
     },
     {
       "id": "wb-i-hightech",

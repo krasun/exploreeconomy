@@ -18,7 +18,8 @@
         "In 2025 general government took in {general_government_total_revenue} and spent {general_government_total_expenditure}, a deficit of {general_government_deficit} ({general_government_deficit_pct_gdp} of GDP) in the national accounts, after a surplus of {social_security_funds_net_lending} in the social security funds. The government's own target measure, the managed fiscal balance, which leaves out the social security funds, was {managed_fiscal_balance} ({managed_fiscal_balance_pct_gdp} of GDP).",
         "National debt was {gross_public_debt}, {gross_public_debt_pct_gdp} of GDP. Counting the National Pension fund's assets, government's financial assets exceed its liabilities by {general_government_net_financial_assets}.",
         "National taxes brought in {national_tax_revenue}: income tax {income_tax_total} (of which {income_tax_on_wages} withheld on wages), corporate tax {corporate_tax} and VAT {vat}. With local taxes and social contributions ({government_actual_social_contributions}) the tax burden was {tax_burden_pct_gdp} of GDP.",
-        "National Health Insurance is part of government too: the {social_transfers_in_kind_purchased} it and long-term care insurance paid to hospitals, clinics, pharmacies and care homes is government spending."
+        "National Health Insurance is part of government too: the {social_transfers_in_kind_purchased} it and long-term care insurance paid to hospitals, clinics, pharmacies and care homes is government spending.",
+        "The budget balance and debt interest are government totals. They do not identify individual lenders or interest recipients, so the map excludes them from bank flows."
       ],
       "stats": [
         {
@@ -52,6 +53,10 @@
         {
           "label": "Public employees' pay",
           "value": "{compensation_of_employees_general_government}"
+        },
+        {
+          "label": "Government interest paid",
+          "value": "{government_interest_payments_total}"
         }
       ],
       "effects": [
@@ -496,7 +501,13 @@
       "effectsNote": "Split by type of spending: Bank of Korea national accounts, general government 2024 (the latest by function).",
       "flowsOf": "budget_interest",
       "w": 300,
-      "h": 196
+      "h": 196,
+      "stats": [
+        {
+          "label": "Public debt interest: interest to bondholders, 2024",
+          "value": "{split_interest_interest}"
+        }
+      ]
     },
     {
       "id": "p-births",
@@ -2475,19 +2486,6 @@
       "value": "household_interest_paid"
     },
     {
-      "id": "public-debt",
-      "from": "government:bottom@0.7",
-      "to": "banks:top@0.7",
-      "both": true,
-      "labelAt": 0.75,
-      "label": [
-        "interest {government_interest_payments_total};",
-        "borrows {general_government_deficit}"
-      ],
-      "value": "government_interest_payments_total",
-      "valueBack": "general_government_deficit"
-    },
-    {
       "id": "nps-invests",
       "from": "government:bottom@0.3",
       "to": "banks:top@0.3",
@@ -2840,17 +2838,6 @@
       "label": [
         "long-term care {split_welfare_in_kind_care}"
       ]
-    },
-    {
-      "id": "b-interest-to-banks",
-      "from": "b-interest:bottom@0.45",
-      "to": "banks:top@0.5",
-      "reveal": true,
-      "value": "split_interest_interest",
-      "label": [
-        "interest {split_interest_interest}"
-      ],
-      "labelAt": 0.42
     },
     {
       "id": "link-gov-public",

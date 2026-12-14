@@ -18,7 +18,8 @@
         "In 2025 general government took in {general_government_total_revenue} and spent {general_government_total_expenditure}, a surplus of {general_government_surplus} ({general_government_surplus_pct_gdp} of GDP). Before interest the surplus was {primary_surplus}, {primary_surplus_pct_gdp} of GDP.",
         "Gross debt is {gross_public_debt}, {gross_public_debt_pct_gdp} of GDP, the highest ratio in the EU (Italy is next at {italy_debt_pct_gdp_2025}). But {debt_official_sector_share} of it is owed to official lenders: the euro-area rescue funds (EFSF and ESM, {debt_held_efsf_esm_imf} with the IMF), euro-area governments and the EU. Their loans are fixed-rate and long: the average debt matures in {debt_avg_residual_maturity}, so interest cost only {government_interest_payments_total}, about {average_cost_of_debt} of the debt. In 2025 Greece repaid {glf_early_repayment_2025} of the 2010 bilateral loans early.",
         "Taxes and social contributions came to {total_tax_revenue}, {tax_burden_pct_gdp} of GDP. Greece leans on taxes on spending: VAT ({vat}) and excise duties ({excise_duties}) bring in more than personal income tax ({income_tax_on_wages}), and social contributions add {social_security_and_health_contributions}. The VAT gap, tax lost to evasion and fraud, was {vat_gap_pct_2023} of the VAT due in 2023.",
-        "Pensions are the biggest bill: {pensioners_2025} pensioners draw on average {pension_avg_monthly_2025}. The EU recovery plan (Greece 2.0) is worth {rrf_total}; {rrf_received_2025} arrived in 2025."
+        "Pensions are the biggest bill: {pensioners_2025} pensioners draw on average {pension_avg_monthly_2025}. The EU recovery plan (Greece 2.0) is worth {rrf_total}; {rrf_received_2025} arrived in 2025.",
+        "The budget balance and debt interest are government totals. They do not identify individual lenders or interest recipients, so the map excludes them from bank flows."
       ],
       "stats": [
         {
@@ -2249,19 +2250,6 @@
       "note": "New house-purchase loans by Greek banks in 2025 (ECB bank statistics, incl. renegotiations). Households owed banks {household_housing_debt} on mortgages at the end of 2025, and owe more to funds that bought old loans."
     },
     {
-      "id": "public-debt",
-      "from": "government:bottom@0.7",
-      "to": "banks:top@0.7",
-      "both": true,
-      "labelAt": 0.75,
-      "label": [
-        "interest {government_interest_payments_total};",
-        "bonds and bills {debt_bonds_pdma}"
-      ],
-      "value": "government_interest_payments_total",
-      "note": "Interest on all public debt in 2025, most of it owed to official lenders abroad (see the link to the rest of the world). Greek bonds and treasury bills outstanding at the end of 2025 are held by Greek banks, the Bank of Greece, funds and foreign investors. The state ran a surplus, so it borrowed nothing net; it sold {bonds_issued_2025} of new bonds to refinance."
-    },
-    {
       "id": "business-credit",
       "from": "banks:right@0.2",
       "to": "businesses:bottom@0.25",
@@ -2630,17 +2618,6 @@
       "value": "split_health_in_kind_care",
       "note": "What EOPYY pays pharmacies, private clinics, labs and contracted doctors ({split_health_in_kind_care}).",
       "labelAt": 0.3
-    },
-    {
-      "id": "b-interest-to-banks",
-      "from": "b-interest:bottom@0.45",
-      "to": "banks:top@0.5",
-      "reveal": true,
-      "label": [
-        "interest {split_interest_interest}"
-      ],
-      "value": "split_interest_interest",
-      "labelAt": 0.42
     },
     {
       "id": "wb-i-hightech",

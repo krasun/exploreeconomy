@@ -17,7 +17,8 @@
       "body": [
         "In 2024-25 the Commonwealth, the states, territories and councils together took in {general_government_total_revenue} and spent {general_government_total_expenditure}, a deficit of {general_government_deficit} ({general_government_deficit_pct_gdp} of GDP). Together they owe {gross_public_debt} ({gross_public_debt_pct_gdp} of GDP); Commonwealth bonds on issue alone are {commonwealth_gross_debt}.",
         "Taxes came to {total_tax_revenue}, {tax_burden_pct_gdp} of GDP, and Canberra raises {commonwealth_tax_share} of them: income tax on individuals ({income_tax_individuals}), company tax ({corporate_tax}) and GST ({vat}). Retirement saving runs through compulsory super funds, paid by employers as part of pay.",
-        "The states raise only {state_own_taxes} themselves, mostly payroll tax ({payroll_tax}), stamp duty on property ({property_transfer_tax}) and land tax ({land_tax}), and get {state_grants_received} in grants, {state_grants_share_revenue} of their revenue. Canberra paid them {payments_to_states_total}: all the GST ({gst_entitlement_total}) and {payments_to_states_specific} for hospitals, schools and roads."
+        "The states raise only {state_own_taxes} themselves, mostly payroll tax ({payroll_tax}), stamp duty on property ({property_transfer_tax}) and land tax ({land_tax}), and get {state_grants_received} in grants, {state_grants_share_revenue} of their revenue. Canberra paid them {payments_to_states_total}: all the GST ({gst_entitlement_total}) and {payments_to_states_specific} for hospitals, schools and roads.",
+        "The budget balance and debt interest are government totals. They do not identify individual lenders or interest recipients, so the map excludes them from bank flows."
       ],
       "stats": [
         {
@@ -43,6 +44,10 @@
         {
           "label": "Paid to the states",
           "value": "{payments_to_states_total}"
+        },
+        {
+          "label": "Interest paid by government",
+          "value": "{government_interest_payments_total}"
         }
       ],
       "effects": [
@@ -500,7 +505,13 @@
       "flowsOf": "budget_interest",
       "effects": [],
       "w": 300,
-      "h": 196
+      "h": 196,
+      "stats": [
+        {
+          "label": "Interest on public debt: interest (D4)",
+          "value": "{split_interest_interest}"
+        }
+      ]
     },
     {
       "id": "i-mining",
@@ -2813,18 +2824,6 @@
       "note": "General government, all levels, 2024-25: spending by function (COFOG) and by transaction, OECD Table 11 (ABS data). Purchases are goods and services used plus investment; subsidies are paid to producers."
     },
     {
-      "id": "b-interest-to-banks",
-      "from": "b-interest:bottom@0.45",
-      "to": "banks:top@0.5",
-      "reveal": true,
-      "value": "split_interest_interest",
-      "label": [
-        "interest {split_interest_interest}"
-      ],
-      "labelAt": 0.42,
-      "note": "Interest paid to holders of government bonds in Australia and abroad, including banks and super funds."
-    },
-    {
       "id": "wb-i-mining",
       "from": "i-mining",
       "to": "households",
@@ -3523,20 +3522,6 @@
       ],
       "value": "new_mortgages",
       "note": "New housing loan commitments in 2024-25, excluding refinancing: {new_mortgages_owner_occupier} to owner-occupiers and {new_mortgages_investor} to investors. Households owed {household_housing_debt} on home loans at June 2025."
-    },
-    {
-      "id": "public-debt",
-      "from": "government:bottom@0.7",
-      "to": "banks:top@0.7",
-      "both": true,
-      "labelAt": 0.75,
-      "label": [
-        "interest {government_interest_payments_total};",
-        "borrows {general_government_deficit}"
-      ],
-      "value": "government_interest_payments_total",
-      "valueBack": "general_government_deficit",
-      "note": "Interest paid by all levels of government in 2024-25 and the deficit they borrowed, by selling Commonwealth bonds and state treasury bonds."
     },
     {
       "id": "business-credit",

@@ -18,7 +18,8 @@
         "In 2025 general government took in {general_government_total_revenue} and spent {general_government_total_expenditure}, a deficit of {general_government_deficit} ({general_government_deficit_pct_gdp} of GDP). Gross debt is {gross_public_debt_pct_gdp} of GDP. The Treasury's own fiscal year runs April to March: public sector net borrowing was {psnb_fy2025_26} in 2025-26 and net debt {public_sector_net_debt_pct_gdp} of GDP.",
         "Taxes and National Insurance came to {total_tax_revenue}, {tax_burden_pct_gdp} of GDP. The biggest are income tax ({income_tax_on_wages}), VAT ({vat}) and National Insurance ({social_security_and_health_contributions}). The employer rate of National Insurance rose from {employer_nic_rate_2024_25} to {employer_nic_rate_2025_26} in April 2025.",
         "The largest functions in 2024 were social protection ({budget_welfare}), of which old age {budget_old_age}, and health ({budget_health}). The State Pension cost {state_pension_2025_26} in 2025-26 for {state_pension_caseload} pensioners. The NHS employs {nhs_employees} people, {nhs_employees%general_government_employees} of everyone who works for government.",
-        "Index-linked gilts rise with inflation: their inflation uplift alone cost {index_linked_uplift_2025} in 2025. Councils raise {council_tax} in council tax and spend on social care, bins and local roads."
+        "Index-linked gilts rise with inflation: their inflation uplift alone cost {index_linked_uplift_2025} in 2025. Councils raise {council_tax} in council tax and spend on social care, bins and local roads.",
+        "The budget balance and debt interest are government totals. They do not identify individual lenders or interest recipients, so the map excludes them from bank flows."
       ],
       "stats": [
         {
@@ -589,7 +590,13 @@
       "effects": [],
       "effectsNote": "COFOG 2024 and national accounts 2025.",
       "w": 300,
-      "h": 196
+      "h": 196,
+      "stats": [
+        {
+          "label": "Public debt interest: property income, mainly interest, 2024",
+          "value": "{split_interest_interest}"
+        }
+      ]
     },
     {
       "id": "i-hightech",
@@ -2610,20 +2617,6 @@
       "note": "Gross mortgage advances by all lenders in 2025 (MLAR), including remortgaging with a new lender and buy-to-let to individuals. Households owed {household_housing_debt} on mortgages at the end of 2025."
     },
     {
-      "id": "public-debt",
-      "from": "government:bottom@0.7",
-      "to": "banks:top@0.7",
-      "both": true,
-      "labelAt": 0.75,
-      "label": [
-        "interest {government_interest_payments_total};",
-        "borrows {general_government_deficit}"
-      ],
-      "value": "government_interest_payments_total",
-      "valueBack": "general_government_deficit",
-      "note": "Interest on the public debt in 2025, including the inflation uplift on index-linked gilts, and the deficit borrowed by selling gilts through the Debt Management Office. Gilts are held by pension funds, insurers, banks, foreign investors and the Bank of England ({apf_gilts_end2025})."
-    },
-    {
       "id": "business-credit",
       "from": "banks:right@0.2",
       "to": "businesses:bottom@0.25",
@@ -2961,17 +2954,6 @@
         "care bought {split_health_in_kind_care}"
       ],
       "note": "NHS-funded care from independent providers, and pharmacy and other services given free to patients, 2024."
-    },
-    {
-      "id": "b-interest-to-banks",
-      "from": "b-interest:bottom@0.45",
-      "to": "banks:top@0.5",
-      "reveal": true,
-      "value": "split_interest_interest",
-      "label": [
-        "interest {split_interest_interest}"
-      ],
-      "note": "Interest on gilts and other public debt in 2024 (COFOG 01.7), paid to holders of the debt."
     },
     {
       "id": "wb-i-hightech",

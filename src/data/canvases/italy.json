@@ -18,7 +18,8 @@
         "In 2025 general government took in {general_government_total_revenue} and spent {general_government_total_expenditure}, a deficit of {general_government_deficit} ({general_government_deficit_pct_gdp} of GDP). The deficit was smaller than the interest bill ({government_interest_payments_total}), so before interest the budget was in surplus. Gross debt is {gross_public_debt}, {gross_public_debt_pct_gdp} of GDP.",
         "Interest on that debt cost {government_interest_payments_total}, close to the {budget_education} spent on education in 2024. {debt_held_resident_share} of the debt is held in Italy, by the Banca d'Italia, Italian banks, insurers and families, so by our estimate {interest_paid_domestic_est} of the interest stays in the country.",
         "Taxes and social contributions came to {total_tax_revenue}, {tax_burden_pct_gdp} of GDP. The biggest items are personal income tax (IRPEF and related, {income_tax_on_wages}), social contributions ({social_security_and_health_contributions}), VAT (IVA, {vat}) and corporate tax (IRES, {corporate_tax}). INPS, the social security institute, collects contributions and pays {pension_spending_inps_2025} of pensions a year.",
-        "Italy's EU recovery plan (PNRR) totals {pnrr_total} in grants and loans; {pnrr_received_end_2025} had been received by the end of 2025."
+        "Italy's EU recovery plan (PNRR) totals {pnrr_total} in grants and loans; {pnrr_received_end_2025} had been received by the end of 2025.",
+        "The budget balance and debt interest are government totals. They do not identify individual lenders or interest recipients, so the map excludes them from bank flows."
       ],
       "stats": [
         {
@@ -2329,20 +2330,6 @@
       "note": "Mortgage money lent for home purchases in 2025 (OMI, Agenzia delle Entrate). Households owed {household_housing_debt} on mortgages at the end of 2025."
     },
     {
-      "id": "public-debt",
-      "from": "government:bottom@0.7",
-      "to": "banks:top@0.7",
-      "both": true,
-      "labelAt": 0.75,
-      "label": [
-        "interest {government_interest_payments_total};",
-        "borrows {general_government_deficit}"
-      ],
-      "value": "government_interest_payments_total",
-      "valueBack": "general_government_deficit",
-      "note": "Interest on the public debt in 2025, and the deficit borrowed by selling Treasury bonds (BTP, BOT) and postal savings. About {debt_held_resident_share} of the debt is held in Italy, so by our estimate {interest_paid_domestic_est} of the interest stays in the country and {interest_paid_abroad_est} goes abroad."
-    },
-    {
       "id": "business-credit",
       "from": "banks:right@0.2",
       "to": "businesses:bottom@0.25",
@@ -2695,17 +2682,6 @@
       "value": "split_health_in_kind_care",
       "note": "Care the health service buys from family doctors, pharmacies and accredited clinics ({split_health_in_kind_care}).",
       "labelAt": 0.3
-    },
-    {
-      "id": "b-interest-to-banks",
-      "from": "b-interest:bottom@0.45",
-      "to": "banks:top@0.5",
-      "reveal": true,
-      "label": [
-        "interest {split_interest_interest}"
-      ],
-      "value": "split_interest_interest",
-      "labelAt": 0.42
     },
     {
       "id": "wb-i-hightech",

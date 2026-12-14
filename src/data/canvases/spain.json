@@ -17,7 +17,8 @@
       "body": [
         "In 2025 general government took in {general_government_total_revenue} and spent {general_government_total_expenditure}, a deficit of {general_government_deficit} ({general_government_deficit_pct_gdp} of GDP). Gross debt is {gross_public_debt}, {gross_public_debt_pct_gdp} of GDP.",
         "The 17 autonomous communities (comunidades autónomas) spent {regions_expenditure}, about {regions_share_of_spending} of all public spending before transfers between levels are netted out, {regions_health_expenditure} of it on health; the central state sent them {regional_transfers_from_central}. Councils spent {local_expenditure}. Social Security spent {social_security_expenditure}, {contributory_pensions_spending_2025} of it on contributory pensions.",
-        "Taxes and social contributions came to {total_tax_revenue}, {tax_burden_pct_gdp} of GDP. The largest are personal income tax (IRPF, {personal_income_tax_total}), VAT (IVA, {vat}) and corporate tax ({corporate_tax}). Social contributions ({social_security_and_health_contributions}) pay for Social Security."
+        "Taxes and social contributions came to {total_tax_revenue}, {tax_burden_pct_gdp} of GDP. The largest are personal income tax (IRPF, {personal_income_tax_total}), VAT (IVA, {vat}) and corporate tax ({corporate_tax}). Social contributions ({social_security_and_health_contributions}) pay for Social Security.",
+        "The budget balance and debt interest are government totals. They do not identify individual lenders or interest recipients, so the map excludes them from bank flows."
       ],
       "stats": [
         {
@@ -47,6 +48,10 @@
         {
           "label": "Defence, NATO definition",
           "value": "{defense_expenditure}"
+        },
+        {
+          "label": "Government interest paid (total)",
+          "value": "{government_interest_payments_total}"
         }
       ],
       "effects": [
@@ -585,7 +590,13 @@
         "Paid to bondholders at home and abroad, including the ECB; no split by creditor is published."
       ],
       "w": 300,
-      "h": 196
+      "h": 196,
+      "stats": [
+        {
+          "label": "Public debt interest: interest (D41, to bondholders)",
+          "value": "{split_interest_interest}"
+        }
+      ]
     },
     {
       "id": "b-regions",
@@ -2633,20 +2644,6 @@
       "note": "Households' bank deposits at the end of 2025, a stock. Deposits are about a third of households' financial assets, earning {household_deposit_rate_dec_2025} on new deposits in December 2025."
     },
     {
-      "id": "public-debt",
-      "from": "government:bottom@0.7",
-      "to": "banks:top@0.7",
-      "both": true,
-      "labelAt": 0.75,
-      "label": [
-        "interest {government_interest_payments_total};",
-        "borrows {general_government_deficit}"
-      ],
-      "value": "government_interest_payments_total",
-      "valueBack": "general_government_deficit",
-      "note": "Interest on the public debt in 2025, and the deficit borrowed, mostly by selling state bonds. No split of the interest by creditor is published."
-    },
-    {
       "id": "business-credit",
       "from": "banks:right@0.2",
       "to": "businesses:bottom@0.25",
@@ -3205,18 +3202,6 @@
       ],
       "labelAt": 0.42,
       "note": "General government, 2025, IGAE national accounts by function (COFOG) and transaction. Purchases are goods and services used plus investment; subsidies are paid to producers."
-    },
-    {
-      "id": "b-interest-to-banks",
-      "from": "b-interest:bottom@0.45",
-      "to": "banks:top@0.5",
-      "reveal": true,
-      "value": "split_interest_interest",
-      "label": [
-        "interest {split_interest_interest}"
-      ],
-      "labelAt": 0.42,
-      "note": "Interest on Spanish state bonds (Bonos and Obligaciones del Estado), regional debt and other public debt, paid to holders at home and abroad."
     },
     {
       "id": "b-health-care",

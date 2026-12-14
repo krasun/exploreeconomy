@@ -17,7 +17,8 @@
       "body": [
         "In 2025 general government took in {general_government_total_revenue} and spent {general_government_total_expenditure}, a deficit of {general_government_deficit} ({general_government_deficit_pct_gdp} of GDP). Gross debt is {gross_public_debt}, {gross_public_debt_pct_gdp} of GDP.",
         "Taxes and statutory premiums came to {total_tax_revenue}, {tax_burden_pct_gdp} of GDP. The largest taxes are wage tax (loonbelasting, {income_tax_on_wages}), VAT (BTW, {vat}) and corporate tax (vennootschapsbelasting, {corporate_tax}). Premiums are counted apart from taxes: {social_security_and_health_contributions} for the state pension and other national insurance, employee insurance against unemployment and disability, and the income-related health contribution.",
-        "Basic health insurance (Zvw) is sold by private insurers but counts as government: the premiums are contributions, and the {split_health_in_kind_care} of care the insurers buy from hospitals, GPs and pharmacies is government spending. Occupational pension funds are not government; they are on the Banks, pension funds and markets card."
+        "Basic health insurance (Zvw) is sold by private insurers but counts as government: the premiums are contributions, and the {split_health_in_kind_care} of care the insurers buy from hospitals, GPs and pharmacies is government spending. Occupational pension funds are not government; they are on the Banks, pension funds and markets card.",
+        "The budget balance and debt interest are government totals. They do not identify individual lenders or interest recipients, so the map excludes them from bank flows."
       ],
       "stats": [
         {
@@ -43,6 +44,10 @@
         {
           "label": "Defence, NATO definition",
           "value": "{defense_expenditure}"
+        },
+        {
+          "label": "Government interest paid (total)",
+          "value": "{government_interest_payments_total}"
         }
       ],
       "effects": [
@@ -575,7 +580,13 @@
       ],
       "flowsOf": "budget_interest",
       "w": 300,
-      "h": 196
+      "h": 196,
+      "stats": [
+        {
+          "label": "Public debt interest: interest (D41, to bondholders)",
+          "value": "{split_interest_interest}"
+        }
+      ]
     },
     {
       "id": "i-hightech",
@@ -2488,20 +2499,6 @@
       "note": "Mortgages registered with Kadaster in 2025, from all lenders (banks, insurers, pension funds and other investors), including {mortgages_refinanced_count_2025} remortgages and top-ups, so it is more than lending for home purchases. Households owed {household_housing_debt} on mortgages at the end of 2025."
     },
     {
-      "id": "public-debt",
-      "from": "government:bottom@0.7",
-      "to": "banks:top@0.7",
-      "both": true,
-      "labelAt": 0.75,
-      "label": [
-        "interest {government_interest_payments_total};",
-        "borrows {general_government_deficit}"
-      ],
-      "value": "government_interest_payments_total",
-      "valueBack": "general_government_deficit",
-      "note": "Interest on the public debt in 2025, and the deficit borrowed. Gross debt was {gross_public_debt}; no split of the interest by creditor is published."
-    },
-    {
       "id": "business-credit",
       "from": "banks:right@0.2",
       "to": "businesses:bottom@0.25",
@@ -2867,18 +2864,6 @@
       ],
       "labelAt": 0.42,
       "note": "General government, 2025, CBS national accounts: spending by function (COFOG) and by transaction. Purchases are goods and services used plus investment; subsidies are paid to producers."
-    },
-    {
-      "id": "b-interest-to-banks",
-      "from": "b-interest:bottom@0.45",
-      "to": "banks:top@0.5",
-      "reveal": true,
-      "value": "split_interest_interest",
-      "label": [
-        "interest {split_interest_interest}"
-      ],
-      "labelAt": 0.42,
-      "note": "Interest on Dutch state bonds and other public debt, paid to holders at home and abroad."
     },
     {
       "id": "wb-i-hightech",

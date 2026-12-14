@@ -18,7 +18,8 @@
         "In 2025 general government took in {general_government_total_revenue} and spent {general_government_total_expenditure}, a deficit of {general_government_deficit_m} ({general_government_deficit_pct_gdp} of GDP). Gross debt is {gross_public_debt}, {gross_public_debt_pct_gdp} of GDP: the lowest in the EU, ahead of Luxembourg ({public_debt_pct_gdp_next_lowest_lu}), against an EU average of {eu_public_debt_pct_gdp}.",
         "Taxes and social contributions came to {total_tax_revenue}, {tax_burden_pct_gdp} of GDP. The biggest is the social tax employers pay on top of wages ({social_tax}). Then come VAT ({vat}) and the flat personal income tax ({income_tax_on_wages}), most of which ({income_tax_to_local_governments}) goes to the municipalities where people live. Corporate income tax, on distributed profits, brought {corporate_tax_m}.",
         "Tax rates went up in 2025: the flat income tax from 20% to {income_tax_rate_2025}, VAT from 22% to {vat_standard_rate_2025} on 1 July, and a new annual car tax brought {motor_vehicle_tax_2025}. Defence took {budget_defense} in the national accounts ({defense_pct_gdp_cofog} of GDP, counting ammunition stocks as delivered); NATO estimated {defense_pct_gdp_nato}.",
-        "EU funds brought {eu_funds_received} to the budget in 2025."
+        "EU funds brought {eu_funds_received} to the budget in 2025.",
+        "The budget balance and debt interest are government totals. They do not identify individual lenders or interest recipients, so the map excludes them from bank flows."
       ],
       "stats": [
         {
@@ -44,6 +45,14 @@
         {
           "label": "Defence, NATO estimate",
           "value": "{defense_expenditure}"
+        },
+        {
+          "label": "Government interest paid",
+          "value": "{government_interest_payments_total}"
+        },
+        {
+          "label": "General-government deficit",
+          "value": "{general_government_deficit}"
         }
       ],
       "effects": [
@@ -564,7 +573,13 @@
       ],
       "flowsOf": "budget_interest",
       "w": 300,
-      "h": 196
+      "h": 196,
+      "stats": [
+        {
+          "label": "Public debt interest: interest and other property income (D4, to bondholders)",
+          "value": "{split_interest_interest}"
+        }
+      ]
     },
     {
       "id": "i-hightech",
@@ -2482,20 +2497,6 @@
       "note": "Housing loans issued in 2025 by banks ({new_mortgages_count_2025} contracts, Finantsinspektsioon). Households owed {household_housing_debt} on housing loans at the end of 2025."
     },
     {
-      "id": "public-debt",
-      "from": "government:bottom@0.7",
-      "to": "banks:top@0.7",
-      "labelAt": 0.75,
-      "both": true,
-      "label": [
-        "interest {government_interest_payments_total_m};",
-        "borrows {general_government_deficit_m}"
-      ],
-      "value": "government_interest_payments_total",
-      "valueBack": "general_government_deficit",
-      "note": "Interest on the public debt in 2025, and the deficit, financed with bonds and loans."
-    },
-    {
       "id": "business-credit",
       "from": "banks:right@0.2",
       "to": "businesses:bottom@0.25",
@@ -2819,20 +2820,6 @@
         "care bought from providers {split_health_in_kind_care_m}"
       ],
       "note": "Care the Health Insurance Fund buys from hospitals, family doctors and pharmacies. The national accounts book it as a benefit in kind to households; the money goes to the providers."
-    },
-    {
-      "id": "b-interest-to-banks",
-      "from": "b-interest:bottom@0.45",
-      "to": "banks:top@0.5",
-      "reveal": true,
-      "value": [
-        "split_interest_interest"
-      ],
-      "label": [
-        "interest {split_interest_interest_m}"
-      ],
-      "labelAt": 0.42,
-      "note": "Interest on government bonds and loans, 2025."
     },
     {
       "id": "wb-i-hightech",

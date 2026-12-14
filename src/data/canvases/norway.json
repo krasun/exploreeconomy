@@ -217,7 +217,8 @@
         "In 2025 general government took in {general_government_total_revenue} and spent {general_government_total_expenditure}, a surplus of {general_government_surplus} ({general_government_surplus_pct_gdp} of GDP). Petroleum taxes, the state's own oil and gas fields and the fund's interest and dividends all count as government revenue.",
         "Taxes and social contributions came to {total_tax_revenue}, {tax_burden_pct_gdp} of GDP. The biggest are income tax paid by people ({income_tax_on_wages}), VAT ({vat}), taxes on oil and gas ({petroleum_taxes}) and employers' contributions ({payroll_tax}). Without oil, taxes are {tax_burden_mainland_pct} of mainland GDP.",
         "Spending is {general_government_expenditure_pct_mainland_gdp} of mainland GDP. {general_government_employees} people work for government, {public_employment_share} of all jobs: {employees_local_government} for municipalities and counties, and {employees_central_government} for the state. Local government gets {central_to_local_grants} of state grants on top of the {local_income_tax_revenue} of income and wealth tax it keeps.",
-        "The fiscal rule lets the budget spend, over time, the fund's expected real return, estimated at {fiscal_rule_pct}. In 2025 that 'fund spending' was {structural_nonoil_deficit}, {structural_nonoil_deficit_pct_fund} of the fund and {structural_nonoil_deficit_share_budget} of the state budget."
+        "The fiscal rule lets the budget spend, over time, the fund's expected real return, estimated at {fiscal_rule_pct}. In 2025 that 'fund spending' was {structural_nonoil_deficit}, {structural_nonoil_deficit_pct_fund} of the fund and {structural_nonoil_deficit_share_budget} of the state budget.",
+        "The budget balance and debt interest are government totals. They do not identify individual lenders or interest recipients, so the map excludes them from bank flows."
       ],
       "stats": [
         {
@@ -251,6 +252,10 @@
         {
           "label": "Defence, NATO definition",
           "value": "{defense_expenditure}"
+        },
+        {
+          "label": "Interest paid by government",
+          "value": "{government_interest_payments_total}"
         }
       ],
       "effects": [
@@ -779,7 +784,13 @@
       "x": 579,
       "y": -408,
       "w": 300,
-      "h": 196
+      "h": 196,
+      "stats": [
+        {
+          "label": "Interest: interest",
+          "value": "{split_interest_interest}"
+        }
+      ]
     },
     {
       "id": "f-cashflow",
@@ -3136,17 +3147,6 @@
       "value": "household_net_new_borrowing"
     },
     {
-      "id": "public-debt",
-      "from": "government:bottom@0.7",
-      "to": "banks:top@0.7",
-      "label": [
-        "interest {government_interest_payments_total};",
-        "debt {gross_public_debt}"
-      ],
-      "labelAt": 0.75,
-      "value": "government_interest_payments_total"
-    },
-    {
       "id": "business-credit",
       "from": "banks:right@0.2",
       "to": "businesses:bottom@0.25",
@@ -3562,16 +3562,6 @@
         "aid and contributions {split_public_order_other}"
       ],
       "value": "split_public_order_other"
-    },
-    {
-      "id": "b-interest-to-banks",
-      "from": "b-interest:bottom@0.45",
-      "to": "banks:top@0.5",
-      "reveal": true,
-      "label": [
-        "interest {split_interest_interest}"
-      ],
-      "value": "split_interest_interest"
     },
     {
       "id": "b-health-care",

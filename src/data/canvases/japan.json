@@ -18,7 +18,8 @@
         "In calendar 2024 general government took in {general_government_total_revenue} and spent {general_government_total_expenditure}, a deficit of {general_government_deficit} ({general_government_deficit_pct_gdp} of GDP).",
         "Gross debt is {gross_public_debt}, {gross_public_debt_pct_gdp} of GDP. Government also owns {government_financial_assets} of financial assets, including the public pension reserve, so net debt is {government_net_financial_liabilities_pct_gdp} of GDP. The Bank of Japan holds {jgb_boj_share} of government bonds, foreign investors {jgb_held_overseas}.",
         "Taxes and social contributions came to {total_tax_and_contributions}, {tax_burden_pct_gdp} of GDP. Social contributions ({social_security_and_health_contributions}) are the largest item, ahead of income tax ({income_tax_on_wages}), the 10% consumption tax ({vat}) and corporate tax ({corporate_tax}).",
-        "Social protection and health are {budget_ageing_share} of spending by function. Japan's fiscal year runs April to March; the budget cards are FY2024, the flows calendar 2024."
+        "Social protection and health are {budget_ageing_share} of spending by function. Japan's fiscal year runs April to March; the budget cards are FY2024, the flows calendar 2024.",
+        "The budget balance and debt interest are government totals. They do not identify individual lenders or interest recipients, so the map excludes them from bank flows."
       ],
       "stats": [
         {
@@ -44,6 +45,10 @@
         {
           "label": "Net debt",
           "value": "{government_net_financial_liabilities_pct_gdp} of GDP"
+        },
+        {
+          "label": "Interest paid by government",
+          "value": "{government_interest_payments_total}"
         }
       ],
       "effects": [
@@ -2487,20 +2492,6 @@
       "note": "New individual housing loans by private lenders in fiscal year 2024, including Flat 35 loans. Households owed {household_housing_debt} on mortgages at the end of 2024."
     },
     {
-      "id": "public-debt",
-      "from": "government:bottom@0.7",
-      "to": "banks:top@0.7",
-      "both": true,
-      "labelAt": 0.75,
-      "label": [
-        "interest {government_interest_payments_total};",
-        "borrows {general_government_deficit}"
-      ],
-      "value": "government_interest_payments_total",
-      "valueBack": "general_government_deficit",
-      "note": "Interest paid by general government in 2024 and the deficit borrowed, by selling government bonds (JGBs). The Bank of Japan holds {jgb_held_boj}, {jgb_boj_share} of the bonds; insurers {jgb_held_insurance}, banks {jgb_held_banks}, public pensions {jgb_held_public_pensions}, foreign investors {jgb_held_overseas}."
-    },
-    {
       "id": "business-credit",
       "from": "banks:right@0.2",
       "to": "businesses:bottom@0.25",
@@ -2820,16 +2811,6 @@
       "label": [
         "of which care in kind {split_welfare_in_kind_care}"
       ]
-    },
-    {
-      "id": "b-interest-to-banks",
-      "from": "b-interest:bottom@0.45",
-      "to": "banks:top@0.5",
-      "reveal": true,
-      "label": [
-        "interest {split_interest_interest}"
-      ],
-      "value": "split_interest_interest"
     },
     {
       "id": "wb-i-manufacturing",

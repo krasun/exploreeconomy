@@ -18,7 +18,8 @@
         "In 2025 general government took in {general_government_total_revenue} and spent {general_government_total_expenditure}, a surplus of {general_government_surplus} ({general_government_surplus_pct_gdp} of GDP). Gross debt is {gross_public_debt}, only {gross_public_debt_pct_gdp} of GDP.",
         "Switzerland is run from the bottom up. Cantons spent {spending_ktn} and communes {spending_gdn}, against {spending_bund} for the Confederation and {spending_sv} for the social insurance funds (before transfers between them).",
         "Taxes and contributions came to {total_tax_revenue}, {tax_burden_pct_gdp} of GDP. The largest are household income tax ({income_tax_on_wages}), corporate profit tax ({corporate_tax}) and VAT ({vat}). Compulsory health-insurance premiums and pension-fund contributions are paid to private insurers and funds; counting them, the burden is {tax_burden_extended_pct_gdp} of GDP.",
-        "The Confederation's ordinary accounts showed a surplus of {federal_ordinary_balance_2025}, and the whole public sector a structural surplus of {structural_balance_pct_gdp} of GDP (FFA)."
+        "The Confederation's ordinary accounts showed a surplus of {federal_ordinary_balance_2025}, and the whole public sector a structural surplus of {structural_balance_pct_gdp} of GDP (FFA).",
+        "The budget balance and debt interest are government totals. They do not identify individual lenders or interest recipients, so the map excludes them from bank flows."
       ],
       "stats": [
         {
@@ -44,6 +45,10 @@
         {
           "label": "Gross debt (Maastricht)",
           "value": "{gross_public_debt_pct_gdp} of GDP"
+        },
+        {
+          "label": "Government interest paid (total)",
+          "value": "{government_interest_payments_total}"
         }
       ],
       "effects": [
@@ -475,7 +480,13 @@
       ],
       "flowsOf": "budget_interest",
       "w": 300,
-      "h": 196
+      "h": 196,
+      "stats": [
+        {
+          "label": "Public debt interest: interest (D41, to bondholders)",
+          "value": "{split_interest_interest}"
+        }
+      ]
     },
     {
       "id": "lv-cantons",
@@ -2501,16 +2512,6 @@
       "note": "Growth of household mortgage debt in 2025 (SNB financial accounts): new loans minus repayments. Households owed {household_housing_debt} at the end of 2025."
     },
     {
-      "id": "public-debt",
-      "from": "government:bottom@0.7",
-      "to": "banks:top@0.7",
-      "label": [
-        "interest {government_interest_payments_total}"
-      ],
-      "value": "government_interest_payments_total",
-      "note": "Interest on public debt in 2025. Government ran a surplus of {general_government_surplus}, so it did not need to borrow in net terms; Maastricht debt is {gross_public_debt}."
-    },
-    {
       "id": "snb-payout",
       "from": "banks:top@0.3",
       "to": "government:bottom@0.3",
@@ -2836,17 +2837,6 @@
         "split_defense_transfers_business"
       ],
       "note": "Split of the 2025 function total by type of spending, using the 2024 structure (Eurostat gov_10a_exp, FFA data): an estimate. Purchases are goods and services used plus investment; subsidies are paid to producers.",
-      "reveal": true
-    },
-    {
-      "id": "b-interest-to-banks",
-      "from": "b-interest:bottom@0.45",
-      "to": "banks:top@0.5",
-      "label": [
-        "interest {split_interest_interest}"
-      ],
-      "value": "split_interest_interest",
-      "note": "Interest on federal, cantonal and communal bonds and loans, paid to holders at home and abroad.",
       "reveal": true
     },
     {
