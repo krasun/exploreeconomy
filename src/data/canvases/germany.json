@@ -1,0 +1,4612 @@
+{
+  "slug": "germany",
+  "title": "Germany",
+  "description": "Sectors of the German economy and the money flowing between them, from official 2025 data.",
+  "dataset": "germany-2025",
+  "caption": "2025 · GDP {gdp_nominal}",
+  "nodes": [
+    {
+      "id": "government",
+      "title": "Government",
+      "icon": "landmark",
+      "x": 700,
+      "y": 0,
+      "w": 470,
+      "h": 210,
+      "summary": "The federation (Bund), 16 Länder, municipalities and the social insurance funds. Collects taxes and contributions, pays pensions and benefits, buys care",
+      "body": [
+        "In 2025 general government took in {general_government_total_revenue} and spent {general_government_total_expenditure}, a deficit of {general_government_deficit} ({general_government_deficit_pct_gdp} of GDP). Gross debt is {gross_public_debt}, {gross_public_debt_pct_gdp} of GDP, low for a large economy.",
+        "Taxes and social contributions came to {total_tax_revenue}, {tax_burden_pct_gdp} of GDP. The largest taxes are wage tax (Lohnsteuer, {income_tax_on_wages}), VAT (Umsatzsteuer, {vat}) and the taxes on company profits: corporate tax ({corporate_tax}) plus the municipal trade tax (Gewerbesteuer, {trade_tax}).",
+        "The biggest money loop is statutory social insurance, which counts as government: workers and employers paid {social_security_and_health_contributions} of contributions into pension, health, long-term care, unemployment and accident insurance, and the funds paid out pensions, unemployment pay and care. The federal budget tops up the pension fund with {federal_grants_pension} a year.",
+        "The debt brake (Schuldenbremse) limits federal structural borrowing to 0.35% of GDP. In March 2025 the constitution was changed: defence above 1% of GDP is exempt, and a {special_fund_infrastructure_volume} special fund for infrastructure and climate may borrow over 12 years, on top of the {special_fund_bundeswehr_volume} Bundeswehr fund of 2022."
+      ],
+      "stats": [
+        {
+          "label": "Spending",
+          "value": "{general_government_total_expenditure}"
+        },
+        {
+          "label": "Revenue",
+          "value": "{general_government_total_revenue}"
+        },
+        {
+          "label": "Deficit",
+          "value": "{general_government_deficit}"
+        },
+        {
+          "label": "Tax burden (taxes and contributions)",
+          "value": "{tax_burden_pct_gdp} of GDP"
+        },
+        {
+          "label": "Gross debt",
+          "value": "{gross_public_debt_pct_gdp} of GDP"
+        },
+        {
+          "label": "Social contributions",
+          "value": "{social_security_and_health_contributions}"
+        },
+        {
+          "label": "Defence, NATO definition",
+          "value": "{defense_expenditure}"
+        }
+      ],
+      "effects": [
+        {
+          "label": "Leaks abroad as imports",
+          "value": "{io_import_content_government_consumption}"
+        },
+        {
+          "label": "Stays as German value added",
+          "value": "{io_domestic_va_share_government_consumption}"
+        },
+        {
+          "label": "Ends up as wages",
+          "value": "{io_compensation_share_government_consumption}"
+        },
+        {
+          "label": "Jobs supported",
+          "value": "{io_jobs_per_million_government_consumption}",
+          "note": "head counts, 2022 prices"
+        },
+        {
+          "label": "€1 more purchases → GDP",
+          "value": "{multiplier_public_purchases}",
+          "note": "DIW estimate"
+        },
+        {
+          "label": "€1 more public investment → GDP",
+          "value": "{multiplier_public_investment}",
+          "note": "DIW estimate"
+        },
+        {
+          "label": "€1 more taxes and contributions → GDP",
+          "value": "{multiplier_taxes}",
+          "note": "DIW estimate"
+        }
+      ],
+      "effectsNote": "Per euro of government consumption. Ratios from the 2022 input-output table (Eurostat, product by product; the latest for Germany), including supply chains. Jobs are head counts, part-timers and the self-employed included, at 2022 prices. Multipliers are DIW Berlin research estimates from German data (2025-26), not measured effects.",
+      "people": "{general_government_employees} people work for government"
+    },
+    {
+      "id": "households",
+      "title": "Households",
+      "icon": "users",
+      "x": 0,
+      "y": 420,
+      "w": 470,
+      "h": 220,
+      "summary": "They earn, spend, pay taxes and contributions, save a lot and mostly rent",
+      "body": [
+        "{population_mean} people live in Germany and {employed_persons} work, {self_employed_persons} of them self-employed. Many jobs are part-time or mini-jobs, so pay per employee is low next to full-time pay.",
+        "Households spent {private_consumption}, {private_consumption%gdp_nominal} of GDP. They save more than most Europeans, {household_saving_rate} of disposable income, and keep much of it in bank deposits: their financial assets are {household_financial_assets}.",
+        "Only {owner_persons_share_2025} of people live in a home their household owns, the lowest share in the EU; most rent. Households owe {household_debt}, {household_housing_debt} of it on mortgages, less than half of GDP."
+      ],
+      "stats": [
+        {
+          "label": "Population",
+          "value": "{population_mean}"
+        },
+        {
+          "label": "Employed",
+          "value": "{employed_persons}"
+        },
+        {
+          "label": "Self-employed",
+          "value": "{self_employed_persons}"
+        },
+        {
+          "label": "Consumption",
+          "value": "{private_consumption}"
+        },
+        {
+          "label": "GDP per person",
+          "value": "{gdp_per_capita}"
+        },
+        {
+          "label": "Saving rate",
+          "value": "{household_saving_rate}"
+        },
+        {
+          "label": "Household debt",
+          "value": "{household_debt}"
+        },
+        {
+          "label": "Financial assets",
+          "value": "{household_financial_assets}"
+        }
+      ],
+      "effects": [
+        {
+          "label": "Leaks abroad as imports",
+          "value": "{io_import_content_private_consumption}"
+        },
+        {
+          "label": "Stays as German value added",
+          "value": "{io_domestic_va_share_private_consumption}"
+        },
+        {
+          "label": "Ends up as wages",
+          "value": "{io_compensation_share_private_consumption}"
+        },
+        {
+          "label": "Jobs supported",
+          "value": "{io_jobs_per_million_private_consumption}",
+          "note": "head counts, 2022 prices"
+        },
+        {
+          "label": "their spending → imports",
+          "value": "{private_consumption*io_import_content_private_consumption}"
+        }
+      ],
+      "effectsNote": "Per euro households spend. Ratios from the 2022 input-output table (Eurostat, product by product; the latest for Germany), including supply chains. Jobs are head counts, part-timers and the self-employed included, at 2022 prices. Taxes on imported products count as taxes here, not imports.",
+      "people": "{employed_persons} employed of {population_mean} people"
+    },
+    {
+      "id": "businesses",
+      "title": "Businesses",
+      "icon": "factory",
+      "x": 1400,
+      "y": 420,
+      "w": 470,
+      "h": 220,
+      "summary": "From family-owned Mittelstand firms to Volkswagen, Siemens, BASF and SAP",
+      "body": [
+        "Businesses paid {compensation_of_employees_business_sector} to employees, including employers' social contributions. Their operating surplus, which includes the income of the self-employed, was {gross_operating_surplus_and_mixed_income}.",
+        "Manufacturing is the backbone: cars, machinery, chemicals and electrical goods are sold all over the world. Small and medium-sized firms are {sme_share_firms_2024} of all firms and employ {sme_share_employment_2024} of people working in businesses (2024); the Mittelstand also includes family-owned firms that are large but stay out of the stock market.",
+        "Foreign-controlled firms make {foreign_controlled_va_share} of business value added. German firms borrow mainly from banks, not bond markets: they owe banks {business_bank_credit}."
+      ],
+      "stats": [
+        {
+          "label": "Pay to employees",
+          "value": "{compensation_of_employees_business_sector}"
+        },
+        {
+          "label": "Operating surplus",
+          "value": "{gross_operating_surplus_and_mixed_income}"
+        },
+        {
+          "label": "Exports",
+          "value": "{exports_goods_services}"
+        },
+        {
+          "label": "Bank credit",
+          "value": "{business_bank_credit}"
+        },
+        {
+          "label": "Debt (loans and bonds)",
+          "value": "{business_debt}"
+        },
+        {
+          "label": "Small and medium firms' share of jobs, 2024",
+          "value": "{sme_share_employment_2024}"
+        }
+      ],
+      "effects": [
+        {
+          "label": "Leaks abroad as imports",
+          "value": "{io_import_content_investment}"
+        },
+        {
+          "label": "Stays as German value added",
+          "value": "{io_domestic_va_share_investment}"
+        },
+        {
+          "label": "Ends up as wages",
+          "value": "{io_compensation_share_investment}"
+        },
+        {
+          "label": "Jobs supported",
+          "value": "{io_jobs_per_million_investment}",
+          "note": "head counts, 2022 prices"
+        }
+      ],
+      "effectsNote": "Per euro of investment. Ratios from the 2022 input-output table (Eurostat, product by product; the latest for Germany), including supply chains. Jobs are head counts, part-timers and the self-employed included, at 2022 prices.",
+      "people": "{employed_persons} at work in all industries, {self_employed_persons} self-employed"
+    },
+    {
+      "id": "banks",
+      "title": "Banks, insurers and markets",
+      "icon": "vault",
+      "x": 700,
+      "y": 860,
+      "w": 470,
+      "h": 210,
+      "summary": "Savings banks, cooperative banks and big banks lend for homes and firms; insurers hold life and pension savings",
+      "body": [
+        "Interest rates are set in Frankfurt. The European Central Bank's deposit facility rate, which steers rates across the euro area, was {policy_rate_year_end} at the end of 2025. The Bundesbank and BaFin supervise German banks but do not set rates.",
+        "German banking rests on three pillars: public savings banks (Sparkassen, {banks_count_savings} of them) and their Landesbanken; cooperative banks (Volks- und Raiffeisenbanken, {banks_count_cooperative}); and private banks such as Deutsche Bank and Commerzbank. Savings and cooperative banks are local and lend much of the country's mortgages and Mittelstand credit.",
+        "Banks lent {bank_credit_nonfinancial_private} to households and firms: {household_mortgage_debt_banks} in mortgages and {business_bank_credit} to companies. New mortgages cost {mortgage_rate_new_dec_2025} in December 2025, usually fixed for ten years or more.",
+        "Pensions are mostly pay-as-you-go through statutory insurance, so funded pension savings are small: insurers and pension funds hold {insurance_pension_corp_assets} of assets."
+      ],
+      "stats": [
+        {
+          "label": "ECB deposit rate, end-2025",
+          "value": "{policy_rate_year_end}"
+        },
+        {
+          "label": "Bank credit to the private sector",
+          "value": "{bank_credit_nonfinancial_private}"
+        },
+        {
+          "label": "Mortgage debt",
+          "value": "{household_housing_debt}"
+        },
+        {
+          "label": "New mortgage lending",
+          "value": "{new_mortgages}"
+        },
+        {
+          "label": "Insurers and pension funds' assets",
+          "value": "{insurance_pension_corp_assets}"
+        },
+        {
+          "label": "Household saving",
+          "value": "{household_gross_saving}"
+        }
+      ],
+      "people": "{mortgage_households_count_2025} households with a mortgage"
+    },
+    {
+      "id": "rest-of-world",
+      "title": "Rest of the world",
+      "icon": "globe",
+      "tone": "violet",
+      "x": 1400,
+      "y": 860,
+      "w": 470,
+      "h": 210,
+      "summary": "Buys {exports_goods_services} of German goods and services, {exports_goods_services%gdp_nominal} of GDP, and sells {imports_goods_services} to Germany",
+      "body": [
+        "Germany is one of the world's biggest exporters, and sells far more than it buys: the goods trade surplus was {goods_trade_surplus} in 2025 (trade statistics). Cars and car parts ({exports_cars}), machinery ({exports_machinery}) and chemicals and pharmaceuticals lead. Services run a deficit, much of it Germans' travel abroad.",
+        "The United States ({exports_goods_share_us}) and France ({exports_goods_share_france}) buy the most German goods; China ({imports_goods_share_china}) and the Netherlands ({imports_goods_share_netherlands}) sell the most to Germany. US tariffs from 2025 hit cars and machinery.",
+        "Decades of surpluses have built up {net_international_investment_position} of net foreign assets, {net_international_investment_position%gdp_nominal} of GDP. They pay: Germany received {primary_income_received_abroad} of income from abroad and paid {primary_income_paid_abroad}.",
+        "The current-account surplus was {current_account_balance}, {current_account_balance%gdp_nominal} of GDP. Energy is the big import dependency: oil, gas and coal cost {imports_energy_total}."
+      ],
+      "stats": [
+        {
+          "label": "Exports",
+          "value": "{exports_goods_services}"
+        },
+        {
+          "label": "Imports",
+          "value": "{imports_goods_services}"
+        },
+        {
+          "label": "Goods trade surplus",
+          "value": "{goods_trade_surplus}"
+        },
+        {
+          "label": "Current account",
+          "value": "{current_account_balance}"
+        },
+        {
+          "label": "Net foreign assets",
+          "value": "{net_international_investment_position}"
+        },
+        {
+          "label": "FDI into Germany",
+          "value": "{fdi_into_country}"
+        }
+      ],
+      "effects": [
+        {
+          "label": "Leaks abroad as imports",
+          "value": "{io_import_content_exports}"
+        },
+        {
+          "label": "Stays as German value added",
+          "value": "{io_domestic_va_share_exports}"
+        },
+        {
+          "label": "Ends up as wages",
+          "value": "{io_compensation_share_exports}"
+        },
+        {
+          "label": "Jobs supported",
+          "value": "{io_jobs_per_million_exports}",
+          "note": "head counts, 2022 prices"
+        },
+        {
+          "label": "exports → imports used to make them",
+          "value": "{exports_goods_services*io_import_content_exports}"
+        }
+      ],
+      "effectsNote": "Per euro of exports. Ratios from the 2022 input-output table (Eurostat, product by product; the latest for Germany), including supply chains. Jobs are head counts, part-timers and the self-employed included, at 2022 prices."
+    },
+    {
+      "id": "b-welfare",
+      "variant": "item",
+      "group": "budget",
+      "tone": "blue",
+      "icon": "hand-heart",
+      "title": "Social protection",
+      "x": 299,
+      "y": -628,
+      "value": "{budget_welfare}",
+      "summary": "Pensions, unemployment pay, Bürgergeld, child benefit, long-term care",
+      "share": "budget_welfare/budget_total",
+      "body": [
+        "In 2024 old age, mostly the statutory pension paid by the Deutsche Rentenversicherung, took {budget_old_age_2024}, and sickness and disability {budget_sickness_disability_2024}. The pension fund paid out {pension_payments} of pensions in 2025 to {pensioners_count} pensioners; the average old-age pension was {average_old_age_pension}. The federal budget added {federal_grants_pension} to it.",
+        "{split_welfare_in_kind_care} of it is care and services bought from providers and given to people in kind, much of it through long-term care insurance (Pflegeversicherung).",
+        "It also covers Bürgergeld, the basic income for jobseekers and people on low pay ({buergergeld_payments} to {buergergeld_recipients} people), unemployment benefit ({unemployment_benefit_spending} to {unemployment_benefit_recipients} people on average) and child benefit ({child_benefit_kindergeld}). Short-time work (Kurzarbeit), which pays part of the wage when firms cut hours instead of jobs, cost {short_time_work_spending} for about {short_time_work_recipients} workers."
+      ],
+      "flowsOf": "budget_welfare",
+      "effects": [
+        {
+          "label": "wages spent by households → imports",
+          "value": "{split_welfare_wages*io_import_content_private_consumption}",
+          "note": "if all spent"
+        },
+        {
+          "label": "€1 more purchases → GDP",
+          "value": "{multiplier_public_purchases}",
+          "note": "model estimate"
+        }
+      ],
+      "effectsNote": "Split by type of spending: Eurostat COFOG data from Destatis, 2025. The multiplier is a model estimate for the whole economy, not a measured effect.",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "b-health",
+      "variant": "item",
+      "group": "budget",
+      "tone": "blue",
+      "icon": "heart-pulse",
+      "title": "Health",
+      "x": 623,
+      "y": -628,
+      "value": "{budget_health}",
+      "summary": "Statutory health insurance (GKV): hospitals, doctors, medicines",
+      "share": "budget_health/budget_total",
+      "body": [
+        "Almost all of it, {split_health_in_kind_care}, is care the statutory health insurers (Krankenkassen) buy for their members from hospitals, doctors in private practice and pharmacies. The national accounts book it as a benefit in kind to households; on this map it goes to the care providers in public services.",
+        "Households also pay {cons_health} out of their own pockets (see household spending). Private health insurance is not government and is not in this total."
+      ],
+      "flowsOf": "budget_health",
+      "effects": [
+        {
+          "label": "wages spent by households → imports",
+          "value": "{split_health_wages*io_import_content_private_consumption}",
+          "note": "if all spent"
+        },
+        {
+          "label": "€1 more purchases → GDP",
+          "value": "{multiplier_public_purchases}",
+          "note": "model estimate"
+        }
+      ],
+      "effectsNote": "Split by type of spending: Eurostat COFOG data from Destatis, 2025. The multiplier is a model estimate for the whole economy, not a measured effect.",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "b-education",
+      "variant": "item",
+      "group": "budget",
+      "tone": "blue",
+      "icon": "graduation-cap",
+      "title": "Education",
+      "x": 947,
+      "y": -628,
+      "value": "{budget_education}",
+      "summary": "Schools, universities, vocational training, student grants (BAföG)",
+      "share": "budget_education/budget_total",
+      "body": [
+        "Schools and universities are run mostly by the Länder, so teachers' and lecturers' pay is the wage part ({split_education_wages}). Many teachers are civil servants (Beamte)."
+      ],
+      "flowsOf": "budget_education",
+      "effects": [
+        {
+          "label": "wages spent by households → imports",
+          "value": "{split_education_wages*io_import_content_private_consumption}",
+          "note": "if all spent"
+        },
+        {
+          "label": "€1 more purchases → GDP",
+          "value": "{multiplier_public_purchases}",
+          "note": "model estimate"
+        }
+      ],
+      "effectsNote": "Split by type of spending: Eurostat COFOG data from Destatis, 2025. The multiplier is a model estimate for the whole economy, not a measured effect.",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "b-admin",
+      "variant": "item",
+      "group": "budget",
+      "tone": "blue",
+      "icon": "scale",
+      "title": "Administration and public order",
+      "x": 1271,
+      "y": -628,
+      "value": "{budget_public_order}",
+      "summary": "Police, courts, tax offices, foreign aid, transfers to the EU",
+      "share": "budget_public_order/budget_total",
+      "body": [
+        "The police alone cost {budget_police_2024} in 2024. Official statistics also put interest on the public debt under general services; here it is shown on its own."
+      ],
+      "flowsOf": "budget_public_order",
+      "effects": [
+        {
+          "label": "wages spent by households → imports",
+          "value": "{split_public_order_wages*io_import_content_private_consumption}",
+          "note": "if all spent"
+        },
+        {
+          "label": "€1 more purchases → GDP",
+          "value": "{multiplier_public_purchases}",
+          "note": "model estimate"
+        }
+      ],
+      "effectsNote": "Split by type of spending: Eurostat COFOG data from Destatis, 2025. The multiplier is a model estimate for the whole economy, not a measured effect.",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "b-economic",
+      "variant": "item",
+      "group": "budget",
+      "tone": "blue",
+      "icon": "train-front",
+      "title": "Economy and transport",
+      "x": 299,
+      "y": -408,
+      "value": "{budget_infrastructure}",
+      "summary": "Roads, rail, energy subsidies, farming, business support",
+      "share": "budget_infrastructure/budget_total",
+      "body": [
+        "In 2024 transport took {budget_transport_2024}, of which {budget_transport_infrastructure_2024} was investment in roads, rail and waterways. Subsidies to businesses came to {split_infrastructure_transfers_business}.",
+        "The new infrastructure special fund ({special_fund_infrastructure_volume}, spread over 12 years from 2025) is meant to lift this spending: bridges, rail, schools and the energy transition."
+      ],
+      "flowsOf": "budget_infrastructure",
+      "effects": [
+        {
+          "label": "wages spent by households → imports",
+          "value": "{split_infrastructure_wages*io_import_content_private_consumption}",
+          "note": "if all spent"
+        },
+        {
+          "label": "€1 more purchases → GDP",
+          "value": "{multiplier_public_purchases}",
+          "note": "model estimate"
+        },
+        {
+          "label": "€1 more public investment → GDP",
+          "value": "{multiplier_public_investment}",
+          "note": "DIW estimate"
+        }
+      ],
+      "effectsNote": "Split by type of spending: Eurostat COFOG data from Destatis, 2025. The multiplier is a model estimate for the whole economy, not a measured effect.",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "b-other",
+      "variant": "item",
+      "group": "budget",
+      "tone": "blue",
+      "icon": "trees",
+      "title": "Environment, housing, culture",
+      "x": 623,
+      "y": -408,
+      "value": "{budget_other}",
+      "summary": "Waste and water, environment, housing and neighbourhoods, sport and culture",
+      "share": "budget_other/budget_total",
+      "body": [],
+      "flowsOf": "budget_other",
+      "effects": [
+        {
+          "label": "wages spent by households → imports",
+          "value": "{split_other_wages*io_import_content_private_consumption}",
+          "note": "if all spent"
+        },
+        {
+          "label": "€1 more purchases → GDP",
+          "value": "{multiplier_public_purchases}",
+          "note": "model estimate"
+        }
+      ],
+      "effectsNote": "Split by type of spending: Eurostat COFOG data from Destatis, 2025. The multiplier is a model estimate for the whole economy, not a measured effect.",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "b-defense",
+      "variant": "item",
+      "group": "budget",
+      "tone": "blue",
+      "icon": "shield",
+      "title": "Defence",
+      "x": 947,
+      "y": -408,
+      "value": "{budget_defense}",
+      "summary": "Bundeswehr, equipment, support for Ukraine",
+      "share": "budget_defense/budget_total",
+      "body": [
+        "National accounts put defence at {budget_defense}. NATO's wider definition, which adds items such as military pensions and support for Ukraine, gives {defense_expenditure}, {defense_pct_gdp_nato} of GDP.",
+        "Much of the new equipment is paid from the Bundeswehr special fund of 2022 ({special_fund_bundeswehr_volume}), which borrows outside the normal budget. Since the 2025 reform of the debt brake, defence spending above 1% of GDP may be borrowed as well."
+      ],
+      "flowsOf": "budget_defense",
+      "effects": [
+        {
+          "label": "wages spent by households → imports",
+          "value": "{split_defense_wages*io_import_content_private_consumption}",
+          "note": "if all spent"
+        },
+        {
+          "label": "€1 more purchases → GDP",
+          "value": "{multiplier_public_purchases}",
+          "note": "model estimate"
+        }
+      ],
+      "effectsNote": "Split by type of spending: Eurostat COFOG data from Destatis, 2025. The multiplier is a model estimate for the whole economy, not a measured effect.",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "b-interest",
+      "variant": "item",
+      "group": "budget",
+      "tone": "blue",
+      "icon": "percent",
+      "title": "Interest",
+      "x": 1271,
+      "y": -408,
+      "value": "{budget_interest}",
+      "summary": "On federal bonds (Bunds) and other public debt",
+      "share": "budget_interest/budget_total",
+      "body": [
+        "Paid to bondholders at home and abroad; no split by creditor is published."
+      ],
+      "flowsOf": "budget_interest",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "i-hightech",
+      "variant": "item",
+      "group": "industries",
+      "tone": "amber",
+      "icon": "cpu",
+      "title": "High-tech",
+      "x": 2082,
+      "y": 31,
+      "value": "{va_hightech_2024}",
+      "share": "va_hightech_2024/va_total",
+      "summary": "Pharma, electronics, telecoms, IT and R&D; {va_hightech_share_pct_2024} of GDP (2024)",
+      "body": [
+        "Germany has no official high-tech series. This estimate applies the OECD list of high-tech industries used for Israel (pharmaceuticals, electronics, telecoms, IT services and scientific R&D) to Destatis industry data. It cuts across the other cards and is not added to the total.",
+        "Germany's strength is elsewhere: cars ({va_mfg_motor_vehicles_2024}) and machinery ({va_mfg_machinery_2024}) are classed as medium-high tech and are not in it, although much of the country's R&D is done there.",
+        "In 2024 its {employees_hightech_2024} employees earned on average {wage_hightech_2024} a month; across all industries pay averaged {wage_total} in 2025."
+      ],
+      "effects": [
+        {
+          "label": "Closest proxy: ICT import content",
+          "value": "{io_import_content_industry_ict}"
+        },
+        {
+          "label": "Closest proxy: ICT German value added",
+          "value": "{io_domestic_va_share_industry_ict}"
+        },
+        {
+          "label": "Years of pay for an average home",
+          "value": "{mortgage_years_pay_hightech_2024}",
+          "note": "pay per employee, home price 2024"
+        }
+      ],
+      "effectsNote": "High-tech is not separate in the input-output table; information and communication is shown. Per euro of final demand for this industry's output. 2022 input-output table (Eurostat, product by product; the latest for Germany), including supply chains; jobs are head counts at 2022 prices. Home: average 2025 price of a home ÷ a year of average pay per employee here.",
+      "people": "{employees_hightech_2024} employees (2024) · {wage_hightech_2024}",
+      "stats": [
+        {
+          "label": "Employees (2024)",
+          "value": "{employees_hightech_2024}"
+        },
+        {
+          "label": "Average pay per employee (2024)",
+          "value": "{wage_hightech_2024}"
+        },
+        {
+          "label": "Wage bill (2024)",
+          "value": "{wagebill_hightech_2024}"
+        },
+        {
+          "label": "Share of GDP (2024)",
+          "value": "{va_hightech_share_pct_2024}"
+        }
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "i-manufacturing",
+      "variant": "item",
+      "group": "industries",
+      "tone": "green",
+      "icon": "factory",
+      "title": "Manufacturing",
+      "x": 2406,
+      "y": 251,
+      "value": "{va_manufacturing}",
+      "summary": "Cars, machinery, chemicals, electrical goods: the Mittelstand's home",
+      "share": "va_manufacturing/va_total",
+      "body": [
+        "Manufacturing makes {va_manufacturing%va_total} of value added, far more than in most rich countries. In 2024 cars and car parts added {va_mfg_motor_vehicles_2024} with {emp_mfg_motor_vehicles_2024} workers, machinery {va_mfg_machinery_2024} with {emp_mfg_machinery_2024}, chemicals {va_mfg_chemicals_2024}, pharmaceuticals {va_mfg_pharma_2024}, electrical equipment {va_mfg_electrical_2024} and electronics {va_mfg_electronics_2024}.",
+        "Beside the big carmakers and chemical groups stand thousands of mid-sized, often family-owned firms (the Mittelstand) that lead world markets in a niche. High energy prices since 2022, Chinese competition and US tariffs have squeezed output, and factory jobs are falling."
+      ],
+      "effects": [
+        {
+          "label": "Import content",
+          "value": "{io_import_content_industry_manufacturing}"
+        },
+        {
+          "label": "German value added",
+          "value": "{io_domestic_va_share_industry_manufacturing}"
+        },
+        {
+          "label": "Wages",
+          "value": "{io_compensation_share_industry_manufacturing}"
+        },
+        {
+          "label": "Jobs supported",
+          "value": "{io_jobs_per_million_industry_manufacturing}",
+          "note": "head counts, 2022 prices"
+        },
+        {
+          "label": "Output multiplier",
+          "value": "{io_output_multiplier_industry_manufacturing}"
+        },
+        {
+          "label": "Years of pay for an average home",
+          "value": "{mortgage_years_pay_manufacturing}",
+          "note": "pay per employee, home price 2024"
+        }
+      ],
+      "effectsNote": "Per euro of final demand for this industry's output. 2022 input-output table (Eurostat, product by product; the latest for Germany), including supply chains; jobs are head counts at 2022 prices. Home: average 2025 price of a home ÷ a year of average pay per employee here.",
+      "people": "{emp_manufacturing} employed · {wage_manufacturing}",
+      "stats": [
+        {
+          "label": "Employed (incl. self-employed)",
+          "value": "{emp_manufacturing}"
+        },
+        {
+          "label": "Employees",
+          "value": "{empjobs_manufacturing}"
+        },
+        {
+          "label": "Average pay per employee",
+          "value": "{wage_manufacturing}"
+        },
+        {
+          "label": "Wages and salaries",
+          "value": "{wagebill_manufacturing}"
+        },
+        {
+          "label": "Bank credit, end-2025",
+          "value": "{credit_manufacturing_2025}"
+        },
+        {
+          "label": "Car industry turnover",
+          "value": "{auto_industry_turnover_2025}"
+        },
+        {
+          "label": "Cars built",
+          "value": "{car_production_2025}"
+        }
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "i-wholesale",
+      "variant": "item",
+      "group": "industries",
+      "tone": "green",
+      "icon": "store",
+      "title": "Wholesale and retail",
+      "x": 2082,
+      "y": 251,
+      "value": "{va_wholesale_retail}",
+      "summary": "Wholesalers supply industry; shops and car dealers serve households",
+      "share": "va_wholesale_retail/va_total",
+      "body": [
+        "In 2024 wholesale added {va_wholesale_2024} and retail {va_retail_2024}.",
+        "Ripple effects are for wholesale trade."
+      ],
+      "effects": [
+        {
+          "label": "Import content",
+          "value": "{io_import_content_industry_wholesale}"
+        },
+        {
+          "label": "German value added",
+          "value": "{io_domestic_va_share_industry_wholesale}"
+        },
+        {
+          "label": "Wages",
+          "value": "{io_compensation_share_industry_wholesale}"
+        },
+        {
+          "label": "Jobs supported",
+          "value": "{io_jobs_per_million_industry_wholesale}",
+          "note": "head counts, 2022 prices"
+        },
+        {
+          "label": "Output multiplier",
+          "value": "{io_output_multiplier_industry_wholesale}"
+        },
+        {
+          "label": "Years of pay for an average home",
+          "value": "{mortgage_years_pay_wholesale_retail}",
+          "note": "pay per employee, home price 2024"
+        }
+      ],
+      "effectsNote": "Per euro of final demand for this industry's output. 2022 input-output table (Eurostat, product by product; the latest for Germany), including supply chains; jobs are head counts at 2022 prices. Home: average 2025 price of a home ÷ a year of average pay per employee here.",
+      "people": "{emp_wholesale_retail} employed · {wage_wholesale_retail}",
+      "stats": [
+        {
+          "label": "Employed (incl. self-employed)",
+          "value": "{emp_wholesale_retail}"
+        },
+        {
+          "label": "Employees",
+          "value": "{empjobs_wholesale_retail}"
+        },
+        {
+          "label": "Average pay per employee",
+          "value": "{wage_wholesale_retail}"
+        },
+        {
+          "label": "Wages and salaries",
+          "value": "{wagebill_wholesale_retail}"
+        },
+        {
+          "label": "Bank credit, end-2025",
+          "value": "{credit_wholesale_retail_2025}"
+        }
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "i-business",
+      "variant": "item",
+      "group": "industries",
+      "tone": "green",
+      "icon": "briefcase",
+      "title": "Business services",
+      "x": 2730,
+      "y": 31,
+      "value": "{va_business_services}",
+      "summary": "Engineers, consultants, lawyers, R&D, temp agencies, cleaning",
+      "share": "va_business_services/va_total",
+      "body": [
+        "Professional services (law, accounting, consulting, engineering, R&D) added {va_professional}, and administrative and support services {va_admin_support}.",
+        "Temp agencies alone added {va_temp_agencies_2024} in 2024. Their {emp_temp_agencies_2024} workers are counted here, not in the factories and warehouses where they work.",
+        "Ripple effects are for professional services only."
+      ],
+      "effects": [
+        {
+          "label": "Import content",
+          "value": "{io_import_content_industry_professional_scientific}"
+        },
+        {
+          "label": "German value added",
+          "value": "{io_domestic_va_share_industry_professional_scientific}"
+        },
+        {
+          "label": "Wages",
+          "value": "{io_compensation_share_industry_professional_scientific}"
+        },
+        {
+          "label": "Jobs supported",
+          "value": "{io_jobs_per_million_industry_professional_scientific}",
+          "note": "head counts, 2022 prices"
+        },
+        {
+          "label": "Output multiplier",
+          "value": "{io_output_multiplier_industry_professional_scientific}"
+        },
+        {
+          "label": "Years of pay for an average home",
+          "value": "{mortgage_years_pay_business_services}",
+          "note": "pay per employee, home price 2024"
+        }
+      ],
+      "effectsNote": "Per euro of final demand for this industry's output. 2022 input-output table (Eurostat, product by product; the latest for Germany), including supply chains; jobs are head counts at 2022 prices. Home: average 2025 price of a home ÷ a year of average pay per employee here.",
+      "people": "{emp_business_services} employed · {wage_business_services}",
+      "stats": [
+        {
+          "label": "Employed (incl. self-employed)",
+          "value": "{emp_business_services}"
+        },
+        {
+          "label": "Employees",
+          "value": "{empjobs_business_services}"
+        },
+        {
+          "label": "Average pay per employee",
+          "value": "{wage_business_services}"
+        },
+        {
+          "label": "Wages and salaries",
+          "value": "{wagebill_business_services}"
+        }
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "i-public",
+      "variant": "item",
+      "group": "industries",
+      "tone": "green",
+      "icon": "graduation-cap",
+      "title": "Public services",
+      "x": 2406,
+      "y": 31,
+      "value": "{va_public_services}",
+      "summary": "Public administration, defence, schools, hospitals and care",
+      "share": "va_public_services/va_total",
+      "body": [
+        "Public administration and defence added {va_public_admin_defence}, education {va_education} and health and social care {va_health_social}.",
+        "Hospitals are public, church-run or private; care homes and home care are mostly run by charities (Caritas, Diakonie) and private firms. The statutory health and care insurers pay for their services."
+      ],
+      "effects": [
+        {
+          "label": "Years of pay for an average home",
+          "value": "{mortgage_years_pay_public_services}",
+          "note": "pay per employee, home price 2024"
+        }
+      ],
+      "effectsNote": "No input-output ratios for this industry on its own. Home: average 2025 price of a home ÷ a year of average pay per employee here.",
+      "people": "{emp_public_services} employed · {wage_public_services}",
+      "stats": [
+        {
+          "label": "Employed (incl. self-employed)",
+          "value": "{emp_public_services}"
+        },
+        {
+          "label": "Employees",
+          "value": "{empjobs_public_services}"
+        },
+        {
+          "label": "Average pay per employee",
+          "value": "{wage_public_services}"
+        },
+        {
+          "label": "Wages and salaries",
+          "value": "{wagebill_public_services}"
+        }
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "i-realestate",
+      "variant": "item",
+      "group": "industries",
+      "tone": "green",
+      "icon": "building",
+      "title": "Real estate",
+      "x": 2730,
+      "y": 251,
+      "value": "{va_real_estate}",
+      "summary": "Landlords, housing companies, agents, and the rent owners would pay themselves",
+      "share": "va_real_estate/va_total",
+      "body": [
+        "Includes {va_ownership_dwellings} of imputed rent, what owner-occupiers would pay if they rented their own homes.",
+        "Most Germans rent, so landlords matter more here than in most of Europe: private individuals own most rented flats, beside municipal housing companies, cooperatives and listed landlords such as Vonovia."
+      ],
+      "effects": [
+        {
+          "label": "Years of pay for an average home",
+          "value": "{mortgage_years_pay_real_estate}",
+          "note": "pay per employee, home price 2024"
+        }
+      ],
+      "effectsNote": "No input-output ratios for this industry on its own. Home: average 2025 price of a home ÷ a year of average pay per employee here.",
+      "people": "{emp_real_estate} employed · {wage_real_estate}",
+      "stats": [
+        {
+          "label": "Employed (incl. self-employed)",
+          "value": "{emp_real_estate}"
+        },
+        {
+          "label": "Employees",
+          "value": "{empjobs_real_estate}"
+        },
+        {
+          "label": "Average pay per employee",
+          "value": "{wage_real_estate}"
+        },
+        {
+          "label": "Wages and salaries",
+          "value": "{wagebill_real_estate}"
+        },
+        {
+          "label": "Bank credit, end-2025",
+          "value": "{credit_real_estate_2025}"
+        }
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "i-construction",
+      "variant": "item",
+      "group": "industries",
+      "tone": "green",
+      "icon": "hard-hat",
+      "title": "Construction",
+      "x": 2082,
+      "y": 471,
+      "value": "{va_construction}",
+      "summary": "Homes, roads, rail and factories; housebuilding has slumped",
+      "share": "va_construction/va_total",
+      "body": [
+        "{emp_construction} people work in construction, {empjobs_construction} of them employees; the rest are self-employed craftsmen. Their income counts as profit, not wages.",
+        "Higher interest rates and building costs cut housebuilding: {dwellings_completed_2025} homes were completed in 2025, far below the government's 400,000 a year target."
+      ],
+      "effects": [
+        {
+          "label": "Import content",
+          "value": "{io_import_content_industry_construction}"
+        },
+        {
+          "label": "German value added",
+          "value": "{io_domestic_va_share_industry_construction}"
+        },
+        {
+          "label": "Wages",
+          "value": "{io_compensation_share_industry_construction}"
+        },
+        {
+          "label": "Jobs supported",
+          "value": "{io_jobs_per_million_industry_construction}",
+          "note": "head counts, 2022 prices"
+        },
+        {
+          "label": "Output multiplier",
+          "value": "{io_output_multiplier_industry_construction}"
+        },
+        {
+          "label": "Years of pay for an average home",
+          "value": "{mortgage_years_pay_construction}",
+          "note": "pay per employee, home price 2024"
+        }
+      ],
+      "effectsNote": "Per euro of final demand for this industry's output. 2022 input-output table (Eurostat, product by product; the latest for Germany), including supply chains; jobs are head counts at 2022 prices. Home: average 2025 price of a home ÷ a year of average pay per employee here.",
+      "people": "{emp_construction} employed · {wage_construction}",
+      "stats": [
+        {
+          "label": "Employed (incl. self-employed)",
+          "value": "{emp_construction}"
+        },
+        {
+          "label": "Employees",
+          "value": "{empjobs_construction}"
+        },
+        {
+          "label": "Average pay per employee",
+          "value": "{wage_construction}"
+        },
+        {
+          "label": "Wages and salaries",
+          "value": "{wagebill_construction}"
+        },
+        {
+          "label": "Bank credit, end-2025",
+          "value": "{credit_construction_2025}"
+        }
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "i-finance",
+      "variant": "item",
+      "group": "industries",
+      "tone": "green",
+      "icon": "landmark",
+      "title": "Finance and insurance",
+      "x": 2406,
+      "y": 471,
+      "value": "{va_finance}",
+      "summary": "Savings banks, cooperative banks, big banks, insurers",
+      "share": "va_finance/va_total",
+      "body": [
+        "The industry's own value added is counted here; the money it lends and manages is on the Banks, insurers and markets card."
+      ],
+      "effects": [
+        {
+          "label": "Import content",
+          "value": "{io_import_content_industry_finance}"
+        },
+        {
+          "label": "German value added",
+          "value": "{io_domestic_va_share_industry_finance}"
+        },
+        {
+          "label": "Wages",
+          "value": "{io_compensation_share_industry_finance}"
+        },
+        {
+          "label": "Jobs supported",
+          "value": "{io_jobs_per_million_industry_finance}",
+          "note": "head counts, 2022 prices"
+        },
+        {
+          "label": "Output multiplier",
+          "value": "{io_output_multiplier_industry_finance}"
+        },
+        {
+          "label": "Years of pay for an average home",
+          "value": "{mortgage_years_pay_finance}",
+          "note": "pay per employee, home price 2024"
+        }
+      ],
+      "effectsNote": "Per euro of final demand for this industry's output. 2022 input-output table (Eurostat, product by product; the latest for Germany), including supply chains; jobs are head counts at 2022 prices. Home: average 2025 price of a home ÷ a year of average pay per employee here.",
+      "people": "{emp_finance} employed · {wage_finance}",
+      "stats": [
+        {
+          "label": "Employed (incl. self-employed)",
+          "value": "{emp_finance}"
+        },
+        {
+          "label": "Employees",
+          "value": "{empjobs_finance}"
+        },
+        {
+          "label": "Average pay per employee",
+          "value": "{wage_finance}"
+        },
+        {
+          "label": "Wages and salaries",
+          "value": "{wagebill_finance}"
+        },
+        {
+          "label": "Bank credit, end-2025",
+          "value": "{credit_financial_insurance_2025}"
+        }
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "i-infocomm",
+      "variant": "item",
+      "group": "industries",
+      "tone": "green",
+      "icon": "network",
+      "title": "Information and communication",
+      "x": 2730,
+      "y": 471,
+      "value": "{va_info_comm}",
+      "summary": "Software, IT services, telecoms, publishing",
+      "share": "va_info_comm/va_total",
+      "body": [
+        "IT services added {va_it_services_2024} in 2024, including SAP, Europe's largest software company. The core of the high-tech estimate."
+      ],
+      "effects": [
+        {
+          "label": "Import content",
+          "value": "{io_import_content_industry_ict}"
+        },
+        {
+          "label": "German value added",
+          "value": "{io_domestic_va_share_industry_ict}"
+        },
+        {
+          "label": "Wages",
+          "value": "{io_compensation_share_industry_ict}"
+        },
+        {
+          "label": "Jobs supported",
+          "value": "{io_jobs_per_million_industry_ict}",
+          "note": "head counts, 2022 prices"
+        },
+        {
+          "label": "Output multiplier",
+          "value": "{io_output_multiplier_industry_ict}"
+        },
+        {
+          "label": "Years of pay for an average home",
+          "value": "{mortgage_years_pay_info_comm}",
+          "note": "pay per employee, home price 2024"
+        }
+      ],
+      "effectsNote": "Per euro of final demand for this industry's output. 2022 input-output table (Eurostat, product by product; the latest for Germany), including supply chains; jobs are head counts at 2022 prices. Home: average 2025 price of a home ÷ a year of average pay per employee here.",
+      "people": "{emp_info_comm} employed · {wage_info_comm}",
+      "stats": [
+        {
+          "label": "Employed (incl. self-employed)",
+          "value": "{emp_info_comm}"
+        },
+        {
+          "label": "Employees",
+          "value": "{empjobs_info_comm}"
+        },
+        {
+          "label": "Average pay per employee",
+          "value": "{wage_info_comm}"
+        },
+        {
+          "label": "Wages and salaries",
+          "value": "{wagebill_info_comm}"
+        }
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "i-transport",
+      "variant": "item",
+      "group": "industries",
+      "tone": "green",
+      "icon": "ship",
+      "title": "Transport and logistics",
+      "x": 2082,
+      "y": 691,
+      "value": "{va_transport}",
+      "summary": "Trucking, Deutsche Bahn, Lufthansa, ports and warehouses",
+      "share": "va_transport/va_total",
+      "body": [
+        "In 2024 land transport added {va_land_transport_2024}, warehousing and logistics services {va_warehousing_logistics_2024}, air transport {va_air_transport_2024} and shipping {va_water_transport_2024}.",
+        "Transport firms sold {svc_exp_transport} of transport services abroad."
+      ],
+      "effects": [
+        {
+          "label": "Import content",
+          "value": "{io_import_content_industry_transport}"
+        },
+        {
+          "label": "German value added",
+          "value": "{io_domestic_va_share_industry_transport}"
+        },
+        {
+          "label": "Wages",
+          "value": "{io_compensation_share_industry_transport}"
+        },
+        {
+          "label": "Jobs supported",
+          "value": "{io_jobs_per_million_industry_transport}",
+          "note": "head counts, 2022 prices"
+        },
+        {
+          "label": "Output multiplier",
+          "value": "{io_output_multiplier_industry_transport}"
+        },
+        {
+          "label": "Years of pay for an average home",
+          "value": "{mortgage_years_pay_transport}",
+          "note": "pay per employee, home price 2024"
+        }
+      ],
+      "effectsNote": "Per euro of final demand for this industry's output. 2022 input-output table (Eurostat, product by product; the latest for Germany), including supply chains; jobs are head counts at 2022 prices. Home: average 2025 price of a home ÷ a year of average pay per employee here.",
+      "people": "{emp_transport} employed · {wage_transport}",
+      "stats": [
+        {
+          "label": "Employed (incl. self-employed)",
+          "value": "{emp_transport}"
+        },
+        {
+          "label": "Employees",
+          "value": "{empjobs_transport}"
+        },
+        {
+          "label": "Average pay per employee",
+          "value": "{wage_transport}"
+        },
+        {
+          "label": "Wages and salaries",
+          "value": "{wagebill_transport}"
+        }
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "i-mining",
+      "variant": "item",
+      "group": "industries",
+      "tone": "green",
+      "icon": "flame",
+      "title": "Mining and energy",
+      "x": 2730,
+      "y": 691,
+      "value": "{va_mining_energy}",
+      "summary": "Power and gas supply; lignite mining, being phased out",
+      "share": "va_mining_energy/va_total",
+      "body": [
+        "Mining added only {va_mining}, mostly lignite for power stations, to end by 2038 at the latest. Electricity, gas and heat supply added {va_energy_supply}. Germany shut its last nuclear plants in April 2023 and imports most of its gas and all of its oil."
+      ],
+      "effects": [
+        {
+          "label": "Years of pay for an average home",
+          "value": "{mortgage_years_pay_mining_energy}",
+          "note": "pay per employee, home price 2024"
+        }
+      ],
+      "effectsNote": "No input-output ratios for this industry on its own. Home: average 2025 price of a home ÷ a year of average pay per employee here.",
+      "people": "{emp_mining_energy} employed · {wage_mining_energy}",
+      "stats": [
+        {
+          "label": "Employed (incl. self-employed)",
+          "value": "{emp_mining_energy}"
+        },
+        {
+          "label": "Employees",
+          "value": "{empjobs_mining_energy}"
+        },
+        {
+          "label": "Average pay per employee",
+          "value": "{wage_mining_energy}"
+        },
+        {
+          "label": "Wages and salaries",
+          "value": "{wagebill_mining_energy}"
+        },
+        {
+          "label": "Bank credit, end-2025",
+          "value": "{credit_energy_mining_2025}"
+        }
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "i-other",
+      "variant": "item",
+      "group": "industries",
+      "tone": "green",
+      "icon": "layers",
+      "title": "Other industries",
+      "x": 2406,
+      "y": 691,
+      "value": "{va_other}",
+      "summary": "Water and waste, arts, sport, recreation, hairdressers and other services",
+      "share": "va_other/va_total",
+      "body": [
+        "Water supply and waste management added {va_utilities_water_waste}."
+      ],
+      "effects": [
+        {
+          "label": "Years of pay for an average home",
+          "value": "{mortgage_years_pay_other}",
+          "note": "pay per employee, home price 2024"
+        }
+      ],
+      "effectsNote": "No input-output ratios for this industry on its own. Home: average 2025 price of a home ÷ a year of average pay per employee here.",
+      "people": "{emp_other} employed · {wage_other}",
+      "stats": [
+        {
+          "label": "Employed (incl. self-employed)",
+          "value": "{emp_other}"
+        },
+        {
+          "label": "Employees",
+          "value": "{empjobs_other}"
+        },
+        {
+          "label": "Average pay per employee",
+          "value": "{wage_other}"
+        },
+        {
+          "label": "Wages and salaries",
+          "value": "{wagebill_other}"
+        }
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "i-accommodation",
+      "variant": "item",
+      "group": "industries",
+      "tone": "green",
+      "icon": "utensils-crossed",
+      "title": "Hotels and restaurants",
+      "x": 2082,
+      "y": 911,
+      "value": "{va_accommodation_food}",
+      "summary": "Restaurants, cafés and hotels; many mini-jobs",
+      "share": "va_accommodation_food/va_total",
+      "body": [
+        "Pay per employee is the lowest of any industry, {wage_accommodation_food} a month, mostly because many jobs are part-time or mini-jobs (marginal jobs paying up to €556 a month, tax-free for the worker).",
+        "Foreign visitors spent {exports_tourism} in Germany, a service export."
+      ],
+      "effects": [
+        {
+          "label": "Years of pay for an average home",
+          "value": "{mortgage_years_pay_accommodation_food}",
+          "note": "pay per employee, home price 2024"
+        }
+      ],
+      "effectsNote": "No input-output ratios for this industry on its own. Home: average 2025 price of a home ÷ a year of average pay per employee here.",
+      "people": "{emp_accommodation_food} employed · {wage_accommodation_food}",
+      "stats": [
+        {
+          "label": "Employed (incl. self-employed)",
+          "value": "{emp_accommodation_food}"
+        },
+        {
+          "label": "Employees",
+          "value": "{empjobs_accommodation_food}"
+        },
+        {
+          "label": "Average pay per employee",
+          "value": "{wage_accommodation_food}"
+        },
+        {
+          "label": "Wages and salaries",
+          "value": "{wagebill_accommodation_food}"
+        },
+        {
+          "label": "Bank credit, end-2025",
+          "value": "{credit_accommodation_food_2025}"
+        }
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "i-agriculture",
+      "variant": "item",
+      "group": "industries",
+      "tone": "green",
+      "icon": "wheat",
+      "title": "Agriculture",
+      "x": 2406,
+      "y": 911,
+      "value": "{va_agriculture}",
+      "summary": "Dairy, pigs, grain and sugar beet; ever fewer, larger farms",
+      "share": "va_agriculture/va_total",
+      "body": [
+        "Farming is a small part of the economy but supplies a large food industry: food and drink makers added {va_mfg_food_2024} in 2024."
+      ],
+      "effects": [
+        {
+          "label": "Years of pay for an average home",
+          "value": "{mortgage_years_pay_agriculture}",
+          "note": "pay per employee, home price 2024"
+        }
+      ],
+      "effectsNote": "No input-output ratios for this industry on its own. Home: average 2025 price of a home ÷ a year of average pay per employee here.",
+      "people": "{emp_agriculture} employed · {wage_agriculture}",
+      "stats": [
+        {
+          "label": "Employed (incl. self-employed)",
+          "value": "{emp_agriculture}"
+        },
+        {
+          "label": "Employees",
+          "value": "{empjobs_agriculture}"
+        },
+        {
+          "label": "Average pay per employee",
+          "value": "{wage_agriculture}"
+        },
+        {
+          "label": "Wages and salaries",
+          "value": "{wagebill_agriculture}"
+        },
+        {
+          "label": "Bank credit, end-2025",
+          "value": "{credit_agriculture_2025}"
+        }
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-housing",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "house",
+      "title": "Housing",
+      "x": -1160,
+      "y": -189,
+      "value": "{cons_housing}",
+      "summary": "Rent and the rent owners would pay themselves",
+      "share": "cons_housing/private_consumption",
+      "body": [
+        "Rent actually paid is {cons_housing_rent_paid}, the larger part because most Germans rent; owner-occupiers' imputed rent is {cons_housing_imputed_rent}. Owners' mortgage interest is not consumption."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-food",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "shopping-basket",
+      "title": "Food, drink, tobacco",
+      "x": -836,
+      "y": -189,
+      "value": "{cons_food_bev_tobacco}",
+      "summary": "Groceries for home",
+      "share": "cons_food_bev_tobacco/private_consumption",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-restaurants",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "utensils-crossed",
+      "title": "Restaurants and hotels",
+      "x": -512,
+      "y": -189,
+      "value": "{cons_restaurants_hotels}",
+      "summary": "Eating out, cafés, hotels",
+      "share": "cons_restaurants_hotels/private_consumption",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-finance",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "shield-check",
+      "title": "Insurance and finance",
+      "x": -1160,
+      "y": 31,
+      "value": "{cons_finance_insurance}",
+      "summary": "Insurance and bank fees",
+      "share": "cons_finance_insurance/private_consumption",
+      "body": [
+        "Contributions to statutory health and long-term care insurance are not here: they go to government. Premiums for private health insurance are partly here."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-car-running",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "fuel",
+      "title": "Running a car",
+      "x": -836,
+      "y": 31,
+      "value": "{cons_vehicle_running}",
+      "summary": "Fuel, repairs, parking",
+      "share": "cons_vehicle_running/private_consumption",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-recreation",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "ticket",
+      "title": "Recreation and holidays",
+      "x": -512,
+      "y": 31,
+      "value": "{cons_recreation_services}",
+      "summary": "Package holidays, sport, events, streaming",
+      "share": "cons_recreation_services/private_consumption",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-abroad",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "luggage",
+      "title": "Spending abroad",
+      "x": -1160,
+      "y": 251,
+      "value": "{cons_abroad}",
+      "summary": "Trips and shopping in other countries",
+      "share": "cons_abroad/private_consumption",
+      "body": [
+        "Household spending counts what residents buy anywhere, so their spending abroad is added and visitors' spending in Germany ({cons_less_nonresidents}) is taken out of the product totals. Germans are among the world's biggest spenders on travel abroad."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-clothing",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "shirt",
+      "title": "Clothing and footwear",
+      "x": -836,
+      "y": 251,
+      "value": "{cons_clothing_footwear}",
+      "summary": "Mostly imported",
+      "share": "cons_clothing_footwear/private_consumption",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-energy",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "zap",
+      "title": "Energy and water",
+      "x": -512,
+      "y": 251,
+      "value": "{cons_fuel_electricity_water}",
+      "summary": "Gas, electricity, heat, water",
+      "share": "cons_fuel_electricity_water/private_consumption",
+      "body": [
+        "Household energy (gas, electricity and heat) was {cons_household_energy}."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-hobbies",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "bike",
+      "title": "Recreation goods",
+      "x": -1160,
+      "y": 471,
+      "value": "{cons_recreation_goods}",
+      "summary": "Gadgets, garden, pets, books",
+      "share": "cons_recreation_goods/private_consumption",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-health",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "stethoscope",
+      "title": "Health, out of pocket",
+      "x": -836,
+      "y": 471,
+      "value": "{cons_health}",
+      "summary": "Medicines and care that insurance does not pay",
+      "share": "cons_health/private_consumption",
+      "body": [
+        "Only what households pay themselves, such as co-payments, glasses and medicines not covered. Care paid by statutory health insurance is government spending (see the Health card in the budget)."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-vehicles",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "car",
+      "title": "Buying cars and bikes",
+      "x": -512,
+      "y": 471,
+      "value": "{cons_vehicles}",
+      "summary": "New and used cars, e-bikes",
+      "share": "cons_vehicles/private_consumption",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-furniture",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "sofa",
+      "title": "Furniture and furnishings",
+      "x": -1160,
+      "y": 691,
+      "value": "{cons_furniture}",
+      "summary": "Furniture, carpets, home textiles",
+      "share": "cons_furniture/private_consumption",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-transport",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "train-front",
+      "title": "Public transport and travel",
+      "x": -836,
+      "y": 691,
+      "value": "{cons_transport_services}",
+      "summary": "Trains, buses, flights, taxis",
+      "share": "cons_transport_services/private_consumption",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-appliances",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "washing-machine",
+      "title": "Appliances and electronics",
+      "x": -512,
+      "y": 691,
+      "value": "{cons_appliances}",
+      "summary": "Appliances, computers, phones, software",
+      "share": "cons_appliances/private_consumption",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-personal",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "sparkles",
+      "title": "Personal care",
+      "x": -1160,
+      "y": 911,
+      "value": "{cons_personal_care}",
+      "summary": "Hairdressers, cosmetics",
+      "share": "cons_personal_care/private_consumption",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-communications",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "smartphone",
+      "title": "Communications",
+      "x": -836,
+      "y": 911,
+      "value": "{cons_communications}",
+      "summary": "Mobile, internet, TV",
+      "share": "cons_communications/private_consumption",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-care",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "baby",
+      "title": "Childcare and home help",
+      "x": -512,
+      "y": 911,
+      "value": "{cons_social_work}",
+      "summary": "Own payments for childcare and elderly care",
+      "share": "cons_social_work/private_consumption",
+      "body": [
+        "Own payments for nursery places and the large own share of care-home costs, which long-term care insurance covers only in part."
+      ],
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-education",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "book-open",
+      "title": "Education",
+      "x": -1160,
+      "y": 1131,
+      "value": "{cons_education}",
+      "summary": "Tuition and course fees",
+      "share": "cons_education/private_consumption",
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "x-goods",
+      "variant": "item",
+      "group": "exports",
+      "tone": "violet",
+      "icon": "package",
+      "title": "Goods",
+      "value": "{exports_goods}",
+      "summary": "National accounts; trade statistics count {exports_goods_customs_total}",
+      "share": "exports_goods/exports_goods_services",
+      "body": [
+        "Germany sold {goods_trade_surplus} more goods than it bought in 2025 (trade statistics), one of the largest surpluses in the world, though smaller than the year before. {exports_goods_share_eu} of goods went to other EU countries."
+      ],
+      "x": 203,
+      "y": 1350,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "x-services",
+      "variant": "item",
+      "group": "exports",
+      "tone": "violet",
+      "icon": "cloud",
+      "title": "Services",
+      "value": "{exports_services}",
+      "summary": "Business services, transport, IT, licences",
+      "share": "exports_services/exports_goods_services",
+      "body": [
+        "Unlike goods, services run a deficit: Germany bought {imports_services} of services abroad."
+      ],
+      "x": 527,
+      "y": 1350,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "x-cars",
+      "variant": "item",
+      "group": "exports",
+      "tone": "violet",
+      "icon": "car",
+      "title": "Cars and car parts",
+      "value": "{exports_cars}",
+      "summary": "The biggest export; finished cars alone {exports_passenger_cars_hs8703}",
+      "share": "exports_cars/exports_goods_customs_total",
+      "body": [
+        "Volkswagen, Mercedes-Benz, BMW and their suppliers such as Bosch, ZF and Continental. Finished passenger cars were {exports_passenger_cars_hs8703}; Germany also imported {imports_cars} of cars and parts, much of it from its own carmakers' plants in Central Europe.",
+        "The carmakers face Chinese competition in electric cars and US tariffs on cars from 2025. Trade statistics (Destatis via Eurostat Comext), 2025."
+      ],
+      "x": 851,
+      "y": 1350,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "x-machinery",
+      "variant": "item",
+      "group": "exports",
+      "tone": "violet",
+      "icon": "cog",
+      "title": "Machinery",
+      "value": "{exports_machinery}",
+      "summary": "Machine tools, pumps, engines, farm and factory equipment",
+      "share": "exports_machinery/exports_goods_customs_total",
+      "body": [
+        "Much of it made by mid-sized Mittelstand firms that lead a world niche. Trade statistics (Destatis via Eurostat Comext), 2025."
+      ],
+      "x": 1175,
+      "y": 1350,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "x-chemicals",
+      "variant": "item",
+      "group": "exports",
+      "tone": "violet",
+      "icon": "flask-conical",
+      "title": "Chemicals and pharma",
+      "value": "{exports_chemicals_pharma}",
+      "summary": "Chemicals {exports_chemicals}, medicines {exports_pharma}",
+      "share": "exports_chemicals_pharma/exports_goods_customs_total",
+      "body": [
+        "BASF, Bayer, Boehringer Ingelheim, Merck and many smaller firms. Chemicals suffered most from the jump in gas prices after 2022. Trade statistics (Destatis via Eurostat Comext), 2025."
+      ],
+      "x": 203,
+      "y": 1570,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "x-electronics",
+      "variant": "item",
+      "group": "exports",
+      "tone": "violet",
+      "icon": "cpu",
+      "title": "Electronics and electrical",
+      "value": "{exports_electronics}",
+      "summary": "Computers, electronics and instruments; electrical equipment {exports_electrical_equipment} more",
+      "share": "exports_electronics/exports_goods_customs_total",
+      "body": [
+        "Measuring and control instruments, medical devices and chips (GP 26), plus electrical equipment such as motors and cables (GP 27). Trade statistics (Destatis via Eurostat Comext), 2025."
+      ],
+      "x": 527,
+      "y": 1570,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "x-food",
+      "variant": "item",
+      "group": "exports",
+      "tone": "violet",
+      "icon": "wheat",
+      "title": "Food and farm products",
+      "value": "{exports_food_agri}",
+      "summary": "Meat, dairy, sweets, drinks and feed",
+      "share": "exports_food_agri/exports_goods_customs_total",
+      "body": [
+        "Of which the food industry made {exports_food_industry} and farms {exp_agriculture}. Trade statistics (Destatis via Eurostat Comext), 2025."
+      ],
+      "x": 851,
+      "y": 1570,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "x-business",
+      "variant": "item",
+      "group": "exports",
+      "tone": "violet",
+      "icon": "briefcase",
+      "title": "Business services",
+      "value": "{svc_exp_business}",
+      "summary": "Engineering, R&D, consulting, head-office services",
+      "share": "svc_exp_business/svc_exp_total_its",
+      "body": [
+        "Services by type come from the Bundesbank's balance of payments (as sent to Eurostat), which totals slightly differently from the national accounts; they are used for shares."
+      ],
+      "x": 1175,
+      "y": 1570,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "x-transport",
+      "variant": "item",
+      "group": "exports",
+      "tone": "violet",
+      "icon": "truck",
+      "title": "Transport services",
+      "value": "{svc_exp_transport}",
+      "summary": "Freight, Lufthansa, ports and logistics",
+      "share": "svc_exp_transport/svc_exp_total_its",
+      "body": [
+        "Services by type come from the Bundesbank's balance of payments (as sent to Eurostat), which totals slightly differently from the national accounts; they are used for shares."
+      ],
+      "x": 203,
+      "y": 1790,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "x-ict",
+      "variant": "item",
+      "group": "exports",
+      "tone": "violet",
+      "icon": "network",
+      "title": "IT and telecoms",
+      "value": "{svc_exp_ict}",
+      "summary": "Software, IT and telecom services",
+      "share": "svc_exp_ict/svc_exp_total_its",
+      "body": [
+        "Services by type come from the Bundesbank's balance of payments (as sent to Eurostat), which totals slightly differently from the national accounts; they are used for shares."
+      ],
+      "x": 527,
+      "y": 1790,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "x-ip",
+      "variant": "item",
+      "group": "exports",
+      "tone": "violet",
+      "icon": "key-round",
+      "title": "Licences and royalties",
+      "value": "{svc_exp_ip_charges}",
+      "summary": "Patents, brands and software; {svc_imp_ip_charges} paid the other way",
+      "share": "svc_exp_ip_charges/svc_exp_total_its",
+      "body": [
+        "German firms earn more from their patents and brands abroad than they pay, much of it from carmakers' and engineering firms' foreign plants. Services by type come from the Bundesbank's balance of payments (as sent to Eurostat), which totals slightly differently from the national accounts; they are used for shares."
+      ],
+      "x": 851,
+      "y": 1790,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "x-tourism",
+      "variant": "item",
+      "group": "exports",
+      "tone": "violet",
+      "icon": "plane",
+      "title": "Tourism",
+      "value": "{exports_tourism}",
+      "summary": "What foreign visitors spent in Germany",
+      "share": "exports_tourism/svc_exp_total_its",
+      "body": [
+        "Visitors' spending counts as a service export. Germans spend three times as much abroad ({svc_imp_travel})."
+      ],
+      "x": 1175,
+      "y": 1790,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "m-goods",
+      "variant": "item",
+      "group": "imports",
+      "tone": "violet",
+      "icon": "package",
+      "title": "Goods",
+      "value": "{imports_goods}",
+      "summary": "National accounts; trade statistics count {imports_goods_customs_total}",
+      "share": "imports_goods/imports_goods_services",
+      "x": 1587,
+      "y": 1350,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "m-services",
+      "variant": "item",
+      "group": "imports",
+      "tone": "violet",
+      "icon": "cloud",
+      "title": "Services",
+      "value": "{imports_services}",
+      "summary": "Travel, business services, transport, IT",
+      "share": "imports_services/imports_goods_services",
+      "x": 1911,
+      "y": 1350,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "m-inputs",
+      "variant": "item",
+      "group": "imports",
+      "tone": "violet",
+      "icon": "factory",
+      "title": "Inputs for German industry",
+      "value": "{imports_raw_materials}",
+      "summary": "Parts, materials and energy used to make things",
+      "share": "imports_raw_materials/imports_goods_customs_total",
+      "body": [
+        "Intermediate goods by end use (BEC), trade statistics. Many of them come back out as parts of German cars and machines: about {io_import_content_exports} of each export euro is imports."
+      ],
+      "x": 2235,
+      "y": 1350,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "m-consumer",
+      "variant": "item",
+      "group": "imports",
+      "tone": "violet",
+      "icon": "shopping-bag",
+      "title": "Consumer goods",
+      "value": "{imports_consumer_goods}",
+      "summary": "Clothes, electronics, medicines and cars sold to households",
+      "share": "imports_consumer_goods/imports_goods_customs_total",
+      "x": 2559,
+      "y": 1350,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "m-investment",
+      "variant": "item",
+      "group": "imports",
+      "tone": "violet",
+      "icon": "cog",
+      "title": "Investment goods",
+      "value": "{imports_investment_goods}",
+      "summary": "Machinery, equipment, vehicles",
+      "share": "imports_investment_goods/imports_goods_customs_total",
+      "x": 1587,
+      "y": 1570,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "m-energy",
+      "variant": "item",
+      "group": "imports",
+      "tone": "violet",
+      "icon": "flame",
+      "title": "Energy",
+      "value": "{imports_energy_total}",
+      "summary": "Crude oil {imports_crude_oil}, pipeline gas {imports_natural_gas}",
+      "share": "imports_energy_total/imports_goods_customs_total",
+      "body": [
+        "Germany imports almost all its oil and gas. Since Russian pipeline gas stopped in 2022, gas comes mainly from Norway, the Netherlands and Belgium, plus LNG through new terminals on the North Sea and Baltic coasts. Crude oil and gas together cost {imports_oil_gas}; the rest is refined products, coal and electricity. Trade statistics (Destatis via Eurostat Comext), 2025."
+      ],
+      "x": 1911,
+      "y": 1570,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "m-chips",
+      "variant": "item",
+      "group": "imports",
+      "tone": "violet",
+      "icon": "microchip",
+      "title": "Computers and chips",
+      "value": "{imports_electronics}",
+      "summary": "Computers, phones, chips and electronic parts",
+      "share": "imports_electronics/imports_goods_customs_total",
+      "body": [
+        "Germany buys more electronics abroad than it sells; much comes from China and the rest of Asia. Trade statistics (Destatis via Eurostat Comext), 2025."
+      ],
+      "x": 2235,
+      "y": 1570,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "m-cars",
+      "variant": "item",
+      "group": "imports",
+      "tone": "violet",
+      "icon": "car",
+      "title": "Cars and car parts",
+      "value": "{imports_cars}",
+      "summary": "Much of it from German carmakers' own plants abroad",
+      "share": "imports_cars/imports_goods_customs_total",
+      "body": [
+        "Parts and cars from plants in the Czech Republic, Slovakia, Hungary, Poland and Spain, many owned by German groups. Trade statistics (Destatis via Eurostat Comext), 2025."
+      ],
+      "x": 2559,
+      "y": 1570,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "m-food",
+      "variant": "item",
+      "group": "imports",
+      "tone": "violet",
+      "icon": "shopping-basket",
+      "title": "Food and farm products",
+      "value": "{imports_food_agri}",
+      "summary": "Fruit, vegetables, coffee, fish, feed and oils",
+      "share": "imports_food_agri/imports_goods_customs_total",
+      "x": 1587,
+      "y": 1790,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "m-business",
+      "variant": "item",
+      "group": "imports",
+      "tone": "violet",
+      "icon": "building-2",
+      "title": "Business services",
+      "value": "{svc_imp_business}",
+      "summary": "Consulting, R&D, head-office services",
+      "share": "svc_imp_business/svc_imp_total_its",
+      "body": [
+        "Services by type come from the Bundesbank's balance of payments (as sent to Eurostat), which totals slightly differently from the national accounts; they are used for shares."
+      ],
+      "x": 1911,
+      "y": 1790,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "m-transport",
+      "variant": "item",
+      "group": "imports",
+      "tone": "violet",
+      "icon": "truck",
+      "title": "Transport services",
+      "value": "{svc_imp_transport}",
+      "summary": "Freight and fares paid to foreign carriers",
+      "share": "svc_imp_transport/svc_imp_total_its",
+      "body": [
+        "Services by type come from the Bundesbank's balance of payments (as sent to Eurostat), which totals slightly differently from the national accounts; they are used for shares."
+      ],
+      "x": 2235,
+      "y": 1790,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "m-travel",
+      "variant": "item",
+      "group": "imports",
+      "tone": "violet",
+      "icon": "luggage",
+      "title": "Travel abroad",
+      "value": "{svc_imp_travel}",
+      "summary": "Germans' spending on trips abroad, the biggest service import",
+      "share": "svc_imp_travel/svc_imp_total_its",
+      "body": [
+        "Germans are among the world's biggest spenders on foreign travel, mostly in Spain, Italy, Austria and Turkey. Services by type come from the Bundesbank's balance of payments (as sent to Eurostat), which totals slightly differently from the national accounts; they are used for shares."
+      ],
+      "x": 2559,
+      "y": 1790,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "h-owners",
+      "variant": "item",
+      "group": "mortgages",
+      "tone": "amber",
+      "icon": "key-round",
+      "title": "Homeowners",
+      "value": "{owner_households_share_2022}",
+      "summary": "of households own their home (2022), the lowest share in the EU",
+      "body": [
+        "Destatis' 2022 housing census (Mikrozensus): {owner_households_count_2022} owner households against {renter_households_count_2022} renting. Counted by people, EU-SILC puts it at {owner_persons_share_2025} in 2025: {owner_persons_share_nonpoor_2025} of people above the poverty line live in their own home, {owner_persons_share_poor_2025} of those below it.",
+        "Why so few? A large, well-regulated rental market built after the war, tenant protection that makes renting for life normal, high purchase costs (property transfer tax, notary fees) and no tax relief on owners' mortgage interest."
+      ],
+      "x": -1256,
+      "y": 1555,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "h-renters",
+      "variant": "item",
+      "group": "mortgages",
+      "tone": "amber",
+      "icon": "building",
+      "title": "Renters",
+      "value": "{renter_households_count_2022}",
+      "summary": "households rent, {renter_households_share_2022} of all; net rent €{rent_net_cold_per_m2_2022:raw} per m² (2022)",
+      "body": [
+        "Most rented flats belong to private individuals; the rest to municipal housing companies, cooperatives and listed landlords such as Vonovia. Renters paid {cons_housing_rent_paid} of rent in 2025 (national accounts).",
+        "New lettings cost far more than sitting tenants pay: advertised rents averaged €{offer_rent_per_m2_2024:raw} per m² in 2024."
+      ],
+      "x": -932,
+      "y": 1555,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "h-mortgaged",
+      "variant": "item",
+      "group": "mortgages",
+      "tone": "amber",
+      "icon": "users",
+      "title": "Households with a mortgage",
+      "value": "{mortgage_households_count_2025}",
+      "summary": "{mortgage_households_share_2023} of households (2023); {mortgage_avg_debt_payers_2023} owed on average",
+      "body": [
+        "The Bundesbank's household wealth survey (PHF 2023) finds {mortgage_households_share_2023} of households paying off a home loan, with a median debt of {mortgage_median_debt_payers_2023}. The 2025 count applies that share to the number of households and is an estimate."
+      ],
+      "x": -608,
+      "y": 1555,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "h-debt",
+      "variant": "item",
+      "group": "mortgages",
+      "tone": "amber",
+      "icon": "banknote",
+      "title": "Mortgage debt",
+      "value": "{household_housing_debt}",
+      "summary": "owed to banks at the end of 2025, {household_housing_debt%gdp_nominal} of GDP",
+      "body": [
+        "Bank lending for house purchase to households, including building and loan associations. Insurers hold a small share of mortgages besides."
+      ],
+      "x": -1256,
+      "y": 1775,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "h-pillars",
+      "variant": "item",
+      "group": "mortgages",
+      "tone": "amber",
+      "icon": "landmark",
+      "title": "Savings and cooperative banks",
+      "value": "{housing_loans_share_savings_coops}",
+      "summary": "of bank home loans come from Sparkassen and Volksbanken",
+      "body": [
+        "Savings banks lent {housing_loans_households_savings} and cooperative banks {housing_loans_households_cooperative} for homes; the big banks {housing_loans_households_big_banks} (end-2025, Bundesbank). Local banks with branches in every town ({bank_branches_savings_coops_share_2025} of all bank branches) dominate home lending."
+      ],
+      "x": -932,
+      "y": 1775,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "h-bauspar",
+      "variant": "item",
+      "group": "mortgages",
+      "tone": "amber",
+      "icon": "piggy-bank",
+      "title": "Building societies",
+      "value": "{housing_loans_households_building_societies}",
+      "summary": "lent by Bausparkassen: save first, then borrow at a rate fixed in advance",
+      "body": [
+        "{banks_count_building_societies} building and loan associations (Bausparkassen) collect savings under contracts that later entitle the saver to a home loan at a fixed rate."
+      ],
+      "x": -608,
+      "y": 1775,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "h-new",
+      "variant": "item",
+      "group": "mortgages",
+      "tone": "amber",
+      "icon": "file-signature",
+      "title": "New mortgages",
+      "value": "{new_mortgages_volume_2025}",
+      "summary": "new bank home loans in 2025, incl. renegotiations; {mortgage_rate_new_dec_2025} in December",
+      "body": [
+        "German home loans fix the rate for long periods: {mortgage_fixed_over_10y_share_2025} of new loans in 2025 were fixed for more than ten years and only {mortgage_variable_share_2025} had a variable rate, so rising rates reach existing borrowers slowly."
+      ],
+      "x": -1256,
+      "y": 1995,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "h-prices",
+      "variant": "item",
+      "group": "mortgages",
+      "tone": "amber",
+      "icon": "tag",
+      "title": "Home prices",
+      "value": "{home_avg_price_2024}",
+      "summary": "average price per home sold (2024); prices rose {house_price_index_change_2025} in 2025",
+      "body": [
+        "Valuation boards (Gutachterausschüsse) recorded {home_sales_2024} sales of houses and flats in 2024: houses averaged {house_avg_price_2024}, flats {flat_avg_price_2024}.",
+        "An average home costs {mortgage_years_pay_total} of average pay per employee, from {mortgage_years_pay_finance} in finance to {mortgage_years_pay_accommodation_food} in hotels and restaurants."
+      ],
+      "x": -932,
+      "y": 1995,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "h-building",
+      "variant": "item",
+      "group": "mortgages",
+      "tone": "amber",
+      "icon": "hard-hat",
+      "title": "New homes",
+      "value": "{dwellings_completed_2025}",
+      "summary": "homes completed in 2025; {building_permits_2025} permits",
+      "body": [
+        "Completions fell well short of the government's goal of 400,000 a year as interest rates and building costs rose. Germany has {dwelling_stock_2025} dwellings in all."
+      ],
+      "x": -608,
+      "y": 1995,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "h-wohngeld",
+      "variant": "item",
+      "group": "mortgages",
+      "tone": "amber",
+      "icon": "hand-coins",
+      "title": "Housing benefit",
+      "value": "{housing_allowance_spending_2025}",
+      "summary": "Wohngeld for {housing_allowance_households_2025} low-income households",
+      "body": [
+        "Paid by the federation and the Länder to tenants (and some owners) on low incomes who do not get Bürgergeld; Bürgergeld recipients have their rent paid separately."
+      ],
+      "x": -1256,
+      "y": 2215,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "h-costs",
+      "variant": "item",
+      "group": "mortgages",
+      "tone": "amber",
+      "icon": "wallet",
+      "title": "Rent burden",
+      "value": "{rent_burden_2022}",
+      "summary": "of their net income goes on rent for the average renter household (2022)",
+      "body": [
+        "Gross rent including heating and service charges, Mikrozensus 2022. Across all households, housing costs took {housing_cost_share_income_2025} of disposable income in 2025, and {housing_cost_overburden_2025} of people spent more than 40%."
+      ],
+      "x": -932,
+      "y": 2215,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "h-rules",
+      "variant": "item",
+      "group": "mortgages",
+      "tone": "amber",
+      "icon": "gauge",
+      "title": "Rent rules",
+      "value": "{rent_increase_2025}",
+      "summary": "rise in rents in 2025; the rent brake caps new-lease rents until {rent_brake_expiry_year:raw}",
+      "body": [
+        "The rent brake (Mietpreisbremse) limits rents on new leases in tight markets to 10% above the local reference rent, and rises for sitting tenants are capped. For buyers there is no legal loan-to-value cap; BaFin keeps a {systemic_risk_buffer_residential_2025} capital buffer on banks' residential mortgages."
+      ],
+      "x": -608,
+      "y": 2215,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "ai-chips",
+      "lens": "ai",
+      "variant": "item",
+      "tone": "blue",
+      "icon": "microchip",
+      "title": "Chips and industrial AI",
+      "eyebrow": "AI impact · money in",
+      "value": "{esmc_state_aid}",
+      "summary": "of state aid for TSMC's chip plant in Dresden; Germany pays to make the chips its industry runs on",
+      "body": [
+        "Germany's bet is on AI in factories, cars and business software rather than on AI models. Dresden is Europe's biggest chip cluster: the ESMC plant of TSMC with Bosch, Infineon and NXP (over {esmc_total_investment}) gets {esmc_state_aid} of state aid, and Infineon's new fab {infineon_dresden_state_aid}.",
+        "Infineon, the largest German chipmaker ({infineon_revenue_fy2025} of revenue in its 2025 financial year), sold about {infineon_ai_power_revenue_fy2025} of power chips for AI data centres. SAP ({sap_revenue_2025} of revenue) builds AI into the business software most large German firms run on.",
+        "Only {ai_firms_using_manufacturing} of manufacturers used AI in 2025, against {ai_firms_using_large_2025} of all large firms.",
+        "Company figures are from annual reports, not national statistics."
+      ],
+      "stats": [
+        {
+          "label": "State aid, ESMC Dresden",
+          "value": "{esmc_state_aid}"
+        },
+        {
+          "label": "Infineon revenue, FY2025",
+          "value": "{infineon_revenue_fy2025}"
+        },
+        {
+          "label": "Of it, AI data-centre chips",
+          "value": "{infineon_ai_power_revenue_fy2025}"
+        },
+        {
+          "label": "SAP revenue",
+          "value": "{sap_revenue_2025}"
+        },
+        {
+          "label": "Manufacturers using AI",
+          "value": "{ai_firms_using_manufacturing}"
+        }
+      ],
+      "x": 2082,
+      "y": -330
+    },
+    {
+      "id": "ai-datacentres",
+      "lens": "ai",
+      "variant": "item",
+      "tone": "violet",
+      "icon": "server",
+      "title": "Data centres and money abroad",
+      "eyebrow": "AI impact · money out",
+      "value": "{data_centers_electricity_share}",
+      "summary": "of German electricity goes to data centres; most of the AI capacity is built by US cloud firms",
+      "body": [
+        "Germany is Europe's largest data-centre market: {datacentre_it_capacity_mw} MW of IT capacity using about {data_centers_electricity_share} of the country's electricity (federal data-centre strategy, 2026). A third of it sits around Frankfurt and its internet exchange, where the grid is full. Only about {ai_datacentre_capacity_mw} MW serves AI.",
+        "US cloud firms build much of the new capacity; Google alone announced {google_germany_investment}. Their profits, like those of other foreign-controlled firms ({foreign_controlled_va_share} of business value added in 2024), go to owners abroad.",
+        "Computers and chips worth {hightech_goods_imports} were imported in 2025. Germany earns more income abroad than it pays: net, it received {net_primary_income_received}."
+      ],
+      "stats": [
+        {
+          "label": "Data centres' share of electricity",
+          "value": "{data_centers_electricity_share}"
+        },
+        {
+          "label": "IT capacity (MW)",
+          "value": "{datacentre_it_capacity_mw}"
+        },
+        {
+          "label": "Foreign-controlled share of value added",
+          "value": "{foreign_controlled_va_share}",
+          "note": "2024"
+        },
+        {
+          "label": "Computer and chip imports",
+          "value": "{hightech_goods_imports}"
+        },
+        {
+          "label": "Income paid to foreign direct investors",
+          "value": "{fdi_income_payments}"
+        }
+      ],
+      "x": 2406,
+      "y": -330
+    }
+  ],
+  "edges": [
+    {
+      "id": "benefits",
+      "from": "government:left@0.25",
+      "to": "households:top@0.3",
+      "labelAt": 0.3,
+      "label": [
+        "benefits {social_transfers_to_households};",
+        "public pay {compensation_of_employees_general_government}"
+      ],
+      "value": [
+        "social_transfers_to_households",
+        "compensation_of_employees_general_government"
+      ],
+      "note": "Cash benefits in 2025: statutory pensions ({pension_payments}), unemployment benefit, Bürgergeld, child benefit (Kindergeld, {child_benefit_kindergeld}), parental allowance, civil servants' pensions and housing benefit. {social_insurance_benefits_cash} of it was paid by the social insurance funds. Care given in kind goes to the care providers and is shown on the flow to businesses. Public pay is general-government compensation of employees, including teachers, police and civil servants."
+    },
+    {
+      "id": "household-taxes",
+      "from": "households:top@0.75",
+      "to": "government:left@0.75",
+      "labelAt": 0.3,
+      "label": [
+        "income tax and",
+        "contributions {household_direct_taxes_and_contributions}"
+      ],
+      "value": "household_direct_taxes_and_contributions",
+      "note": "Wage tax ({income_tax_on_wages}, withheld from wages and pensions), assessed income tax ({income_tax_self_employed}), the solidarity surcharge, withholding tax on capital income, and social contributions ({social_security_and_health_contributions}): pension insurance ({contributions_pension_insurance}), health insurance ({contributions_health_insurance}), long-term care ({contributions_care_insurance}) and unemployment insurance ({contributions_unemployment_insurance}), including the half employers pay. Contribution rates in 2025 added up to {contribution_rate_total} of gross pay, split between worker and employer."
+    },
+    {
+      "id": "purchases",
+      "from": "government:right@0.25",
+      "to": "businesses:top@0.7",
+      "labelAt": 0.7,
+      "label": [
+        "buys {government_purchases_from_businesses};",
+        "care for households {social_transfers_in_kind_purchased}"
+      ],
+      "value": [
+        "government_purchases_from_businesses",
+        "social_transfers_in_kind_purchased"
+      ],
+      "note": "Purchases are goods and services used by government plus public investment ({government_investment}), imports included. Care for households is what the statutory health and long-term care insurers and the municipalities buy from hospitals, doctors, pharmacies, care homes and home-care services ({health_insurance_hospital_spending} for hospitals alone from health insurance). The national accounts book it as a benefit in kind to households, but the money goes to the providers."
+    },
+    {
+      "id": "business-taxes",
+      "from": "businesses:top@0.25",
+      "to": "government:right@0.75",
+      "labelAt": 0.7,
+      "label": [
+        "corporate and trade tax {corporate_tax}+{trade_tax};",
+        "VAT {vat}"
+      ],
+      "value": [
+        "corporate_tax",
+        "trade_tax",
+        "vat"
+      ],
+      "note": "Company profits pay corporate tax (15% plus the solidarity surcharge) to the federation and Länder, and trade tax (Gewerbesteuer) to the municipality, about 30% together. Businesses hand over VAT, but their customers pay it. They also collect energy tax ({energy_tax}), tobacco tax ({tobacco_tax}) and other excises, and withhold tax on dividends for their shareholders. All taxes on production and imports came to {taxes_on_production_and_imports}."
+    },
+    {
+      "id": "spending",
+      "from": "households:right@0.25",
+      "to": "businesses:left@0.25",
+      "labelAt": 0.32,
+      "label": [
+        "spending",
+        "{private_consumption}"
+      ],
+      "value": "private_consumption"
+    },
+    {
+      "id": "wages",
+      "from": "businesses:left@0.75",
+      "to": "households:right@0.75",
+      "labelAt": 0.32,
+      "label": [
+        "pay {compensation_of_employees_business_sector};",
+        "profits and rent"
+      ],
+      "value": "compensation_of_employees_business_sector",
+      "note": "Compensation of employees paid by businesses in 2025, including employers' social contributions. The self-employed earn profits, not wages: their income is in the operating surplus ({gross_operating_surplus_and_mixed_income}), along with company profits, interest and rent."
+    },
+    {
+      "id": "loans",
+      "from": "banks:left@0.75",
+      "to": "households:bottom@0.3",
+      "labelAt": 0.55,
+      "label": [
+        "new mortgages",
+        "{new_mortgages}"
+      ],
+      "value": "new_mortgages",
+      "note": "New housing loans from German banks to households in 2025 (Bundesbank interest-rate statistics), including renegotiated loans, so it is more than lending for home purchases. Households owed {household_housing_debt} on mortgages at the end of 2025."
+    },
+    {
+      "id": "public-debt",
+      "from": "government:bottom@0.7",
+      "to": "banks:top@0.7",
+      "both": true,
+      "labelAt": 0.75,
+      "label": [
+        "interest {government_interest_payments_total};",
+        "borrows {general_government_deficit}"
+      ],
+      "value": "government_interest_payments_total",
+      "valueBack": "general_government_deficit",
+      "note": "Interest on the public debt in 2025, and the deficit borrowed, mostly by selling federal bonds (Bunds), Länder bonds and municipal loans. The Bund is the euro area's benchmark borrower. No split of the interest by creditor is published."
+    },
+    {
+      "id": "business-credit",
+      "from": "banks:right@0.2",
+      "to": "businesses:bottom@0.25",
+      "both": true,
+      "labelAt": 0.4,
+      "label": [
+        "bank credit {business_bank_credit};",
+        "bonds, shares, interest"
+      ],
+      "labelOffset": [
+        10,
+        -46
+      ],
+      "note": "Bank loans to non-financial companies outstanding at the end of 2025, a stock rather than a yearly flow. German firms rely on their house bank (Hausbank), often a savings or cooperative bank, more than on bond markets. Companies owe {business_debt} in all (loans and bonds, without loans between companies of the same group)."
+    },
+    {
+      "id": "trade",
+      "from": "businesses:bottom@0.7",
+      "to": "rest-of-world:top@0.7",
+      "both": true,
+      "tone": "violet",
+      "labelAt": 0.5,
+      "label": [
+        "exports {exports_goods_services};",
+        "imports {imports_goods_services}"
+      ],
+      "value": "imports_goods_services",
+      "valueBack": "exports_goods_services",
+      "note": "Money flows the opposite way to goods: the world pays German firms for exports, and German buyers pay foreign sellers for imports. National-accounts basis: exports exceeded imports by {trade_balance_goods_services}."
+    },
+    {
+      "id": "budget-detail",
+      "from": "government:top",
+      "to": "budget:bottom",
+      "kind": "detail",
+      "label": "spends {budget_total}",
+      "note": "General-government spending in 2025 by function (COFOG), Destatis national accounts via Eurostat. Interest on the public debt is shown on its own."
+    },
+    {
+      "id": "industries-detail",
+      "from": "businesses:right",
+      "to": "industries:left",
+      "kind": "detail",
+      "label": [
+        "value added",
+        "{va_total}"
+      ],
+      "note": "Gross value added at basic prices, 2025. Adding taxes on products less subsidies gives GDP ({gdp_nominal})."
+    },
+    {
+      "id": "exports-detail",
+      "from": "rest-of-world:bottom@0.3",
+      "to": "exports:top@0.75",
+      "kind": "detail",
+      "label": [
+        "buys from Germany",
+        "{exports_goods_services}"
+      ]
+    },
+    {
+      "id": "imports-detail",
+      "from": "rest-of-world:bottom@0.7",
+      "to": "imports:top@0.25",
+      "kind": "detail",
+      "label": [
+        "sells to Germany",
+        "{imports_goods_services}"
+      ]
+    },
+    {
+      "id": "cr-detail",
+      "from": "banks:right@0.85",
+      "to": "industries:bottom@0.3",
+      "kind": "detail",
+      "labelAt": 0.82,
+      "label": [
+        "credit to firms {credit_total_business_2025}"
+      ],
+      "note": "Bank loans to domestic enterprises and self-employed people by industry, end-2025 (Bundesbank); a stock, not a yearly flow. Shown when you select an industry. Includes loans to financial firms other than banks."
+    },
+    {
+      "id": "mg-hh",
+      "from": "households:bottom@0.12",
+      "to": "mortgages:right@0.12",
+      "kind": "detail",
+      "label": [
+        "homes and mortgages"
+      ]
+    },
+    {
+      "id": "mg-hh-spend",
+      "from": "households:left@0.5",
+      "to": "spending:right@0.45",
+      "kind": "detail",
+      "label": [
+        "spends {private_consumption}"
+      ]
+    },
+    {
+      "id": "b-welfare-to-households",
+      "from": "b-welfare:bottom@0.25",
+      "to": "households:top@0.5",
+      "reveal": true,
+      "value": [
+        "split_welfare_wages",
+        "split_welfare_transfers_households"
+      ],
+      "label": [
+        "wages {split_welfare_wages}; benefits {split_welfare_transfers_households}"
+      ],
+      "labelAt": 0.42,
+      "note": "General government, 2025: spending by function (COFOG, Destatis via Eurostat), split by transaction with the 2024 structure (the latest published for Germany). Benefits include {split_welfare_in_kind_care} of long-term care and other services bought from providers and given in kind; that part reaches the providers (see the link to public services)."
+    },
+    {
+      "id": "b-welfare-to-businesses",
+      "from": "b-welfare:bottom@0.6",
+      "to": "businesses:top@0.45",
+      "reveal": true,
+      "value": [
+        "split_welfare_purchases",
+        "split_welfare_transfers_business"
+      ],
+      "label": [
+        "purchases {split_welfare_purchases}; subsidies {split_welfare_transfers_business}"
+      ],
+      "labelAt": 0.42,
+      "note": "General government, 2025: spending by function (COFOG, Destatis via Eurostat), split by transaction with the 2024 structure (the latest published for Germany). Purchases are goods and services used plus investment; subsidies are paid to producers."
+    },
+    {
+      "id": "b-welfare-care",
+      "from": "b-welfare:bottom@0.85",
+      "to": "i-public",
+      "reveal": true,
+      "kind": "detail",
+      "labelAt": 0.3,
+      "label": [
+        "of which care in kind {split_welfare_in_kind_care}"
+      ],
+      "note": "Long-term care insurance benefits in kind, home care and other social services bought from care homes and home-care providers. Part of the benefits flow to households in the accounts, but paid to the providers."
+    },
+    {
+      "id": "b-health-to-households",
+      "from": "b-health:bottom@0.25",
+      "to": "households:top@0.5",
+      "reveal": true,
+      "value": [
+        "split_health_wages"
+      ],
+      "label": [
+        "wages {split_health_wages}"
+      ],
+      "labelAt": 0.42,
+      "note": "General government, 2025: spending by function (COFOG, Destatis via Eurostat), split by transaction with the 2024 structure (the latest published for Germany). Wages are compensation of government employees in this function."
+    },
+    {
+      "id": "b-health-to-businesses",
+      "from": "b-health:bottom@0.6",
+      "to": "businesses:top@0.45",
+      "reveal": true,
+      "value": [
+        "split_health_purchases",
+        "split_health_transfers_business"
+      ],
+      "label": [
+        "purchases {split_health_purchases}; subsidies {split_health_transfers_business}"
+      ],
+      "labelAt": 0.42,
+      "note": "General government, 2025: spending by function (COFOG, Destatis via Eurostat), split by transaction with the 2024 structure (the latest published for Germany). Purchases are goods and services used plus investment; subsidies are paid to producers."
+    },
+    {
+      "id": "b-health-care",
+      "from": "b-health:bottom@0.85",
+      "to": "i-public",
+      "reveal": true,
+      "labelAt": 0.3,
+      "value": "split_health_in_kind_care",
+      "label": [
+        "care bought from providers {split_health_in_kind_care}"
+      ],
+      "note": "Care that statutory health insurance buys from hospitals, doctors in private practice, pharmacies and other providers. The national accounts book it as a benefit in kind to households; the money goes to the providers."
+    },
+    {
+      "id": "b-education-to-households",
+      "from": "b-education:bottom@0.25",
+      "to": "households:top@0.5",
+      "reveal": true,
+      "value": [
+        "split_education_wages",
+        "split_education_transfers_households"
+      ],
+      "label": [
+        "wages {split_education_wages}; benefits {split_education_transfers_households}"
+      ],
+      "labelAt": 0.42,
+      "note": "General government, 2025: spending by function (COFOG, Destatis via Eurostat), split by transaction with the 2024 structure (the latest published for Germany). Wages are compensation of government employees in this function."
+    },
+    {
+      "id": "b-education-to-businesses",
+      "from": "b-education:bottom@0.6",
+      "to": "businesses:top@0.45",
+      "reveal": true,
+      "value": [
+        "split_education_purchases",
+        "split_education_transfers_business"
+      ],
+      "label": [
+        "purchases {split_education_purchases}; subsidies {split_education_transfers_business}"
+      ],
+      "labelAt": 0.42,
+      "note": "General government, 2025: spending by function (COFOG, Destatis via Eurostat), split by transaction with the 2024 structure (the latest published for Germany). Purchases are goods and services used plus investment; subsidies are paid to producers."
+    },
+    {
+      "id": "b-admin-to-households",
+      "from": "b-admin:bottom@0.25",
+      "to": "households:top@0.5",
+      "reveal": true,
+      "value": [
+        "split_public_order_wages"
+      ],
+      "label": [
+        "wages {split_public_order_wages}"
+      ],
+      "labelAt": 0.42,
+      "note": "General government, 2025: spending by function (COFOG, Destatis via Eurostat), split by transaction with the 2024 structure (the latest published for Germany). Wages are compensation of government employees in this function."
+    },
+    {
+      "id": "b-admin-to-businesses",
+      "from": "b-admin:bottom@0.6",
+      "to": "businesses:top@0.45",
+      "reveal": true,
+      "value": [
+        "split_public_order_purchases",
+        "split_public_order_transfers_business"
+      ],
+      "label": [
+        "purchases {split_public_order_purchases}; subsidies {split_public_order_transfers_business}"
+      ],
+      "labelAt": 0.42,
+      "note": "General government, 2025: spending by function (COFOG, Destatis via Eurostat), split by transaction with the 2024 structure (the latest published for Germany). Purchases are goods and services used plus investment; subsidies are paid to producers."
+    },
+    {
+      "id": "b-economic-to-households",
+      "from": "b-economic:bottom@0.25",
+      "to": "households:top@0.5",
+      "reveal": true,
+      "value": [
+        "split_infrastructure_wages"
+      ],
+      "label": [
+        "wages {split_infrastructure_wages}"
+      ],
+      "labelAt": 0.42,
+      "note": "General government, 2025: spending by function (COFOG, Destatis via Eurostat), split by transaction with the 2024 structure (the latest published for Germany). Wages are compensation of government employees in this function."
+    },
+    {
+      "id": "b-economic-to-businesses",
+      "from": "b-economic:bottom@0.6",
+      "to": "businesses:top@0.45",
+      "reveal": true,
+      "value": [
+        "split_infrastructure_purchases",
+        "split_infrastructure_transfers_business"
+      ],
+      "label": [
+        "purchases {split_infrastructure_purchases}; subsidies {split_infrastructure_transfers_business}"
+      ],
+      "labelAt": 0.42,
+      "note": "General government, 2025: spending by function (COFOG, Destatis via Eurostat), split by transaction with the 2024 structure (the latest published for Germany). Purchases are goods and services used plus investment; subsidies are paid to producers."
+    },
+    {
+      "id": "b-other-to-households",
+      "from": "b-other:bottom@0.25",
+      "to": "households:top@0.5",
+      "reveal": true,
+      "value": [
+        "split_other_wages"
+      ],
+      "label": [
+        "wages {split_other_wages}"
+      ],
+      "labelAt": 0.42,
+      "note": "General government, 2025: spending by function (COFOG, Destatis via Eurostat), split by transaction with the 2024 structure (the latest published for Germany). Wages are compensation of government employees in this function."
+    },
+    {
+      "id": "b-other-to-businesses",
+      "from": "b-other:bottom@0.6",
+      "to": "businesses:top@0.45",
+      "reveal": true,
+      "value": [
+        "split_other_purchases",
+        "split_other_transfers_business"
+      ],
+      "label": [
+        "purchases {split_other_purchases}; subsidies {split_other_transfers_business}"
+      ],
+      "labelAt": 0.42,
+      "note": "General government, 2025: spending by function (COFOG, Destatis via Eurostat), split by transaction with the 2024 structure (the latest published for Germany). Purchases are goods and services used plus investment; subsidies are paid to producers."
+    },
+    {
+      "id": "b-defense-to-households",
+      "from": "b-defense:bottom@0.25",
+      "to": "households:top@0.5",
+      "reveal": true,
+      "value": [
+        "split_defense_wages"
+      ],
+      "label": [
+        "wages {split_defense_wages}"
+      ],
+      "labelAt": 0.42,
+      "note": "General government, 2025: spending by function (COFOG, Destatis via Eurostat), split by transaction with the 2024 structure (the latest published for Germany). Pay of the armed forces and defence staff."
+    },
+    {
+      "id": "b-defense-to-businesses",
+      "from": "b-defense:bottom@0.6",
+      "to": "businesses:top@0.45",
+      "reveal": true,
+      "value": [
+        "split_defense_purchases",
+        "split_defense_transfers_business"
+      ],
+      "label": [
+        "purchases {split_defense_purchases}; subsidies {split_defense_transfers_business}"
+      ],
+      "labelAt": 0.42,
+      "note": "General government, 2025: spending by function (COFOG, Destatis via Eurostat), split by transaction with the 2024 structure (the latest published for Germany). Purchases are goods and services used plus investment; subsidies are paid to producers."
+    },
+    {
+      "id": "b-interest-to-banks",
+      "from": "b-interest:bottom@0.45",
+      "to": "banks:top@0.5",
+      "reveal": true,
+      "value": "split_interest_interest",
+      "label": [
+        "interest {split_interest_interest}"
+      ],
+      "labelAt": 0.42,
+      "note": "Interest on federal bonds and other public debt, paid to holders at home and abroad."
+    },
+    {
+      "id": "wb-i-hightech",
+      "from": "i-hightech",
+      "to": "households",
+      "reveal": true,
+      "showFor": "from",
+      "value": "wagebill_hightech_2024",
+      "label": [
+        "wages {wagebill_hightech_2024}",
+        "{employees_hightech_2024} employees"
+      ],
+      "note": "Wages and salaries in the high-tech industries (estimate, national accounts). Overlaps the industries it cuts across."
+    },
+    {
+      "id": "wb-i-manufacturing",
+      "from": "i-manufacturing",
+      "to": "households",
+      "reveal": true,
+      "showFor": "from",
+      "value": "wagebill_manufacturing",
+      "label": [
+        "wages {wagebill_manufacturing}",
+        "{empjobs_manufacturing} employees"
+      ],
+      "note": "Wages and salaries in this industry, 2025 (national accounts): gross pay before tax, without employers' social contributions. The self-employed are not included. Pay is per employee; many work part-time or in mini-jobs."
+    },
+    {
+      "id": "wb-i-wholesale",
+      "from": "i-wholesale",
+      "to": "households",
+      "reveal": true,
+      "showFor": "from",
+      "value": "wagebill_wholesale_retail",
+      "label": [
+        "wages {wagebill_wholesale_retail}",
+        "{empjobs_wholesale_retail} employees"
+      ],
+      "note": "Wages and salaries in this industry, 2025 (national accounts): gross pay before tax, without employers' social contributions. The self-employed are not included. Pay is per employee; many work part-time or in mini-jobs."
+    },
+    {
+      "id": "wb-i-business",
+      "from": "i-business",
+      "to": "households",
+      "reveal": true,
+      "showFor": "from",
+      "value": "wagebill_business_services",
+      "label": [
+        "wages {wagebill_business_services}",
+        "{empjobs_business_services} employees"
+      ],
+      "note": "Wages and salaries in this industry, 2025 (national accounts): gross pay before tax, without employers' social contributions. The self-employed are not included. Pay is per employee; many work part-time or in mini-jobs."
+    },
+    {
+      "id": "wb-i-public",
+      "from": "i-public",
+      "to": "households",
+      "reveal": true,
+      "showFor": "from",
+      "value": "wagebill_public_services",
+      "label": [
+        "wages {wagebill_public_services}",
+        "{empjobs_public_services} employees"
+      ],
+      "note": "Wages and salaries in this industry, 2025 (national accounts): gross pay before tax, without employers' social contributions. The self-employed are not included. Pay is per employee; many work part-time or in mini-jobs."
+    },
+    {
+      "id": "wb-i-realestate",
+      "from": "i-realestate",
+      "to": "households",
+      "reveal": true,
+      "showFor": "from",
+      "value": "wagebill_real_estate",
+      "label": [
+        "wages {wagebill_real_estate}",
+        "{empjobs_real_estate} employees"
+      ],
+      "note": "Wages and salaries in this industry, 2025 (national accounts): gross pay before tax, without employers' social contributions. The self-employed are not included. Pay is per employee; many work part-time or in mini-jobs."
+    },
+    {
+      "id": "wb-i-construction",
+      "from": "i-construction",
+      "to": "households",
+      "reveal": true,
+      "showFor": "from",
+      "value": "wagebill_construction",
+      "label": [
+        "wages {wagebill_construction}",
+        "{empjobs_construction} employees"
+      ],
+      "note": "Wages and salaries in this industry, 2025 (national accounts): gross pay before tax, without employers' social contributions. The self-employed are not included. Pay is per employee; many work part-time or in mini-jobs."
+    },
+    {
+      "id": "wb-i-finance",
+      "from": "i-finance",
+      "to": "households",
+      "reveal": true,
+      "showFor": "from",
+      "value": "wagebill_finance",
+      "label": [
+        "wages {wagebill_finance}",
+        "{empjobs_finance} employees"
+      ],
+      "note": "Wages and salaries in this industry, 2025 (national accounts): gross pay before tax, without employers' social contributions. The self-employed are not included. Pay is per employee; many work part-time or in mini-jobs."
+    },
+    {
+      "id": "wb-i-infocomm",
+      "from": "i-infocomm",
+      "to": "households",
+      "reveal": true,
+      "showFor": "from",
+      "value": "wagebill_info_comm",
+      "label": [
+        "wages {wagebill_info_comm}",
+        "{empjobs_info_comm} employees"
+      ],
+      "note": "Wages and salaries in this industry, 2025 (national accounts): gross pay before tax, without employers' social contributions. The self-employed are not included. Pay is per employee; many work part-time or in mini-jobs."
+    },
+    {
+      "id": "wb-i-transport",
+      "from": "i-transport",
+      "to": "households",
+      "reveal": true,
+      "showFor": "from",
+      "value": "wagebill_transport",
+      "label": [
+        "wages {wagebill_transport}",
+        "{empjobs_transport} employees"
+      ],
+      "note": "Wages and salaries in this industry, 2025 (national accounts): gross pay before tax, without employers' social contributions. The self-employed are not included. Pay is per employee; many work part-time or in mini-jobs."
+    },
+    {
+      "id": "wb-i-mining",
+      "from": "i-mining",
+      "to": "households",
+      "reveal": true,
+      "showFor": "from",
+      "value": "wagebill_mining_energy",
+      "label": [
+        "wages {wagebill_mining_energy}",
+        "{empjobs_mining_energy} employees"
+      ],
+      "note": "Wages and salaries in this industry, 2025 (national accounts): gross pay before tax, without employers' social contributions. The self-employed are not included. Pay is per employee; many work part-time or in mini-jobs."
+    },
+    {
+      "id": "wb-i-other",
+      "from": "i-other",
+      "to": "households",
+      "reveal": true,
+      "showFor": "from",
+      "value": "wagebill_other",
+      "label": [
+        "wages {wagebill_other}",
+        "{empjobs_other} employees"
+      ],
+      "note": "Wages and salaries in this industry, 2025 (national accounts): gross pay before tax, without employers' social contributions. The self-employed are not included. Pay is per employee; many work part-time or in mini-jobs."
+    },
+    {
+      "id": "wb-i-accommodation",
+      "from": "i-accommodation",
+      "to": "households",
+      "reveal": true,
+      "showFor": "from",
+      "value": "wagebill_accommodation_food",
+      "label": [
+        "wages {wagebill_accommodation_food}",
+        "{empjobs_accommodation_food} employees"
+      ],
+      "note": "Wages and salaries in this industry, 2025 (national accounts): gross pay before tax, without employers' social contributions. The self-employed are not included. Pay is per employee; many work part-time or in mini-jobs."
+    },
+    {
+      "id": "wb-i-agriculture",
+      "from": "i-agriculture",
+      "to": "households",
+      "reveal": true,
+      "showFor": "from",
+      "value": "wagebill_agriculture",
+      "label": [
+        "wages {wagebill_agriculture}",
+        "{empjobs_agriculture} employees"
+      ],
+      "note": "Wages and salaries in this industry, 2025 (national accounts): gross pay before tax, without employers' social contributions. The self-employed are not included. Pay is per employee; many work part-time or in mini-jobs."
+    },
+    {
+      "id": "link-gov-public",
+      "from": "government",
+      "to": "i-public",
+      "kind": "detail",
+      "reveal": true,
+      "label": [
+        "pays for most public services"
+      ],
+      "note": "Public administration, defence, schools and universities are government; hospitals and care providers are public, church-run or private, paid mostly through statutory health and care insurance."
+    },
+    {
+      "id": "link-banks-finance",
+      "from": "banks",
+      "to": "i-finance",
+      "kind": "detail",
+      "reveal": true,
+      "label": [
+        "the industry behind it"
+      ],
+      "note": "Banks, insurers and other financial firms are the finance industry: value added {va_finance}."
+    },
+    {
+      "id": "link-economic-construction",
+      "from": "b-economic:bottom@0.8",
+      "to": "i-construction",
+      "kind": "detail",
+      "reveal": true,
+      "label": [
+        "of which transport investment {budget_transport_infrastructure_2024} (2024)"
+      ],
+      "note": "Investment in roads, rail and waterways, built mostly by construction firms."
+    },
+    {
+      "id": "link-infocomm-hightech",
+      "from": "i-infocomm",
+      "to": "i-hightech",
+      "kind": "detail",
+      "reveal": true,
+      "label": [
+        "core of high-tech"
+      ],
+      "note": "IT services and telecoms are the core of the high-tech estimate; pharmaceuticals, electronics and R&D make up the rest."
+    },
+    {
+      "id": "sp-s-housing",
+      "from": "s-housing",
+      "to": "i-realestate",
+      "reveal": true,
+      "showFor": "from",
+      "value": "cons_housing",
+      "label": [
+        "{cons_housing}"
+      ],
+      "note": "Household spending on this product goes mainly to this industry. Spending is classified by product, so the match to industries is approximate."
+    },
+    {
+      "id": "sp-s-food",
+      "from": "s-food",
+      "to": "i-wholesale",
+      "reveal": true,
+      "showFor": "from",
+      "value": "cons_food_bev_tobacco",
+      "label": [
+        "{cons_food_bev_tobacco}"
+      ],
+      "note": "Household spending on this product goes mainly to this industry. Spending is classified by product, so the match to industries is approximate."
+    },
+    {
+      "id": "sp-s-restaurants",
+      "from": "s-restaurants",
+      "to": "i-accommodation",
+      "reveal": true,
+      "showFor": "from",
+      "value": "cons_restaurants_hotels",
+      "label": [
+        "{cons_restaurants_hotels}"
+      ],
+      "note": "Household spending on this product goes mainly to this industry. Spending is classified by product, so the match to industries is approximate."
+    },
+    {
+      "id": "sp-s-finance",
+      "from": "s-finance",
+      "to": "i-finance",
+      "reveal": true,
+      "showFor": "from",
+      "value": "cons_finance_insurance",
+      "label": [
+        "{cons_finance_insurance}"
+      ],
+      "note": "Household spending on this product goes mainly to this industry. Spending is classified by product, so the match to industries is approximate."
+    },
+    {
+      "id": "sp-s-recreation",
+      "from": "s-recreation",
+      "to": "i-other",
+      "reveal": true,
+      "showFor": "from",
+      "value": "cons_recreation_services",
+      "label": [
+        "{cons_recreation_services}"
+      ],
+      "note": "Household spending on this product goes mainly to this industry. Spending is classified by product, so the match to industries is approximate."
+    },
+    {
+      "id": "sp-s-energy",
+      "from": "s-energy",
+      "to": "i-mining",
+      "reveal": true,
+      "showFor": "from",
+      "value": "cons_fuel_electricity_water",
+      "label": [
+        "{cons_fuel_electricity_water}"
+      ],
+      "note": "Household spending on this product goes mainly to this industry. Spending is classified by product, so the match to industries is approximate."
+    },
+    {
+      "id": "sp-s-hobbies",
+      "from": "s-hobbies",
+      "to": "i-wholesale",
+      "reveal": true,
+      "showFor": "from",
+      "value": "cons_recreation_goods",
+      "label": [
+        "{cons_recreation_goods}"
+      ],
+      "note": "Household spending on this product goes mainly to this industry. Spending is classified by product, so the match to industries is approximate."
+    },
+    {
+      "id": "sp-s-health",
+      "from": "s-health",
+      "to": "i-public",
+      "reveal": true,
+      "showFor": "from",
+      "value": "cons_health",
+      "label": [
+        "{cons_health}"
+      ],
+      "note": "Household spending on this product goes mainly to this industry. Spending is classified by product, so the match to industries is approximate."
+    },
+    {
+      "id": "sp-s-furniture",
+      "from": "s-furniture",
+      "to": "i-wholesale",
+      "reveal": true,
+      "showFor": "from",
+      "value": "cons_furniture",
+      "label": [
+        "{cons_furniture}"
+      ],
+      "note": "Household spending on this product goes mainly to this industry. Spending is classified by product, so the match to industries is approximate."
+    },
+    {
+      "id": "sp-s-transport",
+      "from": "s-transport",
+      "to": "i-transport",
+      "reveal": true,
+      "showFor": "from",
+      "value": "cons_transport_services",
+      "label": [
+        "{cons_transport_services}"
+      ],
+      "note": "Household spending on this product goes mainly to this industry. Spending is classified by product, so the match to industries is approximate."
+    },
+    {
+      "id": "sp-s-personal",
+      "from": "s-personal",
+      "to": "i-other",
+      "reveal": true,
+      "showFor": "from",
+      "value": "cons_personal_care",
+      "label": [
+        "{cons_personal_care}"
+      ],
+      "note": "Household spending on this product goes mainly to this industry. Spending is classified by product, so the match to industries is approximate."
+    },
+    {
+      "id": "sp-s-communications",
+      "from": "s-communications",
+      "to": "i-infocomm",
+      "reveal": true,
+      "showFor": "from",
+      "value": "cons_communications",
+      "label": [
+        "{cons_communications}"
+      ],
+      "note": "Household spending on this product goes mainly to this industry. Spending is classified by product, so the match to industries is approximate."
+    },
+    {
+      "id": "sp-s-care",
+      "from": "s-care",
+      "to": "i-public",
+      "reveal": true,
+      "showFor": "from",
+      "value": "cons_social_work",
+      "label": [
+        "{cons_social_work}"
+      ],
+      "note": "Household spending on this product goes mainly to this industry. Spending is classified by product, so the match to industries is approximate."
+    },
+    {
+      "id": "sp-s-education",
+      "from": "s-education",
+      "to": "i-public",
+      "reveal": true,
+      "showFor": "from",
+      "value": "cons_education",
+      "label": [
+        "{cons_education}"
+      ],
+      "note": "Household spending on this product goes mainly to this industry. Spending is classified by product, so the match to industries is approximate."
+    },
+    {
+      "id": "sp-s-abroad",
+      "from": "s-abroad",
+      "to": "rest-of-world",
+      "reveal": true,
+      "showFor": "from",
+      "tone": "violet",
+      "value": "cons_abroad",
+      "label": [
+        "{cons_abroad}"
+      ],
+      "note": "Spent abroad by German residents: it goes straight to the rest of the world."
+    },
+    {
+      "id": "trade-link-i-manufacturing-x-cars",
+      "from": "i-manufacturing",
+      "to": "x-cars",
+      "reveal": true,
+      "tone": "violet",
+      "labelAt": 0.86,
+      "value": "exports_cars",
+      "label": [
+        "cars and parts {exports_cars}"
+      ],
+      "note": "Exports of the car industry's products (GP 29), trade statistics."
+    },
+    {
+      "id": "trade-link-i-manufacturing-x-machinery",
+      "from": "i-manufacturing",
+      "to": "x-machinery",
+      "reveal": true,
+      "tone": "violet",
+      "labelAt": 0.86,
+      "value": "exports_machinery",
+      "label": [
+        "machinery {exports_machinery}"
+      ],
+      "note": "Exports of machinery (GP 28), trade statistics."
+    },
+    {
+      "id": "trade-link-i-manufacturing-x-chemicals",
+      "from": "i-manufacturing",
+      "to": "x-chemicals",
+      "reveal": true,
+      "tone": "violet",
+      "labelAt": 0.86,
+      "value": "exports_chemicals_pharma",
+      "label": [
+        "chemicals and pharma {exports_chemicals_pharma}"
+      ],
+      "note": "Exports of chemicals (GP 20) and pharmaceuticals (GP 21), trade statistics."
+    },
+    {
+      "id": "trade-link-i-manufacturing-x-electronics",
+      "from": "i-manufacturing",
+      "to": "x-electronics",
+      "reveal": true,
+      "tone": "violet",
+      "labelAt": 0.86,
+      "value": "exports_electronics",
+      "label": [
+        "electronics {exports_electronics}"
+      ],
+      "note": "Exports of computers, electronic and optical products (GP 26), trade statistics."
+    },
+    {
+      "id": "trade-link-i-agriculture-x-food",
+      "from": "i-agriculture",
+      "to": "x-food",
+      "reveal": true,
+      "tone": "violet",
+      "labelAt": 0.86,
+      "value": "exp_agriculture",
+      "label": [
+        "from farms {exp_agriculture}"
+      ],
+      "note": "Exports of farm, forestry and fishing products (GP 01-03), trade statistics."
+    },
+    {
+      "id": "trade-link-i-transport-x-transport",
+      "from": "i-transport",
+      "to": "x-transport",
+      "reveal": true,
+      "tone": "violet",
+      "labelAt": 0.86,
+      "value": "svc_exp_transport",
+      "label": [
+        "{svc_exp_transport} of services"
+      ],
+      "note": "Transport services sold abroad (balance of payments)."
+    },
+    {
+      "id": "trade-link-i-business-x-business",
+      "from": "i-business",
+      "to": "x-business",
+      "reveal": true,
+      "tone": "violet",
+      "labelAt": 0.86,
+      "value": "svc_exp_business",
+      "label": [
+        "{svc_exp_business} of services"
+      ],
+      "note": "Other business services sold abroad: R&D, consulting, engineering, technical services (balance of payments)."
+    },
+    {
+      "id": "trade-link-i-infocomm-x-ict",
+      "from": "i-infocomm",
+      "to": "x-ict",
+      "reveal": true,
+      "tone": "violet",
+      "labelAt": 0.86,
+      "value": "svc_exp_ict",
+      "label": [
+        "{svc_exp_ict} of services"
+      ],
+      "note": "Telecom, computer and information services sold abroad (balance of payments)."
+    },
+    {
+      "id": "link-accommodation-tourism",
+      "from": "i-accommodation",
+      "to": "x-tourism",
+      "kind": "detail",
+      "reveal": true,
+      "label": [
+        "visitors pay"
+      ],
+      "note": "Spending by foreign visitors in hotels, restaurants, shops and museums counts as a service export ({exports_tourism})."
+    },
+    {
+      "id": "link-energy-mining",
+      "from": "m-energy",
+      "to": "i-mining",
+      "kind": "detail",
+      "reveal": true,
+      "label": [
+        "fuels power and industry"
+      ],
+      "note": "Imported gas, oil and coal feed power stations, refineries, chemical plants and home heating."
+    },
+    {
+      "id": "link-cars-imports",
+      "from": "x-cars",
+      "to": "m-cars",
+      "kind": "detail",
+      "reveal": true,
+      "label": [
+        "parts go both ways"
+      ],
+      "note": "German carmakers build parts and cars in plants across Central Europe and ship them back and forth: car exports were {exports_cars}, car imports {imports_cars}."
+    },
+    {
+      "id": "trade-link-businesses-m-inputs",
+      "from": "businesses",
+      "to": "m-inputs",
+      "reveal": true,
+      "tone": "violet",
+      "labelAt": 0.86,
+      "value": "imports_raw_materials",
+      "label": [
+        "inputs {imports_raw_materials}"
+      ],
+      "note": "Imported goods used by German industries as parts, materials and energy (trade statistics, by end use)."
+    },
+    {
+      "id": "trade-link-households-m-travel",
+      "from": "s-abroad",
+      "to": "m-travel",
+      "kind": "detail",
+      "reveal": true,
+      "label": [
+        "the same trips, counted as imports"
+      ],
+      "note": "Residents' spending abroad is part of household consumption ({cons_abroad}) and appears in trade in services as travel imports ({svc_imp_travel}); the two measures differ."
+    },
+    {
+      "id": "savings",
+      "from": "households:bottom@0.75",
+      "to": "banks:left@0.3",
+      "labelAt": 0.45,
+      "label": [
+        "saves {household_gross_saving}"
+      ],
+      "value": "household_gross_saving",
+      "note": "Household gross saving in 2025, {household_saving_rate} of disposable income. Germans keep much of their wealth in bank deposits and life insurance rather than shares or their own home: households hold {household_financial_assets} of financial assets. Statutory pensions are pay-as-you-go and run through government, not through funds."
+    },
+    {
+      "id": "income-abroad",
+      "from": "rest-of-world:right@0.3",
+      "to": "businesses:right@0.85",
+      "tone": "violet",
+      "bend": 150,
+      "labelAt": 0.5,
+      "value": "net_primary_income_received",
+      "label": [
+        "net income from abroad",
+        "{net_primary_income_received}"
+      ],
+      "note": "Net primary income received from abroad in 2025: Germany received {primary_income_received_abroad} of interest, dividends and reinvested profits and paid {primary_income_paid_abroad}, {fdi_income_payments} of it to foreign direct investors. The surplus is the return on decades of current-account surpluses invested abroad."
+    },
+    {
+      "id": "fdi",
+      "from": "rest-of-world:left@0.5",
+      "to": "banks:right@0.6",
+      "tone": "violet",
+      "labelAt": 0.5,
+      "value": "fdi_into_country",
+      "label": [
+        "direct investment",
+        "{fdi_into_country} in"
+      ],
+      "note": "Foreign direct investment into Germany in 2025 (financial account, including loans within groups). German firms invested {country_fdi_abroad} abroad."
+    },
+    {
+      "id": "assets-abroad",
+      "from": "banks:bottom@0.5",
+      "to": "rest-of-world:bottom@0.5",
+      "tone": "violet",
+      "bend": 420,
+      "kind": "detail",
+      "reveal": true,
+      "labelAt": 0.5,
+      "label": [
+        "net foreign assets {net_international_investment_position}"
+      ],
+      "note": "Germany's net international investment position at the end of 2025: what residents own abroad minus what foreigners own in Germany, {net_international_investment_position%gdp_nominal} of GDP."
+    },
+    {
+      "id": "social-insurance",
+      "from": "government:left@0.5",
+      "to": "i-public",
+      "kind": "detail",
+      "reveal": true,
+      "showFor": "from",
+      "label": [
+        "health insurers pay {health_insurance_spending}"
+      ],
+      "note": "Statutory health insurance ({gkv_insured} insured) spent {health_insurance_spending} in 2025: hospitals {health_insurance_hospital_spending}, medicines {health_insurance_pharma_spending}, doctors {health_insurance_doctors_spending}. Long-term care insurance spent {care_insurance_spending}."
+    },
+    {
+      "id": "cr-i-wholesale",
+      "from": "banks",
+      "to": "i-wholesale",
+      "reveal": true,
+      "showFor": "to",
+      "kind": "detail",
+      "tone": "gray",
+      "label": [
+        "bank credit {credit_wholesale_retail_2025}, end-2025"
+      ],
+      "note": "Bank loans outstanding to wholesale and retail firms at the end of 2025 (Bundesbank lending by industry); a stock, not a yearly flow."
+    },
+    {
+      "id": "cr-i-realestate",
+      "from": "banks",
+      "to": "i-realestate",
+      "reveal": true,
+      "showFor": "to",
+      "kind": "detail",
+      "tone": "gray",
+      "label": [
+        "bank credit {credit_real_estate_2025}, end-2025"
+      ],
+      "note": "Bank loans outstanding to real-estate firms, including housing companies at the end of 2025 (Bundesbank lending by industry); a stock, not a yearly flow."
+    },
+    {
+      "id": "cr-i-agriculture",
+      "from": "banks",
+      "to": "i-agriculture",
+      "reveal": true,
+      "showFor": "to",
+      "kind": "detail",
+      "tone": "gray",
+      "label": [
+        "bank credit {credit_agriculture_2025}, end-2025"
+      ],
+      "note": "Bank loans outstanding to farms, forestry and fishing at the end of 2025 (Bundesbank lending by industry); a stock, not a yearly flow."
+    },
+    {
+      "id": "cr-i-manufacturing",
+      "from": "banks",
+      "to": "i-manufacturing",
+      "reveal": true,
+      "showFor": "to",
+      "kind": "detail",
+      "tone": "gray",
+      "label": [
+        "bank credit {credit_manufacturing_2025}, end-2025"
+      ],
+      "note": "Bank loans outstanding to manufacturers at the end of 2025 (Bundesbank lending by industry); a stock, not a yearly flow."
+    },
+    {
+      "id": "cr-i-construction",
+      "from": "banks",
+      "to": "i-construction",
+      "reveal": true,
+      "showFor": "to",
+      "kind": "detail",
+      "tone": "gray",
+      "label": [
+        "bank credit {credit_construction_2025}, end-2025"
+      ],
+      "note": "Bank loans outstanding to construction firms at the end of 2025 (Bundesbank lending by industry); a stock, not a yearly flow."
+    },
+    {
+      "id": "mg-banks-new",
+      "from": "banks",
+      "to": "h-new",
+      "reveal": true,
+      "value": "new_mortgages_volume_2025",
+      "label": [
+        "lends {new_mortgages_volume_2025}"
+      ],
+      "note": "New housing loans to households by German banks in 2025, renegotiations included (Bundesbank / ECB interest-rate statistics)."
+    },
+    {
+      "id": "mg-pillars-banks",
+      "from": "h-pillars",
+      "to": "banks",
+      "kind": "detail",
+      "reveal": true,
+      "label": [
+        "local banks lend"
+      ],
+      "note": "Savings and cooperative banks held {housing_loans_share_savings_coops} of banks' housing loans to households at the end of 2025."
+    },
+    {
+      "id": "mg-gov-wohngeld",
+      "from": "government",
+      "to": "h-wohngeld",
+      "reveal": true,
+      "value": "housing_allowance_spending_2025",
+      "label": [
+        "housing benefit {housing_allowance_spending_2025}"
+      ],
+      "note": "Wohngeld paid in 2025 by the federation and the Länder."
+    },
+    {
+      "id": "mg-renters-realestate",
+      "from": "h-renters",
+      "to": "i-realestate",
+      "reveal": true,
+      "value": "cons_housing_rent_paid",
+      "label": [
+        "rent {cons_housing_rent_paid}"
+      ],
+      "note": "Rent paid by households in 2025 (national accounts), to private landlords, housing companies and cooperatives."
+    },
+    {
+      "id": "mg-new-builders",
+      "from": "h-building",
+      "to": "i-construction",
+      "kind": "detail",
+      "reveal": true,
+      "label": [
+        "built by"
+      ],
+      "note": "New homes are built by construction firms and paid for largely with loans; existing homes change hands between households."
+    },
+    {
+      "id": "sp-s-vehicles",
+      "from": "s-vehicles",
+      "to": "i-manufacturing",
+      "reveal": true,
+      "showFor": "from",
+      "kind": "detail",
+      "label": [
+        "many built at home"
+      ],
+      "note": "Germans buy many German-made cars, but also imports: car imports were {imports_cars}, much of it from German carmakers' plants abroad."
+    },
+    {
+      "id": "sp-s-clothing",
+      "from": "s-clothing",
+      "to": "m-consumer",
+      "reveal": true,
+      "showFor": "from",
+      "kind": "detail",
+      "tone": "violet",
+      "label": [
+        "mostly imported"
+      ],
+      "note": "Most clothing and footwear is imported and sold through German shops."
+    },
+    {
+      "id": "ai-chip-aid",
+      "from": "government:right@0.12",
+      "to": "ai-chips:left@0.55",
+      "lens": "ai",
+      "tone": "blue",
+      "labelAt": 0.5,
+      "value": "esmc_state_aid",
+      "label": [
+        "state aid for chip plants",
+        "{esmc_state_aid}"
+      ],
+      "note": "Approved state aid for the ESMC chip plant in Dresden (TSMC with Bosch, Infineon and NXP), paid over several years; Infineon's new Dresden fab gets {infineon_dresden_state_aid}."
+    },
+    {
+      "id": "ai-chips-mfg",
+      "from": "ai-chips:bottom@0.3",
+      "to": "i-manufacturing:top@0.75",
+      "lens": "ai",
+      "tone": "blue",
+      "labelAt": 0.2,
+      "labelOffset": [
+        -150,
+        -10
+      ],
+      "label": "chips for cars, machines and AI servers",
+      "note": "Chips made in Germany go mainly into cars and industrial equipment; Infineon's power chips for AI data centres are a fast-growing niche."
+    },
+    {
+      "id": "ai-vc",
+      "from": "rest-of-world:right@0.7",
+      "to": "i-hightech:left@0.6",
+      "lens": "ai",
+      "tone": "blue",
+      "labelAt": 0.5,
+      "bend": 260,
+      "value": "ai_core_capital_2025",
+      "label": [
+        "AI start-up funding {ai_core_capital_2025}",
+        "{vc_foreign_investor_share} of investors foreign"
+      ],
+      "note": "Venture money raised by German AI start-ups in 2025: {ai_capital_raised_2025} for all German start-ups, {ai_core_share_of_capital} of it for AI (KfW Research and Dealroom, industry data). {vc_foreign_investor_share} of investors in German start-ups came from abroad."
+    },
+    {
+      "id": "ai-leak",
+      "from": "i-hightech:top@0.95",
+      "to": "ai-datacentres:bottom@0.15",
+      "lens": "ai",
+      "tone": "violet",
+      "labelAt": 0.7,
+      "labelOffset": [
+        120,
+        0
+      ],
+      "label": "cloud, chips, profits abroad",
+      "note": "Cloud services from US providers, imported computers and chips ({imports_electronics} of electronics in all) and the profits of foreign-owned firms leave the economy. Foreign-controlled firms made {foreign_controlled_va_share} of business value added in 2024."
+    }
+  ],
+  "groups": [
+    {
+      "id": "budget",
+      "title": "Budget",
+      "subtitle": "Where government money goes · 2025",
+      "tone": "blue",
+      "y": -728,
+      "w": 1336,
+      "h": 548,
+      "layout": {
+        "side": "top",
+        "cols": 4,
+        "order": [
+          "b-welfare",
+          "b-health",
+          "b-education",
+          "b-admin",
+          "b-economic",
+          "b-other",
+          "b-defense",
+          "b-interest"
+        ]
+      },
+      "x": 267
+    },
+    {
+      "id": "industries",
+      "title": "Industries",
+      "subtitle": "Value added by industry · 2025, details 2024",
+      "tone": "green",
+      "y": -69,
+      "w": 1012,
+      "h": 1208,
+      "layout": {
+        "side": "right",
+        "cols": 3,
+        "order": [
+          "i-hightech",
+          "i-public",
+          "i-business",
+          "i-wholesale",
+          "i-manufacturing",
+          "i-realestate",
+          "i-construction",
+          "i-finance",
+          "i-infocomm",
+          "i-transport",
+          "i-other",
+          "i-mining",
+          "i-accommodation",
+          "i-agriculture"
+        ]
+      },
+      "x": 2050
+    },
+    {
+      "id": "exports",
+      "title": "Exports",
+      "subtitle": "What Germany sells abroad · 2025",
+      "tone": "violet",
+      "y": 1250,
+      "w": 1336,
+      "h": 768,
+      "layout": {
+        "side": "bottom",
+        "cols": 4,
+        "order": [
+          "x-goods",
+          "x-services",
+          "x-cars",
+          "x-machinery",
+          "x-chemicals",
+          "x-electronics",
+          "x-food",
+          "x-business",
+          "x-transport",
+          "x-ict",
+          "x-ip",
+          "x-tourism"
+        ]
+      },
+      "x": 171
+    },
+    {
+      "id": "imports",
+      "title": "Imports",
+      "subtitle": "What Germany buys abroad · 2025",
+      "tone": "violet",
+      "y": 1250,
+      "w": 1336,
+      "h": 768,
+      "layout": {
+        "side": "bottom",
+        "cols": 4,
+        "order": [
+          "m-goods",
+          "m-services",
+          "m-inputs",
+          "m-consumer",
+          "m-investment",
+          "m-energy",
+          "m-chips",
+          "m-cars",
+          "m-food",
+          "m-business",
+          "m-transport",
+          "m-travel"
+        ]
+      },
+      "x": 1555
+    },
+    {
+      "id": "spending",
+      "title": "Household spending",
+      "subtitle": "What households buy · 2025",
+      "tone": "blue",
+      "y": -289,
+      "w": 1012,
+      "h": 1648,
+      "layout": {
+        "side": "left",
+        "cols": 3
+      },
+      "x": -1192
+    },
+    {
+      "id": "mortgages",
+      "title": "Homes, rents and mortgages",
+      "subtitle": "Who owns, who lends · 2025 unless marked",
+      "tone": "amber",
+      "y": 1455,
+      "w": 1012,
+      "h": 988,
+      "layout": {
+        "side": "left",
+        "cols": 3,
+        "order": [
+          "h-owners",
+          "h-renters",
+          "h-mortgaged",
+          "h-debt",
+          "h-pillars",
+          "h-bauspar",
+          "h-new",
+          "h-prices",
+          "h-building",
+          "h-wohngeld",
+          "h-costs",
+          "h-rules"
+        ]
+      },
+      "x": -1288
+    }
+  ],
+  "about": {
+    "intro": [
+      "A map of how money moves through the German economy: between households, businesses, government and its social insurance funds, banks and insurers, and the rest of the world, and down into the budget, industries, trade, household spending and homes.",
+      "Figures are for 2025 and come from official open data, mostly Destatis (the Federal Statistical Office) and the Bundesbank, through Eurostat where possible. Click any box or flow to see its sources."
+    ],
+    "sources": [
+      {
+        "name": "Eurostat · National accounts by industry (nama_10_a64), Germany",
+        "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_a64?geo=DE&time=2025&unit=CP_MEUR&na_item=B1G",
+        "what": "Value added, employment and wages by industry, as sent by Destatis"
+      },
+      {
+        "name": "Eurostat · Main national accounts aggregates (nama_10_gdp), Germany",
+        "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_gdp?geo=DE&time=2025&unit=CP_MEUR&na_item=B1GQ&na_item=P31_S14_S15&na_item=P6&na_item=P7",
+        "what": "GDP, consumption, exports and imports"
+      },
+      {
+        "name": "Eurostat · Government revenue, expenditure and functions (gov_10a_main, gov_10a_exp)",
+        "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10a_main?geo=DE&time=2025&sector=S13&unit=MIO_EUR",
+        "what": "Deficit, debt, spending; budget by function and type"
+      },
+      {
+        "name": "Bundesbank · Tax revenue and public finances (time series)",
+        "url": "https://api.statistiken.bundesbank.de/rest/data/BBGFS1/M.STU030?startPeriod=2025-01&endPeriod=2025-12&format=csv&lang=en",
+        "what": "Wage tax, VAT, corporate and trade tax"
+      },
+      {
+        "name": "Deutsche Rentenversicherung, GKV, Bundesagentur für Arbeit",
+        "url": "https://www.deutsche-rentenversicherung.de/SharedDocs/Downloads/DE/Statistiken-und-Berichte/statistikpublikationen/rv_in_zahlen.pdf?__blob=publicationFile&v=7",
+        "what": "Statutory pension, health, care and unemployment insurance"
+      },
+      {
+        "name": "Destatis · Foreign trade 2025 (via Eurostat Comext)",
+        "url": "https://ec.europa.eu/eurostat/api/comext/dissemination/statistics/1.0/data/DS-059366?freq=A&reporter=DE&partner=WORLD&time=2025&indicators=VALUE_EUR&format=JSON",
+        "what": "Goods trade by product and partner"
+      },
+      {
+        "name": "Eurostat · Input-output table 2022, Germany (naio_10_cp1700)",
+        "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/naio_10_cp1700?geo=DE&unit=MIO_EUR&stk_flow=DOM&time=2022",
+        "what": "Ripple effects: import content, value added, wages, jobs"
+      },
+      {
+        "name": "Eurostat · Balance of payments (bop_c6_a), Germany",
+        "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/bop_c6_a?geo=DE&time=2025&currency=MIO_EUR&partner=WRL_REST&sector10=S1&sectpart=S1&bop_item=CA&bop_item=IN1&bop_item=FA__D__F",
+        "what": "Current account, income, direct investment"
+      },
+      {
+        "name": "ECB · Bank lending and interest rates for Germany (BSI, MIR)",
+        "url": "https://data-api.ecb.europa.eu/service/data/BSI/M.DE.N.A.A22.A.1.U6.2250.Z01.E?startPeriod=2025-01&endPeriod=2025-12&format=csvdata",
+        "what": "Mortgages, business credit, new loans; also the deposit facility rate and the dollar rate"
+      },
+      {
+        "name": "Bundesbank · Banking statistics by category of bank",
+        "url": "https://api.statistiken.bundesbank.de/rest/data/BBBK1/M.OU1074?format=csv&lang=en",
+        "what": "Savings banks, cooperative banks, Landesbanken, big banks"
+      },
+      {
+        "name": "Destatis · Mikrozensus housing survey 2022",
+        "url": "https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Wohnen/ergebnisse_zusatzprogramm.html",
+        "what": "Home ownership, rents and rent burden"
+      },
+      {
+        "name": "Bundesbank · Panel on household finances (PHF 2023)",
+        "url": "https://publikationen.bundesbank.de/publikationen-en/reports-studies/monthly-reports/household-wealth-and-finances-in-germany-results-of-the-2023-household-wealth-survey-954660",
+        "what": "Households with a mortgage and their debt"
+      },
+      {
+        "name": "DIW Berlin · Fiscal multipliers for Germany (2025-26)",
+        "url": "https://www.diw.de/documents/publikationen/73/diw_01.c.1013533.de/26-29-1.pdf",
+        "what": "Multipliers for government consumption, investment and taxes (research estimates)"
+      },
+      {
+        "name": "KfW Research / Dealroom · Venture capital in Germany 2025",
+        "url": "https://www.kfw.de/PDF/Download-Center/Konzernthemen/Research/PDF-Dokumente-Dashboard/KfW-VC-Dashboard-Q4-2025.pdf",
+        "what": "Start-up and AI funding (industry data)"
+      }
+    ],
+    "caveats": [
+      "Statutory social insurance (pensions, health, long-term care, unemployment, accident) is part of government. Its contributions are counted with taxes in the tax burden, and the pensions and benefits it pays are in the flow from government to households. Funded pensions are small.",
+      "Statutory health and long-term care insurance count as government. The care they pay for is booked as a benefit in kind to households, but the map shows that money going to the care providers. Household health spending is out-of-pocket only.",
+      "The budget by function is for 2025, but its split into wages, purchases and benefits uses the 2024 structure, the latest Germany has published; interest and public order are partly estimated.",
+      "Industry details below the main sections (cars, machinery, IT services, the high-tech estimate) are for 2024: Germany has not yet published them for 2025.",
+      "Pay is per employee, not per full-time job, and includes about four million people in mini-jobs, so average monthly pay looks low in trade, hotels and other services.",
+      "Home ownership comes from the 2022 housing census (households) and EU-SILC 2025 (people); home prices are 2024, the latest national figure. New mortgages are bank new business and include renegotiated loans.",
+      "Interest rates are set by the European Central Bank for the whole euro area, not by the Bundesbank.",
+      "Goods trade is counted two ways: the national accounts (used for the big flows) and trade statistics (used for products and partners).",
+      "Some numbers are calculated here from published ones, such as the high-tech sector, ripple effects, AI exposure by industry and the number of households with a mortgage. They are marked as derived or Estimate in the source list.",
+      "Flows are gross amounts from different accounts and dates, so they do not add up to a balanced total."
+    ]
+  },
+  "lenses": [
+    {
+      "id": "ai",
+      "button": "AI impact",
+      "buttonShort": "AI",
+      "icon": "trending-up-down",
+      "title": "AI in the German economy",
+      "intro": [
+        "Where AI money comes in, where it spreads, where it leaks abroad, and whose jobs it reaches.",
+        "The cards and flows that carry the story stay lit, and the two cards marked AI exist only here. Industry cards show the share of jobs highly exposed to AI."
+      ],
+      "highlight": {
+        "nodes": [
+          "rest-of-world",
+          "businesses",
+          "households",
+          "government",
+          "banks",
+          "industries",
+          "m-chips",
+          "x-electronics"
+        ],
+        "edges": [
+          "fdi",
+          "trade",
+          "income-abroad",
+          "wages",
+          "household-taxes",
+          "business-taxes",
+          "industries-detail",
+          "exports-detail",
+          "imports-detail",
+          "trade-link-i-manufacturing-x-electronics",
+          "wb-i-hightech",
+          "wb-i-infocomm",
+          "link-infocomm-hightech"
+        ]
+      },
+      "overlays": {
+        "i-manufacturing": {
+          "bar": "ai_exposure_manufacturing",
+          "barText": "{ai_exposure_manufacturing} of jobs highly exposed",
+          "stats": [
+            {
+              "label": "Workers in highly exposed jobs",
+              "value": "{ai_exposed_persons_manufacturing}",
+              "note": "estimate"
+            },
+            {
+              "label": "Exposed and at risk of replacement",
+              "value": "{ai_replace_manufacturing}",
+              "note": "share of all jobs, estimate"
+            },
+            {
+              "label": "Firms using AI, 2025",
+              "value": "{ai_firms_using_manufacturing}",
+              "note": "Eurostat"
+            }
+          ],
+          "body": []
+        },
+        "i-construction": {
+          "bar": "ai_exposure_construction",
+          "barText": "{ai_exposure_construction} of jobs highly exposed",
+          "stats": [
+            {
+              "label": "Workers in highly exposed jobs",
+              "value": "{ai_exposed_persons_construction}",
+              "note": "estimate"
+            },
+            {
+              "label": "Exposed and at risk of replacement",
+              "value": "{ai_replace_construction}",
+              "note": "share of all jobs, estimate"
+            },
+            {
+              "label": "Firms using AI, 2025",
+              "value": "{ai_firms_using_construction}",
+              "note": "Eurostat"
+            }
+          ],
+          "body": [
+            "Many builders are self-employed; exposure covers all workers, but the what-if wage part covers employees only."
+          ]
+        },
+        "i-wholesale": {
+          "bar": "ai_exposure_trade",
+          "barText": "{ai_exposure_trade} of jobs highly exposed (shared estimate)",
+          "stats": [
+            {
+              "label": "Workers in highly exposed jobs",
+              "value": "{ai_exposed_persons_trade}",
+              "note": "one estimate for trade, hotels and restaurants together"
+            },
+            {
+              "label": "Exposed and at risk of replacement",
+              "value": "{ai_replace_trade}",
+              "note": "share of all jobs, estimate"
+            },
+            {
+              "label": "Firms using AI, 2025",
+              "value": "{ai_firms_using_wholesale_retail}",
+              "note": "Eurostat"
+            }
+          ],
+          "body": [
+            "There is no separate estimate for this industry: the bar shows one estimate for trade, hotels and restaurants together.",
+            "Shop and sales workers are counted as not exposed, so trade is understated."
+          ]
+        },
+        "i-accommodation": {
+          "bar": "ai_exposure_trade",
+          "barText": "{ai_exposure_trade} of jobs highly exposed (shared estimate)",
+          "stats": [
+            {
+              "label": "Workers in highly exposed jobs",
+              "value": "{ai_exposed_persons_trade}",
+              "note": "one estimate for trade, hotels and restaurants together"
+            },
+            {
+              "label": "Exposed and at risk of replacement",
+              "value": "{ai_replace_trade}",
+              "note": "share of all jobs, estimate"
+            },
+            {
+              "label": "Firms using AI, 2025",
+              "value": "{ai_firms_using_accommodation_food}",
+              "note": "Eurostat"
+            }
+          ],
+          "body": [
+            "There is no separate estimate for this industry: the bar shows one estimate for trade, hotels and restaurants together.",
+            "Shop and sales workers are counted as not exposed, so trade is understated."
+          ]
+        },
+        "i-infocomm": {
+          "bar": "ai_exposure_info_comm",
+          "barText": "{ai_exposure_info_comm} of jobs highly exposed",
+          "stats": [
+            {
+              "label": "Workers in highly exposed jobs",
+              "value": "{ai_exposed_persons_info_comm}",
+              "note": "estimate"
+            },
+            {
+              "label": "Exposed and at risk of replacement",
+              "value": "{ai_replace_info_comm}",
+              "note": "share of all jobs, estimate"
+            },
+            {
+              "label": "Firms using AI, 2025",
+              "value": "{ai_firms_using_information_communication}",
+              "note": "Eurostat"
+            }
+          ],
+          "body": []
+        },
+        "i-finance": {
+          "bar": "ai_exposure_finance",
+          "barText": "{ai_exposure_finance} of jobs highly exposed",
+          "stats": [
+            {
+              "label": "Workers in highly exposed jobs",
+              "value": "{ai_exposed_persons_finance}",
+              "note": "estimate"
+            },
+            {
+              "label": "Exposed and at risk of replacement",
+              "value": "{ai_replace_finance}",
+              "note": "share of all jobs, estimate"
+            }
+          ],
+          "body": []
+        },
+        "i-business": {
+          "bar": "ai_exposure_other",
+          "barText": "{ai_exposure_other} of jobs highly exposed (shared estimate)",
+          "stats": [
+            {
+              "label": "Workers in highly exposed jobs",
+              "value": "{ai_exposed_persons_other}",
+              "note": "one estimate for transport, business services, energy, water and other services together"
+            },
+            {
+              "label": "Exposed and at risk of replacement",
+              "value": "{ai_replace_other}",
+              "note": "share of all jobs, estimate"
+            },
+            {
+              "label": "Firms using AI, 2025: professional services",
+              "value": "{ai_firms_using_professional}",
+              "note": "Eurostat"
+            },
+            {
+              "label": "Firms using AI, 2025: support services",
+              "value": "{ai_firms_using_admin_support}",
+              "note": "Eurostat"
+            }
+          ],
+          "body": [
+            "There is no separate estimate for this industry: the bar shows one estimate for transport, business services, energy, water and other services together."
+          ]
+        },
+        "i-transport": {
+          "bar": "ai_exposure_other",
+          "barText": "{ai_exposure_other} of jobs highly exposed (shared estimate)",
+          "stats": [
+            {
+              "label": "Workers in highly exposed jobs",
+              "value": "{ai_exposed_persons_other}",
+              "note": "one estimate for transport, business services, energy, water and other services together"
+            },
+            {
+              "label": "Exposed and at risk of replacement",
+              "value": "{ai_replace_other}",
+              "note": "share of all jobs, estimate"
+            },
+            {
+              "label": "Firms using AI, 2025",
+              "value": "{ai_firms_using_transport}",
+              "note": "Eurostat"
+            }
+          ],
+          "body": [
+            "There is no separate estimate for this industry: the bar shows one estimate for transport, business services, energy, water and other services together."
+          ]
+        },
+        "i-mining": {
+          "bar": "ai_exposure_other",
+          "barText": "{ai_exposure_other} of jobs highly exposed (shared estimate)",
+          "stats": [
+            {
+              "label": "Workers in highly exposed jobs",
+              "value": "{ai_exposed_persons_other}",
+              "note": "one estimate for transport, business services, energy, water and other services together"
+            },
+            {
+              "label": "Exposed and at risk of replacement",
+              "value": "{ai_replace_other}",
+              "note": "share of all jobs, estimate"
+            },
+            {
+              "label": "Firms using AI, 2025: energy, water, waste",
+              "value": "{ai_firms_using_energy_water}",
+              "note": "Eurostat"
+            }
+          ],
+          "body": [
+            "There is no separate estimate for this industry: the bar shows one estimate for transport, business services, energy, water and other services together."
+          ]
+        },
+        "i-other": {
+          "bar": "ai_exposure_other",
+          "barText": "{ai_exposure_other} of jobs highly exposed (shared estimate)",
+          "stats": [
+            {
+              "label": "Workers in highly exposed jobs",
+              "value": "{ai_exposed_persons_other}",
+              "note": "one estimate for transport, business services, energy, water and other services together"
+            },
+            {
+              "label": "Exposed and at risk of replacement",
+              "value": "{ai_replace_other}",
+              "note": "share of all jobs, estimate"
+            }
+          ],
+          "body": [
+            "There is no separate estimate for this industry: the bar shows one estimate for transport, business services, energy, water and other services together."
+          ]
+        },
+        "i-agriculture": {
+          "bar": "ai_exposure_agriculture",
+          "barText": "{ai_exposure_agriculture} of jobs highly exposed",
+          "stats": [
+            {
+              "label": "Workers in highly exposed jobs",
+              "value": "{ai_exposed_persons_agriculture}",
+              "note": "estimate"
+            },
+            {
+              "label": "Exposed and at risk of replacement",
+              "value": "{ai_replace_agriculture}",
+              "note": "share of all jobs, estimate"
+            }
+          ],
+          "body": []
+        },
+        "i-realestate": {
+          "bar": "ai_exposure_real_estate",
+          "barText": "{ai_exposure_real_estate} of jobs highly exposed",
+          "stats": [
+            {
+              "label": "Workers in highly exposed jobs",
+              "value": "{ai_exposed_persons_real_estate}",
+              "note": "estimate"
+            },
+            {
+              "label": "Exposed and at risk of replacement",
+              "value": "{ai_replace_real_estate}",
+              "note": "share of all jobs, estimate"
+            },
+            {
+              "label": "Firms using AI, 2025",
+              "value": "{ai_firms_using_real_estate}",
+              "note": "Eurostat"
+            }
+          ],
+          "body": [
+            "Left out of the what-if totals: much of this industry's value added is the rent owners would pay themselves, which AI does not change."
+          ]
+        },
+        "i-public": {
+          "bar": "ai_exposure_public_services",
+          "barText": "{ai_exposure_public_services} of jobs highly exposed",
+          "stats": [
+            {
+              "label": "Workers in highly exposed jobs",
+              "value": "{ai_exposed_persons_public_services}",
+              "note": "estimate"
+            },
+            {
+              "label": "Exposed and at risk of replacement",
+              "value": "{ai_replace_public_services}",
+              "note": "share of all jobs, estimate"
+            }
+          ],
+          "body": [
+            "Most exposed jobs here are teachers, doctors and nurses, whom AI is more likely to help than replace. Left out of the what-if totals: public services are measured by what they cost, so time AI saves here does not show up as GDP."
+          ]
+        },
+        "i-hightech": {
+          "barText": "{employees_hightech_2024} employees · {wage_hightech_2024} (2024)",
+          "stats": [
+            {
+              "label": "Venture money raised, German start-ups",
+              "value": "{ai_capital_raised_2025}",
+              "note": "industry data"
+            },
+            {
+              "label": "Of it, AI companies",
+              "value": "{ai_core_capital_2025}"
+            },
+            {
+              "label": "ICT firms using AI, 2025",
+              "value": "{ai_firms_using_hightech_services}",
+              "note": "Eurostat"
+            }
+          ],
+          "body": [
+            "There is no exposure estimate for high-tech as such; information and communication, its core, is {ai_exposure_info_comm} exposed. It overlaps the other industries and is left out of the what-if totals."
+          ]
+        },
+        "households": {
+          "bar": "ai_exposed_share_total",
+          "barText": "{ai_exposed_persons_total} workers in AI-exposed jobs · {ai_exposed_share_total}",
+          "body": [
+            "By our estimate, following the IMF's method, {ai_exposed_share_total} of workers are in jobs highly exposed to AI. For most of them AI is more likely to help: {ai_helped_share_total} of all workers are likely helped and {ai_replace_share_total} are exposed with a real risk of replacement.",
+            "Women are more exposed than men ({ai_exposed_share_women} against {ai_exposed_share_men}). The IAB, measuring differently, finds {iab_substitutable_share_2022} of employees in occupations where computers could already do at least 70% of the tasks (2022). {destatis_genai_users_2025} of people aged 16-74 used generative AI tools in 2025 (Destatis)."
+          ],
+          "stats": [
+            {
+              "label": "Workers in exposed jobs",
+              "value": "{ai_exposed_persons_total}",
+              "note": "estimate"
+            },
+            {
+              "label": "Likely helped",
+              "value": "{ai_helped_persons_total}",
+              "note": "estimate"
+            },
+            {
+              "label": "At risk of replacement",
+              "value": "{ai_replace_persons_total}",
+              "note": "estimate"
+            },
+            {
+              "label": "Wages in exposed jobs",
+              "value": "{ai_exposed_wagebill_total}",
+              "note": "estimate"
+            }
+          ]
+        },
+        "government": {
+          "barText": "Federal AI strategy: {ai_national_program_budget} up to 2025",
+          "body": [
+            "The federal AI strategy committed {ai_national_program_budget} of federal money to AI up to 2025, over several years: it is not 2025 spending. The federation and Länder co-fund two EU AI factories, at Jülich and Stuttgart ({ai_factory_jaif_total} each), and set aside {ai_gigafactory_federal_provision} for a bid to host an EU AI gigafactory.",
+            "The state also pays for chip plants: {esmc_state_aid} for ESMC in Dresden. Workers in AI-exposed jobs pay about {ai_income_tax_exposed} of wage tax (estimate), so changes in their pay matter for the budget."
+          ],
+          "stats": [
+            {
+              "label": "Federal AI strategy",
+              "value": "{ai_national_program_budget}",
+              "note": "committed to 2025, multi-year"
+            },
+            {
+              "label": "AI gigafactory bid",
+              "value": "{ai_gigafactory_federal_provision}",
+              "note": "federal provision"
+            },
+            {
+              "label": "State aid, ESMC Dresden",
+              "value": "{esmc_state_aid}",
+              "note": "multi-year"
+            },
+            {
+              "label": "Wage tax from AI-exposed jobs",
+              "value": "{ai_income_tax_exposed}",
+              "note": "estimate"
+            }
+          ]
+        }
+      },
+      "steps": [
+        {
+          "id": "in",
+          "title": "Money in: chips, software and venture capital",
+          "focus": [
+            "ai-chips",
+            "i-manufacturing",
+            "i-hightech"
+          ],
+          "body": [
+            "Much of the AI money reaching Germany is public: state aid for chip plants in Dresden ({esmc_state_aid} for ESMC alone) and programmes such as the federal AI strategy ({ai_national_program_budget} committed up to 2025) and the AI factories at Jülich and Stuttgart.",
+            "German start-ups raised {ai_capital_raised_2025} of venture capital in 2025, and {ai_core_share_of_capital} of it went to AI companies; {vc_foreign_investor_share} of investors came from abroad. There was {ai_exits_ipos_2025:raw} venture-backed stock-market listing."
+          ],
+          "stats": [
+            {
+              "label": "State aid, ESMC Dresden",
+              "value": "{esmc_state_aid}"
+            },
+            {
+              "label": "Venture money, German start-ups",
+              "value": "{ai_capital_raised_2025}",
+              "note": "industry data"
+            },
+            {
+              "label": "Of it, AI",
+              "value": "{ai_core_capital_2025}",
+              "note": "industry data"
+            },
+            {
+              "label": "Infineon AI chip sales",
+              "value": "{infineon_ai_power_revenue_fy2025}",
+              "note": "company accounts"
+            }
+          ]
+        },
+        {
+          "id": "spread",
+          "title": "Spreads: wages, taxes and AI use",
+          "focus": [
+            "i-hightech",
+            "i-infocomm",
+            "households",
+            "government"
+          ],
+          "body": [
+            "High-tech industries added {va_hightech_2024} in 2024 by our estimate, without cars and machinery; their {employees_hightech_2024} employees earn on average {wage_hightech_2024} a month, against {wage_total} across the economy.",
+            "{ai_firms_using_2025} of German firms used AI in 2025, against {ai_firms_using_eu_2025} across the EU, and {ai_firms_using_information_communication} in information and communication. Destatis found {ai_firms_using_2026} in 2026.",
+            "Wages come back as wage tax and social contributions, profits as corporate and trade tax."
+          ],
+          "stats": [
+            {
+              "label": "High-tech value added, 2024",
+              "value": "{va_hightech_2024}",
+              "note": "estimate"
+            },
+            {
+              "label": "Firms using AI, 2025",
+              "value": "{ai_firms_using_2025}"
+            },
+            {
+              "label": "EU average",
+              "value": "{ai_firms_using_eu_2025}"
+            },
+            {
+              "label": "Firms using AI, 2026",
+              "value": "{ai_firms_using_2026}"
+            }
+          ]
+        },
+        {
+          "id": "leak",
+          "title": "Leaks: data centres, hardware and owners abroad",
+          "focus": [
+            "ai-datacentres",
+            "m-chips",
+            "rest-of-world"
+          ],
+          "body": [
+            "Data centres, many of them run by US cloud firms, use about {data_centers_electricity_share} of German electricity. Their profits, like those of other foreign-controlled firms ({foreign_controlled_va_share} of business value added in 2024), mostly go to owners abroad.",
+            "Computers and chips worth {hightech_goods_imports} were imported. Overall Germany earns more from abroad than it pays: net primary income of {net_primary_income_received}."
+          ],
+          "stats": [
+            {
+              "label": "Data centres' share of electricity",
+              "value": "{data_centers_electricity_share}"
+            },
+            {
+              "label": "Computer and chip imports",
+              "value": "{hightech_goods_imports}"
+            },
+            {
+              "label": "Foreign-controlled share of value added",
+              "value": "{foreign_controlled_va_share}",
+              "note": "2024"
+            },
+            {
+              "label": "Income paid to foreign direct investors",
+              "value": "{fdi_income_payments}"
+            }
+          ]
+        },
+        {
+          "id": "jobs",
+          "title": "Jobs: who is exposed",
+          "focus": [
+            "industries"
+          ],
+          "body": [
+            "By our estimate {ai_exposed_share_total} of workers, about {ai_exposed_persons_total} people, are in jobs highly exposed to AI. For most AI is more likely to help: {ai_helped_share_total} of all workers are likely helped and {ai_replace_share_total}, about {ai_replace_persons_total}, are exposed with a real risk of replacement.",
+            "Exposure is highest in finance ({ai_exposure_finance}) and information and communication ({ai_exposure_info_comm}), lowest in agriculture ({ai_exposure_agriculture}) and trade, hotels and restaurants ({ai_exposure_trade}). Manufacturing, with its many production workers, is {ai_exposure_manufacturing}."
+          ],
+          "stats": [
+            {
+              "label": "Workers in exposed jobs",
+              "value": "{ai_exposed_persons_total}",
+              "note": "estimate"
+            },
+            {
+              "label": "Likely helped",
+              "value": "{ai_helped_persons_total}",
+              "note": "estimate"
+            },
+            {
+              "label": "At risk of replacement",
+              "value": "{ai_replace_persons_total}",
+              "note": "estimate"
+            },
+            {
+              "label": "Jobs whose tasks could be automated (IAB)",
+              "value": "{iab_substitutable_share_2022}",
+              "note": "IAB, 2022"
+            }
+          ]
+        }
+      ],
+      "scenario": {
+        "title": "What if AI pays off",
+        "label": "Output gain in AI-exposed jobs",
+        "max": 5,
+        "step": 0.25,
+        "body": [
+          "Suppose AI lets people in exposed jobs produce more in the same hours. For comparison, studies reviewed by KfW Research put AI's boost to productivity growth between {ai_productivity_low} and {ai_productivity_high}; the OECD's range for Germany is {ai_productivity_oecd_low} to {ai_productivity_oecd_high}, and the IAB's scenario {ai_productivity_iab}. None of these is an official forecast."
+        ],
+        "sectors": [
+          {
+            "node": "i-manufacturing",
+            "va": "va_manufacturing",
+            "exposure": "ai_exposure_manufacturing",
+            "wagebill": "wagebill_manufacturing"
+          },
+          {
+            "node": "i-construction",
+            "va": "va_construction",
+            "exposure": "ai_exposure_construction",
+            "wagebill": "wagebill_construction"
+          },
+          {
+            "node": "i-wholesale",
+            "va": "va_wholesale_retail",
+            "exposure": "ai_exposure_trade",
+            "wagebill": "wagebill_wholesale_retail"
+          },
+          {
+            "node": "i-accommodation",
+            "va": "va_accommodation_food",
+            "exposure": "ai_exposure_trade",
+            "wagebill": "wagebill_accommodation_food"
+          },
+          {
+            "node": "i-infocomm",
+            "va": "va_info_comm",
+            "exposure": "ai_exposure_info_comm",
+            "wagebill": "wagebill_info_comm"
+          },
+          {
+            "node": "i-finance",
+            "va": "va_finance",
+            "exposure": "ai_exposure_finance",
+            "wagebill": "wagebill_finance"
+          },
+          {
+            "node": "i-business",
+            "va": "va_business_services",
+            "exposure": "ai_exposure_other",
+            "wagebill": "wagebill_business_services"
+          },
+          {
+            "node": "i-transport",
+            "va": "va_transport",
+            "exposure": "ai_exposure_other",
+            "wagebill": "wagebill_transport"
+          },
+          {
+            "node": "i-mining",
+            "va": "va_mining_energy",
+            "exposure": "ai_exposure_other",
+            "wagebill": "wagebill_mining_energy"
+          },
+          {
+            "node": "i-other",
+            "va": "va_other",
+            "exposure": "ai_exposure_other",
+            "wagebill": "wagebill_other"
+          },
+          {
+            "node": "i-agriculture",
+            "va": "va_agriculture",
+            "exposure": "ai_exposure_agriculture",
+            "wagebill": "wagebill_agriculture"
+          }
+        ],
+        "incomeTaxRate": [
+          "income_tax_on_wages",
+          "compensation_of_employees_total"
+        ],
+        "corporateTaxRate": [
+          "corporate_tax",
+          "gross_operating_surplus_and_mixed_income"
+        ],
+        "importContent": "io_import_content_industry_ict",
+        "domesticValueAdded": "io_domestic_va_share_industry_ict",
+        "targets": {
+          "wages": "households",
+          "tax": "government",
+          "profits": "businesses",
+          "imports": "ai-datacentres"
+        },
+        "note": "A scenario, not a forecast: one year, first round only. It leaves out job losses, prices and who captures the gain. Several industries share one exposure estimate (trade with hotels and restaurants; transport, business services, energy and other services together). The wage part uses wages and salaries without employers' premiums, and the operating surplus includes the self-employed. Real estate, public services and high-tech are left out of the totals (see their cards)."
+      },
+      "method": [
+        "Exposure: our estimate. No official study publishes AI exposure by industry for Germany, so we apply the IMF's occupation framework (managers, professionals, technicians and clerks are highly exposed; clerks, business and ICT professionals and ICT technicians are at risk of replacement) to Eurostat's 2025 Labour Force Survey by industry and occupation: {ai_exposed_share_total} of workers in all. Industry at-risk shares assume the national mix of professionals, so they are rough.",
+        "Exposure measures what AI could technically do, not what it will do to jobs. The IAB measures something different, the share of tasks that could already be automated.",
+        "Funding: KfW Research and Dealroom (industry data). Chip and software figures come from company reports and EU state-aid decisions; data-centre figures from the federal data-centre strategy.",
+        "Firms using AI: Eurostat / Destatis survey of ICT use in enterprises (firms with 10 or more employees).",
+        "What-if: extra value added = gain × exposed share × the industry's 2025 value added. The wage part follows each industry's wages and salaries ÷ value added; the rest is profit. Taxes use average rates (wage tax ÷ compensation of employees; corporate tax ÷ operating surplus). Extra imports use the import content of information and communication (input-output table 2022).",
+        "Figures marked Estimate are derived here; Industry data comes from non-official sources. Everything else is official."
+      ]
+    }
+  ]
+}

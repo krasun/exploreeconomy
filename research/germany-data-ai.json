@@ -1,0 +1,1679 @@
+{
+  "area": "ai",
+  "figures": {
+    "ai_exposed_share_total": {
+      "label": "Jobs highly exposed to AI",
+      "value": 60.4,
+      "unit": "percent",
+      "basis": "Share of employed persons (15+, 2025) in highly AI-exposed occupations (ISCO 1-4)",
+      "source": "Derived: Eurostat lfsa_eisn2 (EU-LFS 2025, NACE x ISCO major group) and lfsa_egai2d (ISCO 2-digit), with the IMF exposure/complementarity occupation mapping",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_eisn2?geo=DE&sex=T&unit=THS_PER&age=Y_GE15&time=2025",
+      "note": "Own estimate from Eurostat EU-LFS 2025 (employed persons 15+, NACE section x ISCO-08 major group, lfsa_eisn2; extracted 2026-12-14, dataset updated 2026-12-10), using the same IMF exposure/complementarity framework as the Netherlands file (Felten et al. AIOE + Pizzinelli et al. 2023, as applied in IMF SIP/2026/061 for Israel): highly exposed = ISCO 1-4 (managers, professionals, technicians/associate professionals, clerical). At risk (high exposure, low complementarity) = clerical (ISCO 4) + business & administration and ICT professionals (ISCO 24+25: 47.2% of professionals outside health and teaching, German 2-digit mix, lfsa_egai2d: (1856.4+1150.5)/(10042.9-1162.8-2512.7)) + ICT technicians (ISCO 35: 4.0% of ISCO 3 = 342.0/8481.3). Health professionals (ISCO 22) are all placed in Q and teaching professionals (ISCO 23) in P (P alone has fewer professionals than the national ISCO 23 count, so P+Q are only meaningful together as public_services). Likely helped = exposed minus at risk. Not covered: sales workers (ISCO 52), left in low exposure because LFS does not split ISCO 5 by industry. Suppressed LFS cells (e.g. B, T, U occupations; agriculture managers) counted as 0; 'no response' occupation rows excluded. Total over NACE A-U = 42390.2k employed with known occupation. Germany's professional mix has more engineers/scientists (ISCO 21) and legal/social professionals (ISCO 26) than NL, so the at-risk share of professionals is lower (47.2% vs NL 61.8%). Cross-check: IMF puts advanced economies at ~60% (Cazzaniga et al. 2024); NL 64.9% with the same method.",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_helped_share_total": {
+      "label": "Exposed, likely helped by AI",
+      "value": 40.2,
+      "unit": "percent",
+      "basis": "High exposure, high complementarity, share of employed persons 2025",
+      "source": "Derived: Eurostat lfsa_eisn2 (EU-LFS 2025, NACE x ISCO major group) and lfsa_egai2d (ISCO 2-digit), with the IMF exposure/complementarity occupation mapping",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_egai2d?geo=DE&sex=T&unit=THS_PER&age=Y_GE15&time=2025",
+      "note": "Own estimate from Eurostat EU-LFS 2025 (employed persons 15+, NACE section x ISCO-08 major group, lfsa_eisn2; extracted 2026-12-14, dataset updated 2026-12-10), using the same IMF exposure/complementarity framework as the Netherlands file (Felten et al. AIOE + Pizzinelli et al. 2023, as applied in IMF SIP/2026/061 for Israel): highly exposed = ISCO 1-4 (managers, professionals, technicians/associate professionals, clerical). At risk (high exposure, low complementarity) = clerical (ISCO 4) + business & administration and ICT professionals (ISCO 24+25: 47.2% of professionals outside health and teaching, German 2-digit mix, lfsa_egai2d: (1856.4+1150.5)/(10042.9-1162.8-2512.7)) + ICT technicians (ISCO 35: 4.0% of ISCO 3 = 342.0/8481.3). Health professionals (ISCO 22) are all placed in Q and teaching professionals (ISCO 23) in P (P alone has fewer professionals than the national ISCO 23 count, so P+Q are only meaningful together as public_services). Likely helped = exposed minus at risk. Not covered: sales workers (ISCO 52), left in low exposure because LFS does not split ISCO 5 by industry. Suppressed LFS cells (e.g. B, T, U occupations; agriculture managers) counted as 0; 'no response' occupation rows excluded. Total over NACE A-U = 42390.2k employed with known occupation. Germany's professional mix has more engineers/scientists (ISCO 21) and legal/social professionals (ISCO 26) than NL, so the at-risk share of professionals is lower (47.2% vs NL 61.8%). Cross-check: IMF puts advanced economies at ~60% (Cazzaniga et al. 2024); NL 64.9% with the same method.",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_replace_share_total": {
+      "label": "Exposed, at risk of replacement",
+      "value": 20.2,
+      "unit": "percent",
+      "basis": "High exposure, low complementarity, share of employed persons 2025",
+      "source": "Derived: Eurostat lfsa_eisn2 (EU-LFS 2025, NACE x ISCO major group) and lfsa_egai2d (ISCO 2-digit), with the IMF exposure/complementarity occupation mapping",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_egai2d?geo=DE&sex=T&unit=THS_PER&age=Y_GE15&time=2025",
+      "note": "Own estimate from Eurostat EU-LFS 2025 (employed persons 15+, NACE section x ISCO-08 major group, lfsa_eisn2; extracted 2026-12-14, dataset updated 2026-12-10), using the same IMF exposure/complementarity framework as the Netherlands file (Felten et al. AIOE + Pizzinelli et al. 2023, as applied in IMF SIP/2026/061 for Israel): highly exposed = ISCO 1-4 (managers, professionals, technicians/associate professionals, clerical). At risk (high exposure, low complementarity) = clerical (ISCO 4) + business & administration and ICT professionals (ISCO 24+25: 47.2% of professionals outside health and teaching, German 2-digit mix, lfsa_egai2d: (1856.4+1150.5)/(10042.9-1162.8-2512.7)) + ICT technicians (ISCO 35: 4.0% of ISCO 3 = 342.0/8481.3). Health professionals (ISCO 22) are all placed in Q and teaching professionals (ISCO 23) in P (P alone has fewer professionals than the national ISCO 23 count, so P+Q are only meaningful together as public_services). Likely helped = exposed minus at risk. Not covered: sales workers (ISCO 52), left in low exposure because LFS does not split ISCO 5 by industry. Suppressed LFS cells (e.g. B, T, U occupations; agriculture managers) counted as 0; 'no response' occupation rows excluded. Total over NACE A-U = 42390.2k employed with known occupation. Germany's professional mix has more engineers/scientists (ISCO 21) and legal/social professionals (ISCO 26) than NL, so the at-risk share of professionals is lower (47.2% vs NL 61.8%). Cross-check: IMF puts advanced economies at ~60% (Cazzaniga et al. 2024); NL 64.9% with the same method.",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_low_share_total": {
+      "label": "Low exposure to AI",
+      "value": 39.6,
+      "unit": "percent",
+      "basis": "Employed persons in ISCO 5-9 and armed forces, 2025",
+      "source": "Derived: Eurostat lfsa_eisn2 (EU-LFS 2025, NACE x ISCO major group) and lfsa_egai2d (ISCO 2-digit), with the IMF exposure/complementarity occupation mapping",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_eisn2?geo=DE&sex=T&unit=THS_PER&age=Y_GE15&time=2025",
+      "note": "100 - ai_exposed_share_total. Service & sales, farm, craft, machine operators, elementary occupations, armed forces.",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_exposed_share_men": {
+      "label": "Men in highly exposed jobs",
+      "value": 53.6,
+      "unit": "percent",
+      "basis": "Share of employed men (15+, 2025) in ISCO 1-4",
+      "source": "Derived: Eurostat lfsa_egais (EU-LFS 2025, occupation by sex, wstatus=EMP)",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_egais?geo=DE&age=Y_GE15&unit=THS_PER&wstatus=EMP&time=2025",
+      "note": "(1310.2+5006.0+3894.6+1809.9)/(22514.1-67.3 no response) = 12020.7/22446.8 = 53.6%. Helped/at-risk split by sex not computed (teaching/health professionals by sex not in the same table).",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_exposed_share_women": {
+      "label": "Women in highly exposed jobs",
+      "value": 68.5,
+      "unit": "percent",
+      "basis": "Share of employed women (15+, 2025) in ISCO 1-4",
+      "source": "Derived: Eurostat lfsa_egais (EU-LFS 2025, occupation by sex, wstatus=EMP)",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_egais?geo=DE&age=Y_GE15&unit=THS_PER&wstatus=EMP&time=2025",
+      "note": "(569.1+5036.8+4586.7+3436.3)/(20039.3-147.9) = 13628.9/19891.4 = 68.5%. Women are far more often clerical (3,436k vs 1,810k men), the most at-risk group; men dominate craft and machine operator jobs (low exposure). Gap is wider than in NL (62.5 vs 67.0).",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_exposure_manufacturing": {
+      "label": "Jobs highly exposed to AI: manufacturing",
+      "value": 51.4,
+      "unit": "percent",
+      "basis": "Share of employed persons in ISCO 1-4, NACE C, EU-LFS 2025",
+      "source": "Derived: Eurostat lfsa_eisn2 (EU-LFS 2025, NACE x ISCO major group) and lfsa_egai2d (ISCO 2-digit), with the IMF exposure/complementarity occupation mapping",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_eisn2?geo=DE&sex=T&unit=THS_PER&age=Y_GE15&time=2025",
+      "note": "LFS employed 7598.0k. Clerical alone 11.1%. See ai_exposed_share_total for the rule.",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_replace_manufacturing": {
+      "label": "Exposed and at risk of replacement: manufacturing",
+      "value": 20.4,
+      "unit": "percent",
+      "basis": "High exposure, low complementarity, share of all employed in NACE C, EU-LFS 2025",
+      "source": "Derived: Eurostat lfsa_eisn2 (EU-LFS 2025, NACE x ISCO major group) and lfsa_egai2d (ISCO 2-digit), with the IMF exposure/complementarity occupation mapping",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_egai2d?geo=DE&sex=T&unit=THS_PER&age=Y_GE15&time=2025",
+      "note": "Clerical + share of professionals that are business/admin or ICT (national 2-digit mix outside health/teaching, 47.2%) + ICT technicians (4.0% of ISCO 3). The national mix is a strong assumption for single industries (e.g. ICT professionals are a larger share in J, so J is likely understated). Likely helped: 31.0%.",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_exposed_persons_manufacturing": {
+      "label": "Workers in AI-exposed jobs: manufacturing",
+      "value": 3732.7,
+      "unit": "persons_thousands",
+      "basis": "National-accounts employment 2025 (persons, domestic concept) x exposure share",
+      "source": "Derived: Eurostat nama_10_a64_e EMP_DC x ai_exposure_manufacturing",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_a64_e?geo=DE&time=2025&unit=THS_PER&na_item=EMP_DC",
+      "note": "emp 7262k (C 7262) x 51.4%. Exposure share from LFS applied to national-accounts persons (includes cross-border commuters working in Germany). Eurostat vintage 2026-12-02.",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_exposed_wagebill_manufacturing": {
+      "label": "Wages in AI-exposed jobs: manufacturing",
+      "value": 220.1,
+      "unit": "LCU_bn",
+      "basis": "Wages and salaries (D11) 2025 x exposure share",
+      "source": "Derived: Eurostat nama_10_a64 D11 x ai_exposure_manufacturing",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_a64?geo=DE&time=2025&unit=CP_MEUR&na_item=D1&na_item=D11",
+      "note": "D11 EUR 428.230bn (C 428.230) x 51.4%. Assumes exposed jobs earn the industry average; they mostly earn more, so this is a lower bound. Eurostat vintage 2026-11-30.",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_exposure_construction": {
+      "label": "Jobs highly exposed to AI: construction",
+      "value": 37.8,
+      "unit": "percent",
+      "basis": "Share of employed persons in ISCO 1-4, NACE F, EU-LFS 2025",
+      "source": "Derived: Eurostat lfsa_eisn2 (EU-LFS 2025, NACE x ISCO major group) and lfsa_egai2d (ISCO 2-digit), with the IMF exposure/complementarity occupation mapping",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_eisn2?geo=DE&sex=T&unit=THS_PER&age=Y_GE15&time=2025",
+      "note": "LFS employed 2691.5k. Clerical alone 9.9%. See ai_exposed_share_total for the rule.",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_replace_construction": {
+      "label": "Exposed and at risk of replacement: construction",
+      "value": 13.5,
+      "unit": "percent",
+      "basis": "High exposure, low complementarity, share of all employed in NACE F, EU-LFS 2025",
+      "source": "Derived: Eurostat lfsa_eisn2 (EU-LFS 2025, NACE x ISCO major group) and lfsa_egai2d (ISCO 2-digit), with the IMF exposure/complementarity occupation mapping",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_egai2d?geo=DE&sex=T&unit=THS_PER&age=Y_GE15&time=2025",
+      "note": "Clerical + share of professionals that are business/admin or ICT (national 2-digit mix outside health/teaching, 47.2%) + ICT technicians (4.0% of ISCO 3). The national mix is a strong assumption for single industries (e.g. ICT professionals are a larger share in J, so J is likely understated). Likely helped: 24.3%.",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_exposed_persons_construction": {
+      "label": "Workers in AI-exposed jobs: construction",
+      "value": 974.9,
+      "unit": "persons_thousands",
+      "basis": "National-accounts employment 2025 (persons, domestic concept) x exposure share",
+      "source": "Derived: Eurostat nama_10_a64_e EMP_DC x ai_exposure_construction",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_a64_e?geo=DE&time=2025&unit=THS_PER&na_item=EMP_DC",
+      "note": "emp 2579k (F 2579) x 37.8%. Exposure share from LFS applied to national-accounts persons (includes cross-border commuters working in Germany). Eurostat vintage 2026-12-02.",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_exposed_wagebill_construction": {
+      "label": "Wages in AI-exposed jobs: construction",
+      "value": 36.4,
+      "unit": "LCU_bn",
+      "basis": "Wages and salaries (D11) 2025 x exposure share",
+      "source": "Derived: Eurostat nama_10_a64 D11 x ai_exposure_construction",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_a64?geo=DE&time=2025&unit=CP_MEUR&na_item=D1&na_item=D11",
+      "note": "D11 EUR 96.207bn (F 96.207) x 37.8%. Assumes exposed jobs earn the industry average; they mostly earn more, so this is a lower bound. Eurostat vintage 2026-11-30.",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_exposure_trade": {
+      "label": "Jobs highly exposed to AI: trade (wholesale, retail, hotels & restaurants)",
+      "value": 34.6,
+      "unit": "percent",
+      "basis": "Share of employed persons in ISCO 1-4, NACE G+I, EU-LFS 2025",
+      "source": "Derived: Eurostat lfsa_eisn2 (EU-LFS 2025, NACE x ISCO major group) and lfsa_egai2d (ISCO 2-digit), with the IMF exposure/complementarity occupation mapping",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_eisn2?geo=DE&sex=T&unit=THS_PER&age=Y_GE15&time=2025",
+      "note": "LFS employed 6866.0k. Clerical alone 10.3%. See ai_exposed_share_total for the rule. Excludes sales workers (ISCO 52), so trade is understated.",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_replace_trade": {
+      "label": "Exposed and at risk of replacement: trade (wholesale, retail, hotels & restaurants)",
+      "value": 13.5,
+      "unit": "percent",
+      "basis": "High exposure, low complementarity, share of all employed in NACE G+I, EU-LFS 2025",
+      "source": "Derived: Eurostat lfsa_eisn2 (EU-LFS 2025, NACE x ISCO major group) and lfsa_egai2d (ISCO 2-digit), with the IMF exposure/complementarity occupation mapping",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_egai2d?geo=DE&sex=T&unit=THS_PER&age=Y_GE15&time=2025",
+      "note": "Clerical + share of professionals that are business/admin or ICT (national 2-digit mix outside health/teaching, 47.2%) + ICT technicians (4.0% of ISCO 3). The national mix is a strong assumption for single industries (e.g. ICT professionals are a larger share in J, so J is likely understated). Likely helped: 21.1%.",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_exposed_persons_trade": {
+      "label": "Workers in AI-exposed jobs: trade (wholesale, retail, hotels & restaurants)",
+      "value": 2628.6,
+      "unit": "persons_thousands",
+      "basis": "National-accounts employment 2025 (persons, domestic concept) x exposure share",
+      "source": "Derived: Eurostat nama_10_a64_e EMP_DC x ai_exposure_trade",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_a64_e?geo=DE&time=2025&unit=THS_PER&na_item=EMP_DC",
+      "note": "emp 7597k (G 5740 + I 1857) x 34.6%. Exposure share from LFS applied to national-accounts persons (includes cross-border commuters working in Germany). Eurostat vintage 2026-12-02.",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_exposed_wagebill_trade": {
+      "label": "Wages in AI-exposed jobs: trade (wholesale, retail, hotels & restaurants)",
+      "value": 88.8,
+      "unit": "LCU_bn",
+      "basis": "Wages and salaries (D11) 2025 x exposure share",
+      "source": "Derived: Eurostat nama_10_a64 D11 x ai_exposure_trade",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_a64?geo=DE&time=2025&unit=CP_MEUR&na_item=D1&na_item=D11",
+      "note": "D11 EUR 256.754bn (G 214.601 + I 42.153) x 34.6%. Assumes exposed jobs earn the industry average; they mostly earn more, so this is a lower bound. Eurostat vintage 2026-11-30.",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_exposure_info_comm": {
+      "label": "Jobs highly exposed to AI: information & communication",
+      "value": 90.3,
+      "unit": "percent",
+      "basis": "Share of employed persons in ISCO 1-4, NACE J, EU-LFS 2025",
+      "source": "Derived: Eurostat lfsa_eisn2 (EU-LFS 2025, NACE x ISCO major group) and lfsa_egai2d (ISCO 2-digit), with the IMF exposure/complementarity occupation mapping",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_eisn2?geo=DE&sex=T&unit=THS_PER&age=Y_GE15&time=2025",
+      "note": "LFS employed 1683.3k. Clerical alone 8.0%. See ai_exposed_share_total for the rule.",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_replace_info_comm": {
+      "label": "Exposed and at risk of replacement: information & communication",
+      "value": 35.3,
+      "unit": "percent",
+      "basis": "High exposure, low complementarity, share of all employed in NACE J, EU-LFS 2025",
+      "source": "Derived: Eurostat lfsa_eisn2 (EU-LFS 2025, NACE x ISCO major group) and lfsa_egai2d (ISCO 2-digit), with the IMF exposure/complementarity occupation mapping",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_egai2d?geo=DE&sex=T&unit=THS_PER&age=Y_GE15&time=2025",
+      "note": "Clerical + share of professionals that are business/admin or ICT (national 2-digit mix outside health/teaching, 47.2%) + ICT technicians (4.0% of ISCO 3). The national mix is a strong assumption for single industries (e.g. ICT professionals are a larger share in J, so J is likely understated). Likely helped: 55.0%.",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_exposed_persons_info_comm": {
+      "label": "Workers in AI-exposed jobs: information & communication",
+      "value": 1414.1,
+      "unit": "persons_thousands",
+      "basis": "National-accounts employment 2025 (persons, domestic concept) x exposure share",
+      "source": "Derived: Eurostat nama_10_a64_e EMP_DC x ai_exposure_info_comm",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_a64_e?geo=DE&time=2025&unit=THS_PER&na_item=EMP_DC",
+      "note": "emp 1566k (J 1566) x 90.3%. Exposure share from LFS applied to national-accounts persons (includes cross-border commuters working in Germany). Eurostat vintage 2026-12-02.",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_exposed_wagebill_info_comm": {
+      "label": "Wages in AI-exposed jobs: information & communication",
+      "value": 103.2,
+      "unit": "LCU_bn",
+      "basis": "Wages and salaries (D11) 2025 x exposure share",
+      "source": "Derived: Eurostat nama_10_a64 D11 x ai_exposure_info_comm",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_a64?geo=DE&time=2025&unit=CP_MEUR&na_item=D1&na_item=D11",
+      "note": "D11 EUR 114.274bn (J 114.274) x 90.3%. Assumes exposed jobs earn the industry average; they mostly earn more, so this is a lower bound. Eurostat vintage 2026-11-30.",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_exposure_finance": {
+      "label": "Jobs highly exposed to AI: finance & insurance",
+      "value": 97.6,
+      "unit": "percent",
+      "basis": "Share of employed persons in ISCO 1-4, NACE K, EU-LFS 2025",
+      "source": "Derived: Eurostat lfsa_eisn2 (EU-LFS 2025, NACE x ISCO major group) and lfsa_egai2d (ISCO 2-digit), with the IMF exposure/complementarity occupation mapping",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_eisn2?geo=DE&sex=T&unit=THS_PER&age=Y_GE15&time=2025",
+      "note": "LFS employed 1320.4k. Clerical alone 38.0%. See ai_exposed_share_total for the rule. Clerical workers (ISCO 4) are 38% of finance employment in Germany (502k of 1,320k), far above NL (11%), so the at-risk share is high.",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_replace_finance": {
+      "label": "Exposed and at risk of replacement: finance & insurance",
+      "value": 50.2,
+      "unit": "percent",
+      "basis": "High exposure, low complementarity, share of all employed in NACE K, EU-LFS 2025",
+      "source": "Derived: Eurostat lfsa_eisn2 (EU-LFS 2025, NACE x ISCO major group) and lfsa_egai2d (ISCO 2-digit), with the IMF exposure/complementarity occupation mapping",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_egai2d?geo=DE&sex=T&unit=THS_PER&age=Y_GE15&time=2025",
+      "note": "Clerical + share of professionals that are business/admin or ICT (national 2-digit mix outside health/teaching, 47.2%) + ICT technicians (4.0% of ISCO 3). The national mix is a strong assumption for single industries (e.g. ICT professionals are a larger share in J, so J is likely understated). Likely helped: 47.4%.",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_exposed_persons_finance": {
+      "label": "Workers in AI-exposed jobs: finance & insurance",
+      "value": 1066.8,
+      "unit": "persons_thousands",
+      "basis": "National-accounts employment 2025 (persons, domestic concept) x exposure share",
+      "source": "Derived: Eurostat nama_10_a64_e EMP_DC x ai_exposure_finance",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_a64_e?geo=DE&time=2025&unit=THS_PER&na_item=EMP_DC",
+      "note": "emp 1093k (K 1093) x 97.6%. Exposure share from LFS applied to national-accounts persons (includes cross-border commuters working in Germany). Eurostat vintage 2026-12-02.",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_exposed_wagebill_finance": {
+      "label": "Wages in AI-exposed jobs: finance & insurance",
+      "value": 80.4,
+      "unit": "LCU_bn",
+      "basis": "Wages and salaries (D11) 2025 x exposure share",
+      "source": "Derived: Eurostat nama_10_a64 D11 x ai_exposure_finance",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_a64?geo=DE&time=2025&unit=CP_MEUR&na_item=D1&na_item=D11",
+      "note": "D11 EUR 82.388bn (K 82.388) x 97.6%. Assumes exposed jobs earn the industry average; they mostly earn more, so this is a lower bound. Eurostat vintage 2026-11-30.",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_exposure_real_estate": {
+      "label": "Jobs highly exposed to AI: real estate",
+      "value": 82.2,
+      "unit": "percent",
+      "basis": "Share of employed persons in ISCO 1-4, NACE L, EU-LFS 2025",
+      "source": "Derived: Eurostat lfsa_eisn2 (EU-LFS 2025, NACE x ISCO major group) and lfsa_egai2d (ISCO 2-digit), with the IMF exposure/complementarity occupation mapping",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_eisn2?geo=DE&sex=T&unit=THS_PER&age=Y_GE15&time=2025",
+      "note": "LFS employed 392.0k. Clerical alone 18.3%. See ai_exposed_share_total for the rule.",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_replace_real_estate": {
+      "label": "Exposed and at risk of replacement: real estate",
+      "value": 24.3,
+      "unit": "percent",
+      "basis": "High exposure, low complementarity, share of all employed in NACE L, EU-LFS 2025",
+      "source": "Derived: Eurostat lfsa_eisn2 (EU-LFS 2025, NACE x ISCO major group) and lfsa_egai2d (ISCO 2-digit), with the IMF exposure/complementarity occupation mapping",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_egai2d?geo=DE&sex=T&unit=THS_PER&age=Y_GE15&time=2025",
+      "note": "Clerical + share of professionals that are business/admin or ICT (national 2-digit mix outside health/teaching, 47.2%) + ICT technicians (4.0% of ISCO 3). The national mix is a strong assumption for single industries (e.g. ICT professionals are a larger share in J, so J is likely understated). Likely helped: 57.9%.",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_exposed_persons_real_estate": {
+      "label": "Workers in AI-exposed jobs: real estate",
+      "value": 431.6,
+      "unit": "persons_thousands",
+      "basis": "National-accounts employment 2025 (persons, domestic concept) x exposure share",
+      "source": "Derived: Eurostat nama_10_a64_e EMP_DC x ai_exposure_real_estate",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_a64_e?geo=DE&time=2025&unit=THS_PER&na_item=EMP_DC",
+      "note": "emp 525k (L 525) x 82.2%. Exposure share from LFS applied to national-accounts persons (includes cross-border commuters working in Germany). Eurostat vintage 2026-12-02.",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_exposed_wagebill_real_estate": {
+      "label": "Wages in AI-exposed jobs: real estate",
+      "value": 17.7,
+      "unit": "LCU_bn",
+      "basis": "Wages and salaries (D11) 2025 x exposure share",
+      "source": "Derived: Eurostat nama_10_a64 D11 x ai_exposure_real_estate",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_a64?geo=DE&time=2025&unit=CP_MEUR&na_item=D1&na_item=D11",
+      "note": "D11 EUR 21.520bn (L 21.520) x 82.2%. Assumes exposed jobs earn the industry average; they mostly earn more, so this is a lower bound. Eurostat vintage 2026-11-30.",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_exposure_public_services": {
+      "label": "Jobs highly exposed to AI: public administration, education, health",
+      "value": 79.4,
+      "unit": "percent",
+      "basis": "Share of employed persons in ISCO 1-4, NACE O+P+Q, EU-LFS 2025",
+      "source": "Derived: Eurostat lfsa_eisn2 (EU-LFS 2025, NACE x ISCO major group) and lfsa_egai2d (ISCO 2-digit), with the IMF exposure/complementarity occupation mapping",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_eisn2?geo=DE&sex=T&unit=THS_PER&age=Y_GE15&time=2025",
+      "note": "LFS employed 12236.5k. Clerical alone 9.4%. See ai_exposed_share_total for the rule. Includes teachers and health professionals, which the IMF framework rates as exposed but highly complementary.",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_replace_public_services": {
+      "label": "Exposed and at risk of replacement: public administration, education, health",
+      "value": 14.4,
+      "unit": "percent",
+      "basis": "High exposure, low complementarity, share of all employed in NACE O+P+Q, EU-LFS 2025",
+      "source": "Derived: Eurostat lfsa_eisn2 (EU-LFS 2025, NACE x ISCO major group) and lfsa_egai2d (ISCO 2-digit), with the IMF exposure/complementarity occupation mapping",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_egai2d?geo=DE&sex=T&unit=THS_PER&age=Y_GE15&time=2025",
+      "note": "Clerical + share of professionals that are business/admin or ICT (national 2-digit mix outside health/teaching, 47.2%) + ICT technicians (4.0% of ISCO 3). The national mix is a strong assumption for single industries (e.g. ICT professionals are a larger share in J, so J is likely understated). Likely helped: 64.9%.",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_exposed_persons_public_services": {
+      "label": "Workers in AI-exposed jobs: public administration, education, health",
+      "value": 9820.2,
+      "unit": "persons_thousands",
+      "basis": "National-accounts employment 2025 (persons, domestic concept) x exposure share",
+      "source": "Derived: Eurostat nama_10_a64_e EMP_DC x ai_exposure_public_services",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_a64_e?geo=DE&time=2025&unit=THS_PER&na_item=EMP_DC",
+      "note": "emp 12368k (O 2969 + P 2801 + Q 6598) x 79.4%. Exposure share from LFS applied to national-accounts persons (includes cross-border commuters working in Germany). Eurostat vintage 2026-12-02.",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_exposed_wagebill_public_services": {
+      "label": "Wages in AI-exposed jobs: public administration, education, health",
+      "value": 415.3,
+      "unit": "LCU_bn",
+      "basis": "Wages and salaries (D11) 2025 x exposure share",
+      "source": "Derived: Eurostat nama_10_a64 D11 x ai_exposure_public_services",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_a64?geo=DE&time=2025&unit=CP_MEUR&na_item=D1&na_item=D11",
+      "note": "D11 EUR 523.068bn (O 156.197 + P 123.554 + Q 243.317) x 79.4%. Assumes exposed jobs earn the industry average; they mostly earn more, so this is a lower bound. Eurostat vintage 2026-11-30.",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_exposure_agriculture": {
+      "label": "Jobs highly exposed to AI: agriculture",
+      "value": 16.2,
+      "unit": "percent",
+      "basis": "Share of employed persons in ISCO 1-4, NACE A, EU-LFS 2025",
+      "source": "Derived: Eurostat lfsa_eisn2 (EU-LFS 2025, NACE x ISCO major group) and lfsa_egai2d (ISCO 2-digit), with the IMF exposure/complementarity occupation mapping",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_eisn2?geo=DE&sex=T&unit=THS_PER&age=Y_GE15&time=2025",
+      "note": "LFS employed 464.9k. Clerical alone 4.9%. See ai_exposed_share_total for the rule.",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_replace_agriculture": {
+      "label": "Exposed and at risk of replacement: agriculture",
+      "value": 7.8,
+      "unit": "percent",
+      "basis": "High exposure, low complementarity, share of all employed in NACE A, EU-LFS 2025",
+      "source": "Derived: Eurostat lfsa_eisn2 (EU-LFS 2025, NACE x ISCO major group) and lfsa_egai2d (ISCO 2-digit), with the IMF exposure/complementarity occupation mapping",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_egai2d?geo=DE&sex=T&unit=THS_PER&age=Y_GE15&time=2025",
+      "note": "Clerical + share of professionals that are business/admin or ICT (national 2-digit mix outside health/teaching, 47.2%) + ICT technicians (4.0% of ISCO 3). The national mix is a strong assumption for single industries (e.g. ICT professionals are a larger share in J, so J is likely understated). Likely helped: 8.3%.",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_exposed_persons_agriculture": {
+      "label": "Workers in AI-exposed jobs: agriculture",
+      "value": 89.7,
+      "unit": "persons_thousands",
+      "basis": "National-accounts employment 2025 (persons, domestic concept) x exposure share",
+      "source": "Derived: Eurostat nama_10_a64_e EMP_DC x ai_exposure_agriculture",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_a64_e?geo=DE&time=2025&unit=THS_PER&na_item=EMP_DC",
+      "note": "emp 554k (A 554) x 16.2%. Exposure share from LFS applied to national-accounts persons (includes cross-border commuters working in Germany). Eurostat vintage 2026-12-02.",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_exposed_wagebill_agriculture": {
+      "label": "Wages in AI-exposed jobs: agriculture",
+      "value": 1.4,
+      "unit": "LCU_bn",
+      "basis": "Wages and salaries (D11) 2025 x exposure share",
+      "source": "Derived: Eurostat nama_10_a64 D11 x ai_exposure_agriculture",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_a64?geo=DE&time=2025&unit=CP_MEUR&na_item=D1&na_item=D11",
+      "note": "D11 EUR 8.881bn (A 8.881) x 16.2%. Assumes exposed jobs earn the industry average; they mostly earn more, so this is a lower bound. Eurostat vintage 2026-11-30.",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_exposure_other": {
+      "label": "Jobs highly exposed to AI: other industries",
+      "value": 58.9,
+      "unit": "percent",
+      "basis": "Share of employed persons in ISCO 1-4, NACE B,D,E,H,M,N,R,S,T,U, EU-LFS 2025",
+      "source": "Derived: Eurostat lfsa_eisn2 (EU-LFS 2025, NACE x ISCO major group) and lfsa_egai2d (ISCO 2-digit), with the IMF exposure/complementarity occupation mapping",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_eisn2?geo=DE&sex=T&unit=THS_PER&age=Y_GE15&time=2025",
+      "note": "LFS employed 9137.6k. Clerical alone 16.9%. See ai_exposed_share_total for the rule. Transport & storage (H) alone: 48.1% exposed, 32.7% at risk (clerical 29.1%: logistics clerks).",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_replace_other": {
+      "label": "Exposed and at risk of replacement: other industries",
+      "value": 28.3,
+      "unit": "percent",
+      "basis": "High exposure, low complementarity, share of all employed in NACE B,D,E,H,M,N,R,S,T,U, EU-LFS 2025",
+      "source": "Derived: Eurostat lfsa_eisn2 (EU-LFS 2025, NACE x ISCO major group) and lfsa_egai2d (ISCO 2-digit), with the IMF exposure/complementarity occupation mapping",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_egai2d?geo=DE&sex=T&unit=THS_PER&age=Y_GE15&time=2025",
+      "note": "Clerical + share of professionals that are business/admin or ICT (national 2-digit mix outside health/teaching, 47.2%) + ICT technicians (4.0% of ISCO 3). The national mix is a strong assumption for single industries (e.g. ICT professionals are a larger share in J, so J is likely understated). Likely helped: 30.6%.",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_exposed_persons_other": {
+      "label": "Workers in AI-exposed jobs: other industries",
+      "value": 7264.7,
+      "unit": "persons_thousands",
+      "basis": "National-accounts employment 2025 (persons, domestic concept) x exposure share",
+      "source": "Derived: Eurostat nama_10_a64_e EMP_DC x ai_exposure_other",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_a64_e?geo=DE&time=2025&unit=THS_PER&na_item=EMP_DC",
+      "note": "emp 12334k (B 38 + D 315 + E 312 + H 2430 + M 3130 + N 3066 + R 690 + S 1478 + T 875) x 58.9%. Exposure share from LFS applied to national-accounts persons (includes cross-border commuters working in Germany). Eurostat vintage 2026-12-02.",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_exposed_wagebill_other": {
+      "label": "Wages in AI-exposed jobs: other industries",
+      "value": 291.7,
+      "unit": "LCU_bn",
+      "basis": "Wages and salaries (D11) 2025 x exposure share",
+      "source": "Derived: Eurostat nama_10_a64 D11 x ai_exposure_other",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_a64?geo=DE&time=2025&unit=CP_MEUR&na_item=D1&na_item=D11",
+      "note": "D11 EUR 495.178bn (B 2.189 + D 25.502 + E 16.217 + H 99.094 + M 177.640 + N 100.763 + R 20.283 + S 43.581 + T 9.909) x 58.9%. Assumes exposed jobs earn the industry average; they mostly earn more, so this is a lower bound. Eurostat vintage 2026-11-30.",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_exposed_persons_total": {
+      "label": "Workers in AI-exposed jobs",
+      "value": 27423.0,
+      "unit": "persons_thousands",
+      "basis": "Sum of industry estimates (national-accounts persons 2025, 45878k)",
+      "source": "Derived: sum of ai_exposed_persons_<industry>",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_a64_e?geo=DE&time=2025&unit=THS_PER&na_item=EMP_DC",
+      "note": "= 59.8% of 45878k employed persons (nama_10_a64_e EMP_DC; U not published, T 875k included).",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_replace_persons_total": {
+      "label": "Workers exposed and at risk of replacement",
+      "value": 9399.0,
+      "unit": "persons_thousands",
+      "basis": "Sum over industries of employed persons x ai_replace_<industry>",
+      "source": "Derived: sum of emp_<industry> x ai_replace_<industry>",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_a64_e?geo=DE&time=2025&unit=THS_PER&na_item=EMP_DC",
+      "note": "= 20.5% of employed persons.",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_helped_persons_total": {
+      "label": "Workers exposed and likely helped",
+      "value": 18024.0,
+      "unit": "persons_thousands",
+      "basis": "ai_exposed_persons_total - ai_replace_persons_total",
+      "source": "Derived",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_a64_e?geo=DE&time=2025&unit=THS_PER&na_item=EMP_DC",
+      "note": "",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_exposed_wagebill_total": {
+      "label": "Wages in AI-exposed jobs",
+      "value": 1255.0,
+      "unit": "LCU_bn",
+      "basis": "Sum of industry D11 x exposure (total D11 EUR 2026.5bn)",
+      "source": "Derived: sum of ai_exposed_wagebill_<industry>",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_a64?geo=DE&time=2025&unit=CP_MEUR&na_item=D1&na_item=D11",
+      "note": "= 61.9% of D11 total.",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_income_tax_exposed": {
+      "label": "Income tax on wages in AI-exposed jobs",
+      "value": 133.7,
+      "unit": "LCU_bn",
+      "basis": "Wages in AI-exposed jobs x average wage tax (Lohnsteuer) on compensation of employees",
+      "source": "Derived: ai_exposed_wagebill_total x (Lohnsteuer 2025 EUR 262.7bn, Destatis kassenmaessige Steuereinnahmen, 17-Apr-2026 / compensation of employees D1 EUR 2,465.6bn, Eurostat nama_10_a64)",
+      "url": "https://www.destatis.de/DE/Themen/Staat/Steuern/Steuereinnahmen/steuereinnahmen.html",
+      "note": "1255.0 x 10.65% = 133.7bn. Destatis: 'die Lohnsteuer mit 262,7 Milliarden Euro (+5,5 %)' (2025, before distribution between Bund, Laender, Gemeinden). Cash Lohnsteuer is reported net of Kindergeld paid out of wage-tax revenue, and German income tax is progressive while exposed jobs pay above-average wages, so this understates. Same method as the Israel/NL key (average rate on D1).",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_firms_using_2025": {
+      "label": "Firms using AI, 2025",
+      "value": 26,
+      "unit": "percent",
+      "basis": "Share of enterprises with 10+ employees using at least one AI technology, 2025",
+      "source": "Destatis press release No. 408 of 24-Nov-2026 ('2025 nutzte etwa jedes vierte Unternehmen (26 %) KI'); Eurostat isoc_eb_ai",
+      "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_408_52911.html",
+      "note": "Eurostat isoc_eb_ai (E_AI_TANY, GE10, C10-S951 excl. K): 25.97% (EU-27: 19.95%); 2024: 19.75% (Destatis: 20%). By size 2025: 10-49 23.06%, 50-249 35.56%, 250+ 56.99%. From reporting year 2025 Destatis uses the EU enterprise concept, so 2025 is not fully comparable with 2024.",
+      "derived": false,
+      "tier": "official"
+    },
+    "ai_firms_using_manufacturing": {
+      "label": "Firms using AI, 2025 (manufacturing)",
+      "value": 24.38,
+      "unit": "percent",
+      "basis": "Share of enterprises with 10+ employees using at least one AI technology, 2025",
+      "source": "Eurostat isoc_eb_ain2 (ICT usage in enterprises 2025, Destatis IKT-Erhebung), E_AI_TANY, enterprises with 10+ persons employed",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_eb_ain2?geo=DE&geo=EU27_2020&time=2025&indic_is=E_AI_TANY&unit=PC_ENT&size_emp=GE10",
+      "note": "NACE C. Computer/electronics (C26) 42.5, chemicals (C20) 34.1, machinery (C28) 31.3, vehicles (C29-30) 30.9, food (C10-12) 15.1. 2024: 16.1.",
+      "derived": false,
+      "tier": "official"
+    },
+    "ai_firms_using_construction": {
+      "label": "Firms using AI, 2025 (construction)",
+      "value": 14.28,
+      "unit": "percent",
+      "basis": "Share of enterprises with 10+ employees using at least one AI technology, 2025",
+      "source": "Eurostat isoc_eb_ain2 (ICT usage in enterprises 2025, Destatis IKT-Erhebung), E_AI_TANY, enterprises with 10+ persons employed",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_eb_ain2?geo=DE&geo=EU27_2020&time=2025&indic_is=E_AI_TANY&unit=PC_ENT&size_emp=GE10",
+      "note": "NACE F. 2024: 10.0.",
+      "derived": false,
+      "tier": "official"
+    },
+    "ai_firms_using_wholesale_retail": {
+      "label": "Firms using AI, 2025 (wholesale & retail)",
+      "value": 25.46,
+      "unit": "percent",
+      "basis": "Share of enterprises with 10+ employees using at least one AI technology, 2025",
+      "source": "Eurostat isoc_eb_ain2 (ICT usage in enterprises 2025, Destatis IKT-Erhebung), E_AI_TANY, enterprises with 10+ persons employed",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_eb_ain2?geo=DE&geo=EU27_2020&time=2025&indic_is=E_AI_TANY&unit=PC_ENT&size_emp=GE10",
+      "note": "NACE G. Wholesale 32.4, retail 23.4, car trade 18.3.",
+      "derived": false,
+      "tier": "official"
+    },
+    "ai_firms_using_information_communication": {
+      "label": "Firms using AI, 2025 (information & communication)",
+      "value": 75.38,
+      "unit": "percent",
+      "basis": "Share of enterprises with 10+ employees using at least one AI technology, 2025",
+      "source": "Eurostat isoc_eb_ain2 (ICT usage in enterprises 2025, Destatis IKT-Erhebung), E_AI_TANY, enterprises with 10+ persons employed",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_eb_ain2?geo=DE&geo=EU27_2020&time=2025&indic_is=E_AI_TANY&unit=PC_ENT&size_emp=GE10",
+      "note": "NACE J. IT services (J62-63) 78.2, telecoms (J61) 47.6.",
+      "derived": false,
+      "tier": "official"
+    },
+    "ai_firms_using_hightech_services": {
+      "label": "Firms using AI, 2025 (ICT sector)",
+      "value": 71.25,
+      "unit": "percent",
+      "basis": "Share of enterprises with 10+ employees using at least one AI technology, 2025",
+      "source": "Eurostat isoc_eb_ain2 (ICT usage in enterprises 2025, Destatis IKT-Erhebung), E_AI_TANY, enterprises with 10+ persons employed",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_eb_ain2?geo=DE&geo=EU27_2020&time=2025&indic_is=E_AI_TANY&unit=PC_ENT&size_emp=GE10",
+      "note": "Eurostat ICT sector aggregate (C261-C264, C268, G465, J582, J61, J62, J631, S951). 2024: 58.1.",
+      "derived": false,
+      "tier": "official"
+    },
+    "ai_firms_using_professional": {
+      "label": "Firms using AI, 2025 (professional services)",
+      "value": 48.3,
+      "unit": "percent",
+      "basis": "Share of enterprises with 10+ employees using at least one AI technology, 2025",
+      "source": "Eurostat isoc_eb_ain2 (ICT usage in enterprises 2025, Destatis IKT-Erhebung), E_AI_TANY, enterprises with 10+ persons employed",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_eb_ain2?geo=DE&geo=EU27_2020&time=2025&indic_is=E_AI_TANY&unit=PC_ENT&size_emp=GE10",
+      "note": "NACE M. R&D (M72) 59.1, advertising & other (M73-75) 57.2, legal/accounting/consulting/engineering (M69-71) 46.1.",
+      "derived": false,
+      "tier": "official"
+    },
+    "ai_firms_using_transport": {
+      "label": "Firms using AI, 2025 (transport)",
+      "value": 12.22,
+      "unit": "percent",
+      "basis": "Share of enterprises with 10+ employees using at least one AI technology, 2025",
+      "source": "Eurostat isoc_eb_ain2 (ICT usage in enterprises 2025, Destatis IKT-Erhebung), E_AI_TANY, enterprises with 10+ persons employed",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_eb_ain2?geo=DE&geo=EU27_2020&time=2025&indic_is=E_AI_TANY&unit=PC_ENT&size_emp=GE10",
+      "note": "NACE H.",
+      "derived": false,
+      "tier": "official"
+    },
+    "ai_firms_using_accommodation_food": {
+      "label": "Firms using AI, 2025 (hotels & restaurants)",
+      "value": 14.63,
+      "unit": "percent",
+      "basis": "Share of enterprises with 10+ employees using at least one AI technology, 2025",
+      "source": "Eurostat isoc_eb_ain2 (ICT usage in enterprises 2025, Destatis IKT-Erhebung), E_AI_TANY, enterprises with 10+ persons employed",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_eb_ain2?geo=DE&geo=EU27_2020&time=2025&indic_is=E_AI_TANY&unit=PC_ENT&size_emp=GE10",
+      "note": "NACE I. Hotels (I55) 23.7.",
+      "derived": false,
+      "tier": "official"
+    },
+    "ai_firms_using_admin_support": {
+      "label": "Firms using AI, 2025 (rental & other business services)",
+      "value": 22.08,
+      "unit": "percent",
+      "basis": "Share of enterprises with 10+ employees using at least one AI technology, 2025",
+      "source": "Eurostat isoc_eb_ain2 (ICT usage in enterprises 2025, Destatis IKT-Erhebung), E_AI_TANY, enterprises with 10+ persons employed",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_eb_ain2?geo=DE&geo=EU27_2020&time=2025&indic_is=E_AI_TANY&unit=PC_ENT&size_emp=GE10",
+      "note": "NACE N. Travel agencies (N79) 32.3.",
+      "derived": false,
+      "tier": "official"
+    },
+    "ai_firms_using_energy_water": {
+      "label": "Firms using AI, 2025 (energy, water, waste)",
+      "value": 22.97,
+      "unit": "percent",
+      "basis": "Share of enterprises with 10+ employees using at least one AI technology, 2025",
+      "source": "Eurostat isoc_eb_ain2 (ICT usage in enterprises 2025, Destatis IKT-Erhebung), E_AI_TANY, enterprises with 10+ persons employed",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_eb_ain2?geo=DE&geo=EU27_2020&time=2025&indic_is=E_AI_TANY&unit=PC_ENT&size_emp=GE10",
+      "note": "NACE D+E. Energy (D) 37.4, water & waste (E) 16.9.",
+      "derived": false,
+      "tier": "official"
+    },
+    "ai_firms_using_real_estate": {
+      "label": "Firms using AI, 2025 (real estate)",
+      "value": 29.06,
+      "unit": "percent",
+      "basis": "Share of enterprises with 10+ employees using at least one AI technology, 2025",
+      "source": "Eurostat isoc_eb_ain2 (ICT usage in enterprises 2025, Destatis IKT-Erhebung), E_AI_TANY, enterprises with 10+ persons employed",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_eb_ain2?geo=DE&geo=EU27_2020&time=2025&indic_is=E_AI_TANY&unit=PC_ENT&size_emp=GE10",
+      "note": "NACE L (suppressed in the Dutch data; published for Germany).",
+      "derived": false,
+      "tier": "official"
+    },
+    "ai_firms_using_2026": {
+      "label": "Firms using AI, 2026",
+      "value": 37,
+      "unit": "percent",
+      "basis": "Share of enterprises with 10+ employees using AI technologies, 2026",
+      "source": "Destatis press release No. 408 of 24-Nov-2026, and Destatis table \"Unternehmen mit Nutzung von Technologien der kuenstlichen Intelligenz\" (Stand 24-Nov-2026)",
+      "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_408_52911.html",
+      "note": "'Mehr als jedes dritte Unternehmen (37 %) ... nutzt im Jahr 2026 Technologien der kuenstlichen Intelligenz (KI) ... um 11 Prozentpunkte gestiegen.' By size 2026: 10-49 33%, 50-249 49%, 250+ 73%. Most used: image/video/audio generation 59%, text mining 54%, speech recognition 45%. Of non-users, 18% had considered AI; top barrier lack of knowledge (65%). Industry breakdown in GENESIS 52911 (not fetched); Eurostat EU comparison due mid-Dec 2026. Same EU enterprise concept as 2025, so 26 -> 37 is comparable (unlike the Dutch 2025->2026 break).",
+      "derived": false,
+      "tier": "official"
+    },
+    "ai_firms_using_eu_2025": {
+      "label": "Firms using AI, 2025, EU-27",
+      "value": 19.95,
+      "unit": "percent",
+      "basis": "EU-27 share of enterprises (10+) using any AI technology",
+      "source": "Eurostat isoc_eb_ai, E_AI_TANY, GE10",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_eb_ai?geo=DE&geo=EU27_2020&sinceTimePeriod=2024&indic_is=E_AI_TANY&unit=PC_ENT",
+      "note": "For comparison: Germany 25.97%.",
+      "derived": false,
+      "tier": "official"
+    },
+    "ai_firms_using_large_2025": {
+      "label": "Large firms (250+) using AI, 2025",
+      "value": 56.99,
+      "unit": "percent",
+      "basis": "Share of enterprises with 250+ employees using any AI technology, 2025",
+      "source": "Eurostat isoc_eb_ai, E_AI_TANY, GE250",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_eb_ai?geo=DE&geo=EU27_2020&sinceTimePeriod=2024&indic_is=E_AI_TANY&unit=PC_ENT",
+      "note": "EU-27: 55.03%. 2026 (Destatis): 73%.",
+      "derived": false,
+      "tier": "official"
+    },
+    "hightech_goods_imports": {
+      "label": "Imports of computers and chips",
+      "value": 51.77,
+      "unit": "LCU_bn",
+      "basis": "Imports of computers (HS 8471), integrated circuits (HS 8542) and computer parts (HS 8473), 2025",
+      "source": "Eurostat Comext DS-045409 (EU trade by HS, community concept)",
+      "url": "https://ec.europa.eu/eurostat/api/comext/dissemination/statistics/1.0/data/DS-045409?reporter=DE&partner=WORLD&product=8471&product=8542&product=8486&product=8473&product=8517&flow=1&flow=2&indicators=VALUE_IN_EUROS&freq=A&time=2025&time=2024",
+      "note": "8471 29.80 + 8542 17.92 + 8473 4.05 = 51.77bn (2024: 27.16+17.48+3.48 = 48.11bn). Exports of the same codes 37.73bn (8471 17.10, 8542 18.17, 8473 2.46). Chip-making machines (HS 8486): imports 1.74bn, exports 3.83bn. Narrow proxy (servers/GPUs are in 8471/8473). Same method as the NL key; Germany has much less transit trade than NL.",
+      "derived": true,
+      "tier": "official"
+    },
+    "primary_income_payments": {
+      "label": "Income paid abroad (primary income debits)",
+      "value": 252.4,
+      "unit": "LCU_bn",
+      "basis": "Primary income paid to non-residents, 2025 (BPM6)",
+      "source": "Eurostat bop_c6_a (Bundesbank transmission), IN1 debit",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/bop_c6_a?geo=DE&partner=WRL_REST&currency=MIO_EUR&sinceTimePeriod=2024&stk_flow=CRE&stk_flow=DEB&stk_flow=BAL&bop_item=IN1&bop_item=D4P__D__F&bop_item=CA&sector10=S1&sectpart=S1",
+      "note": "Debit 252,398m (2024: 281,727m). Receipts 413,173m, so Germany is a large net RECEIVER of primary income (+160,775m). Eurostat vintage 2026-10-02.",
+      "derived": false,
+      "tier": "official"
+    },
+    "fdi_income_payments": {
+      "label": "Income paid to foreign direct investors",
+      "value": 86.2,
+      "unit": "LCU_bn",
+      "basis": "Direct investment income debits (dividends, reinvested earnings, interest), 2025",
+      "source": "Eurostat bop_c6_a, D4P__D__F debit",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/bop_c6_a?geo=DE&partner=WRL_REST&currency=MIO_EUR&sinceTimePeriod=2024&stk_flow=CRE&stk_flow=DEB&stk_flow=BAL&bop_item=IN1&bop_item=D4P__D__F&bop_item=CA&sector10=S1&sectpart=S1",
+      "note": "Debit 86,189m (2024: 87,786m). Receipts 171,803m; net +85,614m received: German firms earn twice as much from their foreign affiliates as foreign owners earn in Germany.",
+      "derived": false,
+      "tier": "official"
+    },
+    "net_income_account_gdp": {
+      "label": "Net income paid abroad",
+      "value": -3.5,
+      "unit": "percent",
+      "basis": "Net primary income payments as % of GDP, 2025 (negative = Germany receives more than it pays)",
+      "source": "Derived: Eurostat bop_c6_a IN1 balance / nama_10_gdp B1GQ",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/bop_c6_a?geo=DE&partner=WRL_REST&currency=MIO_EUR&sinceTimePeriod=2024&stk_flow=CRE&stk_flow=DEB&stk_flow=BAL&bop_item=IN1&bop_item=D4P__D__F&bop_item=CA&sector10=S1&sectpart=S1",
+      "note": "SIGN: as in the Israel/NL key, a positive value means net payment abroad. Germany RECEIVES net primary income: balance +160,775m / GDP 4,529,710m = +3.5% received, so the key is -3.5. (2024: +158,358m received.) For display, net_primary_income_received (160.8bn) states it positively.",
+      "derived": true,
+      "tier": "official"
+    },
+    "net_primary_income_received": {
+      "label": "Net income received from abroad",
+      "value": 160.8,
+      "unit": "LCU_bn",
+      "basis": "Primary income balance (receipts minus payments), 2025",
+      "source": "Eurostat bop_c6_a, IN1 balance",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/bop_c6_a?geo=DE&partner=WRL_REST&currency=MIO_EUR&sinceTimePeriod=2024&stk_flow=CRE&stk_flow=DEB&stk_flow=BAL&bop_item=IN1&bop_item=D4P__D__F&bop_item=CA&sector10=S1&sectpart=S1",
+      "note": "Receipts 413.2bn - payments 252.4bn = +160.8bn (3.5% of GDP); 2024: +158.4bn. Of which direct-investment income +85.6bn. Current account surplus 2025: 200.1bn.",
+      "derived": false,
+      "tier": "official"
+    },
+    "nonresident_income_increase": {
+      "label": "Change in net income paid abroad, 2025",
+      "value": -2.4,
+      "unit": "LCU_bn",
+      "basis": "Change in net primary income payments 2024->2025 (negative = net receipts rose)",
+      "source": "Derived: Eurostat bop_c6_a IN1 balance",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/bop_c6_a?geo=DE&partner=WRL_REST&currency=MIO_EUR&sinceTimePeriod=2024&stk_flow=CRE&stk_flow=DEB&stk_flow=BAL&bop_item=IN1&bop_item=D4P__D__F&bop_item=CA&sector10=S1&sectpart=S1",
+      "note": "Net payments -160.775 - (-158.358) = -2.4bn, i.e. Germany's net receipts rose by 2.4bn. Not AI-specific.",
+      "derived": true,
+      "tier": "official"
+    },
+    "foreign_controlled_va_share": {
+      "label": "Value added by foreign-controlled firms (2024)",
+      "value": 17.7,
+      "unit": "percent",
+      "basis": "Foreign-controlled enterprises' share of value added, business economy (B-S excl. O and S94), 2024",
+      "source": "Eurostat inward FATS fats_activ (Destatis transmission, updated 2026-10-08)",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/fats_activ?geo=DE&time=2024&c_ctrl=WORLD&c_ctrl=WRL_REST&c_ctrl=US&indic_sbs=AV_MEUR&indic_sbs=EMP_NR&indic_sbs=ENT_NR",
+      "note": "511,608m of 2,893,992m, from 42,433 firms (1.3% of firms). US-controlled 4.1%. Manufacturing 26.9%, info & comm 29.1% (IT services J62-63 32.9%, US 12.0%), computer/electronics C26 35.0%, pharma C21 57.0%, trade 18.7%, finance 17.4%. Includes finance (K), unlike the NL CBS figure. 2025 not yet published.",
+      "derived": true,
+      "tier": "official"
+    },
+    "foreign_controlled_emp_share": {
+      "label": "Workers at foreign-controlled firms (2024)",
+      "value": 12.0,
+      "unit": "percent",
+      "basis": "Share of persons employed in the business economy working at foreign-controlled firms, 2024",
+      "source": "Eurostat inward FATS fats_activ",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/fats_activ?geo=DE&time=2024&c_ctrl=WORLD&c_ctrl=WRL_REST&c_ctrl=US&indic_sbs=AV_MEUR&indic_sbs=EMP_NR&indic_sbs=ENT_NR",
+      "note": "4,708,934 of 39,312,214. Manufacturing 22.0%, info & comm 22.2%, US-controlled 2.2% overall.",
+      "derived": true,
+      "tier": "official"
+    },
+    "foreign_controlled_rnd_share_manufacturing": {
+      "label": "Manufacturing R&D done by foreign-controlled firms (2023)",
+      "value": 21.1,
+      "unit": "percent",
+      "basis": "Foreign-controlled firms' share of intramural R&D spending in manufacturing, 2023",
+      "source": "Eurostat fats_activ_rd",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/fats_activ_rd?geo=DE&time=2023&nace_r2=C&c_ctrl=WORLD&c_ctrl=WRL_REST",
+      "note": "15,906.8m of 75,527.8m (R&D personnel 100,332 of 414,949 = 24.2%). 2024 not yet published.",
+      "derived": true,
+      "tier": "official"
+    },
+    "iab_substitutable_share_2022": {
+      "label": "Jobs in occupations where most tasks could be automated (IAB, 2022)",
+      "value": 38,
+      "unit": "percent",
+      "basis": "Share of employees subject to social insurance in occupations where at least 70% of tasks could be done by computers or computer-controlled machines (substitution potential, incl. generative AI), 2022",
+      "source": "IAB-Kurzbericht 5/2024 (Grienberger, Matthes, Paulus), p.1",
+      "url": "https://doku.iab.de/kurzber/2024/kb2024-05.pdf",
+      "note": "'Der Anteil der sozialversicherungspflichtig Beschaeftigten in einem Beruf, in dem mindestens 70 Prozent der Taetigkeiten substituierbar sind, ist deutschlandweit auf durchschnittlich 38 Prozent gestiegen. 2019 waren es noch 34 Prozent.' First IAB update that counts generative AI. Measures technical potential, not job loss. Germany's analogue of a central-bank exposure estimate (NL: dnb_ai_exposed_share_50; Israel: boi_ai_replaceable_share).",
+      "derived": false,
+      "tier": "official"
+    },
+    "iab_substitutable_share_high_2024": {
+      "label": "Jobs with high automation potential (IAB, 2024)",
+      "value": 36,
+      "unit": "percent",
+      "basis": "Share of employees subject to social insurance in occupations with high substitution potential (>70% of tasks), 2024 employment, 2022 potentials",
+      "source": "IAB-Kurzbericht 1/2026 (Bachmann, Demir, Green, Uhlendorff), p.1",
+      "url": "https://doku.iab.de/kurzber/2026/kb2026-01.pdf",
+      "note": "'...arbeiteten in Deutschland im Jahr 2024 laut Statistik der Bundesagentur fuer Arbeit rund 36 Prozent der sozialversicherungspflichtig Beschaeftigten; in Berufen mit einem mittleren Substituierbarkeitspotenzial waren es 43 Prozent.' So 79% are in occupations with medium or high potential.",
+      "derived": false,
+      "tier": "official"
+    },
+    "iab_substitutable_share_medium_2024": {
+      "label": "Jobs with medium automation potential (IAB, 2024)",
+      "value": 43,
+      "unit": "percent",
+      "basis": "Share of employees subject to social insurance in occupations with medium substitution potential (30-70% of tasks), 2024",
+      "source": "IAB-Kurzbericht 1/2026, p.1",
+      "url": "https://doku.iab.de/kurzber/2026/kb2026-01.pdf",
+      "note": "See iab_substitutable_share_high_2024.",
+      "derived": false,
+      "tier": "official"
+    },
+    "iab_ai_jobs_restructured": {
+      "label": "Jobs reshuffled by AI over 15 years (IAB scenario)",
+      "value": 1.6,
+      "unit": "persons_millions",
+      "basis": "Jobs created or destroyed by AI-driven structural change over 15 years in the IAB/BIBB/GWS AI scenario (net employment effect about zero)",
+      "source": "IAB-Forschungsbericht 23/2025 (Zika et al., IAB/BIBB/GWS), 19-Nov-2025, p.3",
+      "url": "https://doku.iab.de/forschungsbericht/2025/fb2325.pdf",
+      "note": "'Langfristig sind im KI-Szenario rund 1,6 Millionen Arbeitsplaetze vom Strukturwandel betroffen, die ... entweder auf- oder abgebaut werden.' Model scenario, not a forecast.",
+      "derived": false,
+      "tier": "official"
+    },
+    "iw_ai_near_jobs": {
+      "label": "Workers in AI-near jobs (IW, Dec 2025)",
+      "value": 12.4,
+      "unit": "persons_millions",
+      "basis": "Employees whose job (employer-reported activity code) is classed as AI-near, December 2025, of 34.3 million",
+      "source": "IW-Kurzbericht 70/2026 (S. Seele, Institut der deutschen Wirtschaft), 13-Oct-2026, p.1-2",
+      "url": "https://www.iwkoeln.de/fileadmin/user_upload/Studien/Kurzberichte/PDF/2026/IW-Kurzbericht_2026-KI-N%C3%A4he-und-Arbeitslosigkeit.pdf",
+      "note": "'...34,3 Millionen Arbeitgebermeldungen ... wovon knapp 12,4 Millionen sogenannte KI-nahe Taetigkeiten ausuebten.' = 36.1% (own calculation). AI-near employment grew 8.3% (+944,860) since Dec 2019; 5% of helpers vs 88% of experts are AI-near. 'Weder auf aggregierter Beschaeftigungsebene noch in der Individualbetrachtung zeigen sich KI-nahe Beschaeftigungsverluste.'",
+      "derived": false,
+      "tier": "industry"
+    },
+    "destatis_genai_users_2026": {
+      "label": "People using generative AI, 2026",
+      "value": 42,
+      "unit": "percent",
+      "basis": "Share of people aged 16-74 who used generative AI tools in the last 3 months, 2026",
+      "source": "Destatis press release No. 418, 2-Dec-2026",
+      "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_418_63.html",
+      "note": "'Gut 4 von 10 Personen (42 %) im Alter von 16 bis 74 Jahren...'; '...um rund 10 Prozentpunkte gestiegen (2025: 32 %).' For work: 19%; private: 38%; education: 7%.",
+      "derived": false,
+      "tier": "official"
+    },
+    "destatis_genai_users_2025": {
+      "label": "People using generative AI, 2025",
+      "value": 32,
+      "unit": "percent",
+      "basis": "Share of people aged 16-74 who used generative AI tools, 2025",
+      "source": "Destatis press release No. 418, 2-Dec-2026",
+      "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_418_63.html",
+      "note": "See destatis_genai_users_2026.",
+      "derived": false,
+      "tier": "official"
+    },
+    "destatis_genai_work_users_2026": {
+      "label": "People using generative AI for work, 2026",
+      "value": 19,
+      "unit": "percent",
+      "basis": "Share of people aged 16-74 who used generative AI for work purposes, 2026",
+      "source": "Destatis press release No. 418, 2-Dec-2026",
+      "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_418_63.html",
+      "note": "Closest official German figure to a worker-AI-use measure. Bick et al. (2026), cited in IAB-Kurzbericht 8/2026 p.2, find 31% of employees used AI at work in 2025 (non-official survey).",
+      "derived": false,
+      "tier": "official"
+    },
+    "iab_firms_genai_2025": {
+      "label": "Establishments using generative AI, 2025 (IAB)",
+      "value": 25,
+      "unit": "percent",
+      "basis": "Share of establishments using generative AI, 2025 ('knapp 25 Prozent'), IAB Establishment Panel",
+      "source": "IAB-Kurzbericht 8/2026 (Friedrich, Kagerl), p.1-3",
+      "url": "https://doku.iab.de/kurzber/2026/kb2026-08.pdf",
+      "note": "'Der Anteil der Betriebe in Deutschland, die generative KI nutzen, ist rasant von 5 Prozent im Jahr 2023 auf knapp 25 Prozent im Jahr 2025 gestiegen.' A further 9% planned to; users employ almost 40% of employees; 48% of establishments with 200+ staff. Covers all establishments (incl. under 10 employees), unlike Destatis.",
+      "derived": false,
+      "tier": "official"
+    },
+    "bbk_firms_genai_2025": {
+      "label": "Firms using or planning generative AI, 2025 (Bundesbank)",
+      "value": 44,
+      "unit": "percent",
+      "basis": "Share of firms using or planning to use generative AI, 2025 (Bundesbank firm survey BOP-F)",
+      "source": "Deutsche Bundesbank, Monatsbericht Maerz 2026, Exkurs 'Generative KI in deutschen Unternehmen: Verbreitung, Kosten und erwartete wirtschaftliche Auswirkungen', p.117",
+      "url": "https://publikationen.bundesbank.de/caas/v1/media/988542/referenceDoc/5895ae7b0fe2b871ce74372e4895eede",
+      "note": "'...oder eine Nutzung planen, stieg von 26 % im Jahr 2024 auf 44 % im Jahr 2025 und auf 56 % im Jahr 2026.' Average share of working time with generative AI 7.5% (2024), expected 8.9% in 2026.",
+      "derived": false,
+      "tier": "official"
+    },
+    "bbk_firms_genai_2026": {
+      "label": "Firms using or planning generative AI, 2026 (Bundesbank)",
+      "value": 56,
+      "unit": "percent",
+      "basis": "Share of firms using or planning to use generative AI, 2026 (expectation, Bundesbank survey)",
+      "source": "Deutsche Bundesbank, Monatsbericht Maerz 2026, Exkurs 'Generative KI in deutschen Unternehmen: Verbreitung, Kosten und erwartete wirtschaftliche Auswirkungen', p.117",
+      "url": "https://publikationen.bundesbank.de/caas/v1/media/988542/referenceDoc/5895ae7b0fe2b871ce74372e4895eede",
+      "note": "See bbk_firms_genai_2025.",
+      "derived": false,
+      "tier": "official"
+    },
+    "bbk_firms_expect_productivity_gain": {
+      "label": "AI-using firms expecting 2%+ productivity gain (Bundesbank)",
+      "value": 50,
+      "unit": "percent",
+      "basis": "Share of firms using generative AI that expect it to raise labour productivity by at least 2% in 2025-26 ('ueber 50 %')",
+      "source": "Deutsche Bundesbank, Monatsbericht Maerz 2026, Exkurs 'Generative KI in deutschen Unternehmen: Verbreitung, Kosten und erwartete wirtschaftliche Auswirkungen', p.120",
+      "url": "https://publikationen.bundesbank.de/caas/v1/media/988542/referenceDoc/5895ae7b0fe2b871ce74372e4895eede",
+      "note": "'Fuer 2025 und 2026 erwarten ueber 50 % der generative KI nutzenden Unternehmen einen damit verbundenen Anstieg der Arbeitsproduktivitaet ... von mindestens 2 %.' About a quarter expect 5%+. 28% of firms expect AI to raise highly qualified employment by 2%+ in 2026; far fewer expect job losses. Lower bound ('over 50'). Bundesbank stresses this is not a macro forecast.",
+      "derived": false,
+      "tier": "official"
+    },
+    "ifo_firms_expect_ai_job_cuts": {
+      "label": "Firms expecting AI to cut jobs within 5 years (ifo)",
+      "value": 27.1,
+      "unit": "percent",
+      "basis": "Share of firms expecting AI to lead to job cuts in the next five years, ifo survey 2025",
+      "source": "ifo Institut press release 5-Jun-2025",
+      "url": "https://www.ifo.de/pressemitteilung/2025-06-05/ein-viertel-der-unternehmen-rechnet-mit-stellenabbau-durch-kuenstliche",
+      "note": "'Mehr als ein Viertel der Unternehmen (27,1%) geht davon aus, dass Kuenstliche Intelligenz (KI) in den kommenden fuenf Jahren zum Abbau von Stellen fuehren wird.' 5.2% expect more jobs, two-thirds no change; industry 37.3%. Firms expecting cuts expect about 8% fewer jobs. Germany's analogue of Israel's ai_hightech_no_job_cuts slot.",
+      "derived": false,
+      "tier": "industry"
+    },
+    "ifo_firms_using_ai_2025": {
+      "label": "Firms using AI (ifo survey, May 2025)",
+      "value": 40.9,
+      "unit": "percent",
+      "basis": "Share of firms using AI in business processes, ifo business survey May 2025",
+      "source": "ifo Institut, 16-Jun-2025",
+      "url": "https://www.ifo.de/fakten/2025-06-16/unternehmen-setzen-immer-staerker-auf-kuenstliche-intelligenz",
+      "note": "'Aktuell verwenden 40,9% der Unternehmen KI in ihren Geschaeftsprozessen. Das ist ein deutlicher Anstieg gegenueber dem Vorjahr mit 27%.' Another 18.9% plan to. Broader question than Destatis (26%).",
+      "derived": false,
+      "tier": "industry"
+    },
+    "kfw_sme_ai_users": {
+      "label": "SMEs using AI (KfW, 2022-2024)",
+      "value": 20,
+      "unit": "percent",
+      "basis": "Share of German SMEs (Mittelstand) using AI, 2022-2024 (about 780,000 firms)",
+      "source": "KfW Research Fokus Volkswirtschaft Nr. 533 (V. Zimmermann), 11-Feb-2026, p.1-2",
+      "url": "https://www.kfw.de/PDF/Download-Center/Konzernthemen/Research/PDF-Dokumente-Fokus-Volkswirtschaft/Fokus-2026/Fokus-Nr.-533-Februar-2026-KI-Mittelstand.pdf",
+      "note": "'Insgesamt setzen aktuell 20 % der Mittelstaendler KI in ihrem Unternehmen ein.' About 5 times the 2016-2018 level. Includes micro firms.",
+      "derived": false,
+      "tier": "industry"
+    },
+    "ai_productivity_low": {
+      "label": "AI productivity boost, low estimate",
+      "value": 0.05,
+      "unit": "pp_per_year",
+      "basis": "Extra productivity growth per year from AI, low end of studies reviewed (10-15 year horizon)",
+      "source": "KfW Research Fokus Volkswirtschaft Nr. 533, 11-Feb-2026, p.1",
+      "url": "https://www.kfw.de/PDF/Download-Center/Konzernthemen/Research/PDF-Dokumente-Fokus-Volkswirtschaft/Fokus-2026/Fokus-Nr.-533-Februar-2026-KI-Mittelstand.pdf",
+      "note": "'...in den kommenden zehn bis 15 Jahren auf zwischen 0,05 bis 2,8 Prozentpunkte pro Jahr fuer verschiedene Laender' (literature overview). Not Germany-specific; the German analogue of the SER range used for NL (0.1-2.5). The Sachverstaendigenrat (Jahresgutachten 2025/26, ch. 8) and the Bundesbank give no macro number. KfW itself: GDP about 12.8% higher by 2037 (level effect).",
+      "derived": false,
+      "tier": "industry"
+    },
+    "ai_productivity_high": {
+      "label": "AI productivity boost, high estimate",
+      "value": 2.8,
+      "unit": "pp_per_year",
+      "basis": "Extra productivity growth per year from AI, high end of studies reviewed",
+      "source": "KfW Research Fokus Volkswirtschaft Nr. 533, p.1",
+      "url": "https://www.kfw.de/PDF/Download-Center/Konzernthemen/Research/PDF-Dokumente-Fokus-Volkswirtschaft/Fokus-2026/Fokus-Nr.-533-Februar-2026-KI-Mittelstand.pdf",
+      "note": "See ai_productivity_low.",
+      "derived": false,
+      "tier": "industry"
+    },
+    "ai_productivity_iab": {
+      "label": "AI boost to GDP growth (IAB scenario)",
+      "value": 0.8,
+      "unit": "pp_per_year",
+      "basis": "Extra annual GDP growth on average over 15 years in the IAB/BIBB/GWS AI scenario vs the baseline",
+      "source": "IAB-Forschungsbericht 23/2025 (Zika et al.), p.3 and p.27",
+      "url": "https://doku.iab.de/forschungsbericht/2025/fb2325.pdf",
+      "note": "'Im KI-Szenario faellt das jaehrliche Wirtschaftswachstum um durchschnittlich 0,8 Prozentpunkte hoeher aus. Ueber 15 Jahre kumuliert koennten so 4,5 Billionen Euro an zusaetzlicher Wertschoepfung erwirtschaftet werden.' GDP level +11.3% after 15 years. Rests on an assumed 10% rise in labour productivity over 15 years (p.23-24), so it is a scenario, not an estimate. Official German central value for the slider.",
+      "derived": false,
+      "tier": "official"
+    },
+    "ai_productivity_oecd_low": {
+      "label": "AI productivity boost, OECD low (Germany)",
+      "value": 0.34,
+      "unit": "pp_per_year",
+      "basis": "AI's predicted contribution to annual labour-productivity growth in Germany over the next decade, slow-adoption scenario",
+      "source": "OECD AI Papers No. 41, Filippucci, Gal, Laengle, Schief, \"Macroeconomic productivity gains from AI in G7 economies\", 30-Jun-2025, Table 2 (PDF p.26)",
+      "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2025/06/macroeconomic-productivity-gains-from-artificial-intelligence-in-g7-economies_dcf91c3e/a5319ab5-en.pdf",
+      "note": "Germany (DEU): slow 0.34, medium 0.86, rapid adoption with expanded capabilities 1.16 pp/yr. G7 ranges 0.2-0.4 / 0.5-1.0 / 0.8-1.3. The NL file used 0.25-0.6 (Filippucci et al. 2024, US-based) via ESB; this is the Germany-specific OECD figure.",
+      "derived": false,
+      "tier": "official"
+    },
+    "ai_productivity_oecd_high": {
+      "label": "AI productivity boost, OECD high (Germany)",
+      "value": 1.16,
+      "unit": "pp_per_year",
+      "basis": "As ai_productivity_oecd_low, rapid adoption with expanded AI capabilities",
+      "source": "OECD AI Papers No. 41 (2025), Table 2 (PDF p.26)",
+      "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2025/06/macroeconomic-productivity-gains-from-artificial-intelligence-in-g7-economies_dcf91c3e/a5319ab5-en.pdf",
+      "note": "Medium scenario: 0.86.",
+      "derived": false,
+      "tier": "official"
+    },
+    "ai_capital_raised_2025": {
+      "label": "Capital raised by German start-ups, 2025",
+      "value": 7.193,
+      "unit": "LCU_bn",
+      "basis": "Venture capital invested in German start-ups, 2025 (Dealroom)",
+      "source": "KfW Research, KfW-Venture-Capital-Dashboard Q4 2025 (Dealroom data as of 05-Jan-2026; published 08-Jan-2026), p.3 and appendix p.14",
+      "url": "https://www.kfw.de/PDF/Download-Center/Konzernthemen/Research/PDF-Dokumente-Dashboard/KfW-VC-Dashboard-Q4-2025.pdf",
+      "note": "'Insgesamt wurden 7,2 Mrd. EUR in deutsche Start-ups investiert (-4 % Year-on-Year)'; appendix 7,193m, 1,444 deals (2024: 1,540). A KfW release of 08-Oct-2026 restates 2025 at EUR 7.3bn (AI 3.2bn) after Dealroom revisions; January vintage used throughout for page-referenced consistency. EY Startup-Barometer (press/Crunchbase basis): EUR 8.372bn in 716 rounds (+19%). Published in EUR.",
+      "derived": false,
+      "tier": "industry"
+    },
+    "ai_core_share_of_capital": {
+      "label": "Share that went to AI start-ups",
+      "value": 41,
+      "unit": "percent",
+      "basis": "Share of German VC going to AI start-ups, 2025",
+      "source": "KfW Research, KfW-Venture-Capital-Dashboard Q4 2025 (Dealroom data as of 05-Jan-2026; published 08-Jan-2026), p.9",
+      "url": "https://www.kfw.de/PDF/Download-Center/Konzernthemen/Research/PDF-Dokumente-Dashboard/KfW-VC-Dashboard-Q4-2025.pdf",
+      "note": "'Somit avanciert das Jahr 2025 zum bisher investitionsstaerksten Jahr fuer deutsche AI-Start-ups mit einem Dealvolumen von fast 3 Mrd. EUR. Das entspricht rund 41 % des deutschen Gesamtmarktes.' 2,953/7,193 = 41.1%. Same 41% as Techleap's comparison in the NL file (NL 27%).",
+      "derived": false,
+      "tier": "industry"
+    },
+    "ai_core_capital_2025": {
+      "label": "Capital raised by AI start-ups",
+      "value": 2.953,
+      "unit": "LCU_bn",
+      "basis": "VC deal volume of German AI start-ups, 2025",
+      "source": "KfW Research, KfW-Venture-Capital-Dashboard Q4 2025 (Dealroom data as of 05-Jan-2026; published 08-Jan-2026), p.9 and appendix III p.16",
+      "url": "https://www.kfw.de/PDF/Download-Center/Konzernthemen/Research/PDF-Dokumente-Dashboard/KfW-VC-Dashboard-Q4-2025.pdf",
+      "note": "2,953m in 288 deals; record year for German AI start-ups. Published directly (NL key was derived). Restated to 3.2bn in Oct 2026.",
+      "derived": false,
+      "tier": "industry"
+    },
+    "ai_core_deals_2025": {
+      "label": "VC deals in AI start-ups, 2025",
+      "value": 288,
+      "unit": "count",
+      "basis": "Number of VC deals in German AI start-ups, 2025",
+      "source": "KfW Research, KfW-Venture-Capital-Dashboard Q4 2025 (Dealroom data as of 05-Jan-2026; published 08-Jan-2026), appendix III p.16",
+      "url": "https://www.kfw.de/PDF/Download-Center/Konzernthemen/Research/PDF-Dokumente-Dashboard/KfW-VC-Dashboard-Q4-2025.pdf",
+      "note": "All start-ups: 1,444 deals.",
+      "derived": false,
+      "tier": "industry"
+    },
+    "vc_deals_2025": {
+      "label": "VC deals in German start-ups, 2025",
+      "value": 1444,
+      "unit": "count",
+      "basis": "Number of VC deals in German start-ups, 2025",
+      "source": "KfW Research, KfW-Venture-Capital-Dashboard Q4 2025 (Dealroom data as of 05-Jan-2026; published 08-Jan-2026), p.3",
+      "url": "https://www.kfw.de/PDF/Download-Center/Konzernthemen/Research/PDF-Dokumente-Dashboard/KfW-VC-Dashboard-Q4-2025.pdf",
+      "note": "'Die Anzahl der Deals liegt 2025 mit 1.444 leicht unter dem Vorjahreswert' (2024: 1,540).",
+      "derived": false,
+      "tier": "industry"
+    },
+    "vc_foreign_investor_share": {
+      "label": "German VC from foreign investors",
+      "value": 64.0,
+      "unit": "percent",
+      "basis": "Share of German start-up VC volume from non-German investors, 2025",
+      "source": "KfW Research, KfW-Venture-Capital-Dashboard Q4 2025 (Dealroom data as of 05-Jan-2026; published 08-Jan-2026), appendix I p.14 (Dealvolumen nach Investorenherkunft)",
+      "url": "https://www.kfw.de/PDF/Download-Center/Konzernthemen/Research/PDF-Dokumente-Dashboard/KfW-VC-Dashboard-Q4-2025.pdf",
+      "note": "Foreign 4,602m of 7,193m = 64.0%; German investors 2,211m (30.7%); US investors 1,840m (25.6%; text p.4: 'Mit auf das Gesamtjahr gesehen 26 % stellen US-amerikanische Investoren'); unknown 380m (5.3%). All start-ups, not AI only (NL key ai_investment_foreign_share was AI-only: 75%).",
+      "derived": true,
+      "tier": "industry"
+    },
+    "vc_us_investor_share": {
+      "label": "German VC from US investors",
+      "value": 25.6,
+      "unit": "percent",
+      "basis": "Share of German start-up VC volume from US investors, 2025",
+      "source": "KfW Research, KfW-Venture-Capital-Dashboard Q4 2025 (Dealroom data as of 05-Jan-2026; published 08-Jan-2026), appendix I p.14",
+      "url": "https://www.kfw.de/PDF/Download-Center/Konzernthemen/Research/PDF-Dokumente-Dashboard/KfW-VC-Dashboard-Q4-2025.pdf",
+      "note": "1,840m / 7,193m.",
+      "derived": true,
+      "tier": "industry"
+    },
+    "ey_startup_financing_2025": {
+      "label": "Start-up financing 2025 (EY count)",
+      "value": 8.372,
+      "unit": "LCU_bn",
+      "basis": "Financing volume of German start-ups, 2025, EY Startup-Barometer (716 rounds)",
+      "source": "EY Startup-Barometer Deutschland, Januar 2026, p.4",
+      "url": "https://www.businesslocationcenter.de/fileadmin/user_upload/Infothek/files/ey-startup-barometer-januar-2026.pdf",
+      "note": "'...um 19 Prozent auf fast 8,4 Milliarden Euro'; 716 deals (-5%). Different method from KfW/Dealroom (press releases, Crunchbase); not mixed with ai_capital_raised_2025. 18 rounds of EUR 100m+. Largest: Helsing (defence AI) EUR 600m, Black Forest Labs (generative AI) EUR 257m, n8n EUR 154m (p.12).",
+      "derived": false,
+      "tier": "industry"
+    },
+    "helsing_round_2025": {
+      "label": "Largest round of 2025: Helsing (defence AI)",
+      "value": 0.6,
+      "unit": "LCU_bn",
+      "basis": "Financing round of Helsing (AI defence software and drones, Munich), June 2025",
+      "source": "EY Startup-Barometer Deutschland, Januar 2026, p.12 (Top-10 rounds)",
+      "url": "https://www.businesslocationcenter.de/fileadmin/user_upload/Infothek/files/ey-startup-barometer-januar-2026.pdf",
+      "note": "EY lists Helsing as 'Kuenstliche Intelligenz, Bayern'. One round equals 20% of AI start-up money (KfW basis 2.95bn; methods differ).",
+      "derived": false,
+      "tier": "industry"
+    },
+    "startups_ai_core_share": {
+      "label": "Start-ups with AI at the core of their product",
+      "value": 45.1,
+      "unit": "percent",
+      "basis": "Share of start-ups saying AI is at the core of their product, 2025 (2024: 39.1%)",
+      "source": "Startup-Verband, Deutscher Startup Monitor 2025, p.28",
+      "url": "https://startupverband.de/fileadmin/startupverband/mediaarchiv/research/dsm/Deutscher_Startup_Monitor_2025.pdf",
+      "note": "'Inzwischen geben 45,1 % der Startups an, dass Kuenstliche Intelligenz im Zentrum ihres Produkts steht'. Survey of start-ups (self-reported); replaces NL ai_companies_share (Dealroom company classification), different concept.",
+      "derived": false,
+      "tier": "industry"
+    },
+    "ai_companies_count": {
+      "label": "German AI start-ups",
+      "value": 935,
+      "unit": "count",
+      "basis": "Number of AI start-ups in the German AI Startup Landscape 2025",
+      "source": "appliedAI Institute for Europe, German AI Startup Landscape 2025",
+      "url": "https://www.appliedai-institute.de/en/publications/ai-startup-landscape-2025/",
+      "note": "Seen in search snippet only (not fetched). Curated listing, so a lower bound.",
+      "derived": false,
+      "tier": "industry"
+    },
+    "ai_exits_2025": {
+      "label": "Exits of VC-backed German start-ups, 2025",
+      "value": 164,
+      "unit": "count",
+      "basis": "Number of exits (acquisitions, buy-outs, IPOs) of VC-backed German start-ups, 2025",
+      "source": "KfW Research, KfW-Venture-Capital-Dashboard Q4 2025 (Dealroom data as of 05-Jan-2026; published 08-Jan-2026), p.11 and table p.18",
+      "url": "https://www.kfw.de/PDF/Download-Center/Konzernthemen/Research/PDF-Dokumente-Dashboard/KfW-VC-Dashboard-Q4-2025.pdf",
+      "note": "156 acquisitions, 7 buy-outs, 1 IPO: 'Neben 45 Uebernahmen ist der erste und bisher einzige Boersengang des Jahres zu verzeichnen. Damit steigt die Anzahl der Exits 2025 auf 164'. Exit values not published. Count (NL ai_exits_2025 slot was a value gap).",
+      "derived": false,
+      "tier": "industry"
+    },
+    "ai_exits_ipos_2025": {
+      "label": "German start-up IPOs in 2025",
+      "value": 1,
+      "unit": "count",
+      "basis": "Number of IPOs by VC-backed German start-ups, 2025",
+      "source": "KfW Research, KfW-Venture-Capital-Dashboard Q4 2025 (Dealroom data as of 05-Jan-2026; published 08-Jan-2026), p.11",
+      "url": "https://www.kfw.de/PDF/Download-Center/Konzernthemen/Research/PDF-Dokumente-Dashboard/KfW-VC-Dashboard-Q4-2025.pdf",
+      "note": "Only one VC-backed IPO in 2025. All German IPOs (EY IPO-Barometer, 10-Dec-2025): 7, largest Ottobock (~USD 865m), none a tech/AI company.",
+      "derived": false,
+      "tier": "industry"
+    },
+    "ai_national_program_budget": {
+      "label": "Federal AI strategy: money committed to 2025",
+      "value": 5.0,
+      "unit": "LCU_bn",
+      "basis": "Federal investment in AI committed under the national AI strategy up to 2025 (raised from EUR 3bn in the 2020 update)",
+      "source": "Bundesregierung, Strategie Kuenstliche Intelligenz, Fortschreibung 2020 (Dec 2020), p.5 and p.8",
+      "url": "https://www.ki-strategie-deutschland.de/files/downloads/201201_Fortschreibung_KI-Strategie.pdf",
+      "note": "'Mit dem Konjunktur- und Zukunftspaket werden die Investitionen des Bundes in KI bis 2025 von drei auf fuenf Milliarden Euro erhoehen.' Multi-year commitment 2018-2025, not 2025 spending. No single official AI line exists in the federal budget: Agora Digitale Transformation (via netzpolitik.org, 13-Nov-2026) finds 'gut 800 Millionen Euro' in AI-linked 2026 budget titles, only ~125m clearly AI (ai_federal_budget_ai_titles_2026). NL analogue: AiNed 0.276bn.",
+      "derived": false,
+      "tier": "official"
+    },
+    "ai_federal_budget_ai_titles_2026": {
+      "label": "AI-linked titles in the 2026 federal budget (Agora count)",
+      "value": 0.8,
+      "unit": "LCU_bn",
+      "basis": "Sum of 2026 federal core-budget titles linked to AI ('gut 800 Millionen Euro'), of which ~EUR 125m clearly AI",
+      "source": "netzpolitik.org (E. Menhard), 13-Nov-2026, citing Agora Digitale Transformation",
+      "url": "https://netzpolitik.org/2026/bundeshaushalt-bund-verschleiert-ki-ausgaben/",
+      "note": "'Hier kommt die Agora auf eine Gesamtsumme von gut 800 Millionen Euro'; 'Davon sind 274 Millionen Euro Mischposten, eindeutig auf KI entfallen also nur rund 125 Millionen Euro.' Third-party analysis of official budget lines; lower bound ('gut').",
+      "derived": false,
+      "tier": "industry"
+    },
+    "hightech_agenda_budget": {
+      "label": "Hightech Agenda Deutschland, funding to 2029",
+      "value": 18,
+      "unit": "LCU_bn",
+      "basis": "Federal money for the Hightech Agenda (AI, quantum, microelectronics, biotech, fusion, climate-neutral mobility) to 2029, of which ~EUR 5.5bn from the infrastructure special fund",
+      "source": "Forschung & Lehre, 01-Aug-2025, reporting the cabinet decision of 30-Jul-2025 (BMFTR)",
+      "url": "https://www.forschung-und-lehre.de/politik/hightech-agenda-passiert-bundeskabinett-7224",
+      "note": "'werden bis 2029 insgesamt rund 18 Milliarden in die Hightech-Agenda investiert'. Secondary source citing BMFTR; all six key technologies, no AI-only amount. The Agenda (BMFTR PDF p.7) targets 'bis 2030 zehn Prozent unserer Wirtschaftsleistung KI-basiert' and at least one EU AI Gigafactory in Germany, operating from mid-2027.",
+      "derived": false,
+      "tier": "official"
+    },
+    "hightech_agenda_ai_gdp_target": {
+      "label": "Target: share of economic output AI-based by 2030",
+      "value": 10,
+      "unit": "percent",
+      "basis": "Federal target in the Hightech Agenda Deutschland: 10% of economic output generated AI-based by 2030",
+      "source": "BMFTR, Hightech Agenda Deutschland (cabinet decision 30-Jul-2025), p.7",
+      "url": "https://www.bmftr.bund.de/SharedDocs/Publikationen/DE/L/31881_Hightech_Agenda_Deutschland.pdf?__blob=publicationFile&v=14",
+      "note": "'Mit einer KI-Offensive wollen wir bis 2030 zehn Prozent unserer Wirtschaftsleistung KI-basiert erwirtschaften'. Undefined measure; a target, not data.",
+      "derived": false,
+      "tier": "official"
+    },
+    "ai_gigafactory_federal_provision": {
+      "label": "Federal money set aside for an AI Gigafactory",
+      "value": 0.805,
+      "unit": "LCU_bn",
+      "basis": "Provision in the infrastructure special fund (Sondervermoegen) for a federal contribution to an EU AI Gigafactory in Germany",
+      "source": "Bundestag Drucksache 21/5271 (government answer), 07-Apr-2026, p.7",
+      "url": "https://dserver.bundestag.de/btd/21/052/2105271.pdf",
+      "note": "'Die Bundesregierung hat mit dem Betrag im Sondervermoegen in Hoehe von 805 Mio. Euro Vorsorge fuer einen Finanzierungsbeitrag fuer eine AIGF in Deutschland getroffen.' Cost per gigafactory EUR 4-5bn (p.6). EU pays up to 17% of capex, matched at least by the member state (EuroHPC Decision 47/2026). Six German expressions of interest (Telekom, Schwarz, Ionos, Bavaria, Silicon Saxony, ...; Drs. 21/4817). Call still open in Dec 2026 (Lot 1 closes 4-Feb-2027); no award.",
+      "derived": false,
+      "tier": "official"
+    },
+    "ai_factory_jaif_total": {
+      "label": "JUPITER AI Factory (Juelich), budget",
+      "value": 0.055,
+      "unit": "LCU_bn",
+      "basis": "Project budget of the JUPITER AI Factory (JAIF), EuroHPC AI Factory selected March 2025",
+      "source": "BMFTR press release 17/2025, 12-Mar-2025",
+      "url": "https://www.bmftr.bund.de/SharedDocs/Pressemitteilungen/DE/2025/03/120325-PM-AI-Factory.html",
+      "note": "'Das Projektbudget betraegt rund 55 Millionen Euro'. EU/federal/state split not published. Builds on JUPITER, Europe's first exascale computer (jupiter_supercomputer_cost). NL analogue: ai_factory_groningen_total.",
+      "derived": false,
+      "tier": "official"
+    },
+    "ai_factory_hammerhai_total": {
+      "label": "HammerHAI AI Factory (Stuttgart), supercomputer budget",
+      "value": 0.055,
+      "unit": "LCU_bn",
+      "basis": "Budget for acquisition, installation and maintenance of the HammerHAI AI supercomputer at HLRS Stuttgart (Germany's first AI Factory, selected Dec 2024)",
+      "source": "EuroHPC JU news, 16-Mar-2026",
+      "url": "https://www.eurohpc-ju.europa.eu/eurohpc-ju-signs-contract-deploy-ai-supercomputer-hammerhai-2026-03-16_en",
+      "note": "'A total of EUR 55 million has been budgeted for the acquisition, delivery, installation, and maintenance'. EuroHPC 50%; BMFTR and Baden-Wuerttemberg the other 50%.",
+      "derived": false,
+      "tier": "official"
+    },
+    "ai_factory_gov": {
+      "label": "German public money for AI Factory hardware (HammerHAI share)",
+      "value": 0.0275,
+      "unit": "LCU_bn",
+      "basis": "Federal (BMFTR) + Baden-Wuerttemberg share (50%) of the HammerHAI supercomputer budget",
+      "source": "Derived from EuroHPC JU news, 16-Mar-2026",
+      "url": "https://www.eurohpc-ju.europa.eu/eurohpc-ju-signs-contract-deploy-ai-supercomputer-hammerhai-2026-03-16_en",
+      "note": "55m x 50% = 27.5m. NL analogue: ai_factory_groningen_gov (70m). JAIF split unknown, so not included.",
+      "derived": true,
+      "tier": "official"
+    },
+    "jupiter_supercomputer_cost": {
+      "label": "JUPITER exascale supercomputer (Juelich), cost",
+      "value": 0.5,
+      "unit": "LCU_bn",
+      "basis": "Cost of computer infrastructure and operation of JUPITER, inaugurated Sept 2025: EU/EuroHPC 250m, BMFTR 125m, North Rhine-Westphalia 125m",
+      "source": "BMFTR press release 51/2025, 05-Sep-2025",
+      "url": "https://www.bmftr.bund.de/SharedDocs/Pressemitteilungen/DE/2025/09/PM-JUPITER.html",
+      "note": "'Die Kosten von 500 Millionen Euro fuer Rechnerinfrastruktur und Betrieb teilen sich die EU/EuroHPC (250 Millionen Euro), das BMFTR und das Land Nordrhein-Westfalen (je 125 Millionen Euro).' Germany's analogue of Israel's ai_supercomputer_gov (German public share 250m).",
+      "derived": false,
+      "tier": "official"
+    },
+    "telekom_industrial_ai_cloud": {
+      "label": "Telekom/Nvidia Industrial AI Cloud, Munich",
+      "value": 1.0,
+      "unit": "LCU_bn",
+      "basis": "Partnership value of Deutsche Telekom and Nvidia AI data centre in Munich (up to 10,000 Blackwell GPUs), announced 4-Nov-2025",
+      "source": "Deutsche Telekom media information, 04-Nov-2025",
+      "url": "https://www.telekom.com/en/newsroom/latest-updates/media-information/2025/11/ai-sovereignty-for-germany-and-europe",
+      "note": "'A one-billion-euro partnership'; 'Up to 10,000 NVIDIA Blackwell GPUs will power a 0.5-EFLOPS supercomputer'; operations from Q1 2026. Company announcement.",
+      "derived": false,
+      "tier": "industry"
+    },
+    "data_centers_electricity_share": {
+      "label": "Data centres' share of electricity (2025)",
+      "value": 4.0,
+      "unit": "percent",
+      "basis": "Electricity used by data centres as share of gross electricity consumption, 2025 (estimate)",
+      "source": "Bundesregierung (BMDS), Rechenzentrumsstrategie, adopted by cabinet 18-Mar-2026, Table 1 (PDF p.6) and text p.7 (printed p.8)",
+      "url": "https://www.publikationen-bundesregierung.de/resource/blob/2277604/2418520/77be2a4d9543da619145270a635d664d/nationale-rechenzentrums-strategie-bf-download-bmds-data.pdf?download=1",
+      "note": "'Der Stromverbrauch fuer Rechenzentren steigt und betraegt ungefaehr 21 TWh (2025). Ihr Anteil am Bruttostromverbrauch liegt bei rund 4 %.' The government adopts Borderstep (2025) as 'die umfassendste und damit verlaesslichste Berechnung'; no statistical-office series exists (the EnEfG data-centre register has not published aggregates). Oeko-Institut cites ~26 TWh (~5%) with a wider boundary. NL: 5.0% (CBS).",
+      "derived": false,
+      "tier": "official"
+    },
+    "data_centers_electricity_gwh": {
+      "label": "Electricity used by data centres, 2025",
+      "value": 21300,
+      "unit": "count",
+      "basis": "GWh used by data centres in Germany, 2025 (Borderstep estimate)",
+      "source": "Bitkom / Borderstep Institut, \"Rechenzentren in Deutschland: Aktuelle Marktentwicklungen (Update 2025)\", Nov 2025, Executive Summary p.5",
+      "url": "https://www.bitkom.org/sites/main/files/2025-11/bitkom-studienbericht-rechenzentren-2025.pdf",
+      "note": "'Im Jahr 2025 haben die Rechenzentren in Deutschland einen Energiebedarf von 21,3 Mrd. kWh.' Unit is GWh (no GWh unit in schema; shown as count, as in the NL file). Federal strategy rounds to ~21 TWh.",
+      "derived": false,
+      "tier": "industry"
+    },
+    "datacentre_it_capacity_mw": {
+      "label": "Data-centre IT capacity, 2025",
+      "value": 2980,
+      "unit": "count",
+      "basis": "Installed IT connected load of all data centres and smaller IT installations in Germany, MW, 2025",
+      "source": "Bundesregierung (BMDS), Rechenzentrumsstrategie, adopted by cabinet 18-Mar-2026, Table 1 (PDF p.6), citing Borderstep (2025)",
+      "url": "https://www.publikationen-bundesregierung.de/resource/blob/2277604/2418520/77be2a4d9543da619145270a635d664d/nationale-rechenzentrums-strategie-bf-download-bmds-data.pdf?download=1",
+      "note": "Unit MW (shown as count). '2.980 MW und davon ~ 500 MW fuer KI'; +250 MW (+9%) on 2024 (Bitkom p.5). ~2,000 data centres >100 kW, ~100 large ones >5 MW hold 48%. Cloud uses 49% (1,450 MW). Government target: at least double IT capacity by 2030 vs 2025 and at least quadruple AI capacity (strategy p.12). Germany is Europe's largest data-centre market by capacity.",
+      "derived": false,
+      "tier": "official"
+    },
+    "ai_datacentre_capacity_mw": {
+      "label": "Data-centre capacity used for AI/HPC, 2025",
+      "value": 500,
+      "unit": "count",
+      "basis": "IT connected load of data centres used for HPC or AI, MW (about 15% of capacity)",
+      "source": "Bundesregierung (BMDS), Rechenzentrumsstrategie, adopted by cabinet 18-Mar-2026, text p.7 (printed p.8), citing Borderstep (2025)",
+      "url": "https://www.publikationen-bundesregierung.de/resource/blob/2277604/2418520/77be2a4d9543da619145270a635d664d/nationale-rechenzentrums-strategie-bf-download-bmds-data.pdf?download=1",
+      "note": "Unit MW. 'liegt laut Borderstep (2025) bei 15% und damit knapp 500 MW Anschlussleistung'. 'in Deutschland [gibt es] bislang aber noch keine grossskaligen kommerziellen Rechenzentren, die nur fuer KI genutzt werden.' Deloitte (2025) puts 'AI-capable' capacity at 1.6 GW (footnote 3).",
+      "derived": false,
+      "tier": "official"
+    },
+    "frankfurt_datacentre_mw": {
+      "label": "Frankfurt/Rhein-Main data-centre capacity, 2025",
+      "value": 1100,
+      "unit": "count",
+      "basis": "Installed IT capacity of the Frankfurt/Rhein-Main (Hessen) cluster, MW (\"over 1,100 MW\", more than a third of Germany)",
+      "source": "Bitkom / Borderstep Institut, \"Rechenzentren in Deutschland: Aktuelle Marktentwicklungen (Update 2025)\", Nov 2025, p.5 and p.15",
+      "url": "https://www.bitkom.org/sites/main/files/2025-11/bitkom-studienbericht-rechenzentren-2025.pdf",
+      "note": "Unit MW. 'Insbesondere der Grossraum Frankfurt am Main stellt mit einer installierten Kapazitaet von ueber 1.100 MW den groessten RZ-Standort Deutschlands dar und vereint damit mehr als ein Drittel der nationalen Gesamtkapazitaet.' Federal strategy p.7: cluster grew around the DE-CIX internet exchange and the banking centre and 'zunehmend an Flaechen- und Netzgrenzen stoesst'.",
+      "derived": false,
+      "tier": "industry"
+    },
+    "google_germany_investment": {
+      "label": "Google investment in Germany 2026-2029",
+      "value": 5.5,
+      "unit": "LCU_bn",
+      "basis": "Announced investment in German infrastructure (new data centre in Dietzenbach near Frankfurt, Hanau campus expansion) and offices, 2026-2029",
+      "source": "Google press release, 11-Nov-2025",
+      "url": "https://blog.google/intl/de-de/unternehmen/engagement/google-investiert-milliarden-in-deutschlands-digitale-zukunft/",
+      "note": "Company announcement, multi-year; most of it for the Dietzenbach data centre, with waste heat fed into the EVO district-heating network. Seen via search results (Google blog and press corner), not fetched.",
+      "derived": false,
+      "tier": "industry"
+    },
+    "esmc_state_aid": {
+      "label": "State aid for the ESMC (TSMC) chip fab in Dresden",
+      "value": 5.0,
+      "unit": "LCU_bn",
+      "basis": "German State aid approved by the European Commission for European Semiconductor Manufacturing Company (TSMC 70%, Bosch, Infineon, NXP 10% each), Dresden",
+      "source": "European Commission press release IP/24/4287, 20-Aug-2024 (case SA.107553)",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_24_4287",
+      "note": "'a EUR 5 billion German measure to support European Semiconductor Manufacturing Company (ESMC) ... in Dresden'. 28/22nm and 16/12nm FinFET chips for automotive and industrial uses; full capacity by 2029, 480,000 wafers a year; open foundry. Total investment 'over 10 bn EUR' (BMWK press release 13-Dec-2024 / TSMC 8-Aug-2023), production planned from 2027. Multi-year, not 2025 spending. Germany's analogue of NL Project Beethoven, and the largest single chip subsidy in the EU.",
+      "derived": false,
+      "tier": "official"
+    },
+    "esmc_total_investment": {
+      "label": "ESMC Dresden total investment",
+      "value": 10.0,
+      "unit": "LCU_bn",
+      "basis": "Total planned investment in the ESMC fab (\"over EUR 10bn\": equity, debt and public support)",
+      "source": "BMWK press release 13-Dec-2024 \"Startschuss fuer die Chipfabrik ESMC in Dresden\"",
+      "url": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Pressemitteilungen/2024/12/20241213-startschuss-fuer-die-chipfabrik-esmc-in-dresden.html",
+      "note": "'Der Bund foerdert mit bis zu 5 Mrd. Euro die ... geplanten Investitionen von ueber 10 Mrd.' (quote via search result; BMWK site blocked automated fetch). Lower bound.",
+      "derived": false,
+      "tier": "official"
+    },
+    "infineon_dresden_state_aid": {
+      "label": "State aid for Infineon Smart Power Fab, Dresden",
+      "value": 0.92,
+      "unit": "LCU_bn",
+      "basis": "German State aid approved by the European Commission for Infineon's new Dresden fab (MEGAFAB-DD), 20-Feb-2025",
+      "source": "European Commission decision SA.106117 (Official Journal C/2025/4870)",
+      "url": "https://eur-lex.europa.eu/eli/C/2025/4870/oj",
+      "note": "EUR 920m (Reuters: 'EU approves 920 million euro German aid for Infineon chips plant', 20-Feb-2025); final German funding approval May 2025; the fourth production building in Dresden is Infineon's main 2026 capex item, 'passend ausgerichtet auf die stark wachsende Kundennachfrage nach Stromversorgungen fuer KI-Rechenzentren' (Infineon Q4 FY2025 release). Amount seen via search results (Reuters/EUR-Lex listing).",
+      "derived": false,
+      "tier": "official"
+    },
+    "infineon_revenue_fy2025": {
+      "label": "Infineon revenue, FY2025",
+      "value": 14.662,
+      "unit": "LCU_bn",
+      "basis": "Infineon group revenue, fiscal year to 30-Sep-2025",
+      "source": "Infineon press release INFXX202511-021d, 12-Nov-2025, p.1",
+      "url": "https://www.infineon.com/row/public/documents/corporate/press/2025/infxx202511-021d.pdf",
+      "note": "'GJ 2025: Umsatz 14,662 Milliarden Euro, minus 2 Prozent'. Revenue from power supplies for AI data centres almost tripled to over EUR 0.7bn in FY2025; target for FY2026 raised to ~EUR 1.5bn. ~57,000 employees worldwide. Company accounts.",
+      "derived": false,
+      "tier": "industry"
+    },
+    "infineon_ai_power_revenue_fy2025": {
+      "label": "Infineon revenue from AI data-centre power supplies, FY2025",
+      "value": 0.7,
+      "unit": "LCU_bn",
+      "basis": "Revenue from power-supply solutions for AI data centres, FY2025 (\"over 700 million euros\")",
+      "source": "Infineon annual press conference speech / FY2025 results, Nov-Dec 2025",
+      "url": "https://www.infineon.com/assets/row/public/documents/corporate/press/2025/hanebeck-rede-jpk-2025-en.pdf",
+      "note": "'Revenue from power supply solutions for AI data centers almost tripled in the 2025 fiscal year, reaching over 700 million euros' (speech PDF p.2, fetched 2026-12-14); FY2026 target ~1.5bn confirmed in the 12-Nov-2025 release. Lower bound.",
+      "derived": false,
+      "tier": "industry"
+    },
+    "sap_revenue_2025": {
+      "label": "SAP revenue, 2025",
+      "value": 36.8,
+      "unit": "LCU_bn",
+      "basis": "SAP group total revenue 2025 (IFRS); cloud revenue EUR 21.0bn",
+      "source": "SAP SE Form 20-F for FY2025 (SEC filing), Results (IFRS) - Revenue, p.46",
+      "url": "https://www.sec.gov/Archives/edgar/data/1000184/000110465926020058/sap-20251231x20f.htm",
+      "note": "'Total revenue rose from EUR 34,176 million in 2024 to EUR 36,800 million in 2025 ... Cloud revenue increased ... 23%, from EUR 17,141 million in 2024 to EUR 21,023 million'. SAP's strategy is 'AI-First' with 'Business AI' embedded in its cloud ERP; Europe's largest software company and Germany's most valuable listed firm. Company accounts.",
+      "derived": false,
+      "tier": "industry"
+    }
+  },
+  "industry_breakdowns": {
+    "ai_exposure_by_group_lfs_2025": {
+      "manufacturing": {
+        "lfs_emp": 7598.0,
+        "exposed": 51.4,
+        "replace": 20.4,
+        "helped": 31.0,
+        "clerical": 11.1
+      },
+      "construction": {
+        "lfs_emp": 2691.5,
+        "exposed": 37.8,
+        "replace": 13.5,
+        "helped": 24.3,
+        "clerical": 9.9
+      },
+      "trade": {
+        "lfs_emp": 6866.0,
+        "exposed": 34.6,
+        "replace": 13.5,
+        "helped": 21.1,
+        "clerical": 10.3
+      },
+      "wholesale_retail": {
+        "lfs_emp": 5295.4,
+        "exposed": 38.7,
+        "replace": 16.2,
+        "helped": 22.5,
+        "clerical": 12.3
+      },
+      "accommodation_food": {
+        "lfs_emp": 1570.6,
+        "exposed": 21.1,
+        "replace": 4.5,
+        "helped": 16.6,
+        "clerical": 3.6
+      },
+      "transport": {
+        "lfs_emp": 2063.0,
+        "exposed": 48.1,
+        "replace": 32.7,
+        "helped": 15.5,
+        "clerical": 29.1
+      },
+      "info_comm": {
+        "lfs_emp": 1683.3,
+        "exposed": 90.3,
+        "replace": 35.3,
+        "helped": 55.0,
+        "clerical": 8.0
+      },
+      "finance": {
+        "lfs_emp": 1320.4,
+        "exposed": 97.6,
+        "replace": 50.2,
+        "helped": 47.4,
+        "clerical": 38.0
+      },
+      "real_estate": {
+        "lfs_emp": 392.0,
+        "exposed": 82.2,
+        "replace": 24.3,
+        "helped": 57.9,
+        "clerical": 18.3
+      },
+      "business_services": {
+        "lfs_emp": 4338.2,
+        "exposed": 66.1,
+        "replace": 29.8,
+        "helped": 36.4,
+        "clerical": 14.3
+      },
+      "mining_energy": {
+        "lfs_emp": 763.0,
+        "exposed": 59.3,
+        "replace": 24.4,
+        "helped": 34.9,
+        "clerical": 14.9
+      },
+      "public_services": {
+        "lfs_emp": 12236.5,
+        "exposed": 79.4,
+        "replace": 14.4,
+        "helped": 64.9,
+        "clerical": 9.4
+      },
+      "agriculture": {
+        "lfs_emp": 464.9,
+        "exposed": 16.2,
+        "replace": 7.8,
+        "helped": 8.3,
+        "clerical": 4.9
+      },
+      "other_services": {
+        "lfs_emp": 1973.4,
+        "exposed": 54.0,
+        "replace": 22.0,
+        "helped": 32.1,
+        "clerical": 10.6
+      },
+      "other": {
+        "lfs_emp": 9137.6,
+        "exposed": 58.9,
+        "replace": 28.3,
+        "helped": 30.6,
+        "clerical": 16.9
+      },
+      "total": {
+        "lfs_emp": 42390.2,
+        "exposed": 60.4,
+        "replace": 20.2,
+        "helped": 40.2,
+        "clerical": 12.4
+      }
+    },
+    "ai_firms_using_by_nace_2025_eurostat": {
+      "source": "Eurostat isoc_eb_ain2, E_AI_TANY, PC_ENT, GE10, geo=DE, 2025 (2024 in brackets); EU-27 2025 in the last column",
+      "C": [
+        24.38,
+        16.11,
+        17.27
+      ],
+      "C26": [
+        42.49,
+        28.73,
+        37.44
+      ],
+      "C28": [
+        31.28,
+        20.13,
+        25.45
+      ],
+      "C29_C30": [
+        30.92,
+        20.85,
+        23.86
+      ],
+      "C20": [
+        34.14,
+        23.02,
+        28.45
+      ],
+      "D": [
+        37.38,
+        32.15,
+        33.57
+      ],
+      "E": [
+        16.88,
+        11.53,
+        13.12
+      ],
+      "F": [
+        14.28,
+        10.01,
+        10.79
+      ],
+      "G": [
+        25.46,
+        16.29,
+        18.62
+      ],
+      "G46": [
+        32.36,
+        21.67,
+        23.42
+      ],
+      "G47": [
+        23.42,
+        14.46,
+        15.46
+      ],
+      "H": [
+        12.22,
+        11.48,
+        11.15
+      ],
+      "I": [
+        14.63,
+        8.26,
+        11.98
+      ],
+      "J": [
+        75.38,
+        null,
+        null
+      ],
+      "J62_J63": [
+        78.22,
+        null,
+        null
+      ],
+      "J61": [
+        47.59,
+        null,
+        null
+      ],
+      "L": [
+        29.06,
+        null,
+        null
+      ],
+      "M": [
+        48.3,
+        null,
+        null
+      ],
+      "M72": [
+        59.14,
+        null,
+        null
+      ],
+      "N": [
+        22.08,
+        null,
+        null
+      ],
+      "ICT": [
+        71.25,
+        58.07,
+        null
+      ],
+      "total_C10-S951_X_K": [
+        25.97,
+        19.75,
+        19.95
+      ]
+    }
+  },
+  "lens_cards": [
+    {
+      "id": "ai-datacentres",
+      "title": "Data centres: Frankfurt and the power grid",
+      "keys": [
+        "data_centers_electricity_share",
+        "data_centers_electricity_gwh",
+        "datacentre_it_capacity_mw",
+        "ai_datacentre_capacity_mw",
+        "frankfurt_datacentre_mw",
+        "google_germany_investment",
+        "foreign_controlled_va_share",
+        "hightech_goods_imports"
+      ],
+      "body": "Germany is Europe's largest data-centre market: 2,980 MW of capacity using about 21 TWh, 4% of electricity. More than a third sits around Frankfurt and its internet exchange, where grids are full. Only about 500 MW serves AI; the government wants to quadruple that by 2030, and US cloud firms such as Google (EUR 5.5bn) are building most of it."
+    },
+    {
+      "id": "ai-chips",
+      "title": "Chips and industrial AI",
+      "keys": [
+        "esmc_state_aid",
+        "esmc_total_investment",
+        "infineon_dresden_state_aid",
+        "infineon_revenue_fy2025",
+        "infineon_ai_power_revenue_fy2025",
+        "sap_revenue_2025",
+        "ai_firms_using_manufacturing",
+        "ai_national_program_budget"
+      ],
+      "body": "Germany pays to make the chips industrial AI runs on: EUR 5bn of state aid for TSMC's Dresden fab (ESMC, over EUR 10bn) and EUR 0.9bn for Infineon, whose power chips for AI data centres tripled to over EUR 0.7bn. On the software side, SAP (EUR 36.8bn revenue) builds AI into the business systems most German firms run on."
+    }
+  ],
+  "caveats": [
+    "AI exposure by industry for Germany is our estimate: no IMF, OECD, Bundesbank or IAB paper publishes these shares. We apply the same IMF framework as the Netherlands file (high exposure = managers, professionals, technicians, clerks; at risk = clerks + business/admin and ICT professionals + ICT technicians) to Eurostat LFS 2025 occupation-by-industry data. Industry at-risk shares use the national mix of professionals, so they are rough.",
+    "Germany's exposed share (60.4%) is below the Netherlands' (64.9%) because more Germans work in craft, machine-operator and manufacturing jobs; its at-risk share of professionals is lower (47% vs 62%) because it has more engineers and scientists. Women are much more exposed than men (68.5% vs 53.6%).",
+    "Exposure measures what AI could technically do, not what it will do to jobs. The IAB's own measure (38% of employees in occupations where 70%+ of tasks could be automated, 2022) is a different, broader automation concept; IW (Oct 2026) finds no job losses in AI-near occupations so far.",
+    "Firms using AI: Destatis/Eurostat (26% in 2025, 37% in 2026, firms with 10+ staff), ifo (40.9%, May 2025), IAB (25% of establishments use generative AI) and Bundesbank (44% use or plan generative AI) ask different questions of different populations. Destatis switched to the EU enterprise concept from reporting year 2025, so 2025 is not fully comparable with 2024 (20%). Eurostat excludes finance, so there is no official 2025 figure for banks/insurers.",
+    "Venture capital, IPO, data-centre capacity and company figures are industry data (KfW Research on Dealroom data, EY, Startup-Verband, Bitkom/Borderstep, company reports), not official statistics. KfW restated 2025 VC from 7.2bn to 7.3bn (AI 2.95bn to 3.2bn) in Oct 2026; the January vintage is used. EY's count (8.4bn) uses another method.",
+    "Germany is a net RECEIVER of primary income (+160.8bn, 3.5% of GDP): German firms earn far more from foreign affiliates than foreign owners take out of Germany. net_income_account_gdp keeps the Israel/NL sign convention (positive = net payment abroad), so its value is negative (-3.5).",
+    "Data-centre electricity (21 TWh, ~4%) is a Borderstep estimate adopted by the federal Rechenzentrumsstrategie (March 2026); the Energieeffizienzgesetz data-centre register has not published aggregates. Oeko-Institut cites ~26 TWh (~5%).",
+    "Income tax on exposed wages uses the average Lohnsteuer rate on compensation of employees (10.65%); cash Lohnsteuer is net of Kindergeld and tax is progressive, so it understates.",
+    "The productivity range (0.05-2.8 pp a year) is a literature range quoted by KfW Research; it is not a German forecast. The Sachverstaendigenrat and Bundesbank give no macro number; the IAB's scenario (+0.8 pp GDP growth a year over 15 years) rests on an assumed productivity rise. OECD's Germany-specific range is 0.34-1.16 pp a year."
+  ],
+  "gaps": [
+    "ai_exposure_hightech / ai_replace_hightech / persons / wagebill: LFS occupation x industry is only by NACE section, so a high-tech grouping (C21, C26, J61, J62-63, M72) can't be done. Use info_comm (90.3% exposed).",
+    "No published German helped/at-risk split by industry. Our at-risk figures assume the national professional mix in each industry; J is likely understated, public services may be overstated. P alone has fewer professionals than the national count of teaching professionals (ISCO 23), so P and Q are only meaningful combined (public_services).",
+    "cbs_workers_think_ai_can_do_work: no official German survey of workers' perception found (destatis_genai_work_users_2026 = 19% use generative AI for work is the nearest official figure).",
+    "dnb_ai_exposed_share_50/_40 and dnb_ai_exposed_highly_educated_share: no Bundesbank exposure estimate; replaced by IAB substitution potentials (iab_substitutable_share_2022, _high_2024, _medium_2024) and IW AI-near jobs (iw_ai_near_jobs).",
+    "ai_firms_using_financial_services and ai_firms_using_health_social: not covered by Eurostat/Destatis ICT survey industries for 2025. ai_firms_using_2026 by industry is in GENESIS table 52911 (not fetched); Eurostat 2026 data due mid-December 2026.",
+    "ai_investment_foreign_share (AI only): KfW gives investor origin for all start-ups only (vc_foreign_investor_share 64%, US 25.6%).",
+    "deeptech_share_of_capital, ai_talent_density, vc_early_gdp_share, hightech_va_share: no German source fetched (NL values came from Techleap and an IMF NL Selected Issues paper).",
+    "Exit values and total German IPO proceeds 2025 not found (PwC page 403). No AI mega-exit in Germany in 2025 (Israel's Wiz slot); the closest stories are Helsing's EUR 600m round and SAP.",
+    "asml_*, chipmaking_machines_exports*, project_beethoven, microsoft_middenmeer_twh, ai_factory_groningen_*: Dutch-specific; replaced by esmc_*, infineon_*, sap_revenue_2025, ai_factory_jaif_total, ai_factory_hammerhai_total, ai_factory_gov, jupiter_supercomputer_cost, datacentre_* and google_germany_investment. Germany's HS 8486 chip-machine trade is small (exports 3.83bn, imports 1.74bn, 2025).",
+    "JAIF budget split (EU/federal/NRW/Hesse) not published; Intel Magdeburg cancellation (2025) and the freed ~EUR 10bn subsidy not researched.",
+    "Hightech Agenda: no AI-specific euro amount; official federal AI budget line for 2025/2026 does not exist (Agora count used, industry tier).",
+    "foreign_controlled_* are 2024 (Eurostat FATS; 2025 not yet published) and include finance (K), unlike the NL CBS figure; R&D share is 2023.",
+    "Suggested lens card 1 'Data centres: Frankfurt and the power grid': 2,980 MW capacity, ~21 TWh = ~4% of electricity, over 1,100 MW in Frankfurt/Rhein-Main (over a third), only ~500 MW for AI/HPC; government target to double capacity and quadruple AI capacity by 2030; Google EUR 5.5bn 2026-29 (Dietzenbach), Telekom/Nvidia EUR 1bn Munich; foreign-controlled firms 29% of info & comm value added (US 9.8%).",
+    "Suggested lens card 2 'Chips and industrial AI': EUR 5bn state aid for ESMC Dresden (TSMC 70%, >EUR 10bn, production from 2027), EUR 0.92bn for Infineon's Dresden fab; Infineon AI data-centre power revenue >EUR 0.7bn (tripled), target 1.5bn; SAP EUR 36.8bn revenue (cloud 21.0bn) with 'AI-First' strategy; manufacturing firms using AI 24.4% (computer/electronics 42.5%)."
+  ]
+}
