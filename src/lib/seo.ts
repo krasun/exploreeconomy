@@ -33,6 +33,7 @@ export function canvasMeta(data: RenderCanvas, site: URL | undefined) {
     temporalCoverage: String(ds.year),
     spatialCoverage: { '@type': 'Place', name: canvas.title },
     isAccessibleForFree: true,
+    creator: { '@type': 'Person', name: 'Dmytro Krasun', url: 'https://dmytrokrasun.com' },
     variableMeasured: [...new Set(sources.map((s) => s.label ?? s.key))].slice(0, 60),
     citation: (canvas.about?.sources ?? []).map((s) => s.url),
   };
