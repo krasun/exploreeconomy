@@ -212,12 +212,12 @@
       "y": 0,
       "w": 470,
       "h": 210,
-      "summary": "The state, 357 municipalities and 15 counties, and the oil fund. One worker in three is on the public payroll",
+      "summary": "The state, municipalities and counties, and the oil fund. {public_employment_share} of jobs are in government",
       "body": [
-        "In 2025 general government took in {general_government_total_revenue} and spent {general_government_total_expenditure}, a surplus of {general_government_surplus} ({general_government_surplus_pct_gdp} of GDP). The surplus is the oil money: petroleum taxes, the state's own oil and gas fields and the fund's interest and dividends all count as government revenue, and most of it is saved abroad.",
+        "In 2025 general government took in {general_government_total_revenue} and spent {general_government_total_expenditure}, a surplus of {general_government_surplus} ({general_government_surplus_pct_gdp} of GDP). Petroleum taxes, the state's own oil and gas fields and the fund's interest and dividends all count as government revenue.",
         "Taxes and social contributions came to {total_tax_revenue}, {tax_burden_pct_gdp} of GDP. The biggest are income tax paid by people ({income_tax_on_wages}), VAT ({vat}), taxes on oil and gas ({petroleum_taxes}) and employers' contributions ({payroll_tax}). Without oil, taxes are {tax_burden_mainland_pct} of mainland GDP.",
-        "Spending is {general_government_expenditure_pct_mainland_gdp} of mainland GDP, among the highest in the world. {general_government_employees} people work for government, {public_employment_share} of all jobs: {employees_local_government} for municipalities and counties, which run schools, kindergartens and elderly care, and {employees_central_government} for the state, which also runs the hospitals. Local government gets {central_to_local_grants} of state grants on top of the {local_income_tax_revenue} of income and wealth tax it keeps.",
-        "Each year the budget may spend the expected real return on the oil fund, about 3%. In 2025 that 'fund spending' was {structural_nonoil_deficit}, {structural_nonoil_deficit_pct_fund} of the fund and a quarter of the state budget."
+        "Spending is {general_government_expenditure_pct_mainland_gdp} of mainland GDP. {general_government_employees} people work for government, {public_employment_share} of all jobs: {employees_local_government} for municipalities and counties, and {employees_central_government} for the state. Local government gets {central_to_local_grants} of state grants on top of the {local_income_tax_revenue} of income and wealth tax it keeps.",
+        "The fiscal rule lets the budget spend, over time, the fund's expected real return, estimated at {fiscal_rule_pct}. In 2025 that 'fund spending' was {structural_nonoil_deficit}, {structural_nonoil_deficit_pct_fund} of the fund and {structural_nonoil_deficit_share_budget} of the state budget."
       ],
       "stats": [
         {
@@ -298,11 +298,11 @@
       "y": 420,
       "w": 470,
       "h": 220,
-      "summary": "They earn, spend, pay tax, own their homes and carry some of the largest mortgages in the world",
+      "summary": "They earn, spend, pay tax, mostly own their homes and carry large mortgages",
       "body": [
         "{population_mean} people live in Norway in {households_total_2025} households, and {employed_persons} of them work. Unemployment was {unemployment_rate}, and {employment_rate_15_74} of people aged 15-74 are in work.",
-        "Households spent {private_consumption}, {private_consumption%gdp_mainland} of mainland GDP, and saved {household_saving_rate} of their income. Four in five people live in a home their household owns.",
-        "They owe {household_debt}, about {household_debt_to_income} of disposable income, and {mortgage_variable_rate_share_stock} of mortgage debt is at floating rates, so Norges Bank's decisions reach household budgets within weeks. Against the debt they hold {household_financial_assets} of financial assets, including {household_deposits} in bank deposits.",
+        "Households spent {private_consumption}, {private_consumption%gdp_mainland} of mainland GDP, and saved {household_saving_rate} of their income. {owner_population_share} of people live in a home their household owns.",
+        "They owe {household_debt}, about {household_debt_to_income} of disposable income, and {mortgage_variable_rate_share_stock} of mortgage debt is at floating rates. Against the debt they hold {household_financial_assets} of financial assets, including {household_deposits} in bank deposits.",
         "Public benefits and pensions paid them {social_transfers_to_households}: old-age pensions alone were {benefit_old_age_pensions}."
       ],
       "stats": [
@@ -373,10 +373,10 @@
       "y": 420,
       "w": 470,
       "h": 220,
-      "summary": "Oil and gas fields offshore; on the mainland, salmon farms, aluminium smelters, shipyards, shops and IT firms",
+      "summary": "Oil and gas fields offshore; on the mainland, fish farms, smelters, shipyards, shops and IT firms",
       "body": [
         "Businesses paid {compensation_of_employees_business_sector} to employees, including employers' contributions. Their gross operating surplus, which includes the self-employed and owner-occupiers' imputed rent, was {gross_operating_surplus_and_mixed_income}; {operating_surplus_petroleum} of it came from oil and gas.",
-        "Norway has two economies. Offshore, oil and gas extraction, pipelines and ocean shipping made {gdp_petroleum_shipping}, {gdp_petroleum_share} of GDP, with few workers. Mainland Norway made {gdp_mainland}. Investment in oil and gas fields was {gfcf_petroleum}, and much of the mainland's industry, from shipyards to engineering firms, supplies it.",
+        "Norway has two economies. Offshore, oil and gas extraction, pipelines and ocean shipping made {gdp_petroleum_shipping}, {gdp_petroleum_share} of GDP, with few workers. Mainland Norway made {gdp_mainland}. Investment in oil and gas fields was {gfcf_petroleum}.",
         "Companies owe {business_debt} to Norwegian lenders; real estate takes {credit_real_estate_share_2025} of all bank lending to firms."
       ],
       "stats": [
@@ -443,11 +443,11 @@
       "y": 860,
       "w": 470,
       "h": 210,
-      "summary": "Norges Bank sets the rate; banks and mortgage companies lend for homes and firms, almost all at floating rates",
+      "summary": "Norges Bank sets the rate; banks and mortgage companies lend for homes and firms, {mortgage_variable_rate_share_stock} of mortgage debt at floating rates",
       "body": [
-        "Norway has its own currency and central bank. Norges Bank cut its policy rate twice in 2025, from {policy_rate_start_2025} to {policy_rate_year_end}. Because {mortgage_variable_rate_share_stock} of mortgage debt is at floating rates, a cut reaches household budgets within weeks.",
-        "Banks, mortgage companies and finance companies lent {bank_credit_nonfinancial_private} to households and firms; mortgage debt is {household_housing_debt}, much of it funded with covered bonds. New mortgages cost {mortgage_rate_new_dec_2025} in December 2025, down from {mortgage_rate_new_jan_2025} in January.",
-        "Pensions are mostly public (the National Insurance pension, paid from the budget) plus occupational schemes run by insurers and pension funds, which hold {pension_insurance_assets}. Norges Bank also runs the oil fund, but the fund belongs to the state."
+        "Norges Bank cut its policy rate twice in 2025, from {policy_rate_start_2025} to {policy_rate_year_end}. {mortgage_variable_rate_share_stock} of mortgage debt is at floating rates.",
+        "Banks, mortgage companies and finance companies lent {bank_credit_nonfinancial_private} to households and firms; mortgage debt is {household_housing_debt}. New mortgages cost {mortgage_rate_new_dec_2025} in December 2025, down from {mortgage_rate_new_jan_2025} in January.",
+        "Old-age pensions from National Insurance cost {benefit_old_age_pensions}; insurers and pension funds, which run occupational schemes, hold {pension_insurance_assets}. Norges Bank also runs the oil fund, but the fund belongs to the state."
       ],
       "stats": [
         {
@@ -486,11 +486,11 @@
       "y": 860,
       "w": 470,
       "h": 210,
-      "summary": "Buys {exports_goods_services} of Norwegian goods and services, mostly gas and oil, and sells {imports_goods_services} to Norway",
+      "summary": "Buys {exports_goods_services} of Norwegian goods and services, {exports_oil_gas_share} of it oil and gas, and sells {imports_goods_services} to Norway",
       "body": [
-        "Oil and gas were {exports_oil_gas_share} of exports. Natural gas alone brought in {exports_natural_gas}: nearly all of it goes by pipeline to the EU and UK ({gas_exports_share_eu_uk}), making Norway Europe's largest gas supplier. Mainland exports of goods, led by fish, aluminium and machinery, were {exports_mainland_goods}.",
-        "The current-account surplus was {current_account_balance}, {current_account_balance_pct_gdp} of GDP. Norway also earns from what it owns abroad: {primary_income_received_abroad} of interest, dividends and other income came in and {primary_income_paid_abroad} went out. Net foreign assets are {net_international_investment_position}, most of it the oil fund.",
-        "The UK ({exports_goods_share_uk}) and Germany ({exports_goods_share_germany}) buy the most Norwegian goods, and {exports_goods_share_eu} goes to the EU. Germany ({imports_goods_share_germany}), China ({imports_goods_share_china}) and Sweden ({imports_goods_share_sweden}) sell the most to Norway."
+        "Oil and gas were {exports_oil_gas_share} of exports. Natural gas alone brought in {exports_natural_gas}: {gas_exports_share_eu_uk} of it went to the EU and UK. Mainland exports of goods, including fish, aluminium and machinery, were {exports_mainland_goods}.",
+        "The current-account surplus was {current_account_balance}, {current_account_balance_pct_gdp} of GDP. Norway also earns from what it owns abroad: {primary_income_received_abroad} of interest, dividends and other income came in and {primary_income_paid_abroad} went out. Net foreign assets are {net_international_investment_position}; the oil fund alone is worth {gpfg_value_end_2025}.",
+        "The UK takes {exports_goods_share_uk} of Norwegian goods exports, Germany {exports_goods_share_germany} and the EU {exports_goods_share_eu}. China supplies {imports_goods_share_china} of goods imports, Germany {imports_goods_share_germany} and Sweden {imports_goods_share_sweden}."
       ],
       "stats": [
         {
@@ -545,7 +545,7 @@
           "value": "{exports_goods_services*io_import_content_exports}"
         }
       ],
-      "effectsNote": "Per krone of exports. Ratios from the 2023 input-output table (Eurostat, industry by industry; the latest for Norway), including supply chains. Jobs are head counts, part-timers and the self-employed included, at 2023 prices. Oil and gas exports need few imports, so the average is low."
+      "effectsNote": "Per krone of exports. Ratios from the 2023 input-output table (Eurostat, industry by industry; the latest for Norway), including supply chains. Jobs are head counts, part-timers and the self-employed included, at 2023 prices."
     },
     {
       "id": "b-welfare",
@@ -560,7 +560,7 @@
       "flowsOf": "budget_welfare",
       "body": [
         "Old age took {budget_old_age}: {benefit_old_age_pensions} in National Insurance pensions and {old_age_care_wages} in wages for municipal home-care and nursing-home staff. Sickness and disability took {budget_sickness_disability}, with {benefit_disability} of disability benefit and {benefit_sickness} of sickness benefit; families and children {budget_family_children}.",
-        "Kindergartens are here too: {kindergarten_payments_in_kind} went to private kindergartens and other services given to families in kind. Unemployment benefits were only {benefit_unemployment}.",
+        "Kindergartens are here too: {kindergarten_payments_in_kind} went to private kindergartens and other services given to families in kind. Unemployment benefits were {benefit_unemployment}.",
         "Occupational pensions are paid by insurers and pension funds, not government, and are not in this total."
       ],
       "effects": [
@@ -589,11 +589,11 @@
       "icon": "heart-pulse",
       "title": "Health",
       "value": "{budget_health}",
-      "summary": "Hospitals run by four state health trusts, GPs and municipal health care",
+      "summary": "Hospitals run by state health trusts, GPs and municipal health care",
       "share": "budget_health/budget_total",
       "flowsOf": "budget_health",
       "body": [
-        "Hospitals took {budget_hospitals}; they are owned by the state through four regional health trusts. Outpatient care, GPs and municipal health services took {budget_outpatient}, medicines and aids {budget_medical_products}.",
+        "Hospitals took {budget_hospitals}. Outpatient care, GPs and municipal health services took {budget_outpatient}, medicines and aids {budget_medical_products}.",
         "{split_health_in_kind_care} paid for GP and specialist visits and medicines given to patients in kind."
       ],
       "effects": [
@@ -622,11 +622,11 @@
       "icon": "graduation-cap",
       "title": "Education",
       "value": "{budget_education}",
-      "summary": "Schools run by municipalities and counties, free universities run by the state",
+      "summary": "Schools, upper-secondary schools and universities",
       "share": "budget_education/budget_total",
       "flowsOf": "budget_education",
       "body": [
-        "Primary and lower-secondary schools took {budget_preprimary_primary}, upper-secondary schools (run by the counties) {budget_secondary}, and universities and colleges {budget_tertiary}. Public universities charge no tuition.",
+        "Primary and lower-secondary schools took {budget_preprimary_primary}, upper-secondary schools {budget_secondary}, and universities and colleges {budget_tertiary}.",
         "Kindergartens are counted under social protection, not here."
       ],
       "effects": [
@@ -686,8 +686,8 @@
       "share": "budget_infrastructure/budget_total",
       "flowsOf": "budget_infrastructure",
       "body": [
-        "Transport took {budget_transport}, of which roads {budget_roads}: tunnels, bridges and ferries along a long coast. Agriculture, forestry and fishing took {budget_agriculture_fishing}, most of it farm subsidies; fuel and energy {budget_fuel_energy}.",
-        "Subsidies were {split_infrastructure_transfers_business} of this function, including electricity support during high prices."
+        "Transport took {budget_transport}, of which roads {budget_roads}. Agriculture, forestry and fishing took {budget_agriculture_fishing}; fuel and energy {budget_fuel_energy}.",
+        "Subsidies were {split_infrastructure_transfers_business} of this function."
       ],
       "effects": [
         {
@@ -719,7 +719,7 @@
       "share": "budget_other/budget_total",
       "flowsOf": "budget_other",
       "body": [
-        "Housing development took {budget_housing_development}, water supply {budget_water_supply}, cultural services {budget_culture}. Municipalities run water and waste and charge fees for them."
+        "Housing development took {budget_housing_development}, water supply {budget_water_supply}, cultural services {budget_culture}."
       ],
       "effects": [
         {
@@ -742,11 +742,11 @@
       "icon": "shield",
       "title": "Defence",
       "value": "{budget_defense}",
-      "summary": "Armed forces, new frigates and submarines, and aid to Ukraine",
+      "summary": "Armed forces, equipment and military aid to Ukraine",
       "share": "budget_defense/budget_total",
       "flowsOf": "budget_defense",
       "body": [
-        "Military defence took {budget_military_defence}. Foreign military aid, almost all to Ukraine, took {budget_foreign_military_aid}, of which {military_aid_capital_transfers} as capital transfers; the Nansen support programme had a frame of {ukraine_support_frame_2025} in 2025.",
+        "Military defence took {budget_military_defence}. Foreign military aid took {budget_foreign_military_aid}, of which {military_aid_capital_transfers} as capital transfers; the Nansen support programme had a frame of {ukraine_support_frame_2025} in 2025.",
         "NATO puts Norway's 2025 defence spending at {defense_expenditure}, {defense_pct_gdp_nato} of GDP, with {defense_equipment_share} on equipment and {military_personnel} military personnel."
       ],
       "effects": [
@@ -770,12 +770,11 @@
       "icon": "percent",
       "title": "Interest",
       "value": "{budget_interest}",
-      "summary": "On government bonds and loans; small next to what the state earns on its assets",
+      "summary": "On government bonds and loans; government receives more in interest and dividends",
       "share": "budget_interest/budget_total",
       "flowsOf": "budget_interest",
       "body": [
-        "Government pays {budget_interest} of interest on {gross_public_debt} of bonds and loans, but receives {gg_interest_received} of interest and {gg_dividends_received} of dividends, mostly from the oil fund. Its net financial assets are {gg_net_financial_assets}, about {gg_net_financial_assets_per_person} per person.",
-        "The state borrows even though it is rich, to keep a bond market in kroner and to fund state lending (Husbanken, student loans)."
+        "Government pays {budget_interest} of interest on {gross_public_debt} of bonds and loans, but receives {gg_interest_received} of interest and {gg_dividends_received} of dividends. Its net financial assets are {gg_net_financial_assets}, about {gg_net_financial_assets_per_person} per person."
       ],
       "x": 579,
       "y": -408,
@@ -794,7 +793,7 @@
       "share": "petroleum_net_cash_flow/general_government_total_revenue",
       "body": [
         "The state's net cash flow from petroleum was {petroleum_net_cash_flow} in 2025: {petroleum_taxes_cash} of petroleum taxes, {sdfi_net_cash_flow} from the State's Direct Financial Interest (SDFI, its own stakes in oil and gas fields, managed by Petoro), {equinor_dividend} of dividend from Equinor and {petroleum_fees_cash} of environmental taxes and area fees.",
-        "Petroleum profits are taxed at 78%: the 22% company tax ({petroleum_ordinary_tax}, accrued) plus a 71.8% special tax ({petroleum_special_tax}) on a base that lets firms deduct investment at once. None of it is spent directly: all of it goes into the fund."
+        "Petroleum profits pay the ordinary company tax ({petroleum_ordinary_tax}, accrued) plus a special tax ({petroleum_special_tax})."
       ],
       "stats": [
         {
@@ -825,8 +824,8 @@
       "value": "{gpfg_value_end_2025}",
       "summary": "The oil fund at the end of 2025, about {gpfg_value_per_person} per Norwegian",
       "body": [
-        "The fund is worth {gpfg_value_end_2025}, {gpfg_value_pct_gdp} of a year's GDP. It is invested only abroad, so oil money does not overheat the mainland economy: {gpfg_equity_share} in shares of {gpfg_companies} companies, owning on average {gpfg_ownership_global} of every listed company in the world, and {gpfg_fixed_income_share} in bonds.",
-        "Norges Bank Investment Management runs it with {gpfg_employees} employees. {gpfg_inflow_2025} of oil money was paid in during 2025; nothing has ever been taken out of the capital."
+        "The fund is worth {gpfg_value_end_2025}, {gpfg_value_pct_gdp} of a year's GDP. It is invested abroad: {gpfg_equity_share} in shares of {gpfg_companies} companies, owning on average {gpfg_ownership_global} of every listed company in the world, and {gpfg_fixed_income_share} in bonds.",
+        "Norges Bank Investment Management runs it with {gpfg_employees} employees. {gpfg_inflow_2025} of oil money was paid in during 2025."
       ],
       "stats": [
         {
@@ -860,7 +859,7 @@
       "icon": "trending-up",
       "title": "Return in 2025",
       "value": "{gpfg_return_2025}",
-      "summary": "{gpfg_return_pct_2025} return, more than the whole state budget for health and education together",
+      "summary": "{gpfg_return_pct_2025} return in 2025; government spent {budget_health} on health and {budget_education} on education",
       "body": [
         "The fund returned {gpfg_return_pct_2025} in 2025 measured in its currency basket, {gpfg_return_2025} in kroner. Shares returned {gpfg_equity_return_pct}.",
         "The stronger krone cut the fund's value in kroner by {gpfg_krone_effect_2025}: a currency effect, not a loss of what the fund can buy abroad.",
@@ -879,11 +878,11 @@
       "icon": "coins",
       "title": "Interest and dividends from abroad",
       "value": "{gpfg_income_total}",
-      "summary": "Received by the fund in 2025; they make Norway a net earner from abroad",
+      "summary": "Received by the fund in 2025",
       "share": "gpfg_income_total/primary_income_received_abroad",
       "body": [
-        "The fund received {gpfg_dividend_income} of dividends and {gpfg_interest_income} of interest in 2025, after {gpfg_foreign_taxes} of foreign taxes. That is most of the {primary_income_received_abroad} Norway earned from abroad, and why net income from abroad is positive ({net_primary_income}).",
-        "Running costs were only {gpfg_costs}."
+        "The fund received {gpfg_dividend_income} of dividends and {gpfg_interest_income} of interest in 2025, after {gpfg_foreign_taxes} of foreign taxes. Norway received {primary_income_received_abroad} of income from abroad in all; net of what it paid, {net_primary_income}.",
+        "Running costs were {gpfg_costs}."
       ],
       "x": 1963,
       "y": -408,
@@ -900,7 +899,7 @@
       "value": "{transfer_from_gpfg}",
       "summary": "Transferred back to cover the budget's non-oil deficit, 2025 accounts",
       "body": [
-        "The state budget without oil runs a deficit, and the fund covers it. In the 2025 accounts {transfer_from_gpfg} flowed back from the fund to the budget, against {petroleum_net_cash_flow} paid in, so the fund received {net_transfer_to_gpfg} net.",
+        "In the 2025 accounts {transfer_from_gpfg} flowed back from the fund to the budget, against {petroleum_net_cash_flow} paid in, so the fund received {net_transfer_to_gpfg} net.",
         "Adjusted for the business cycle and one-off items, the Ministry of Finance estimated 2025 fund spending, the 'structural non-oil deficit', at {structural_nonoil_deficit}: {structural_nonoil_deficit_pct_trend_gdp} of trend mainland GDP and {structural_nonoil_deficit_share_budget} of the state budget. In 2024 it was {structural_nonoil_deficit_2024}."
       ],
       "stats": [
@@ -930,10 +929,10 @@
       "icon": "gauge",
       "title": "The fiscal rule",
       "value": "{structural_nonoil_deficit_pct_fund}",
-      "summary": "of the fund spent in 2025, under a rule that allows about {fiscal_rule_pct} a year",
+      "summary": "of the fund spent in 2025; the rule's expected real return is {fiscal_rule_pct}",
       "body": [
-        "Since 2001 the rule has been that the budget may over time spend the fund's expected real return, now estimated at {fiscal_rule_pct}, so the capital is kept for future generations. Spending can be higher in a downturn and lower in a boom.",
-        "Because the fund has grown so fast, 3% is now a lot of money: fund spending pays for about a quarter of the state budget."
+        "The budget may over time spend the fund's expected real return, estimated at {fiscal_rule_pct}.",
+        "Fund spending paid for {structural_nonoil_deficit_share_budget} of the state budget in 2025."
       ],
       "x": 1639,
       "y": -408,
@@ -950,8 +949,8 @@
       "value": "{va_oil_gas}",
       "summary": "Value added offshore by {emp_oil_gas} workers, {va_oil_gas_share_pct} of all value added",
       "body": [
-        "Each worker in oil and gas extraction and services added about {va_per_worker_oil_gas_m} of value, against {va_per_worker_total_m} across the economy: the difference is resource rent, the profit from oil and gas the state taxes at 78%.",
-        "Equinor, two-thirds owned by the state, operates most fields; companies invested {gfcf_petroleum} in fields and pipelines in 2025."
+        "Each worker in oil and gas extraction and services added about {va_per_worker_oil_gas_m} of value, against {va_per_worker_total_m} across the economy.",
+        "Companies invested {gfcf_petroleum} in fields and pipelines in 2025."
       ],
       "x": 991,
       "y": -628,
@@ -968,7 +967,7 @@
       "value": "{exports_natural_gas}",
       "summary": "of gas exported in 2025, {gas_exports_share_eu_uk} of it to the EU and UK",
       "body": [
-        "Since Russian pipeline gas stopped, Norway has been Europe's biggest gas supplier. Germany took {gas_exports_germany}, the UK {gas_exports_uk}, Belgium {gas_exports_belgium} and France {gas_exports_france}.",
+        "Germany took {gas_exports_germany}, the UK {gas_exports_uk}, Belgium {gas_exports_belgium} and France {gas_exports_france}.",
         "Gas earned more than crude oil ({exports_crude_oil}) in 2025."
       ],
       "x": 991,
@@ -1054,7 +1053,7 @@
       "summary": "IT services, telecoms and electronics; {va_hightech_share_pct} of value added",
       "share": "va_hightech/va_total",
       "body": [
-        "IT services and consulting added {va_it_services}, telecoms {va_telecom}. Electronics makers are small.",
+        "IT services and consulting added {va_it_services}, telecoms {va_telecom}.",
         "Our grouping of NACE C26, J61 and J62-63; it overlaps information and communication."
       ],
       "effects": [
@@ -1122,7 +1121,7 @@
       "share": "va_public_services/va_total",
       "body": [
         "Health added {va_health}, social care (nursing homes, home care, kindergartens) {va_social_care}, education {va_education}, public administration and defence {va_public_admin_defence}.",
-        "This is the biggest employer by far: {emp_public_services} people, many of them part-time women in care work."
+        "{emp_public_services} people work here."
       ],
       "effects": [
         {
@@ -1188,8 +1187,8 @@
       "summary": "Equipment for the oil industry, aluminium, fish processing, ships and fertiliser",
       "share": "va_manufacturing/va_total",
       "body": [
-        "Metal products, machinery and equipment added {va_mfg_machinery_metal}, much of it for the oil and gas industry; repair and installation {va_mfg_repair_installation}; ships and platforms {va_mfg_ships_platforms}.",
-        "Cheap hydropower draws energy-hungry industry: basic metals (Hydro's aluminium, ferro-alloys) added {va_mfg_basic_metals}, and refining and chemicals, including Yara's fertiliser, {va_mfg_chemicals_refining}. Food added {va_mfg_food}, of which fish processing {va_mfg_fish_processing}."
+        "Metal products, machinery and equipment added {va_mfg_machinery_metal}; repair and installation {va_mfg_repair_installation}; ships and platforms {va_mfg_ships_platforms}.",
+        "Basic metals, such as aluminium and ferro-alloys, added {va_mfg_basic_metals}, and refining and chemicals, such as fertiliser, {va_mfg_chemicals_refining}. Food added {va_mfg_food}, of which fish processing {va_mfg_fish_processing}."
       ],
       "effects": [
         {
@@ -1255,8 +1254,7 @@
       "summary": "Engineering, consulting, legal, research, staffing and cleaning",
       "share": "va_business_services/va_total",
       "body": [
-        "Legal, accounting, consulting and engineering added {va_legal_consulting_engineering}; research {va_research_development}; administrative and support services, including staffing, cleaning and security, {va_admin_support}.",
-        "Engineering firms work heavily for the oil and gas industry."
+        "Legal, accounting, consulting and engineering added {va_legal_consulting_engineering}; research {va_research_development}; administrative and support services, including staffing, cleaning and security, {va_admin_support}."
       ],
       "effects": [
         {
@@ -1319,10 +1317,10 @@
       "icon": "store",
       "title": "Wholesale and retail",
       "value": "{va_wholesale_retail}",
-      "summary": "Shops, wholesalers and car dealers; three grocery chains dominate",
+      "summary": "Shops, wholesalers and car dealers",
       "share": "va_wholesale_retail/va_total",
       "body": [
-        "Trade employs {emp_wholesale_retail} people, many part-time, at an average {wage_wholesale_retail}."
+        "Trade employs {emp_wholesale_retail} people at an average {wage_wholesale_retail}."
       ],
       "effects": [
         {
@@ -1451,7 +1449,7 @@
       "icon": "radio-tower",
       "title": "Information and communication",
       "value": "{va_info_comm}",
-      "summary": "Software, IT services, telecoms (Telenor) and media",
+      "summary": "Software, IT services, telecoms and media",
       "share": "va_info_comm/va_total",
       "body": [
         "IT services added {va_it_services}, telecoms {va_telecom}, publishing, film and broadcasting {va_publishing_media}."
@@ -1520,7 +1518,7 @@
       "summary": "Homes, roads, tunnels, hospitals and offshore installations",
       "share": "va_construction/va_total",
       "body": [
-        "Construction employs {emp_construction} people. Many are labour migrants, a part of whose pay goes home."
+        "Construction employs {emp_construction} people."
       ],
       "effects": [
         {
@@ -1649,11 +1647,8 @@
       "icon": "landmark",
       "title": "Finance and insurance",
       "value": "{va_finance}",
-      "summary": "DNB, savings banks, mortgage companies and insurers",
+      "summary": "Banks such as DNB, savings banks, mortgage companies and insurers",
       "share": "va_finance/va_total",
-      "body": [
-        "DNB, partly state-owned, is the largest bank; many smaller savings banks serve the regions."
-      ],
       "effects": [
         {
           "label": "Import content",
@@ -1715,10 +1710,10 @@
       "icon": "zap",
       "title": "Electricity and water",
       "value": "{va_energy_water}",
-      "summary": "Almost all power is hydro, mostly owned by the state, counties and municipalities",
+      "summary": "Hydropower and other electricity, water supply and waste",
       "share": "va_energy_water/va_total",
       "body": [
-        "Electricity added {va_electricity}. Statkraft (state) and municipal and county utilities own most hydropower; the state taxes it with a resource rent tax ({resource_rent_hydro}). The rest is water supply and waste."
+        "Electricity added {va_electricity}. Hydropower pays a resource rent tax ({resource_rent_hydro}). The rest is water supply and waste."
       ],
       "effects": [
         {
@@ -1784,7 +1779,7 @@
       "summary": "Restaurants, cafés, hotels and cabins for tourists",
       "share": "va_accommodation_food/va_total",
       "body": [
-        "Low pay by Norwegian standards: an average {wage_accommodation_food}, with many part-timers."
+        "Average pay is {wage_accommodation_food}, against {wage_total} across all industries."
       ],
       "effects": [
         {
@@ -1847,10 +1842,10 @@
       "icon": "fish",
       "title": "Fishing and fish farming",
       "value": "{va_fishing_aquaculture}",
-      "summary": "Salmon farms in the fjords and a modern fishing fleet",
+      "summary": "Fish farming and fishing",
       "share": "va_fishing_aquaculture/va_total",
       "body": [
-        "Farmed salmon is most of the value. Fish farms pay a resource rent tax since 2023 ({resource_rent_aquaculture} accrued in 2025, after deductions) and a production fee ({fish_production_excise}).",
+        "Fish farms pay a resource rent tax since 2023 ({resource_rent_aquaculture} accrued in 2025, after deductions) and a production fee ({fish_production_excise}).",
         "Banks lent {credit_fishing_aquaculture_2025} to fishing and fish farming."
       ],
       "effects": [
@@ -1914,10 +1909,10 @@
       "icon": "sprout",
       "title": "Agriculture and forestry",
       "value": "{va_agriculture}",
-      "summary": "Small farms kept going with subsidies and tariffs",
+      "summary": "Farming and forestry",
       "share": "va_agriculture/va_total",
       "body": [
-        "Farm income depends heavily on support from the state budget and import protection."
+        "Government spent {budget_agriculture_fishing} on agriculture, forestry and fishing in 2025."
       ],
       "effects": [
         {
@@ -2061,10 +2056,10 @@
       "icon": "fuel",
       "title": "Crude oil",
       "value": "{exports_crude_oil}",
-      "summary": "By tanker to refineries in the UK, the Netherlands, Poland and Sweden",
+      "summary": "Crude oil and refined products",
       "share": "exports_crude_oil/exports_goods_customs_total",
       "body": [
-        "Refined products added {exports_refined_petroleum} from the Mongstad refinery."
+        "Refined products added {exports_refined_petroleum}."
       ],
       "x": 1013,
       "y": 1350,
@@ -2079,10 +2074,10 @@
       "icon": "fish",
       "title": "Seafood",
       "value": "{exports_fish}",
-      "summary": "Mostly farmed salmon; Norway is the world's second-largest seafood exporter",
+      "summary": "Fresh, frozen, dried and salted fish",
       "share": "exports_fish/exports_goods_customs_total",
       "body": [
-        "Fresh and frozen fish, mostly salmon, were {exports_fish_fresh_frozen}; dried and salted cod (clipfish and stockfish) {exports_fish_dried_salted}. {exports_fish_share_eu} went to the EU."
+        "Fresh and frozen fish were {exports_fish_fresh_frozen}; dried and salted cod (clipfish and stockfish) {exports_fish_dried_salted}. {exports_fish_share_eu} went to the EU."
       ],
       "x": 1337,
       "y": 1350,
@@ -2100,7 +2095,7 @@
       "summary": "Aluminium {exports_aluminium}, plus nickel, ferro-alloys and steel",
       "share": "exports_metals/exports_goods_customs_total",
       "body": [
-        "Smelters run on hydropower; Norway is Europe's largest aluminium producer. Ores and scrap for the smelters are imported ({imports_metal_ores})."
+        "Ores and scrap are imported ({imports_metal_ores})."
       ],
       "x": 1013,
       "y": 1570,
@@ -2136,7 +2131,7 @@
       "summary": "Fertiliser, plastics, silicon and medicines",
       "share": "exports_chemicals_sitc5/exports_goods_customs_total",
       "body": [
-        "Fertiliser figures are confidential in the trade statistics (one big producer, Yara)."
+        "Fertiliser figures are confidential in the trade statistics."
       ],
       "x": 689,
       "y": 1570,
@@ -2151,7 +2146,7 @@
       "icon": "zap",
       "title": "Electricity",
       "value": "{exports_electricity}",
-      "summary": "Hydropower sold through cables to the Nordics, Germany and the UK",
+      "summary": "Electricity sold abroad through interconnectors",
       "share": "exports_electricity/exports_goods_customs_total",
       "body": [
         "The cables also earn congestion revenue ({svc_exp_electricity_congestion}), counted as a service."
@@ -2190,7 +2185,7 @@
       "summary": "Freight earned by Norwegian-owned ships worldwide",
       "share": "svc_exp_shipping/exports_services",
       "body": [
-        "Norway has one of the world's largest merchant fleets. Running the ships abroad cost {svc_imp_shipping_costs}."
+        "Shipping costs paid abroad were {svc_imp_shipping_costs}."
       ],
       "x": 689,
       "y": 1790,
@@ -2207,7 +2202,6 @@
       "value": "{svc_exp_business}",
       "summary": "Engineering, legal, technical and R&D services",
       "share": "svc_exp_business/exports_services",
-      "body": [],
       "x": 365,
       "y": 2010,
       "w": 300,
@@ -2223,7 +2217,6 @@
       "value": "{svc_exp_ict}",
       "summary": "Software and IT services sold abroad",
       "share": "svc_exp_ict/exports_services",
-      "body": [],
       "x": 1337,
       "y": 1790,
       "w": 300,
@@ -2237,9 +2230,8 @@
       "icon": "hard-hat",
       "title": "Installation and repairs",
       "value": "{svc_exp_construction}",
-      "summary": "Construction, repairs and installation abroad, much of it offshore",
+      "summary": "Construction, repairs and installation abroad",
       "share": "svc_exp_construction/exports_services",
-      "body": [],
       "x": 689,
       "y": 2010,
       "w": 300,
@@ -2253,9 +2245,8 @@
       "icon": "plane",
       "title": "Tourism",
       "value": "{exports_tourism}",
-      "summary": "Spending by foreign visitors: fjords, northern lights, cruises",
+      "summary": "Spending by foreign visitors",
       "share": "exports_tourism/exports_services",
-      "body": [],
       "x": 1013,
       "y": 1790,
       "w": 300,
@@ -2287,10 +2278,10 @@
       "icon": "car",
       "title": "Cars and vehicles",
       "value": "{imports_road_vehicles}",
-      "summary": "Cars {imports_cars}; almost all new cars sold are electric",
+      "summary": "Cars {imports_cars}",
       "share": "imports_road_vehicles/imports_goods_customs_total",
       "body": [
-        "Electric cars pay little registration tax ({car_registration_tax} in all) or VAT, which made Norway the first country where nearly all new cars are electric."
+        "Car registration tax brought {car_registration_tax} in 2025."
       ],
       "x": 2073,
       "y": 1350,
@@ -2307,7 +2298,6 @@
       "value": "{hightech_goods_imports}",
       "summary": "Computers {imports_computers}, phones and telecom gear {imports_telecom_equipment}",
       "share": "hightech_goods_imports/imports_goods_customs_total",
-      "body": [],
       "x": 2721,
       "y": 1570,
       "w": 300,
@@ -2323,7 +2313,6 @@
       "value": "{imports_machinery}",
       "summary": "Industrial machinery; electrical goods {imports_electrical}",
       "share": "imports_machinery/imports_goods_customs_total",
-      "body": [],
       "x": 2397,
       "y": 1350,
       "w": 300,
@@ -2337,10 +2326,10 @@
       "icon": "utensils",
       "title": "Food and drink",
       "value": "{imports_food_agri}",
-      "summary": "Fruit, vegetables, coffee, wine, and feed for farmed salmon",
+      "summary": "Fruit, vegetables, coffee, wine, and animal feed",
       "share": "imports_food_agri/imports_goods_customs_total",
       "body": [
-        "Animal feed and feed ingredients were {imports_animal_feed}, much of it soy and other ingredients for salmon feed."
+        "Animal feed and feed ingredients were {imports_animal_feed}."
       ],
       "x": 2397,
       "y": 1570,
@@ -2357,7 +2346,6 @@
       "value": "{imports_chemicals_sitc5}",
       "summary": "Incl. medicines {imports_pharma}",
       "share": "imports_chemicals_sitc5/imports_goods_customs_total",
-      "body": [],
       "x": 2073,
       "y": 1570,
       "w": 300,
@@ -2373,7 +2361,6 @@
       "value": "{imports_misc_manufactures}",
       "summary": "Clothing and shoes {imports_clothing}, furniture {imports_furniture}",
       "share": "imports_misc_manufactures/imports_goods_customs_total",
-      "body": [],
       "x": 1749,
       "y": 1570,
       "w": 300,
@@ -2389,7 +2376,6 @@
       "value": "{imports_manufactured_by_material}",
       "summary": "Steel, metal goods, textiles and paper; ores {imports_metal_ores}",
       "share": "imports_manufactured_by_material/imports_goods_customs_total",
-      "body": [],
       "x": 2721,
       "y": 1350,
       "w": 300,
@@ -2405,9 +2391,6 @@
       "value": "{imports_fuel}",
       "summary": "Diesel, petrol and other refined products",
       "share": "imports_fuel/imports_goods_customs_total",
-      "body": [
-        "A big oil exporter still imports most of its refined fuel."
-      ],
       "x": 1749,
       "y": 1790,
       "w": 300,
@@ -2423,7 +2406,6 @@
       "value": "{imports_services}",
       "summary": "More than Norway sells: travel, IT, business services",
       "share": "imports_services/imports_goods_services",
-      "body": [],
       "x": 2073,
       "y": 1790,
       "w": 300,
@@ -2440,7 +2422,7 @@
       "summary": "Norwegians' spending on trips abroad",
       "share": "svc_imp_travel/imports_services",
       "body": [
-        "Twice what foreign visitors spend in Norway ({exports_tourism})."
+        "Foreign visitors spent {exports_tourism} in Norway."
       ],
       "x": 2397,
       "y": 1790,
@@ -2475,7 +2457,6 @@
       "value": "{svc_imp_business}",
       "summary": "Consulting, legal, technical and R&D services",
       "share": "svc_imp_business/imports_services",
-      "body": [],
       "x": 1749,
       "y": 2010,
       "w": 300,
@@ -2492,7 +2473,7 @@
       "summary": "Rent, the rent owners would pay themselves, electricity and heating",
       "share": "cons_housing/private_consumption",
       "body": [
-        "Dwelling services, rent paid and the rent owners would pay themselves, were {cons_dwelling_services}. Homes are heated with electricity, so power prices matter. Mortgage interest is not consumption."
+        "Dwelling services, rent paid and the rent owners would pay themselves, were {cons_dwelling_services}. Mortgage interest is not consumption."
       ],
       "x": -1160,
       "y": 31,
@@ -2507,9 +2488,8 @@
       "icon": "car",
       "title": "Transport",
       "value": "{cons_transport}",
-      "summary": "Buying and running cars, mostly electric now, public transport, flights",
+      "summary": "Buying and running cars, public transport, flights",
       "share": "cons_transport/private_consumption",
-      "body": [],
       "x": -836,
       "y": 31,
       "w": 300,
@@ -2523,9 +2503,8 @@
       "icon": "shopping-cart",
       "title": "Food and drink",
       "value": "{cons_food_bev}",
-      "summary": "Groceries; prices are high behind farm tariffs",
+      "summary": "Groceries and non-alcoholic drinks",
       "share": "cons_food_bev/private_consumption",
-      "body": [],
       "x": -512,
       "y": 31,
       "w": 300,
@@ -2541,7 +2520,6 @@
       "value": "{cons_abroad}",
       "summary": "Norwegians' spending on trips and shopping across the border",
       "share": "cons_abroad/private_consumption",
-      "body": [],
       "x": -1160,
       "y": 251,
       "w": 300,
@@ -2557,7 +2535,6 @@
       "value": "{cons_recreation}",
       "summary": "Sport, cabins and boats, culture, pets, package holidays",
       "share": "cons_recreation/private_consumption",
-      "body": [],
       "x": -836,
       "y": 251,
       "w": 300,
@@ -2573,7 +2550,6 @@
       "value": "{cons_restaurants_hotels}",
       "summary": "Eating out, cafés, hotels",
       "share": "cons_restaurants_hotels/private_consumption",
-      "body": [],
       "x": -512,
       "y": 251,
       "w": 300,
@@ -2589,7 +2565,6 @@
       "value": "{cons_communications}",
       "summary": "Devices, subscriptions and software",
       "share": "cons_communications/private_consumption",
-      "body": [],
       "x": -1160,
       "y": 471,
       "w": 300,
@@ -2605,7 +2580,6 @@
       "value": "{cons_personal_care}",
       "summary": "Hairdressers, toiletries, kindergarten and care fees, other services",
       "share": "cons_personal_care/private_consumption",
-      "body": [],
       "x": -836,
       "y": 471,
       "w": 300,
@@ -2621,7 +2595,6 @@
       "value": "{cons_furniture}",
       "summary": "Furniture, appliances, tools, cleaning",
       "share": "cons_furniture/private_consumption",
-      "body": [],
       "x": -512,
       "y": 471,
       "w": 300,
@@ -2637,7 +2610,6 @@
       "value": "{cons_finance_insurance}",
       "summary": "Insurance premiums and bank charges",
       "share": "cons_finance_insurance/private_consumption",
-      "body": [],
       "x": -1160,
       "y": 691,
       "w": 300,
@@ -2651,9 +2623,8 @@
       "icon": "shirt",
       "title": "Clothing and footwear",
       "value": "{cons_clothing_footwear}",
-      "summary": "Almost all imported",
+      "summary": "Clothes and shoes",
       "share": "cons_clothing_footwear/private_consumption",
-      "body": [],
       "x": -836,
       "y": 691,
       "w": 300,
@@ -2669,7 +2640,6 @@
       "value": "{cons_health}",
       "summary": "Medicines, dentists and patient fees",
       "share": "cons_health/private_consumption",
-      "body": [],
       "x": -512,
       "y": 691,
       "w": 300,
@@ -2683,9 +2653,8 @@
       "icon": "wine",
       "title": "Alcohol and tobacco",
       "value": "{cons_alcohol_tobacco}",
-      "summary": "Wine and spirits are sold only at Vinmonopolet, the state monopoly",
+      "summary": "Beer, wine, spirits and tobacco",
       "share": "cons_alcohol_tobacco/private_consumption",
-      "body": [],
       "x": -1160,
       "y": 911,
       "w": 300,
@@ -2699,9 +2668,8 @@
       "icon": "book-open",
       "title": "Education",
       "value": "{cons_education}",
-      "summary": "Courses and private tuition; public schools and universities are free",
+      "summary": "Courses and private tuition",
       "share": "cons_education/private_consumption",
-      "body": [],
       "x": -836,
       "y": 911,
       "w": 300,
@@ -2717,7 +2685,7 @@
       "value": "{owner_population_share}",
       "summary": "of people live in a home their household owns",
       "body": [
-        "{owner_with_mortgage_share} of people live in an owned home with a mortgage and {owner_no_mortgage_share} without one. Owning is the norm from early adulthood; parents often help with the down payment.",
+        "{owner_with_mortgage_share} of people live in an owned home with a mortgage and {owner_no_mortgage_share} without one.",
         "Owners estimate their homes are worth {owner_home_value_avg} on average."
       ],
       "x": -1256,
@@ -2735,7 +2703,7 @@
       "value": "{coop_common_costs_avg}",
       "summary": "a year in common costs for the average co-op flat (borettslag)",
       "body": [
-        "Many flats, especially in cities, are owned through housing co-operatives: the buyer owns a share, and the co-op holds a shared loan paid off through monthly common costs. Co-op flats are worth {coop_home_value_avg} on average, by their owners' estimate."
+        "In a housing co-operative the buyer owns a share, and the co-op holds a shared loan paid off through monthly common costs. Co-op flats are worth {coop_home_value_avg} on average, by their owners' estimate."
       ],
       "x": -932,
       "y": 1335,
@@ -2750,9 +2718,9 @@
       "icon": "key",
       "title": "Renters",
       "value": "{renter_population_share}",
-      "summary": "of people rent, almost all from private landlords at market rents",
+      "summary": "of people rent; {renter_market_share} at market rents",
       "body": [
-        "Public housing is small. Renters pay {renters_housing_cost_avg} a year in housing costs on average, and {renters_housing_costs_burdensome_share} find them very burdensome, against {housing_costs_burdensome_share} of all households."
+        "Renters pay {renters_housing_cost_avg} a year in housing costs on average, and {renters_housing_costs_burdensome_share} find them very burdensome, against {housing_costs_burdensome_share} of all households."
       ],
       "x": -608,
       "y": 1335,
@@ -2818,9 +2786,9 @@
       "icon": "scale",
       "title": "Borrowing rules",
       "value": "{max_ltv_rule}",
-      "summary": "of a home's value is the most a buyer can borrow since January 2025",
+      "summary": "of a home's value is the most a buyer can borrow",
       "body": [
-        "The lending regulation also caps total debt at {max_dti_rule} gross income and requires borrowers to withstand a rate {stress_test_pp} points higher. Banks may break the rules for {flex_quota_pct} of loans each quarter."
+        "The lending regulation also caps total debt at {max_dti_rule} gross income and requires borrowers to withstand a rate {stress_test_pp} higher. Banks may break the rules for {flex_quota_pct} of loans each quarter."
       ],
       "x": -1256,
       "y": 1775,
@@ -2886,8 +2854,7 @@
       "icon": "hammer",
       "title": "New homes",
       "value": "{dwellings_completed_2025}",
-      "summary": "homes completed in 2025, down from 2024; {dwellings_permits_2025} permitted",
-      "body": [],
+      "summary": "homes completed in 2025; {dwellings_permits_2025} permitted",
       "x": -932,
       "y": 1995,
       "w": 300,
@@ -2923,8 +2890,8 @@
       "value": "{gpfg_ai_big7}",
       "summary": "held by the fund in NVIDIA, Apple, Microsoft, Alphabet, TSMC, Broadcom and Meta at the end of 2025",
       "body": [
-        "Norway's biggest bet on AI is abroad. The oil fund owns about {gpfg_ownership_global} of every listed company, and technology was {gpfg_tech_share_equity} of its shares: {gpfg_tech_holdings}. Its holding in NVIDIA alone was {gpfg_nvidia}, in Microsoft {gpfg_microsoft} and in Alphabet {gpfg_alphabet}.",
-        "These seven holdings are worth {gpfg_ai_big7_pct_gdp} of Norway's GDP. Their dividends flow into the fund, and through the fiscal rule a share of the fund's value reaches the budget each year.",
+        "The oil fund owns about {gpfg_ownership_global} of every listed company, and technology was {gpfg_tech_share_equity} of its shares: {gpfg_tech_holdings}. Its holding in NVIDIA alone was {gpfg_nvidia}, in Microsoft {gpfg_microsoft} and in Alphabet {gpfg_alphabet}.",
+        "These seven holdings are worth {gpfg_ai_big7_pct_gdp} of Norway's GDP. Their dividends flow into the fund.",
         "Fund data from NBIM's 2025 annual report."
       ],
       "stats": [
@@ -2963,8 +2930,8 @@
       "value": "{ict_services_imports}",
       "summary": "of IT and cloud services bought abroad in 2025, up {ict_services_imports_growth}",
       "body": [
-        "AI tools arrive mostly as services from US cloud and software firms: Norway imported {ict_services_imports} of information services in 2025, and computers, phones and telecom gear worth {hightech_goods_imports}.",
-        "Cheap, clean hydropower is also drawing data centres north. In July 2025 OpenAI, Nscale and Aker announced Stargate Norway near Narvik, planned at {stargate_norway_mw} megawatts and {stargate_norway_gpus} NVIDIA GPUs, with about {stargate_initial_investment} committed for the first phase (company announcement and press reports)."
+        "Norway imported {ict_services_imports} of information services in 2025, and computers, phones and telecom gear worth {hightech_goods_imports}.",
+        "In July 2025 OpenAI, Nscale and Aker announced Stargate Norway near Narvik, planned at {stargate_norway_mw} megawatts and {stargate_norway_gpus} NVIDIA GPUs, with about {stargate_initial_investment} committed for the first phase (company announcement and press reports)."
       ],
       "stats": [
         {
@@ -3061,7 +3028,7 @@
       }
     ],
     "caveats": [
-      "The government accounts include the oil fund. Its interest and dividends and the state's petroleum income are government revenue, which is why government runs a large surplus while the budget relies on money from the fund.",
+      "The government accounts include the oil fund. Its interest and dividends and the state's petroleum income count as government revenue, while the state budget draws money from the fund.",
       "The budget by function (SSB, COFOG) and the fiscal rule (Ministry of Finance) measure different things: one is accrual national accounts for all government, the other the state budget's cash spending of oil money, adjusted for the business cycle.",
       "Fund spending for 2025 is the Ministry's October 2025 estimate; the May 2026 outturn could not be fetched.",
       "Mainland Norway leaves out oil and gas extraction, pipelines and ocean shipping. Shares of mainland GDP are often more meaningful than shares of total GDP.",
@@ -3214,7 +3181,7 @@
       "to": "banks:right@0.6",
       "tone": "violet",
       "label": [
-        "direct investment",
+        "direct investment stock",
         "{fdi_into_country} in; {country_fdi_abroad} out"
       ],
       "labelAt": 0.5
@@ -3263,8 +3230,9 @@
       "kind": "detail",
       "reveal": true,
       "label": [
-        "all saved in the fund"
-      ]
+        "paid in {gpfg_inflow_2025}"
+      ],
+      "value": "gpfg_inflow_2025"
     },
     {
       "id": "fund-out",
@@ -3273,8 +3241,9 @@
       "kind": "detail",
       "reveal": true,
       "label": [
-        "about 3% a year"
-      ]
+        "fund spending {structural_nonoil_deficit}"
+      ],
+      "value": "structural_nonoil_deficit"
     },
     {
       "id": "fund-abroad",
@@ -3285,7 +3254,7 @@
       "tone": "violet",
       "bend": 700,
       "label": [
-        "invested only abroad"
+        "invested abroad"
       ]
     },
     {
@@ -3295,8 +3264,9 @@
       "kind": "detail",
       "reveal": true,
       "label": [
-        "78% tax on profits"
-      ]
+        "petroleum taxes {petroleum_taxes_cash}"
+      ],
+      "value": "petroleum_taxes_cash"
     },
     {
       "id": "gas-europe",
@@ -3966,7 +3936,7 @@
       "kind": "detail",
       "reveal": true,
       "label": [
-        "pays for most public services"
+        "public services"
       ]
     },
     {
@@ -4158,7 +4128,7 @@
       "kind": "detail",
       "reveal": true,
       "label": [
-        "feed for farmed salmon"
+        "animal feed"
       ]
     },
     {
@@ -4168,7 +4138,7 @@
       "kind": "detail",
       "reveal": true,
       "label": [
-        "ores and alumina for the smelters"
+        "ores and scrap"
       ]
     },
     {
@@ -4334,7 +4304,7 @@
       "kind": "detail",
       "tone": "violet",
       "label": [
-        "mostly imported"
+        "imported clothes"
       ]
     },
     {
@@ -4438,8 +4408,9 @@
       "tone": "violet",
       "labelAt": 0.6,
       "label": [
-        "cloud and software bought abroad"
-      ]
+        "cloud and software bought abroad {ict_services_imports}"
+      ],
+      "value": "ict_services_imports"
     }
   ],
   "lenses": [
@@ -4495,8 +4466,8 @@
             "f-income"
           ],
           "body": [
-            "Norway's largest AI exposure is not a start-up but its oil fund. At the end of 2025 it held {gpfg_tech_holdings} of technology shares, {gpfg_tech_share_equity} of its equity portfolio, including {gpfg_nvidia} in NVIDIA and {gpfg_microsoft} in Microsoft.",
-            "The fund returned {gpfg_return_2025} in 2025, much of it from US technology. Under the fiscal rule about 3% of the fund's value may be spent each year, so AI profits abroad reach Norwegian schools and hospitals through the budget."
+            "At the end of 2025 it held {gpfg_tech_holdings} of technology shares, {gpfg_tech_share_equity} of its equity portfolio, including {gpfg_nvidia} in NVIDIA and {gpfg_microsoft} in Microsoft.",
+            "The fund returned {gpfg_return_2025} in 2025. Under the fiscal rule the budget may over time spend the expected real return, {fiscal_rule_pct} of the fund."
           ],
           "stats": [
             {
@@ -4528,7 +4499,7 @@
           ],
           "body": [
             "Tech industries added {va_hightech} in 2025; their {empjobs_hightech} employees earned on average {wage_hightech}, against {wage_total} across the economy.",
-            "{ai_firms_using_2025} of Norwegian firms with 10 or more employees used AI in 2025, up from {ai_firms_using_2024} a year earlier and well above the EU's {ai_firms_using_eu_2025}. In information and communication the share was {ai_firms_using_information_communication}.",
+            "{ai_firms_using_2025} of Norwegian firms with 10 or more employees used AI in 2025, up from {ai_firms_using_2024} a year earlier, against the EU's {ai_firms_using_eu_2025}. In information and communication the share was {ai_firms_using_information_communication}.",
             "Wages come back as income tax and employers' contributions, profits as company tax."
           ],
           "stats": [
@@ -4560,8 +4531,8 @@
             "rest-of-world"
           ],
           "body": [
-            "AI arrives mostly as a service. Norway bought {ict_services_imports} of information and IT services abroad in 2025, up {ict_services_imports_growth}, and imported computers, phones and telecom gear worth {hightech_goods_imports}.",
-            "Hydropower and a cool climate also bring AI investment in: Stargate Norway near Narvik is planned at {stargate_norway_mw} megawatts (company announcement)."
+            "Norway bought {ict_services_imports} of information and IT services abroad in 2025, up {ict_services_imports_growth}, and imported computers, phones and telecom gear worth {hightech_goods_imports}.",
+            "Stargate Norway near Narvik is planned at {stargate_norway_mw} megawatts (company announcement)."
           ],
           "stats": [
             {
@@ -4587,7 +4558,7 @@
           ],
           "body": [
             "By our estimate {ai_exposed_share_total} of workers, about {ai_exposed_persons_total} people, are in jobs highly exposed to AI. For most AI is more likely to help: {ai_helped_share_total} of all workers are likely helped and {ai_replace_share_total}, about {ai_replace_persons_total}, are exposed with a real risk of replacement.",
-            "Exposure is highest in information and communication ({ai_exposure_info_comm}) and finance ({ai_exposure_finance}), lowest in agriculture and fishing ({ai_exposure_agriculture}) and construction ({ai_exposure_construction}). Oil and gas ({ai_exposure_oil_gas}) employs many engineers."
+            "Exposure is highest in information and communication ({ai_exposure_info_comm}) and finance ({ai_exposure_finance}), lowest in agriculture and fishing ({ai_exposure_agriculture}) and construction ({ai_exposure_construction}). Oil and gas: {ai_exposure_oil_gas}."
           ],
           "stats": [
             {
@@ -5005,7 +4976,7 @@
             }
           ],
           "body": [
-            "Left out of the what-if totals: most value added here is imputed rent, which AI does not change."
+            "Left out of the what-if totals: {va_imputed_rent%va_real_estate} of value added here is imputed rent, which AI does not change."
           ]
         },
         "i-public": {
@@ -5024,7 +4995,7 @@
             }
           ],
           "body": [
-            "Most exposed jobs here are teachers, doctors and nurses, whom AI is more likely to help than replace. Left out of the what-if totals: public services are measured by what they cost, so time AI saves here does not show up as GDP."
+            "Exposed jobs here include teachers, doctors and nurses, whom the IMF framework counts as likely helped rather than at risk. Left out of the what-if totals: public services are measured by what they cost, so time AI saves here does not show up as GDP."
           ]
         },
         "i-oil": {
@@ -5043,7 +5014,7 @@
             }
           ],
           "body": [
-            "Engineers and other professionals are a large share of oil jobs. Shown but left out of the what-if totals: oil and gas value added is mostly resource rent, so a productivity gain in exposed jobs would not scale with it."
+            "Shown but left out of the what-if totals: oil and gas value added is mostly resource rent, so a productivity gain in exposed jobs would not scale with it."
           ]
         },
         "i-hightech": {
@@ -5065,7 +5036,7 @@
           "barText": "{ai_exposed_persons_total} workers in AI-exposed jobs · {ai_exposed_share_total}",
           "body": [
             "By our estimate, following the IMF's method, {ai_exposed_share_total} of workers are in jobs highly exposed to AI. For most, AI is more likely to help: {ai_helped_share_total} of all workers are likely helped and {ai_replace_share_total} are exposed with a real risk of replacement.",
-            "Women are more exposed than men ({ai_exposed_share_women} against {ai_exposed_share_men}), because more of them work as teachers, nurses and administrators."
+            "Women are more exposed than men ({ai_exposed_share_women} against {ai_exposed_share_men})."
           ],
           "stats": [
             {
@@ -5093,7 +5064,7 @@
         "government": {
           "barText": "Owns {gpfg_tech_holdings} of tech shares through the oil fund",
           "body": [
-            "The state is exposed to AI mostly as an investor: technology was {gpfg_tech_share_equity} of the oil fund's shares at the end of 2025. If AI profits keep rising, so do the fund and the 3% that may be spent each year; if AI shares fall, the budget feels it a year later."
+            "The state is exposed to AI mostly as an investor: technology was {gpfg_tech_share_equity} of the oil fund's shares at the end of 2025. The fund's value, and so what the fiscal rule allows the budget to spend, moves with these shares."
           ],
           "stats": [
             {
