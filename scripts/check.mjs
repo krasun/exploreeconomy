@@ -26,14 +26,17 @@ if(live){
 const queue=[...urls].sort().filter((_,i)=>slice===null||i%30===slice);
 const total=queue.length;
 const busy=new Set();
-let issues=0;
+let issues=0, restricted=0;
 async function check(url){
   const host=new URL(url).host;
   if(!live)busy.add(host);
   try{
     const res=await fetch(url,{signal:AbortSignal.timeout(20000),headers:{'User-Agent':'ExploreEconomy public link checker (+https://exploreeconomy.com/methodology)'}});
     if(!live)await res.body?.cancel();
-    if(!res.ok)throw Error('HTTP '+res.status);
+    if(!live && [401,403,429].includes(res.status)){
+      restricted++;
+      console.warn('Access restricted',res.status,url);
+    }else if(!res.ok)throw Error('HTTP '+res.status);
     if(live){
       const html=await res.text();
       if(res.url!==url||!html.includes('rel="canonical" href="'+url+'"')||/noindex/i.test(res.headers.get('x-robots-tag')||'')||/<meta name="robots" content="[^"]*noindex/i.test(html))throw Error('Check canonical or indexing');
@@ -50,5 +53,5 @@ async function work(){
   }
 }
 await Promise.all(Array.from({length:live?6:8},work));
-console.log({total,issues});
+console.log({total,issues,restricted});
 if(issues)process.exitCode=1;

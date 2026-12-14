@@ -179,3 +179,30 @@ test('supply tables reconcile foreign inputs and link the reverse pair',()=>{
     }
   }
 });
+
+test('published structured data is parseable and country downloads belong to the canonical dataset',()=>{
+  const urls=[...read('dist/sitemap.xml').matchAll(/<loc>(.*?)<\/loc>/g)].map(m=>m[1]);
+  for(const url of urls){
+    const slug=new URL(url).pathname.slice(1)||'index';
+    const ld=JSON.parse(html(slug).match(/<script[^>]*type="application\/ld\+json"[^>]*>(.*?)<\/script>/s)[1]);
+    assert.ok(ld.some(v=>v['@type']==='WebSite' && v['@context']==='https://schema.org'));
+    if(!countries.includes(slug))continue;
+    const dataset=ld.find(v=>v['@type']==='Dataset');
+    assert.equal(dataset.url,url);
+    assert.ok(dataset.name&&dataset.description&&dataset.temporalCoverage);
+    assert.deepEqual(dataset.distribution.map(d=>d.contentUrl),['csv','json'].map(f=>url+'/figures.'+f));
+  }
+});
+
+test('annual maps are year-specific and resident income uses the published population',()=>{
+  for(const slug of countries){
+    const data=JSON.parse(read('src/data/history/'+slug+'.json'));
+    for(const [year,row] of Object.entries(data.years)){
+      const map=html(slug+'/history/'+year+'/map');
+      assert.ok(map.includes('data-node="output"'));
+      assert.doesNotMatch(map,/\bNaN\b|\bundefined\b|\bInfinity\b/);
+      const gni=row['NY.GNP.MKTP.CD'],pop=row['SP.POP.TOTL'];
+      assert.equal(row.gni,gni!=null&&pop?gni/pop:null);
+    }
+  }
+});

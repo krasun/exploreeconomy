@@ -92,6 +92,12 @@ try {
   assert.ok(await page.locator('tbody tr:visible').count()<20);
   await page.locator('#maps summary').click();
   await page.frameLocator('iframe').first().locator('[data-node=government]').first().waitFor({state:'attached'});
+  await visit('/ireland/history/2023/map');
+  await page.locator('[data-node=output]').first().evaluate(n=>n.click());
+  assert.match(await page.locator('[data-panel-body]').innerText(),/GDP/);
+  await visit('/supply/germany');
+  await page.locator('input[type=range]').press('Home');
+  assert.match(await page.locator('#impact').innerText(),/€0/);
   await visit('/methodology');
   assert.ok(await page.evaluate(() => document.body.scrollWidth <= innerWidth && !!document.querySelector('h1')));
   assert.deepEqual(errors, []);
