@@ -18,7 +18,8 @@
         "In 2025 general government took in {general_government_total_revenue} and spent {general_government_total_expenditure}, a surplus of {general_government_surplus} ({general_government_surplus_pct_gni_star} of GNI*). Gross debt is {gross_public_debt}: {gross_public_debt_pct_gdp} of GDP, but {gross_public_debt_pct_gni_star} of GNI*, the measure of the domestic economy.",
         "Taxes and social contributions came to {total_tax_revenue}. Income tax and USC ({income_tax_on_wages}), corporation tax ({corporate_tax}) and VAT ({vat}) bring in most of it; PRSI social insurance adds {prsi_contributions}. Corporation tax alone is {corporate_tax%total_tax_revenue} of it.",
         "The Department of Finance reckons {excess_corporation_tax_2025} of 2025 corporation tax was a windfall the domestic economy does not explain. Without it the budget balance would have been {underlying_balance_excl_excess_ct_2025} ({underlying_balance_excl_excess_ct_pct_gni_2025} of GNI*, Fiscal Council): a deficit.",
-        "Part of the money is saved: the Future Ireland Fund held {future_ireland_fund_2025} at the end of 2025, and the Infrastructure, Climate and Nature Fund {icnf_2025}. The Apple state-aid case added {apple_state_aid_total} from escrow in 2024-25."
+        "Part of the money is saved: the Future Ireland Fund held {future_ireland_fund_2025} at the end of 2025, and the Infrastructure, Climate and Nature Fund {icnf_2025}. The Apple state-aid case added {apple_state_aid_total} from escrow in 2024-25.",
+        "The budget balance and debt interest are government totals. They do not identify individual lenders or interest recipients, so the map excludes them from bank flows."
       ],
       "stats": [
         {
@@ -44,6 +45,14 @@
         {
           "label": "Tax burden",
           "value": "{tax_burden_pct_gni_star} of GNI*"
+        },
+        {
+          "label": "Government interest paid (total)",
+          "value": "{government_interest_payments_total}"
+        },
+        {
+          "label": "Contribution to the Future Ireland Fund, 2025",
+          "value": "{future_ireland_fund_contribution_2025}"
         }
       ],
       "effects": [
@@ -618,7 +627,13 @@
       ],
       "flowsOf": "budget_interest",
       "w": 300,
-      "h": 196
+      "h": 196,
+      "stats": [
+        {
+          "label": "Public debt interest: interest to bondholders (2024)",
+          "value": "{split_interest_interest}"
+        }
+      ]
     },
     {
       "id": "b-windfall",
@@ -2642,20 +2657,6 @@
       "note": "Mortgages drawn down in 2025 (BPFI, all lenders, switching included). Irish banks held {household_mortgage_debt_banks} of mortgages at the end of 2025."
     },
     {
-      "id": "public-debt",
-      "from": "government:bottom@0.7",
-      "to": "banks:top@0.7",
-      "both": true,
-      "labelAt": 0.75,
-      "label": [
-        "interest {government_interest_payments_total};",
-        "saves in funds {future_ireland_fund_contribution_2025}"
-      ],
-      "value": "government_interest_payments_total",
-      "valueBack": "future_ireland_fund_contribution_2025",
-      "note": "Interest on the public debt in 2025 (gross debt {gross_public_debt}). In the other direction, the State put {future_ireland_fund_contribution_2025} into the Future Ireland Fund and {icnf_contribution_2025} into the Infrastructure, Climate and Nature Fund, both managed by the NTMA."
-    },
-    {
       "id": "business-credit",
       "from": "banks:right@0.2",
       "to": "businesses:bottom@0.25",
@@ -3067,28 +3068,6 @@
         "care bought {split_health_in_kind_care}"
       ],
       "note": "Care and medicines the HSE buys from GPs, pharmacies and private providers for patients (social transfers in kind, 2024)."
-    },
-    {
-      "id": "b-interest-to-banks",
-      "from": "b-interest:bottom@0.45",
-      "to": "banks:top@0.5",
-      "reveal": true,
-      "value": "split_interest_interest",
-      "label": [
-        "interest {split_interest_interest}"
-      ],
-      "note": "Interest paid to bondholders, 2024."
-    },
-    {
-      "id": "b-funds-banks",
-      "from": "b-funds:bottom@0.5",
-      "to": "banks:top@0.3",
-      "reveal": true,
-      "value": "future_ireland_fund_contribution_2025",
-      "label": [
-        "saved {future_ireland_fund_contribution_2025}"
-      ],
-      "note": "Exchequer contribution to the Future Ireland Fund in 2025, managed by the NTMA. The ICNF received {icnf_contribution_2025}."
     },
     {
       "id": "b-windfall-funds",
