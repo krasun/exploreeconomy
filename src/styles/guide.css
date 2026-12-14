@@ -29,3 +29,6 @@
 .guide details[open] > summary:has(.fig)::before { content:'▾'; }
 .guide summary .fig { float:none; margin-left:auto; flex:none; text-align:right; }
 @media(max-width:540px){ .guide summary:has(.fig) { flex-wrap:wrap; } .guide summary .fig { margin-left:24px; width:100%; text-align:left; font-weight:500; } }
+
+/* a card's first heading sits at the card's padding, not 34px further down */
+.guide .paper > h2:first-child, .guide .paper > h3:first-child { margin-top: 0; }
