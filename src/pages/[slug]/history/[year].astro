@@ -1,4 +1,5 @@
 ---
+import Trends from '../../../components/Trends.astro';
 import AnnualMap from '../../../components/AnnualMap.astro';
 import Income from '../../../components/Income.astro';
 import Base from '../../../layouts/Base.astro';
@@ -25,6 +26,7 @@ const previous = years[String(Number(year)-1)];
     <p>Annual series from the World Bank, ILOSTAT, Eurostat and IMF. World Bank links download the CSV series in a ZIP file. Use the {iso} row and {year} column. The current map uses separate national sources and may differ in period, definitions and revisions.</p>
     <nav aria-label="Choose year">{Object.keys(years).map(y=><a href={path+y} aria-current={y===year?'page':undefined}>{y}</a>)}</nav>
     <p><a href={path+year+'/map'}>Open the interactive {year} map →</a></p>
+    <Trends {slug} {year}/>
     <AnnualMap {slug} {year} />
     <Income {slug} {year} {title}/>
     <h2>Compare annual figures</h2>

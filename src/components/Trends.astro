@@ -1,0 +1,83 @@
+---
+import {annual,metrics,display,seriesURL} from '../lib/annual';
+const {slug,year}=Astro.props;
+const {iso,years}=annual(slug);
+const picks=['NY.GDP.PCAP.KD.ZG','NE.CON.PRVT.PC.KD.ZG','SL.UEM.TOTL.ZS','SI.POV.GINI','wealth','debt','housing','labour','NY.GDP.PCAP.PP.CD','NY.GNP.PCAP.PP.CD','NY.GDP.MKTP.KD.ZG'];
+const options=picks.filter(k=>Object.values(years).some(row=>row[k]!=null));
+const data=options.map(k=>{
+ const m=metrics.find(([key])=>key===k)![1];
+ const vals=Object.values(years).map(row=>row[k]);
+ const max=Math.max(0,...vals.map(v=>v??0)),min=Math.min(0,...vals.map(v=>v??0));
+ return {k,m,vals,at:(v:number)=>100*(v-min)/(max-min||1)};
+});
+const selected=years[year];
+const growth=selected[picks[0]],consumption=selected[picks[1]];
+const sectors=['NV.AGR.TOTL.CD','NV.IND.TOTL.CD','NV.SRV.TOTL.CD'];
+const mix=Object.entries(years).map(([y,r])=>{
+ const sum=sectors.reduce((n,k)=>n+(r[k]??0),0);
+ return {y,parts:sum&&sectors.every(k=>r[k]!=null&&r[k]>=0)?sectors.map(k=>r[k]!/sum*100):null};
+}).filter(r=>r.parts);
+---
+<section id="trends" class="paper">
+<h2>Growth and households</h2>
+{growth!=null && consumption!=null ? <p>In {year}, <a href={seriesURL(iso,picks[0],year)}>real output per person</a> changed by {display(growth,'%')}. <a href={seriesURL(iso,picks[1],year)}>Real household and nonprofit consumption per person</a> changed by {display(consumption,'%')}. The difference was {Math.abs(growth-consumption).toFixed(1)} percentage points. These averages cannot show who gained.</p>:<p>There is no matched consumption and output growth observation for this year. Select another series to explore the available years.</p>}
+<label>Trace a series <select id="trend">{data.map(({m,k})=><option value={k}>{m.title} · {m.unit}</option>)}</select></label>
+{data.map(({m,vals,at,k},i)=><figure hidden={i>0} data-series={k}>
+ <figcaption><a href={seriesURL(iso,k,year)}>{m.definition}</a>. Gaps indicate missing data.</figcaption>
+ <div class="chart">
+ {vals.map((v,j)=>{
+   const y=String(2010+j);
+   return <a class:list={{selected:y===year}} href={`/${slug}/history/${y}#trends`} title={y+' · '+display(v,m.unit)} aria-label={y+' '+display(v,m.unit)}>
+    {v!=null?<i style={{bottom:Math.min(at(v),at(0))+'%',height:Math.abs(at(v)-at(0))+'%',background:v<0?'#ba493e':'#1465b0'}}/>:<span>–</span>}
+    <b>{y.slice(2)}</b>
+   </a>
+ })}
+ </div>
+ <output>{year} · {display(selected[k],m.unit)} {m.unit}</output>
+</figure>)}
+{mix.length>1&&<div id="structure" data-mix={JSON.stringify(mix)}>
+ <h3>Composition of value added</h3>
+ <p>Each industry’s share of the combined value added of agriculture, industry and services at current prices. Only complete years appear.</p>
+ <div class="stack">{sectors.map(()=><i/>)}</div>
+ <p id="shares"></p>
+ <label>Year <input type="range" min="0" max={mix.length-1} value={mix.findIndex(r=>r.y===year)>=0?mix.findIndex(r=>r.y===year):mix.length-1}/></label>
+ <button type="button">Play years</button>
+</div>}
+</section>
+<style>
+select{max-width:100%}figure{margin:12px 0}.chart{height:170px;display:flex;gap:3px;margin:16px 0 34px}.chart a{flex:1;position:relative;display:flex;align-items:center;justify-content:center;background:#f4f6fa}.chart a:hover,.chart a.selected{outline:2px solid #334c72}.chart i{position:absolute;width:100%;min-height:1px}.chart b{position:absolute;bottom:-23px;font-size:11px}.stack{display:flex}.stack i{height:20px;background:#168266}.stack i+i{background:#225dad}.stack i:last-child{background:#8053ad}button{padding:8px 14px;background:#124580;color:white;border-radius:8px;cursor:pointer}input{vertical-align:middle;max-width:55%}h3{margin-top:25px!important}
+@media(prefers-reduced-motion:no-preference){.stack i{transition:width .5s}}
+</style>
+<script>
+const choose=document.querySelector<HTMLSelectElement>('#trend')!;
+const query=new URLSearchParams(location.search);
+if([...choose.options].some(o=>o.value===query.get('series')))choose.value=query.get('series')!;
+function refresh(){
+ for(const f of document.querySelectorAll<HTMLElement>('[data-series]')){
+   f.hidden=f.dataset.series!==choose.value;
+   if(!f.hidden)for(const a of f.querySelectorAll('a.chart-link, .chart a')){
+     const link=a as HTMLAnchorElement;link.search='?series='+encodeURIComponent(choose.value);
+     link.onfocus=link.onmouseenter=()=>f.querySelector('output')!.textContent=link.title;
+   }
+ }
+}
+choose.onchange=refresh;refresh();
+const box=document.getElementById('structure');
+if(box){
+ const mix=JSON.parse(box.dataset.mix!),range=box.querySelector('input')!,button=box.querySelector('button')!;
+ const draw=()=>{
+   const {y,parts}=mix[+range.value];
+   box.querySelectorAll('i').forEach((bar,i)=>bar.style.width=parts[i]+'%');
+   box.querySelector('p#shares')!.textContent=y+' · '+['Agriculture','Industry','Services'].map((s,i)=>s+' '+parts[i].toFixed(1)+'%').join(' · ');
+ };
+ let timer=0;
+ function stop(){clearInterval(timer);timer=0;button.textContent='Play years'}
+ range.oninput=()=>{stop();draw()};
+ button.onclick=()=>{
+   if(timer){stop();return}
+   range.value='0'; draw();button.textContent='Pause';
+   timer=window.setInterval(()=>{range.stepUp();draw();if(range.value===range.max)stop()},900);
+ };
+ draw();
+}
+</script>
