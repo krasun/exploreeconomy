@@ -13,7 +13,7 @@ await ctx.route('**/*',route=>{
 });
 try{
  const page=await ctx.newPage();
- for(const path of ['/','/network','/compare','/ireland/history/2024','/ireland/history/2024/map','/supply/germany','/ar/united-arab-emirates','/united-arab-emirates','/austria','/trade/taiwan','/taiwan/read']){
+ for(const path of ['/','/network','/compare','/ireland/history/2024','/ireland/history/2024/map','/supply/germany','/ar/united-arab-emirates','/united-arab-emirates','/austria','/trade/taiwan','/taiwan/read','/he','/finland/data','/methodology','/404','/trade/germany','/vietnam','/india/read']){
   const res=await page.goto('https://exploreeconomy.test'+path);
   const body=await res.body();
   const metrics=await page.evaluate(()=>({ms:Math.round(performance.now()),overflow:document.documentElement.scrollWidth>innerWidth}));

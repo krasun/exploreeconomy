@@ -85,9 +85,19 @@ try {
   assert.equal(await page.locator('#pct').innerText(),'100%');
   await visit('/ar/united-arab-emirates');
   assert.equal(await page.locator('html').getAttribute('dir'),'rtl');
+  await page.selectOption('#explore select','india');
+  assert.equal(await page.locator('#explore [data-peer]').last().textContent(),await page.locator('#explore option:checked').textContent());
+  const gain=await page.locator('#explore output').textContent();
+  await page.locator('#explore input').first().press('Home');
+  assert.notEqual(await page.locator('#explore output').textContent(),gain);
   await visit('/he');
   await visit('/zh/japan');
   await visit('/ireland/history/2024');
+  await page.selectOption('#trend','wealth');
+  assert.equal(await page.locator('#trends figure:visible').getAttribute('data-series'),'wealth');
+  await page.locator('#structure button').click();
+  assert.equal(await page.locator('#structure button').textContent(),'Pause');
+  await page.locator('#structure button').click();
   await visit('/compare?left=ireland&right=singapore&focus=income');
   assert.ok(await page.locator('tbody tr:visible').count()<20);
   await page.locator('#maps summary').click();
@@ -97,6 +107,7 @@ try {
   await page.locator('[data-sheet-toggle]').click();
   assert.match(await page.locator('[data-panel-body]').innerText(),/GDP/);
   await visit('/supply/germany');
+  await page.locator('#rounds').fill('20');
   await page.locator('input[type=range]').press('Home');
   assert.match(await page.locator('#impact').innerText(),/€0/);
   await visit('/methodology');
