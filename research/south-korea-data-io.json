@@ -1,0 +1,974 @@
+{
+  "area": "io",
+  "figures": {
+    "io_import_content_private_consumption": {
+      "label": "Import content of household consumption (direct + indirect), I-O 2024",
+      "value": 25.3881,
+      "unit": "percent",
+      "source": "Bank of Korea, 2024 input-output table (annual extended table, 33 sectors, producer prices; released Sep 2026) via ECOS: 271Y110 total transactions, 271Y112 production, 271Y113 import, 271Y114 value-added and 271Y115 total-worker requirement coefficients",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/271Y113/A/2024/2024/9090/9590",
+      "note": "Computed here from the 2024 table: final demand for household consumption by product (1,245.2 ₩tn at producer prices), split into imported and domestic parts with each product's import share of total demand (the table has no separate import matrix in ECOS), then multiplied by the requirement coefficients. Direct imports 8.0% + imports induced through supply chains 17.3%",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "io_domestic_va_share_private_consumption": {
+      "label": "Domestic value added in household consumption, I-O 2024",
+      "value": 74.6119,
+      "unit": "percent",
+      "source": "Bank of Korea, 2024 input-output table (annual extended table, 33 sectors, producer prices; released Sep 2026) via ECOS: 271Y110 total transactions, 271Y112 production, 271Y113 import, 271Y114 value-added and 271Y115 total-worker requirement coefficients",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/271Y114/A/2024/2024/9090/9590",
+      "note": "Computed here from the 2024 table: final demand for household consumption by product (1,245.2 ₩tn at producer prices), split into imported and domestic parts with each product's import share of total demand (the table has no separate import matrix in ECOS), then multiplied by the requirement coefficients. Value-added requirement coefficients × domestic final demand ÷ total",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "io_compensation_share_private_consumption": {
+      "label": "Compensation of employees per won of household consumption, I-O 2024",
+      "value": 32.275,
+      "unit": "percent",
+      "source": "Bank of Korea, 2024 input-output table (annual extended table, 33 sectors, producer prices; released Sep 2026) via ECOS: 271Y110 total transactions, 271Y112 production, 271Y113 import, 271Y114 value-added and 271Y115 total-worker requirement coefficients",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/271Y112/A/2024/2024/9090/A",
+      "note": "Computed here from the 2024 table: final demand for household consumption by product (1,245.2 ₩tn at producer prices), split into imported and domestic parts with each product's import share of total demand (the table has no separate import matrix in ECOS), then multiplied by the requirement coefficients. Production requirement (Leontief) coefficients × each industry's compensation ÷ output",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "io_jobs_per_bn_private_consumption": {
+      "label": "Jobs per ₩1bn of household consumption, I-O 2024",
+      "value": 8.4679,
+      "unit": "jobs per ₩1bn",
+      "source": "Bank of Korea, 2024 input-output table (annual extended table, 33 sectors, producer prices; released Sep 2026) via ECOS: 271Y110 total transactions, 271Y112 production, 271Y113 import, 271Y114 value-added and 271Y115 total-worker requirement coefficients",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/271Y115/A/2024/2024/9090/9590",
+      "note": "Computed here from the 2024 table: final demand for household consumption by product (1,245.2 ₩tn at producer prices), split into imported and domestic parts with each product's import share of total demand (the table has no separate import matrix in ECOS), then multiplied by the requirement coefficients. Total-worker requirement coefficients (persons per ₩1bn, employees and self-employed) × domestic final demand ÷ total. Jobs per US$1m ≈ this × 1.42",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "io_import_content_government_consumption": {
+      "label": "Import content of government consumption (direct + indirect), I-O 2024",
+      "value": 11.808,
+      "unit": "percent",
+      "source": "Bank of Korea, 2024 input-output table (annual extended table, 33 sectors, producer prices; released Sep 2026) via ECOS: 271Y110 total transactions, 271Y112 production, 271Y113 import, 271Y114 value-added and 271Y115 total-worker requirement coefficients",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/271Y113/A/2024/2024/9090/9590",
+      "note": "Computed here from the 2024 table: final demand for government consumption by product (447.5 ₩tn at producer prices), split into imported and domestic parts with each product's import share of total demand (the table has no separate import matrix in ECOS), then multiplied by the requirement coefficients. Direct imports 0.6% + imports induced through supply chains 11.2%",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "io_domestic_va_share_government_consumption": {
+      "label": "Domestic value added in government consumption, I-O 2024",
+      "value": 88.192,
+      "unit": "percent",
+      "source": "Bank of Korea, 2024 input-output table (annual extended table, 33 sectors, producer prices; released Sep 2026) via ECOS: 271Y110 total transactions, 271Y112 production, 271Y113 import, 271Y114 value-added and 271Y115 total-worker requirement coefficients",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/271Y114/A/2024/2024/9090/9590",
+      "note": "Computed here from the 2024 table: final demand for government consumption by product (447.5 ₩tn at producer prices), split into imported and domestic parts with each product's import share of total demand (the table has no separate import matrix in ECOS), then multiplied by the requirement coefficients. Value-added requirement coefficients × domestic final demand ÷ total",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "io_compensation_share_government_consumption": {
+      "label": "Compensation of employees per won of government consumption, I-O 2024",
+      "value": 54.7107,
+      "unit": "percent",
+      "source": "Bank of Korea, 2024 input-output table (annual extended table, 33 sectors, producer prices; released Sep 2026) via ECOS: 271Y110 total transactions, 271Y112 production, 271Y113 import, 271Y114 value-added and 271Y115 total-worker requirement coefficients",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/271Y112/A/2024/2024/9090/A",
+      "note": "Computed here from the 2024 table: final demand for government consumption by product (447.5 ₩tn at producer prices), split into imported and domestic parts with each product's import share of total demand (the table has no separate import matrix in ECOS), then multiplied by the requirement coefficients. Production requirement (Leontief) coefficients × each industry's compensation ÷ output",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "io_jobs_per_bn_government_consumption": {
+      "label": "Jobs per ₩1bn of government consumption, I-O 2024",
+      "value": 10.6616,
+      "unit": "jobs per ₩1bn",
+      "source": "Bank of Korea, 2024 input-output table (annual extended table, 33 sectors, producer prices; released Sep 2026) via ECOS: 271Y110 total transactions, 271Y112 production, 271Y113 import, 271Y114 value-added and 271Y115 total-worker requirement coefficients",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/271Y115/A/2024/2024/9090/9590",
+      "note": "Computed here from the 2024 table: final demand for government consumption by product (447.5 ₩tn at producer prices), split into imported and domestic parts with each product's import share of total demand (the table has no separate import matrix in ECOS), then multiplied by the requirement coefficients. Total-worker requirement coefficients (persons per ₩1bn, employees and self-employed) × domestic final demand ÷ total. Jobs per US$1m ≈ this × 1.42",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "io_import_content_investment": {
+      "label": "Import content of fixed investment (direct + indirect), I-O 2024",
+      "value": 27.6268,
+      "unit": "percent",
+      "source": "Bank of Korea, 2024 input-output table (annual extended table, 33 sectors, producer prices; released Sep 2026) via ECOS: 271Y110 total transactions, 271Y112 production, 271Y113 import, 271Y114 value-added and 271Y115 total-worker requirement coefficients",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/271Y113/A/2024/2024/9090/9590",
+      "note": "Computed here from the 2024 table: final demand for fixed investment by product (773.5 ₩tn at producer prices), split into imported and domestic parts with each product's import share of total demand (the table has no separate import matrix in ECOS), then multiplied by the requirement coefficients. Direct imports 8.2% + imports induced through supply chains 19.4%",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "io_domestic_va_share_investment": {
+      "label": "Domestic value added in fixed investment, I-O 2024",
+      "value": 72.3732,
+      "unit": "percent",
+      "source": "Bank of Korea, 2024 input-output table (annual extended table, 33 sectors, producer prices; released Sep 2026) via ECOS: 271Y110 total transactions, 271Y112 production, 271Y113 import, 271Y114 value-added and 271Y115 total-worker requirement coefficients",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/271Y114/A/2024/2024/9090/9590",
+      "note": "Computed here from the 2024 table: final demand for fixed investment by product (773.5 ₩tn at producer prices), split into imported and domestic parts with each product's import share of total demand (the table has no separate import matrix in ECOS), then multiplied by the requirement coefficients. Value-added requirement coefficients × domestic final demand ÷ total",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "io_compensation_share_investment": {
+      "label": "Compensation of employees per won of fixed investment, I-O 2024",
+      "value": 38.7374,
+      "unit": "percent",
+      "source": "Bank of Korea, 2024 input-output table (annual extended table, 33 sectors, producer prices; released Sep 2026) via ECOS: 271Y110 total transactions, 271Y112 production, 271Y113 import, 271Y114 value-added and 271Y115 total-worker requirement coefficients",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/271Y112/A/2024/2024/9090/A",
+      "note": "Computed here from the 2024 table: final demand for fixed investment by product (773.5 ₩tn at producer prices), split into imported and domestic parts with each product's import share of total demand (the table has no separate import matrix in ECOS), then multiplied by the requirement coefficients. Production requirement (Leontief) coefficients × each industry's compensation ÷ output",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "io_jobs_per_bn_investment": {
+      "label": "Jobs per ₩1bn of fixed investment, I-O 2024",
+      "value": 6.953,
+      "unit": "jobs per ₩1bn",
+      "source": "Bank of Korea, 2024 input-output table (annual extended table, 33 sectors, producer prices; released Sep 2026) via ECOS: 271Y110 total transactions, 271Y112 production, 271Y113 import, 271Y114 value-added and 271Y115 total-worker requirement coefficients",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/271Y115/A/2024/2024/9090/9590",
+      "note": "Computed here from the 2024 table: final demand for fixed investment by product (773.5 ₩tn at producer prices), split into imported and domestic parts with each product's import share of total demand (the table has no separate import matrix in ECOS), then multiplied by the requirement coefficients. Total-worker requirement coefficients (persons per ₩1bn, employees and self-employed) × domestic final demand ÷ total. Jobs per US$1m ≈ this × 1.42",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "io_import_content_exports": {
+      "label": "Import content of exports (direct + indirect), I-O 2024",
+      "value": 37.4148,
+      "unit": "percent",
+      "source": "Bank of Korea, 2024 input-output table (annual extended table, 33 sectors, producer prices; released Sep 2026) via ECOS: 271Y110 total transactions, 271Y112 production, 271Y113 import, 271Y114 value-added and 271Y115 total-worker requirement coefficients",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/271Y113/A/2024/2024/9090/9590",
+      "note": "Computed here from the 2024 table: final demand for exports by product (1,146.6 ₩tn at producer prices), split into imported and domestic parts with each product's import share of total demand (the table has no separate import matrix in ECOS), then multiplied by the requirement coefficients. Exports are treated as wholly domestic output (re-exports are small in Korea), so only imports induced through supply chains count. Direct imports 0.0% + imports induced through supply chains 37.4%",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "io_domestic_va_share_exports": {
+      "label": "Domestic value added in exports, I-O 2024",
+      "value": 62.5852,
+      "unit": "percent",
+      "source": "Bank of Korea, 2024 input-output table (annual extended table, 33 sectors, producer prices; released Sep 2026) via ECOS: 271Y110 total transactions, 271Y112 production, 271Y113 import, 271Y114 value-added and 271Y115 total-worker requirement coefficients",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/271Y114/A/2024/2024/9090/9590",
+      "note": "Computed here from the 2024 table: final demand for exports by product (1,146.6 ₩tn at producer prices), split into imported and domestic parts with each product's import share of total demand (the table has no separate import matrix in ECOS), then multiplied by the requirement coefficients. Exports are treated as wholly domestic output (re-exports are small in Korea), so only imports induced through supply chains count. Value-added requirement coefficients × domestic final demand ÷ total",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "io_compensation_share_exports": {
+      "label": "Compensation of employees per won of exports, I-O 2024",
+      "value": 26.5695,
+      "unit": "percent",
+      "source": "Bank of Korea, 2024 input-output table (annual extended table, 33 sectors, producer prices; released Sep 2026) via ECOS: 271Y110 total transactions, 271Y112 production, 271Y113 import, 271Y114 value-added and 271Y115 total-worker requirement coefficients",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/271Y112/A/2024/2024/9090/A",
+      "note": "Computed here from the 2024 table: final demand for exports by product (1,146.6 ₩tn at producer prices), split into imported and domestic parts with each product's import share of total demand (the table has no separate import matrix in ECOS), then multiplied by the requirement coefficients. Exports are treated as wholly domestic output (re-exports are small in Korea), so only imports induced through supply chains count. Production requirement (Leontief) coefficients × each industry's compensation ÷ output",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "io_jobs_per_bn_exports": {
+      "label": "Jobs per ₩1bn of exports, I-O 2024",
+      "value": 5.042,
+      "unit": "jobs per ₩1bn",
+      "source": "Bank of Korea, 2024 input-output table (annual extended table, 33 sectors, producer prices; released Sep 2026) via ECOS: 271Y110 total transactions, 271Y112 production, 271Y113 import, 271Y114 value-added and 271Y115 total-worker requirement coefficients",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/271Y115/A/2024/2024/9090/9590",
+      "note": "Computed here from the 2024 table: final demand for exports by product (1,146.6 ₩tn at producer prices), split into imported and domestic parts with each product's import share of total demand (the table has no separate import matrix in ECOS), then multiplied by the requirement coefficients. Exports are treated as wholly domestic output (re-exports are small in Korea), so only imports induced through supply chains count. Total-worker requirement coefficients (persons per ₩1bn, employees and self-employed) × domestic final demand ÷ total. Jobs per US$1m ≈ this × 1.42",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "io_import_content_industry_manufacturing": {
+      "label": "Manufacturing: total import content, I-O 2024",
+      "value": 39.3871,
+      "unit": "percent",
+      "source": "Bank of Korea, 2024 input-output table (annual extended table, 33 sectors, producer prices; released Sep 2026) via ECOS: 271Y110 total transactions, 271Y112 production, 271Y113 import, 271Y114 value-added and 271Y115 total-worker requirement coefficients",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/271Y113/A/2024/2024/9090/9590",
+      "note": "Column sum of import requirement coefficients. Weighted by output of sectors C01, C02, C03, C04, C05, C06, C07, C08, C09, C10, C11, C12, C13, C14. Per unit of final demand for this sector's (domestically produced) output, supply chains included.",
+      "derived": true,
+      "tier": "official"
+    },
+    "io_domestic_va_share_industry_manufacturing": {
+      "label": "Manufacturing: domestic value added per won of final demand, I-O 2024",
+      "value": 60.6129,
+      "unit": "percent",
+      "source": "Bank of Korea, 2024 input-output table (annual extended table, 33 sectors, producer prices; released Sep 2026) via ECOS: 271Y110 total transactions, 271Y112 production, 271Y113 import, 271Y114 value-added and 271Y115 total-worker requirement coefficients",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/271Y114/A/2024/2024/9090/9590",
+      "note": "Column sum of value-added requirement coefficients. Weighted by output of sectors C01, C02, C03, C04, C05, C06, C07, C08, C09, C10, C11, C12, C13, C14. Per unit of final demand for this sector's (domestically produced) output, supply chains included.",
+      "derived": true,
+      "tier": "official"
+    },
+    "io_compensation_share_industry_manufacturing": {
+      "label": "Manufacturing: compensation of employees per won of final demand, I-O 2024",
+      "value": 26.0284,
+      "unit": "percent",
+      "source": "Bank of Korea, 2024 input-output table (annual extended table, 33 sectors, producer prices; released Sep 2026) via ECOS: 271Y110 total transactions, 271Y112 production, 271Y113 import, 271Y114 value-added and 271Y115 total-worker requirement coefficients",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/271Y112/A/2024/2024/9090/A",
+      "note": "Leontief column × compensation ÷ output by industry. Weighted by output of sectors C01, C02, C03, C04, C05, C06, C07, C08, C09, C10, C11, C12, C13, C14. Per unit of final demand for this sector's (domestically produced) output, supply chains included.",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "io_jobs_per_bn_industry_manufacturing": {
+      "label": "Manufacturing: jobs per ₩1bn of final demand, I-O 2024",
+      "value": 4.7953,
+      "unit": "jobs per ₩1bn",
+      "source": "Bank of Korea, 2024 input-output table (annual extended table, 33 sectors, producer prices; released Sep 2026) via ECOS: 271Y110 total transactions, 271Y112 production, 271Y113 import, 271Y114 value-added and 271Y115 total-worker requirement coefficients",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/271Y115/A/2024/2024/9090/9590",
+      "note": "Column sum of total-worker requirement coefficients. Weighted by output of sectors C01, C02, C03, C04, C05, C06, C07, C08, C09, C10, C11, C12, C13, C14. Per unit of final demand for this sector's (domestically produced) output, supply chains included.",
+      "derived": true,
+      "tier": "official"
+    },
+    "io_output_multiplier_industry_manufacturing": {
+      "label": "Manufacturing: Type I output multiplier, I-O 2024",
+      "value": 1.948,
+      "unit": "ratio",
+      "source": "Bank of Korea, 2024 input-output table (annual extended table, 33 sectors, producer prices; released Sep 2026) via ECOS: 271Y110 total transactions, 271Y112 production, 271Y113 import, 271Y114 value-added and 271Y115 total-worker requirement coefficients",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/271Y112/A/2024/2024/9090/A",
+      "note": "Column sum of production requirement coefficients. Weighted by output of sectors C01, C02, C03, C04, C05, C06, C07, C08, C09, C10, C11, C12, C13, C14. Per unit of final demand for this sector's (domestically produced) output, supply chains included.",
+      "derived": true,
+      "tier": "official"
+    },
+    "io_import_content_industry_chips_electronics": {
+      "label": "Computers, electronic and optical equipment (chips): total import content, I-O 2024",
+      "value": 39.2863,
+      "unit": "percent",
+      "source": "Bank of Korea, 2024 input-output table (annual extended table, 33 sectors, producer prices; released Sep 2026) via ECOS: 271Y110 total transactions, 271Y112 production, 271Y113 import, 271Y114 value-added and 271Y115 total-worker requirement coefficients",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/271Y113/A/2024/2024/9090/9590",
+      "note": "Column sum of import requirement coefficients. Per unit of final demand for this sector's (domestically produced) output, supply chains included.",
+      "derived": true,
+      "tier": "official"
+    },
+    "io_domestic_va_share_industry_chips_electronics": {
+      "label": "Computers, electronic and optical equipment (chips): domestic value added per won of final demand, I-O 2024",
+      "value": 60.7137,
+      "unit": "percent",
+      "source": "Bank of Korea, 2024 input-output table (annual extended table, 33 sectors, producer prices; released Sep 2026) via ECOS: 271Y110 total transactions, 271Y112 production, 271Y113 import, 271Y114 value-added and 271Y115 total-worker requirement coefficients",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/271Y114/A/2024/2024/9090/9590",
+      "note": "Column sum of value-added requirement coefficients. Per unit of final demand for this sector's (domestically produced) output, supply chains included.",
+      "derived": true,
+      "tier": "official"
+    },
+    "io_compensation_share_industry_chips_electronics": {
+      "label": "Computers, electronic and optical equipment (chips): compensation of employees per won of final demand, I-O 2024",
+      "value": 20.5487,
+      "unit": "percent",
+      "source": "Bank of Korea, 2024 input-output table (annual extended table, 33 sectors, producer prices; released Sep 2026) via ECOS: 271Y110 total transactions, 271Y112 production, 271Y113 import, 271Y114 value-added and 271Y115 total-worker requirement coefficients",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/271Y112/A/2024/2024/9090/A",
+      "note": "Leontief column × compensation ÷ output by industry. Per unit of final demand for this sector's (domestically produced) output, supply chains included.",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "io_jobs_per_bn_industry_chips_electronics": {
+      "label": "Computers, electronic and optical equipment (chips): jobs per ₩1bn of final demand, I-O 2024",
+      "value": 2.8685,
+      "unit": "jobs per ₩1bn",
+      "source": "Bank of Korea, 2024 input-output table (annual extended table, 33 sectors, producer prices; released Sep 2026) via ECOS: 271Y110 total transactions, 271Y112 production, 271Y113 import, 271Y114 value-added and 271Y115 total-worker requirement coefficients",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/271Y115/A/2024/2024/9090/9590",
+      "note": "Column sum of total-worker requirement coefficients. Per unit of final demand for this sector's (domestically produced) output, supply chains included.",
+      "derived": true,
+      "tier": "official"
+    },
+    "io_output_multiplier_industry_chips_electronics": {
+      "label": "Computers, electronic and optical equipment (chips): Type I output multiplier, I-O 2024",
+      "value": 1.614,
+      "unit": "ratio",
+      "source": "Bank of Korea, 2024 input-output table (annual extended table, 33 sectors, producer prices; released Sep 2026) via ECOS: 271Y110 total transactions, 271Y112 production, 271Y113 import, 271Y114 value-added and 271Y115 total-worker requirement coefficients",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/271Y112/A/2024/2024/9090/A",
+      "note": "Column sum of production requirement coefficients. Per unit of final demand for this sector's (domestically produced) output, supply chains included.",
+      "derived": true,
+      "tier": "official"
+    },
+    "io_import_content_industry_cars_ships": {
+      "label": "Transport equipment (cars, ships): total import content, I-O 2024",
+      "value": 34.4415,
+      "unit": "percent",
+      "source": "Bank of Korea, 2024 input-output table (annual extended table, 33 sectors, producer prices; released Sep 2026) via ECOS: 271Y110 total transactions, 271Y112 production, 271Y113 import, 271Y114 value-added and 271Y115 total-worker requirement coefficients",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/271Y113/A/2024/2024/9090/9590",
+      "note": "Column sum of import requirement coefficients. Per unit of final demand for this sector's (domestically produced) output, supply chains included.",
+      "derived": true,
+      "tier": "official"
+    },
+    "io_domestic_va_share_industry_cars_ships": {
+      "label": "Transport equipment (cars, ships): domestic value added per won of final demand, I-O 2024",
+      "value": 65.5585,
+      "unit": "percent",
+      "source": "Bank of Korea, 2024 input-output table (annual extended table, 33 sectors, producer prices; released Sep 2026) via ECOS: 271Y110 total transactions, 271Y112 production, 271Y113 import, 271Y114 value-added and 271Y115 total-worker requirement coefficients",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/271Y114/A/2024/2024/9090/9590",
+      "note": "Column sum of value-added requirement coefficients. Per unit of final demand for this sector's (domestically produced) output, supply chains included.",
+      "derived": true,
+      "tier": "official"
+    },
+    "io_compensation_share_industry_cars_ships": {
+      "label": "Transport equipment (cars, ships): compensation of employees per won of final demand, I-O 2024",
+      "value": 27.5253,
+      "unit": "percent",
+      "source": "Bank of Korea, 2024 input-output table (annual extended table, 33 sectors, producer prices; released Sep 2026) via ECOS: 271Y110 total transactions, 271Y112 production, 271Y113 import, 271Y114 value-added and 271Y115 total-worker requirement coefficients",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/271Y112/A/2024/2024/9090/A",
+      "note": "Leontief column × compensation ÷ output by industry. Per unit of final demand for this sector's (domestically produced) output, supply chains included.",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "io_jobs_per_bn_industry_cars_ships": {
+      "label": "Transport equipment (cars, ships): jobs per ₩1bn of final demand, I-O 2024",
+      "value": 4.7686,
+      "unit": "jobs per ₩1bn",
+      "source": "Bank of Korea, 2024 input-output table (annual extended table, 33 sectors, producer prices; released Sep 2026) via ECOS: 271Y110 total transactions, 271Y112 production, 271Y113 import, 271Y114 value-added and 271Y115 total-worker requirement coefficients",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/271Y115/A/2024/2024/9090/9590",
+      "note": "Column sum of total-worker requirement coefficients. Per unit of final demand for this sector's (domestically produced) output, supply chains included.",
+      "derived": true,
+      "tier": "official"
+    },
+    "io_output_multiplier_industry_cars_ships": {
+      "label": "Transport equipment (cars, ships): Type I output multiplier, I-O 2024",
+      "value": 2.3559,
+      "unit": "ratio",
+      "source": "Bank of Korea, 2024 input-output table (annual extended table, 33 sectors, producer prices; released Sep 2026) via ECOS: 271Y110 total transactions, 271Y112 production, 271Y113 import, 271Y114 value-added and 271Y115 total-worker requirement coefficients",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/271Y112/A/2024/2024/9090/A",
+      "note": "Column sum of production requirement coefficients. Per unit of final demand for this sector's (domestically produced) output, supply chains included.",
+      "derived": true,
+      "tier": "official"
+    },
+    "io_import_content_industry_chemicals": {
+      "label": "Chemical products: total import content, I-O 2024",
+      "value": 43.6114,
+      "unit": "percent",
+      "source": "Bank of Korea, 2024 input-output table (annual extended table, 33 sectors, producer prices; released Sep 2026) via ECOS: 271Y110 total transactions, 271Y112 production, 271Y113 import, 271Y114 value-added and 271Y115 total-worker requirement coefficients",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/271Y113/A/2024/2024/9090/9590",
+      "note": "Column sum of import requirement coefficients. Per unit of final demand for this sector's (domestically produced) output, supply chains included.",
+      "derived": true,
+      "tier": "official"
+    },
+    "io_domestic_va_share_industry_chemicals": {
+      "label": "Chemical products: domestic value added per won of final demand, I-O 2024",
+      "value": 56.3886,
+      "unit": "percent",
+      "source": "Bank of Korea, 2024 input-output table (annual extended table, 33 sectors, producer prices; released Sep 2026) via ECOS: 271Y110 total transactions, 271Y112 production, 271Y113 import, 271Y114 value-added and 271Y115 total-worker requirement coefficients",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/271Y114/A/2024/2024/9090/9590",
+      "note": "Column sum of value-added requirement coefficients. Per unit of final demand for this sector's (domestically produced) output, supply chains included.",
+      "derived": true,
+      "tier": "official"
+    },
+    "io_compensation_share_industry_chemicals": {
+      "label": "Chemical products: compensation of employees per won of final demand, I-O 2024",
+      "value": 23.0512,
+      "unit": "percent",
+      "source": "Bank of Korea, 2024 input-output table (annual extended table, 33 sectors, producer prices; released Sep 2026) via ECOS: 271Y110 total transactions, 271Y112 production, 271Y113 import, 271Y114 value-added and 271Y115 total-worker requirement coefficients",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/271Y112/A/2024/2024/9090/A",
+      "note": "Leontief column × compensation ÷ output by industry. Per unit of final demand for this sector's (domestically produced) output, supply chains included.",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "io_jobs_per_bn_industry_chemicals": {
+      "label": "Chemical products: jobs per ₩1bn of final demand, I-O 2024",
+      "value": 4.0137,
+      "unit": "jobs per ₩1bn",
+      "source": "Bank of Korea, 2024 input-output table (annual extended table, 33 sectors, producer prices; released Sep 2026) via ECOS: 271Y110 total transactions, 271Y112 production, 271Y113 import, 271Y114 value-added and 271Y115 total-worker requirement coefficients",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/271Y115/A/2024/2024/9090/9590",
+      "note": "Column sum of total-worker requirement coefficients. Per unit of final demand for this sector's (domestically produced) output, supply chains included.",
+      "derived": true,
+      "tier": "official"
+    },
+    "io_output_multiplier_industry_chemicals": {
+      "label": "Chemical products: Type I output multiplier, I-O 2024",
+      "value": 1.8986,
+      "unit": "ratio",
+      "source": "Bank of Korea, 2024 input-output table (annual extended table, 33 sectors, producer prices; released Sep 2026) via ECOS: 271Y110 total transactions, 271Y112 production, 271Y113 import, 271Y114 value-added and 271Y115 total-worker requirement coefficients",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/271Y112/A/2024/2024/9090/A",
+      "note": "Column sum of production requirement coefficients. Per unit of final demand for this sector's (domestically produced) output, supply chains included.",
+      "derived": true,
+      "tier": "official"
+    },
+    "io_import_content_industry_construction": {
+      "label": "Construction: total import content, I-O 2024",
+      "value": 19.8267,
+      "unit": "percent",
+      "source": "Bank of Korea, 2024 input-output table (annual extended table, 33 sectors, producer prices; released Sep 2026) via ECOS: 271Y110 total transactions, 271Y112 production, 271Y113 import, 271Y114 value-added and 271Y115 total-worker requirement coefficients",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/271Y113/A/2024/2024/9090/9590",
+      "note": "Column sum of import requirement coefficients. Per unit of final demand for this sector's (domestically produced) output, supply chains included.",
+      "derived": true,
+      "tier": "official"
+    },
+    "io_domestic_va_share_industry_construction": {
+      "label": "Construction: domestic value added per won of final demand, I-O 2024",
+      "value": 80.1733,
+      "unit": "percent",
+      "source": "Bank of Korea, 2024 input-output table (annual extended table, 33 sectors, producer prices; released Sep 2026) via ECOS: 271Y110 total transactions, 271Y112 production, 271Y113 import, 271Y114 value-added and 271Y115 total-worker requirement coefficients",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/271Y114/A/2024/2024/9090/9590",
+      "note": "Column sum of value-added requirement coefficients. Per unit of final demand for this sector's (domestically produced) output, supply chains included.",
+      "derived": true,
+      "tier": "official"
+    },
+    "io_compensation_share_industry_construction": {
+      "label": "Construction: compensation of employees per won of final demand, I-O 2024",
+      "value": 50.0039,
+      "unit": "percent",
+      "source": "Bank of Korea, 2024 input-output table (annual extended table, 33 sectors, producer prices; released Sep 2026) via ECOS: 271Y110 total transactions, 271Y112 production, 271Y113 import, 271Y114 value-added and 271Y115 total-worker requirement coefficients",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/271Y112/A/2024/2024/9090/A",
+      "note": "Leontief column × compensation ÷ output by industry. Per unit of final demand for this sector's (domestically produced) output, supply chains included.",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "io_jobs_per_bn_industry_construction": {
+      "label": "Construction: jobs per ₩1bn of final demand, I-O 2024",
+      "value": 8.9506,
+      "unit": "jobs per ₩1bn",
+      "source": "Bank of Korea, 2024 input-output table (annual extended table, 33 sectors, producer prices; released Sep 2026) via ECOS: 271Y110 total transactions, 271Y112 production, 271Y113 import, 271Y114 value-added and 271Y115 total-worker requirement coefficients",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/271Y115/A/2024/2024/9090/9590",
+      "note": "Column sum of total-worker requirement coefficients. Per unit of final demand for this sector's (domestically produced) output, supply chains included.",
+      "derived": true,
+      "tier": "official"
+    },
+    "io_output_multiplier_industry_construction": {
+      "label": "Construction: Type I output multiplier, I-O 2024",
+      "value": 2.0412,
+      "unit": "ratio",
+      "source": "Bank of Korea, 2024 input-output table (annual extended table, 33 sectors, producer prices; released Sep 2026) via ECOS: 271Y110 total transactions, 271Y112 production, 271Y113 import, 271Y114 value-added and 271Y115 total-worker requirement coefficients",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/271Y112/A/2024/2024/9090/A",
+      "note": "Column sum of production requirement coefficients. Per unit of final demand for this sector's (domestically produced) output, supply chains included.",
+      "derived": true,
+      "tier": "official"
+    },
+    "io_import_content_industry_wholesale": {
+      "label": "Wholesale and retail trade: total import content, I-O 2024",
+      "value": 13.3796,
+      "unit": "percent",
+      "source": "Bank of Korea, 2024 input-output table (annual extended table, 33 sectors, producer prices; released Sep 2026) via ECOS: 271Y110 total transactions, 271Y112 production, 271Y113 import, 271Y114 value-added and 271Y115 total-worker requirement coefficients",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/271Y113/A/2024/2024/9090/9590",
+      "note": "Column sum of import requirement coefficients. Per unit of final demand for this sector's (domestically produced) output, supply chains included.",
+      "derived": true,
+      "tier": "official"
+    },
+    "io_domestic_va_share_industry_wholesale": {
+      "label": "Wholesale and retail trade: domestic value added per won of final demand, I-O 2024",
+      "value": 86.6204,
+      "unit": "percent",
+      "source": "Bank of Korea, 2024 input-output table (annual extended table, 33 sectors, producer prices; released Sep 2026) via ECOS: 271Y110 total transactions, 271Y112 production, 271Y113 import, 271Y114 value-added and 271Y115 total-worker requirement coefficients",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/271Y114/A/2024/2024/9090/9590",
+      "note": "Column sum of value-added requirement coefficients. Per unit of final demand for this sector's (domestically produced) output, supply chains included.",
+      "derived": true,
+      "tier": "official"
+    },
+    "io_compensation_share_industry_wholesale": {
+      "label": "Wholesale and retail trade: compensation of employees per won of final demand, I-O 2024",
+      "value": 41.233,
+      "unit": "percent",
+      "source": "Bank of Korea, 2024 input-output table (annual extended table, 33 sectors, producer prices; released Sep 2026) via ECOS: 271Y110 total transactions, 271Y112 production, 271Y113 import, 271Y114 value-added and 271Y115 total-worker requirement coefficients",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/271Y112/A/2024/2024/9090/A",
+      "note": "Leontief column × compensation ÷ output by industry. Per unit of final demand for this sector's (domestically produced) output, supply chains included.",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "io_jobs_per_bn_industry_wholesale": {
+      "label": "Wholesale and retail trade: jobs per ₩1bn of final demand, I-O 2024",
+      "value": 10.5682,
+      "unit": "jobs per ₩1bn",
+      "source": "Bank of Korea, 2024 input-output table (annual extended table, 33 sectors, producer prices; released Sep 2026) via ECOS: 271Y110 total transactions, 271Y112 production, 271Y113 import, 271Y114 value-added and 271Y115 total-worker requirement coefficients",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/271Y115/A/2024/2024/9090/9590",
+      "note": "Column sum of total-worker requirement coefficients. Per unit of final demand for this sector's (domestically produced) output, supply chains included.",
+      "derived": true,
+      "tier": "official"
+    },
+    "io_output_multiplier_industry_wholesale": {
+      "label": "Wholesale and retail trade: Type I output multiplier, I-O 2024",
+      "value": 1.7644,
+      "unit": "ratio",
+      "source": "Bank of Korea, 2024 input-output table (annual extended table, 33 sectors, producer prices; released Sep 2026) via ECOS: 271Y110 total transactions, 271Y112 production, 271Y113 import, 271Y114 value-added and 271Y115 total-worker requirement coefficients",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/271Y112/A/2024/2024/9090/A",
+      "note": "Column sum of production requirement coefficients. Per unit of final demand for this sector's (domestically produced) output, supply chains included.",
+      "derived": true,
+      "tier": "official"
+    },
+    "io_import_content_industry_transport": {
+      "label": "Transportation: total import content, I-O 2024",
+      "value": 32.5363,
+      "unit": "percent",
+      "source": "Bank of Korea, 2024 input-output table (annual extended table, 33 sectors, producer prices; released Sep 2026) via ECOS: 271Y110 total transactions, 271Y112 production, 271Y113 import, 271Y114 value-added and 271Y115 total-worker requirement coefficients",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/271Y113/A/2024/2024/9090/9590",
+      "note": "Column sum of import requirement coefficients. Per unit of final demand for this sector's (domestically produced) output, supply chains included.",
+      "derived": true,
+      "tier": "official"
+    },
+    "io_domestic_va_share_industry_transport": {
+      "label": "Transportation: domestic value added per won of final demand, I-O 2024",
+      "value": 67.4637,
+      "unit": "percent",
+      "source": "Bank of Korea, 2024 input-output table (annual extended table, 33 sectors, producer prices; released Sep 2026) via ECOS: 271Y110 total transactions, 271Y112 production, 271Y113 import, 271Y114 value-added and 271Y115 total-worker requirement coefficients",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/271Y114/A/2024/2024/9090/9590",
+      "note": "Column sum of value-added requirement coefficients. Per unit of final demand for this sector's (domestically produced) output, supply chains included.",
+      "derived": true,
+      "tier": "official"
+    },
+    "io_compensation_share_industry_transport": {
+      "label": "Transportation: compensation of employees per won of final demand, I-O 2024",
+      "value": 31.2231,
+      "unit": "percent",
+      "source": "Bank of Korea, 2024 input-output table (annual extended table, 33 sectors, producer prices; released Sep 2026) via ECOS: 271Y110 total transactions, 271Y112 production, 271Y113 import, 271Y114 value-added and 271Y115 total-worker requirement coefficients",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/271Y112/A/2024/2024/9090/A",
+      "note": "Leontief column × compensation ÷ output by industry. Per unit of final demand for this sector's (domestically produced) output, supply chains included.",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "io_jobs_per_bn_industry_transport": {
+      "label": "Transportation: jobs per ₩1bn of final demand, I-O 2024",
+      "value": 9.3688,
+      "unit": "jobs per ₩1bn",
+      "source": "Bank of Korea, 2024 input-output table (annual extended table, 33 sectors, producer prices; released Sep 2026) via ECOS: 271Y110 total transactions, 271Y112 production, 271Y113 import, 271Y114 value-added and 271Y115 total-worker requirement coefficients",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/271Y115/A/2024/2024/9090/9590",
+      "note": "Column sum of total-worker requirement coefficients. Per unit of final demand for this sector's (domestically produced) output, supply chains included.",
+      "derived": true,
+      "tier": "official"
+    },
+    "io_output_multiplier_industry_transport": {
+      "label": "Transportation: Type I output multiplier, I-O 2024",
+      "value": 1.6637,
+      "unit": "ratio",
+      "source": "Bank of Korea, 2024 input-output table (annual extended table, 33 sectors, producer prices; released Sep 2026) via ECOS: 271Y110 total transactions, 271Y112 production, 271Y113 import, 271Y114 value-added and 271Y115 total-worker requirement coefficients",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/271Y112/A/2024/2024/9090/A",
+      "note": "Column sum of production requirement coefficients. Per unit of final demand for this sector's (domestically produced) output, supply chains included.",
+      "derived": true,
+      "tier": "official"
+    },
+    "io_import_content_industry_ict": {
+      "label": "Communications and broadcasting: total import content, I-O 2024",
+      "value": 14.7908,
+      "unit": "percent",
+      "source": "Bank of Korea, 2024 input-output table (annual extended table, 33 sectors, producer prices; released Sep 2026) via ECOS: 271Y110 total transactions, 271Y112 production, 271Y113 import, 271Y114 value-added and 271Y115 total-worker requirement coefficients",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/271Y113/A/2024/2024/9090/9590",
+      "note": "Column sum of import requirement coefficients. Per unit of final demand for this sector's (domestically produced) output, supply chains included.",
+      "derived": true,
+      "tier": "official"
+    },
+    "io_domestic_va_share_industry_ict": {
+      "label": "Communications and broadcasting: domestic value added per won of final demand, I-O 2024",
+      "value": 85.2092,
+      "unit": "percent",
+      "source": "Bank of Korea, 2024 input-output table (annual extended table, 33 sectors, producer prices; released Sep 2026) via ECOS: 271Y110 total transactions, 271Y112 production, 271Y113 import, 271Y114 value-added and 271Y115 total-worker requirement coefficients",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/271Y114/A/2024/2024/9090/9590",
+      "note": "Column sum of value-added requirement coefficients. Per unit of final demand for this sector's (domestically produced) output, supply chains included.",
+      "derived": true,
+      "tier": "official"
+    },
+    "io_compensation_share_industry_ict": {
+      "label": "Communications and broadcasting: compensation of employees per won of final demand, I-O 2024",
+      "value": 37.6291,
+      "unit": "percent",
+      "source": "Bank of Korea, 2024 input-output table (annual extended table, 33 sectors, producer prices; released Sep 2026) via ECOS: 271Y110 total transactions, 271Y112 production, 271Y113 import, 271Y114 value-added and 271Y115 total-worker requirement coefficients",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/271Y112/A/2024/2024/9090/A",
+      "note": "Leontief column × compensation ÷ output by industry. Per unit of final demand for this sector's (domestically produced) output, supply chains included.",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "io_jobs_per_bn_industry_ict": {
+      "label": "Communications and broadcasting: jobs per ₩1bn of final demand, I-O 2024",
+      "value": 7.2993,
+      "unit": "jobs per ₩1bn",
+      "source": "Bank of Korea, 2024 input-output table (annual extended table, 33 sectors, producer prices; released Sep 2026) via ECOS: 271Y110 total transactions, 271Y112 production, 271Y113 import, 271Y114 value-added and 271Y115 total-worker requirement coefficients",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/271Y115/A/2024/2024/9090/9590",
+      "note": "Column sum of total-worker requirement coefficients. Per unit of final demand for this sector's (domestically produced) output, supply chains included.",
+      "derived": true,
+      "tier": "official"
+    },
+    "io_output_multiplier_industry_ict": {
+      "label": "Communications and broadcasting: Type I output multiplier, I-O 2024",
+      "value": 1.6882,
+      "unit": "ratio",
+      "source": "Bank of Korea, 2024 input-output table (annual extended table, 33 sectors, producer prices; released Sep 2026) via ECOS: 271Y110 total transactions, 271Y112 production, 271Y113 import, 271Y114 value-added and 271Y115 total-worker requirement coefficients",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/271Y112/A/2024/2024/9090/A",
+      "note": "Column sum of production requirement coefficients. Per unit of final demand for this sector's (domestically produced) output, supply chains included.",
+      "derived": true,
+      "tier": "official"
+    },
+    "io_import_content_industry_finance": {
+      "label": "Finance and insurance: total import content, I-O 2024",
+      "value": 8.4696,
+      "unit": "percent",
+      "source": "Bank of Korea, 2024 input-output table (annual extended table, 33 sectors, producer prices; released Sep 2026) via ECOS: 271Y110 total transactions, 271Y112 production, 271Y113 import, 271Y114 value-added and 271Y115 total-worker requirement coefficients",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/271Y113/A/2024/2024/9090/9590",
+      "note": "Column sum of import requirement coefficients. Per unit of final demand for this sector's (domestically produced) output, supply chains included.",
+      "derived": true,
+      "tier": "official"
+    },
+    "io_domestic_va_share_industry_finance": {
+      "label": "Finance and insurance: domestic value added per won of final demand, I-O 2024",
+      "value": 91.5304,
+      "unit": "percent",
+      "source": "Bank of Korea, 2024 input-output table (annual extended table, 33 sectors, producer prices; released Sep 2026) via ECOS: 271Y110 total transactions, 271Y112 production, 271Y113 import, 271Y114 value-added and 271Y115 total-worker requirement coefficients",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/271Y114/A/2024/2024/9090/9590",
+      "note": "Column sum of value-added requirement coefficients. Per unit of final demand for this sector's (domestically produced) output, supply chains included.",
+      "derived": true,
+      "tier": "official"
+    },
+    "io_compensation_share_industry_finance": {
+      "label": "Finance and insurance: compensation of employees per won of final demand, I-O 2024",
+      "value": 36.1265,
+      "unit": "percent",
+      "source": "Bank of Korea, 2024 input-output table (annual extended table, 33 sectors, producer prices; released Sep 2026) via ECOS: 271Y110 total transactions, 271Y112 production, 271Y113 import, 271Y114 value-added and 271Y115 total-worker requirement coefficients",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/271Y112/A/2024/2024/9090/A",
+      "note": "Leontief column × compensation ÷ output by industry. Per unit of final demand for this sector's (domestically produced) output, supply chains included.",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "io_jobs_per_bn_industry_finance": {
+      "label": "Finance and insurance: jobs per ₩1bn of final demand, I-O 2024",
+      "value": 5.4794,
+      "unit": "jobs per ₩1bn",
+      "source": "Bank of Korea, 2024 input-output table (annual extended table, 33 sectors, producer prices; released Sep 2026) via ECOS: 271Y110 total transactions, 271Y112 production, 271Y113 import, 271Y114 value-added and 271Y115 total-worker requirement coefficients",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/271Y115/A/2024/2024/9090/9590",
+      "note": "Column sum of total-worker requirement coefficients. Per unit of final demand for this sector's (domestically produced) output, supply chains included.",
+      "derived": true,
+      "tier": "official"
+    },
+    "io_output_multiplier_industry_finance": {
+      "label": "Finance and insurance: Type I output multiplier, I-O 2024",
+      "value": 1.568,
+      "unit": "ratio",
+      "source": "Bank of Korea, 2024 input-output table (annual extended table, 33 sectors, producer prices; released Sep 2026) via ECOS: 271Y110 total transactions, 271Y112 production, 271Y113 import, 271Y114 value-added and 271Y115 total-worker requirement coefficients",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/271Y112/A/2024/2024/9090/A",
+      "note": "Column sum of production requirement coefficients. Per unit of final demand for this sector's (domestically produced) output, supply chains included.",
+      "derived": true,
+      "tier": "official"
+    },
+    "io_import_content_industry_professional_scientific": {
+      "label": "Professional, scientific and technical services: total import content, I-O 2024",
+      "value": 14.9347,
+      "unit": "percent",
+      "source": "Bank of Korea, 2024 input-output table (annual extended table, 33 sectors, producer prices; released Sep 2026) via ECOS: 271Y110 total transactions, 271Y112 production, 271Y113 import, 271Y114 value-added and 271Y115 total-worker requirement coefficients",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/271Y113/A/2024/2024/9090/9590",
+      "note": "Column sum of import requirement coefficients. Per unit of final demand for this sector's (domestically produced) output, supply chains included.",
+      "derived": true,
+      "tier": "official"
+    },
+    "io_domestic_va_share_industry_professional_scientific": {
+      "label": "Professional, scientific and technical services: domestic value added per won of final demand, I-O 2024",
+      "value": 85.0653,
+      "unit": "percent",
+      "source": "Bank of Korea, 2024 input-output table (annual extended table, 33 sectors, producer prices; released Sep 2026) via ECOS: 271Y110 total transactions, 271Y112 production, 271Y113 import, 271Y114 value-added and 271Y115 total-worker requirement coefficients",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/271Y114/A/2024/2024/9090/9590",
+      "note": "Column sum of value-added requirement coefficients. Per unit of final demand for this sector's (domestically produced) output, supply chains included.",
+      "derived": true,
+      "tier": "official"
+    },
+    "io_compensation_share_industry_professional_scientific": {
+      "label": "Professional, scientific and technical services: compensation of employees per won of final demand, I-O 2024",
+      "value": 49.2971,
+      "unit": "percent",
+      "source": "Bank of Korea, 2024 input-output table (annual extended table, 33 sectors, producer prices; released Sep 2026) via ECOS: 271Y110 total transactions, 271Y112 production, 271Y113 import, 271Y114 value-added and 271Y115 total-worker requirement coefficients",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/271Y112/A/2024/2024/9090/A",
+      "note": "Leontief column × compensation ÷ output by industry. Per unit of final demand for this sector's (domestically produced) output, supply chains included.",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "io_jobs_per_bn_industry_professional_scientific": {
+      "label": "Professional, scientific and technical services: jobs per ₩1bn of final demand, I-O 2024",
+      "value": 8.2918,
+      "unit": "jobs per ₩1bn",
+      "source": "Bank of Korea, 2024 input-output table (annual extended table, 33 sectors, producer prices; released Sep 2026) via ECOS: 271Y110 total transactions, 271Y112 production, 271Y113 import, 271Y114 value-added and 271Y115 total-worker requirement coefficients",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/271Y115/A/2024/2024/9090/9590",
+      "note": "Column sum of total-worker requirement coefficients. Per unit of final demand for this sector's (domestically produced) output, supply chains included.",
+      "derived": true,
+      "tier": "official"
+    },
+    "io_output_multiplier_industry_professional_scientific": {
+      "label": "Professional, scientific and technical services: Type I output multiplier, I-O 2024",
+      "value": 1.8087,
+      "unit": "ratio",
+      "source": "Bank of Korea, 2024 input-output table (annual extended table, 33 sectors, producer prices; released Sep 2026) via ECOS: 271Y110 total transactions, 271Y112 production, 271Y113 import, 271Y114 value-added and 271Y115 total-worker requirement coefficients",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/271Y112/A/2024/2024/9090/A",
+      "note": "Column sum of production requirement coefficients. Per unit of final demand for this sector's (domestically produced) output, supply chains included.",
+      "derived": true,
+      "tier": "official"
+    },
+    "io_import_content_industry_real_estate": {
+      "label": "Real estate services: total import content, I-O 2024",
+      "value": 5.1879,
+      "unit": "percent",
+      "source": "Bank of Korea, 2024 input-output table (annual extended table, 33 sectors, producer prices; released Sep 2026) via ECOS: 271Y110 total transactions, 271Y112 production, 271Y113 import, 271Y114 value-added and 271Y115 total-worker requirement coefficients",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/271Y113/A/2024/2024/9090/9590",
+      "note": "Column sum of import requirement coefficients. Per unit of final demand for this sector's (domestically produced) output, supply chains included.",
+      "derived": true,
+      "tier": "official"
+    },
+    "io_domestic_va_share_industry_real_estate": {
+      "label": "Real estate services: domestic value added per won of final demand, I-O 2024",
+      "value": 94.8121,
+      "unit": "percent",
+      "source": "Bank of Korea, 2024 input-output table (annual extended table, 33 sectors, producer prices; released Sep 2026) via ECOS: 271Y110 total transactions, 271Y112 production, 271Y113 import, 271Y114 value-added and 271Y115 total-worker requirement coefficients",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/271Y114/A/2024/2024/9090/9590",
+      "note": "Column sum of value-added requirement coefficients. Per unit of final demand for this sector's (domestically produced) output, supply chains included.",
+      "derived": true,
+      "tier": "official"
+    },
+    "io_compensation_share_industry_real_estate": {
+      "label": "Real estate services: compensation of employees per won of final demand, I-O 2024",
+      "value": 20.0925,
+      "unit": "percent",
+      "source": "Bank of Korea, 2024 input-output table (annual extended table, 33 sectors, producer prices; released Sep 2026) via ECOS: 271Y110 total transactions, 271Y112 production, 271Y113 import, 271Y114 value-added and 271Y115 total-worker requirement coefficients",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/271Y112/A/2024/2024/9090/A",
+      "note": "Leontief column × compensation ÷ output by industry. Per unit of final demand for this sector's (domestically produced) output, supply chains included.",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "io_jobs_per_bn_industry_real_estate": {
+      "label": "Real estate services: jobs per ₩1bn of final demand, I-O 2024",
+      "value": 4.3114,
+      "unit": "jobs per ₩1bn",
+      "source": "Bank of Korea, 2024 input-output table (annual extended table, 33 sectors, producer prices; released Sep 2026) via ECOS: 271Y110 total transactions, 271Y112 production, 271Y113 import, 271Y114 value-added and 271Y115 total-worker requirement coefficients",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/271Y115/A/2024/2024/9090/9590",
+      "note": "Column sum of total-worker requirement coefficients. Per unit of final demand for this sector's (domestically produced) output, supply chains included.",
+      "derived": true,
+      "tier": "official"
+    },
+    "io_output_multiplier_industry_real_estate": {
+      "label": "Real estate services: Type I output multiplier, I-O 2024",
+      "value": 1.5075,
+      "unit": "ratio",
+      "source": "Bank of Korea, 2024 input-output table (annual extended table, 33 sectors, producer prices; released Sep 2026) via ECOS: 271Y110 total transactions, 271Y112 production, 271Y113 import, 271Y114 value-added and 271Y115 total-worker requirement coefficients",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/271Y112/A/2024/2024/9090/A",
+      "note": "Column sum of production requirement coefficients. Per unit of final demand for this sector's (domestically produced) output, supply chains included.",
+      "derived": true,
+      "tier": "official"
+    },
+    "io_import_content_industry_health_social": {
+      "label": "Health and social care: total import content, I-O 2024",
+      "value": 16.2716,
+      "unit": "percent",
+      "source": "Bank of Korea, 2024 input-output table (annual extended table, 33 sectors, producer prices; released Sep 2026) via ECOS: 271Y110 total transactions, 271Y112 production, 271Y113 import, 271Y114 value-added and 271Y115 total-worker requirement coefficients",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/271Y113/A/2024/2024/9090/9590",
+      "note": "Column sum of import requirement coefficients. Per unit of final demand for this sector's (domestically produced) output, supply chains included.",
+      "derived": true,
+      "tier": "official"
+    },
+    "io_domestic_va_share_industry_health_social": {
+      "label": "Health and social care: domestic value added per won of final demand, I-O 2024",
+      "value": 83.7284,
+      "unit": "percent",
+      "source": "Bank of Korea, 2024 input-output table (annual extended table, 33 sectors, producer prices; released Sep 2026) via ECOS: 271Y110 total transactions, 271Y112 production, 271Y113 import, 271Y114 value-added and 271Y115 total-worker requirement coefficients",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/271Y114/A/2024/2024/9090/9590",
+      "note": "Column sum of value-added requirement coefficients. Per unit of final demand for this sector's (domestically produced) output, supply chains included.",
+      "derived": true,
+      "tier": "official"
+    },
+    "io_compensation_share_industry_health_social": {
+      "label": "Health and social care: compensation of employees per won of final demand, I-O 2024",
+      "value": 52.1048,
+      "unit": "percent",
+      "source": "Bank of Korea, 2024 input-output table (annual extended table, 33 sectors, producer prices; released Sep 2026) via ECOS: 271Y110 total transactions, 271Y112 production, 271Y113 import, 271Y114 value-added and 271Y115 total-worker requirement coefficients",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/271Y112/A/2024/2024/9090/A",
+      "note": "Leontief column × compensation ÷ output by industry. Per unit of final demand for this sector's (domestically produced) output, supply chains included.",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "io_jobs_per_bn_industry_health_social": {
+      "label": "Health and social care: jobs per ₩1bn of final demand, I-O 2024",
+      "value": 12.0976,
+      "unit": "jobs per ₩1bn",
+      "source": "Bank of Korea, 2024 input-output table (annual extended table, 33 sectors, producer prices; released Sep 2026) via ECOS: 271Y110 total transactions, 271Y112 production, 271Y113 import, 271Y114 value-added and 271Y115 total-worker requirement coefficients",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/271Y115/A/2024/2024/9090/9590",
+      "note": "Column sum of total-worker requirement coefficients. Per unit of final demand for this sector's (domestically produced) output, supply chains included.",
+      "derived": true,
+      "tier": "official"
+    },
+    "io_output_multiplier_industry_health_social": {
+      "label": "Health and social care: Type I output multiplier, I-O 2024",
+      "value": 1.6536,
+      "unit": "ratio",
+      "source": "Bank of Korea, 2024 input-output table (annual extended table, 33 sectors, producer prices; released Sep 2026) via ECOS: 271Y110 total transactions, 271Y112 production, 271Y113 import, 271Y114 value-added and 271Y115 total-worker requirement coefficients",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/271Y112/A/2024/2024/9090/A",
+      "note": "Column sum of production requirement coefficients. Per unit of final demand for this sector's (domestically produced) output, supply chains included.",
+      "derived": true,
+      "tier": "official"
+    },
+    "io_import_content_industry_food_services": {
+      "label": "Food services and accommodation: total import content, I-O 2024",
+      "value": 20.1148,
+      "unit": "percent",
+      "source": "Bank of Korea, 2024 input-output table (annual extended table, 33 sectors, producer prices; released Sep 2026) via ECOS: 271Y110 total transactions, 271Y112 production, 271Y113 import, 271Y114 value-added and 271Y115 total-worker requirement coefficients",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/271Y113/A/2024/2024/9090/9590",
+      "note": "Column sum of import requirement coefficients. Per unit of final demand for this sector's (domestically produced) output, supply chains included.",
+      "derived": true,
+      "tier": "official"
+    },
+    "io_domestic_va_share_industry_food_services": {
+      "label": "Food services and accommodation: domestic value added per won of final demand, I-O 2024",
+      "value": 79.8852,
+      "unit": "percent",
+      "source": "Bank of Korea, 2024 input-output table (annual extended table, 33 sectors, producer prices; released Sep 2026) via ECOS: 271Y110 total transactions, 271Y112 production, 271Y113 import, 271Y114 value-added and 271Y115 total-worker requirement coefficients",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/271Y114/A/2024/2024/9090/9590",
+      "note": "Column sum of value-added requirement coefficients. Per unit of final demand for this sector's (domestically produced) output, supply chains included.",
+      "derived": true,
+      "tier": "official"
+    },
+    "io_compensation_share_industry_food_services": {
+      "label": "Food services and accommodation: compensation of employees per won of final demand, I-O 2024",
+      "value": 35.4329,
+      "unit": "percent",
+      "source": "Bank of Korea, 2024 input-output table (annual extended table, 33 sectors, producer prices; released Sep 2026) via ECOS: 271Y110 total transactions, 271Y112 production, 271Y113 import, 271Y114 value-added and 271Y115 total-worker requirement coefficients",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/271Y112/A/2024/2024/9090/A",
+      "note": "Leontief column × compensation ÷ output by industry. Per unit of final demand for this sector's (domestically produced) output, supply chains included.",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "io_jobs_per_bn_industry_food_services": {
+      "label": "Food services and accommodation: jobs per ₩1bn of final demand, I-O 2024",
+      "value": 14.0777,
+      "unit": "jobs per ₩1bn",
+      "source": "Bank of Korea, 2024 input-output table (annual extended table, 33 sectors, producer prices; released Sep 2026) via ECOS: 271Y110 total transactions, 271Y112 production, 271Y113 import, 271Y114 value-added and 271Y115 total-worker requirement coefficients",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/271Y115/A/2024/2024/9090/9590",
+      "note": "Column sum of total-worker requirement coefficients. Per unit of final demand for this sector's (domestically produced) output, supply chains included.",
+      "derived": true,
+      "tier": "official"
+    },
+    "io_output_multiplier_industry_food_services": {
+      "label": "Food services and accommodation: Type I output multiplier, I-O 2024",
+      "value": 2.2059,
+      "unit": "ratio",
+      "source": "Bank of Korea, 2024 input-output table (annual extended table, 33 sectors, producer prices; released Sep 2026) via ECOS: 271Y110 total transactions, 271Y112 production, 271Y113 import, 271Y114 value-added and 271Y115 total-worker requirement coefficients",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/271Y112/A/2024/2024/9090/A",
+      "note": "Column sum of production requirement coefficients. Per unit of final demand for this sector's (domestically produced) output, supply chains included.",
+      "derived": true,
+      "tier": "official"
+    },
+    "io_import_content_industry_public_admin": {
+      "label": "Public administration and defence: total import content, I-O 2024",
+      "value": 8.6383,
+      "unit": "percent",
+      "source": "Bank of Korea, 2024 input-output table (annual extended table, 33 sectors, producer prices; released Sep 2026) via ECOS: 271Y110 total transactions, 271Y112 production, 271Y113 import, 271Y114 value-added and 271Y115 total-worker requirement coefficients",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/271Y113/A/2024/2024/9090/9590",
+      "note": "Column sum of import requirement coefficients. Per unit of final demand for this sector's (domestically produced) output, supply chains included.",
+      "derived": true,
+      "tier": "official"
+    },
+    "io_domestic_va_share_industry_public_admin": {
+      "label": "Public administration and defence: domestic value added per won of final demand, I-O 2024",
+      "value": 91.3617,
+      "unit": "percent",
+      "source": "Bank of Korea, 2024 input-output table (annual extended table, 33 sectors, producer prices; released Sep 2026) via ECOS: 271Y110 total transactions, 271Y112 production, 271Y113 import, 271Y114 value-added and 271Y115 total-worker requirement coefficients",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/271Y114/A/2024/2024/9090/9590",
+      "note": "Column sum of value-added requirement coefficients. Per unit of final demand for this sector's (domestically produced) output, supply chains included.",
+      "derived": true,
+      "tier": "official"
+    },
+    "io_compensation_share_industry_public_admin": {
+      "label": "Public administration and defence: compensation of employees per won of final demand, I-O 2024",
+      "value": 53.0732,
+      "unit": "percent",
+      "source": "Bank of Korea, 2024 input-output table (annual extended table, 33 sectors, producer prices; released Sep 2026) via ECOS: 271Y110 total transactions, 271Y112 production, 271Y113 import, 271Y114 value-added and 271Y115 total-worker requirement coefficients",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/271Y112/A/2024/2024/9090/A",
+      "note": "Leontief column × compensation ÷ output by industry. Per unit of final demand for this sector's (domestically produced) output, supply chains included.",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "io_jobs_per_bn_industry_public_admin": {
+      "label": "Public administration and defence: jobs per ₩1bn of final demand, I-O 2024",
+      "value": 9.1157,
+      "unit": "jobs per ₩1bn",
+      "source": "Bank of Korea, 2024 input-output table (annual extended table, 33 sectors, producer prices; released Sep 2026) via ECOS: 271Y110 total transactions, 271Y112 production, 271Y113 import, 271Y114 value-added and 271Y115 total-worker requirement coefficients",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/271Y115/A/2024/2024/9090/9590",
+      "note": "Column sum of total-worker requirement coefficients. Per unit of final demand for this sector's (domestically produced) output, supply chains included.",
+      "derived": true,
+      "tier": "official"
+    },
+    "io_output_multiplier_industry_public_admin": {
+      "label": "Public administration and defence: Type I output multiplier, I-O 2024",
+      "value": 1.3906,
+      "unit": "ratio",
+      "source": "Bank of Korea, 2024 input-output table (annual extended table, 33 sectors, producer prices; released Sep 2026) via ECOS: 271Y110 total transactions, 271Y112 production, 271Y113 import, 271Y114 value-added and 271Y115 total-worker requirement coefficients",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/271Y112/A/2024/2024/9090/A",
+      "note": "Column sum of production requirement coefficients. Per unit of final demand for this sector's (domestically produced) output, supply chains included.",
+      "derived": true,
+      "tier": "official"
+    },
+    "io_import_content_industry_education": {
+      "label": "Education: total import content, I-O 2024",
+      "value": 8.8947,
+      "unit": "percent",
+      "source": "Bank of Korea, 2024 input-output table (annual extended table, 33 sectors, producer prices; released Sep 2026) via ECOS: 271Y110 total transactions, 271Y112 production, 271Y113 import, 271Y114 value-added and 271Y115 total-worker requirement coefficients",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/271Y113/A/2024/2024/9090/9590",
+      "note": "Column sum of import requirement coefficients. Per unit of final demand for this sector's (domestically produced) output, supply chains included.",
+      "derived": true,
+      "tier": "official"
+    },
+    "io_domestic_va_share_industry_education": {
+      "label": "Education: domestic value added per won of final demand, I-O 2024",
+      "value": 91.1053,
+      "unit": "percent",
+      "source": "Bank of Korea, 2024 input-output table (annual extended table, 33 sectors, producer prices; released Sep 2026) via ECOS: 271Y110 total transactions, 271Y112 production, 271Y113 import, 271Y114 value-added and 271Y115 total-worker requirement coefficients",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/271Y114/A/2024/2024/9090/9590",
+      "note": "Column sum of value-added requirement coefficients. Per unit of final demand for this sector's (domestically produced) output, supply chains included.",
+      "derived": true,
+      "tier": "official"
+    },
+    "io_compensation_share_industry_education": {
+      "label": "Education: compensation of employees per won of final demand, I-O 2024",
+      "value": 65.3898,
+      "unit": "percent",
+      "source": "Bank of Korea, 2024 input-output table (annual extended table, 33 sectors, producer prices; released Sep 2026) via ECOS: 271Y110 total transactions, 271Y112 production, 271Y113 import, 271Y114 value-added and 271Y115 total-worker requirement coefficients",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/271Y112/A/2024/2024/9090/A",
+      "note": "Leontief column × compensation ÷ output by industry. Per unit of final demand for this sector's (domestically produced) output, supply chains included.",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "io_jobs_per_bn_industry_education": {
+      "label": "Education: jobs per ₩1bn of final demand, I-O 2024",
+      "value": 12.1903,
+      "unit": "jobs per ₩1bn",
+      "source": "Bank of Korea, 2024 input-output table (annual extended table, 33 sectors, producer prices; released Sep 2026) via ECOS: 271Y110 total transactions, 271Y112 production, 271Y113 import, 271Y114 value-added and 271Y115 total-worker requirement coefficients",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/271Y115/A/2024/2024/9090/9590",
+      "note": "Column sum of total-worker requirement coefficients. Per unit of final demand for this sector's (domestically produced) output, supply chains included.",
+      "derived": true,
+      "tier": "official"
+    },
+    "io_output_multiplier_industry_education": {
+      "label": "Education: Type I output multiplier, I-O 2024",
+      "value": 1.5627,
+      "unit": "ratio",
+      "source": "Bank of Korea, 2024 input-output table (annual extended table, 33 sectors, producer prices; released Sep 2026) via ECOS: 271Y110 total transactions, 271Y112 production, 271Y113 import, 271Y114 value-added and 271Y115 total-worker requirement coefficients",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/271Y112/A/2024/2024/9090/A",
+      "note": "Column sum of production requirement coefficients. Per unit of final demand for this sector's (domestically produced) output, supply chains included.",
+      "derived": true,
+      "tier": "official"
+    },
+    "io_import_ratio_economy": {
+      "label": "Imports ÷ total supply of goods and services, I-O 2024",
+      "value": 14.6242,
+      "unit": "percent",
+      "source": "Bank of Korea, 2024 input-output table (annual extended table, 33 sectors, producer prices; released Sep 2026) via ECOS: 271Y110 total transactions, 271Y112 production, 271Y113 import, 271Y114 value-added and 271Y115 total-worker requirement coefficients",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/271Y110/A/2024/2024/9111/A",
+      "note": "Sum of imports ÷ sum of total demand over 33 products (271Y110). The Bank of Korea reports import dependence of 13.3% for 2024 on its own definition (imports ÷ total input).",
+      "derived": true,
+      "tier": "official"
+    },
+    "io_exports_share_final_demand": {
+      "label": "Exports share of final demand, I-O 2024",
+      "value": 31.81,
+      "unit": "percent",
+      "source": "Bank of Korea, 2024 input-output table (annual extended table, 33 sectors, producer prices; released Sep 2026) via ECOS: 271Y110 total transactions, 271Y112 production, 271Y113 import, 271Y114 value-added and 271Y115 total-worker requirement coefficients",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/271Y110/A/2024/2024/9111/A",
+      "note": "Exports ÷ total final demand (271Y110). Bank of Korea: 31.8%; exports induce 35.1% of output, 28.2% of value added and 22.2% of jobs.",
+      "derived": true,
+      "tier": "official"
+    },
+    "io_export_share_induced_va_bok": {
+      "label": "Share of value added induced by exports, 2024 (BOK)",
+      "value": 28.2,
+      "unit": "percent",
+      "source": "Bank of Korea, 2024 input-output tables (extended), press release 21 Sep 2026, via KDI EIEC",
+      "url": "https://eiec.kdi.re.kr/policy/materialView.do?num=287190",
+      "note": "Output 35.1%, jobs 22.2%. Both rose as chip exports recovered.",
+      "derived": false,
+      "tier": "official"
+    },
+    "io_va_inducement_bok": {
+      "label": "Value added induced per won of final demand, all demand, 2024 (BOK)",
+      "value": 75.9,
+      "unit": "percent",
+      "source": "Bank of Korea, 2024 input-output tables (extended), as reported by Inews24",
+      "url": "https://www.inews24.com/view/2007759",
+      "note": "0.759 in 2024 vs 0.752 in 2023.",
+      "derived": false,
+      "tier": "official"
+    },
+    "io_employment_inducement_bok": {
+      "label": "Jobs induced per ₩1bn of final demand, all demand, 2024 (BOK)",
+      "value": 7.8,
+      "unit": "jobs per ₩1bn",
+      "source": "Bank of Korea, 2024 input-output tables (extended), as reported by Herald Business",
+      "url": "https://www.heraldk.com/article/2026092021544424724",
+      "note": "Down from 8.2 in 2023: chip output needs few workers.",
+      "derived": false,
+      "tier": "official"
+    }
+  },
+  "caveats": [
+    "Ripple effects use the Bank of Korea's 2024 input-output table (annual extended table, 33 sectors, producer prices), the latest. ECOS has total transactions and requirement coefficients but no separate import matrix, so final-demand ratios split each product's final demand into imported and domestic parts in proportion to its import share of total demand (estimates); exports are treated as wholly domestic output.",
+    "Jobs per ₩1bn are total workers (employees and self-employed) at 2024 prices. Korea's currency unit is small, so the site shows jobs per ₩1bn instead of per million; per US$1m multiply by about 1.42.",
+    "Industry ratios are column sums of the BOK requirement coefficients (official); compensation shares are computed from the Leontief matrix and compensation ÷ output (estimates)."
+  ],
+  "gaps": [
+    "BOK's own inducement coefficients by final-demand item for 2024 (consumption, investment, exports) are in the press-release PDF, which could not be downloaded (KDI EIEC blocked automated downloads); computed equivalents are used.",
+    "Separate domestic and import transaction tables are not in ECOS."
+  ]
+}

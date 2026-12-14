@@ -20,6 +20,7 @@ Countries, each an interactive map of sectors and money flows:
 - **Norway, 2025**: [ExploreEconomy.com/norway](https://ExploreEconomy.com/norway)
 - **Poland, 2025**: [ExploreEconomy.com/poland](https://ExploreEconomy.com/poland)
 - **Singapore, 2025**: [ExploreEconomy.com/singapore](https://ExploreEconomy.com/singapore)
+- **South Korea, 2025**: [ExploreEconomy.com/south-korea](https://ExploreEconomy.com/south-korea)
 - **Spain, 2025**: [ExploreEconomy.com/spain](https://ExploreEconomy.com/spain)
 - **Sweden, 2025**: [ExploreEconomy.com/sweden](https://ExploreEconomy.com/sweden)
 - **United Kingdom, 2025**: [ExploreEconomy.com/united-kingdom](https://ExploreEconomy.com/united-kingdom)

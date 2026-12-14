@@ -1,0 +1,948 @@
+{
+  "area": "trade_spending",
+  "figures": {
+    "exports_goods": {
+      "label": "Exports of goods (national accounts)",
+      "value": 1024727.0,
+      "unit": "LCU_bn",
+      "source": "Bank of Korea ECOS 200Y118 'Current Transactions with the rest of the world (current prices, annual)'",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/200Y118/A/2025/2025/1010110",
+      "note": "ECOS item 1010110, 2025.",
+      "derived": false,
+      "tier": "official"
+    },
+    "exports_services": {
+      "label": "Exports of services (national accounts)",
+      "value": 206217.3,
+      "unit": "LCU_bn",
+      "source": "Bank of Korea ECOS 200Y118 'Current Transactions with the rest of the world (current prices, annual)'",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/200Y118/A/2025/2025/1010120",
+      "note": "ECOS item 1010120, 2025.",
+      "derived": false,
+      "tier": "official"
+    },
+    "imports_goods": {
+      "label": "Imports of goods (national accounts)",
+      "value": 826390.2,
+      "unit": "LCU_bn",
+      "source": "Bank of Korea ECOS 200Y118 'Current Transactions with the rest of the world (current prices, annual)'",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/200Y118/A/2025/2025/1050110",
+      "note": "ECOS item 1050110, 2025.",
+      "derived": false,
+      "tier": "official"
+    },
+    "imports_services": {
+      "label": "Imports of services (national accounts)",
+      "value": 258225.6,
+      "unit": "LCU_bn",
+      "source": "Bank of Korea ECOS 200Y118 'Current Transactions with the rest of the world (current prices, annual)'",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/200Y118/A/2025/2025/1050120",
+      "note": "ECOS item 1050120, 2025.",
+      "derived": false,
+      "tier": "official"
+    },
+    "exports_goods_customs_total": {
+      "label": "Goods exports, customs total",
+      "value": 709.69,
+      "unit": "USD_bn",
+      "source": "Ministry of Trade, Industry and Energy, \"2025 annual and December exports and imports\" (1 Jan 2026; customs basis), via KDI Economic Information Center",
+      "url": "https://eiec.kdi.re.kr/policy/materialView.do?num=275598",
+      "note": "A record, first time above $700bn; +3.8%. US$7,096.9 hundred million in the source (customs basis, 2025).",
+      "derived": false,
+      "tier": "official"
+    },
+    "imports_goods_customs_total": {
+      "label": "Goods imports, customs total",
+      "value": 631.7,
+      "unit": "USD_bn",
+      "source": "Ministry of Trade, Industry and Energy, \"2025 annual and December exports and imports\" (1 Jan 2026; customs basis), via KDI Economic Information Center",
+      "url": "https://eiec.kdi.re.kr/policy/materialView.do?num=275598",
+      "note": "-0.02%. Trade surplus $78.0bn, the largest since 2017. US$6,317.0 hundred million in the source (customs basis, 2025).",
+      "derived": false,
+      "tier": "official"
+    },
+    "exports_semiconductors": {
+      "label": "Exports of semiconductors",
+      "value": 173.39,
+      "unit": "USD_bn",
+      "source": "Ministry of Trade, Industry and Energy, \"2025 annual and December exports and imports\" (1 Jan 2026; customs basis), via KDI Economic Information Center",
+      "url": "https://eiec.kdi.re.kr/policy/materialView.do?num=275598",
+      "note": "Record, +22.2%: AI data-centre demand for HBM and DDR5, and memory prices (DDR5 16Gb fixed price $3.93 in Q1 → $16.33 in Q4). About a quarter of all goods exports. US$1,733.9 hundred million in the source (customs basis, 2025).",
+      "derived": false,
+      "tier": "official"
+    },
+    "exports_cars": {
+      "label": "Exports of cars",
+      "value": 71.98,
+      "unit": "USD_bn",
+      "source": "Ministry of Trade, Industry and Energy, \"2025 annual and December exports and imports\" (1 Jan 2026; customs basis), via KDI Economic Information Center",
+      "url": "https://eiec.kdi.re.kr/policy/materialView.do?num=275598",
+      "note": "Record, +1.7%: hybrids +30%, used cars +75%, EVs -13.6%; exports to the US fell 13.5% under the 25% then 15% US tariff. US$719.8 hundred million in the source (customs basis, 2025).",
+      "derived": false,
+      "tier": "official"
+    },
+    "exports_ships": {
+      "label": "Exports of ships",
+      "value": 32.03,
+      "unit": "USD_bn",
+      "source": "Ministry of Trade, Industry and Energy, \"2025 annual and December exports and imports\" (1 Jan 2026; customs basis), via KDI Economic Information Center",
+      "url": "https://eiec.kdi.re.kr/policy/materialView.do?num=275598",
+      "note": "+24.9%, highest since 2018: LNG carriers ordered at 2022-23 prices, offshore plant $3.3bn. US$320.3 hundred million in the source (customs basis, 2025).",
+      "derived": false,
+      "tier": "official"
+    },
+    "exports_machinery": {
+      "label": "Exports of general machinery",
+      "value": 46.91,
+      "unit": "USD_bn",
+      "source": "Ministry of Trade, Industry and Energy, \"2025 annual and December exports and imports\" (1 Jan 2026; customs basis), via KDI Economic Information Center",
+      "url": "https://eiec.kdi.re.kr/policy/materialView.do?num=275598",
+      "note": "-8.3%. US$469.1 hundred million in the source (customs basis, 2025).",
+      "derived": false,
+      "tier": "official"
+    },
+    "exports_petroleum_products": {
+      "label": "Exports of refined petroleum products",
+      "value": 45.48,
+      "unit": "USD_bn",
+      "source": "Ministry of Trade, Industry and Energy, \"2025 annual and December exports and imports\" (1 Jan 2026; customs basis), via KDI Economic Information Center",
+      "url": "https://eiec.kdi.re.kr/policy/materialView.do?num=275598",
+      "note": "-9.6%, lower oil prices. Korea imports crude and exports fuels. US$454.8 hundred million in the source (customs basis, 2025).",
+      "derived": false,
+      "tier": "official"
+    },
+    "exports_petrochemicals": {
+      "label": "Exports of petrochemicals",
+      "value": 42.51,
+      "unit": "USD_bn",
+      "source": "Ministry of Trade, Industry and Energy, \"2025 annual and December exports and imports\" (1 Jan 2026; customs basis), via KDI Economic Information Center",
+      "url": "https://eiec.kdi.re.kr/policy/materialView.do?num=275598",
+      "note": "-11.4%: Chinese overcapacity. US$425.1 hundred million in the source (customs basis, 2025).",
+      "derived": false,
+      "tier": "official"
+    },
+    "exports_steel": {
+      "label": "Exports of steel",
+      "value": 30.3,
+      "unit": "USD_bn",
+      "source": "Ministry of Trade, Industry and Energy, \"2025 annual and December exports and imports\" (1 Jan 2026; customs basis), via KDI Economic Information Center",
+      "url": "https://eiec.kdi.re.kr/policy/materialView.do?num=275598",
+      "note": "-9.0%; US 50% steel tariff. US$303.0 hundred million in the source (customs basis, 2025).",
+      "derived": false,
+      "tier": "official"
+    },
+    "exports_auto_parts": {
+      "label": "Exports of car parts",
+      "value": 21.2,
+      "unit": "USD_bn",
+      "source": "Ministry of Trade, Industry and Energy, \"2025 annual and December exports and imports\" (1 Jan 2026; customs basis), via KDI Economic Information Center",
+      "url": "https://eiec.kdi.re.kr/policy/materialView.do?num=275598",
+      "note": "-5.9%. US$212.0 hundred million in the source (customs basis, 2025).",
+      "derived": false,
+      "tier": "official"
+    },
+    "exports_wireless": {
+      "label": "Exports of wireless communication devices (phones)",
+      "value": 17.26,
+      "unit": "USD_bn",
+      "source": "Ministry of Trade, Industry and Energy, \"2025 annual and December exports and imports\" (1 Jan 2026; customs basis), via KDI Economic Information Center",
+      "url": "https://eiec.kdi.re.kr/policy/materialView.do?num=275598",
+      "note": "+0.4%. US$172.6 hundred million in the source (customs basis, 2025).",
+      "derived": false,
+      "tier": "official"
+    },
+    "exports_displays": {
+      "label": "Exports of displays",
+      "value": 16.98,
+      "unit": "USD_bn",
+      "source": "Ministry of Trade, Industry and Energy, \"2025 annual and December exports and imports\" (1 Jan 2026; customs basis), via KDI Economic Information Center",
+      "url": "https://eiec.kdi.re.kr/policy/materialView.do?num=275598",
+      "note": "-9.4%. US$169.8 hundred million in the source (customs basis, 2025).",
+      "derived": false,
+      "tier": "official"
+    },
+    "exports_bio_health": {
+      "label": "Exports of bio-health (biosimilars, contract manufacturing)",
+      "value": 16.27,
+      "unit": "USD_bn",
+      "source": "Ministry of Trade, Industry and Energy, \"2025 annual and December exports and imports\" (1 Jan 2026; customs basis), via KDI Economic Information Center",
+      "url": "https://eiec.kdi.re.kr/policy/materialView.do?num=275598",
+      "note": "+7.9%: Samsung Biologics, Celltrion. US$162.7 hundred million in the source (customs basis, 2025).",
+      "derived": false,
+      "tier": "official"
+    },
+    "exports_computers": {
+      "label": "Exports of computers (mostly SSDs)",
+      "value": 13.75,
+      "unit": "USD_bn",
+      "source": "Ministry of Trade, Industry and Energy, \"2025 annual and December exports and imports\" (1 Jan 2026; customs basis), via KDI Economic Information Center",
+      "url": "https://eiec.kdi.re.kr/policy/materialView.do?num=275598",
+      "note": "+4.5%, AI servers. US$137.5 hundred million in the source (customs basis, 2025).",
+      "derived": false,
+      "tier": "official"
+    },
+    "exports_textiles": {
+      "label": "Exports of textiles",
+      "value": 9.68,
+      "unit": "USD_bn",
+      "source": "Ministry of Trade, Industry and Energy, \"2025 annual and December exports and imports\" (1 Jan 2026; customs basis), via KDI Economic Information Center",
+      "url": "https://eiec.kdi.re.kr/policy/materialView.do?num=275598",
+      "note": "US$96.8 hundred million in the source (customs basis, 2025).",
+      "derived": false,
+      "tier": "official"
+    },
+    "exports_appliances": {
+      "label": "Exports of home appliances",
+      "value": 7.27,
+      "unit": "USD_bn",
+      "source": "Ministry of Trade, Industry and Energy, \"2025 annual and December exports and imports\" (1 Jan 2026; customs basis), via KDI Economic Information Center",
+      "url": "https://eiec.kdi.re.kr/policy/materialView.do?num=275598",
+      "note": "US$72.7 hundred million in the source (customs basis, 2025).",
+      "derived": false,
+      "tier": "official"
+    },
+    "exports_batteries": {
+      "label": "Exports of rechargeable batteries",
+      "value": 7.23,
+      "unit": "USD_bn",
+      "source": "Ministry of Trade, Industry and Energy, \"2025 annual and December exports and imports\" (1 Jan 2026; customs basis), via KDI Economic Information Center",
+      "url": "https://eiec.kdi.re.kr/policy/materialView.do?num=275598",
+      "note": "-11.9%: much battery production has moved to US and European plants. US$72.3 hundred million in the source (customs basis, 2025).",
+      "derived": false,
+      "tier": "official"
+    },
+    "exports_electrical_equipment": {
+      "label": "Exports of electrical equipment (transformers etc.)",
+      "value": 16.7,
+      "unit": "USD_bn",
+      "source": "Ministry of Trade, Industry and Energy, \"2025 annual and December exports and imports\" (1 Jan 2026; customs basis), via KDI Economic Information Center",
+      "url": "https://eiec.kdi.re.kr/policy/materialView.do?num=275598",
+      "note": "Record, +7.2%, power-grid demand. US$167.0 hundred million in the source (customs basis, 2025).",
+      "derived": false,
+      "tier": "official"
+    },
+    "exports_food_agri": {
+      "label": "Exports of food and farm products (K-food)",
+      "value": 12.4,
+      "unit": "USD_bn",
+      "source": "Ministry of Trade, Industry and Energy, \"2025 annual and December exports and imports\" (1 Jan 2026; customs basis), via KDI Economic Information Center",
+      "url": "https://eiec.kdi.re.kr/policy/materialView.do?num=275598",
+      "note": "Record, +6.6%: ramyeon, snacks. US$124.0 hundred million in the source (customs basis, 2025).",
+      "derived": false,
+      "tier": "official"
+    },
+    "exports_cosmetics": {
+      "label": "Exports of cosmetics (K-beauty)",
+      "value": 11.4,
+      "unit": "USD_bn",
+      "source": "Ministry of Trade, Industry and Energy, \"2025 annual and December exports and imports\" (1 Jan 2026; customs basis), via KDI Economic Information Center",
+      "url": "https://eiec.kdi.re.kr/policy/materialView.do?num=275598",
+      "note": "Record, +12.3%. US$114.0 hundred million in the source (customs basis, 2025).",
+      "derived": false,
+      "tier": "official"
+    },
+    "exports_to_china": {
+      "label": "Goods exports to China",
+      "value": 130.81,
+      "unit": "USD_bn",
+      "source": "Ministry of Trade, Industry and Energy, \"2025 annual and December exports and imports\" (1 Jan 2026; customs basis), via KDI Economic Information Center",
+      "url": "https://eiec.kdi.re.kr/policy/materialView.do?num=275598",
+      "note": "-1.7%; 18.4% of exports (19.5% in 2024). US$1,308.1 hundred million in the source (customs basis, 2025).",
+      "derived": false,
+      "tier": "official"
+    },
+    "exports_to_us": {
+      "label": "Goods exports to the United States",
+      "value": 122.87,
+      "unit": "USD_bn",
+      "source": "Ministry of Trade, Industry and Energy, \"2025 annual and December exports and imports\" (1 Jan 2026; customs basis), via KDI Economic Information Center",
+      "url": "https://eiec.kdi.re.kr/policy/materialView.do?num=275598",
+      "note": "-3.8% under US tariffs; 17.3% of exports. US$1,228.7 hundred million in the source (customs basis, 2025).",
+      "derived": false,
+      "tier": "official"
+    },
+    "exports_to_asean": {
+      "label": "Goods exports to ASEAN",
+      "value": 122.49,
+      "unit": "USD_bn",
+      "source": "Ministry of Trade, Industry and Energy, \"2025 annual and December exports and imports\" (1 Jan 2026; customs basis), via KDI Economic Information Center",
+      "url": "https://eiec.kdi.re.kr/policy/materialView.do?num=275598",
+      "note": "+7.4%. US$1,224.9 hundred million in the source (customs basis, 2025).",
+      "derived": false,
+      "tier": "official"
+    },
+    "exports_to_eu": {
+      "label": "Goods exports to the EU",
+      "value": 70.14,
+      "unit": "USD_bn",
+      "source": "Ministry of Trade, Industry and Energy, \"2025 annual and December exports and imports\" (1 Jan 2026; customs basis), via KDI Economic Information Center",
+      "url": "https://eiec.kdi.re.kr/policy/materialView.do?num=275598",
+      "note": "Record, +3.0%. US$701.4 hundred million in the source (customs basis, 2025).",
+      "derived": false,
+      "tier": "official"
+    },
+    "exports_to_japan": {
+      "label": "Goods exports to Japan",
+      "value": 28.31,
+      "unit": "USD_bn",
+      "source": "Ministry of Trade, Industry and Energy, \"2025 annual and December exports and imports\" (1 Jan 2026; customs basis), via KDI Economic Information Center",
+      "url": "https://eiec.kdi.re.kr/policy/materialView.do?num=275598",
+      "note": "US$283.1 hundred million in the source (customs basis, 2025).",
+      "derived": false,
+      "tier": "official"
+    },
+    "exports_to_india": {
+      "label": "Goods exports to India",
+      "value": 19.24,
+      "unit": "USD_bn",
+      "source": "Ministry of Trade, Industry and Energy, \"2025 annual and December exports and imports\" (1 Jan 2026; customs basis), via KDI Economic Information Center",
+      "url": "https://eiec.kdi.re.kr/policy/materialView.do?num=275598",
+      "note": "US$192.4 hundred million in the source (customs basis, 2025).",
+      "derived": false,
+      "tier": "official"
+    },
+    "imports_crude_oil": {
+      "label": "Imports of crude oil",
+      "value": 75.2,
+      "unit": "USD_bn",
+      "source": "Ministry of Trade, Industry and Energy, \"2025 annual and December exports and imports\" (1 Jan 2026; customs basis), via KDI Economic Information Center",
+      "url": "https://eiec.kdi.re.kr/policy/materialView.do?num=275598",
+      "note": "-11.9%. US$752.0 hundred million in the source (customs basis, 2025).",
+      "derived": false,
+      "tier": "official"
+    },
+    "imports_gas": {
+      "label": "Imports of gas (LNG)",
+      "value": 30.5,
+      "unit": "USD_bn",
+      "source": "Ministry of Trade, Industry and Energy, \"2025 annual and December exports and imports\" (1 Jan 2026; customs basis), via KDI Economic Information Center",
+      "url": "https://eiec.kdi.re.kr/policy/materialView.do?num=275598",
+      "note": "-12.1%. US$305.0 hundred million in the source (customs basis, 2025).",
+      "derived": false,
+      "tier": "official"
+    },
+    "imports_coal": {
+      "label": "Imports of coal",
+      "value": 12.4,
+      "unit": "USD_bn",
+      "source": "Ministry of Trade, Industry and Energy, \"2025 annual and December exports and imports\" (1 Jan 2026; customs basis), via KDI Economic Information Center",
+      "url": "https://eiec.kdi.re.kr/policy/materialView.do?num=275598",
+      "note": "-24.3%. US$124.0 hundred million in the source (customs basis, 2025).",
+      "derived": false,
+      "tier": "official"
+    },
+    "imports_energy": {
+      "label": "Imports of energy (oil, gas, coal)",
+      "value": 118.1,
+      "unit": "USD_bn",
+      "source": "Ministry of Trade, Industry and Energy, \"2025 annual and December exports and imports\" (1 Jan 2026; customs basis), via KDI Economic Information Center",
+      "url": "https://eiec.kdi.re.kr/policy/materialView.do?num=275598",
+      "note": "-13.4%. Korea imports over 90% of its energy. US$1,181.0 hundred million in the source (customs basis, 2025).",
+      "derived": false,
+      "tier": "official"
+    },
+    "imports_non_energy": {
+      "label": "Imports other than energy",
+      "value": 513.5,
+      "unit": "USD_bn",
+      "source": "Ministry of Trade, Industry and Energy, \"2025 annual and December exports and imports\" (1 Jan 2026; customs basis), via KDI Economic Information Center",
+      "url": "https://eiec.kdi.re.kr/policy/materialView.do?num=275598",
+      "note": "+3.7%. US$5,135.0 hundred million in the source (customs basis, 2025).",
+      "derived": false,
+      "tier": "official"
+    },
+    "hightech_goods_imports": {
+      "label": "Imports of semiconductors",
+      "value": 75.8,
+      "unit": "USD_bn",
+      "source": "Ministry of Trade, Industry and Energy, \"2025 annual and December exports and imports\" (1 Jan 2026; customs basis), via KDI Economic Information Center",
+      "url": "https://eiec.kdi.re.kr/policy/materialView.do?num=275598",
+      "note": "+5%: chips for assembly and for phones, PCs, cars. US$758.0 hundred million in the source (customs basis, 2025).",
+      "derived": false,
+      "tier": "official"
+    },
+    "imports_chip_equipment": {
+      "label": "Imports of chip-making equipment",
+      "value": 21.8,
+      "unit": "USD_bn",
+      "source": "Ministry of Trade, Industry and Energy, \"2025 annual and December exports and imports\" (1 Jan 2026; customs basis), via KDI Economic Information Center",
+      "url": "https://eiec.kdi.re.kr/policy/materialView.do?num=275598",
+      "note": "+17%: ASML lithography, US and Japanese tools for new fabs. US$218.0 hundred million in the source (customs basis, 2025).",
+      "derived": false,
+      "tier": "official"
+    },
+    "imports_machinery": {
+      "label": "Imports of general machinery",
+      "value": 32.6,
+      "unit": "USD_bn",
+      "source": "Ministry of Trade, Industry and Energy, \"2025 annual and December exports and imports\" (1 Jan 2026; customs basis), via KDI Economic Information Center",
+      "url": "https://eiec.kdi.re.kr/policy/materialView.do?num=275598",
+      "note": "+6%. US$326.0 hundred million in the source (customs basis, 2025).",
+      "derived": false,
+      "tier": "official"
+    },
+    "exports_goods_share_china": {
+      "label": "Share of goods exports to China",
+      "value": 18.4,
+      "unit": "percent",
+      "source": "Ministry of Trade, Industry and Energy, \"2025 annual and December exports and imports\" (1 Jan 2026; customs basis), via KDI Economic Information Center",
+      "url": "https://eiec.kdi.re.kr/policy/materialView.do?num=275598",
+      "derived": false,
+      "tier": "official"
+    },
+    "exports_goods_share_us": {
+      "label": "Share of goods exports to the US",
+      "value": 17.3,
+      "unit": "percent",
+      "source": "Ministry of Trade, Industry and Energy, \"2025 annual and December exports and imports\" (1 Jan 2026; customs basis), via KDI Economic Information Center",
+      "url": "https://eiec.kdi.re.kr/policy/materialView.do?num=275598",
+      "derived": false,
+      "tier": "official"
+    },
+    "exports_goods_share_asean": {
+      "label": "Share of goods exports to ASEAN",
+      "value": 17.3,
+      "unit": "percent",
+      "source": "Ministry of Trade, Industry and Energy, \"2025 annual and December exports and imports\" (1 Jan 2026; customs basis), via KDI Economic Information Center",
+      "url": "https://eiec.kdi.re.kr/policy/materialView.do?num=275598",
+      "derived": false,
+      "tier": "official"
+    },
+    "exports_semiconductors_share": {
+      "label": "Semiconductors share of goods exports",
+      "value": 24.4318,
+      "unit": "percent",
+      "source": "Ministry of Trade, Industry and Energy, \"2025 annual and December exports and imports\" (1 Jan 2026; customs basis), via KDI Economic Information Center",
+      "url": "https://eiec.kdi.re.kr/policy/materialView.do?num=275598",
+      "note": "Semiconductor exports 1,733.9 ÷ total 7,096.9 (US$100m)",
+      "derived": true,
+      "tier": "official"
+    },
+    "imports_energy_share": {
+      "label": "Energy share of goods imports",
+      "value": 18.6956,
+      "unit": "percent",
+      "source": "Ministry of Trade, Industry and Energy, \"2025 annual and December exports and imports\" (1 Jan 2026; customs basis), via KDI Economic Information Center",
+      "url": "https://eiec.kdi.re.kr/policy/materialView.do?num=275598",
+      "note": "Energy imports 1,181 ÷ total 6,317 (US$100m)",
+      "derived": true,
+      "tier": "official"
+    },
+    "imports_consumer_goods_est": {
+      "label": "Goods imports other than energy, chips, chip tools and machinery",
+      "value": 383.3,
+      "unit": "USD_bn",
+      "source": "Ministry of Trade, Industry and Energy, \"2025 annual and December exports and imports\" (1 Jan 2026; customs basis), via KDI Economic Information Center",
+      "url": "https://eiec.kdi.re.kr/policy/materialView.do?num=275598",
+      "note": "Non-energy imports 5,135 − semiconductors 758 − chip equipment 218 − general machinery 326 (US$100m). Residual: materials, chemicals, cars, consumer goods, food. Not a published category.",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "imports_from_cn": {
+      "label": "Goods imports from China",
+      "value": 141.951,
+      "unit": "USD_bn",
+      "source": "Bank of Korea ECOS 901Y121 'Import and Export status by country' (Korea Customs Service trade statistics)",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/901Y121/A/2025/2025/T004/CN",
+      "note": "ECOS item T004/CN, 2025.",
+      "derived": false,
+      "tier": "official"
+    },
+    "imports_from_us": {
+      "label": "Goods imports from the United States",
+      "value": 73.366,
+      "unit": "USD_bn",
+      "source": "Bank of Korea ECOS 901Y121 'Import and Export status by country' (Korea Customs Service trade statistics)",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/901Y121/A/2025/2025/T004/US",
+      "note": "ECOS item T004/US, 2025.",
+      "derived": false,
+      "tier": "official"
+    },
+    "imports_from_jp": {
+      "label": "Goods imports from Japan",
+      "value": 48.9085,
+      "unit": "USD_bn",
+      "source": "Bank of Korea ECOS 901Y121 'Import and Export status by country' (Korea Customs Service trade statistics)",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/901Y121/A/2025/2025/T004/JP",
+      "note": "ECOS item T004/JP, 2025.",
+      "derived": false,
+      "tier": "official"
+    },
+    "imports_from_vn": {
+      "label": "Goods imports from Vietnam",
+      "value": 31.7742,
+      "unit": "USD_bn",
+      "source": "Bank of Korea ECOS 901Y121 'Import and Export status by country' (Korea Customs Service trade statistics)",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/901Y121/A/2025/2025/T004/VN",
+      "note": "ECOS item T004/VN, 2025.",
+      "derived": false,
+      "tier": "official"
+    },
+    "imports_from_tw": {
+      "label": "Goods imports from Taiwan",
+      "value": 32.3244,
+      "unit": "USD_bn",
+      "source": "Bank of Korea ECOS 901Y121 'Import and Export status by country' (Korea Customs Service trade statistics)",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/901Y121/A/2025/2025/T004/TW",
+      "note": "ECOS item T004/TW, 2025.",
+      "derived": false,
+      "tier": "official"
+    },
+    "imports_from_au": {
+      "label": "Goods imports from Australia",
+      "value": 32.091,
+      "unit": "USD_bn",
+      "source": "Bank of Korea ECOS 901Y121 'Import and Export status by country' (Korea Customs Service trade statistics)",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/901Y121/A/2025/2025/T004/AU",
+      "note": "ECOS item T004/AU, 2025.",
+      "derived": false,
+      "tier": "official"
+    },
+    "imports_from_sa": {
+      "label": "Goods imports from Saudi Arabia",
+      "value": 27.4318,
+      "unit": "USD_bn",
+      "source": "Bank of Korea ECOS 901Y121 'Import and Export status by country' (Korea Customs Service trade statistics)",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/901Y121/A/2025/2025/T004/SA",
+      "note": "ECOS item T004/SA, 2025.",
+      "derived": false,
+      "tier": "official"
+    },
+    "imports_from_hk": {
+      "label": "Goods imports from Hong Kong",
+      "value": 4.022,
+      "unit": "USD_bn",
+      "source": "Bank of Korea ECOS 901Y121 'Import and Export status by country' (Korea Customs Service trade statistics)",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/901Y121/A/2025/2025/T004/HK",
+      "note": "ECOS item T004/HK, 2025.",
+      "derived": false,
+      "tier": "official"
+    },
+    "exports_to_vn": {
+      "label": "Goods exports to Vietnam",
+      "value": 62.7751,
+      "unit": "USD_bn",
+      "source": "Bank of Korea ECOS 901Y121 'Import and Export status by country' (Korea Customs Service trade statistics)",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/901Y121/A/2025/2025/T002/VN",
+      "note": "ECOS item T002/VN, 2025.",
+      "derived": false,
+      "tier": "official"
+    },
+    "exports_to_tw": {
+      "label": "Goods exports to Taiwan",
+      "value": 49.0701,
+      "unit": "USD_bn",
+      "source": "Bank of Korea ECOS 901Y121 'Import and Export status by country' (Korea Customs Service trade statistics)",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/901Y121/A/2025/2025/T002/TW",
+      "note": "ECOS item T002/TW, 2025.",
+      "derived": false,
+      "tier": "official"
+    },
+    "exports_to_hk": {
+      "label": "Goods exports to Hong Kong",
+      "value": 34.8315,
+      "unit": "USD_bn",
+      "source": "Bank of Korea ECOS 901Y121 'Import and Export status by country' (Korea Customs Service trade statistics)",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/901Y121/A/2025/2025/T002/HK",
+      "note": "ECOS item T002/HK, 2025.",
+      "derived": false,
+      "tier": "official"
+    },
+    "imports_goods_share_china": {
+      "label": "Share of goods imports from China",
+      "value": 22.4643,
+      "unit": "percent",
+      "source": "Derived",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/901Y121/A/2025/2025/T004/CN",
+      "note": "Imports from China ÷ total imports (Korea Customs Service via ECOS 901Y121, 901Y118)",
+      "derived": true,
+      "tier": "official"
+    },
+    "imports_goods_share_us": {
+      "label": "Share of goods imports from the US",
+      "value": 11.6105,
+      "unit": "percent",
+      "source": "Derived",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/901Y121/A/2025/2025/T004/US",
+      "note": "Imports from the US ÷ total imports",
+      "derived": true,
+      "tier": "official"
+    },
+    "trade_surplus_us": {
+      "label": "Goods trade surplus with the US",
+      "value": 49.4849,
+      "unit": "USD_bn",
+      "source": "Derived",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/901Y121/A/2025/2025/T002/US",
+      "note": "Exports to the US − imports from the US (customs, ECOS 901Y121). The surplus behind the US tariff talks; Korea pledged $350bn of US investment (of which $200bn cash, capped at $20bn a year) in the October 2025 deal that set car tariffs at 15%.",
+      "derived": true,
+      "tier": "official"
+    },
+    "trade_balance_china": {
+      "label": "Goods trade balance with China",
+      "value": -11.1695,
+      "unit": "USD_bn",
+      "source": "Derived",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/901Y121/A/2025/2025/T002/CN",
+      "note": "Exports to China − imports from China (customs). Negative: Korea now buys more from China than it sells there, a reversal from surpluses of $40-60bn a decade ago.",
+      "derived": true,
+      "tier": "official"
+    },
+    "us_tariff_cars": {
+      "label": "US tariff on Korean cars after the 2025 deal",
+      "value": 15.0,
+      "unit": "percent",
+      "source": "Korea-US tariff agreement of 29 Oct 2025 (MOU signed 14 Nov 2025), as reported by Newsis",
+      "url": "https://www.newsis.com/view/NISX20251029_0003382384",
+      "note": "Down from 25% (Apr-Oct 2025); before 2025 Korean cars entered tariff-free under KORUS. Reciprocal tariff on other goods 15%.",
+      "derived": false,
+      "tier": "official"
+    },
+    "us_investment_pledge": {
+      "label": "Korean investment pledged to the US in the tariff deal",
+      "value": 350.0,
+      "unit": "USD_bn",
+      "source": "Korea-US tariff agreement of 29 Oct 2025, as reported by Newsis",
+      "url": "https://www.newsis.com/view/NISX20251029_0003382384",
+      "note": "$200bn cash (max $20bn a year) + $150bn shipbuilding cooperation (MASGA).",
+      "derived": false,
+      "tier": "official"
+    },
+    "svc_exp_sea_transport": {
+      "label": "Services exports: sea transport (HMM, shipping)",
+      "value": 27.6441,
+      "unit": "USD_bn",
+      "source": "Bank of Korea ECOS 301Y014 'EBOPS' (services trade by type, annual)",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/301Y014/A/2025/2025/SCA100",
+      "note": "ECOS item SCA100, 2025.",
+      "derived": false,
+      "tier": "official"
+    },
+    "svc_exp_air_transport": {
+      "label": "Services exports: air transport (Korean Air)",
+      "value": 9.0839,
+      "unit": "USD_bn",
+      "source": "Bank of Korea ECOS 301Y014 'EBOPS' (services trade by type, annual)",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/301Y014/A/2025/2025/SCB100",
+      "note": "ECOS item SCB100, 2025.",
+      "derived": false,
+      "tier": "official"
+    },
+    "svc_exp_construction": {
+      "label": "Services exports: construction abroad",
+      "value": 6.5564,
+      "unit": "USD_bn",
+      "source": "Bank of Korea ECOS 301Y014 'EBOPS' (services trade by type, annual)",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/301Y014/A/2025/2025/SE1000",
+      "note": "Plants and infrastructure built abroad by Hyundai E&C, Samsung C&T etc. ECOS item SE1000, 2025.",
+      "derived": false,
+      "tier": "official"
+    },
+    "svc_exp_computer": {
+      "label": "Services exports: computer services (software, games)",
+      "value": 12.2209,
+      "unit": "USD_bn",
+      "source": "Bank of Korea ECOS 301Y014 'EBOPS' (services trade by type, annual)",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/301Y014/A/2025/2025/SIB100",
+      "note": "ECOS item SIB100, 2025.",
+      "derived": false,
+      "tier": "official"
+    },
+    "svc_exp_information": {
+      "label": "Services exports: information services",
+      "value": 6.0154,
+      "unit": "USD_bn",
+      "source": "Bank of Korea ECOS 301Y014 'EBOPS' (services trade by type, annual)",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/301Y014/A/2025/2025/SIC100",
+      "note": "ECOS item SIC100, 2025.",
+      "derived": false,
+      "tier": "official"
+    },
+    "svc_exp_audiovisual": {
+      "label": "Services exports: audio-visual (K-drama, film, music)",
+      "value": 2.8658,
+      "unit": "USD_bn",
+      "source": "Bank of Korea ECOS 301Y014 'EBOPS' (services trade by type, annual)",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/301Y014/A/2025/2025/SKA100",
+      "note": "ECOS item SKA100, 2025.",
+      "derived": false,
+      "tier": "official"
+    },
+    "svc_imp_computer": {
+      "label": "Services imports: computer services (cloud, software)",
+      "value": 14.2791,
+      "unit": "USD_bn",
+      "source": "Bank of Korea ECOS 301Y014 'EBOPS' (services trade by type, annual)",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/301Y014/A/2025/2025/SIB200",
+      "note": "ECOS item SIB200, 2025.",
+      "derived": false,
+      "tier": "official"
+    },
+    "svc_exp_rnd": {
+      "label": "Services exports: research and development",
+      "value": 2.3394,
+      "unit": "USD_bn",
+      "source": "Bank of Korea ECOS 301Y014 'EBOPS' (services trade by type, annual)",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/301Y014/A/2025/2025/SJA100",
+      "note": "ECOS item SJA100, 2025.",
+      "derived": false,
+      "tier": "official"
+    },
+    "svc_imp_rnd": {
+      "label": "Services imports: research and development",
+      "value": 8.2199,
+      "unit": "USD_bn",
+      "source": "Bank of Korea ECOS 301Y014 'EBOPS' (services trade by type, annual)",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/301Y014/A/2025/2025/SJA200",
+      "note": "ECOS item SJA200, 2025.",
+      "derived": false,
+      "tier": "official"
+    },
+    "svc_imp_processing": {
+      "label": "Services imports: processing abroad (manufacturing on Korean-owned inputs)",
+      "value": 10.3694,
+      "unit": "USD_bn",
+      "source": "Bank of Korea ECOS 301Y014 'EBOPS' (services trade by type, annual)",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/301Y014/A/2025/2025/SA2000",
+      "note": "Korean firms paying their foreign factories (Vietnam, China) for assembly. ECOS item SA2000, 2025.",
+      "derived": false,
+      "tier": "official"
+    },
+    "svc_imp_consulting": {
+      "label": "Services imports: professional and management consulting",
+      "value": 10.7022,
+      "unit": "USD_bn",
+      "source": "Bank of Korea ECOS 301Y014 'EBOPS' (services trade by type, annual)",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/301Y014/A/2025/2025/SJB200",
+      "note": "ECOS item SJB200, 2025.",
+      "derived": false,
+      "tier": "official"
+    },
+    "cons_food": {
+      "label": "Food and non-alcoholic drinks",
+      "value": 154745.0,
+      "unit": "LCU_bn",
+      "basis": "Final consumption of resident households on Korean territory, current prices, 2025, by COICOP 2018 purpose",
+      "source": "Bank of Korea ECOS 200Y142 'Final Consumption Expenditure of Resident Households by Purpose (not seasonally adjusted, current prices)'",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/200Y142/A/2025/2025/10101",
+      "note": "ECOS item 10101, 2025.",
+      "derived": false,
+      "tier": "official"
+    },
+    "cons_alcohol_tobacco": {
+      "label": "Alcohol and tobacco",
+      "value": 15658.4,
+      "unit": "LCU_bn",
+      "basis": "Final consumption of resident households on Korean territory, current prices, 2025, by COICOP 2018 purpose",
+      "source": "Bank of Korea ECOS 200Y142 'Final Consumption Expenditure of Resident Households by Purpose (not seasonally adjusted, current prices)'",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/200Y142/A/2025/2025/10102",
+      "note": "ECOS item 10102, 2025.",
+      "derived": false,
+      "tier": "official"
+    },
+    "cons_clothing_footwear": {
+      "label": "Clothing and footwear",
+      "value": 63580.1,
+      "unit": "LCU_bn",
+      "basis": "Final consumption of resident households on Korean territory, current prices, 2025, by COICOP 2018 purpose",
+      "source": "Bank of Korea ECOS 200Y142 'Final Consumption Expenditure of Resident Households by Purpose (not seasonally adjusted, current prices)'",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/200Y142/A/2025/2025/10103",
+      "note": "ECOS item 10103, 2025.",
+      "derived": false,
+      "tier": "official"
+    },
+    "cons_housing": {
+      "label": "Housing, water, electricity and gas (incl. imputed rent)",
+      "value": 206901.2,
+      "unit": "LCU_bn",
+      "basis": "Final consumption of resident households on Korean territory, current prices, 2025, by COICOP 2018 purpose",
+      "source": "Bank of Korea ECOS 200Y142 'Final Consumption Expenditure of Resident Households by Purpose (not seasonally adjusted, current prices)'",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/200Y142/A/2025/2025/10104",
+      "note": "Includes imputed rent of owner-occupiers and the implicit cost of jeonse. ECOS item 10104, 2025.",
+      "derived": false,
+      "tier": "official"
+    },
+    "cons_furniture": {
+      "label": "Furnishings, appliances and household upkeep",
+      "value": 41081.0,
+      "unit": "LCU_bn",
+      "basis": "Final consumption of resident households on Korean territory, current prices, 2025, by COICOP 2018 purpose",
+      "source": "Bank of Korea ECOS 200Y142 'Final Consumption Expenditure of Resident Households by Purpose (not seasonally adjusted, current prices)'",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/200Y142/A/2025/2025/10105",
+      "note": "ECOS item 10105, 2025.",
+      "derived": false,
+      "tier": "official"
+    },
+    "cons_health": {
+      "label": "Health (own payments)",
+      "value": 74985.6,
+      "unit": "LCU_bn",
+      "basis": "Final consumption of resident households on Korean territory, current prices, 2025, by COICOP 2018 purpose",
+      "source": "Bank of Korea ECOS 200Y142 'Final Consumption Expenditure of Resident Households by Purpose (not seasonally adjusted, current prices)'",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/200Y142/A/2025/2025/10106",
+      "note": "Co-payments and uncovered treatment on top of National Health Insurance. ECOS item 10106, 2025.",
+      "derived": false,
+      "tier": "official"
+    },
+    "cons_transport": {
+      "label": "Transport (cars, fuel, fares)",
+      "value": 114382.9,
+      "unit": "LCU_bn",
+      "basis": "Final consumption of resident households on Korean territory, current prices, 2025, by COICOP 2018 purpose",
+      "source": "Bank of Korea ECOS 200Y142 'Final Consumption Expenditure of Resident Households by Purpose (not seasonally adjusted, current prices)'",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/200Y142/A/2025/2025/10107",
+      "note": "ECOS item 10107, 2025.",
+      "derived": false,
+      "tier": "official"
+    },
+    "cons_communications": {
+      "label": "Information and communication (phones, internet, devices)",
+      "value": 62992.3,
+      "unit": "LCU_bn",
+      "basis": "Final consumption of resident households on Korean territory, current prices, 2025, by COICOP 2018 purpose",
+      "source": "Bank of Korea ECOS 200Y142 'Final Consumption Expenditure of Resident Households by Purpose (not seasonally adjusted, current prices)'",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/200Y142/A/2025/2025/10108",
+      "note": "ECOS item 10108, 2025.",
+      "derived": false,
+      "tier": "official"
+    },
+    "cons_recreation": {
+      "label": "Recreation, sport and culture",
+      "value": 97491.6,
+      "unit": "LCU_bn",
+      "basis": "Final consumption of resident households on Korean territory, current prices, 2025, by COICOP 2018 purpose",
+      "source": "Bank of Korea ECOS 200Y142 'Final Consumption Expenditure of Resident Households by Purpose (not seasonally adjusted, current prices)'",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/200Y142/A/2025/2025/10109",
+      "note": "ECOS item 10109, 2025.",
+      "derived": false,
+      "tier": "official"
+    },
+    "cons_education": {
+      "label": "Education (private spending)",
+      "value": 66343.9,
+      "unit": "LCU_bn",
+      "basis": "Final consumption of resident households on Korean territory, current prices, 2025, by COICOP 2018 purpose",
+      "source": "Bank of Korea ECOS 200Y142 'Final Consumption Expenditure of Resident Households by Purpose (not seasonally adjusted, current prices)'",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/200Y142/A/2025/2025/10110",
+      "note": "Includes hagwon (private cram schools); Statistics Korea counts ₩29.2tn of private tutoring for school pupils in 2024. ECOS item 10110, 2025.",
+      "derived": false,
+      "tier": "official"
+    },
+    "cons_restaurants_hotels": {
+      "label": "Restaurants and accommodation",
+      "value": 147433.5,
+      "unit": "LCU_bn",
+      "basis": "Final consumption of resident households on Korean territory, current prices, 2025, by COICOP 2018 purpose",
+      "source": "Bank of Korea ECOS 200Y142 'Final Consumption Expenditure of Resident Households by Purpose (not seasonally adjusted, current prices)'",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/200Y142/A/2025/2025/10111",
+      "note": "ECOS item 10111, 2025.",
+      "derived": false,
+      "tier": "official"
+    },
+    "cons_finance_insurance": {
+      "label": "Insurance and financial services",
+      "value": 88170.6,
+      "unit": "LCU_bn",
+      "basis": "Final consumption of resident households on Korean territory, current prices, 2025, by COICOP 2018 purpose",
+      "source": "Bank of Korea ECOS 200Y142 'Final Consumption Expenditure of Resident Households by Purpose (not seasonally adjusted, current prices)'",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/200Y142/A/2025/2025/101121",
+      "note": "ECOS item 101121, 2025.",
+      "derived": false,
+      "tier": "official"
+    },
+    "cons_personal_care": {
+      "label": "Personal care, social protection and other",
+      "value": 72621.8,
+      "unit": "LCU_bn",
+      "basis": "Final consumption of resident households on Korean territory, current prices, 2025, by COICOP 2018 purpose",
+      "source": "Bank of Korea ECOS 200Y142 'Final Consumption Expenditure of Resident Households by Purpose (not seasonally adjusted, current prices)'",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/200Y142/A/2025/2025/101122",
+      "note": "ECOS item 101122, 2025.",
+      "derived": false,
+      "tier": "official"
+    },
+    "cons_domestic_territory": {
+      "label": "Household consumption on Korean territory",
+      "value": 1206388.0,
+      "unit": "LCU_bn",
+      "basis": "Final consumption of resident households on Korean territory, current prices, 2025, by COICOP 2018 purpose",
+      "source": "Bank of Korea ECOS 200Y142 'Final Consumption Expenditure of Resident Households by Purpose (not seasonally adjusted, current prices)'",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/200Y142/A/2025/2025/10113",
+      "note": "ECOS item 10113, 2025.",
+      "derived": false,
+      "tier": "official"
+    },
+    "cons_abroad": {
+      "label": "Spending by Korean households abroad",
+      "value": 46145.6,
+      "unit": "LCU_bn",
+      "basis": "Final consumption of resident households on Korean territory, current prices, 2025, by COICOP 2018 purpose",
+      "source": "Bank of Korea ECOS 200Y142 'Final Consumption Expenditure of Resident Households by Purpose (not seasonally adjusted, current prices)'",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/200Y142/A/2025/2025/10114",
+      "note": "ECOS item 10114, 2025.",
+      "derived": false,
+      "tier": "official"
+    },
+    "cons_less_nonresidents": {
+      "label": "Less: spending by foreign visitors in Korea",
+      "value": 27494.8,
+      "unit": "LCU_bn",
+      "basis": "Final consumption of resident households on Korean territory, current prices, 2025, by COICOP 2018 purpose",
+      "source": "Bank of Korea ECOS 200Y142 'Final Consumption Expenditure of Resident Households by Purpose (not seasonally adjusted, current prices)'",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/200Y142/A/2025/2025/10115",
+      "note": "ECOS item 10115, 2025.",
+      "derived": false,
+      "tier": "official"
+    },
+    "cons_households_resident": {
+      "label": "Final consumption of resident households",
+      "value": 1225038.9,
+      "unit": "LCU_bn",
+      "basis": "Final consumption of resident households on Korean territory, current prices, 2025, by COICOP 2018 purpose",
+      "source": "Bank of Korea ECOS 200Y142 'Final Consumption Expenditure of Resident Households by Purpose (not seasonally adjusted, current prices)'",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/200Y142/A/2025/2025/10116",
+      "note": "ECOS item 10116, 2025.",
+      "derived": false,
+      "tier": "official"
+    },
+    "cons_food_bev_tobacco": {
+      "label": "Food, drink and tobacco",
+      "value": 170403.4,
+      "unit": "LCU_bn",
+      "source": "Derived",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/200Y142/A/2025/2025/10101",
+      "note": "COICOP 01 + 02",
+      "derived": true,
+      "tier": "official"
+    },
+    "npish_consumption": {
+      "label": "Consumption of non-profit institutions serving households",
+      "value": 61420.1,
+      "unit": "LCU_bn",
+      "source": "Derived",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/200Y113/A/2025/2025/10107",
+      "note": "Private consumption 1,286,459.0 − resident household consumption 1,225,038.9",
+      "derived": true,
+      "tier": "official"
+    },
+    "exports_share_gdp": {
+      "label": "Exports of goods and services, % of GDP",
+      "value": 45.9878,
+      "unit": "percent",
+      "source": "Derived",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/200Y113/A/2025/2025/10111",
+      "note": "Exports ÷ GDP (200Y113)",
+      "derived": true,
+      "tier": "official"
+    }
+  },
+  "caveats": [
+    "Goods trade by product and partner is customs-basis data in US dollars (MOTIE, KCS); national-accounts exports and imports are in won and differ in coverage (ownership basis, timing).",
+    "Household spending uses COICOP 2018 (13 categories) as published by the BOK; housing includes imputed rent and energy, so it is not split like other countries.",
+    "Import categories by use (consumer, investment, inputs) are not published annually; the map shows MOTIE's energy, chip, chip-equipment and machinery lines and an estimated residual."
+  ],
+  "gaps": [
+    "Exports of chips to the US vs China in dollars: only growth rates in the MOTIE release.",
+    "Imports by broad economic category for 2025: not found in an open table."
+  ]
+}

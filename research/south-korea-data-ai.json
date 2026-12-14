@@ -1,0 +1,615 @@
+{
+  "area": "ai",
+  "figures": {
+    "ai_exposure_agriculture": {
+      "label": "Jobs highly exposed to AI: agriculture",
+      "value": 1.2804,
+      "unit": "percent",
+      "source": "ILOSTAT, employment by economic activity (ISIC Rev.4) and occupation (ISCO-08), Republic of Korea 2025 (Statistics Korea Economically Active Population Survey microdata, ILO processing)",
+      "url": "https://rplumber.ilo.org/data/indicator/?id=EMP_TEMP_ECO_OCU_NB_A&ref_area=KOR&timefrom=2025&timeto=2025&type=label&format=.csv",
+      "note": "Sections A; employed 1,378k, of whom ISCO 1-4 18k. Own estimate. Highly exposed = managers, professionals, technicians and clerks (ISCO 1-4), as in the IMF framework (Pizzinelli et al. 2023) used for the other countries on this site. At risk of replacement = clerks + 56.3% of professionals and technicians outside education and health, the share that makes the national split match the Bank of Korea's 27% at risk vs 24% helped (BOK Issue Note 2025-2). Industry at-risk shares therefore assume the national occupation mix inside each group and are rough.",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_replace_agriculture": {
+      "label": "Exposed and at risk of replacement: agriculture",
+      "value": 0.7103,
+      "unit": "percent",
+      "source": "ILOSTAT, employment by economic activity (ISIC Rev.4) and occupation (ISCO-08), Republic of Korea 2025 (Statistics Korea Economically Active Population Survey microdata, ILO processing)",
+      "url": "https://rplumber.ilo.org/data/indicator/?id=EMP_TEMP_ECO_OCU_NB_A&ref_area=KOR&timefrom=2025&timeto=2025&type=label&format=.csv",
+      "note": "Own estimate. Highly exposed = managers, professionals, technicians and clerks (ISCO 1-4), as in the IMF framework (Pizzinelli et al. 2023) used for the other countries on this site. At risk of replacement = clerks + 56.3% of professionals and technicians outside education and health, the share that makes the national split match the Bank of Korea's 27% at risk vs 24% helped (BOK Issue Note 2025-2). Industry at-risk shares therefore assume the national occupation mix inside each group and are rough.",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_exposed_persons_agriculture": {
+      "label": "Workers in AI-exposed jobs: agriculture",
+      "value": 17.643,
+      "unit": "persons_thousands",
+      "source": "ILOSTAT, employment by economic activity (ISIC Rev.4) and occupation (ISCO-08), Republic of Korea 2025 (Statistics Korea Economically Active Population Survey microdata, ILO processing)",
+      "url": "https://rplumber.ilo.org/data/indicator/?id=EMP_TEMP_ECO_OCU_NB_A&ref_area=KOR&timefrom=2025&timeto=2025&type=label&format=.csv",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_exposure_manufacturing": {
+      "label": "Jobs highly exposed to AI: manufacturing",
+      "value": 40.8395,
+      "unit": "percent",
+      "source": "ILOSTAT, employment by economic activity (ISIC Rev.4) and occupation (ISCO-08), Republic of Korea 2025 (Statistics Korea Economically Active Population Survey microdata, ILO processing)",
+      "url": "https://rplumber.ilo.org/data/indicator/?id=EMP_TEMP_ECO_OCU_NB_A&ref_area=KOR&timefrom=2025&timeto=2025&type=label&format=.csv",
+      "note": "Sections C; employed 4,382k, of whom ISCO 1-4 1,790k. Own estimate. Highly exposed = managers, professionals, technicians and clerks (ISCO 1-4), as in the IMF framework (Pizzinelli et al. 2023) used for the other countries on this site. At risk of replacement = clerks + 56.3% of professionals and technicians outside education and health, the share that makes the national split match the Bank of Korea's 27% at risk vs 24% helped (BOK Issue Note 2025-2). Industry at-risk shares therefore assume the national occupation mix inside each group and are rough.",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_replace_manufacturing": {
+      "label": "Exposed and at risk of replacement: manufacturing",
+      "value": 21.866,
+      "unit": "percent",
+      "source": "ILOSTAT, employment by economic activity (ISIC Rev.4) and occupation (ISCO-08), Republic of Korea 2025 (Statistics Korea Economically Active Population Survey microdata, ILO processing)",
+      "url": "https://rplumber.ilo.org/data/indicator/?id=EMP_TEMP_ECO_OCU_NB_A&ref_area=KOR&timefrom=2025&timeto=2025&type=label&format=.csv",
+      "note": "Own estimate. Highly exposed = managers, professionals, technicians and clerks (ISCO 1-4), as in the IMF framework (Pizzinelli et al. 2023) used for the other countries on this site. At risk of replacement = clerks + 56.3% of professionals and technicians outside education and health, the share that makes the national split match the Bank of Korea's 27% at risk vs 24% helped (BOK Issue Note 2025-2). Industry at-risk shares therefore assume the national occupation mix inside each group and are rough.",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_exposed_persons_manufacturing": {
+      "label": "Workers in AI-exposed jobs: manufacturing",
+      "value": 1789.72,
+      "unit": "persons_thousands",
+      "source": "ILOSTAT, employment by economic activity (ISIC Rev.4) and occupation (ISCO-08), Republic of Korea 2025 (Statistics Korea Economically Active Population Survey microdata, ILO processing)",
+      "url": "https://rplumber.ilo.org/data/indicator/?id=EMP_TEMP_ECO_OCU_NB_A&ref_area=KOR&timefrom=2025&timeto=2025&type=label&format=.csv",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_exposure_construction": {
+      "label": "Jobs highly exposed to AI: construction",
+      "value": 29.7739,
+      "unit": "percent",
+      "source": "ILOSTAT, employment by economic activity (ISIC Rev.4) and occupation (ISCO-08), Republic of Korea 2025 (Statistics Korea Economically Active Population Survey microdata, ILO processing)",
+      "url": "https://rplumber.ilo.org/data/indicator/?id=EMP_TEMP_ECO_OCU_NB_A&ref_area=KOR&timefrom=2025&timeto=2025&type=label&format=.csv",
+      "note": "Sections F; employed 1,940k, of whom ISCO 1-4 578k. Own estimate. Highly exposed = managers, professionals, technicians and clerks (ISCO 1-4), as in the IMF framework (Pizzinelli et al. 2023) used for the other countries on this site. At risk of replacement = clerks + 56.3% of professionals and technicians outside education and health, the share that makes the national split match the Bank of Korea's 27% at risk vs 24% helped (BOK Issue Note 2025-2). Industry at-risk shares therefore assume the national occupation mix inside each group and are rough.",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_replace_construction": {
+      "label": "Exposed and at risk of replacement: construction",
+      "value": 15.1041,
+      "unit": "percent",
+      "source": "ILOSTAT, employment by economic activity (ISIC Rev.4) and occupation (ISCO-08), Republic of Korea 2025 (Statistics Korea Economically Active Population Survey microdata, ILO processing)",
+      "url": "https://rplumber.ilo.org/data/indicator/?id=EMP_TEMP_ECO_OCU_NB_A&ref_area=KOR&timefrom=2025&timeto=2025&type=label&format=.csv",
+      "note": "Own estimate. Highly exposed = managers, professionals, technicians and clerks (ISCO 1-4), as in the IMF framework (Pizzinelli et al. 2023) used for the other countries on this site. At risk of replacement = clerks + 56.3% of professionals and technicians outside education and health, the share that makes the national split match the Bank of Korea's 27% at risk vs 24% helped (BOK Issue Note 2025-2). Industry at-risk shares therefore assume the national occupation mix inside each group and are rough.",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_exposed_persons_construction": {
+      "label": "Workers in AI-exposed jobs: construction",
+      "value": 577.566,
+      "unit": "persons_thousands",
+      "source": "ILOSTAT, employment by economic activity (ISIC Rev.4) and occupation (ISCO-08), Republic of Korea 2025 (Statistics Korea Economically Active Population Survey microdata, ILO processing)",
+      "url": "https://rplumber.ilo.org/data/indicator/?id=EMP_TEMP_ECO_OCU_NB_A&ref_area=KOR&timefrom=2025&timeto=2025&type=label&format=.csv",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_exposure_trade": {
+      "label": "Jobs highly exposed to AI: trade, hotels and restaurants",
+      "value": 47.73,
+      "unit": "percent",
+      "source": "ILOSTAT, employment by economic activity (ISIC Rev.4) and occupation (ISCO-08), Republic of Korea 2025 (Statistics Korea Economically Active Population Survey microdata, ILO processing)",
+      "url": "https://rplumber.ilo.org/data/indicator/?id=EMP_TEMP_ECO_OCU_NB_A&ref_area=KOR&timefrom=2025&timeto=2025&type=label&format=.csv",
+      "note": "Sections G, I; employed 5,532k, of whom ISCO 1-4 2,641k. Own estimate. Highly exposed = managers, professionals, technicians and clerks (ISCO 1-4), as in the IMF framework (Pizzinelli et al. 2023) used for the other countries on this site. At risk of replacement = clerks + 56.3% of professionals and technicians outside education and health, the share that makes the national split match the Bank of Korea's 27% at risk vs 24% helped (BOK Issue Note 2025-2). Industry at-risk shares therefore assume the national occupation mix inside each group and are rough.",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_replace_trade": {
+      "label": "Exposed and at risk of replacement: trade, hotels and restaurants",
+      "value": 39.46,
+      "unit": "percent",
+      "source": "ILOSTAT, employment by economic activity (ISIC Rev.4) and occupation (ISCO-08), Republic of Korea 2025 (Statistics Korea Economically Active Population Survey microdata, ILO processing)",
+      "url": "https://rplumber.ilo.org/data/indicator/?id=EMP_TEMP_ECO_OCU_NB_A&ref_area=KOR&timefrom=2025&timeto=2025&type=label&format=.csv",
+      "note": "Own estimate. Highly exposed = managers, professionals, technicians and clerks (ISCO 1-4), as in the IMF framework (Pizzinelli et al. 2023) used for the other countries on this site. At risk of replacement = clerks + 56.3% of professionals and technicians outside education and health, the share that makes the national split match the Bank of Korea's 27% at risk vs 24% helped (BOK Issue Note 2025-2). Industry at-risk shares therefore assume the national occupation mix inside each group and are rough.",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_exposed_persons_trade": {
+      "label": "Workers in AI-exposed jobs: trade, hotels and restaurants",
+      "value": 2640.552,
+      "unit": "persons_thousands",
+      "source": "ILOSTAT, employment by economic activity (ISIC Rev.4) and occupation (ISCO-08), Republic of Korea 2025 (Statistics Korea Economically Active Population Survey microdata, ILO processing)",
+      "url": "https://rplumber.ilo.org/data/indicator/?id=EMP_TEMP_ECO_OCU_NB_A&ref_area=KOR&timefrom=2025&timeto=2025&type=label&format=.csv",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_exposure_info_comm": {
+      "label": "Jobs highly exposed to AI: information and communication",
+      "value": 92.8154,
+      "unit": "percent",
+      "source": "ILOSTAT, employment by economic activity (ISIC Rev.4) and occupation (ISCO-08), Republic of Korea 2025 (Statistics Korea Economically Active Population Survey microdata, ILO processing)",
+      "url": "https://rplumber.ilo.org/data/indicator/?id=EMP_TEMP_ECO_OCU_NB_A&ref_area=KOR&timefrom=2025&timeto=2025&type=label&format=.csv",
+      "note": "Sections J; employed 1,139k, of whom ISCO 1-4 1,057k. Own estimate. Highly exposed = managers, professionals, technicians and clerks (ISCO 1-4), as in the IMF framework (Pizzinelli et al. 2023) used for the other countries on this site. At risk of replacement = clerks + 56.3% of professionals and technicians outside education and health, the share that makes the national split match the Bank of Korea's 27% at risk vs 24% helped (BOK Issue Note 2025-2). Industry at-risk shares therefore assume the national occupation mix inside each group and are rough.",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_replace_info_comm": {
+      "label": "Exposed and at risk of replacement: information and communication",
+      "value": 51.3268,
+      "unit": "percent",
+      "source": "ILOSTAT, employment by economic activity (ISIC Rev.4) and occupation (ISCO-08), Republic of Korea 2025 (Statistics Korea Economically Active Population Survey microdata, ILO processing)",
+      "url": "https://rplumber.ilo.org/data/indicator/?id=EMP_TEMP_ECO_OCU_NB_A&ref_area=KOR&timefrom=2025&timeto=2025&type=label&format=.csv",
+      "note": "Own estimate. Highly exposed = managers, professionals, technicians and clerks (ISCO 1-4), as in the IMF framework (Pizzinelli et al. 2023) used for the other countries on this site. At risk of replacement = clerks + 56.3% of professionals and technicians outside education and health, the share that makes the national split match the Bank of Korea's 27% at risk vs 24% helped (BOK Issue Note 2025-2). Industry at-risk shares therefore assume the national occupation mix inside each group and are rough.",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_exposed_persons_info_comm": {
+      "label": "Workers in AI-exposed jobs: information and communication",
+      "value": 1057.492,
+      "unit": "persons_thousands",
+      "source": "ILOSTAT, employment by economic activity (ISIC Rev.4) and occupation (ISCO-08), Republic of Korea 2025 (Statistics Korea Economically Active Population Survey microdata, ILO processing)",
+      "url": "https://rplumber.ilo.org/data/indicator/?id=EMP_TEMP_ECO_OCU_NB_A&ref_area=KOR&timefrom=2025&timeto=2025&type=label&format=.csv",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_exposure_finance": {
+      "label": "Jobs highly exposed to AI: finance and insurance",
+      "value": 65.0391,
+      "unit": "percent",
+      "source": "ILOSTAT, employment by economic activity (ISIC Rev.4) and occupation (ISCO-08), Republic of Korea 2025 (Statistics Korea Economically Active Population Survey microdata, ILO processing)",
+      "url": "https://rplumber.ilo.org/data/indicator/?id=EMP_TEMP_ECO_OCU_NB_A&ref_area=KOR&timefrom=2025&timeto=2025&type=label&format=.csv",
+      "note": "Sections K; employed 811k, of whom ISCO 1-4 527k. Own estimate. Highly exposed = managers, professionals, technicians and clerks (ISCO 1-4), as in the IMF framework (Pizzinelli et al. 2023) used for the other countries on this site. At risk of replacement = clerks + 56.3% of professionals and technicians outside education and health, the share that makes the national split match the Bank of Korea's 27% at risk vs 24% helped (BOK Issue Note 2025-2). Industry at-risk shares therefore assume the national occupation mix inside each group and are rough.",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_replace_finance": {
+      "label": "Exposed and at risk of replacement: finance and insurance",
+      "value": 34.0434,
+      "unit": "percent",
+      "source": "ILOSTAT, employment by economic activity (ISIC Rev.4) and occupation (ISCO-08), Republic of Korea 2025 (Statistics Korea Economically Active Population Survey microdata, ILO processing)",
+      "url": "https://rplumber.ilo.org/data/indicator/?id=EMP_TEMP_ECO_OCU_NB_A&ref_area=KOR&timefrom=2025&timeto=2025&type=label&format=.csv",
+      "note": "Own estimate. Highly exposed = managers, professionals, technicians and clerks (ISCO 1-4), as in the IMF framework (Pizzinelli et al. 2023) used for the other countries on this site. At risk of replacement = clerks + 56.3% of professionals and technicians outside education and health, the share that makes the national split match the Bank of Korea's 27% at risk vs 24% helped (BOK Issue Note 2025-2). Industry at-risk shares therefore assume the national occupation mix inside each group and are rough.",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_exposed_persons_finance": {
+      "label": "Workers in AI-exposed jobs: finance and insurance",
+      "value": 527.396,
+      "unit": "persons_thousands",
+      "source": "ILOSTAT, employment by economic activity (ISIC Rev.4) and occupation (ISCO-08), Republic of Korea 2025 (Statistics Korea Economically Active Population Survey microdata, ILO processing)",
+      "url": "https://rplumber.ilo.org/data/indicator/?id=EMP_TEMP_ECO_OCU_NB_A&ref_area=KOR&timefrom=2025&timeto=2025&type=label&format=.csv",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_exposure_real_estate": {
+      "label": "Jobs highly exposed to AI: real estate",
+      "value": 57.601,
+      "unit": "percent",
+      "source": "ILOSTAT, employment by economic activity (ISIC Rev.4) and occupation (ISCO-08), Republic of Korea 2025 (Statistics Korea Economically Active Population Survey microdata, ILO processing)",
+      "url": "https://rplumber.ilo.org/data/indicator/?id=EMP_TEMP_ECO_OCU_NB_A&ref_area=KOR&timefrom=2025&timeto=2025&type=label&format=.csv",
+      "note": "Sections L; employed 528k, of whom ISCO 1-4 304k. Own estimate. Highly exposed = managers, professionals, technicians and clerks (ISCO 1-4), as in the IMF framework (Pizzinelli et al. 2023) used for the other countries on this site. At risk of replacement = clerks + 56.3% of professionals and technicians outside education and health, the share that makes the national split match the Bank of Korea's 27% at risk vs 24% helped (BOK Issue Note 2025-2). Industry at-risk shares therefore assume the national occupation mix inside each group and are rough.",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_replace_real_estate": {
+      "label": "Exposed and at risk of replacement: real estate",
+      "value": 30.586,
+      "unit": "percent",
+      "source": "ILOSTAT, employment by economic activity (ISIC Rev.4) and occupation (ISCO-08), Republic of Korea 2025 (Statistics Korea Economically Active Population Survey microdata, ILO processing)",
+      "url": "https://rplumber.ilo.org/data/indicator/?id=EMP_TEMP_ECO_OCU_NB_A&ref_area=KOR&timefrom=2025&timeto=2025&type=label&format=.csv",
+      "note": "Own estimate. Highly exposed = managers, professionals, technicians and clerks (ISCO 1-4), as in the IMF framework (Pizzinelli et al. 2023) used for the other countries on this site. At risk of replacement = clerks + 56.3% of professionals and technicians outside education and health, the share that makes the national split match the Bank of Korea's 27% at risk vs 24% helped (BOK Issue Note 2025-2). Industry at-risk shares therefore assume the national occupation mix inside each group and are rough.",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_exposed_persons_real_estate": {
+      "label": "Workers in AI-exposed jobs: real estate",
+      "value": 303.957,
+      "unit": "persons_thousands",
+      "source": "ILOSTAT, employment by economic activity (ISIC Rev.4) and occupation (ISCO-08), Republic of Korea 2025 (Statistics Korea Economically Active Population Survey microdata, ILO processing)",
+      "url": "https://rplumber.ilo.org/data/indicator/?id=EMP_TEMP_ECO_OCU_NB_A&ref_area=KOR&timefrom=2025&timeto=2025&type=label&format=.csv",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_exposure_public_services": {
+      "label": "Jobs highly exposed to AI: public administration, education, health and care",
+      "value": 83.7868,
+      "unit": "percent",
+      "source": "ILOSTAT, employment by economic activity (ISIC Rev.4) and occupation (ISCO-08), Republic of Korea 2025 (Statistics Korea Economically Active Population Survey microdata, ILO processing)",
+      "url": "https://rplumber.ilo.org/data/indicator/?id=EMP_TEMP_ECO_OCU_NB_A&ref_area=KOR&timefrom=2025&timeto=2025&type=label&format=.csv",
+      "note": "Sections O, P, Q; employed 6,450k, of whom ISCO 1-4 5,404k. Own estimate. Highly exposed = managers, professionals, technicians and clerks (ISCO 1-4), as in the IMF framework (Pizzinelli et al. 2023) used for the other countries on this site. At risk of replacement = clerks + 56.3% of professionals and technicians outside education and health, the share that makes the national split match the Bank of Korea's 27% at risk vs 24% helped (BOK Issue Note 2025-2). Industry at-risk shares therefore assume the national occupation mix inside each group and are rough.",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_replace_public_services": {
+      "label": "Exposed and at risk of replacement: public administration, education, health and care",
+      "value": 25.8209,
+      "unit": "percent",
+      "source": "ILOSTAT, employment by economic activity (ISIC Rev.4) and occupation (ISCO-08), Republic of Korea 2025 (Statistics Korea Economically Active Population Survey microdata, ILO processing)",
+      "url": "https://rplumber.ilo.org/data/indicator/?id=EMP_TEMP_ECO_OCU_NB_A&ref_area=KOR&timefrom=2025&timeto=2025&type=label&format=.csv",
+      "note": "Own estimate. Highly exposed = managers, professionals, technicians and clerks (ISCO 1-4), as in the IMF framework (Pizzinelli et al. 2023) used for the other countries on this site. At risk of replacement = clerks + 56.3% of professionals and technicians outside education and health, the share that makes the national split match the Bank of Korea's 27% at risk vs 24% helped (BOK Issue Note 2025-2). Industry at-risk shares therefore assume the national occupation mix inside each group and are rough.",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_exposed_persons_public_services": {
+      "label": "Workers in AI-exposed jobs: public administration, education, health and care",
+      "value": 5403.91,
+      "unit": "persons_thousands",
+      "source": "ILOSTAT, employment by economic activity (ISIC Rev.4) and occupation (ISCO-08), Republic of Korea 2025 (Statistics Korea Economically Active Population Survey microdata, ILO processing)",
+      "url": "https://rplumber.ilo.org/data/indicator/?id=EMP_TEMP_ECO_OCU_NB_A&ref_area=KOR&timefrom=2025&timeto=2025&type=label&format=.csv",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_exposure_other": {
+      "label": "Jobs highly exposed to AI: other industries (transport, business services, energy, personal services)",
+      "value": 53.1128,
+      "unit": "percent",
+      "source": "ILOSTAT, employment by economic activity (ISIC Rev.4) and occupation (ISCO-08), Republic of Korea 2025 (Statistics Korea Economically Active Population Survey microdata, ILO processing)",
+      "url": "https://rplumber.ilo.org/data/indicator/?id=EMP_TEMP_ECO_OCU_NB_A&ref_area=KOR&timefrom=2025&timeto=2025&type=label&format=.csv",
+      "note": "Sections B, D, E, H, M, N, R, S, T, U; employed 6,609k, of whom ISCO 1-4 3,510k. Own estimate. Highly exposed = managers, professionals, technicians and clerks (ISCO 1-4), as in the IMF framework (Pizzinelli et al. 2023) used for the other countries on this site. At risk of replacement = clerks + 56.3% of professionals and technicians outside education and health, the share that makes the national split match the Bank of Korea's 27% at risk vs 24% helped (BOK Issue Note 2025-2). Industry at-risk shares therefore assume the national occupation mix inside each group and are rough.",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_replace_other": {
+      "label": "Exposed and at risk of replacement: other industries (transport, business services, energy, personal services)",
+      "value": 34.0162,
+      "unit": "percent",
+      "source": "ILOSTAT, employment by economic activity (ISIC Rev.4) and occupation (ISCO-08), Republic of Korea 2025 (Statistics Korea Economically Active Population Survey microdata, ILO processing)",
+      "url": "https://rplumber.ilo.org/data/indicator/?id=EMP_TEMP_ECO_OCU_NB_A&ref_area=KOR&timefrom=2025&timeto=2025&type=label&format=.csv",
+      "note": "Own estimate. Highly exposed = managers, professionals, technicians and clerks (ISCO 1-4), as in the IMF framework (Pizzinelli et al. 2023) used for the other countries on this site. At risk of replacement = clerks + 56.3% of professionals and technicians outside education and health, the share that makes the national split match the Bank of Korea's 27% at risk vs 24% helped (BOK Issue Note 2025-2). Industry at-risk shares therefore assume the national occupation mix inside each group and are rough.",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_exposed_persons_other": {
+      "label": "Workers in AI-exposed jobs: other industries (transport, business services, energy, personal services)",
+      "value": 3510.205,
+      "unit": "persons_thousands",
+      "source": "ILOSTAT, employment by economic activity (ISIC Rev.4) and occupation (ISCO-08), Republic of Korea 2025 (Statistics Korea Economically Active Population Survey microdata, ILO processing)",
+      "url": "https://rplumber.ilo.org/data/indicator/?id=EMP_TEMP_ECO_OCU_NB_A&ref_area=KOR&timefrom=2025&timeto=2025&type=label&format=.csv",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_exposed_share_total": {
+      "label": "Jobs highly exposed to AI (our estimate)",
+      "value": 55.0193,
+      "unit": "percent",
+      "source": "ILOSTAT, employment by economic activity (ISIC Rev.4) and occupation (ISCO-08), Republic of Korea 2025 (Statistics Korea Economically Active Population Survey microdata, ILO processing)",
+      "url": "https://rplumber.ilo.org/data/indicator/?id=EMP_TEMP_ECO_OCU_NB_A&ref_area=KOR&timefrom=2025&timeto=2025&type=label&format=.csv",
+      "note": "ISCO 1-4 15,828k of 28,769k employed in 2025. The Bank of Korea's own estimate, with a finer occupation index, is 51%. Own estimate. Highly exposed = managers, professionals, technicians and clerks (ISCO 1-4), as in the IMF framework (Pizzinelli et al. 2023) used for the other countries on this site. At risk of replacement = clerks + 56.3% of professionals and technicians outside education and health, the share that makes the national split match the Bank of Korea's 27% at risk vs 24% helped (BOK Issue Note 2025-2). Industry at-risk shares therefore assume the national occupation mix inside each group and are rough.",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_exposed_persons_total": {
+      "label": "Workers in AI-exposed jobs",
+      "value": 15828.441,
+      "unit": "persons_thousands",
+      "source": "ILOSTAT, employment by economic activity (ISIC Rev.4) and occupation (ISCO-08), Republic of Korea 2025 (Statistics Korea Economically Active Population Survey microdata, ILO processing)",
+      "url": "https://rplumber.ilo.org/data/indicator/?id=EMP_TEMP_ECO_OCU_NB_A&ref_area=KOR&timefrom=2025&timeto=2025&type=label&format=.csv",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_replace_share_total": {
+      "label": "Exposed, at risk of replacement (our estimate)",
+      "value": 29.1279,
+      "unit": "percent",
+      "source": "ILOSTAT, employment by economic activity (ISIC Rev.4) and occupation (ISCO-08), Republic of Korea 2025 (Statistics Korea Economically Active Population Survey microdata, ILO processing)",
+      "url": "https://rplumber.ilo.org/data/indicator/?id=EMP_TEMP_ECO_OCU_NB_A&ref_area=KOR&timefrom=2025&timeto=2025&type=label&format=.csv",
+      "note": "Own estimate. Highly exposed = managers, professionals, technicians and clerks (ISCO 1-4), as in the IMF framework (Pizzinelli et al. 2023) used for the other countries on this site. At risk of replacement = clerks + 56.3% of professionals and technicians outside education and health, the share that makes the national split match the Bank of Korea's 27% at risk vs 24% helped (BOK Issue Note 2025-2). Industry at-risk shares therefore assume the national occupation mix inside each group and are rough.",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_replace_persons_total": {
+      "label": "Workers exposed and at risk of replacement",
+      "value": 8379.7629,
+      "unit": "persons_thousands",
+      "source": "ILOSTAT, employment by economic activity (ISIC Rev.4) and occupation (ISCO-08), Republic of Korea 2025 (Statistics Korea Economically Active Population Survey microdata, ILO processing)",
+      "url": "https://rplumber.ilo.org/data/indicator/?id=EMP_TEMP_ECO_OCU_NB_A&ref_area=KOR&timefrom=2025&timeto=2025&type=label&format=.csv",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_helped_share_total": {
+      "label": "Exposed, likely helped by AI (our estimate)",
+      "value": 25.8914,
+      "unit": "percent",
+      "source": "ILOSTAT, employment by economic activity (ISIC Rev.4) and occupation (ISCO-08), Republic of Korea 2025 (Statistics Korea Economically Active Population Survey microdata, ILO processing)",
+      "url": "https://rplumber.ilo.org/data/indicator/?id=EMP_TEMP_ECO_OCU_NB_A&ref_area=KOR&timefrom=2025&timeto=2025&type=label&format=.csv",
+      "note": "Own estimate. Highly exposed = managers, professionals, technicians and clerks (ISCO 1-4), as in the IMF framework (Pizzinelli et al. 2023) used for the other countries on this site. At risk of replacement = clerks + 56.3% of professionals and technicians outside education and health, the share that makes the national split match the Bank of Korea's 27% at risk vs 24% helped (BOK Issue Note 2025-2). Industry at-risk shares therefore assume the national occupation mix inside each group and are rough.",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_helped_persons_total": {
+      "label": "Workers exposed and likely helped",
+      "value": 7448.6781,
+      "unit": "persons_thousands",
+      "source": "ILOSTAT, employment by economic activity (ISIC Rev.4) and occupation (ISCO-08), Republic of Korea 2025 (Statistics Korea Economically Active Population Survey microdata, ILO processing)",
+      "url": "https://rplumber.ilo.org/data/indicator/?id=EMP_TEMP_ECO_OCU_NB_A&ref_area=KOR&timefrom=2025&timeto=2025&type=label&format=.csv",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_exposed_share_bok": {
+      "label": "Jobs highly exposed to AI (Bank of Korea)",
+      "value": 51.0,
+      "unit": "percent",
+      "source": "Bank of Korea, BOK Issue Note 2025-2 \"AI and the Korean Economy\" (Feb 2025), p.1 and p.6",
+      "url": "https://files-scs.pstatic.net/2025/02/10/85TA1INAzz/BOK%EC%9D%B4%EC%8A%88%EB%85%B8%ED%8A%B8_%EC%A0%9C2025-2%ED%98%B8_AI%EC%99%80%20%ED%95%9C%EA%B5%AD%EA%B2%BD%EC%A0%9C.pdf",
+      "note": "Felten AI occupational exposure index with a complementarity index, applied to the 2022 Local Area Labour Force Survey. Similar to advanced economies.",
+      "derived": false,
+      "tier": "official"
+    },
+    "ai_helped_share_bok": {
+      "label": "High exposure, high complementarity: likely helped (Bank of Korea)",
+      "value": 24.0,
+      "unit": "percent",
+      "source": "Bank of Korea, BOK Issue Note 2025-2 \"AI and the Korean Economy\" (Feb 2025), p.1 and p.6",
+      "url": "https://files-scs.pstatic.net/2025/02/10/85TA1INAzz/BOK%EC%9D%B4%EC%8A%88%EB%85%B8%ED%8A%B8_%EC%A0%9C2025-2%ED%98%B8_AI%EC%99%80%20%ED%95%9C%EA%B5%AD%EA%B2%BD%EC%A0%9C.pdf",
+      "derived": false,
+      "tier": "official"
+    },
+    "ai_replace_share_bok": {
+      "label": "High exposure, low complementarity: at risk (Bank of Korea)",
+      "value": 27.0,
+      "unit": "percent",
+      "source": "Bank of Korea, BOK Issue Note 2025-2 \"AI and the Korean Economy\" (Feb 2025), p.1 and p.6",
+      "url": "https://files-scs.pstatic.net/2025/02/10/85TA1INAzz/BOK%EC%9D%B4%EC%8A%88%EB%85%B8%ED%8A%B8_%EC%A0%9C2025-2%ED%98%B8_AI%EC%99%80%20%ED%95%9C%EA%B5%AD%EA%B2%BD%EC%A0%9C.pdf",
+      "note": "Clerks are the largest at-risk group; women, the young and graduates are most exposed.",
+      "derived": false,
+      "tier": "official"
+    },
+    "ai_replaceable_jobs_bok_2023": {
+      "label": "Jobs most replaceable by AI (top 20% of the exposure index)",
+      "value": 3410,
+      "unit": "persons_thousands",
+      "source": "Bank of Korea, BOK Issue Note 2023-30 \"AI and labour-market change\" (16 Nov 2023), as reported by MTN",
+      "url": "https://news.mtn.co.kr/news-detail/2023111610065219972",
+      "note": "12% of jobs; 3.98m (14%) with a top-25% threshold. Doctors, accountants, asset managers, lawyers and chemical engineers score high.",
+      "derived": false,
+      "tier": "official"
+    },
+    "ai_productivity_low": {
+      "label": "AI boost to the level of total factor productivity, low scenario",
+      "value": 1.1,
+      "unit": "percent",
+      "source": "Bank of Korea, BOK Issue Note 2025-2 \"AI and the Korean Economy\" (Feb 2025), p.1 and p.6",
+      "url": "https://files-scs.pstatic.net/2025/02/10/85TA1INAzz/BOK%EC%9D%B4%EC%8A%88%EB%85%B8%ED%8A%B8_%EC%A0%9C2025-2%ED%98%B8_AI%EC%99%80%20%ED%95%9C%EA%B5%AD%EA%B2%BD%EC%A0%9C.pdf",
+      "note": "Model simulation; GDP level +4.2% in the same scenario family. Long-run levels, not yearly growth.",
+      "derived": false,
+      "tier": "official"
+    },
+    "ai_productivity_high": {
+      "label": "AI boost to the level of total factor productivity, high scenario",
+      "value": 3.2,
+      "unit": "percent",
+      "source": "Bank of Korea, BOK Issue Note 2025-2 \"AI and the Korean Economy\" (Feb 2025), p.1 and p.6",
+      "url": "https://files-scs.pstatic.net/2025/02/10/85TA1INAzz/BOK%EC%9D%B4%EC%8A%88%EB%85%B8%ED%8A%B8_%EC%A0%9C2025-2%ED%98%B8_AI%EC%99%80%20%ED%95%9C%EA%B5%AD%EA%B2%BD%EC%A0%9C.pdf",
+      "note": "GDP level +12.6%.",
+      "derived": false,
+      "tier": "official"
+    },
+    "ai_gdp_low": {
+      "label": "AI boost to the GDP level, low scenario",
+      "value": 4.2,
+      "unit": "percent",
+      "source": "Bank of Korea, BOK Issue Note 2025-2 \"AI and the Korean Economy\" (Feb 2025), p.1 and p.6",
+      "url": "https://files-scs.pstatic.net/2025/02/10/85TA1INAzz/BOK%EC%9D%B4%EC%8A%88%EB%85%B8%ED%8A%B8_%EC%A0%9C2025-2%ED%98%B8_AI%EC%99%80%20%ED%95%9C%EA%B5%AD%EA%B2%BD%EC%A0%9C.pdf",
+      "derived": false,
+      "tier": "official"
+    },
+    "ai_gdp_high": {
+      "label": "AI boost to the GDP level, high scenario",
+      "value": 12.6,
+      "unit": "percent",
+      "source": "Bank of Korea, BOK Issue Note 2025-2 \"AI and the Korean Economy\" (Feb 2025), p.1 and p.6",
+      "url": "https://files-scs.pstatic.net/2025/02/10/85TA1INAzz/BOK%EC%9D%B4%EC%8A%88%EB%85%B8%ED%8A%B8_%EC%A0%9C2025-2%ED%98%B8_AI%EC%99%80%20%ED%95%9C%EA%B5%AD%EA%B2%BD%EC%A0%9C.pdf",
+      "note": "Enough to offset much of the growth lost to ageing (the BOK puts that at -16.5% of GDP by 2050 without AI).",
+      "derived": false,
+      "tier": "official"
+    },
+    "ai_firms_using_2022": {
+      "label": "Firms using AI, 2022 (Survey of Business Activities)",
+      "value": 4.3,
+      "unit": "percent",
+      "source": "Bank of Korea, BOK Issue Note 2025-2 \"AI and the Korean Economy\" (Feb 2025), p.1 and p.6 (Statistics Korea Survey of Business Activities, firms with 50+ workers)",
+      "url": "https://files-scs.pstatic.net/2025/02/10/85TA1INAzz/BOK%EC%9D%B4%EC%8A%88%EB%85%B8%ED%8A%B8_%EC%A0%9C2025-2%ED%98%B8_AI%EC%99%80%20%ED%95%9C%EA%B5%AD%EA%B2%BD%EC%A0%9C.pdf",
+      "note": "Up from 1.4% in 2017. ICT 18.0%, professional services 4.4%. Older year: the latest the BOK reports.",
+      "derived": false,
+      "tier": "official"
+    },
+    "ai_firms_using_info_comm_2022": {
+      "label": "Firms using AI, 2022: information and communication",
+      "value": 18.0,
+      "unit": "percent",
+      "source": "Bank of Korea, BOK Issue Note 2025-2 \"AI and the Korean Economy\" (Feb 2025), p.1 and p.6",
+      "url": "https://files-scs.pstatic.net/2025/02/10/85TA1INAzz/BOK%EC%9D%B4%EC%8A%88%EB%85%B8%ED%8A%B8_%EC%A0%9C2025-2%ED%98%B8_AI%EC%99%80%20%ED%95%9C%EA%B5%AD%EA%B2%BD%EC%A0%9C.pdf",
+      "derived": false,
+      "tier": "official"
+    },
+    "ai_firms_using_professional_2022": {
+      "label": "Firms using AI, 2022: professional and scientific services",
+      "value": 4.4,
+      "unit": "percent",
+      "source": "Bank of Korea, BOK Issue Note 2025-2 \"AI and the Korean Economy\" (Feb 2025), p.1 and p.6",
+      "url": "https://files-scs.pstatic.net/2025/02/10/85TA1INAzz/BOK%EC%9D%B4%EC%8A%88%EB%85%B8%ED%8A%B8_%EC%A0%9C2025-2%ED%98%B8_AI%EC%99%80%20%ED%95%9C%EA%B5%AD%EA%B2%BD%EC%A0%9C.pdf",
+      "derived": false,
+      "tier": "official"
+    },
+    "ai_large_firms_using_ibm": {
+      "label": "Large Korean firms already using AI (IBM survey, 2023)",
+      "value": 48.0,
+      "unit": "percent",
+      "source": "IBM Global AI Adoption Index 2023, as cited by the Bank of Korea (BOK Issue Note 2025-2)",
+      "url": "https://files-scs.pstatic.net/2025/02/10/85TA1INAzz/BOK%EC%9D%B4%EC%8A%88%EB%85%B8%ED%8A%B8_%EC%A0%9C2025-2%ED%98%B8_AI%EC%99%80%20%ED%95%9C%EA%B5%AD%EA%B2%BD%EC%A0%9C.pdf",
+      "note": "Another 40% exploring; 20-country average 42%.",
+      "derived": false,
+      "tier": "industry"
+    },
+    "ai_readiness_rank": {
+      "label": "IMF AI Preparedness Index rank (of 165 countries)",
+      "value": 15,
+      "unit": "count",
+      "source": "Bank of Korea, BOK Issue Note 2025-2 \"AI and the Korean Economy\" (Feb 2025), p.1 and p.6",
+      "url": "https://files-scs.pstatic.net/2025/02/10/85TA1INAzz/BOK%EC%9D%B4%EC%8A%88%EB%85%B8%ED%8A%B8_%EC%A0%9C2025-2%ED%98%B8_AI%EC%99%80%20%ED%95%9C%EA%B5%AD%EA%B2%BD%EC%A0%9C.pdf",
+      "derived": false,
+      "tier": "official"
+    },
+    "skhynix_revenue_2025": {
+      "label": "SK hynix revenue, 2025",
+      "value": 97146.7,
+      "unit": "LCU_bn",
+      "source": "SK hynix, 2025 business results (28 Jan 2026), consolidated",
+      "url": "https://news.skhynix.co.kr/2025-business-results/",
+      "note": "₩97.1tn, +46.8%. HBM revenue more than doubled; SK hynix is Nvidia's main HBM supplier.",
+      "derived": false,
+      "tier": "industry"
+    },
+    "skhynix_operating_profit_2025": {
+      "label": "SK hynix operating profit, 2025",
+      "value": 47206.3,
+      "unit": "LCU_bn",
+      "source": "SK hynix, 2025 business results (28 Jan 2026), consolidated",
+      "url": "https://news.skhynix.co.kr/2025-business-results/",
+      "note": "Margin 49%; net profit ₩42.9tn. Above Samsung Electronics' whole-company profit for the first time.",
+      "derived": false,
+      "tier": "industry"
+    },
+    "samsung_revenue_2025": {
+      "label": "Samsung Electronics revenue, 2025",
+      "value": 333600.0,
+      "unit": "LCU_bn",
+      "source": "Samsung Electronics, Q4 and full-year 2025 results (29 Jan 2026), consolidated",
+      "url": "https://news.samsung.com/kr/%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90-2025%EB%85%84-4%EB%B6%84%EA%B8%B0-%EC%8B%A4%EC%A0%81-%EB%B0%9C%ED%91%9C",
+      "note": "Record, +10.9%; operating profit ₩43.6tn. Equal to about 12% of GDP in sales (not value added).",
+      "derived": false,
+      "tier": "industry"
+    },
+    "samsung_operating_profit_2025": {
+      "label": "Samsung Electronics operating profit, 2025",
+      "value": 43600.0,
+      "unit": "LCU_bn",
+      "source": "Samsung Electronics, full-year 2025 results",
+      "url": "https://news.samsung.com/kr/%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90-2025%EB%85%84-4%EB%B6%84%EA%B8%B0-%EC%8B%A4%EC%A0%81-%EB%B0%9C%ED%91%9C",
+      "derived": false,
+      "tier": "industry"
+    },
+    "samsung_ds_revenue_2025": {
+      "label": "Samsung Electronics chip division (DS) revenue, 2025",
+      "value": 130100.0,
+      "unit": "LCU_bn",
+      "source": "Samsung Electronics, full-year 2025 results, as reported by Etnews",
+      "url": "https://www.etnews.com/20260129000272?mc=cp_002_00010",
+      "note": "DS operating profit ₩24.9tn; Q4 alone ₩16.4tn.",
+      "derived": false,
+      "tier": "industry"
+    },
+    "samsung_rnd_2025": {
+      "label": "Samsung Electronics R&D spending, 2025",
+      "value": 37700.0,
+      "unit": "LCU_bn",
+      "source": "Samsung Electronics, full-year 2025 results",
+      "url": "https://news.samsung.com/kr/%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90-2025%EB%85%84-4%EB%B6%84%EA%B8%B0-%EC%8B%A4%EC%A0%81-%EB%B0%9C%ED%91%9C",
+      "derived": false,
+      "tier": "industry"
+    },
+    "skhynix_hbm_share": {
+      "label": "SK hynix share of the HBM market (Q3 2025)",
+      "value": 57.0,
+      "unit": "percent",
+      "source": "Counterpoint Research, as reported by Money Today (28 Jan 2026)",
+      "url": "https://www.mt.co.kr/industry/2026/01/28/2026012814441529904",
+      "derived": false,
+      "tier": "industry"
+    },
+    "chipmakers_operating_profit_2025": {
+      "label": "Operating profit of SK hynix and Samsung's chip division, 2025",
+      "value": 72106.3,
+      "unit": "LCU_bn",
+      "source": "Derived",
+      "url": "https://news.skhynix.co.kr/2025-business-results/",
+      "note": "SK hynix 47,206.3 + Samsung DS 24,900 (₩bn, company results)",
+      "derived": true,
+      "tier": "industry"
+    },
+    "ai_capital_raised_2025": {
+      "label": "New venture investment in Korean start-ups, 2025",
+      "value": 13624.4,
+      "unit": "LCU_bn",
+      "source": "Ministry of SMEs and Startups, 2025 venture investment trends (13 Feb 2026), as reported by Newsis",
+      "url": "https://www.newsis.com/view/NISX20260213_0003514626",
+      "note": "₩13.6244tn, +14.0%, the second-highest ever; new funds ₩14.3tn, 80% private. 27 unicorns, incl. AI-chip designers Rebellions and FuriosaAI.",
+      "derived": false,
+      "tier": "official"
+    },
+    "ai_core_capital_2025": {
+      "label": "Venture investment in AI companies, 2025",
+      "value": 1300.0,
+      "unit": "LCU_bn",
+      "source": "Ministry of SMEs and Startups, 2025 venture investment in 12 new industries (Apr 2026), as reported by Herald Business",
+      "url": "https://www.heraldk.com/article/2026042719000055378",
+      "note": "AI models and infrastructure: ₩1.3tn, the largest of 12 new-industry fields (19.6% of their ₩5.2tn); the ministry's narrower classification.",
+      "derived": false,
+      "tier": "official"
+    },
+    "ai_core_share_of_capital": {
+      "label": "Share of venture investment that went to AI companies",
+      "value": 9.5417,
+      "unit": "percent",
+      "source": "Derived",
+      "url": "https://www.newsis.com/view/NISX20260213_0003514626",
+      "note": "AI ₩1.3tn ÷ all new venture investment ₩13.62tn. The two totals come from different ministry classifications; a rough share.",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_unicorns": {
+      "label": "Korean unicorns (end-2025)",
+      "value": 27,
+      "unit": "count",
+      "source": "Ministry of SMEs and Startups, as reported by Newsis",
+      "url": "https://www.newsis.com/view/NISX20260213_0003514626",
+      "derived": false,
+      "tier": "official"
+    },
+    "ai_national_program_budget": {
+      "label": "Government AI spending in the 2025 supplementary budget",
+      "value": 1906.7,
+      "unit": "LCU_bn",
+      "source": "Ministry of Science and ICT, 2025 first supplementary budget (AI), as reported",
+      "url": "https://mobile.newsis.com/view/NISX20250417_0003143340",
+      "note": "GPUs for a national AI computing centre, AI talent, AI chips. The 2026 budget raises AI spending to about ₩10.1tn, triple 2025.",
+      "derived": false,
+      "tier": "official"
+    },
+    "ai_budget_2026": {
+      "label": "Government AI budget, 2026",
+      "value": 10100.0,
+      "unit": "LCU_bn",
+      "source": "Ministry of Economy and Finance, 2026 budget proposal (29 Aug 2025), as reported by Newsis",
+      "url": "https://www.newsis.com/view/NISX20250829_0003307768",
+      "note": "Includes early purchase of 50,000 GPUs. A 2026 figure, shown for context.",
+      "derived": false,
+      "tier": "official"
+    },
+    "ai_exposed_wagebill_total": {
+      "label": "Compensation in AI-exposed jobs",
+      "value": 722138.3898,
+      "unit": "LCU_bn",
+      "source": "Derived",
+      "url": "https://rplumber.ilo.org/data/indicator/?id=EMP_TEMP_ECO_OCU_NB_A&ref_area=KOR&timefrom=2025&timeto=2025&type=label&format=.csv",
+      "note": "Σ industry exposure share × industry compensation (2025 estimates). Assumes exposed jobs earn the industry average; they probably earn more.",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "ai_income_tax_exposed": {
+      "label": "Earned income tax on pay in AI-exposed jobs",
+      "value": 38800.3471,
+      "unit": "LCU_bn",
+      "source": "Derived",
+      "url": "https://rplumber.ilo.org/data/indicator/?id=EMP_TEMP_ECO_OCU_NB_A&ref_area=KOR&timefrom=2025&timeto=2025&type=label&format=.csv",
+      "note": "Exposed compensation × (earned income tax ÷ compensation of employees)",
+      "derived": true,
+      "tier": "estimate"
+    }
+  },
+  "caveats": [
+    "AI exposure by industry is our estimate from ILOSTAT's 2025 employment by industry and occupation for Korea, with managers, professionals, technicians and clerks counted as highly exposed (IMF framework). The at-risk split is calibrated to the Bank of Korea's national 27% at-risk / 24% helped (BOK Issue Note 2025-2). Total exposure comes out at 55%, against the BOK's 51%.",
+    "Samsung, SK hynix and HBM market share figures are company results and market research (industry data).",
+    "Firms using AI (4.3%) is 2022 Survey of Business Activities data as reported by the BOK; no newer official series was found."
+  ],
+  "gaps": [
+    "No official AI exposure by industry for Korea; our ILO-based estimate is used.",
+    "Firms using AI in 2025: no official figure found (Statistics Korea's ICT survey results not found online).",
+    "AI share of venture capital uses two different MSS classifications.",
+    "Data-centre electricity use: not found."
+  ]
+}

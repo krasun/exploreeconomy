@@ -1,0 +1,1854 @@
+{
+  "area": "macro_housing",
+  "figures": {
+    "krw_usd_rate_2025": {
+      "label": "Won per US dollar, 2025 average",
+      "value": 1422.22,
+      "unit": "LCU_per_USD",
+      "basis": "Average of the Bank of Korea basic exchange rates (매매기준율) for every business day of 2025",
+      "source": "Bank of Korea ECOS 731Y001 'Exchange rate of won against US dollar (basic exchange rate), daily'",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/731Y001/D/20250101/20251231/0000001",
+      "note": "243 daily rates, mean 1422.2169. ECOS 731Y004 annual figure for 2025: 1422.22. 2025 GDP in dollars implies 1422.22.",
+      "derived": false,
+      "tier": "official"
+    },
+    "gdp_nominal": {
+      "label": "GDP (nominal)",
+      "value": 2676674.8,
+      "unit": "LCU_bn",
+      "basis": "GDP at current market prices, 2025 (preliminary annual national accounts)",
+      "source": "Bank of Korea ECOS 200Y113 'Gross Domestic Product and Expenditure (current prices, annual)'",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/200Y113/A/2025/2025/10106",
+      "note": "ECOS item 10106, 2025.",
+      "derived": false,
+      "tier": "official"
+    },
+    "gdp_nominal_usd": {
+      "label": "GDP in dollars",
+      "value": 1882.04,
+      "unit": "USD_bn",
+      "basis": "GDP at current prices in US dollars, as published by the Bank of Korea",
+      "source": "Bank of Korea ECOS 200Y101 'Main Annual Indicators (reference year 2020)'",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/200Y101/A/2025/2025/1010101",
+      "note": "ECOS item 1010101, 2025.",
+      "derived": false,
+      "tier": "official"
+    },
+    "gdp_per_capita": {
+      "label": "GDP per person",
+      "value": 51789.0,
+      "unit": "LCU_thousands",
+      "basis": "Per capita GDP at current prices (₩10,000 units in the source)",
+      "source": "Bank of Korea ECOS 200Y101 'Main Annual Indicators (reference year 2020)'",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/200Y101/A/2025/2025/10107",
+      "note": "ECOS item 10107, 2025.",
+      "derived": false,
+      "tier": "official"
+    },
+    "gni_nominal": {
+      "label": "Gross national income",
+      "value": 2717062.8,
+      "unit": "LCU_bn",
+      "source": "Bank of Korea ECOS 200Y113 'Gross Domestic Product and Expenditure (current prices, annual)'",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/200Y113/A/2025/2025/10116",
+      "note": "ECOS item 10116, 2025.",
+      "derived": false,
+      "tier": "official"
+    },
+    "gni_per_capita": {
+      "label": "GNI per person",
+      "value": 52570.0,
+      "unit": "LCU_thousands",
+      "source": "Bank of Korea ECOS 200Y101 'Main Annual Indicators (reference year 2020)'",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/200Y101/A/2025/2025/10106",
+      "note": "ECOS item 10106, 2025.",
+      "derived": false,
+      "tier": "official"
+    },
+    "gni_per_capita_usd": {
+      "label": "GNI per person in dollars",
+      "value": 36963.4,
+      "unit": "count",
+      "basis": "US$ per person",
+      "source": "Bank of Korea ECOS 200Y101 'Main Annual Indicators (reference year 2020)'",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/200Y101/A/2025/2025/1010601",
+      "note": "ECOS item 1010601, 2025.",
+      "derived": false,
+      "tier": "official"
+    },
+    "gdp_real_growth": {
+      "label": "Real GDP growth, 2025",
+      "value": 1.1,
+      "unit": "percent",
+      "source": "Bank of Korea ECOS 200Y101 'Main Annual Indicators (reference year 2020)'",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/200Y101/A/2025/2025/20101",
+      "note": "ECOS item 20101, 2025.",
+      "derived": false,
+      "tier": "official"
+    },
+    "private_consumption": {
+      "label": "Private consumption (households + NPISH)",
+      "value": 1286459.0,
+      "unit": "LCU_bn",
+      "source": "Bank of Korea ECOS 200Y113 'Gross Domestic Product and Expenditure (current prices, annual)'",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/200Y113/A/2025/2025/10107",
+      "note": "ECOS item 10107, 2025.",
+      "derived": false,
+      "tier": "official"
+    },
+    "government_consumption": {
+      "label": "Government consumption",
+      "value": 469183.9,
+      "unit": "LCU_bn",
+      "source": "Bank of Korea ECOS 200Y113 'Gross Domestic Product and Expenditure (current prices, annual)'",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/200Y113/A/2025/2025/10108",
+      "note": "ECOS item 10108, 2025.",
+      "derived": false,
+      "tier": "official"
+    },
+    "gross_fixed_capital_formation": {
+      "label": "Gross fixed capital formation",
+      "value": 759813.7,
+      "unit": "LCU_bn",
+      "source": "Bank of Korea ECOS 200Y113 'Gross Domestic Product and Expenditure (current prices, annual)'",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/200Y113/A/2025/2025/10109",
+      "note": "ECOS item 10109, 2025.",
+      "derived": false,
+      "tier": "official"
+    },
+    "exports_goods_services": {
+      "label": "Exports of goods and services",
+      "value": 1230944.4,
+      "unit": "LCU_bn",
+      "source": "Bank of Korea ECOS 200Y113 'Gross Domestic Product and Expenditure (current prices, annual)'",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/200Y113/A/2025/2025/10111",
+      "note": "ECOS item 10111, 2025.",
+      "derived": false,
+      "tier": "official"
+    },
+    "imports_goods_services": {
+      "label": "Imports of goods and services",
+      "value": 1084615.8,
+      "unit": "LCU_bn",
+      "source": "Bank of Korea ECOS 200Y113 'Gross Domestic Product and Expenditure (current prices, annual)'",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/200Y113/A/2025/2025/10112",
+      "note": "ECOS item 10112, 2025.",
+      "derived": false,
+      "tier": "official"
+    },
+    "compensation_of_employees_total": {
+      "label": "Compensation of employees, total",
+      "value": 1273036.7,
+      "unit": "LCU_bn",
+      "basis": "Compensation of employees paid by resident producers (domestic concept)",
+      "source": "Bank of Korea ECOS 200Y113 'Gross Domestic Product and Expenditure (current prices, annual)'",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/200Y113/A/2025/2025/10101",
+      "note": "ECOS item 10101, 2025.",
+      "derived": false,
+      "tier": "official"
+    },
+    "operating_surplus_net": {
+      "label": "Operating surplus (net, incl. mixed income)",
+      "value": 587250.2,
+      "unit": "LCU_bn",
+      "source": "Bank of Korea ECOS 200Y113 'Gross Domestic Product and Expenditure (current prices, annual)'",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/200Y113/A/2025/2025/10102",
+      "note": "ECOS item 10102, 2025.",
+      "derived": false,
+      "tier": "official"
+    },
+    "consumption_of_fixed_capital": {
+      "label": "Consumption of fixed capital",
+      "value": 597161.5,
+      "unit": "LCU_bn",
+      "source": "Bank of Korea ECOS 200Y113 'Gross Domestic Product and Expenditure (current prices, annual)'",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/200Y113/A/2025/2025/10103",
+      "note": "ECOS item 10103, 2025.",
+      "derived": false,
+      "tier": "official"
+    },
+    "taxes_on_production_and_imports": {
+      "label": "Taxes on production and imports (D2)",
+      "value": 232598.4,
+      "unit": "LCU_bn",
+      "source": "Bank of Korea ECOS 200Y113 'Gross Domestic Product and Expenditure (current prices, annual)'",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/200Y113/A/2025/2025/10104",
+      "note": "ECOS item 10104, 2025.",
+      "derived": false,
+      "tier": "official"
+    },
+    "subsidies_total": {
+      "label": "Subsidies (D3)",
+      "value": 13372.0,
+      "unit": "LCU_bn",
+      "source": "Bank of Korea ECOS 200Y113 'Gross Domestic Product and Expenditure (current prices, annual)'",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/200Y113/A/2025/2025/10105",
+      "note": "ECOS item 10105, 2025.",
+      "derived": false,
+      "tier": "official"
+    },
+    "gross_operating_surplus_and_mixed_income": {
+      "label": "Operating surplus and mixed income (gross)",
+      "value": 1184411.7,
+      "unit": "LCU_bn",
+      "source": "Derived",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/200Y113/A/2025/2025/10102",
+      "note": "Operating surplus 587,250.2 + consumption of fixed capital 597,161.5 (ECOS 200Y113). Bank of Korea publishes operating surplus net of depreciation; gross figure includes the self-employed (mixed income).",
+      "derived": true,
+      "tier": "official"
+    },
+    "household_disposable_income": {
+      "label": "Household gross disposable income (PGDI)",
+      "value": 1507977.1,
+      "unit": "LCU_bn",
+      "source": "Bank of Korea ECOS 200Y101 'Main Annual Indicators (reference year 2020)'",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/200Y101/A/2025/2025/101051",
+      "note": "ECOS item 101051, 2025.",
+      "derived": false,
+      "tier": "official"
+    },
+    "household_saving_rate": {
+      "label": "Household net saving rate",
+      "value": 8.6,
+      "unit": "percent",
+      "basis": "Net saving of households and NPISHs as % of their net disposable income (BOK definition)",
+      "source": "Bank of Korea ECOS 200Y101 'Main Annual Indicators (reference year 2020)'",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/200Y101/A/2025/2025/8010400",
+      "note": "ECOS item 8010400, 2025.",
+      "derived": false,
+      "tier": "official"
+    },
+    "household_gross_saving": {
+      "label": "Household gross saving",
+      "value": 228172.4,
+      "unit": "LCU_bn",
+      "source": "Bank of Korea ECOS 200Y101 'Main Annual Indicators (reference year 2020)'",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/200Y101/A/2025/2025/7010703",
+      "note": "ECOS item 7010703, 2025.",
+      "derived": false,
+      "tier": "official"
+    },
+    "gross_saving_ratio": {
+      "label": "Gross national saving rate",
+      "value": 35.1,
+      "unit": "percent",
+      "source": "Bank of Korea ECOS 200Y101 'Main Annual Indicators (reference year 2020)'",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/200Y101/A/2025/2025/80101",
+      "note": "ECOS item 80101, 2025.",
+      "derived": false,
+      "tier": "official"
+    },
+    "investment_ratio": {
+      "label": "Gross domestic investment rate",
+      "value": 28.6,
+      "unit": "percent",
+      "source": "Bank of Korea ECOS 200Y101 'Main Annual Indicators (reference year 2020)'",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/200Y101/A/2025/2025/8010200",
+      "note": "ECOS item 8010200, 2025.",
+      "derived": false,
+      "tier": "official"
+    },
+    "labour_share_ni": {
+      "label": "Labour income share of national income",
+      "value": 66.8,
+      "unit": "percent",
+      "source": "Bank of Korea ECOS 200Y101 'Main Annual Indicators (reference year 2020)'",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/200Y101/A/2025/2025/7010200",
+      "note": "ECOS item 7010200, 2025.",
+      "derived": false,
+      "tier": "official"
+    },
+    "exports_share_gni": {
+      "label": "Exports of goods and services, % of GNI",
+      "value": 49.2,
+      "unit": "percent",
+      "source": "Bank of Korea ECOS 200Y101 'Main Annual Indicators (reference year 2020)'",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/200Y101/A/2025/2025/90101",
+      "note": "ECOS item 90101, 2025.",
+      "derived": false,
+      "tier": "official"
+    },
+    "gdp_deflator_growth": {
+      "label": "GDP deflator growth, 2025",
+      "value": 3.2,
+      "unit": "percent",
+      "source": "Bank of Korea ECOS 200Y101 'Main Annual Indicators (reference year 2020)'",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/200Y101/A/2025/2025/9010301",
+      "note": "ECOS item 9010301, 2025.",
+      "derived": false,
+      "tier": "official"
+    },
+    "nominal_gdp_growth": {
+      "label": "Nominal GDP growth, 2025",
+      "value": 4.4,
+      "unit": "percent",
+      "source": "Bank of Korea ECOS 200Y101 'Main Annual Indicators (reference year 2020)'",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/200Y101/A/2025/2025/50101",
+      "note": "ECOS item 50101, 2025.",
+      "derived": false,
+      "tier": "official"
+    },
+    "construction_investment_growth": {
+      "label": "Construction investment, real growth 2025",
+      "value": -9.7,
+      "unit": "percent",
+      "source": "Bank of Korea ECOS 200Y101 'Main Annual Indicators (reference year 2020)'",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/200Y101/A/2025/2025/3010201",
+      "note": "ECOS item 3010201, 2025.",
+      "derived": false,
+      "tier": "official"
+    },
+    "facilities_investment_growth": {
+      "label": "Equipment investment, real growth 2025",
+      "value": 1.5,
+      "unit": "percent",
+      "source": "Bank of Korea ECOS 200Y101 'Main Annual Indicators (reference year 2020)'",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/200Y101/A/2025/2025/30103",
+      "note": "ECOS item 30103, 2025.",
+      "derived": false,
+      "tier": "official"
+    },
+    "exports_real_growth": {
+      "label": "Exports, real growth 2025",
+      "value": 4.3,
+      "unit": "percent",
+      "source": "Bank of Korea ECOS 200Y101 'Main Annual Indicators (reference year 2020)'",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/200Y101/A/2025/2025/30105",
+      "note": "ECOS item 30105, 2025.",
+      "derived": false,
+      "tier": "official"
+    },
+    "manufacturing_contribution_growth": {
+      "label": "Manufacturing share of 2025 real growth",
+      "value": 29.9,
+      "unit": "percent",
+      "basis": "Contribution of manufacturing to real GDP growth, % of total growth",
+      "source": "Bank of Korea ECOS 200Y101 'Main Annual Indicators (reference year 2020)'",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/200Y101/A/2025/2025/4010201",
+      "note": "ECOS item 4010201, 2025.",
+      "derived": false,
+      "tier": "official"
+    },
+    "primary_income_received_abroad": {
+      "label": "Primary income received from abroad",
+      "value": 104917.4,
+      "unit": "LCU_bn",
+      "source": "Bank of Korea ECOS 200Y118 'Current Transactions with the rest of the world (current prices, annual)'",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/200Y118/A/2025/2025/10201",
+      "note": "ECOS item 10201, 2025.",
+      "derived": false,
+      "tier": "official"
+    },
+    "primary_income_paid_abroad": {
+      "label": "Primary income paid abroad",
+      "value": 64529.4,
+      "unit": "LCU_bn",
+      "source": "Bank of Korea ECOS 200Y118 'Current Transactions with the rest of the world (current prices, annual)'",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/200Y118/A/2025/2025/10601",
+      "note": "ECOS item 10601, 2025.",
+      "derived": false,
+      "tier": "official"
+    },
+    "net_factor_income_abroad": {
+      "label": "Net primary income from abroad",
+      "value": 40388.0,
+      "unit": "LCU_bn",
+      "source": "Bank of Korea ECOS 200Y113 'Gross Domestic Product and Expenditure (current prices, annual)'",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/200Y113/A/2025/2025/10115",
+      "note": "ECOS item 10115, 2025.",
+      "derived": false,
+      "tier": "official"
+    },
+    "net_income_received_gdp": {
+      "label": "Net income received from abroad, % of GDP",
+      "value": 1.5089,
+      "unit": "percent",
+      "source": "Derived",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/200Y113/A/2025/2025/10115",
+      "note": "Net factor income from the rest of the world 40,388.0 ÷ GDP 2,676,674.8. Positive: Korea earns more on its investments and workers abroad than it pays out (unlike Ireland or the Netherlands).",
+      "derived": true,
+      "tier": "official"
+    },
+    "current_account_national_accounts": {
+      "label": "Surplus on current transactions (national accounts)",
+      "value": 175352.4,
+      "unit": "LCU_bn",
+      "source": "Bank of Korea ECOS 200Y118 'Current Transactions with the rest of the world (current prices, annual)'",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/200Y118/A/2025/2025/10901",
+      "note": "ECOS item 10901, 2025.",
+      "derived": false,
+      "tier": "official"
+    },
+    "current_account_balance": {
+      "label": "Current-account surplus",
+      "value": 123.0538,
+      "unit": "USD_bn",
+      "source": "Bank of Korea ECOS 301Y013 'Balance of Payments' (annual)",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/301Y013/A/2025/2025/000000",
+      "note": "US$ million in the source. ECOS item 000000, 2025.",
+      "derived": false,
+      "tier": "official"
+    },
+    "bop_goods_exports": {
+      "label": "Goods exports (balance of payments)",
+      "value": 718.9425,
+      "unit": "USD_bn",
+      "source": "Bank of Korea ECOS 301Y013 'Balance of Payments' (annual)",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/301Y013/A/2025/2025/110000",
+      "note": "ECOS item 110000, 2025.",
+      "derived": false,
+      "tier": "official"
+    },
+    "bop_goods_imports": {
+      "label": "Goods imports (balance of payments, fob)",
+      "value": 580.8693,
+      "unit": "USD_bn",
+      "source": "Bank of Korea ECOS 301Y013 'Balance of Payments' (annual)",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/301Y013/A/2025/2025/120000",
+      "note": "ECOS item 120000, 2025.",
+      "derived": false,
+      "tier": "official"
+    },
+    "bop_services_exports": {
+      "label": "Services exports (balance of payments)",
+      "value": 150.1435,
+      "unit": "USD_bn",
+      "source": "Bank of Korea ECOS 301Y013 'Balance of Payments' (annual)",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/301Y013/A/2025/2025/210000",
+      "note": "ECOS item 210000, 2025.",
+      "derived": false,
+      "tier": "official"
+    },
+    "bop_services_imports": {
+      "label": "Services imports (balance of payments)",
+      "value": 184.6629,
+      "unit": "USD_bn",
+      "source": "Bank of Korea ECOS 301Y013 'Balance of Payments' (annual)",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/301Y013/A/2025/2025/220000",
+      "note": "ECOS item 220000, 2025.",
+      "derived": false,
+      "tier": "official"
+    },
+    "bop_services_balance": {
+      "label": "Services balance",
+      "value": -34.5194,
+      "unit": "USD_bn",
+      "source": "Bank of Korea ECOS 301Y013 'Balance of Payments' (annual)",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/301Y013/A/2025/2025/200000",
+      "note": "ECOS item 200000, 2025.",
+      "derived": false,
+      "tier": "official"
+    },
+    "bop_primary_income_balance": {
+      "label": "Primary income balance",
+      "value": 27.9189,
+      "unit": "USD_bn",
+      "source": "Bank of Korea ECOS 301Y013 'Balance of Payments' (annual)",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/301Y013/A/2025/2025/300000",
+      "note": "ECOS item 300000, 2025.",
+      "derived": false,
+      "tier": "official"
+    },
+    "bop_investment_income_credit": {
+      "label": "Investment income received from abroad",
+      "value": 72.233,
+      "unit": "USD_bn",
+      "source": "Bank of Korea ECOS 301Y013 'Balance of Payments' (annual)",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/301Y013/A/2025/2025/3B1000",
+      "note": "ECOS item 3B1000, 2025.",
+      "derived": false,
+      "tier": "official"
+    },
+    "bop_investment_income_debit": {
+      "label": "Investment income paid abroad",
+      "value": 42.0672,
+      "unit": "USD_bn",
+      "source": "Bank of Korea ECOS 301Y013 'Balance of Payments' (annual)",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/301Y013/A/2025/2025/3B2000",
+      "note": "ECOS item 3B2000, 2025.",
+      "derived": false,
+      "tier": "official"
+    },
+    "fdi_income_received": {
+      "label": "Income from Korean direct investment abroad",
+      "value": 31.0921,
+      "unit": "USD_bn",
+      "source": "Bank of Korea ECOS 301Y013 'Balance of Payments' (annual)",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/301Y013/A/2025/2025/3BA100",
+      "note": "ECOS item 3BA100, 2025.",
+      "derived": false,
+      "tier": "official"
+    },
+    "fdi_income_payments": {
+      "label": "Income paid to foreign direct investors",
+      "value": 17.3278,
+      "unit": "USD_bn",
+      "source": "Bank of Korea ECOS 301Y013 'Balance of Payments' (annual)",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/301Y013/A/2025/2025/3BA200",
+      "note": "ECOS item 3BA200, 2025.",
+      "derived": false,
+      "tier": "official"
+    },
+    "country_fdi_abroad": {
+      "label": "Korean direct investment abroad (net acquisition)",
+      "value": 41.2306,
+      "unit": "USD_bn",
+      "source": "Bank of Korea ECOS 301Y013 'Balance of Payments' (annual)",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/301Y013/A/2025/2025/BOPF11000000",
+      "note": "ECOS item BOPF11000000, 2025.",
+      "derived": false,
+      "tier": "official"
+    },
+    "fdi_into_country": {
+      "label": "Foreign direct investment into Korea",
+      "value": 15.8041,
+      "unit": "USD_bn",
+      "source": "Bank of Korea ECOS 301Y013 'Balance of Payments' (annual)",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/301Y013/A/2025/2025/BOPF12000000",
+      "note": "ECOS item BOPF12000000, 2025.",
+      "derived": false,
+      "tier": "official"
+    },
+    "portfolio_investment_net": {
+      "label": "Net portfolio investment abroad",
+      "value": 87.7345,
+      "unit": "USD_bn",
+      "source": "Bank of Korea ECOS 301Y013 'Balance of Payments' (annual)",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/301Y013/A/2025/2025/BOPF20000000",
+      "note": "Positive = net outflow (Koreans buying more foreign securities than foreigners buy Korean ones). ECOS item BOPF20000000, 2025.",
+      "derived": false,
+      "tier": "official"
+    },
+    "exports_tourism": {
+      "label": "Exports of tourism services (travel: spending by foreign visitors)",
+      "value": 22.2079,
+      "unit": "USD_bn",
+      "source": "Bank of Korea ECOS 301Y013 'Balance of Payments' (annual)",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/301Y013/A/2025/2025/2C1000",
+      "note": "ECOS item 2C1000, 2025.",
+      "derived": false,
+      "tier": "official"
+    },
+    "svc_imp_travel": {
+      "label": "Services imports: travel (Koreans abroad)",
+      "value": 35.7008,
+      "unit": "USD_bn",
+      "source": "Bank of Korea ECOS 301Y013 'Balance of Payments' (annual)",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/301Y013/A/2025/2025/2C2000",
+      "note": "ECOS item 2C2000, 2025.",
+      "derived": false,
+      "tier": "official"
+    },
+    "svc_exp_transport": {
+      "label": "Services exports: transport (shipping, airlines)",
+      "value": 37.3526,
+      "unit": "USD_bn",
+      "source": "Bank of Korea ECOS 301Y013 'Balance of Payments' (annual)",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/301Y013/A/2025/2025/2B1000",
+      "note": "ECOS item 2B1000, 2025.",
+      "derived": false,
+      "tier": "official"
+    },
+    "svc_imp_transport": {
+      "label": "Services imports: transport",
+      "value": 35.8175,
+      "unit": "USD_bn",
+      "source": "Bank of Korea ECOS 301Y013 'Balance of Payments' (annual)",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/301Y013/A/2025/2025/2B2000",
+      "note": "ECOS item 2B2000, 2025.",
+      "derived": false,
+      "tier": "official"
+    },
+    "svc_exp_ict": {
+      "label": "Services exports: telecom, computer and information",
+      "value": 18.7208,
+      "unit": "USD_bn",
+      "source": "Bank of Korea ECOS 301Y013 'Balance of Payments' (annual)",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/301Y013/A/2025/2025/2G1000",
+      "note": "ECOS item 2G1000, 2025.",
+      "derived": false,
+      "tier": "official"
+    },
+    "svc_imp_ict": {
+      "label": "Services imports: telecom, computer and information",
+      "value": 15.5862,
+      "unit": "USD_bn",
+      "source": "Bank of Korea ECOS 301Y013 'Balance of Payments' (annual)",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/301Y013/A/2025/2025/2G2000",
+      "note": "ECOS item 2G2000, 2025.",
+      "derived": false,
+      "tier": "official"
+    },
+    "svc_exp_ip_charges": {
+      "label": "Services exports: charges for the use of intellectual property",
+      "value": 9.9844,
+      "unit": "USD_bn",
+      "source": "Bank of Korea ECOS 301Y013 'Balance of Payments' (annual)",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/301Y013/A/2025/2025/2H1000",
+      "note": "ECOS item 2H1000, 2025.",
+      "derived": false,
+      "tier": "official"
+    },
+    "svc_imp_ip_charges": {
+      "label": "Services imports: charges for the use of intellectual property",
+      "value": 14.1429,
+      "unit": "USD_bn",
+      "source": "Bank of Korea ECOS 301Y013 'Balance of Payments' (annual)",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/301Y013/A/2025/2025/2H2000",
+      "note": "ECOS item 2H2000, 2025.",
+      "derived": false,
+      "tier": "official"
+    },
+    "svc_exp_business": {
+      "label": "Services exports: other business services",
+      "value": 40.1873,
+      "unit": "USD_bn",
+      "source": "Bank of Korea ECOS 301Y013 'Balance of Payments' (annual)",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/301Y013/A/2025/2025/2J1000",
+      "note": "ECOS item 2J1000, 2025.",
+      "derived": false,
+      "tier": "official"
+    },
+    "svc_imp_business": {
+      "label": "Services imports: other business services",
+      "value": 55.7318,
+      "unit": "USD_bn",
+      "source": "Bank of Korea ECOS 301Y013 'Balance of Payments' (annual)",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/301Y013/A/2025/2025/2J2000",
+      "note": "ECOS item 2J2000, 2025.",
+      "derived": false,
+      "tier": "official"
+    },
+    "population_mean": {
+      "label": "Population (mid-year)",
+      "value": 51820.724,
+      "unit": "persons_thousands",
+      "basis": "Mid-year population 2025 from Statistics Korea population projections (2023-based), the series used for per-capita national accounts",
+      "source": "Bank of Korea ECOS 901Y028 'Projected Population' (Statistics Korea population projections)",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/901Y028/A/2025/2025/I35A",
+      "note": "ECOS item I35A, 2025.",
+      "derived": false,
+      "tier": "official"
+    },
+    "aged_65_share_projection": {
+      "label": "Share aged 65 and over (mid-2025 projection)",
+      "value": 20.3,
+      "unit": "percent",
+      "source": "Bank of Korea ECOS 901Y028 'Projected Population' (Statistics Korea population projections)",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/901Y028/A/2025/2025/I35D",
+      "note": "ECOS item I35D, 2025.",
+      "derived": false,
+      "tier": "official"
+    },
+    "aged_65_share": {
+      "label": "Share aged 65 and over (1 Nov 2025)",
+      "value": 20.7,
+      "unit": "percent",
+      "source": "Statistics Korea (National Data Office), 2025 Population and Housing Census (register-based), released 28 Jul 2026",
+      "url": "https://korea.kr/briefing/policyBriefingView.do?newsId=156772432",
+      "note": "10,723k aged 65+ of 51,817k total; 19.5% in 2024. First time above 20% (a \"super-aged\" society by the UN definition).",
+      "derived": false,
+      "tier": "official"
+    },
+    "aged_65_persons": {
+      "label": "People aged 65 and over (1 Nov 2025)",
+      "value": 10723,
+      "unit": "persons_thousands",
+      "source": "Statistics Korea (National Data Office), 2025 Population and Housing Census (register-based)",
+      "url": "https://korea.kr/briefing/policyBriefingView.do?newsId=156772432",
+      "note": "+601k in a year, the largest rise since the register-based census began in 2015.",
+      "derived": false,
+      "tier": "official"
+    },
+    "households_total": {
+      "label": "Households (1 Nov 2025)",
+      "value": 23250,
+      "unit": "count_thousands",
+      "source": "Statistics Korea (National Data Office), 2025 Population and Housing Census (register-based)",
+      "url": "https://korea.kr/briefing/policyBriefingView.do?newsId=156772432",
+      "note": "23.25 million, +250k (+1.1%) on 2024.",
+      "derived": false,
+      "tier": "official"
+    },
+    "one_person_households": {
+      "label": "One-person households (1 Nov 2025)",
+      "value": 8244,
+      "unit": "count_thousands",
+      "source": "Statistics Korea (National Data Office), 2025 Population and Housing Census (register-based)",
+      "url": "https://korea.kr/briefing/policyBriefingView.do?newsId=156772432",
+      "note": "36.6% of ordinary households, a record.",
+      "derived": false,
+      "tier": "official"
+    },
+    "one_person_household_share": {
+      "label": "One-person share of households",
+      "value": 36.6,
+      "unit": "percent",
+      "source": "Statistics Korea (National Data Office), 2025 Population and Housing Census (register-based)",
+      "url": "https://korea.kr/briefing/policyBriefingView.do?newsId=156772432",
+      "derived": false,
+      "tier": "official"
+    },
+    "total_fertility_rate_projection": {
+      "label": "Total fertility rate (projection series)",
+      "value": 0.799,
+      "unit": "children per woman",
+      "source": "Bank of Korea ECOS 901Y028 'Projected Population' (Statistics Korea population projections)",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/901Y028/A/2025/2025/I35E",
+      "note": "ECOS item I35E, 2025.",
+      "derived": false,
+      "tier": "official"
+    },
+    "total_fertility_rate": {
+      "label": "Total fertility rate, 2025",
+      "value": 0.8,
+      "unit": "children per woman",
+      "source": "Statistics Korea (National Data Office), Birth Statistics 2025 (final, Aug 2026; preliminary 25 Feb 2026), via e-Nara indicators",
+      "url": "https://www.index.go.kr/unify/idx-info.do?idxCd=1011",
+      "note": "0.72 in 2023 (the world low), 0.75 in 2024, 0.80 in 2025. Seoul 0.63, the lowest region. Replacement level is about 2.1.",
+      "derived": false,
+      "tier": "official"
+    },
+    "births_2025": {
+      "label": "Births, 2025",
+      "value": 254.3,
+      "unit": "count_thousands",
+      "source": "Statistics Korea (National Data Office), Birth Statistics 2025 (final)",
+      "url": "https://www.index.go.kr/unify/idx-info.do?idxCd=1011",
+      "note": "254,341 final (254,500 preliminary), +16,024 (+6.7%), the biggest rise since 2010. In 1990s about 700k a year.",
+      "derived": false,
+      "tier": "official"
+    },
+    "seoul_fertility_rate": {
+      "label": "Total fertility rate in Seoul, 2025",
+      "value": 0.63,
+      "unit": "children per woman",
+      "source": "Statistics Korea (National Data Office), Birth Statistics 2025 (preliminary, 25 Feb 2026)",
+      "url": "https://www.newsis.com/view/NISX20260225_0003525439",
+      "derived": false,
+      "tier": "official"
+    },
+    "mother_avg_age_birth": {
+      "label": "Mothers' average age at birth, 2025",
+      "value": 33.8,
+      "unit": "years",
+      "source": "Statistics Korea (National Data Office), Birth Statistics 2025 (preliminary)",
+      "url": "https://www.newsis.com/view/NISX20260225_0003525439",
+      "derived": false,
+      "tier": "official"
+    },
+    "employed_persons": {
+      "label": "Employed persons",
+      "value": 28769.0,
+      "unit": "persons_thousands",
+      "basis": "Economically Active Population Survey, 2025 annual average",
+      "source": "Bank of Korea ECOS 901Y027 'Summary of Economically Active Population' (Statistics Korea Economically Active Population Survey, annual average)",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/901Y027/A/2025/2025/I61BA/I28A",
+      "note": "ECOS item I61BA/I28A, 2025.",
+      "derived": false,
+      "tier": "official"
+    },
+    "self_employed_persons": {
+      "label": "Self-employed persons",
+      "value": 5620.0,
+      "unit": "persons_thousands",
+      "source": "Bank of Korea ECOS 901Y027 'Summary of Economically Active Population' (Statistics Korea Economically Active Population Survey, annual average)",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/901Y027/A/2025/2025/I61BACAA/I28A",
+      "note": "Employers 1,432k + own-account 4,187k. Plus 832k unpaid family workers. About 20% of the employed, one of the highest shares in the OECD. ECOS item I61BACAA/I28A, 2025.",
+      "derived": false,
+      "tier": "official"
+    },
+    "unpaid_family_workers": {
+      "label": "Unpaid family workers",
+      "value": 832.0,
+      "unit": "persons_thousands",
+      "source": "Bank of Korea ECOS 901Y027 'Summary of Economically Active Population' (Statistics Korea Economically Active Population Survey, annual average)",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/901Y027/A/2025/2025/I61BACAB/I28A",
+      "note": "ECOS item I61BACAB/I28A, 2025.",
+      "derived": false,
+      "tier": "official"
+    },
+    "wage_workers": {
+      "label": "Wage and salary workers",
+      "value": 22318.0,
+      "unit": "persons_thousands",
+      "source": "Bank of Korea ECOS 901Y027 'Summary of Economically Active Population' (Statistics Korea Economically Active Population Survey, annual average)",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/901Y027/A/2025/2025/I61BACB/I28A",
+      "note": "ECOS item I61BACB/I28A, 2025.",
+      "derived": false,
+      "tier": "official"
+    },
+    "temporary_employees": {
+      "label": "Temporary employees",
+      "value": 4817.0,
+      "unit": "persons_thousands",
+      "source": "Bank of Korea ECOS 901Y027 'Summary of Economically Active Population' (Statistics Korea Economically Active Population Survey, annual average)",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/901Y027/A/2025/2025/I61BACBC/I28A",
+      "note": "ECOS item I61BACBC/I28A, 2025.",
+      "derived": false,
+      "tier": "official"
+    },
+    "unemployed_persons": {
+      "label": "Unemployed persons",
+      "value": 830.0,
+      "unit": "persons_thousands",
+      "source": "Bank of Korea ECOS 901Y027 'Summary of Economically Active Population' (Statistics Korea Economically Active Population Survey, annual average)",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/901Y027/A/2025/2025/I61BB/I28A",
+      "note": "ECOS item I61BB/I28A, 2025.",
+      "derived": false,
+      "tier": "official"
+    },
+    "unemployment_rate": {
+      "label": "Unemployment rate",
+      "value": 2.8,
+      "unit": "percent",
+      "source": "Bank of Korea ECOS 901Y027 'Summary of Economically Active Population' (Statistics Korea Economically Active Population Survey, annual average)",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/901Y027/A/2025/2025/I61BC/I28A",
+      "note": "ECOS item I61BC/I28A, 2025.",
+      "derived": false,
+      "tier": "official"
+    },
+    "employment_rate": {
+      "label": "Employment rate (15+)",
+      "value": 62.9,
+      "unit": "percent",
+      "source": "Bank of Korea ECOS 901Y027 'Summary of Economically Active Population' (Statistics Korea Economically Active Population Survey, annual average)",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/901Y027/A/2025/2025/I61E/I28A",
+      "note": "ECOS item I61E/I28A, 2025.",
+      "derived": false,
+      "tier": "official"
+    },
+    "employed_women": {
+      "label": "Employed women",
+      "value": 12826.0,
+      "unit": "persons_thousands",
+      "source": "Bank of Korea ECOS 901Y027 'Summary of Economically Active Population' (Statistics Korea Economically Active Population Survey, annual average)",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/901Y027/A/2025/2025/I62BADB/I28A",
+      "note": "ECOS item I62BADB/I28A, 2025.",
+      "derived": false,
+      "tier": "official"
+    },
+    "household_debt": {
+      "label": "Household credit (debt)",
+      "value": 1979596.5,
+      "unit": "LCU_bn",
+      "basis": "Household credit at end-2025: loans from all lenders plus credit-card and instalment purchases",
+      "source": "Bank of Korea ECOS 151Y001 'Household Credit by Section' (end of year)",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/151Y001/A/2025/2025/1000000",
+      "note": "The Bank of Korea's headline household debt measure (가계신용). ECOS item 1000000, 2025.",
+      "derived": false,
+      "tier": "official"
+    },
+    "household_loans": {
+      "label": "Household loans",
+      "value": 1853412.0,
+      "unit": "LCU_bn",
+      "source": "Bank of Korea ECOS 151Y001 'Household Credit by Section' (end of year)",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/151Y001/A/2025/2025/1100000",
+      "note": "ECOS item 1100000, 2025.",
+      "derived": false,
+      "tier": "official"
+    },
+    "household_loans_banks": {
+      "label": "Household loans from commercial and specialised banks",
+      "value": 1009847.0,
+      "unit": "LCU_bn",
+      "source": "Bank of Korea ECOS 151Y001 'Household Credit by Section' (end of year)",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/151Y001/A/2025/2025/1111000",
+      "note": "ECOS item 1111000, 2025.",
+      "derived": false,
+      "tier": "official"
+    },
+    "household_loans_nonbank_depository": {
+      "label": "Household loans from savings banks, credit unions and co-ops",
+      "value": 317342.2,
+      "unit": "LCU_bn",
+      "source": "Bank of Korea ECOS 151Y001 'Household Credit by Section' (end of year)",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/151Y001/A/2025/2025/11A0000",
+      "note": "ECOS item 11A0000, 2025.",
+      "derived": false,
+      "tier": "official"
+    },
+    "household_loans_other_fin": {
+      "label": "Household loans from insurers, card firms, state lenders and others",
+      "value": 526222.8,
+      "unit": "LCU_bn",
+      "source": "Bank of Korea ECOS 151Y001 'Household Credit by Section' (end of year)",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/151Y001/A/2025/2025/1120000",
+      "note": "ECOS item 1120000, 2025.",
+      "derived": false,
+      "tier": "official"
+    },
+    "household_loans_insurers": {
+      "label": "Household loans from insurers and pension funds",
+      "value": 151175.5,
+      "unit": "LCU_bn",
+      "source": "Bank of Korea ECOS 151Y001 'Household Credit by Section' (end of year)",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/151Y001/A/2025/2025/1121500",
+      "note": "ECOS item 1121500, 2025.",
+      "derived": false,
+      "tier": "official"
+    },
+    "credit_card_merchandise_credit": {
+      "label": "Credit-card and instalment purchases outstanding",
+      "value": 126184.5,
+      "unit": "LCU_bn",
+      "source": "Bank of Korea ECOS 151Y001 'Household Credit by Section' (end of year)",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/151Y001/A/2025/2025/1200000",
+      "note": "ECOS item 1200000, 2025.",
+      "derived": false,
+      "tier": "official"
+    },
+    "household_housing_debt": {
+      "label": "Household housing loans (mortgages and jeonse loans)",
+      "value": 1172520.4,
+      "unit": "LCU_bn",
+      "source": "Bank of Korea ECOS 151Y004 'Household Credit by Purpose' (end of year)",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/151Y004/A/2025/2025/11000A0",
+      "note": "Housing-related loans include mortgages, jeonse deposit loans and interim loans for new flats. ECOS item 11000A0, 2025.",
+      "derived": false,
+      "tier": "official"
+    },
+    "household_mortgage_debt_banks": {
+      "label": "Bank housing loans to households",
+      "value": 771084.9,
+      "unit": "LCU_bn",
+      "source": "Bank of Korea ECOS 151Y004 'Household Credit by Purpose' (end of year)",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/151Y004/A/2025/2025/11110A0",
+      "note": "ECOS item 11110A0, 2025.",
+      "derived": false,
+      "tier": "official"
+    },
+    "household_housing_debt_nonbank": {
+      "label": "Housing loans from savings banks and co-ops",
+      "value": 135852.7,
+      "unit": "LCU_bn",
+      "source": "Bank of Korea ECOS 151Y004 'Household Credit by Purpose' (end of year)",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/151Y004/A/2025/2025/11A00A0",
+      "note": "ECOS item 11A00A0, 2025.",
+      "derived": false,
+      "tier": "official"
+    },
+    "household_housing_debt_other_fin": {
+      "label": "Housing loans from insurers, state funds and others",
+      "value": 265582.9,
+      "unit": "LCU_bn",
+      "source": "Bank of Korea ECOS 151Y004 'Household Credit by Purpose' (end of year)",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/151Y004/A/2025/2025/11200A0",
+      "note": "ECOS item 11200A0, 2025.",
+      "derived": false,
+      "tier": "official"
+    },
+    "policy_home_loans": {
+      "label": "State-backed home loans (Korea Housing Finance Corp. and Housing and Urban Fund)",
+      "value": 334435.9,
+      "unit": "LCU_bn",
+      "source": "Bank of Korea ECOS 151Y004 'Household Credit by Purpose' (end of year)",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/151Y004/A/2025/2025/1120093",
+      "note": "Bogeumjari, Didimdol and newborn special loans; a reference item, overlaps the lenders above. ECOS item 1120093, 2025.",
+      "derived": false,
+      "tier": "official"
+    },
+    "jeonse_loans_banks": {
+      "label": "Jeonse deposit loans from banks",
+      "value": 166557.0,
+      "unit": "LCU_bn",
+      "source": "Bank of Korea ECOS 151Y004 'Household Credit by Purpose' (end of year)",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/151Y004/A/2025/2025/1120094",
+      "note": "Loans to tenants to pay the lump-sum jeonse deposit; a reference item inside housing loans. ECOS item 1120094, 2025.",
+      "derived": false,
+      "tier": "official"
+    },
+    "household_other_loans": {
+      "label": "Other household loans (credit, deposit-backed, etc.)",
+      "value": 680891.6,
+      "unit": "LCU_bn",
+      "source": "Bank of Korea ECOS 151Y004 'Household Credit by Purpose' (end of year)",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/151Y004/A/2025/2025/11000B0",
+      "note": "ECOS item 11000B0, 2025.",
+      "derived": false,
+      "tier": "official"
+    },
+    "household_debt_pct_gdp": {
+      "label": "Household credit, % of GDP",
+      "value": 73.9573,
+      "unit": "percent",
+      "source": "Derived",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/151Y001/A/2025/2025/1000000",
+      "note": "Household credit 1,979,596.5 ÷ GDP 2,676,674.8",
+      "derived": true,
+      "tier": "official"
+    },
+    "household_debt_gdp_core": {
+      "label": "Household and NPISH debt, % of GDP (BOK core-debt)",
+      "value": 88.1,
+      "unit": "percent",
+      "source": "Bank of Korea ECOS 283Y001 'Main indicators of flow of funds'",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/283Y001/A/2025/2025/G01",
+      "note": "Flow-of-funds loans and debt securities; among the highest in the world (BIS ranks Korea near the top with Switzerland, Australia, Canada). ECOS item G01, 2025.",
+      "derived": false,
+      "tier": "official"
+    },
+    "business_debt_gdp_core": {
+      "label": "Non-financial corporate debt, % of GDP (BOK core-debt)",
+      "value": 109.9,
+      "unit": "percent",
+      "source": "Bank of Korea ECOS 283Y001 'Main indicators of flow of funds'",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/283Y001/A/2025/2025/G02",
+      "note": "ECOS item G02, 2025.",
+      "derived": false,
+      "tier": "official"
+    },
+    "business_debt": {
+      "label": "Non-financial corporate debt (loans and bonds)",
+      "value": 2941665.6052,
+      "unit": "LCU_bn",
+      "source": "Derived",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/283Y001/A/2025/2025/G02",
+      "note": "Core-debt ratio 109.9% × GDP 2,676,674.8",
+      "derived": true,
+      "tier": "official"
+    },
+    "household_financial_assets": {
+      "label": "Household and NPISH financial assets",
+      "value": 6207600.0,
+      "unit": "LCU_bn",
+      "source": "Bank of Korea ECOS 283Y001 'Main indicators of flow of funds'",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/283Y001/A/2025/2025/S1403000",
+      "note": "ECOS item S1403000, 2025.",
+      "derived": false,
+      "tier": "official"
+    },
+    "household_financial_liabilities": {
+      "label": "Household and NPISH financial liabilities",
+      "value": 2440900.0,
+      "unit": "LCU_bn",
+      "source": "Bank of Korea ECOS 283Y001 'Main indicators of flow of funds'",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/283Y001/A/2025/2025/S1404000",
+      "note": "ECOS item S1404000, 2025.",
+      "derived": false,
+      "tier": "official"
+    },
+    "household_pension_insurance_share": {
+      "label": "Insurance and pension reserves, share of household financial assets",
+      "value": 26.6,
+      "unit": "percent",
+      "source": "Bank of Korea ECOS 283Y001 'Main indicators of flow of funds'",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/283Y001/A/2025/2025/S1403200",
+      "note": "ECOS item S1403200, 2025.",
+      "derived": false,
+      "tier": "official"
+    },
+    "household_deposits_share": {
+      "label": "Cash and deposits, share of household financial assets",
+      "value": 43.2,
+      "unit": "percent",
+      "source": "Bank of Korea ECOS 283Y001 'Main indicators of flow of funds'",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/283Y001/A/2025/2025/S1403100",
+      "note": "ECOS item S1403100, 2025.",
+      "derived": false,
+      "tier": "official"
+    },
+    "household_equity_share": {
+      "label": "Shares and funds, share of household financial assets",
+      "value": 26.4,
+      "unit": "percent",
+      "source": "Bank of Korea ECOS 283Y001 'Main indicators of flow of funds'",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/283Y001/A/2025/2025/S1403400",
+      "note": "ECOS item S1403400, 2025.",
+      "derived": false,
+      "tier": "official"
+    },
+    "household_net_lending_fof": {
+      "label": "Households: net lending to the rest of the economy (flow of funds)",
+      "value": 258800.0,
+      "unit": "LCU_bn",
+      "source": "Bank of Korea ECOS 283Y001 'Main indicators of flow of funds'",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/283Y001/A/2025/2025/S1400010",
+      "note": "ECOS item S1400010, 2025.",
+      "derived": false,
+      "tier": "official"
+    },
+    "household_net_worth": {
+      "label": "Household and NPISH net worth (end-2025)",
+      "value": 14200480.1,
+      "unit": "LCU_bn",
+      "source": "Bank of Korea ECOS 291Y505 'Balance sheets by institutional sectors (current prices, year-end)'",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/291Y505/A/2025/2025/SEC04/4",
+      "note": "ECOS item SEC04/4, 2025.",
+      "derived": false,
+      "tier": "official"
+    },
+    "household_land": {
+      "label": "Land owned by households (end-2025)",
+      "value": 7418546.0,
+      "unit": "LCU_bn",
+      "source": "Bank of Korea ECOS 291Y505 'Balance sheets by institutional sectors (current prices, year-end)'",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/291Y505/A/2025/2025/SEC04/10201",
+      "note": "ECOS item SEC04/10201, 2025.",
+      "derived": false,
+      "tier": "official"
+    },
+    "household_buildings": {
+      "label": "Buildings and structures owned by households (end-2025)",
+      "value": 2832975.5,
+      "unit": "LCU_bn",
+      "source": "Bank of Korea ECOS 291Y505 'Balance sheets by institutional sectors (current prices, year-end)'",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/291Y505/A/2025/2025/SEC04/10101",
+      "note": "ECOS item SEC04/10101, 2025.",
+      "derived": false,
+      "tier": "official"
+    },
+    "household_nonfinancial_assets": {
+      "label": "Household non-financial assets, mostly homes and land (end-2025)",
+      "value": 10433724.5,
+      "unit": "LCU_bn",
+      "source": "Bank of Korea ECOS 291Y505 'Balance sheets by institutional sectors (current prices, year-end)'",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/291Y505/A/2025/2025/SEC04/1",
+      "note": "ECOS item SEC04/1, 2025.",
+      "derived": false,
+      "tier": "official"
+    },
+    "national_net_worth": {
+      "label": "National net worth (end-2025)",
+      "value": 24561454.2,
+      "unit": "LCU_bn",
+      "source": "Bank of Korea ECOS 291Y505 'Balance sheets by institutional sectors (current prices, year-end)'",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/291Y505/A/2025/2025/SEC10/4",
+      "note": "ECOS item SEC10/4, 2025.",
+      "derived": false,
+      "tier": "official"
+    },
+    "policy_rate_year_end": {
+      "label": "Bank of Korea base rate (end-2025)",
+      "value": 2.5,
+      "unit": "percent",
+      "source": "Bank of Korea ECOS 722Y001 'Bank of Korea Base Rate'",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/722Y001/D/20251201/20251231/0101000",
+      "note": "Last 2025 observation 20251231. Cut from 3.00% to 2.75% (Feb 2025) and 2.50% (May 2025), then held as Seoul flat prices and household debt rose.",
+      "derived": false,
+      "tier": "official"
+    },
+    "policy_rate_avg_2025": {
+      "label": "Bank of Korea base rate, 2025 average",
+      "value": 2.5,
+      "unit": "percent",
+      "source": "Bank of Korea ECOS 722Y001 'Bank of Korea Base Rate'",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/722Y001/A/2025/2025/0101000",
+      "note": "ECOS item 0101000, 2025.",
+      "derived": false,
+      "tier": "official"
+    },
+    "mortgage_rate_new_dec_2025": {
+      "label": "Bank rate on new home loans (Dec 2025)",
+      "value": 4.23,
+      "unit": "percent",
+      "source": "Bank of Korea ECOS 121Y006 'Interest rates on loans of deposit banks, newly extended'",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/121Y006/M/202512/202512/BECBLA0302",
+      "note": "ECOS item BECBLA0302, 202512.",
+      "derived": false,
+      "tier": "official"
+    },
+    "jeonse_loan_rate_dec_2025": {
+      "label": "Bank rate on new jeonse deposit loans (Dec 2025)",
+      "value": 3.99,
+      "unit": "percent",
+      "source": "Bank of Korea ECOS 121Y006 'Interest rates on loans of deposit banks, newly extended'",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/121Y006/M/202512/202512/BECBLA03041",
+      "note": "ECOS item BECBLA03041, 202512.",
+      "derived": false,
+      "tier": "official"
+    },
+    "business_loan_rate_dec_2025": {
+      "label": "Bank rate on new loans to firms (Dec 2025)",
+      "value": 4.16,
+      "unit": "percent",
+      "source": "Bank of Korea ECOS 121Y006 'Interest rates on loans of deposit banks, newly extended'",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/121Y006/M/202512/202512/BECBLA02",
+      "note": "ECOS item BECBLA02, 202512.",
+      "derived": false,
+      "tier": "official"
+    },
+    "mortgage_rate_avg_2025": {
+      "label": "Bank rate on new home loans, 2025 average",
+      "value": 4.06,
+      "unit": "percent",
+      "source": "Bank of Korea ECOS 121Y006 'Interest rates on loans of deposit banks, newly extended'",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/121Y006/A/2025/2025/BECBLA0302",
+      "note": "ECOS item BECBLA0302, 2025.",
+      "derived": false,
+      "tier": "official"
+    },
+    "business_bank_credit": {
+      "label": "Loans to businesses by banks and other deposit takers (end-2025)",
+      "value": 1481036.5,
+      "unit": "LCU_bn",
+      "basis": "Loans by depository corporations (banks, savings banks, co-ops) to industries, end-2025",
+      "source": "Bank of Korea ECOS 131Y013 'Loans to industries by depository corporations, all industries' (end of year)",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/131Y013/A/2025/2025/BDDE1",
+      "note": "All industries, including sole proprietors' business loans. ECOS item BDDE1, 2025.",
+      "derived": false,
+      "tier": "official"
+    },
+    "credit_manufacturing": {
+      "label": "Loans to manufacturing (end-2025)",
+      "value": 465464.5,
+      "unit": "LCU_bn",
+      "basis": "Loans by depository corporations (banks, savings banks, co-ops) to industries, end-2025",
+      "source": "Bank of Korea ECOS 131Y013 'Loans to industries by depository corporations, all industries' (end of year)",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/131Y013/A/2025/2025/BDDE13",
+      "note": "ECOS item BDDE13, 2025.",
+      "derived": false,
+      "tier": "official"
+    },
+    "credit_electronics": {
+      "label": "Loans to electronic components, computer and telecom equipment makers (end-2025)",
+      "value": 35486.2,
+      "unit": "LCU_bn",
+      "basis": "Loans by depository corporations (banks, savings banks, co-ops) to industries, end-2025",
+      "source": "Bank of Korea ECOS 131Y013 'Loans to industries by depository corporations, all industries' (end of year)",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/131Y013/A/2025/2025/BDDE13F",
+      "note": "ECOS item BDDE13F, 2025.",
+      "derived": false,
+      "tier": "official"
+    },
+    "credit_cars": {
+      "label": "Loans to motor-vehicle makers (end-2025)",
+      "value": 38614.7,
+      "unit": "LCU_bn",
+      "basis": "Loans by depository corporations (banks, savings banks, co-ops) to industries, end-2025",
+      "source": "Bank of Korea ECOS 131Y013 'Loans to industries by depository corporations, all industries' (end of year)",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/131Y013/A/2025/2025/BDDE13J",
+      "note": "ECOS item BDDE13J, 2025.",
+      "derived": false,
+      "tier": "official"
+    },
+    "credit_real_estate": {
+      "label": "Loans to real-estate businesses (end-2025)",
+      "value": 326082.2,
+      "unit": "LCU_bn",
+      "basis": "Loans by depository corporations (banks, savings banks, co-ops) to industries, end-2025",
+      "source": "Bank of Korea ECOS 131Y013 'Loans to industries by depository corporations, all industries' (end of year)",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/131Y013/A/2025/2025/BDDE1C",
+      "note": "Landlords, developers and rental businesses; the largest single industry, more than manufacturing. ECOS item BDDE1C, 2025.",
+      "derived": false,
+      "tier": "official"
+    },
+    "credit_wholesale_retail": {
+      "label": "Loans to wholesale and retail trade (end-2025)",
+      "value": 189947.1,
+      "unit": "LCU_bn",
+      "basis": "Loans by depository corporations (banks, savings banks, co-ops) to industries, end-2025",
+      "source": "Bank of Korea ECOS 131Y013 'Loans to industries by depository corporations, all industries' (end of year)",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/131Y013/A/2025/2025/BDDE17",
+      "note": "ECOS item BDDE17, 2025.",
+      "derived": false,
+      "tier": "official"
+    },
+    "credit_accommodation_food": {
+      "label": "Loans to hotels and restaurants (end-2025)",
+      "value": 60929.0,
+      "unit": "LCU_bn",
+      "basis": "Loans by depository corporations (banks, savings banks, co-ops) to industries, end-2025",
+      "source": "Bank of Korea ECOS 131Y013 'Loans to industries by depository corporations, all industries' (end of year)",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/131Y013/A/2025/2025/BDDE19",
+      "note": "ECOS item BDDE19, 2025.",
+      "derived": false,
+      "tier": "official"
+    },
+    "credit_construction": {
+      "label": "Loans to construction (end-2025)",
+      "value": 45149.9,
+      "unit": "LCU_bn",
+      "basis": "Loans by depository corporations (banks, savings banks, co-ops) to industries, end-2025",
+      "source": "Bank of Korea ECOS 131Y013 'Loans to industries by depository corporations, all industries' (end of year)",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/131Y013/A/2025/2025/BDDE16",
+      "note": "ECOS item BDDE16, 2025.",
+      "derived": false,
+      "tier": "official"
+    },
+    "credit_finance": {
+      "label": "Loans to finance and insurance firms (end-2025)",
+      "value": 87363.8,
+      "unit": "LCU_bn",
+      "basis": "Loans by depository corporations (banks, savings banks, co-ops) to industries, end-2025",
+      "source": "Bank of Korea ECOS 131Y013 'Loans to industries by depository corporations, all industries' (end of year)",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/131Y013/A/2025/2025/BDDE1B",
+      "note": "ECOS item BDDE1B, 2025.",
+      "derived": false,
+      "tier": "official"
+    },
+    "credit_transport": {
+      "label": "Loans to transport and storage (end-2025)",
+      "value": 36841.5,
+      "unit": "LCU_bn",
+      "basis": "Loans by depository corporations (banks, savings banks, co-ops) to industries, end-2025",
+      "source": "Bank of Korea ECOS 131Y013 'Loans to industries by depository corporations, all industries' (end of year)",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/131Y013/A/2025/2025/BDDE18",
+      "note": "ECOS item BDDE18, 2025.",
+      "derived": false,
+      "tier": "official"
+    },
+    "credit_info_comm": {
+      "label": "Loans to information and communication (end-2025)",
+      "value": 38451.3,
+      "unit": "LCU_bn",
+      "basis": "Loans by depository corporations (banks, savings banks, co-ops) to industries, end-2025",
+      "source": "Bank of Korea ECOS 131Y013 'Loans to industries by depository corporations, all industries' (end of year)",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/131Y013/A/2025/2025/BDDE1I",
+      "note": "ECOS item BDDE1I, 2025.",
+      "derived": false,
+      "tier": "official"
+    },
+    "credit_professional": {
+      "label": "Loans to professional, scientific and technical firms (end-2025)",
+      "value": 34347.0,
+      "unit": "LCU_bn",
+      "basis": "Loans by depository corporations (banks, savings banks, co-ops) to industries, end-2025",
+      "source": "Bank of Korea ECOS 131Y013 'Loans to industries by depository corporations, all industries' (end of year)",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/131Y013/A/2025/2025/BDDE1D",
+      "note": "ECOS item BDDE1D, 2025.",
+      "derived": false,
+      "tier": "official"
+    },
+    "credit_business_support": {
+      "label": "Loans to business support services (end-2025)",
+      "value": 17256.7,
+      "unit": "LCU_bn",
+      "basis": "Loans by depository corporations (banks, savings banks, co-ops) to industries, end-2025",
+      "source": "Bank of Korea ECOS 131Y013 'Loans to industries by depository corporations, all industries' (end of year)",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/131Y013/A/2025/2025/BDDE1E",
+      "note": "ECOS item BDDE1E, 2025.",
+      "derived": false,
+      "tier": "official"
+    },
+    "credit_agriculture": {
+      "label": "Loans to agriculture, forestry and fishing (end-2025)",
+      "value": 34105.2,
+      "unit": "LCU_bn",
+      "basis": "Loans by depository corporations (banks, savings banks, co-ops) to industries, end-2025",
+      "source": "Bank of Korea ECOS 131Y013 'Loans to industries by depository corporations, all industries' (end of year)",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/131Y013/A/2025/2025/BDDE11",
+      "note": "ECOS item BDDE11, 2025.",
+      "derived": false,
+      "tier": "official"
+    },
+    "credit_energy": {
+      "label": "Loans to electricity and gas supply (end-2025)",
+      "value": 22195.5,
+      "unit": "LCU_bn",
+      "basis": "Loans by depository corporations (banks, savings banks, co-ops) to industries, end-2025",
+      "source": "Bank of Korea ECOS 131Y013 'Loans to industries by depository corporations, all industries' (end of year)",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/131Y013/A/2025/2025/BDDE14",
+      "note": "ECOS item BDDE14, 2025.",
+      "derived": false,
+      "tier": "official"
+    },
+    "credit_health": {
+      "label": "Loans to health and social work (end-2025)",
+      "value": 45527.8,
+      "unit": "LCU_bn",
+      "basis": "Loans by depository corporations (banks, savings banks, co-ops) to industries, end-2025",
+      "source": "Bank of Korea ECOS 131Y013 'Loans to industries by depository corporations, all industries' (end of year)",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/131Y013/A/2025/2025/BDDE1G",
+      "note": "ECOS item BDDE1G, 2025.",
+      "derived": false,
+      "tier": "official"
+    },
+    "credit_education": {
+      "label": "Loans to education (end-2025)",
+      "value": 12398.9,
+      "unit": "LCU_bn",
+      "basis": "Loans by depository corporations (banks, savings banks, co-ops) to industries, end-2025",
+      "source": "Bank of Korea ECOS 131Y013 'Loans to industries by depository corporations, all industries' (end of year)",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/131Y013/A/2025/2025/BDDE1F",
+      "note": "ECOS item BDDE1F, 2025.",
+      "derived": false,
+      "tier": "official"
+    },
+    "credit_arts": {
+      "label": "Loans to arts, sports and leisure (end-2025)",
+      "value": 21898.6,
+      "unit": "LCU_bn",
+      "basis": "Loans by depository corporations (banks, savings banks, co-ops) to industries, end-2025",
+      "source": "Bank of Korea ECOS 131Y013 'Loans to industries by depository corporations, all industries' (end of year)",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/131Y013/A/2025/2025/BDDE1J",
+      "note": "ECOS item BDDE1J, 2025.",
+      "derived": false,
+      "tier": "official"
+    },
+    "credit_public_other": {
+      "label": "Loans to public administration and other services (end-2025)",
+      "value": 30576.0,
+      "unit": "LCU_bn",
+      "basis": "Loans by depository corporations (banks, savings banks, co-ops) to industries, end-2025",
+      "source": "Bank of Korea ECOS 131Y013 'Loans to industries by depository corporations, all industries' (end of year)",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/131Y013/A/2025/2025/BDDE1H",
+      "note": "ECOS item BDDE1H, 2025.",
+      "derived": false,
+      "tier": "official"
+    },
+    "pension_fund_assets": {
+      "label": "National Pension Service fund (end-2025)",
+      "value": 1458000.0,
+      "unit": "LCU_bn",
+      "source": "National Pension Service Investment Management, 2025 fund performance (provisional), announced 27 Feb 2026, as reported by Newsis",
+      "url": "https://mobile.newsis.com/view/NISX20260227_0003529134",
+      "note": "About ₩1,458 trillion at market value, up from ₩1,213 trillion at end-2024; the third-largest pension fund in the world after Japan's GPIF and Norway's GPFG.",
+      "derived": false,
+      "tier": "official"
+    },
+    "nps_return_2025": {
+      "label": "National Pension fund return, 2025",
+      "value": 18.82,
+      "unit": "percent",
+      "source": "National Pension Service Investment Management, 2025 fund performance (provisional, money-weighted)",
+      "url": "https://mobile.newsis.com/view/NISX20260227_0003529134",
+      "note": "The highest since the fund began in 1988; domestic equities returned 82.44% as KOSPI surged on chip stocks. Average since 1988: 8.04% a year.",
+      "derived": false,
+      "tier": "official"
+    },
+    "nps_gain_2025": {
+      "label": "National Pension fund investment income, 2025",
+      "value": 231600.0,
+      "unit": "LCU_bn",
+      "source": "National Pension Service Investment Management, 2025 fund performance (provisional)",
+      "url": "https://mobile.newsis.com/view/NISX20260227_0003529134",
+      "derived": false,
+      "tier": "official"
+    },
+    "nps_domestic_equity_return_2025": {
+      "label": "National Pension fund: return on Korean shares, 2025",
+      "value": 82.44,
+      "unit": "percent",
+      "source": "National Pension Service Investment Management, 2025 fund performance (provisional)",
+      "url": "https://mobile.newsis.com/view/NISX20260227_0003529134",
+      "derived": false,
+      "tier": "official"
+    },
+    "nps_subscribers": {
+      "label": "National Pension subscribers (end-2025)",
+      "value": 21610,
+      "unit": "persons_thousands",
+      "source": "National Pension Service, \"NPS in numbers\" (end-2025)",
+      "url": "https://www.nps.or.kr/pnsinfo/ntpsklg/getOHAF0001M0.do?menuId=MN24001103",
+      "note": "Workplace 14.66m, regional (self-employed etc.) 6.16m, voluntary about 0.78m.",
+      "derived": false,
+      "tier": "official"
+    },
+    "nps_beneficiaries": {
+      "label": "National Pension beneficiaries (end-2025)",
+      "value": 7630,
+      "unit": "persons_thousands",
+      "source": "National Pension Service, \"NPS in numbers\" (end-2025)",
+      "url": "https://www.nps.or.kr/pnsinfo/ntpsklg/getOHAF0001M0.do?menuId=MN24001103",
+      "note": "Old-age 6.44m, survivors 1.11m, disability 0.08m. A separate NPS count gives 7,682,622 cumulative recipients in Dec 2025.",
+      "derived": false,
+      "tier": "official"
+    },
+    "nps_avg_old_age_pension": {
+      "label": "Average old-age pension (Dec 2025)",
+      "value": 684565,
+      "unit": "LCU_per_month",
+      "source": "National Pension Service statistics, Dec 2025, as reported",
+      "url": "https://v.daum.net/v/20260506050239229",
+      "note": "Maximum ₩3,185,040 a month. The basic pension (tax-funded, for the poorer 70% of over-65s) is separate, about ₩340,000 a month for a single person in 2025.",
+      "derived": false,
+      "tier": "official"
+    },
+    "nps_contribution_rate_2025": {
+      "label": "National Pension contribution rate, 2025",
+      "value": 9.0,
+      "unit": "percent",
+      "source": "National Pension Act (2025 reform, effective 2026)",
+      "url": "https://www.nps.or.kr/pnsinfo/ntpsklg/getOHAF0001M0.do?menuId=MN24001103",
+      "note": "Half paid by employers. The March 2025 reform raises it by 0.5 point a year from 2026 to 13% in 2033, and the replacement rate to 43%.",
+      "derived": false,
+      "tier": "official"
+    },
+    "owner_households_share_2024": {
+      "label": "Households owning a home (2024)",
+      "value": 61.4,
+      "unit": "percent",
+      "source": "Ministry of Land, Infrastructure and Transport, 2024 Korea Housing Survey (61,000 households), released 16 Nov 2025, as reported by Taxtimes",
+      "url": "https://www.taxtimes.co.kr/news/article.html?no=272423",
+      "note": "자가보유율. 60.7% in 2023.",
+      "derived": false,
+      "tier": "official"
+    },
+    "owner_occupier_share_2024": {
+      "label": "Households living in a home they own (2024)",
+      "value": 58.4,
+      "unit": "percent",
+      "source": "Ministry of Land, Infrastructure and Transport, 2024 Korea Housing Survey (61,000 households), released 16 Nov 2025, as reported by Taxtimes",
+      "url": "https://www.taxtimes.co.kr/news/article.html?no=272423",
+      "note": "자가점유율. Renters 38.0%, rent-free 3.6%.",
+      "derived": false,
+      "tier": "official"
+    },
+    "renter_share_2024": {
+      "label": "Households renting (jeonse or monthly rent, 2024)",
+      "value": 38.0,
+      "unit": "percent",
+      "source": "Ministry of Land, Infrastructure and Transport, 2024 Korea Housing Survey (61,000 households), released 16 Nov 2025, as reported by Taxtimes",
+      "url": "https://www.taxtimes.co.kr/news/article.html?no=272423",
+      "derived": false,
+      "tier": "official"
+    },
+    "pir_national_2024": {
+      "label": "Home price ÷ annual income, owner households (2024)",
+      "value": 6.3,
+      "unit": "years",
+      "source": "Ministry of Land, Infrastructure and Transport, 2024 Korea Housing Survey (61,000 households), released 16 Nov 2025, as reported by Taxtimes",
+      "url": "https://www.taxtimes.co.kr/news/article.html?no=272423",
+      "note": "PIR, median. Capital area 8.7, provinces 4.0.",
+      "derived": false,
+      "tier": "official"
+    },
+    "pir_capital_area_2024": {
+      "label": "Home price ÷ annual income, Seoul capital area (2024)",
+      "value": 8.7,
+      "unit": "years",
+      "source": "Ministry of Land, Infrastructure and Transport, 2024 Korea Housing Survey (61,000 households), released 16 Nov 2025, as reported by Taxtimes",
+      "url": "https://www.taxtimes.co.kr/news/article.html?no=272423",
+      "derived": false,
+      "tier": "official"
+    },
+    "years_to_first_home_2024": {
+      "label": "Years from forming a household to first home (2024)",
+      "value": 7.9,
+      "unit": "years",
+      "source": "Ministry of Land, Infrastructure and Transport, 2024 Korea Housing Survey (61,000 households), released 16 Nov 2025, as reported by Taxtimes",
+      "url": "https://www.taxtimes.co.kr/news/article.html?no=272423",
+      "derived": false,
+      "tier": "official"
+    },
+    "rent_to_income_2024": {
+      "label": "Monthly rent ÷ monthly income, renters (2024)",
+      "value": 15.8,
+      "unit": "percent",
+      "source": "Ministry of Land, Infrastructure and Transport, 2024 Korea Housing Survey (61,000 households), released 16 Nov 2025, as reported by Taxtimes",
+      "url": "https://www.taxtimes.co.kr/news/article.html?no=272423",
+      "note": "Capital area 18.4%.",
+      "derived": false,
+      "tier": "official"
+    },
+    "youth_owner_occupier_share_2024": {
+      "label": "Young households (19-34) living in their own home (2024)",
+      "value": 12.2,
+      "unit": "percent",
+      "source": "Ministry of Land, Infrastructure and Transport, 2024 Korea Housing Survey (61,000 households), released 16 Nov 2025, as reported by Taxtimes",
+      "url": "https://www.taxtimes.co.kr/news/article.html?no=272423",
+      "note": "Down from 14.6%; 82.6% rent.",
+      "derived": false,
+      "tier": "official"
+    },
+    "seoul_owner_occupier_share_2024": {
+      "label": "Seoul households living in a home they own (2024)",
+      "value": 44.1,
+      "unit": "percent",
+      "source": "Seoul Metropolitan Government, Seoul housing survey 2024 (with the national Housing Survey sample), as reported by SBS Biz",
+      "url": "https://biz.sbs.co.kr/amp/article/20000281124",
+      "note": "Jeonse tenants 25.4%, monthly-rent tenants 28.0%.",
+      "derived": false,
+      "tier": "official"
+    },
+    "seoul_jeonse_share_2024": {
+      "label": "Seoul households renting on jeonse (2024)",
+      "value": 25.4,
+      "unit": "percent",
+      "source": "Seoul Metropolitan Government, Seoul housing survey 2024, as reported by SBS Biz",
+      "url": "https://biz.sbs.co.kr/amp/article/20000281124",
+      "derived": false,
+      "tier": "official"
+    },
+    "seoul_monthly_rent_share_2024": {
+      "label": "Seoul households paying monthly rent (2024)",
+      "value": 28.0,
+      "unit": "percent",
+      "source": "Seoul Metropolitan Government, Seoul housing survey 2024, as reported by SBS Biz",
+      "url": "https://biz.sbs.co.kr/amp/article/20000281124",
+      "derived": false,
+      "tier": "official"
+    },
+    "seoul_apt_avg_price_dec_2025": {
+      "label": "Average Seoul flat price (Dec 2025)",
+      "value": 1508100,
+      "unit": "LCU_thousands",
+      "source": "KB Kookmin Bank, KB Real Estate monthly housing price survey, Dec 2025",
+      "url": "https://kbthink.com/realestate/issue/data-260102.html",
+      "note": "₩1.508 billion (mid-Dec 2025), up 18.5% from ₩1.273 billion a year earlier; the first time above ₩1.5 billion. Median above ₩1.1 billion. Gangnam ₩122.9m per 3.3 m².",
+      "derived": false,
+      "tier": "industry"
+    },
+    "seoul_apt_avg_price_dec_2024": {
+      "label": "Average Seoul flat price (Dec 2024)",
+      "value": 1272740,
+      "unit": "LCU_thousands",
+      "source": "KB Kookmin Bank, KB Real Estate monthly housing price survey, Dec 2024",
+      "url": "https://kbthink.com/realestate/issue/data-260102.html",
+      "derived": false,
+      "tier": "industry"
+    },
+    "seoul_apt_price_growth_2025_kb": {
+      "label": "Seoul flat prices, 2025 rise (KB index)",
+      "value": 11.19,
+      "unit": "percent",
+      "source": "KB Kookmin Bank, KB Real Estate housing price index, 2025",
+      "url": "https://kbthink.com/realestate/basics/blog/260115.html",
+      "derived": false,
+      "tier": "industry"
+    },
+    "seoul_apt_price_growth_2025_reb": {
+      "label": "Seoul flat prices, 2025 rise (Korea Real Estate Board)",
+      "value": 8.98,
+      "unit": "percent",
+      "source": "Korea Real Estate Board (REB), national housing price trend survey, 2025",
+      "url": "https://economist.co.kr/article/view/ecn202601070012",
+      "note": "Official index; the largest annual rise since 2006. Gangnam-area districts rose about 20%.",
+      "derived": false,
+      "tier": "official"
+    },
+    "seoul_apt_top_bottom_ratio": {
+      "label": "Seoul flats: top fifth ÷ bottom fifth average price (Dec 2025)",
+      "value": 6.89,
+      "unit": "ratio",
+      "source": "KB Kookmin Bank, KB Real Estate monthly survey, Dec 2025",
+      "url": "https://kbthink.com/realestate/issue/data-260102.html",
+      "note": "Record high: the gap between expensive and cheap flats keeps widening.",
+      "derived": false,
+      "tier": "industry"
+    },
+    "max_ltv_rule": {
+      "label": "Maximum loan-to-value in regulated areas (all of Seoul from Oct 2025)",
+      "value": 40.0,
+      "unit": "percent",
+      "source": "Financial Services Commission and MOLIT, 15 Oct 2025 housing market measures, as reported by Newsis",
+      "url": "https://www.newsis.com/view/NISX20251015_0003363029",
+      "note": "Down from 70%. Mortgage cap ₩600m for homes up to ₩1.5bn, ₩400m up to ₩2.5bn, ₩200m above (from 16 Oct 2025; the ₩600m cap began 28 Jun 2025). First-time buyers keep 70%. DSR now also applies to jeonse loans of one-home owners.",
+      "derived": false,
+      "tier": "official"
+    },
+    "mortgage_cap_capital_area": {
+      "label": "Mortgage cap in Seoul and its region, homes up to ₩1.5bn",
+      "value": 600000,
+      "unit": "LCU_thousands",
+      "source": "Financial Services Commission, household lending measures of 27 Jun and 15 Oct 2025, as reported by Newsis",
+      "url": "https://www.newsis.com/view/NISX20251015_0003363029",
+      "derived": false,
+      "tier": "official"
+    },
+    "new_mortgages": {
+      "label": "Net new housing loans to households, 2025",
+      "value": 45148.0,
+      "unit": "LCU_bn",
+      "source": "Derived",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/151Y004/A/2025/2025/11000A0",
+      "note": "Housing-related household loans end-2025 1,172,520.4 − end-2024 1,127,372.4 (ECOS 151Y004). Net increase in the stock, after repayments; gross new lending is several times larger and is not published as an annual total.",
+      "derived": true,
+      "tier": "official"
+    },
+    "household_debt_increase_2025": {
+      "label": "Rise in household credit, 2025",
+      "value": 56927.6,
+      "unit": "LCU_bn",
+      "source": "Derived",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/151Y001/A/2025/2025/1000000",
+      "note": "Household credit end-2025 − end-2024 1,922,668.9",
+      "derived": true,
+      "tier": "official"
+    },
+    "hh_avg_assets_2025": {
+      "label": "Average household assets (March 2025)",
+      "value": 566775.0,
+      "unit": "LCU_thousands",
+      "basis": "Survey of Household Finances and Living Conditions 2025 (Statistics Korea, BOK, FSS): assets and debt at end-March 2025, income for 2024, average of all households",
+      "source": "Bank of Korea ECOS 903Y201 'Household assets, liabilities and income by provinces' (Survey of Household Finances and Living Conditions)",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/903Y201/A/2025/2025/T01/A0100/B0500/C05",
+      "note": "ECOS item T01/A0100/B0500/C05, 2025.",
+      "derived": false,
+      "tier": "official"
+    },
+    "hh_avg_net_worth_2025": {
+      "label": "Average household net worth (March 2025)",
+      "value": 471437.0,
+      "unit": "LCU_thousands",
+      "basis": "Survey of Household Finances and Living Conditions 2025 (Statistics Korea, BOK, FSS): assets and debt at end-March 2025, income for 2024, average of all households",
+      "source": "Bank of Korea ECOS 903Y201 'Household assets, liabilities and income by provinces' (Survey of Household Finances and Living Conditions)",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/903Y201/A/2025/2025/T01/A0100/B0500/C08",
+      "note": "ECOS item T01/A0100/B0500/C08, 2025.",
+      "derived": false,
+      "tier": "official"
+    },
+    "hh_avg_liabilities_2025": {
+      "label": "Average household liabilities incl. deposits owed to tenants (March 2025)",
+      "value": 95338.0,
+      "unit": "LCU_thousands",
+      "basis": "Survey of Household Finances and Living Conditions 2025 (Statistics Korea, BOK, FSS): assets and debt at end-March 2025, income for 2024, average of all households",
+      "source": "Bank of Korea ECOS 903Y201 'Household assets, liabilities and income by provinces' (Survey of Household Finances and Living Conditions)",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/903Y201/A/2025/2025/T01/A0100/B0500/C06",
+      "note": "ECOS item T01/A0100/B0500/C06, 2025.",
+      "derived": false,
+      "tier": "official"
+    },
+    "mortgage_avg_debt_payers_2025": {
+      "label": "Average financial debt per household (March 2025)",
+      "value": 67946.0,
+      "unit": "LCU_thousands",
+      "basis": "Survey of Household Finances and Living Conditions 2025 (Statistics Korea, BOK, FSS): assets and debt at end-March 2025, income for 2024, average of all households",
+      "source": "Bank of Korea ECOS 903Y201 'Household assets, liabilities and income by provinces' (Survey of Household Finances and Living Conditions)",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/903Y201/A/2025/2025/T01/A0100/B0500/C0601",
+      "note": "Loans only, averaged over all households, with or without debt. ECOS item T01/A0100/B0500/C0601, 2025.",
+      "derived": false,
+      "tier": "official"
+    },
+    "jeonse_deposits_owed_avg_2025": {
+      "label": "Average tenant deposits held by landlord households (March 2025)",
+      "value": 27392.0,
+      "unit": "LCU_thousands",
+      "basis": "Survey of Household Finances and Living Conditions 2025 (Statistics Korea, BOK, FSS): assets and debt at end-March 2025, income for 2024, average of all households",
+      "source": "Bank of Korea ECOS 903Y201 'Household assets, liabilities and income by provinces' (Survey of Household Finances and Living Conditions)",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/903Y201/A/2025/2025/T01/A0100/B0500/C0602",
+      "note": "Jeonse and monthly-rent deposits a household has received from its tenants and must repay: 29% of household liabilities. This private, interest-free lending is unique to Korea. ECOS item T01/A0100/B0500/C0602, 2025.",
+      "derived": false,
+      "tier": "official"
+    },
+    "hh_avg_income_2024": {
+      "label": "Average household income, 2024",
+      "value": 74273.0,
+      "unit": "LCU_thousands",
+      "basis": "Survey of Household Finances and Living Conditions 2025 (Statistics Korea, BOK, FSS): assets and debt at end-March 2025, income for 2024, average of all households",
+      "source": "Bank of Korea ECOS 903Y201 'Household assets, liabilities and income by provinces' (Survey of Household Finances and Living Conditions)",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/903Y201/A/2025/2025/T01/A0100/B0500/C04",
+      "note": "ECOS item T01/A0100/B0500/C04, 2025.",
+      "derived": false,
+      "tier": "official"
+    },
+    "hh_avg_real_estate_share": {
+      "label": "Non-financial (mostly property) assets per household (March 2025)",
+      "value": 429877.0,
+      "unit": "LCU_thousands",
+      "basis": "Survey of Household Finances and Living Conditions 2025 (Statistics Korea, BOK, FSS): assets and debt at end-March 2025, income for 2024, average of all households",
+      "source": "Bank of Korea ECOS 903Y201 'Household assets, liabilities and income by provinces' (Survey of Household Finances and Living Conditions)",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/903Y201/A/2025/2025/T01/A0100/B0500/C0502",
+      "note": "ECOS item T01/A0100/B0500/C0502, 2025.",
+      "derived": false,
+      "tier": "official"
+    },
+    "jeonse_share_of_hh_liabilities": {
+      "label": "Tenant deposits as a share of household liabilities (March 2025)",
+      "value": 28.7315,
+      "unit": "percent",
+      "source": "Derived",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/903Y201/A/2025/2025/T01/A0100/B0500/C0602",
+      "note": "Deposits received from tenants ÷ total liabilities, average household (903Y201)",
+      "derived": true,
+      "tier": "official"
+    },
+    "jeonse_deposits_owed_total_est": {
+      "label": "Tenant deposits owed by landlord households, all households (rough)",
+      "value": 636864.0,
+      "unit": "LCU_bn",
+      "source": "Derived",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/903Y201/A/2025/2025/T01/A0100/B0500/C0602",
+      "note": "Average per household (₩27.39m) × 23.25m households (census, Nov 2025). Survey average times the number of households; the survey and census household counts differ slightly. Not in household credit.",
+      "derived": true,
+      "tier": "estimate"
+    },
+    "hh_property_share_assets": {
+      "label": "Real assets share of household assets (March 2025)",
+      "value": 75.8461,
+      "unit": "percent",
+      "source": "Derived",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/903Y201/A/2025/2025/T01/A0100/B0500/C0502",
+      "note": "Non-financial assets ÷ total assets (903Y201)",
+      "derived": true,
+      "tier": "official"
+    },
+    "pension_assets_pct_gdp": {
+      "label": "National Pension fund, % of GDP",
+      "value": 54.4706,
+      "unit": "percent",
+      "source": "Derived",
+      "url": "https://mobile.newsis.com/view/NISX20260227_0003529134",
+      "note": "NPS fund ₩1,458tn ÷ GDP",
+      "derived": true,
+      "tier": "official"
+    },
+    "nps_benefits_paid_est": {
+      "label": "Social security pensions and benefits in cash paid by social security funds",
+      "value": 111485.5,
+      "unit": "LCU_bn",
+      "source": "Derived",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/200Y153/A/2025/2025/4/1217",
+      "note": "Same as social_security_benefits_paid_ssf (ECOS 200Y153 item 4/1217). National Pension benefits are the largest part (about ₩45tn in 2025 by NPS fund accounts); employment and industrial-accident insurance the rest.",
+      "derived": true,
+      "tier": "official"
+    },
+    "pension_contributions_received": {
+      "label": "Social contributions received by social security funds",
+      "value": 235323.0,
+      "unit": "LCU_bn",
+      "source": "Derived",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/200Y153/A/2025/2025/4/1213",
+      "note": "Actual social contributions received by social security funds (ECOS 200Y153 item 4/1213). National Pension, employment and industrial-accident insurance. National Health Insurance premiums are booked in the same subsector.",
+      "derived": true,
+      "tier": "official"
+    },
+    "pension_benefits_paid": {
+      "label": "Cash benefits paid by social security funds",
+      "value": 111485.5,
+      "unit": "LCU_bn",
+      "source": "Derived",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/200Y153/A/2025/2025/4/1217",
+      "note": "ECOS 200Y153 item 4/1217",
+      "derived": true,
+      "tier": "official"
+    },
+    "compensation_of_employees_business_sector": {
+      "label": "Wages paid by businesses (all employers except general government)",
+      "value": 1095687.6,
+      "unit": "LCU_bn",
+      "source": "Derived",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/200Y113/A/2025/2025/10101",
+      "note": "Compensation of employees 1,273,036.7 − general government 177,349.1. Includes non-profit institutions and households as employers; employers' social contributions included.",
+      "derived": true,
+      "tier": "official"
+    },
+    "household_interest_paid": {
+      "label": "Interest paid by households",
+      "value": 74433.2,
+      "unit": "LCU_bn",
+      "source": "Bank of Korea ECOS 200Y121 'Income Accounts by Institutional Sectors (current prices, annual)'",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/200Y121/A/2025/2025/141/1051",
+      "note": "ECOS item 141/1051, 2025.",
+      "derived": false,
+      "tier": "official"
+    },
+    "household_interest_received": {
+      "label": "Interest received by households",
+      "value": 91065.4,
+      "unit": "LCU_bn",
+      "source": "Bank of Korea ECOS 200Y121 'Income Accounts by Institutional Sectors (current prices, annual)'",
+      "url": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/en/1/10/200Y121/A/2025/2025/142/1051",
+      "note": "ECOS item 142/1051, 2025.",
+      "derived": false,
+      "tier": "official"
+    }
+  },
+  "caveats": [
+    "National accounts are the Bank of Korea's preliminary 2025 annual figures (base year 2020), as in ECOS in Dec 2026; they will be revised.",
+    "Household debt has two headline measures: household credit (BOK, ₩1,979.6tn, loans + card purchases, 74% of GDP) and the flow-of-funds core-debt ratio (88.1% of GDP, households and non-profits). Both are shown and labelled.",
+    "Jeonse deposits that landlord households owe their tenants (about ₩27.4m per household, 29% of household liabilities in the 2025 household finance survey) are not in household credit. The national total here is a rough survey-times-households estimate.",
+    "The National Pension fund is part of general government (social security funds) in the Korean national accounts, not of the financial sector. Its 2025 fund size and return are NPS provisional figures reported by Newsis.",
+    "Housing ownership and rent shares are from the 2024 Housing Survey (latest), Seoul tenure shares from Seoul's own 2024 survey; Seoul flat prices are KB Kookmin Bank survey data (industry), the official REB index rise is shown alongside.",
+    "The won averaged ₩1,422.22 per dollar in 2025 (BOK basic rate, average of 243 business days); it weakened from ₩1,364 in 2024, which flatters 2025 won amounts in dollars less than usual."
+  ],
+  "gaps": [
+    "Gross new mortgage lending for 2025 is not published as an annual total; the map shows the net rise in housing loans (₩45.1tn).",
+    "Number of households with a mortgage: not found for 2025 in an open table (the household finance survey gives averages over all households).",
+    "Nationwide jeonse share of tenant households for 2024: not found in the Housing Survey press coverage; Seoul's 25.4% is shown.",
+    "Annual National Pension benefits paid (fund accounts) not found in an open table; social-security-fund cash benefits from the national accounts are used.",
+    "ECOS 181Y011 (new mortgage per borrower) was pulled but its unit (₩10,000 per borrower, ₩21m average) looked inconsistent with mortgage sizes, so it is not used."
+  ]
+}
