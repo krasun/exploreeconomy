@@ -1,6 +1,7 @@
 ---
 import supply from '../../data/supply.json';
 import {balances,chapter,top,flows,download} from '../../lib/products';
+import Transfers from '../../components/Transfers.astro';
 import Base from '../../layouts/Base.astro';
 import { canvases } from '../../lib/load';
 import { trade, source, dollars } from '../../lib/trade';
@@ -57,12 +58,15 @@ if (!reported) partners.sort((a,b)=>a.name.localeCompare(b.name));
             {(row.exports!=null||row.imports!=null)&&<p>2025 exports {dollars(row.exports??null)} · imports {dollars(row.imports??null)}</p>}
             {row.position!=null&&<p>Inward direct investment from the partner · {dollars(row.position)} at end-2024</p>}
           </section>)}
+          <Transfers reporter={slug} partner={id} name={title}/>
+          <Transfers reporter={id} partner={slug} name={name}/>
           <p class="links"><a href={`/trade/${id}#${slug}`}>See {name}’s partners</a>
           <a href={`/${id}?view=trade#lens:trade`}>Open {name}’s map</a>
           <a href={`/compare?left=${slug}&right=${id}&year=2025`}>Compare economies</a></p>
         </details>)}
     </div>
     <p><a href={'/'+slug+'/history/2024#BM.TRF.PWKR.CD.DT'}>Personal remittances across all partners</a>. National remittance totals cannot be assigned to individual partners.</p>
+    <p>Eurostat rows show each reporter’s flows with this partner. Transfer and remittance definitions overlap. Do not add them. A negative investment flow means net withdrawal. Eurostat flags include provisional (p) and estimated (e) figures. Check the linked release for other flags.</p>
     <h2>Why the values differ</h2>
     <p>UN Comtrade records each side separately. Freight, insurance, timing, re-exports and the way a partner is assigned can change what each side records. These figures cover goods crossing borders. They exclude services and can differ from the national accounts on the map.</p>
     <p><a href="https://comtradeplus.un.org/en/publication-notes">UN Comtrade publication notes</a> · <a href="/methodology">Methodology</a></p>

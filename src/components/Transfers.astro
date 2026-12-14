@@ -1,0 +1,18 @@
+---
+import data from '../data/transfers.json';
+const {reporter,partner,name}=Astro.props;
+const table:Record<string,Record<string,Record<string,(number|string)[]>>>=data.flows;
+const row=table[reporter]?.[partner];
+const names:Record<string,string>={
+ FDI_NI:'Net inward direct investment',
+ R1_CRE:'Personal remittances received',R1_DEB:'Personal remittances sent',
+ D752W_CRE:'Workers’ remittances received',D752W_DEB:'Workers’ remittances sent',
+ D752_CRE:'Household transfers received',D752_DEB:'Household transfers sent',
+};
+---
+{row&&<section>
+<h3>{name} · Eurostat · 2024</h3>
+{Object.entries(row).map(([k,[value,flag]])=><div>
+<a href={k==='FDI_NI'?data.sources.fdi24:data.sources.remit24}>{names[k]}</a> · {value.toLocaleString('en-US')} million EUR {flag&&<small>({flag})</small>}
+</div>)}
+</section>}
