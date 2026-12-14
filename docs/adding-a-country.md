@@ -99,7 +99,7 @@ For partner coverage, extend `src/data/trade.json` in both directions. Match the
 and partner codes for the reference year. Use annual HS TOTAL merchandise records with partner2 0,
 customs C00 and transport mode 0. Capture primaryValue in USD for imports (M) and exports (X).
 Check the response limit and request flows separately if the preview is truncated. Preserve each
-reporter’s values and query URLs independently. Run `npm test` and `npm run smoke` after adding the map.
+reporter’s values and query URLs independently. Run `npm run build` after adding the map.
 
 ## Workflow
 

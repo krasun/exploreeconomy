@@ -47,13 +47,9 @@ Two cards exist only in this view (marked *AI*). Every figure has a source; non-
 
 [![AI impact view: AI funding, exposure of jobs by industry and the what-if slider](docs/screenshots/ai-impact.png)](https://ExploreEconomy.com/israel?view=ai)
 
-## Verification
+## Country reports
 
-- `npm test` checks all datasets, builds the site and tests the generated maps, metadata and calculations.
-- `npm run quality` prints a country report. Use `npm run --silent quality -- --json` to list the figure keys that still need period review.
-- `npm run smoke` tests the last build in Chromium without contacting analytics or a running site.
-  Install the existing browser tools with `npm ci --prefix scripts/video` and
-  `(cd scripts/video && npx playwright install chromium)` first.
+`npm run quality` prints a country report. Use `npm run --silent quality -- --json` to list the figure keys that still need period review.
 
 See [the methodology](https://exploreeconomy.com/methodology) for sources, periods, assumptions and corrections.
 

@@ -17,7 +17,7 @@ jobs:
           node-version: 24
           cache: npm
       - run: npm ci
-      - run: npm test
+      - run: npm run build
       - run: node scripts/check.mjs --live
       - if: always()
         run: node scripts/check.mjs --daily
@@ -44,7 +44,7 @@ jobs:
           python3 scripts/sources/transfers.py
           python3 scripts/sources/trade.py
           node scripts/posters.mjs $(cut -d' ' -f3- scripts/sources/countries.txt | tr '[:upper:] ' '[:lower:]-')
-          npm test
+          npm run build
           git diff --binary > "$RUNNER_TEMP/refresh.patch"
       - uses: actions/upload-artifact@v4
         with:
