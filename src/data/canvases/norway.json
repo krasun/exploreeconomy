@@ -1,0 +1,5112 @@
+{
+  "slug": "norway",
+  "title": "Norway",
+  "description": "Sectors of the Norwegian economy, the oil fund and the money flowing between them, from official 2025 data.",
+  "dataset": "norway-2025",
+  "caption": "2025 · GDP {gdp_nominal}",
+  "groups": [
+    {
+      "id": "budget",
+      "title": "Budget",
+      "subtitle": "Where government money goes · 2025",
+      "tone": "blue",
+      "layout": {
+        "side": "top",
+        "cols": 4,
+        "order": [
+          "b-welfare",
+          "b-health",
+          "b-education",
+          "b-admin",
+          "b-economic",
+          "b-other",
+          "b-defense",
+          "b-interest"
+        ]
+      },
+      "x": -425,
+      "y": -728,
+      "w": 1336,
+      "h": 548
+    },
+    {
+      "id": "fund",
+      "title": "Oil fund",
+      "subtitle": "Petroleum money, the Government Pension Fund Global and the fiscal rule · 2025",
+      "tone": "amber",
+      "layout": {
+        "side": "top",
+        "cols": 4,
+        "order": [
+          "f-oiljobs",
+          "f-cashflow",
+          "f-fund",
+          "f-return",
+          "f-gas",
+          "f-withdrawal",
+          "f-rule",
+          "f-income"
+        ]
+      },
+      "x": 959,
+      "y": -728,
+      "w": 1336,
+      "h": 548
+    },
+    {
+      "id": "industries",
+      "title": "Industries",
+      "subtitle": "Value added, jobs and pay · 2025",
+      "tone": "green",
+      "layout": {
+        "side": "right",
+        "cols": 4,
+        "order": [
+          "i-oil",
+          "i-public",
+          "i-realestate",
+          "i-business",
+          "i-wholesale",
+          "i-manufacturing",
+          "i-construction",
+          "i-infocomm",
+          "i-finance",
+          "i-transport",
+          "i-hightech",
+          "i-energy",
+          "i-other",
+          "i-accommodation",
+          "i-seafood",
+          "i-agriculture"
+        ]
+      },
+      "x": 2050,
+      "y": 41,
+      "w": 1336,
+      "h": 988
+    },
+    {
+      "id": "exports",
+      "title": "Exports",
+      "subtitle": "What Norway sells abroad · 2025",
+      "tone": "violet",
+      "layout": {
+        "side": "bottom",
+        "cols": 4,
+        "order": [
+          "x-goods",
+          "x-gas",
+          "x-oil",
+          "x-fish",
+          "x-machinery",
+          "x-chemicals",
+          "x-metals",
+          "x-power",
+          "x-services",
+          "x-shipping",
+          "x-tourism",
+          "x-ict",
+          "x-business",
+          "x-construction"
+        ]
+      },
+      "x": 333,
+      "y": 1250,
+      "w": 1336,
+      "h": 988
+    },
+    {
+      "id": "imports",
+      "title": "Imports",
+      "subtitle": "What Norway buys abroad · 2025",
+      "tone": "violet",
+      "layout": {
+        "side": "bottom",
+        "cols": 4,
+        "order": [
+          "m-goods",
+          "m-vehicles",
+          "m-machinery",
+          "m-metals",
+          "m-consumer",
+          "m-chemicals",
+          "m-food",
+          "m-electronics",
+          "m-fuel",
+          "m-services",
+          "m-travel",
+          "m-ict",
+          "m-business"
+        ]
+      },
+      "x": 1717,
+      "y": 1250,
+      "w": 1336,
+      "h": 988
+    },
+    {
+      "id": "spending",
+      "title": "Spending",
+      "subtitle": "What households buy · 2025",
+      "tone": "blue",
+      "layout": {
+        "side": "left",
+        "cols": 3,
+        "order": [
+          "s-housing",
+          "s-transport",
+          "s-food",
+          "s-abroad",
+          "s-recreation",
+          "s-restaurants",
+          "s-communications",
+          "s-personal",
+          "s-furniture",
+          "s-finance",
+          "s-clothing",
+          "s-health",
+          "s-alcohol",
+          "s-education"
+        ]
+      },
+      "x": -1192,
+      "y": -69,
+      "w": 1012,
+      "h": 1208
+    },
+    {
+      "id": "mortgages",
+      "title": "Homes and mortgages",
+      "subtitle": "Owning, renting and borrowing · 2025",
+      "tone": "amber",
+      "layout": {
+        "side": "left",
+        "cols": 3,
+        "order": [
+          "h-owners",
+          "h-coop",
+          "h-rental",
+          "h-debt",
+          "h-variable",
+          "h-new",
+          "h-rules",
+          "h-costs",
+          "h-prices",
+          "h-relief",
+          "h-build",
+          "h-credit"
+        ]
+      },
+      "x": -1288,
+      "y": 1235,
+      "w": 1012,
+      "h": 988
+    }
+  ],
+  "nodes": [
+    {
+      "id": "government",
+      "title": "Government",
+      "icon": "landmark",
+      "x": 700,
+      "y": 0,
+      "w": 470,
+      "h": 210,
+      "summary": "The state, 357 municipalities and 15 counties, and the oil fund. One worker in three is on the public payroll",
+      "body": [
+        "In 2025 general government took in {general_government_total_revenue} and spent {general_government_total_expenditure}, a surplus of {general_government_surplus} ({general_government_surplus_pct_gdp} of GDP). The surplus is the oil money: petroleum taxes, the state's own oil and gas fields and the fund's interest and dividends all count as government revenue, and most of it is saved abroad.",
+        "Taxes and social contributions came to {total_tax_revenue}, {tax_burden_pct_gdp} of GDP. The biggest are income tax paid by people ({income_tax_on_wages}), VAT ({vat}), taxes on oil and gas ({petroleum_taxes}) and employers' contributions ({payroll_tax}). Without oil, taxes are {tax_burden_mainland_pct} of mainland GDP.",
+        "Spending is {general_government_expenditure_pct_mainland_gdp} of mainland GDP, among the highest in the world. {general_government_employees} people work for government, {public_employment_share} of all jobs: {employees_local_government} for municipalities and counties, which run schools, kindergartens and elderly care, and {employees_central_government} for the state, which also runs the hospitals. Local government gets {central_to_local_grants} of state grants on top of the {local_income_tax_revenue} of income and wealth tax it keeps.",
+        "Each year the budget may spend the expected real return on the oil fund, about 3%. In 2025 that 'fund spending' was {structural_nonoil_deficit}, {structural_nonoil_deficit_pct_fund} of the fund and a quarter of the state budget."
+      ],
+      "stats": [
+        {
+          "label": "Spending",
+          "value": "{general_government_total_expenditure}"
+        },
+        {
+          "label": "Revenue",
+          "value": "{general_government_total_revenue}"
+        },
+        {
+          "label": "Surplus",
+          "value": "{general_government_surplus}"
+        },
+        {
+          "label": "Tax burden",
+          "value": "{tax_burden_pct_gdp} of GDP"
+        },
+        {
+          "label": "Fund spending (fiscal rule)",
+          "value": "{structural_nonoil_deficit}"
+        },
+        {
+          "label": "Net financial assets",
+          "value": "{gg_net_financial_assets}"
+        },
+        {
+          "label": "Gross debt (bonds and loans)",
+          "value": "{gross_public_debt_pct_gdp} of GDP"
+        },
+        {
+          "label": "Defence, NATO definition",
+          "value": "{defense_expenditure}"
+        }
+      ],
+      "effects": [
+        {
+          "label": "Leaks abroad as imports",
+          "value": "{io_import_content_government_consumption}"
+        },
+        {
+          "label": "Stays as Norwegian value added",
+          "value": "{io_domestic_va_share_government_consumption}"
+        },
+        {
+          "label": "Ends up as wages",
+          "value": "{io_compensation_share_government_consumption}"
+        },
+        {
+          "label": "Jobs supported",
+          "value": "{io_jobs_per_million_government_consumption}",
+          "note": "head counts, 2023 prices"
+        },
+        {
+          "label": "kr 1 more public wages → mainland GDP",
+          "value": "{multiplier_government_wages_kvarts}",
+          "note": "Ministry of Finance model result (KVARTS)"
+        },
+        {
+          "label": "kr 1 more public purchases → mainland GDP",
+          "value": "{multiplier_government_consumption_kvarts}",
+          "note": "Ministry of Finance model result (KVARTS)"
+        },
+        {
+          "label": "kr 1 more benefits → mainland GDP",
+          "value": "{multiplier_transfers_households_kvarts}",
+          "note": "Ministry of Finance model result (KVARTS)"
+        }
+      ],
+      "effectsNote": "Per krone of government consumption. Ratios from the 2023 input-output table (Eurostat, industry by industry; the latest for Norway), including supply chains. Jobs are head counts, part-timers and the self-employed included, at 2023 prices. Multipliers: first-year effect on mainland GDP in the Ministry of Finance's KVARTS model (working paper 2026/2), not measured effects.",
+      "people": "{general_government_employees} people work for government"
+    },
+    {
+      "id": "households",
+      "title": "Households",
+      "icon": "users",
+      "x": 0,
+      "y": 420,
+      "w": 470,
+      "h": 220,
+      "summary": "They earn, spend, pay tax, own their homes and carry some of the largest mortgages in the world",
+      "body": [
+        "{population_mean} people live in Norway in {households_total_2025} households, and {employed_persons} of them work. Unemployment was {unemployment_rate}, and {employment_rate_15_74} of people aged 15-74 are in work.",
+        "Households spent {private_consumption}, {private_consumption%gdp_mainland} of mainland GDP, and saved {household_saving_rate} of their income. Four in five people live in a home their household owns.",
+        "They owe {household_debt}, about {household_debt_to_income} of disposable income, and {mortgage_variable_rate_share_stock} of mortgage debt is at floating rates, so Norges Bank's decisions reach household budgets within weeks. Against the debt they hold {household_financial_assets} of financial assets, including {household_deposits} in bank deposits.",
+        "Public benefits and pensions paid them {social_transfers_to_households}: old-age pensions alone were {benefit_old_age_pensions}."
+      ],
+      "stats": [
+        {
+          "label": "Population",
+          "value": "{population_mean}"
+        },
+        {
+          "label": "Employed",
+          "value": "{employed_persons}"
+        },
+        {
+          "label": "Consumption",
+          "value": "{private_consumption}"
+        },
+        {
+          "label": "GDP per person",
+          "value": "{gdp_per_capita}"
+        },
+        {
+          "label": "Saving rate",
+          "value": "{household_saving_rate}"
+        },
+        {
+          "label": "Household debt",
+          "value": "{household_debt}"
+        },
+        {
+          "label": "Debt to disposable income",
+          "value": "{household_debt_to_income}"
+        },
+        {
+          "label": "Net financial assets",
+          "value": "{household_net_financial_wealth}"
+        }
+      ],
+      "effects": [
+        {
+          "label": "Leaks abroad as imports",
+          "value": "{io_import_content_private_consumption}"
+        },
+        {
+          "label": "Stays as Norwegian value added",
+          "value": "{io_domestic_va_share_private_consumption}"
+        },
+        {
+          "label": "Ends up as wages",
+          "value": "{io_compensation_share_private_consumption}"
+        },
+        {
+          "label": "Jobs supported",
+          "value": "{io_jobs_per_million_private_consumption}",
+          "note": "head counts, 2023 prices"
+        },
+        {
+          "label": "their spending → imports",
+          "value": "{private_consumption*io_import_content_private_consumption}"
+        }
+      ],
+      "effectsNote": "Per krone households spend. Ratios from the 2023 input-output table (Eurostat, industry by industry; the latest for Norway), including supply chains. Jobs are head counts, part-timers and the self-employed included, at 2023 prices. Taxes on products count as taxes here, not imports.",
+      "people": "{employed_persons} employed of {population_mean} people"
+    },
+    {
+      "id": "businesses",
+      "title": "Businesses",
+      "icon": "factory",
+      "x": 1400,
+      "y": 420,
+      "w": 470,
+      "h": 220,
+      "summary": "Oil and gas fields offshore; on the mainland, salmon farms, aluminium smelters, shipyards, shops and IT firms",
+      "body": [
+        "Businesses paid {compensation_of_employees_business_sector} to employees, including employers' contributions. Their gross operating surplus, which includes the self-employed and owner-occupiers' imputed rent, was {gross_operating_surplus_and_mixed_income}; {operating_surplus_petroleum} of it came from oil and gas.",
+        "Norway has two economies. Offshore, oil and gas extraction, pipelines and ocean shipping made {gdp_petroleum_shipping}, {gdp_petroleum_share} of GDP, with few workers. Mainland Norway made {gdp_mainland}. Investment in oil and gas fields was {gfcf_petroleum}, and much of the mainland's industry, from shipyards to engineering firms, supplies it.",
+        "Companies owe {business_debt} to Norwegian lenders; real estate takes {credit_real_estate_share_2025} of all bank lending to firms."
+      ],
+      "stats": [
+        {
+          "label": "Pay to employees",
+          "value": "{compensation_of_employees_business_sector}"
+        },
+        {
+          "label": "Operating surplus",
+          "value": "{gross_operating_surplus_and_mixed_income}"
+        },
+        {
+          "label": "Exports",
+          "value": "{exports_goods_services}"
+        },
+        {
+          "label": "Investment in oil and gas",
+          "value": "{gfcf_petroleum}"
+        },
+        {
+          "label": "Mainland business investment",
+          "value": "{gfcf_mainland_business}"
+        },
+        {
+          "label": "Bank credit",
+          "value": "{business_bank_credit}"
+        },
+        {
+          "label": "Corporate tax (excl. petroleum)",
+          "value": "{corporate_tax}"
+        },
+        {
+          "label": "Petroleum income taxes",
+          "value": "{petroleum_income_taxes}"
+        }
+      ],
+      "effects": [
+        {
+          "label": "Leaks abroad as imports",
+          "value": "{io_import_content_investment}"
+        },
+        {
+          "label": "Stays as Norwegian value added",
+          "value": "{io_domestic_va_share_investment}"
+        },
+        {
+          "label": "Ends up as wages",
+          "value": "{io_compensation_share_investment}"
+        },
+        {
+          "label": "Jobs supported",
+          "value": "{io_jobs_per_million_investment}",
+          "note": "head counts, 2023 prices"
+        }
+      ],
+      "effectsNote": "Per krone of investment. Ratios from the 2023 input-output table (Eurostat, industry by industry; the latest for Norway), including supply chains. Jobs are head counts, part-timers and the self-employed included, at 2023 prices.",
+      "people": "{employed_persons_domestic} at work in all industries"
+    },
+    {
+      "id": "banks",
+      "title": "Banks, Norges Bank and markets",
+      "icon": "vault",
+      "x": 700,
+      "y": 860,
+      "w": 470,
+      "h": 210,
+      "summary": "Norges Bank sets the rate; banks and mortgage companies lend for homes and firms, almost all at floating rates",
+      "body": [
+        "Norway has its own currency and central bank. Norges Bank cut its policy rate twice in 2025, from {policy_rate_start_2025} to {policy_rate_year_end}. Because {mortgage_variable_rate_share_stock} of mortgage debt is at floating rates, a cut reaches household budgets within weeks.",
+        "Banks, mortgage companies and finance companies lent {bank_credit_nonfinancial_private} to households and firms; mortgage debt is {household_housing_debt}, much of it funded with covered bonds. New mortgages cost {mortgage_rate_new_dec_2025} in December 2025, down from {mortgage_rate_new_jan_2025} in January.",
+        "Pensions are mostly public (the National Insurance pension, paid from the budget) plus occupational schemes run by insurers and pension funds, which hold {pension_insurance_assets}. Norges Bank also runs the oil fund, but the fund belongs to the state."
+      ],
+      "stats": [
+        {
+          "label": "Norges Bank policy rate, end-2025",
+          "value": "{policy_rate_year_end}"
+        },
+        {
+          "label": "Bank credit to households and firms",
+          "value": "{bank_credit_nonfinancial_private}"
+        },
+        {
+          "label": "Mortgage debt",
+          "value": "{household_housing_debt}"
+        },
+        {
+          "label": "Net new household borrowing",
+          "value": "{household_net_new_borrowing}"
+        },
+        {
+          "label": "Household interest paid",
+          "value": "{household_interest_paid}"
+        },
+        {
+          "label": "Insurers and pension funds",
+          "value": "{pension_insurance_assets}"
+        }
+      ],
+      "people": "{interest_deduction_people_2025} people deducted interest on debt in 2025"
+    },
+    {
+      "id": "rest-of-world",
+      "title": "Rest of the world",
+      "icon": "globe",
+      "tone": "violet",
+      "x": 1400,
+      "y": 860,
+      "w": 470,
+      "h": 210,
+      "summary": "Buys {exports_goods_services} of Norwegian goods and services, mostly gas and oil, and sells {imports_goods_services} to Norway",
+      "body": [
+        "Oil and gas were {exports_oil_gas_share} of exports. Natural gas alone brought in {exports_natural_gas}: nearly all of it goes by pipeline to the EU and UK ({gas_exports_share_eu_uk}), making Norway Europe's largest gas supplier. Mainland exports of goods, led by fish, aluminium and machinery, were {exports_mainland_goods}.",
+        "The current-account surplus was {current_account_balance}, {current_account_balance_pct_gdp} of GDP. Norway also earns from what it owns abroad: {primary_income_received_abroad} of interest, dividends and other income came in and {primary_income_paid_abroad} went out. Net foreign assets are {net_international_investment_position}, most of it the oil fund.",
+        "The UK ({exports_goods_share_uk}) and Germany ({exports_goods_share_germany}) buy the most Norwegian goods, and {exports_goods_share_eu} goes to the EU. Germany ({imports_goods_share_germany}), China ({imports_goods_share_china}) and Sweden ({imports_goods_share_sweden}) sell the most to Norway."
+      ],
+      "stats": [
+        {
+          "label": "Exports",
+          "value": "{exports_goods_services}"
+        },
+        {
+          "label": "Imports",
+          "value": "{imports_goods_services}"
+        },
+        {
+          "label": "Current account",
+          "value": "{current_account_balance}"
+        },
+        {
+          "label": "Net income from abroad",
+          "value": "{net_primary_income}"
+        },
+        {
+          "label": "FDI into Norway",
+          "value": "{fdi_into_country}"
+        },
+        {
+          "label": "Norwegian FDI abroad",
+          "value": "{country_fdi_abroad}"
+        },
+        {
+          "label": "Net foreign assets",
+          "value": "{net_international_investment_position}"
+        }
+      ],
+      "effects": [
+        {
+          "label": "Leaks abroad as imports",
+          "value": "{io_import_content_exports}"
+        },
+        {
+          "label": "Stays as Norwegian value added",
+          "value": "{io_domestic_va_share_exports}"
+        },
+        {
+          "label": "Ends up as wages",
+          "value": "{io_compensation_share_exports}"
+        },
+        {
+          "label": "Jobs supported",
+          "value": "{io_jobs_per_million_exports}",
+          "note": "head counts, 2023 prices"
+        },
+        {
+          "label": "exports → imports used to make them",
+          "value": "{exports_goods_services*io_import_content_exports}"
+        }
+      ],
+      "effectsNote": "Per krone of exports. Ratios from the 2023 input-output table (Eurostat, industry by industry; the latest for Norway), including supply chains. Jobs are head counts, part-timers and the self-employed included, at 2023 prices. Oil and gas exports need few imports, so the average is low."
+    },
+    {
+      "id": "b-welfare",
+      "variant": "item",
+      "group": "budget",
+      "tone": "blue",
+      "icon": "hand-heart",
+      "title": "Social protection",
+      "value": "{budget_welfare}",
+      "summary": "Pensions, disability and sickness benefits, kindergartens, elderly care",
+      "share": "budget_welfare/budget_total",
+      "flowsOf": "budget_welfare",
+      "body": [
+        "Old age took {budget_old_age}: {benefit_old_age_pensions} in National Insurance pensions and {old_age_care_wages} in wages for municipal home-care and nursing-home staff. Sickness and disability took {budget_sickness_disability}, with {benefit_disability} of disability benefit and {benefit_sickness} of sickness benefit; families and children {budget_family_children}.",
+        "Kindergartens are here too: {kindergarten_payments_in_kind} went to private kindergartens and other services given to families in kind. Unemployment benefits were only {benefit_unemployment}.",
+        "Occupational pensions are paid by insurers and pension funds, not government, and are not in this total."
+      ],
+      "effects": [
+        {
+          "label": "wages spent by households → imports",
+          "value": "{split_welfare_wages*io_import_content_private_consumption}",
+          "note": "if all spent"
+        },
+        {
+          "label": "kr 1 more benefits → mainland GDP",
+          "value": "{multiplier_transfers_households_kvarts}",
+          "note": "Ministry of Finance model result (KVARTS)"
+        }
+      ],
+      "effectsNote": "Split by type of spending: SSB COFOG table 14669, 2025. Multipliers: first-year effect on mainland GDP in the Ministry of Finance's KVARTS model, not measured effects.",
+      "x": -393,
+      "y": -628,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "b-health",
+      "variant": "item",
+      "group": "budget",
+      "tone": "blue",
+      "icon": "heart-pulse",
+      "title": "Health",
+      "value": "{budget_health}",
+      "summary": "Hospitals run by four state health trusts, GPs and municipal health care",
+      "share": "budget_health/budget_total",
+      "flowsOf": "budget_health",
+      "body": [
+        "Hospitals took {budget_hospitals}; they are owned by the state through four regional health trusts. Outpatient care, GPs and municipal health services took {budget_outpatient}, medicines and aids {budget_medical_products}.",
+        "{split_health_in_kind_care} paid for GP and specialist visits and medicines given to patients in kind."
+      ],
+      "effects": [
+        {
+          "label": "wages spent by households → imports",
+          "value": "{split_health_wages*io_import_content_private_consumption}",
+          "note": "if all spent"
+        },
+        {
+          "label": "kr 1 more public wages → mainland GDP",
+          "value": "{multiplier_government_wages_kvarts}",
+          "note": "Ministry of Finance model result (KVARTS)"
+        }
+      ],
+      "effectsNote": "Split by type of spending: SSB COFOG table 14669, 2025. Multipliers: first-year effect on mainland GDP in the Ministry of Finance's KVARTS model, not measured effects.",
+      "x": -69,
+      "y": -628,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "b-education",
+      "variant": "item",
+      "group": "budget",
+      "tone": "blue",
+      "icon": "graduation-cap",
+      "title": "Education",
+      "value": "{budget_education}",
+      "summary": "Schools run by municipalities and counties, free universities run by the state",
+      "share": "budget_education/budget_total",
+      "flowsOf": "budget_education",
+      "body": [
+        "Primary and lower-secondary schools took {budget_preprimary_primary}, upper-secondary schools (run by the counties) {budget_secondary}, and universities and colleges {budget_tertiary}. Public universities charge no tuition.",
+        "Kindergartens are counted under social protection, not here."
+      ],
+      "effects": [
+        {
+          "label": "wages spent by households → imports",
+          "value": "{split_education_wages*io_import_content_private_consumption}",
+          "note": "if all spent"
+        },
+        {
+          "label": "kr 1 more public wages → mainland GDP",
+          "value": "{multiplier_government_wages_kvarts}",
+          "note": "Ministry of Finance model result (KVARTS)"
+        }
+      ],
+      "effectsNote": "Split by type of spending: SSB COFOG table 14669, 2025. Multipliers: first-year effect on mainland GDP in the Ministry of Finance's KVARTS model, not measured effects.",
+      "x": 255,
+      "y": -628,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "b-admin",
+      "variant": "item",
+      "group": "budget",
+      "tone": "blue",
+      "icon": "scale",
+      "title": "Administration and public order",
+      "value": "{budget_public_order}",
+      "summary": "Ministries, tax and foreign affairs, foreign aid, police, courts, prisons",
+      "share": "budget_public_order/budget_total",
+      "flowsOf": "budget_public_order",
+      "body": [
+        "Executive, financial and foreign affairs took {budget_executive}, foreign development aid {budget_foreign_aid}, police {budget_police}. Basic research is counted here too ({budget_basic_research})."
+      ],
+      "effects": [
+        {
+          "label": "wages spent by households → imports",
+          "value": "{split_public_order_wages*io_import_content_private_consumption}",
+          "note": "if all spent"
+        }
+      ],
+      "effectsNote": "Split by type of spending: SSB COFOG table 14669, 2025. Multipliers: first-year effect on mainland GDP in the Ministry of Finance's KVARTS model, not measured effects.",
+      "x": 579,
+      "y": -628,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "b-economic",
+      "variant": "item",
+      "group": "budget",
+      "tone": "blue",
+      "icon": "route",
+      "title": "Economy and transport",
+      "value": "{budget_infrastructure}",
+      "summary": "Roads, rail and ferries, farm support, business and energy programmes",
+      "share": "budget_infrastructure/budget_total",
+      "flowsOf": "budget_infrastructure",
+      "body": [
+        "Transport took {budget_transport}, of which roads {budget_roads}: tunnels, bridges and ferries along a long coast. Agriculture, forestry and fishing took {budget_agriculture_fishing}, most of it farm subsidies; fuel and energy {budget_fuel_energy}.",
+        "Subsidies were {split_infrastructure_transfers_business} of this function, including electricity support during high prices."
+      ],
+      "effects": [
+        {
+          "label": "wages spent by households → imports",
+          "value": "{split_infrastructure_wages*io_import_content_private_consumption}",
+          "note": "if all spent"
+        },
+        {
+          "label": "kr 1 more public investment → mainland GDP",
+          "value": "{multiplier_public_investment_kvarts}",
+          "note": "Ministry of Finance model result (KVARTS)"
+        }
+      ],
+      "effectsNote": "Split by type of spending: SSB COFOG table 14669, 2025. Multipliers: first-year effect on mainland GDP in the Ministry of Finance's KVARTS model, not measured effects.",
+      "x": -393,
+      "y": -408,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "b-other",
+      "variant": "item",
+      "group": "budget",
+      "tone": "blue",
+      "icon": "trees",
+      "title": "Environment, housing, culture",
+      "value": "{budget_other}",
+      "summary": "Water and waste, housing, culture, sport and the church",
+      "share": "budget_other/budget_total",
+      "flowsOf": "budget_other",
+      "body": [
+        "Housing development took {budget_housing_development}, water supply {budget_water_supply}, cultural services {budget_culture}. Municipalities run water and waste and charge fees for them."
+      ],
+      "effects": [
+        {
+          "label": "wages spent by households → imports",
+          "value": "{split_other_wages*io_import_content_private_consumption}",
+          "note": "if all spent"
+        }
+      ],
+      "effectsNote": "Split by type of spending: SSB COFOG table 14669, 2025. Multipliers: first-year effect on mainland GDP in the Ministry of Finance's KVARTS model, not measured effects.",
+      "x": -69,
+      "y": -408,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "b-defense",
+      "variant": "item",
+      "group": "budget",
+      "tone": "blue",
+      "icon": "shield",
+      "title": "Defence",
+      "value": "{budget_defense}",
+      "summary": "Armed forces, new frigates and submarines, and aid to Ukraine",
+      "share": "budget_defense/budget_total",
+      "flowsOf": "budget_defense",
+      "body": [
+        "Military defence took {budget_military_defence}. Foreign military aid, almost all to Ukraine, took {budget_foreign_military_aid}, of which {military_aid_capital_transfers} as capital transfers; the Nansen support programme had a frame of {ukraine_support_frame_2025} in 2025.",
+        "NATO puts Norway's 2025 defence spending at {defense_expenditure}, {defense_pct_gdp_nato} of GDP, with {defense_equipment_share} on equipment and {military_personnel} military personnel."
+      ],
+      "effects": [
+        {
+          "label": "wages spent by households → imports",
+          "value": "{split_defense_wages*io_import_content_private_consumption}",
+          "note": "if all spent"
+        }
+      ],
+      "effectsNote": "Split by type of spending: SSB COFOG table 14669, 2025. Multipliers: first-year effect on mainland GDP in the Ministry of Finance's KVARTS model, not measured effects.",
+      "x": 255,
+      "y": -408,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "b-interest",
+      "variant": "item",
+      "group": "budget",
+      "tone": "blue",
+      "icon": "percent",
+      "title": "Interest",
+      "value": "{budget_interest}",
+      "summary": "On government bonds and loans; small next to what the state earns on its assets",
+      "share": "budget_interest/budget_total",
+      "flowsOf": "budget_interest",
+      "body": [
+        "Government pays {budget_interest} of interest on {gross_public_debt} of bonds and loans, but receives {gg_interest_received} of interest and {gg_dividends_received} of dividends, mostly from the oil fund. Its net financial assets are {gg_net_financial_assets}, about {gg_net_financial_assets_per_person} per person.",
+        "The state borrows even though it is rich, to keep a bond market in kroner and to fund state lending (Husbanken, student loans)."
+      ],
+      "x": 579,
+      "y": -408,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "f-cashflow",
+      "variant": "item",
+      "group": "fund",
+      "tone": "amber",
+      "icon": "fuel",
+      "title": "Oil and gas money to the state",
+      "value": "{petroleum_net_cash_flow}",
+      "summary": "Taxes, the state's own fields and the Equinor dividend, 2025",
+      "share": "petroleum_net_cash_flow/general_government_total_revenue",
+      "body": [
+        "The state's net cash flow from petroleum was {petroleum_net_cash_flow} in 2025: {petroleum_taxes_cash} of petroleum taxes, {sdfi_net_cash_flow} from the State's Direct Financial Interest (SDFI, its own stakes in oil and gas fields, managed by Petoro), {equinor_dividend} of dividend from Equinor and {petroleum_fees_cash} of environmental taxes and area fees.",
+        "Petroleum profits are taxed at 78%: the 22% company tax ({petroleum_ordinary_tax}, accrued) plus a 71.8% special tax ({petroleum_special_tax}) on a base that lets firms deduct investment at once. None of it is spent directly: all of it goes into the fund."
+      ],
+      "stats": [
+        {
+          "label": "Petroleum taxes",
+          "value": "{petroleum_taxes_cash}"
+        },
+        {
+          "label": "SDFI net cash flow",
+          "value": "{sdfi_net_cash_flow}"
+        },
+        {
+          "label": "Equinor dividend",
+          "value": "{equinor_dividend}"
+        }
+      ],
+      "x": 1315,
+      "y": -628,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "f-fund",
+      "variant": "item",
+      "group": "fund",
+      "tone": "amber",
+      "icon": "piggy-bank",
+      "title": "Government Pension Fund Global",
+      "value": "{gpfg_value_end_2025}",
+      "summary": "The oil fund at the end of 2025, about {gpfg_value_per_person} per Norwegian",
+      "body": [
+        "The fund is worth {gpfg_value_end_2025}, {gpfg_value_pct_gdp} of a year's GDP. It is invested only abroad, so oil money does not overheat the mainland economy: {gpfg_equity_share} in shares of {gpfg_companies} companies, owning on average {gpfg_ownership_global} of every listed company in the world, and {gpfg_fixed_income_share} in bonds.",
+        "Norges Bank Investment Management runs it with {gpfg_employees} employees. {gpfg_inflow_2025} of oil money was paid in during 2025; nothing has ever been taken out of the capital."
+      ],
+      "stats": [
+        {
+          "label": "Value, end-2025",
+          "value": "{gpfg_value_end_2025}"
+        },
+        {
+          "label": "Value, end-2024",
+          "value": "{gpfg_value_end_2024}"
+        },
+        {
+          "label": "Paid in, 2025",
+          "value": "{gpfg_inflow_2025}"
+        },
+        {
+          "label": "US share of its shares",
+          "value": "{gpfg_us_equity_share}"
+        }
+      ],
+      "people": "{gpfg_employees} people manage it at NBIM",
+      "x": 1639,
+      "y": -628,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "f-return",
+      "variant": "item",
+      "group": "fund",
+      "tone": "amber",
+      "icon": "trending-up",
+      "title": "Return in 2025",
+      "value": "{gpfg_return_2025}",
+      "summary": "{gpfg_return_pct_2025} return, more than the whole state budget for health and education together",
+      "body": [
+        "The fund returned {gpfg_return_pct_2025} in 2025 measured in its currency basket, {gpfg_return_2025} in kroner. Shares returned {gpfg_equity_return_pct}.",
+        "The stronger krone cut the fund's value in kroner by {gpfg_krone_effect_2025}: a currency effect, not a loss of what the fund can buy abroad.",
+        "Only the income part, interest and dividends, counts as government revenue in the national accounts; price gains do not."
+      ],
+      "x": 1963,
+      "y": -628,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "f-income",
+      "variant": "item",
+      "group": "fund",
+      "tone": "amber",
+      "icon": "coins",
+      "title": "Interest and dividends from abroad",
+      "value": "{gpfg_income_total}",
+      "summary": "Received by the fund in 2025; they make Norway a net earner from abroad",
+      "share": "gpfg_income_total/primary_income_received_abroad",
+      "body": [
+        "The fund received {gpfg_dividend_income} of dividends and {gpfg_interest_income} of interest in 2025, after {gpfg_foreign_taxes} of foreign taxes. That is most of the {primary_income_received_abroad} Norway earned from abroad, and why net income from abroad is positive ({net_primary_income}).",
+        "Running costs were only {gpfg_costs}."
+      ],
+      "x": 1963,
+      "y": -408,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "f-withdrawal",
+      "variant": "item",
+      "group": "fund",
+      "tone": "amber",
+      "icon": "hand-coins",
+      "title": "Money from the fund for the budget",
+      "value": "{transfer_from_gpfg}",
+      "summary": "Transferred back to cover the budget's non-oil deficit, 2025 accounts",
+      "body": [
+        "The state budget without oil runs a deficit, and the fund covers it. In the 2025 accounts {transfer_from_gpfg} flowed back from the fund to the budget, against {petroleum_net_cash_flow} paid in, so the fund received {net_transfer_to_gpfg} net.",
+        "Adjusted for the business cycle and one-off items, the Ministry of Finance estimated 2025 fund spending, the 'structural non-oil deficit', at {structural_nonoil_deficit}: {structural_nonoil_deficit_pct_trend_gdp} of trend mainland GDP and {structural_nonoil_deficit_share_budget} of the state budget. In 2024 it was {structural_nonoil_deficit_2024}."
+      ],
+      "stats": [
+        {
+          "label": "Fund spending (structural)",
+          "value": "{structural_nonoil_deficit}"
+        },
+        {
+          "label": "% of trend mainland GDP",
+          "value": "{structural_nonoil_deficit_pct_trend_gdp}"
+        },
+        {
+          "label": "Non-oil deficit, estimate",
+          "value": "{nonoil_deficit_2025_est}"
+        }
+      ],
+      "x": 1315,
+      "y": -408,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "f-rule",
+      "variant": "item",
+      "group": "fund",
+      "tone": "amber",
+      "icon": "gauge",
+      "title": "The fiscal rule",
+      "value": "{structural_nonoil_deficit_pct_fund}",
+      "summary": "of the fund spent in 2025, under a rule that allows about {fiscal_rule_pct} a year",
+      "body": [
+        "Since 2001 the rule has been that the budget may over time spend the fund's expected real return, now estimated at {fiscal_rule_pct}, so the capital is kept for future generations. Spending can be higher in a downturn and lower in a boom.",
+        "Because the fund has grown so fast, 3% is now a lot of money: fund spending pays for about a quarter of the state budget."
+      ],
+      "x": 1639,
+      "y": -408,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "f-oiljobs",
+      "variant": "item",
+      "group": "fund",
+      "tone": "amber",
+      "icon": "droplets",
+      "title": "Oil and gas fields",
+      "value": "{va_oil_gas}",
+      "summary": "Value added offshore by {emp_oil_gas} workers, {va_oil_gas_share_pct} of all value added",
+      "body": [
+        "Each worker in oil and gas extraction and services added about {va_per_worker_oil_gas_m} of value, against {va_per_worker_total_m} across the economy: the difference is resource rent, the profit from oil and gas the state taxes at 78%.",
+        "Equinor, two-thirds owned by the state, operates most fields; companies invested {gfcf_petroleum} in fields and pipelines in 2025."
+      ],
+      "x": 991,
+      "y": -628,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "f-gas",
+      "variant": "item",
+      "group": "fund",
+      "tone": "amber",
+      "icon": "flame",
+      "title": "Gas for Europe",
+      "value": "{exports_natural_gas}",
+      "summary": "of gas exported in 2025, {gas_exports_share_eu_uk} of it to the EU and UK",
+      "body": [
+        "Since Russian pipeline gas stopped, Norway has been Europe's biggest gas supplier. Germany took {gas_exports_germany}, the UK {gas_exports_uk}, Belgium {gas_exports_belgium} and France {gas_exports_france}.",
+        "Gas earned more than crude oil ({exports_crude_oil}) in 2025."
+      ],
+      "x": 991,
+      "y": -408,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "i-oil",
+      "variant": "item",
+      "group": "industries",
+      "tone": "green",
+      "icon": "droplets",
+      "title": "Oil and gas",
+      "value": "{va_oil_gas}",
+      "summary": "Fields on the Norwegian shelf and the firms that service them",
+      "share": "va_oil_gas/va_total",
+      "body": [
+        "Extraction added {va_oil_extraction} with {emp_oil_extraction} workers; oil-service firms added {va_oil_services} with {emp_oil_services}. Pipelines, counted under transport, added {va_pipelines}.",
+        "Most of the value is profit, not wages: the operating surplus was {operating_surplus_petroleum}. That profit is what the state taxes and saves in the fund."
+      ],
+      "effects": [
+        {
+          "label": "Import content",
+          "value": "{io_import_content_industry_oil_gas}"
+        },
+        {
+          "label": "Norwegian value added",
+          "value": "{io_domestic_va_share_industry_oil_gas}"
+        },
+        {
+          "label": "Wages",
+          "value": "{io_compensation_share_industry_oil_gas}"
+        },
+        {
+          "label": "Jobs supported",
+          "value": "{io_jobs_per_million_industry_oil_gas}",
+          "note": "head counts, 2023 prices"
+        },
+        {
+          "label": "Output multiplier",
+          "value": "{io_output_multiplier_industry_oil_gas}"
+        },
+        {
+          "label": "Years of pay for an average home",
+          "value": "{mortgage_years_pay_oil_gas}",
+          "note": "pay per employee"
+        }
+      ],
+      "effectsNote": "Per krone of final demand for this industry's output. 2023 input-output table (Eurostat), including supply chains; jobs are head counts at 2023 prices. Home: owners' estimated value of their home (SSB, 2025) ÷ a year of average pay per employee here.",
+      "people": "{emp_oil_gas} employed · {wage_oil_gas}",
+      "stats": [
+        {
+          "label": "Employed (incl. self-employed)",
+          "value": "{emp_oil_gas}"
+        },
+        {
+          "label": "Employees",
+          "value": "{empjobs_oil_gas}"
+        },
+        {
+          "label": "Average monthly pay per employee",
+          "value": "{wage_oil_gas}"
+        },
+        {
+          "label": "Wages and salaries",
+          "value": "{wagebill_oil_gas}"
+        }
+      ],
+      "x": 2082,
+      "y": 141,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "i-hightech",
+      "variant": "item",
+      "group": "industries",
+      "tone": "green",
+      "icon": "cpu",
+      "title": "Tech",
+      "value": "{va_hightech}",
+      "summary": "IT services, telecoms and electronics; {va_hightech_share_pct} of value added",
+      "share": "va_hightech/va_total",
+      "body": [
+        "IT services and consulting added {va_it_services}, telecoms {va_telecom}. Electronics makers are small.",
+        "Our grouping of NACE C26, J61 and J62-63; it overlaps information and communication."
+      ],
+      "effects": [
+        {
+          "label": "Import content",
+          "value": "{io_import_content_industry_it_services}"
+        },
+        {
+          "label": "Norwegian value added",
+          "value": "{io_domestic_va_share_industry_it_services}"
+        },
+        {
+          "label": "Wages",
+          "value": "{io_compensation_share_industry_it_services}"
+        },
+        {
+          "label": "Jobs supported",
+          "value": "{io_jobs_per_million_industry_it_services}",
+          "note": "head counts, 2023 prices"
+        },
+        {
+          "label": "Output multiplier",
+          "value": "{io_output_multiplier_industry_it_services}"
+        },
+        {
+          "label": "Years of pay for an average home",
+          "value": "{mortgage_years_pay_hightech}",
+          "note": "pay per employee"
+        }
+      ],
+      "effectsNote": "Per krone of final demand for this industry's output. 2023 input-output table (Eurostat), including supply chains; jobs are head counts at 2023 prices. Home: owners' estimated value of their home (SSB, 2025) ÷ a year of average pay per employee here.",
+      "people": "{emp_hightech} employed · {wage_hightech}",
+      "stats": [
+        {
+          "label": "Employed (incl. self-employed)",
+          "value": "{emp_hightech}"
+        },
+        {
+          "label": "Employees",
+          "value": "{empjobs_hightech}"
+        },
+        {
+          "label": "Average monthly pay per employee",
+          "value": "{wage_hightech}"
+        },
+        {
+          "label": "Wages and salaries",
+          "value": "{wagebill_hightech}"
+        }
+      ],
+      "x": 2730,
+      "y": 581,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "i-public",
+      "variant": "item",
+      "group": "industries",
+      "tone": "green",
+      "icon": "heart-pulse",
+      "title": "Public services",
+      "value": "{va_public_services}",
+      "summary": "Hospitals, nursing homes, schools, kindergartens, administration and defence",
+      "share": "va_public_services/va_total",
+      "body": [
+        "Health added {va_health}, social care (nursing homes, home care, kindergartens) {va_social_care}, education {va_education}, public administration and defence {va_public_admin_defence}.",
+        "This is the biggest employer by far: {emp_public_services} people, many of them part-time women in care work."
+      ],
+      "effects": [
+        {
+          "label": "Import content",
+          "value": "{io_import_content_industry_health_social}"
+        },
+        {
+          "label": "Norwegian value added",
+          "value": "{io_domestic_va_share_industry_health_social}"
+        },
+        {
+          "label": "Wages",
+          "value": "{io_compensation_share_industry_health_social}"
+        },
+        {
+          "label": "Jobs supported",
+          "value": "{io_jobs_per_million_industry_health_social}",
+          "note": "head counts, 2023 prices"
+        },
+        {
+          "label": "Output multiplier",
+          "value": "{io_output_multiplier_industry_health_social}"
+        },
+        {
+          "label": "Years of pay for an average home",
+          "value": "{mortgage_years_pay_public_services}",
+          "note": "pay per employee"
+        }
+      ],
+      "effectsNote": "Per krone of final demand for this industry's output. 2023 input-output table (Eurostat), including supply chains; jobs are head counts at 2023 prices. Home: owners' estimated value of their home (SSB, 2025) ÷ a year of average pay per employee here.",
+      "people": "{emp_public_services} employed · {wage_public_services}",
+      "stats": [
+        {
+          "label": "Employed (incl. self-employed)",
+          "value": "{emp_public_services}"
+        },
+        {
+          "label": "Employees",
+          "value": "{empjobs_public_services}"
+        },
+        {
+          "label": "Average monthly pay per employee",
+          "value": "{wage_public_services}"
+        },
+        {
+          "label": "Wages and salaries",
+          "value": "{wagebill_public_services}"
+        }
+      ],
+      "x": 2406,
+      "y": 141,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "i-manufacturing",
+      "variant": "item",
+      "group": "industries",
+      "tone": "green",
+      "icon": "factory",
+      "title": "Manufacturing",
+      "value": "{va_manufacturing}",
+      "summary": "Equipment for the oil industry, aluminium, fish processing, ships and fertiliser",
+      "share": "va_manufacturing/va_total",
+      "body": [
+        "Metal products, machinery and equipment added {va_mfg_machinery_metal}, much of it for the oil and gas industry; repair and installation {va_mfg_repair_installation}; ships and platforms {va_mfg_ships_platforms}.",
+        "Cheap hydropower draws energy-hungry industry: basic metals (Hydro's aluminium, ferro-alloys) added {va_mfg_basic_metals}, and refining and chemicals, including Yara's fertiliser, {va_mfg_chemicals_refining}. Food added {va_mfg_food}, of which fish processing {va_mfg_fish_processing}."
+      ],
+      "effects": [
+        {
+          "label": "Import content",
+          "value": "{io_import_content_industry_manufacturing}"
+        },
+        {
+          "label": "Norwegian value added",
+          "value": "{io_domestic_va_share_industry_manufacturing}"
+        },
+        {
+          "label": "Wages",
+          "value": "{io_compensation_share_industry_manufacturing}"
+        },
+        {
+          "label": "Jobs supported",
+          "value": "{io_jobs_per_million_industry_manufacturing}",
+          "note": "head counts, 2023 prices"
+        },
+        {
+          "label": "Output multiplier",
+          "value": "{io_output_multiplier_industry_manufacturing}"
+        },
+        {
+          "label": "Years of pay for an average home",
+          "value": "{mortgage_years_pay_manufacturing}",
+          "note": "pay per employee"
+        }
+      ],
+      "effectsNote": "Per krone of final demand for this industry's output. 2023 input-output table (Eurostat), including supply chains; jobs are head counts at 2023 prices. Home: owners' estimated value of their home (SSB, 2025) ÷ a year of average pay per employee here.",
+      "people": "{emp_manufacturing} employed · {wage_manufacturing}",
+      "stats": [
+        {
+          "label": "Employed (incl. self-employed)",
+          "value": "{emp_manufacturing}"
+        },
+        {
+          "label": "Employees",
+          "value": "{empjobs_manufacturing}"
+        },
+        {
+          "label": "Average monthly pay per employee",
+          "value": "{wage_manufacturing}"
+        },
+        {
+          "label": "Wages and salaries",
+          "value": "{wagebill_manufacturing}"
+        }
+      ],
+      "x": 2406,
+      "y": 361,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "i-business",
+      "variant": "item",
+      "group": "industries",
+      "tone": "green",
+      "icon": "briefcase",
+      "title": "Business services",
+      "value": "{va_business_services}",
+      "summary": "Engineering, consulting, legal, research, staffing and cleaning",
+      "share": "va_business_services/va_total",
+      "body": [
+        "Legal, accounting, consulting and engineering added {va_legal_consulting_engineering}; research {va_research_development}; administrative and support services, including staffing, cleaning and security, {va_admin_support}.",
+        "Engineering firms work heavily for the oil and gas industry."
+      ],
+      "effects": [
+        {
+          "label": "Import content",
+          "value": "{io_import_content_industry_professional_scientific}"
+        },
+        {
+          "label": "Norwegian value added",
+          "value": "{io_domestic_va_share_industry_professional_scientific}"
+        },
+        {
+          "label": "Wages",
+          "value": "{io_compensation_share_industry_professional_scientific}"
+        },
+        {
+          "label": "Jobs supported",
+          "value": "{io_jobs_per_million_industry_professional_scientific}",
+          "note": "head counts, 2023 prices"
+        },
+        {
+          "label": "Output multiplier",
+          "value": "{io_output_multiplier_industry_professional_scientific}"
+        },
+        {
+          "label": "Years of pay for an average home",
+          "value": "{mortgage_years_pay_business_services}",
+          "note": "pay per employee"
+        }
+      ],
+      "effectsNote": "Per krone of final demand for this industry's output. 2023 input-output table (Eurostat), including supply chains; jobs are head counts at 2023 prices. Home: owners' estimated value of their home (SSB, 2025) ÷ a year of average pay per employee here.",
+      "people": "{emp_business_services} employed · {wage_business_services}",
+      "stats": [
+        {
+          "label": "Employed (incl. self-employed)",
+          "value": "{emp_business_services}"
+        },
+        {
+          "label": "Employees",
+          "value": "{empjobs_business_services}"
+        },
+        {
+          "label": "Average monthly pay per employee",
+          "value": "{wage_business_services}"
+        },
+        {
+          "label": "Wages and salaries",
+          "value": "{wagebill_business_services}"
+        }
+      ],
+      "x": 3054,
+      "y": 141,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "i-wholesale",
+      "variant": "item",
+      "group": "industries",
+      "tone": "green",
+      "icon": "store",
+      "title": "Wholesale and retail",
+      "value": "{va_wholesale_retail}",
+      "summary": "Shops, wholesalers and car dealers; three grocery chains dominate",
+      "share": "va_wholesale_retail/va_total",
+      "body": [
+        "Trade employs {emp_wholesale_retail} people, many part-time, at an average {wage_wholesale_retail}."
+      ],
+      "effects": [
+        {
+          "label": "Import content",
+          "value": "{io_import_content_industry_trade}"
+        },
+        {
+          "label": "Norwegian value added",
+          "value": "{io_domestic_va_share_industry_trade}"
+        },
+        {
+          "label": "Wages",
+          "value": "{io_compensation_share_industry_trade}"
+        },
+        {
+          "label": "Jobs supported",
+          "value": "{io_jobs_per_million_industry_trade}",
+          "note": "head counts, 2023 prices"
+        },
+        {
+          "label": "Output multiplier",
+          "value": "{io_output_multiplier_industry_trade}"
+        },
+        {
+          "label": "Years of pay for an average home",
+          "value": "{mortgage_years_pay_wholesale_retail}",
+          "note": "pay per employee"
+        }
+      ],
+      "effectsNote": "Per krone of final demand for this industry's output. 2023 input-output table (Eurostat), including supply chains; jobs are head counts at 2023 prices. Home: owners' estimated value of their home (SSB, 2025) ÷ a year of average pay per employee here.",
+      "people": "{emp_wholesale_retail} employed · {wage_wholesale_retail}",
+      "stats": [
+        {
+          "label": "Employed (incl. self-employed)",
+          "value": "{emp_wholesale_retail}"
+        },
+        {
+          "label": "Employees",
+          "value": "{empjobs_wholesale_retail}"
+        },
+        {
+          "label": "Average monthly pay per employee",
+          "value": "{wage_wholesale_retail}"
+        },
+        {
+          "label": "Wages and salaries",
+          "value": "{wagebill_wholesale_retail}"
+        }
+      ],
+      "x": 2082,
+      "y": 361,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "i-realestate",
+      "variant": "item",
+      "group": "industries",
+      "tone": "green",
+      "icon": "building-2",
+      "title": "Real estate",
+      "value": "{va_real_estate}",
+      "summary": "Property companies, landlords and the rent owners would pay themselves",
+      "share": "va_real_estate/va_total",
+      "body": [
+        "{va_imputed_rent} is imputed rent: what homeowners would pay if they rented their own homes. Real estate firms added {va_real_estate_market}."
+      ],
+      "effects": [
+        {
+          "label": "Import content",
+          "value": "{io_import_content_industry_real_estate}"
+        },
+        {
+          "label": "Norwegian value added",
+          "value": "{io_domestic_va_share_industry_real_estate}"
+        },
+        {
+          "label": "Wages",
+          "value": "{io_compensation_share_industry_real_estate}"
+        },
+        {
+          "label": "Jobs supported",
+          "value": "{io_jobs_per_million_industry_real_estate}",
+          "note": "head counts, 2023 prices"
+        },
+        {
+          "label": "Output multiplier",
+          "value": "{io_output_multiplier_industry_real_estate}"
+        },
+        {
+          "label": "Years of pay for an average home",
+          "value": "{mortgage_years_pay_real_estate}",
+          "note": "pay per employee"
+        }
+      ],
+      "effectsNote": "Per krone of final demand for this industry's output. 2023 input-output table (Eurostat), including supply chains; jobs are head counts at 2023 prices. Home: owners' estimated value of their home (SSB, 2025) ÷ a year of average pay per employee here.",
+      "people": "{emp_real_estate} employed · {wage_real_estate}",
+      "stats": [
+        {
+          "label": "Employed (incl. self-employed)",
+          "value": "{emp_real_estate}"
+        },
+        {
+          "label": "Employees",
+          "value": "{empjobs_real_estate}"
+        },
+        {
+          "label": "Average monthly pay per employee",
+          "value": "{wage_real_estate}"
+        },
+        {
+          "label": "Wages and salaries",
+          "value": "{wagebill_real_estate}"
+        }
+      ],
+      "x": 2730,
+      "y": 141,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "i-infocomm",
+      "variant": "item",
+      "group": "industries",
+      "tone": "green",
+      "icon": "radio-tower",
+      "title": "Information and communication",
+      "value": "{va_info_comm}",
+      "summary": "Software, IT services, telecoms (Telenor) and media",
+      "share": "va_info_comm/va_total",
+      "body": [
+        "IT services added {va_it_services}, telecoms {va_telecom}, publishing, film and broadcasting {va_publishing_media}."
+      ],
+      "effects": [
+        {
+          "label": "Import content",
+          "value": "{io_import_content_industry_ict}"
+        },
+        {
+          "label": "Norwegian value added",
+          "value": "{io_domestic_va_share_industry_ict}"
+        },
+        {
+          "label": "Wages",
+          "value": "{io_compensation_share_industry_ict}"
+        },
+        {
+          "label": "Jobs supported",
+          "value": "{io_jobs_per_million_industry_ict}",
+          "note": "head counts, 2023 prices"
+        },
+        {
+          "label": "Output multiplier",
+          "value": "{io_output_multiplier_industry_ict}"
+        },
+        {
+          "label": "Years of pay for an average home",
+          "value": "{mortgage_years_pay_info_comm}",
+          "note": "pay per employee"
+        }
+      ],
+      "effectsNote": "Per krone of final demand for this industry's output. 2023 input-output table (Eurostat), including supply chains; jobs are head counts at 2023 prices. Home: owners' estimated value of their home (SSB, 2025) ÷ a year of average pay per employee here.",
+      "people": "{emp_info_comm} employed · {wage_info_comm}",
+      "stats": [
+        {
+          "label": "Employed (incl. self-employed)",
+          "value": "{emp_info_comm}"
+        },
+        {
+          "label": "Employees",
+          "value": "{empjobs_info_comm}"
+        },
+        {
+          "label": "Average monthly pay per employee",
+          "value": "{wage_info_comm}"
+        },
+        {
+          "label": "Wages and salaries",
+          "value": "{wagebill_info_comm}"
+        }
+      ],
+      "x": 3054,
+      "y": 361,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "i-construction",
+      "variant": "item",
+      "group": "industries",
+      "tone": "green",
+      "icon": "hard-hat",
+      "title": "Construction",
+      "value": "{va_construction}",
+      "summary": "Homes, roads, tunnels, hospitals and offshore installations",
+      "share": "va_construction/va_total",
+      "body": [
+        "Construction employs {emp_construction} people. Many are labour migrants, a part of whose pay goes home."
+      ],
+      "effects": [
+        {
+          "label": "Import content",
+          "value": "{io_import_content_industry_construction}"
+        },
+        {
+          "label": "Norwegian value added",
+          "value": "{io_domestic_va_share_industry_construction}"
+        },
+        {
+          "label": "Wages",
+          "value": "{io_compensation_share_industry_construction}"
+        },
+        {
+          "label": "Jobs supported",
+          "value": "{io_jobs_per_million_industry_construction}",
+          "note": "head counts, 2023 prices"
+        },
+        {
+          "label": "Output multiplier",
+          "value": "{io_output_multiplier_industry_construction}"
+        },
+        {
+          "label": "Years of pay for an average home",
+          "value": "{mortgage_years_pay_construction}",
+          "note": "pay per employee"
+        }
+      ],
+      "effectsNote": "Per krone of final demand for this industry's output. 2023 input-output table (Eurostat), including supply chains; jobs are head counts at 2023 prices. Home: owners' estimated value of their home (SSB, 2025) ÷ a year of average pay per employee here.",
+      "people": "{emp_construction} employed · {wage_construction}",
+      "stats": [
+        {
+          "label": "Employed (incl. self-employed)",
+          "value": "{emp_construction}"
+        },
+        {
+          "label": "Employees",
+          "value": "{empjobs_construction}"
+        },
+        {
+          "label": "Average monthly pay per employee",
+          "value": "{wage_construction}"
+        },
+        {
+          "label": "Wages and salaries",
+          "value": "{wagebill_construction}"
+        }
+      ],
+      "x": 2730,
+      "y": 361,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "i-transport",
+      "variant": "item",
+      "group": "industries",
+      "tone": "green",
+      "icon": "ship",
+      "title": "Transport and shipping",
+      "value": "{va_transport}",
+      "summary": "Ocean shipping, pipelines, ferries, airlines, trucking and post",
+      "share": "va_transport/va_total",
+      "body": [
+        "Ocean shipping added {va_ocean_shipping} and gas pipelines {va_pipelines}; both count as offshore, outside Mainland Norway. The rest is land, air and coastal transport, ports and post."
+      ],
+      "effects": [
+        {
+          "label": "Import content",
+          "value": "{io_import_content_industry_transport}"
+        },
+        {
+          "label": "Norwegian value added",
+          "value": "{io_domestic_va_share_industry_transport}"
+        },
+        {
+          "label": "Wages",
+          "value": "{io_compensation_share_industry_transport}"
+        },
+        {
+          "label": "Jobs supported",
+          "value": "{io_jobs_per_million_industry_transport}",
+          "note": "head counts, 2023 prices"
+        },
+        {
+          "label": "Output multiplier",
+          "value": "{io_output_multiplier_industry_transport}"
+        },
+        {
+          "label": "Years of pay for an average home",
+          "value": "{mortgage_years_pay_transport}",
+          "note": "pay per employee"
+        }
+      ],
+      "effectsNote": "Per krone of final demand for this industry's output. 2023 input-output table (Eurostat), including supply chains; jobs are head counts at 2023 prices. Home: owners' estimated value of their home (SSB, 2025) ÷ a year of average pay per employee here.",
+      "people": "{emp_transport} employed · {wage_transport}",
+      "stats": [
+        {
+          "label": "Employed (incl. self-employed)",
+          "value": "{emp_transport}"
+        },
+        {
+          "label": "Employees",
+          "value": "{empjobs_transport}"
+        },
+        {
+          "label": "Average monthly pay per employee",
+          "value": "{wage_transport}"
+        },
+        {
+          "label": "Wages and salaries",
+          "value": "{wagebill_transport}"
+        }
+      ],
+      "x": 2406,
+      "y": 581,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "i-finance",
+      "variant": "item",
+      "group": "industries",
+      "tone": "green",
+      "icon": "landmark",
+      "title": "Finance and insurance",
+      "value": "{va_finance}",
+      "summary": "DNB, savings banks, mortgage companies and insurers",
+      "share": "va_finance/va_total",
+      "body": [
+        "DNB, partly state-owned, is the largest bank; many smaller savings banks serve the regions."
+      ],
+      "effects": [
+        {
+          "label": "Import content",
+          "value": "{io_import_content_industry_finance}"
+        },
+        {
+          "label": "Norwegian value added",
+          "value": "{io_domestic_va_share_industry_finance}"
+        },
+        {
+          "label": "Wages",
+          "value": "{io_compensation_share_industry_finance}"
+        },
+        {
+          "label": "Jobs supported",
+          "value": "{io_jobs_per_million_industry_finance}",
+          "note": "head counts, 2023 prices"
+        },
+        {
+          "label": "Output multiplier",
+          "value": "{io_output_multiplier_industry_finance}"
+        },
+        {
+          "label": "Years of pay for an average home",
+          "value": "{mortgage_years_pay_finance}",
+          "note": "pay per employee"
+        }
+      ],
+      "effectsNote": "Per krone of final demand for this industry's output. 2023 input-output table (Eurostat), including supply chains; jobs are head counts at 2023 prices. Home: owners' estimated value of their home (SSB, 2025) ÷ a year of average pay per employee here.",
+      "people": "{emp_finance} employed · {wage_finance}",
+      "stats": [
+        {
+          "label": "Employed (incl. self-employed)",
+          "value": "{emp_finance}"
+        },
+        {
+          "label": "Employees",
+          "value": "{empjobs_finance}"
+        },
+        {
+          "label": "Average monthly pay per employee",
+          "value": "{wage_finance}"
+        },
+        {
+          "label": "Wages and salaries",
+          "value": "{wagebill_finance}"
+        }
+      ],
+      "x": 2082,
+      "y": 581,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "i-energy",
+      "variant": "item",
+      "group": "industries",
+      "tone": "green",
+      "icon": "zap",
+      "title": "Electricity and water",
+      "value": "{va_energy_water}",
+      "summary": "Almost all power is hydro, mostly owned by the state, counties and municipalities",
+      "share": "va_energy_water/va_total",
+      "body": [
+        "Electricity added {va_electricity}. Statkraft (state) and municipal and county utilities own most hydropower; the state taxes it with a resource rent tax ({resource_rent_hydro}). The rest is water supply and waste."
+      ],
+      "effects": [
+        {
+          "label": "Import content",
+          "value": "{io_import_content_industry_energy}"
+        },
+        {
+          "label": "Norwegian value added",
+          "value": "{io_domestic_va_share_industry_energy}"
+        },
+        {
+          "label": "Wages",
+          "value": "{io_compensation_share_industry_energy}"
+        },
+        {
+          "label": "Jobs supported",
+          "value": "{io_jobs_per_million_industry_energy}",
+          "note": "head counts, 2023 prices"
+        },
+        {
+          "label": "Output multiplier",
+          "value": "{io_output_multiplier_industry_energy}"
+        },
+        {
+          "label": "Years of pay for an average home",
+          "value": "{mortgage_years_pay_energy_water}",
+          "note": "pay per employee"
+        }
+      ],
+      "effectsNote": "Per krone of final demand for this industry's output. 2023 input-output table (Eurostat), including supply chains; jobs are head counts at 2023 prices. Home: owners' estimated value of their home (SSB, 2025) ÷ a year of average pay per employee here.",
+      "people": "{emp_energy_water} employed · {wage_energy_water}",
+      "stats": [
+        {
+          "label": "Employed (incl. self-employed)",
+          "value": "{emp_energy_water}"
+        },
+        {
+          "label": "Employees",
+          "value": "{empjobs_energy_water}"
+        },
+        {
+          "label": "Average monthly pay per employee",
+          "value": "{wage_energy_water}"
+        },
+        {
+          "label": "Wages and salaries",
+          "value": "{wagebill_energy_water}"
+        }
+      ],
+      "x": 3054,
+      "y": 581,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "i-accommodation",
+      "variant": "item",
+      "group": "industries",
+      "tone": "green",
+      "icon": "utensils",
+      "title": "Hotels and restaurants",
+      "value": "{va_accommodation_food}",
+      "summary": "Restaurants, cafés, hotels and cabins for tourists",
+      "share": "va_accommodation_food/va_total",
+      "body": [
+        "Low pay by Norwegian standards: an average {wage_accommodation_food}, with many part-timers."
+      ],
+      "effects": [
+        {
+          "label": "Import content",
+          "value": "{io_import_content_industry_accommodation_food}"
+        },
+        {
+          "label": "Norwegian value added",
+          "value": "{io_domestic_va_share_industry_accommodation_food}"
+        },
+        {
+          "label": "Wages",
+          "value": "{io_compensation_share_industry_accommodation_food}"
+        },
+        {
+          "label": "Jobs supported",
+          "value": "{io_jobs_per_million_industry_accommodation_food}",
+          "note": "head counts, 2023 prices"
+        },
+        {
+          "label": "Output multiplier",
+          "value": "{io_output_multiplier_industry_accommodation_food}"
+        },
+        {
+          "label": "Years of pay for an average home",
+          "value": "{mortgage_years_pay_accommodation_food}",
+          "note": "pay per employee"
+        }
+      ],
+      "effectsNote": "Per krone of final demand for this industry's output. 2023 input-output table (Eurostat), including supply chains; jobs are head counts at 2023 prices. Home: owners' estimated value of their home (SSB, 2025) ÷ a year of average pay per employee here.",
+      "people": "{emp_accommodation_food} employed · {wage_accommodation_food}",
+      "stats": [
+        {
+          "label": "Employed (incl. self-employed)",
+          "value": "{emp_accommodation_food}"
+        },
+        {
+          "label": "Employees",
+          "value": "{empjobs_accommodation_food}"
+        },
+        {
+          "label": "Average monthly pay per employee",
+          "value": "{wage_accommodation_food}"
+        },
+        {
+          "label": "Wages and salaries",
+          "value": "{wagebill_accommodation_food}"
+        }
+      ],
+      "x": 2406,
+      "y": 801,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "i-seafood",
+      "variant": "item",
+      "group": "industries",
+      "tone": "green",
+      "icon": "fish",
+      "title": "Fishing and fish farming",
+      "value": "{va_fishing_aquaculture}",
+      "summary": "Salmon farms in the fjords and a modern fishing fleet",
+      "share": "va_fishing_aquaculture/va_total",
+      "body": [
+        "Farmed salmon is most of the value. Fish farms pay a resource rent tax since 2023 ({resource_rent_aquaculture} accrued in 2025, after deductions) and a production fee ({fish_production_excise}).",
+        "Banks lent {credit_fishing_aquaculture_2025} to fishing and fish farming."
+      ],
+      "effects": [
+        {
+          "label": "Import content",
+          "value": "{io_import_content_industry_fishing}"
+        },
+        {
+          "label": "Norwegian value added",
+          "value": "{io_domestic_va_share_industry_fishing}"
+        },
+        {
+          "label": "Wages",
+          "value": "{io_compensation_share_industry_fishing}"
+        },
+        {
+          "label": "Jobs supported",
+          "value": "{io_jobs_per_million_industry_fishing}",
+          "note": "head counts, 2023 prices"
+        },
+        {
+          "label": "Output multiplier",
+          "value": "{io_output_multiplier_industry_fishing}"
+        },
+        {
+          "label": "Years of pay for an average home",
+          "value": "{mortgage_years_pay_fishing_aquaculture}",
+          "note": "pay per employee"
+        }
+      ],
+      "effectsNote": "Per krone of final demand for this industry's output. 2023 input-output table (Eurostat), including supply chains; jobs are head counts at 2023 prices. Home: owners' estimated value of their home (SSB, 2025) ÷ a year of average pay per employee here.",
+      "people": "{emp_fishing_aquaculture} employed · {wage_fishing_aquaculture}",
+      "stats": [
+        {
+          "label": "Employed (incl. self-employed)",
+          "value": "{emp_fishing_aquaculture}"
+        },
+        {
+          "label": "Employees",
+          "value": "{empjobs_fishing_aquaculture}"
+        },
+        {
+          "label": "Average monthly pay per employee",
+          "value": "{wage_fishing_aquaculture}"
+        },
+        {
+          "label": "Wages and salaries",
+          "value": "{wagebill_fishing_aquaculture}"
+        }
+      ],
+      "x": 2730,
+      "y": 801,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "i-agriculture",
+      "variant": "item",
+      "group": "industries",
+      "tone": "green",
+      "icon": "sprout",
+      "title": "Agriculture and forestry",
+      "value": "{va_agriculture}",
+      "summary": "Small farms kept going with subsidies and tariffs",
+      "share": "va_agriculture/va_total",
+      "body": [
+        "Farm income depends heavily on support from the state budget and import protection."
+      ],
+      "effects": [
+        {
+          "label": "Import content",
+          "value": "{io_import_content_industry_agriculture_forestry}"
+        },
+        {
+          "label": "Norwegian value added",
+          "value": "{io_domestic_va_share_industry_agriculture_forestry}"
+        },
+        {
+          "label": "Wages",
+          "value": "{io_compensation_share_industry_agriculture_forestry}"
+        },
+        {
+          "label": "Jobs supported",
+          "value": "{io_jobs_per_million_industry_agriculture_forestry}",
+          "note": "head counts, 2023 prices"
+        },
+        {
+          "label": "Output multiplier",
+          "value": "{io_output_multiplier_industry_agriculture_forestry}"
+        },
+        {
+          "label": "Years of pay for an average home",
+          "value": "{mortgage_years_pay_agriculture}",
+          "note": "pay per employee"
+        }
+      ],
+      "effectsNote": "Per krone of final demand for this industry's output. 2023 input-output table (Eurostat), including supply chains; jobs are head counts at 2023 prices. Home: owners' estimated value of their home (SSB, 2025) ÷ a year of average pay per employee here.",
+      "people": "{emp_agriculture} employed · {wage_agriculture}",
+      "stats": [
+        {
+          "label": "Employed (incl. self-employed)",
+          "value": "{emp_agriculture}"
+        },
+        {
+          "label": "Employees",
+          "value": "{empjobs_agriculture}"
+        },
+        {
+          "label": "Average monthly pay per employee",
+          "value": "{wage_agriculture}"
+        },
+        {
+          "label": "Wages and salaries",
+          "value": "{wagebill_agriculture}"
+        }
+      ],
+      "x": 3054,
+      "y": 801,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "i-other",
+      "variant": "item",
+      "group": "industries",
+      "tone": "green",
+      "icon": "sparkles",
+      "title": "Other industries",
+      "value": "{va_other}",
+      "summary": "Culture, sport, hairdressers, associations, and mining and quarrying",
+      "share": "va_other/va_total",
+      "body": [
+        "Mining and quarrying added {va_mining}."
+      ],
+      "effects": [
+        {
+          "label": "Years of pay for an average home",
+          "value": "{mortgage_years_pay_other}",
+          "note": "pay per employee"
+        }
+      ],
+      "effectsNote": "Per krone of final demand for this industry's output. 2023 input-output table (Eurostat), including supply chains; jobs are head counts at 2023 prices. Home: owners' estimated value of their home (SSB, 2025) ÷ a year of average pay per employee here.",
+      "people": "{emp_other} employed · {wage_other}",
+      "stats": [
+        {
+          "label": "Employed (incl. self-employed)",
+          "value": "{emp_other}"
+        },
+        {
+          "label": "Employees",
+          "value": "{empjobs_other}"
+        },
+        {
+          "label": "Average monthly pay per employee",
+          "value": "{wage_other}"
+        },
+        {
+          "label": "Wages and salaries",
+          "value": "{wagebill_other}"
+        }
+      ],
+      "x": 2082,
+      "y": 801,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "x-goods",
+      "variant": "item",
+      "group": "exports",
+      "tone": "violet",
+      "icon": "package",
+      "title": "Goods",
+      "value": "{exports_goods}",
+      "summary": "National accounts; trade statistics count {exports_goods_customs_total}",
+      "share": "exports_goods/exports_goods_services",
+      "body": [
+        "Oil and gas are {exports_oil_gas%exports_goods} of goods exports. Mainland goods, what the rest of the economy sells, were {exports_mainland_goods} in the trade statistics. The cards below use the trade statistics."
+      ],
+      "x": 365,
+      "y": 1350,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "x-gas",
+      "variant": "item",
+      "group": "exports",
+      "tone": "violet",
+      "icon": "flame",
+      "title": "Natural gas",
+      "value": "{exports_natural_gas}",
+      "summary": "By pipeline to Germany, the UK, Belgium and France, and as LNG",
+      "share": "exports_natural_gas/exports_goods_customs_total",
+      "body": [
+        "{gas_exports_share_eu} of gas went to the EU and nearly all the rest to the UK."
+      ],
+      "x": 689,
+      "y": 1350,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "x-oil",
+      "variant": "item",
+      "group": "exports",
+      "tone": "violet",
+      "icon": "fuel",
+      "title": "Crude oil",
+      "value": "{exports_crude_oil}",
+      "summary": "By tanker to refineries in the UK, the Netherlands, Poland and Sweden",
+      "share": "exports_crude_oil/exports_goods_customs_total",
+      "body": [
+        "Refined products added {exports_refined_petroleum} from the Mongstad refinery."
+      ],
+      "x": 1013,
+      "y": 1350,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "x-fish",
+      "variant": "item",
+      "group": "exports",
+      "tone": "violet",
+      "icon": "fish",
+      "title": "Seafood",
+      "value": "{exports_fish}",
+      "summary": "Mostly farmed salmon; Norway is the world's second-largest seafood exporter",
+      "share": "exports_fish/exports_goods_customs_total",
+      "body": [
+        "Fresh and frozen fish, mostly salmon, were {exports_fish_fresh_frozen}; dried and salted cod (clipfish and stockfish) {exports_fish_dried_salted}. {exports_fish_share_eu} went to the EU."
+      ],
+      "x": 1337,
+      "y": 1350,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "x-metals",
+      "variant": "item",
+      "group": "exports",
+      "tone": "violet",
+      "icon": "layers",
+      "title": "Aluminium and metals",
+      "value": "{exports_metals}",
+      "summary": "Aluminium {exports_aluminium}, plus nickel, ferro-alloys and steel",
+      "share": "exports_metals/exports_goods_customs_total",
+      "body": [
+        "Smelters run on hydropower; Norway is Europe's largest aluminium producer. Ores and scrap for the smelters are imported ({imports_metal_ores})."
+      ],
+      "x": 1013,
+      "y": 1570,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "x-machinery",
+      "variant": "item",
+      "group": "exports",
+      "tone": "violet",
+      "icon": "wrench",
+      "title": "Machinery and equipment",
+      "value": "{exports_machinery_transport}",
+      "summary": "Oil and gas equipment, electrical gear, ships and instruments",
+      "share": "exports_machinery_transport/exports_goods_customs_total",
+      "body": [
+        "Machinery {exports_machinery}, electrical machinery {exports_electrical}, ships and other transport equipment {exports_ships_other_transport}; scientific instruments added {exports_instruments}."
+      ],
+      "x": 365,
+      "y": 1570,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "x-chemicals",
+      "variant": "item",
+      "group": "exports",
+      "tone": "violet",
+      "icon": "pipette",
+      "title": "Chemicals",
+      "value": "{exports_chemicals_sitc5}",
+      "summary": "Fertiliser, plastics, silicon and medicines",
+      "share": "exports_chemicals_sitc5/exports_goods_customs_total",
+      "body": [
+        "Fertiliser figures are confidential in the trade statistics (one big producer, Yara)."
+      ],
+      "x": 689,
+      "y": 1570,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "x-power",
+      "variant": "item",
+      "group": "exports",
+      "tone": "violet",
+      "icon": "zap",
+      "title": "Electricity",
+      "value": "{exports_electricity}",
+      "summary": "Hydropower sold through cables to the Nordics, Germany and the UK",
+      "share": "exports_electricity/exports_goods_customs_total",
+      "body": [
+        "The cables also earn congestion revenue ({svc_exp_electricity_congestion}), counted as a service."
+      ],
+      "x": 1337,
+      "y": 1570,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "x-services",
+      "variant": "item",
+      "group": "exports",
+      "tone": "violet",
+      "icon": "briefcase",
+      "title": "Services",
+      "value": "{exports_services}",
+      "summary": "Shipping, engineering, IT, tourism and offshore installation",
+      "share": "exports_services/exports_goods_services",
+      "body": [
+        "Norway buys more services than it sells: the services balance was {services_trade_balance}."
+      ],
+      "x": 365,
+      "y": 1790,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "x-shipping",
+      "variant": "item",
+      "group": "exports",
+      "tone": "violet",
+      "icon": "ship",
+      "title": "Shipping",
+      "value": "{svc_exp_shipping}",
+      "summary": "Freight earned by Norwegian-owned ships worldwide",
+      "share": "svc_exp_shipping/exports_services",
+      "body": [
+        "Norway has one of the world's largest merchant fleets. Running the ships abroad cost {svc_imp_shipping_costs}."
+      ],
+      "x": 689,
+      "y": 1790,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "x-business",
+      "variant": "item",
+      "group": "exports",
+      "tone": "violet",
+      "icon": "briefcase",
+      "title": "Business services",
+      "value": "{svc_exp_business}",
+      "summary": "Engineering, legal, technical and R&D services",
+      "share": "svc_exp_business/exports_services",
+      "body": [],
+      "x": 365,
+      "y": 2010,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "x-ict",
+      "variant": "item",
+      "group": "exports",
+      "tone": "violet",
+      "icon": "cpu",
+      "title": "IT and telecom services",
+      "value": "{svc_exp_ict}",
+      "summary": "Software and IT services sold abroad",
+      "share": "svc_exp_ict/exports_services",
+      "body": [],
+      "x": 1337,
+      "y": 1790,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "x-construction",
+      "variant": "item",
+      "group": "exports",
+      "tone": "violet",
+      "icon": "hard-hat",
+      "title": "Installation and repairs",
+      "value": "{svc_exp_construction}",
+      "summary": "Construction, repairs and installation abroad, much of it offshore",
+      "share": "svc_exp_construction/exports_services",
+      "body": [],
+      "x": 689,
+      "y": 2010,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "x-tourism",
+      "variant": "item",
+      "group": "exports",
+      "tone": "violet",
+      "icon": "plane",
+      "title": "Tourism",
+      "value": "{exports_tourism}",
+      "summary": "Spending by foreign visitors: fjords, northern lights, cruises",
+      "share": "exports_tourism/exports_services",
+      "body": [],
+      "x": 1013,
+      "y": 1790,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "m-goods",
+      "variant": "item",
+      "group": "imports",
+      "tone": "violet",
+      "icon": "package",
+      "title": "Goods",
+      "value": "{imports_goods}",
+      "summary": "National accounts; trade statistics count {imports_goods_customs_total}",
+      "share": "imports_goods/imports_goods_services",
+      "body": [
+        "Machinery and transport equipment are {imports_machinery_transport%imports_goods_customs_total} of goods imports in the trade statistics."
+      ],
+      "x": 1749,
+      "y": 1350,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "m-vehicles",
+      "variant": "item",
+      "group": "imports",
+      "tone": "violet",
+      "icon": "car",
+      "title": "Cars and vehicles",
+      "value": "{imports_road_vehicles}",
+      "summary": "Cars {imports_cars}; almost all new cars sold are electric",
+      "share": "imports_road_vehicles/imports_goods_customs_total",
+      "body": [
+        "Electric cars pay little registration tax ({car_registration_tax} in all) or VAT, which made Norway the first country where nearly all new cars are electric."
+      ],
+      "x": 2073,
+      "y": 1350,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "m-electronics",
+      "variant": "item",
+      "group": "imports",
+      "tone": "violet",
+      "icon": "smartphone",
+      "title": "Computers and phones",
+      "value": "{hightech_goods_imports}",
+      "summary": "Computers {imports_computers}, phones and telecom gear {imports_telecom_equipment}",
+      "share": "hightech_goods_imports/imports_goods_customs_total",
+      "body": [],
+      "x": 2721,
+      "y": 1570,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "m-machinery",
+      "variant": "item",
+      "group": "imports",
+      "tone": "violet",
+      "icon": "wrench",
+      "title": "Machinery and electrical goods",
+      "value": "{imports_machinery}",
+      "summary": "Industrial machinery; electrical goods {imports_electrical}",
+      "share": "imports_machinery/imports_goods_customs_total",
+      "body": [],
+      "x": 2397,
+      "y": 1350,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "m-food",
+      "variant": "item",
+      "group": "imports",
+      "tone": "violet",
+      "icon": "utensils",
+      "title": "Food and drink",
+      "value": "{imports_food_agri}",
+      "summary": "Fruit, vegetables, coffee, wine, and feed for farmed salmon",
+      "share": "imports_food_agri/imports_goods_customs_total",
+      "body": [
+        "Animal feed and feed ingredients were {imports_animal_feed}, much of it soy and other ingredients for salmon feed."
+      ],
+      "x": 2397,
+      "y": 1570,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "m-chemicals",
+      "variant": "item",
+      "group": "imports",
+      "tone": "violet",
+      "icon": "pill",
+      "title": "Chemicals and medicines",
+      "value": "{imports_chemicals_sitc5}",
+      "summary": "Incl. medicines {imports_pharma}",
+      "share": "imports_chemicals_sitc5/imports_goods_customs_total",
+      "body": [],
+      "x": 2073,
+      "y": 1570,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "m-consumer",
+      "variant": "item",
+      "group": "imports",
+      "tone": "violet",
+      "icon": "shirt",
+      "title": "Clothing and other manufactures",
+      "value": "{imports_misc_manufactures}",
+      "summary": "Clothing and shoes {imports_clothing}, furniture {imports_furniture}",
+      "share": "imports_misc_manufactures/imports_goods_customs_total",
+      "body": [],
+      "x": 1749,
+      "y": 1570,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "m-metals",
+      "variant": "item",
+      "group": "imports",
+      "tone": "violet",
+      "icon": "mountain",
+      "title": "Metals and ores",
+      "value": "{imports_manufactured_by_material}",
+      "summary": "Steel, metal goods, textiles and paper; ores {imports_metal_ores}",
+      "share": "imports_manufactured_by_material/imports_goods_customs_total",
+      "body": [],
+      "x": 2721,
+      "y": 1350,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "m-fuel",
+      "variant": "item",
+      "group": "imports",
+      "tone": "violet",
+      "icon": "fuel",
+      "title": "Fuels",
+      "value": "{imports_fuel}",
+      "summary": "Diesel, petrol and other refined products",
+      "share": "imports_fuel/imports_goods_customs_total",
+      "body": [
+        "A big oil exporter still imports most of its refined fuel."
+      ],
+      "x": 1749,
+      "y": 1790,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "m-services",
+      "variant": "item",
+      "group": "imports",
+      "tone": "violet",
+      "icon": "briefcase",
+      "title": "Services",
+      "value": "{imports_services}",
+      "summary": "More than Norway sells: travel, IT, business services",
+      "share": "imports_services/imports_goods_services",
+      "body": [],
+      "x": 2073,
+      "y": 1790,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "m-travel",
+      "variant": "item",
+      "group": "imports",
+      "tone": "violet",
+      "icon": "plane",
+      "title": "Travel abroad",
+      "value": "{svc_imp_travel}",
+      "summary": "Norwegians' spending on trips abroad",
+      "share": "svc_imp_travel/imports_services",
+      "body": [
+        "Twice what foreign visitors spend in Norway ({exports_tourism})."
+      ],
+      "x": 2397,
+      "y": 1790,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "m-ict",
+      "variant": "item",
+      "group": "imports",
+      "tone": "violet",
+      "icon": "cloud",
+      "title": "IT services and cloud",
+      "value": "{svc_imp_ict}",
+      "summary": "Cloud, software and IT services from abroad",
+      "share": "svc_imp_ict/imports_services",
+      "body": [
+        "Up {ict_services_imports_growth} on 2024 for information services alone."
+      ],
+      "x": 2721,
+      "y": 1790,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "m-business",
+      "variant": "item",
+      "group": "imports",
+      "tone": "violet",
+      "icon": "briefcase",
+      "title": "Business services",
+      "value": "{svc_imp_business}",
+      "summary": "Consulting, legal, technical and R&D services",
+      "share": "svc_imp_business/imports_services",
+      "body": [],
+      "x": 1749,
+      "y": 2010,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-housing",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "house",
+      "title": "Housing and energy",
+      "value": "{cons_housing}",
+      "summary": "Rent, the rent owners would pay themselves, electricity and heating",
+      "share": "cons_housing/private_consumption",
+      "body": [
+        "Dwelling services, rent paid and the rent owners would pay themselves, were {cons_dwelling_services}. Homes are heated with electricity, so power prices matter. Mortgage interest is not consumption."
+      ],
+      "x": -1160,
+      "y": 31,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-transport",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "car",
+      "title": "Transport",
+      "value": "{cons_transport}",
+      "summary": "Buying and running cars, mostly electric now, public transport, flights",
+      "share": "cons_transport/private_consumption",
+      "body": [],
+      "x": -836,
+      "y": 31,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-food",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "shopping-cart",
+      "title": "Food and drink",
+      "value": "{cons_food_bev}",
+      "summary": "Groceries; prices are high behind farm tariffs",
+      "share": "cons_food_bev/private_consumption",
+      "body": [],
+      "x": -512,
+      "y": 31,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-abroad",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "plane",
+      "title": "Spending abroad",
+      "value": "{cons_abroad}",
+      "summary": "Norwegians' spending on trips and shopping across the border",
+      "share": "cons_abroad/private_consumption",
+      "body": [],
+      "x": -1160,
+      "y": 251,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-recreation",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "ticket",
+      "title": "Recreation and culture",
+      "value": "{cons_recreation}",
+      "summary": "Sport, cabins and boats, culture, pets, package holidays",
+      "share": "cons_recreation/private_consumption",
+      "body": [],
+      "x": -836,
+      "y": 251,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-restaurants",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "utensils",
+      "title": "Restaurants and hotels",
+      "value": "{cons_restaurants_hotels}",
+      "summary": "Eating out, cafés, hotels",
+      "share": "cons_restaurants_hotels/private_consumption",
+      "body": [],
+      "x": -512,
+      "y": 251,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-communications",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "smartphone",
+      "title": "Phones, internet, streaming",
+      "value": "{cons_communications}",
+      "summary": "Devices, subscriptions and software",
+      "share": "cons_communications/private_consumption",
+      "body": [],
+      "x": -1160,
+      "y": 471,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-personal",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "sparkles",
+      "title": "Personal care and other",
+      "value": "{cons_personal_care}",
+      "summary": "Hairdressers, toiletries, kindergarten and care fees, other services",
+      "share": "cons_personal_care/private_consumption",
+      "body": [],
+      "x": -836,
+      "y": 471,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-furniture",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "sofa",
+      "title": "Home furnishings",
+      "value": "{cons_furniture}",
+      "summary": "Furniture, appliances, tools, cleaning",
+      "share": "cons_furniture/private_consumption",
+      "body": [],
+      "x": -512,
+      "y": 471,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-finance",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "umbrella",
+      "title": "Insurance and finance",
+      "value": "{cons_finance_insurance}",
+      "summary": "Insurance premiums and bank charges",
+      "share": "cons_finance_insurance/private_consumption",
+      "body": [],
+      "x": -1160,
+      "y": 691,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-clothing",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "shirt",
+      "title": "Clothing and footwear",
+      "value": "{cons_clothing_footwear}",
+      "summary": "Almost all imported",
+      "share": "cons_clothing_footwear/private_consumption",
+      "body": [],
+      "x": -836,
+      "y": 691,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-health",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "pill",
+      "title": "Health, out of pocket",
+      "value": "{cons_health}",
+      "summary": "Medicines, dentists and patient fees",
+      "share": "cons_health/private_consumption",
+      "body": [],
+      "x": -512,
+      "y": 691,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-alcohol",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "wine",
+      "title": "Alcohol and tobacco",
+      "value": "{cons_alcohol_tobacco}",
+      "summary": "Wine and spirits are sold only at Vinmonopolet, the state monopoly",
+      "share": "cons_alcohol_tobacco/private_consumption",
+      "body": [],
+      "x": -1160,
+      "y": 911,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "s-education",
+      "variant": "item",
+      "group": "spending",
+      "tone": "blue",
+      "icon": "book-open",
+      "title": "Education",
+      "value": "{cons_education}",
+      "summary": "Courses and private tuition; public schools and universities are free",
+      "share": "cons_education/private_consumption",
+      "body": [],
+      "x": -836,
+      "y": 911,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "h-owners",
+      "variant": "item",
+      "group": "mortgages",
+      "tone": "amber",
+      "icon": "house",
+      "title": "Homeowners",
+      "value": "{owner_population_share}",
+      "summary": "of people live in a home their household owns",
+      "body": [
+        "{owner_with_mortgage_share} of people live in an owned home with a mortgage and {owner_no_mortgage_share} without one. Owning is the norm from early adulthood; parents often help with the down payment.",
+        "Owners estimate their homes are worth {owner_home_value_avg} on average."
+      ],
+      "x": -1256,
+      "y": 1335,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "h-coop",
+      "variant": "item",
+      "group": "mortgages",
+      "tone": "amber",
+      "icon": "building",
+      "title": "Housing co-operatives",
+      "value": "{coop_common_costs_avg}",
+      "summary": "a year in common costs for the average co-op flat (borettslag)",
+      "body": [
+        "Many flats, especially in cities, are owned through housing co-operatives: the buyer owns a share, and the co-op holds a shared loan paid off through monthly common costs. Co-op flats are worth {coop_home_value_avg} on average, by their owners' estimate."
+      ],
+      "x": -932,
+      "y": 1335,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "h-rental",
+      "variant": "item",
+      "group": "mortgages",
+      "tone": "amber",
+      "icon": "key",
+      "title": "Renters",
+      "value": "{renter_population_share}",
+      "summary": "of people rent, almost all from private landlords at market rents",
+      "body": [
+        "Public housing is small. Renters pay {renters_housing_cost_avg} a year in housing costs on average, and {renters_housing_costs_burdensome_share} find them very burdensome, against {housing_costs_burdensome_share} of all households."
+      ],
+      "x": -608,
+      "y": 1335,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "h-debt",
+      "variant": "item",
+      "group": "mortgages",
+      "tone": "amber",
+      "icon": "banknote",
+      "title": "Mortgage debt",
+      "value": "{household_housing_debt}",
+      "summary": "owed at the end of 2025, {household_housing_debt_pct_mainland_gdp} of mainland GDP",
+      "body": [
+        "Owners with a mortgage owe {owner_mortgage_remaining_avg} on average. Only {households_without_mortgage_share} of all households have no mortgage, and {households_mortgage_over_3m_share} owe more than NOK 3 million."
+      ],
+      "x": -1256,
+      "y": 1555,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "h-variable",
+      "variant": "item",
+      "group": "mortgages",
+      "tone": "amber",
+      "icon": "percent",
+      "title": "Floating rates",
+      "value": "{mortgage_variable_rate_share_stock}",
+      "summary": "of mortgage debt is at a floating rate",
+      "body": [
+        "Only {mortgage_fixed_over_5y_share} is fixed for more than five years. The average mortgage rate was {mortgage_rate_outstanding_q4_2025} at the end of 2025."
+      ],
+      "x": -932,
+      "y": 1555,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "h-new",
+      "variant": "item",
+      "group": "mortgages",
+      "tone": "amber",
+      "icon": "trending-up",
+      "title": "New borrowing",
+      "value": "{household_net_new_borrowing}",
+      "summary": "more household debt at the end of 2025 than a year earlier, up {household_debt_growth_2025}",
+      "body": [
+        "Net of repayments. Gross new mortgage lending is not published in the official statistics."
+      ],
+      "x": -608,
+      "y": 1555,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "h-rules",
+      "variant": "item",
+      "group": "mortgages",
+      "tone": "amber",
+      "icon": "scale",
+      "title": "Borrowing rules",
+      "value": "{max_ltv_rule}",
+      "summary": "of a home's value is the most a buyer can borrow since January 2025",
+      "body": [
+        "The lending regulation also caps total debt at {max_dti_rule} gross income and requires borrowers to withstand a rate {stress_test_pp} points higher. Banks may break the rules for {flex_quota_pct} of loans each quarter."
+      ],
+      "x": -1256,
+      "y": 1775,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "h-costs",
+      "variant": "item",
+      "group": "mortgages",
+      "tone": "amber",
+      "icon": "calculator",
+      "title": "Mortgage payments",
+      "value": "{owner_interest_and_instalments_month}",
+      "summary": "in interest and repayments for the average homeowner",
+      "body": [
+        "That is {owner_interest_paid_avg} of interest and {owner_instalments_avg} of repayments a year. {owner_interest_only_share} of owners pay interest only. {housing_cost_over_40pct_share} of households spend more than 40% of income on housing."
+      ],
+      "x": -932,
+      "y": 1775,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "h-prices",
+      "variant": "item",
+      "group": "mortgages",
+      "tone": "amber",
+      "icon": "chart-line",
+      "title": "Home prices",
+      "value": "{house_price_change_2025}",
+      "summary": "rise in prices of existing homes in 2025; Oslo {house_price_change_oslo_2025}",
+      "body": [
+        "Prices are up {house_price_since_2015} since 2015."
+      ],
+      "x": -608,
+      "y": 1775,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "h-relief",
+      "variant": "item",
+      "group": "mortgages",
+      "tone": "amber",
+      "icon": "receipt",
+      "title": "Interest deduction",
+      "value": "{interest_deduction_value_2025}",
+      "summary": "of tax relief on interest, our estimate for 2025",
+      "body": [
+        "{interest_deduction_people_2025} people deducted {interest_deduction_amount_2025} of interest from their taxable income, at {interest_deduction_rate}. The relief covers all debt, not just mortgages."
+      ],
+      "x": -1256,
+      "y": 1995,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "h-build",
+      "variant": "item",
+      "group": "mortgages",
+      "tone": "amber",
+      "icon": "hammer",
+      "title": "New homes",
+      "value": "{dwellings_completed_2025}",
+      "summary": "homes completed in 2025, down from 2024; {dwellings_permits_2025} permitted",
+      "body": [],
+      "x": -932,
+      "y": 1995,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "h-credit",
+      "variant": "item",
+      "group": "mortgages",
+      "tone": "amber",
+      "icon": "building-2",
+      "title": "Bank credit to property",
+      "value": "{credit_real_estate_2025}",
+      "summary": "lent to real estate firms and developers, December 2025",
+      "body": [
+        "{credit_real_estate_share_2025} of all bank lending to businesses."
+      ],
+      "x": -608,
+      "y": 1995,
+      "w": 300,
+      "h": 196
+    },
+    {
+      "id": "ai-fund",
+      "lens": "ai",
+      "variant": "item",
+      "tone": "blue",
+      "icon": "rocket",
+      "title": "The oil fund's AI stakes",
+      "eyebrow": "AI impact · money in",
+      "x": 2420,
+      "y": -330,
+      "value": "{gpfg_ai_big7}",
+      "summary": "held by the fund in NVIDIA, Apple, Microsoft, Alphabet, TSMC, Broadcom and Meta at the end of 2025",
+      "body": [
+        "Norway's biggest bet on AI is abroad. The oil fund owns about {gpfg_ownership_global} of every listed company, and technology was {gpfg_tech_share_equity} of its shares: {gpfg_tech_holdings}. Its holding in NVIDIA alone was {gpfg_nvidia}, in Microsoft {gpfg_microsoft} and in Alphabet {gpfg_alphabet}.",
+        "These seven holdings are worth {gpfg_ai_big7_pct_gdp} of Norway's GDP. Their dividends flow into the fund, and through the fiscal rule a share of the fund's value reaches the budget each year.",
+        "Fund data from NBIM's 2025 annual report."
+      ],
+      "stats": [
+        {
+          "label": "Technology shares",
+          "value": "{gpfg_tech_holdings}"
+        },
+        {
+          "label": "NVIDIA",
+          "value": "{gpfg_nvidia}"
+        },
+        {
+          "label": "Microsoft",
+          "value": "{gpfg_microsoft}"
+        },
+        {
+          "label": "Alphabet",
+          "value": "{gpfg_alphabet}"
+        },
+        {
+          "label": "TSMC",
+          "value": "{gpfg_tsmc}"
+        }
+      ]
+    },
+    {
+      "id": "ai-datacentres",
+      "lens": "ai",
+      "variant": "item",
+      "tone": "violet",
+      "icon": "server",
+      "title": "Cloud, chips and data centres",
+      "eyebrow": "AI impact · money out and in",
+      "x": 2744,
+      "y": -330,
+      "value": "{ict_services_imports}",
+      "summary": "of IT and cloud services bought abroad in 2025, up {ict_services_imports_growth}",
+      "body": [
+        "AI tools arrive mostly as services from US cloud and software firms: Norway imported {ict_services_imports} of information services in 2025, and computers, phones and telecom gear worth {hightech_goods_imports}.",
+        "Cheap, clean hydropower is also drawing data centres north. In July 2025 OpenAI, Nscale and Aker announced Stargate Norway near Narvik, planned at {stargate_norway_mw} megawatts and {stargate_norway_gpus} NVIDIA GPUs, with about {stargate_initial_investment} committed for the first phase (company announcement and press reports)."
+      ],
+      "stats": [
+        {
+          "label": "IT services imported",
+          "value": "{ict_services_imports}"
+        },
+        {
+          "label": "Computer, phone and telecom imports",
+          "value": "{hightech_goods_imports}"
+        },
+        {
+          "label": "Stargate Norway, planned MW",
+          "value": "{stargate_norway_mw}",
+          "note": "industry data"
+        },
+        {
+          "label": "First-phase investment",
+          "value": "{stargate_initial_investment}",
+          "note": "industry data"
+        }
+      ]
+    }
+  ],
+  "about": {
+    "intro": [
+      "A map of how money moves through the Norwegian economy: between households, businesses, government and its oil fund, banks and the rest of the world, and down into the budget, industries, trade, household spending and homes.",
+      "Figures are for 2025 unless marked and come from official open data, mostly Statistics Norway's StatBank, Norges Bank, the Ministry of Finance and Eurostat. Click any box or flow to see its sources."
+    ],
+    "sources": [
+      {
+        "name": "SSB · Final expenditure and GDP (09189)",
+        "url": "https://data.ssb.no/api/v0/en/table/09189",
+        "what": "GDP, Mainland Norway, consumption, investment, exports and imports"
+      },
+      {
+        "name": "SSB · Production and wages by industry (09170, 09174)",
+        "url": "https://data.ssb.no/api/v0/en/table/09174",
+        "what": "Value added, employment and wages by industry"
+      },
+      {
+        "name": "SSB · General government revenue and expenditure (14668)",
+        "url": "https://data.ssb.no/api/v0/en/table/14668",
+        "what": "Taxes by type, benefits, purchases, surplus"
+      },
+      {
+        "name": "SSB · General government expenditure by function (14669)",
+        "url": "https://data.ssb.no/api/v0/en/table/14669",
+        "what": "Budget by function, split into wages, purchases, benefits and subsidies"
+      },
+      {
+        "name": "SSB · Net cash flow from petroleum activities (11012)",
+        "url": "https://data.ssb.no/api/v0/en/table/11012",
+        "what": "Petroleum taxes, SDFI, Equinor dividend"
+      },
+      {
+        "name": "Ministry of Finance · National Budget 2026, fiscal policy",
+        "url": "https://www.regjeringen.no/contentassets/6b87b3bf3f2d43cc813e09630547cc9c/engelsk_kap_3.1.pdf",
+        "what": "Structural non-oil deficit and the fiscal rule"
+      },
+      {
+        "name": "NBIM · Government Pension Fund Global annual report 2025",
+        "url": "https://www.nbim.no/en/news-and-insights/reports/2025/annual-report-2025/web-report-annual-report-2025/",
+        "what": "Fund value, return, holdings"
+      },
+      {
+        "name": "Norges Bank · Exchange rates and policy rate",
+        "url": "https://data.norges-bank.no/api/data/EXR/B.USD.NOK.SP?startPeriod=2025-01-01&endPeriod=2025-12-31&format=csv&locale=en",
+        "what": "USD/NOK average 2025, policy rate"
+      },
+      {
+        "name": "SSB · Current account and external trade (09401, 08804, 08809)",
+        "url": "https://data.ssb.no/api/v0/en/table/09401",
+        "what": "Current account, services by type, goods by product and partner"
+      },
+      {
+        "name": "SSB · Household consumption by purpose (14656)",
+        "url": "https://data.ssb.no/api/v0/en/table/14656",
+        "what": "Household spending, 2025"
+      },
+      {
+        "name": "SSB · Credit, interest rates and financial accounts (06718, 10648, 10788)",
+        "url": "https://data.ssb.no/api/v0/en/table/10648",
+        "what": "Household and business debt, floating-rate share, interest rates"
+      },
+      {
+        "name": "Eurostat · Input-output table 2023, Norway (naio_10_cp1750)",
+        "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/naio_10_cp1750?geo=NO&unit=MIO_NAC&stk_flow=DOM&time=2023",
+        "what": "Ripple effects: import content, value added, wages, jobs"
+      },
+      {
+        "name": "Ministry of Finance · KVARTS and NORA multipliers (working paper 2026/2)",
+        "url": "https://www.regjeringen.no/contentassets/4555aa40fc5247de9473e99a5452fdfd/2026_2-virkninger-av-finanspolitikken-i-de-makrookonomiske-modellene-kvarts-og-nora.pdf",
+        "what": "Fiscal multipliers"
+      }
+    ],
+    "caveats": [
+      "The government accounts include the oil fund. Its interest and dividends and the state's petroleum income are government revenue, which is why government runs a large surplus while the budget relies on money from the fund.",
+      "The budget by function (SSB, COFOG) and the fiscal rule (Ministry of Finance) measure different things: one is accrual national accounts for all government, the other the state budget's cash spending of oil money, adjusted for the business cycle.",
+      "Fund spending for 2025 is the Ministry's October 2025 estimate; the May 2026 outturn could not be fetched.",
+      "Mainland Norway leaves out oil and gas extraction, pipelines and ocean shipping. Shares of mainland GDP are often more meaningful than shares of total GDP.",
+      "Ripple effects come from the 2023 input-output table; AI exposure and the what-if are our estimates. Stargate Norway figures are company data.",
+      "Gross new mortgage lending is not published; the map shows the net change in household debt."
+    ]
+  },
+  "edges": [
+    {
+      "id": "benefits",
+      "from": "government:left@0.25",
+      "to": "households:top@0.3",
+      "label": [
+        "benefits {social_transfers_to_households};",
+        "public pay {compensation_of_employees_general_government}"
+      ],
+      "labelAt": 0.3,
+      "value": [
+        "social_transfers_to_households",
+        "compensation_of_employees_general_government"
+      ]
+    },
+    {
+      "id": "household-taxes",
+      "from": "households:top@0.75",
+      "to": "government:left@0.75",
+      "label": [
+        "income tax and National Insurance",
+        "contributions {household_direct_taxes_and_contributions}"
+      ],
+      "labelAt": 0.3,
+      "value": "household_direct_taxes_and_contributions"
+    },
+    {
+      "id": "purchases",
+      "from": "government:right@0.25",
+      "to": "businesses:top@0.7",
+      "label": [
+        "buys {government_purchases_from_businesses};",
+        "care and medicines bought {social_transfers_in_kind_purchased}"
+      ],
+      "labelAt": 0.7,
+      "value": [
+        "government_purchases_from_businesses",
+        "social_transfers_in_kind_purchased"
+      ]
+    },
+    {
+      "id": "business-taxes",
+      "from": "businesses:top@0.25",
+      "to": "government:right@0.75",
+      "label": [
+        "employers' contributions {payroll_tax};",
+        "VAT {vat}; corporate tax {corporate_tax}"
+      ],
+      "labelAt": 0.7,
+      "value": [
+        "payroll_tax",
+        "vat",
+        "corporate_tax"
+      ]
+    },
+    {
+      "id": "spending",
+      "from": "households:right@0.25",
+      "to": "businesses:left@0.25",
+      "label": [
+        "spending",
+        "{private_consumption}"
+      ],
+      "labelAt": 0.32,
+      "value": "private_consumption"
+    },
+    {
+      "id": "wages",
+      "from": "businesses:left@0.75",
+      "to": "households:right@0.75",
+      "label": [
+        "pay {compensation_of_employees_business_sector};",
+        "profits and rent"
+      ],
+      "labelAt": 0.32,
+      "value": "compensation_of_employees_business_sector"
+    },
+    {
+      "id": "interest",
+      "from": "households:bottom@0.75",
+      "to": "banks:left@0.3",
+      "label": [
+        "interest",
+        "{household_interest_paid}"
+      ],
+      "labelAt": 0.45,
+      "value": "household_interest_paid"
+    },
+    {
+      "id": "loans",
+      "from": "banks:left@0.75",
+      "to": "households:bottom@0.3",
+      "label": [
+        "net new borrowing",
+        "{household_net_new_borrowing}"
+      ],
+      "labelAt": 0.55,
+      "value": "household_net_new_borrowing"
+    },
+    {
+      "id": "public-debt",
+      "from": "government:bottom@0.7",
+      "to": "banks:top@0.7",
+      "label": [
+        "interest {government_interest_payments_total};",
+        "debt {gross_public_debt}"
+      ],
+      "labelAt": 0.75,
+      "value": "government_interest_payments_total"
+    },
+    {
+      "id": "business-credit",
+      "from": "banks:right@0.2",
+      "to": "businesses:bottom@0.25",
+      "both": true,
+      "label": [
+        "bank credit {business_bank_credit};",
+        "bonds, shares, interest"
+      ],
+      "labelAt": 0.4,
+      "labelOffset": [
+        10,
+        -46
+      ]
+    },
+    {
+      "id": "trade",
+      "from": "businesses:bottom@0.7",
+      "to": "rest-of-world:top@0.7",
+      "both": true,
+      "tone": "violet",
+      "label": [
+        "exports {exports_goods_services};",
+        "imports {imports_goods_services}"
+      ],
+      "labelAt": 0.5,
+      "value": "imports_goods_services",
+      "valueBack": "exports_goods_services"
+    },
+    {
+      "id": "fdi",
+      "from": "rest-of-world:left@0.5",
+      "to": "banks:right@0.6",
+      "tone": "violet",
+      "label": [
+        "direct investment",
+        "{fdi_into_country} in; {country_fdi_abroad} out"
+      ],
+      "labelAt": 0.5
+    },
+    {
+      "id": "oil-cash",
+      "from": "businesses:top@0.5",
+      "to": "f-cashflow:bottom@0.5",
+      "tone": "amber",
+      "label": [
+        "oil and gas money to the state",
+        "{petroleum_net_cash_flow}"
+      ],
+      "labelAt": 0.55,
+      "value": "petroleum_net_cash_flow"
+    },
+    {
+      "id": "withdrawal",
+      "from": "f-withdrawal:bottom@0.5",
+      "to": "government:top@0.8",
+      "tone": "amber",
+      "label": [
+        "from the fund to the budget",
+        "{transfer_from_gpfg}"
+      ],
+      "labelAt": 0.5,
+      "value": "transfer_from_gpfg"
+    },
+    {
+      "id": "fund-returns",
+      "from": "rest-of-world:right@0.5",
+      "to": "f-income:right@0.5",
+      "tone": "violet",
+      "bend": 900,
+      "label": [
+        "fund interest and dividends",
+        "{gpfg_income_total}"
+      ],
+      "labelAt": 0.5,
+      "value": "gpfg_income_total"
+    },
+    {
+      "id": "fund-in",
+      "from": "f-cashflow",
+      "to": "f-fund",
+      "kind": "detail",
+      "reveal": true,
+      "label": [
+        "all saved in the fund"
+      ]
+    },
+    {
+      "id": "fund-out",
+      "from": "f-fund",
+      "to": "f-withdrawal",
+      "kind": "detail",
+      "reveal": true,
+      "label": [
+        "about 3% a year"
+      ]
+    },
+    {
+      "id": "fund-abroad",
+      "from": "f-fund:right@0.5",
+      "to": "rest-of-world:right@0.2",
+      "kind": "detail",
+      "reveal": true,
+      "tone": "violet",
+      "bend": 700,
+      "label": [
+        "invested only abroad"
+      ]
+    },
+    {
+      "id": "oiljobs-cash",
+      "from": "f-oiljobs",
+      "to": "f-cashflow",
+      "kind": "detail",
+      "reveal": true,
+      "label": [
+        "78% tax on profits"
+      ]
+    },
+    {
+      "id": "gas-europe",
+      "from": "f-gas",
+      "to": "x-gas",
+      "kind": "detail",
+      "reveal": true,
+      "label": [
+        "the same gas"
+      ]
+    },
+    {
+      "id": "budget-detail",
+      "from": "government:top@0.3",
+      "to": "budget:bottom",
+      "kind": "detail",
+      "label": "spends {budget_total}"
+    },
+    {
+      "id": "industries-detail",
+      "from": "businesses:right",
+      "to": "industries:left",
+      "kind": "detail",
+      "label": [
+        "value added",
+        "{va_total}"
+      ]
+    },
+    {
+      "id": "exports-detail",
+      "from": "rest-of-world:bottom@0.3",
+      "to": "exports:top@0.75",
+      "kind": "detail",
+      "label": [
+        "buys from Norway",
+        "{exports_goods_services}"
+      ]
+    },
+    {
+      "id": "imports-detail",
+      "from": "rest-of-world:bottom@0.7",
+      "to": "imports:top@0.25",
+      "kind": "detail",
+      "label": [
+        "sells to Norway",
+        "{imports_goods_services}"
+      ]
+    },
+    {
+      "id": "cr-detail",
+      "from": "banks:right@0.85",
+      "to": "industries:bottom@0.3",
+      "kind": "detail",
+      "label": [
+        "credit to firms {credit_total_business_2025}, Dec 2025"
+      ],
+      "labelAt": 0.82
+    },
+    {
+      "id": "mg-hh",
+      "from": "households:bottom@0.12",
+      "to": "mortgages:right@0.12",
+      "kind": "detail",
+      "label": [
+        "homes and mortgages"
+      ]
+    },
+    {
+      "id": "mg-hh-spend",
+      "from": "households:left@0.5",
+      "to": "spending:right@0.45",
+      "kind": "detail",
+      "label": [
+        "spends {private_consumption}"
+      ]
+    },
+    {
+      "id": "b-welfare-to-households",
+      "from": "b-welfare:bottom@0.25",
+      "to": "households:top@0.5",
+      "reveal": true,
+      "label": [
+        "wages {split_welfare_wages}",
+        "benefits {split_welfare_transfers_households}"
+      ],
+      "value": [
+        "split_welfare_wages",
+        "split_welfare_transfers_households"
+      ]
+    },
+    {
+      "id": "b-welfare-to-businesses",
+      "from": "b-welfare:bottom@0.6",
+      "to": "businesses:top@0.45",
+      "reveal": true,
+      "label": [
+        "purchases {split_welfare_purchases}",
+        "subsidies {split_welfare_transfers_business}"
+      ],
+      "value": [
+        "split_welfare_purchases",
+        "split_welfare_transfers_business"
+      ]
+    },
+    {
+      "id": "b-health-to-households",
+      "from": "b-health:bottom@0.25",
+      "to": "households:top@0.5",
+      "reveal": true,
+      "label": [
+        "wages {split_health_wages}",
+        "benefits {split_health_transfers_households}"
+      ],
+      "value": [
+        "split_health_wages",
+        "split_health_transfers_households"
+      ]
+    },
+    {
+      "id": "b-health-to-businesses",
+      "from": "b-health:bottom@0.6",
+      "to": "businesses:top@0.45",
+      "reveal": true,
+      "label": [
+        "purchases {split_health_purchases}",
+        "subsidies {split_health_transfers_business}"
+      ],
+      "value": [
+        "split_health_purchases",
+        "split_health_transfers_business"
+      ]
+    },
+    {
+      "id": "b-education-to-households",
+      "from": "b-education:bottom@0.25",
+      "to": "households:top@0.5",
+      "reveal": true,
+      "label": [
+        "wages {split_education_wages}",
+        "benefits {split_education_transfers_households}"
+      ],
+      "value": [
+        "split_education_wages",
+        "split_education_transfers_households"
+      ]
+    },
+    {
+      "id": "b-education-to-businesses",
+      "from": "b-education:bottom@0.6",
+      "to": "businesses:top@0.45",
+      "reveal": true,
+      "label": [
+        "purchases {split_education_purchases}",
+        "subsidies {split_education_transfers_business}"
+      ],
+      "value": [
+        "split_education_purchases",
+        "split_education_transfers_business"
+      ]
+    },
+    {
+      "id": "b-admin-to-households",
+      "from": "b-admin:bottom@0.25",
+      "to": "households:top@0.5",
+      "reveal": true,
+      "label": [
+        "wages {split_public_order_wages}",
+        "benefits {split_public_order_transfers_households}"
+      ],
+      "value": [
+        "split_public_order_wages",
+        "split_public_order_transfers_households"
+      ]
+    },
+    {
+      "id": "b-admin-to-businesses",
+      "from": "b-admin:bottom@0.6",
+      "to": "businesses:top@0.45",
+      "reveal": true,
+      "label": [
+        "purchases {split_public_order_purchases}",
+        "subsidies {split_public_order_transfers_business}"
+      ],
+      "value": [
+        "split_public_order_purchases",
+        "split_public_order_transfers_business"
+      ]
+    },
+    {
+      "id": "b-economic-to-households",
+      "from": "b-economic:bottom@0.25",
+      "to": "households:top@0.5",
+      "reveal": true,
+      "label": [
+        "wages {split_infrastructure_wages}",
+        "benefits {split_infrastructure_transfers_households}"
+      ],
+      "value": [
+        "split_infrastructure_wages",
+        "split_infrastructure_transfers_households"
+      ]
+    },
+    {
+      "id": "b-economic-to-businesses",
+      "from": "b-economic:bottom@0.6",
+      "to": "businesses:top@0.45",
+      "reveal": true,
+      "label": [
+        "purchases {split_infrastructure_purchases}",
+        "subsidies {split_infrastructure_transfers_business}"
+      ],
+      "value": [
+        "split_infrastructure_purchases",
+        "split_infrastructure_transfers_business"
+      ]
+    },
+    {
+      "id": "b-other-to-households",
+      "from": "b-other:bottom@0.25",
+      "to": "households:top@0.5",
+      "reveal": true,
+      "label": [
+        "wages {split_other_wages}",
+        "benefits {split_other_transfers_households}"
+      ],
+      "value": [
+        "split_other_wages",
+        "split_other_transfers_households"
+      ]
+    },
+    {
+      "id": "b-other-to-businesses",
+      "from": "b-other:bottom@0.6",
+      "to": "businesses:top@0.45",
+      "reveal": true,
+      "label": [
+        "purchases {split_other_purchases}",
+        "subsidies {split_other_transfers_business}"
+      ],
+      "value": [
+        "split_other_purchases",
+        "split_other_transfers_business"
+      ]
+    },
+    {
+      "id": "b-defense-to-households",
+      "from": "b-defense:bottom@0.25",
+      "to": "households:top@0.5",
+      "reveal": true,
+      "label": [
+        "wages {split_defense_wages}",
+        "benefits {split_defense_transfers_households}"
+      ],
+      "value": [
+        "split_defense_wages",
+        "split_defense_transfers_households"
+      ]
+    },
+    {
+      "id": "b-defense-to-businesses",
+      "from": "b-defense:bottom@0.6",
+      "to": "businesses:top@0.45",
+      "reveal": true,
+      "label": [
+        "purchases {split_defense_purchases}",
+        "subsidies {split_defense_transfers_business}"
+      ],
+      "value": [
+        "split_defense_purchases",
+        "split_defense_transfers_business"
+      ]
+    },
+    {
+      "id": "b-defense-abroad",
+      "from": "b-defense:bottom@0.85",
+      "to": "rest-of-world",
+      "reveal": true,
+      "showFor": "from",
+      "tone": "violet",
+      "label": [
+        "aid to Ukraine {split_defense_other}"
+      ],
+      "value": "split_defense_other"
+    },
+    {
+      "id": "b-admin-abroad",
+      "from": "b-admin:bottom@0.85",
+      "to": "rest-of-world",
+      "reveal": true,
+      "showFor": "from",
+      "tone": "violet",
+      "label": [
+        "aid and contributions {split_public_order_other}"
+      ],
+      "value": "split_public_order_other"
+    },
+    {
+      "id": "b-interest-to-banks",
+      "from": "b-interest:bottom@0.45",
+      "to": "banks:top@0.5",
+      "reveal": true,
+      "label": [
+        "interest {split_interest_interest}"
+      ],
+      "value": "split_interest_interest"
+    },
+    {
+      "id": "b-health-care",
+      "from": "b-health:bottom@0.85",
+      "to": "i-public",
+      "reveal": true,
+      "kind": "detail",
+      "label": [
+        "visits and medicines {split_health_in_kind_care}"
+      ]
+    },
+    {
+      "id": "b-welfare-care",
+      "from": "b-welfare:bottom@0.85",
+      "to": "i-public",
+      "reveal": true,
+      "kind": "detail",
+      "label": [
+        "private kindergartens and care {split_welfare_in_kind_care}"
+      ]
+    },
+    {
+      "id": "wb-i-oil",
+      "from": "i-oil",
+      "to": "households",
+      "reveal": true,
+      "showFor": "from",
+      "label": [
+        "wages {wagebill_oil_gas}",
+        "{empjobs_oil_gas} employees"
+      ],
+      "value": "wagebill_oil_gas"
+    },
+    {
+      "id": "cr-i-oil",
+      "from": "banks",
+      "to": "i-oil",
+      "reveal": true,
+      "showFor": "to",
+      "kind": "detail",
+      "tone": "gray",
+      "label": [
+        "bank credit {credit_oil_gas_2025}, Dec 2025"
+      ]
+    },
+    {
+      "id": "wb-i-hightech",
+      "from": "i-hightech",
+      "to": "households",
+      "reveal": true,
+      "showFor": "from",
+      "label": [
+        "wages {wagebill_hightech}",
+        "{empjobs_hightech} employees"
+      ],
+      "value": "wagebill_hightech"
+    },
+    {
+      "id": "wb-i-public",
+      "from": "i-public",
+      "to": "households",
+      "reveal": true,
+      "showFor": "from",
+      "label": [
+        "wages {wagebill_public_services}",
+        "{empjobs_public_services} employees"
+      ],
+      "value": "wagebill_public_services"
+    },
+    {
+      "id": "wb-i-manufacturing",
+      "from": "i-manufacturing",
+      "to": "households",
+      "reveal": true,
+      "showFor": "from",
+      "label": [
+        "wages {wagebill_manufacturing}",
+        "{empjobs_manufacturing} employees"
+      ],
+      "value": "wagebill_manufacturing"
+    },
+    {
+      "id": "cr-i-manufacturing",
+      "from": "banks",
+      "to": "i-manufacturing",
+      "reveal": true,
+      "showFor": "to",
+      "kind": "detail",
+      "tone": "gray",
+      "label": [
+        "bank credit {credit_industry_2025}, Dec 2025"
+      ]
+    },
+    {
+      "id": "wb-i-business",
+      "from": "i-business",
+      "to": "households",
+      "reveal": true,
+      "showFor": "from",
+      "label": [
+        "wages {wagebill_business_services}",
+        "{empjobs_business_services} employees"
+      ],
+      "value": "wagebill_business_services"
+    },
+    {
+      "id": "cr-i-business",
+      "from": "banks",
+      "to": "i-business",
+      "reveal": true,
+      "showFor": "to",
+      "kind": "detail",
+      "tone": "gray",
+      "label": [
+        "bank credit {credit_services_other_2025}, Dec 2025"
+      ]
+    },
+    {
+      "id": "wb-i-wholesale",
+      "from": "i-wholesale",
+      "to": "households",
+      "reveal": true,
+      "showFor": "from",
+      "label": [
+        "wages {wagebill_wholesale_retail}",
+        "{empjobs_wholesale_retail} employees"
+      ],
+      "value": "wagebill_wholesale_retail"
+    },
+    {
+      "id": "cr-i-wholesale",
+      "from": "banks",
+      "to": "i-wholesale",
+      "reveal": true,
+      "showFor": "to",
+      "kind": "detail",
+      "tone": "gray",
+      "label": [
+        "bank credit {credit_wholesale_retail_2025}, Dec 2025"
+      ]
+    },
+    {
+      "id": "wb-i-realestate",
+      "from": "i-realestate",
+      "to": "households",
+      "reveal": true,
+      "showFor": "from",
+      "label": [
+        "wages {wagebill_real_estate}",
+        "{empjobs_real_estate} employees"
+      ],
+      "value": "wagebill_real_estate"
+    },
+    {
+      "id": "cr-i-realestate",
+      "from": "banks",
+      "to": "i-realestate",
+      "reveal": true,
+      "showFor": "to",
+      "kind": "detail",
+      "tone": "gray",
+      "label": [
+        "bank credit {credit_real_estate_2025}, Dec 2025"
+      ]
+    },
+    {
+      "id": "wb-i-infocomm",
+      "from": "i-infocomm",
+      "to": "households",
+      "reveal": true,
+      "showFor": "from",
+      "label": [
+        "wages {wagebill_info_comm}",
+        "{empjobs_info_comm} employees"
+      ],
+      "value": "wagebill_info_comm"
+    },
+    {
+      "id": "cr-i-infocomm",
+      "from": "banks",
+      "to": "i-infocomm",
+      "reveal": true,
+      "showFor": "to",
+      "kind": "detail",
+      "tone": "gray",
+      "label": [
+        "bank credit {credit_ict_2025}, Dec 2025"
+      ]
+    },
+    {
+      "id": "wb-i-construction",
+      "from": "i-construction",
+      "to": "households",
+      "reveal": true,
+      "showFor": "from",
+      "label": [
+        "wages {wagebill_construction}",
+        "{empjobs_construction} employees"
+      ],
+      "value": "wagebill_construction"
+    },
+    {
+      "id": "cr-i-construction",
+      "from": "banks",
+      "to": "i-construction",
+      "reveal": true,
+      "showFor": "to",
+      "kind": "detail",
+      "tone": "gray",
+      "label": [
+        "bank credit {credit_construction_2025}, Dec 2025"
+      ]
+    },
+    {
+      "id": "wb-i-transport",
+      "from": "i-transport",
+      "to": "households",
+      "reveal": true,
+      "showFor": "from",
+      "label": [
+        "wages {wagebill_transport}",
+        "{empjobs_transport} employees"
+      ],
+      "value": "wagebill_transport"
+    },
+    {
+      "id": "cr-i-transport",
+      "from": "banks",
+      "to": "i-transport",
+      "reveal": true,
+      "showFor": "to",
+      "kind": "detail",
+      "tone": "gray",
+      "label": [
+        "bank credit {credit_transport_2025}, Dec 2025"
+      ]
+    },
+    {
+      "id": "wb-i-finance",
+      "from": "i-finance",
+      "to": "households",
+      "reveal": true,
+      "showFor": "from",
+      "label": [
+        "wages {wagebill_finance}",
+        "{empjobs_finance} employees"
+      ],
+      "value": "wagebill_finance"
+    },
+    {
+      "id": "wb-i-energy",
+      "from": "i-energy",
+      "to": "households",
+      "reveal": true,
+      "showFor": "from",
+      "label": [
+        "wages {wagebill_energy_water}",
+        "{empjobs_energy_water} employees"
+      ],
+      "value": "wagebill_energy_water"
+    },
+    {
+      "id": "cr-i-energy",
+      "from": "banks",
+      "to": "i-energy",
+      "reveal": true,
+      "showFor": "to",
+      "kind": "detail",
+      "tone": "gray",
+      "label": [
+        "bank credit {credit_energy_water_2025}, Dec 2025"
+      ]
+    },
+    {
+      "id": "wb-i-accommodation",
+      "from": "i-accommodation",
+      "to": "households",
+      "reveal": true,
+      "showFor": "from",
+      "label": [
+        "wages {wagebill_accommodation_food}",
+        "{empjobs_accommodation_food} employees"
+      ],
+      "value": "wagebill_accommodation_food"
+    },
+    {
+      "id": "cr-i-accommodation",
+      "from": "banks",
+      "to": "i-accommodation",
+      "reveal": true,
+      "showFor": "to",
+      "kind": "detail",
+      "tone": "gray",
+      "label": [
+        "bank credit {credit_accommodation_2025}, Dec 2025"
+      ]
+    },
+    {
+      "id": "wb-i-seafood",
+      "from": "i-seafood",
+      "to": "households",
+      "reveal": true,
+      "showFor": "from",
+      "label": [
+        "wages {wagebill_fishing_aquaculture}",
+        "{empjobs_fishing_aquaculture} employees"
+      ],
+      "value": "wagebill_fishing_aquaculture"
+    },
+    {
+      "id": "cr-i-seafood",
+      "from": "banks",
+      "to": "i-seafood",
+      "reveal": true,
+      "showFor": "to",
+      "kind": "detail",
+      "tone": "gray",
+      "label": [
+        "bank credit {credit_fishing_aquaculture_2025}, Dec 2025"
+      ]
+    },
+    {
+      "id": "wb-i-agriculture",
+      "from": "i-agriculture",
+      "to": "households",
+      "reveal": true,
+      "showFor": "from",
+      "label": [
+        "wages {wagebill_agriculture}",
+        "{empjobs_agriculture} employees"
+      ],
+      "value": "wagebill_agriculture"
+    },
+    {
+      "id": "cr-i-agriculture",
+      "from": "banks",
+      "to": "i-agriculture",
+      "reveal": true,
+      "showFor": "to",
+      "kind": "detail",
+      "tone": "gray",
+      "label": [
+        "bank credit {credit_agriculture_2025}, Dec 2025"
+      ]
+    },
+    {
+      "id": "wb-i-other",
+      "from": "i-other",
+      "to": "households",
+      "reveal": true,
+      "showFor": "from",
+      "label": [
+        "wages {wagebill_other}",
+        "{empjobs_other} employees"
+      ],
+      "value": "wagebill_other"
+    },
+    {
+      "id": "link-gov-public",
+      "from": "government",
+      "to": "i-public",
+      "kind": "detail",
+      "reveal": true,
+      "label": [
+        "pays for most public services"
+      ]
+    },
+    {
+      "id": "link-banks-finance",
+      "from": "banks",
+      "to": "i-finance",
+      "kind": "detail",
+      "reveal": true,
+      "label": [
+        "the same firms"
+      ]
+    },
+    {
+      "id": "link-economic-construction",
+      "from": "b-economic:bottom@0.8",
+      "to": "i-construction",
+      "kind": "detail",
+      "reveal": true,
+      "label": [
+        "roads, tunnels and rail"
+      ]
+    },
+    {
+      "id": "link-infocomm-hightech",
+      "from": "i-infocomm",
+      "to": "i-hightech",
+      "kind": "detail",
+      "reveal": true,
+      "label": [
+        "overlaps"
+      ]
+    },
+    {
+      "id": "link-oil-fund",
+      "from": "i-oil",
+      "to": "f-oiljobs",
+      "kind": "detail",
+      "reveal": true,
+      "label": [
+        "the same fields"
+      ]
+    },
+    {
+      "id": "trade-link-i-oil-x-gas",
+      "from": "i-oil",
+      "to": "x-gas",
+      "reveal": true,
+      "tone": "violet",
+      "labelAt": 0.86,
+      "label": [
+        "natural gas {exports_natural_gas}"
+      ],
+      "value": "exports_natural_gas"
+    },
+    {
+      "id": "trade-link-i-oil-x-oil",
+      "from": "i-oil",
+      "to": "x-oil",
+      "reveal": true,
+      "tone": "violet",
+      "labelAt": 0.86,
+      "label": [
+        "crude oil {exports_crude_oil}"
+      ],
+      "value": "exports_crude_oil"
+    },
+    {
+      "id": "trade-link-i-seafood-x-fish",
+      "from": "i-seafood",
+      "to": "x-fish",
+      "reveal": true,
+      "tone": "violet",
+      "labelAt": 0.86,
+      "label": [
+        "seafood {exports_fish}"
+      ],
+      "value": "exports_fish"
+    },
+    {
+      "id": "trade-link-i-manufacturing-x-metals",
+      "from": "i-manufacturing",
+      "to": "x-metals",
+      "reveal": true,
+      "tone": "violet",
+      "labelAt": 0.86,
+      "label": [
+        "aluminium and metals {exports_metals}"
+      ],
+      "value": "exports_metals"
+    },
+    {
+      "id": "trade-link-i-manufacturing-x-machinery",
+      "from": "i-manufacturing",
+      "to": "x-machinery",
+      "reveal": true,
+      "tone": "violet",
+      "labelAt": 0.86,
+      "label": [
+        "machinery {exports_machinery_transport}"
+      ],
+      "value": "exports_machinery_transport"
+    },
+    {
+      "id": "trade-link-i-manufacturing-x-chemicals",
+      "from": "i-manufacturing",
+      "to": "x-chemicals",
+      "reveal": true,
+      "tone": "violet",
+      "labelAt": 0.86,
+      "label": [
+        "chemicals {exports_chemicals_sitc5}"
+      ],
+      "value": "exports_chemicals_sitc5"
+    },
+    {
+      "id": "trade-link-i-energy-x-power",
+      "from": "i-energy",
+      "to": "x-power",
+      "reveal": true,
+      "tone": "violet",
+      "labelAt": 0.86,
+      "label": [
+        "electricity {exports_electricity}"
+      ],
+      "value": "exports_electricity"
+    },
+    {
+      "id": "trade-link-i-transport-x-shipping",
+      "from": "i-transport",
+      "to": "x-shipping",
+      "reveal": true,
+      "tone": "violet",
+      "labelAt": 0.86,
+      "label": [
+        "shipping {svc_exp_shipping}"
+      ],
+      "value": "svc_exp_shipping"
+    },
+    {
+      "id": "trade-link-i-business-x-business",
+      "from": "i-business",
+      "to": "x-business",
+      "reveal": true,
+      "tone": "violet",
+      "labelAt": 0.86,
+      "label": [
+        "business services {svc_exp_business}"
+      ],
+      "value": "svc_exp_business"
+    },
+    {
+      "id": "trade-link-i-infocomm-x-ict",
+      "from": "i-infocomm",
+      "to": "x-ict",
+      "reveal": true,
+      "tone": "violet",
+      "labelAt": 0.86,
+      "label": [
+        "IT and telecom services {svc_exp_ict}"
+      ],
+      "value": "svc_exp_ict"
+    },
+    {
+      "id": "trade-link-i-construction-x-construction",
+      "from": "i-construction",
+      "to": "x-construction",
+      "reveal": true,
+      "tone": "violet",
+      "labelAt": 0.86,
+      "label": [
+        "installation and repairs {svc_exp_construction}"
+      ],
+      "value": "svc_exp_construction"
+    },
+    {
+      "id": "link-accommodation-tourism",
+      "from": "i-accommodation",
+      "to": "x-tourism",
+      "kind": "detail",
+      "reveal": true,
+      "label": [
+        "hotels and restaurants"
+      ]
+    },
+    {
+      "id": "link-food-fish",
+      "from": "m-food",
+      "to": "x-fish",
+      "kind": "detail",
+      "reveal": true,
+      "label": [
+        "feed for farmed salmon"
+      ]
+    },
+    {
+      "id": "link-metals-ores",
+      "from": "m-metals",
+      "to": "x-metals",
+      "kind": "detail",
+      "reveal": true,
+      "label": [
+        "ores and alumina for the smelters"
+      ]
+    },
+    {
+      "id": "trade-link-households-m-travel",
+      "from": "s-abroad",
+      "to": "m-travel",
+      "kind": "detail",
+      "reveal": true,
+      "label": [
+        "the same money"
+      ]
+    },
+    {
+      "id": "sp-s-housing",
+      "from": "s-housing",
+      "to": "i-realestate",
+      "reveal": true,
+      "showFor": "from",
+      "label": [
+        "{cons_housing}"
+      ],
+      "value": "cons_housing"
+    },
+    {
+      "id": "sp-s-food",
+      "from": "s-food",
+      "to": "i-wholesale",
+      "reveal": true,
+      "showFor": "from",
+      "label": [
+        "{cons_food_bev}"
+      ],
+      "value": "cons_food_bev"
+    },
+    {
+      "id": "sp-s-restaurants",
+      "from": "s-restaurants",
+      "to": "i-accommodation",
+      "reveal": true,
+      "showFor": "from",
+      "label": [
+        "{cons_restaurants_hotels}"
+      ],
+      "value": "cons_restaurants_hotels"
+    },
+    {
+      "id": "sp-s-finance",
+      "from": "s-finance",
+      "to": "i-finance",
+      "reveal": true,
+      "showFor": "from",
+      "label": [
+        "{cons_finance_insurance}"
+      ],
+      "value": "cons_finance_insurance"
+    },
+    {
+      "id": "sp-s-recreation",
+      "from": "s-recreation",
+      "to": "i-other",
+      "reveal": true,
+      "showFor": "from",
+      "label": [
+        "{cons_recreation}"
+      ],
+      "value": "cons_recreation"
+    },
+    {
+      "id": "sp-s-health",
+      "from": "s-health",
+      "to": "i-public",
+      "reveal": true,
+      "showFor": "from",
+      "label": [
+        "{cons_health}"
+      ],
+      "value": "cons_health"
+    },
+    {
+      "id": "sp-s-furniture",
+      "from": "s-furniture",
+      "to": "i-wholesale",
+      "reveal": true,
+      "showFor": "from",
+      "label": [
+        "{cons_furniture}"
+      ],
+      "value": "cons_furniture"
+    },
+    {
+      "id": "sp-s-transport",
+      "from": "s-transport",
+      "to": "i-wholesale",
+      "reveal": true,
+      "showFor": "from",
+      "label": [
+        "{cons_transport}"
+      ],
+      "value": "cons_transport"
+    },
+    {
+      "id": "sp-s-personal",
+      "from": "s-personal",
+      "to": "i-other",
+      "reveal": true,
+      "showFor": "from",
+      "label": [
+        "{cons_personal_care}"
+      ],
+      "value": "cons_personal_care"
+    },
+    {
+      "id": "sp-s-communications",
+      "from": "s-communications",
+      "to": "i-infocomm",
+      "reveal": true,
+      "showFor": "from",
+      "label": [
+        "{cons_communications}"
+      ],
+      "value": "cons_communications"
+    },
+    {
+      "id": "sp-s-education",
+      "from": "s-education",
+      "to": "i-public",
+      "reveal": true,
+      "showFor": "from",
+      "label": [
+        "{cons_education}"
+      ],
+      "value": "cons_education"
+    },
+    {
+      "id": "sp-s-alcohol",
+      "from": "s-alcohol",
+      "to": "i-wholesale",
+      "reveal": true,
+      "showFor": "from",
+      "label": [
+        "{cons_alcohol_tobacco}"
+      ],
+      "value": "cons_alcohol_tobacco"
+    },
+    {
+      "id": "sp-s-abroad",
+      "from": "s-abroad",
+      "to": "rest-of-world",
+      "reveal": true,
+      "showFor": "from",
+      "tone": "violet",
+      "label": [
+        "{cons_abroad}"
+      ],
+      "value": "cons_abroad"
+    },
+    {
+      "id": "sp-s-clothing",
+      "from": "s-clothing",
+      "to": "m-consumer",
+      "reveal": true,
+      "showFor": "from",
+      "kind": "detail",
+      "tone": "violet",
+      "label": [
+        "mostly imported"
+      ]
+    },
+    {
+      "id": "mg-banks-new",
+      "from": "banks",
+      "to": "h-new",
+      "reveal": true,
+      "label": [
+        "lends {household_net_new_borrowing} net"
+      ],
+      "value": "household_net_new_borrowing"
+    },
+    {
+      "id": "mg-gov-relief",
+      "from": "government",
+      "to": "h-relief",
+      "kind": "detail",
+      "reveal": true,
+      "label": [
+        "tax relief {interest_deduction_value_2025}"
+      ]
+    },
+    {
+      "id": "mg-coop-banks",
+      "from": "banks",
+      "to": "h-coop",
+      "kind": "detail",
+      "reveal": true,
+      "label": [
+        "lends to co-ops"
+      ]
+    },
+    {
+      "id": "mg-rental-realestate",
+      "from": "h-rental",
+      "to": "i-realestate",
+      "kind": "detail",
+      "reveal": true,
+      "label": [
+        "rent to landlords"
+      ]
+    },
+    {
+      "id": "mg-build-construction",
+      "from": "h-build",
+      "to": "i-construction",
+      "kind": "detail",
+      "reveal": true,
+      "label": [
+        "built by"
+      ]
+    },
+    {
+      "id": "mg-variable-banks",
+      "from": "banks",
+      "to": "h-variable",
+      "kind": "detail",
+      "reveal": true,
+      "label": [
+        "policy rate {policy_rate_year_end}"
+      ]
+    },
+    {
+      "id": "mg-credit-banks",
+      "from": "banks",
+      "to": "h-credit",
+      "kind": "detail",
+      "reveal": true,
+      "label": [
+        "lends to property firms"
+      ]
+    },
+    {
+      "id": "ai-fund-link",
+      "from": "ai-fund:bottom@0.5",
+      "to": "f-fund:top@0.5",
+      "lens": "ai",
+      "tone": "blue",
+      "kind": "detail",
+      "label": [
+        "part of the fund"
+      ]
+    },
+    {
+      "id": "ai-dividends",
+      "from": "rest-of-world:right@0.7",
+      "to": "ai-fund:right@0.6",
+      "lens": "ai",
+      "tone": "blue",
+      "bend": 900,
+      "labelAt": 0.5,
+      "label": [
+        "tech holdings {gpfg_tech_holdings}"
+      ]
+    },
+    {
+      "id": "ai-leak",
+      "from": "i-hightech:top@0.5",
+      "to": "ai-datacentres:bottom@0.5",
+      "lens": "ai",
+      "tone": "violet",
+      "labelAt": 0.6,
+      "label": [
+        "cloud and software bought abroad"
+      ]
+    }
+  ],
+  "lenses": [
+    {
+      "id": "ai",
+      "button": "AI impact",
+      "buttonShort": "AI",
+      "icon": "trending-up-down",
+      "title": "AI in the Norwegian economy",
+      "intro": [
+        "Where AI money comes in, where it spreads, where it leaks abroad, and whose jobs it reaches.",
+        "The cards and flows that carry the story stay lit, and the two cards marked AI exist only here. Industry cards show the share of jobs highly exposed to AI."
+      ],
+      "highlight": {
+        "nodes": [
+          "rest-of-world",
+          "businesses",
+          "households",
+          "government",
+          "banks",
+          "industries",
+          "f-fund",
+          "f-income",
+          "f-rule",
+          "x-ict",
+          "m-electronics",
+          "m-ict"
+        ],
+        "edges": [
+          "fdi",
+          "trade",
+          "wages",
+          "household-taxes",
+          "business-taxes",
+          "withdrawal",
+          "fund-returns",
+          "industries-detail",
+          "exports-detail",
+          "imports-detail",
+          "wb-i-hightech",
+          "wb-i-infocomm",
+          "link-infocomm-hightech",
+          "trade-link-i-infocomm-x-ict"
+        ]
+      },
+      "steps": [
+        {
+          "id": "in",
+          "title": "Money in: the oil fund owns the AI giants",
+          "focus": [
+            "ai-fund",
+            "f-fund",
+            "f-income"
+          ],
+          "body": [
+            "Norway's largest AI exposure is not a start-up but its oil fund. At the end of 2025 it held {gpfg_tech_holdings} of technology shares, {gpfg_tech_share_equity} of its equity portfolio, including {gpfg_nvidia} in NVIDIA and {gpfg_microsoft} in Microsoft.",
+            "The fund returned {gpfg_return_2025} in 2025, much of it from US technology. Under the fiscal rule about 3% of the fund's value may be spent each year, so AI profits abroad reach Norwegian schools and hospitals through the budget."
+          ],
+          "stats": [
+            {
+              "label": "Fund's tech shares",
+              "value": "{gpfg_tech_holdings}"
+            },
+            {
+              "label": "Seven AI giants",
+              "value": "{gpfg_ai_big7}"
+            },
+            {
+              "label": "Fund return, 2025",
+              "value": "{gpfg_return_2025}"
+            },
+            {
+              "label": "Fund spending, 2025",
+              "value": "{structural_nonoil_deficit}"
+            }
+          ]
+        },
+        {
+          "id": "spread",
+          "title": "Spreads: firms using AI",
+          "focus": [
+            "i-hightech",
+            "i-infocomm",
+            "households",
+            "government"
+          ],
+          "body": [
+            "Tech industries added {va_hightech} in 2025; their {empjobs_hightech} employees earned on average {wage_hightech}, against {wage_total} across the economy.",
+            "{ai_firms_using_2025} of Norwegian firms with 10 or more employees used AI in 2025, up from {ai_firms_using_2024} a year earlier and well above the EU's {ai_firms_using_eu_2025}. In information and communication the share was {ai_firms_using_information_communication}.",
+            "Wages come back as income tax and employers' contributions, profits as company tax."
+          ],
+          "stats": [
+            {
+              "label": "Tech value added",
+              "value": "{va_hightech}"
+            },
+            {
+              "label": "Firms using AI, 2025",
+              "value": "{ai_firms_using_2025}"
+            },
+            {
+              "label": "EU average",
+              "value": "{ai_firms_using_eu_2025}"
+            },
+            {
+              "label": "Large firms using AI",
+              "value": "{ai_firms_using_large_2025}"
+            }
+          ]
+        },
+        {
+          "id": "leak",
+          "title": "Leaks: cloud, chips and data centres",
+          "focus": [
+            "ai-datacentres",
+            "m-ict",
+            "m-electronics",
+            "rest-of-world"
+          ],
+          "body": [
+            "AI arrives mostly as a service. Norway bought {ict_services_imports} of information and IT services abroad in 2025, up {ict_services_imports_growth}, and imported computers, phones and telecom gear worth {hightech_goods_imports}.",
+            "Hydropower and a cool climate also bring AI investment in: Stargate Norway near Narvik is planned at {stargate_norway_mw} megawatts (company announcement)."
+          ],
+          "stats": [
+            {
+              "label": "IT services imported",
+              "value": "{ict_services_imports}"
+            },
+            {
+              "label": "Computer and phone imports",
+              "value": "{hightech_goods_imports}"
+            },
+            {
+              "label": "Stargate Norway, MW",
+              "value": "{stargate_norway_mw}",
+              "note": "industry data"
+            }
+          ]
+        },
+        {
+          "id": "jobs",
+          "title": "Jobs: who is exposed",
+          "focus": [
+            "industries"
+          ],
+          "body": [
+            "By our estimate {ai_exposed_share_total} of workers, about {ai_exposed_persons_total} people, are in jobs highly exposed to AI. For most AI is more likely to help: {ai_helped_share_total} of all workers are likely helped and {ai_replace_share_total}, about {ai_replace_persons_total}, are exposed with a real risk of replacement.",
+            "Exposure is highest in information and communication ({ai_exposure_info_comm}) and finance ({ai_exposure_finance}), lowest in agriculture and fishing ({ai_exposure_agriculture}) and construction ({ai_exposure_construction}). Oil and gas ({ai_exposure_oil_gas}) employs many engineers."
+          ],
+          "stats": [
+            {
+              "label": "Workers in exposed jobs",
+              "value": "{ai_exposed_persons_total}",
+              "note": "estimate"
+            },
+            {
+              "label": "Likely helped",
+              "value": "{ai_helped_persons_total}",
+              "note": "estimate"
+            },
+            {
+              "label": "At risk of replacement",
+              "value": "{ai_replace_persons_total}",
+              "note": "estimate"
+            },
+            {
+              "label": "Firms using AI",
+              "value": "{ai_firms_using_2025}"
+            }
+          ]
+        }
+      ],
+      "scenario": {
+        "title": "What if AI pays off",
+        "label": "Output gain in AI-exposed jobs",
+        "max": 5,
+        "step": 0.25,
+        "body": [
+          "Suppose AI lets people in exposed jobs produce more in the same hours. For comparison, studies reviewed by Sweden's Konjunkturinstitutet put AI's boost to productivity growth between {ai_productivity_low} and {ai_productivity_high}, and the OECD at {ai_productivity_oecd_low} to {ai_productivity_oecd_high}. None of these is a forecast for Norway."
+        ],
+        "sectors": [
+          {
+            "node": "i-manufacturing",
+            "va": "va_manufacturing",
+            "exposure": "ai_exposure_manufacturing",
+            "wagebill": "wagebill_manufacturing"
+          },
+          {
+            "node": "i-construction",
+            "va": "va_construction",
+            "exposure": "ai_exposure_construction",
+            "wagebill": "wagebill_construction"
+          },
+          {
+            "node": "i-wholesale",
+            "va": "va_wholesale_retail",
+            "exposure": "ai_exposure_trade",
+            "wagebill": "wagebill_wholesale_retail"
+          },
+          {
+            "node": "i-accommodation",
+            "va": "va_accommodation_food",
+            "exposure": "ai_exposure_trade",
+            "wagebill": "wagebill_accommodation_food"
+          },
+          {
+            "node": "i-infocomm",
+            "va": "va_info_comm",
+            "exposure": "ai_exposure_info_comm",
+            "wagebill": "wagebill_info_comm"
+          },
+          {
+            "node": "i-finance",
+            "va": "va_finance",
+            "exposure": "ai_exposure_finance",
+            "wagebill": "wagebill_finance"
+          },
+          {
+            "node": "i-business",
+            "va": "va_business_services",
+            "exposure": "ai_exposure_other",
+            "wagebill": "wagebill_business_services"
+          },
+          {
+            "node": "i-transport",
+            "va": "va_transport",
+            "exposure": "ai_exposure_other",
+            "wagebill": "wagebill_transport"
+          },
+          {
+            "node": "i-energy",
+            "va": "va_energy_water",
+            "exposure": "ai_exposure_other",
+            "wagebill": "wagebill_energy_water"
+          },
+          {
+            "node": "i-other",
+            "va": "va_other",
+            "exposure": "ai_exposure_other",
+            "wagebill": "wagebill_other"
+          },
+          {
+            "node": "i-agriculture",
+            "va": "va_agriculture",
+            "exposure": "ai_exposure_agriculture",
+            "wagebill": "wagebill_agriculture"
+          },
+          {
+            "node": "i-seafood",
+            "va": "va_fishing_aquaculture",
+            "exposure": "ai_exposure_agriculture",
+            "wagebill": "wagebill_fishing_aquaculture"
+          },
+          {
+            "node": "i-oil",
+            "va": "va_oil_gas",
+            "exposure": "ai_exposure_oil_gas",
+            "wagebill": "wagebill_oil_gas",
+            "overlap": true
+          }
+        ],
+        "incomeTaxRate": [
+          "income_tax_on_wages",
+          "compensation_of_employees_total"
+        ],
+        "corporateTaxRate": [
+          "corporate_tax",
+          "operating_surplus_mainland"
+        ],
+        "importContent": "io_import_content_industry_it_services",
+        "domesticValueAdded": "io_domestic_va_share_industry_it_services",
+        "targets": {
+          "wages": "households",
+          "tax": "government",
+          "profits": "businesses",
+          "imports": "ai-datacentres"
+        },
+        "note": "A scenario, not a forecast: one year, first round only. It leaves out job losses, prices and who captures the gain. Several industries share one exposure estimate (trade with hotels and restaurants; transport, business services, energy and other services together; agriculture with fishing). The wage part uses wages and salaries without employers' contributions; the company-tax rate uses mainland operating surplus (petroleum profits are taxed separately). Oil and gas is shown but left out of the totals, as are real estate, public services and tech."
+      },
+      "method": [
+        "Exposure: our estimate. No Norwegian agency publishes AI exposure by industry, so we apply the IMF's occupation framework (managers, professionals, technicians and clerks are highly exposed; clerks, business and ICT professionals and ICT technicians are at risk of replacement) to Eurostat's 2025 Labour Force Survey for Norway by industry and occupation: {ai_exposed_share_total} of workers in all. Norway's survey sample is small, many cells are suppressed and counted as zero, so industry shares are understated.",
+        "Exposure measures what AI could technically do, not what it will do to jobs.",
+        "Firms using AI: Eurostat's ICT survey of enterprises (10+ employees) for 2025, collected by SSB.",
+        "Oil-fund holdings: NBIM's 2025 annual report. Stargate Norway: company announcement and press reports, marked Industry data.",
+        "What-if: extra value added = gain × exposed share × the industry's 2025 value added. The wage part follows each industry's wages and salaries ÷ value added; the rest is profit. Taxes use average rates (income tax ÷ compensation of employees; company tax ÷ mainland operating surplus). Extra imports use the import content of IT services (input-output table 2023).",
+        "Figures marked Estimate are derived here; Industry data comes from non-official sources. Everything else is official."
+      ],
+      "overlays": {
+        "i-manufacturing": {
+          "bar": "ai_exposure_manufacturing",
+          "barText": "{ai_exposure_manufacturing} of jobs highly exposed",
+          "stats": [
+            {
+              "label": "Workers in highly exposed jobs",
+              "value": "{ai_exposed_persons_manufacturing}",
+              "note": "estimate"
+            },
+            {
+              "label": "Exposed and at risk of replacement",
+              "value": "{ai_replace_manufacturing}",
+              "note": "share of all jobs, estimate"
+            },
+            {
+              "label": "Firms using AI, 2025",
+              "value": "{ai_firms_using_manufacturing}",
+              "note": "Eurostat"
+            }
+          ],
+          "body": []
+        },
+        "i-construction": {
+          "bar": "ai_exposure_construction",
+          "barText": "{ai_exposure_construction} of jobs highly exposed",
+          "stats": [
+            {
+              "label": "Workers in highly exposed jobs",
+              "value": "{ai_exposed_persons_construction}",
+              "note": "estimate"
+            },
+            {
+              "label": "Exposed and at risk of replacement",
+              "value": "{ai_replace_construction}",
+              "note": "share of all jobs, estimate"
+            },
+            {
+              "label": "Firms using AI, 2025",
+              "value": "{ai_firms_using_construction}",
+              "note": "Eurostat"
+            }
+          ],
+          "body": []
+        },
+        "i-wholesale": {
+          "bar": "ai_exposure_trade",
+          "barText": "{ai_exposure_trade} of jobs highly exposed",
+          "stats": [
+            {
+              "label": "Workers in highly exposed jobs",
+              "value": "{ai_exposed_persons_trade}",
+              "note": "estimate"
+            },
+            {
+              "label": "Exposed and at risk of replacement",
+              "value": "{ai_replace_trade}",
+              "note": "share of all jobs, estimate"
+            },
+            {
+              "label": "Firms using AI, 2025",
+              "value": "{ai_firms_using_wholesale_retail}",
+              "note": "Eurostat"
+            }
+          ],
+          "body": []
+        },
+        "i-accommodation": {
+          "bar": "ai_exposure_trade",
+          "barText": "{ai_exposure_trade} of jobs highly exposed",
+          "stats": [
+            {
+              "label": "Workers in highly exposed jobs",
+              "value": "{ai_exposed_persons_trade}",
+              "note": "estimate"
+            },
+            {
+              "label": "Exposed and at risk of replacement",
+              "value": "{ai_replace_trade}",
+              "note": "share of all jobs, estimate"
+            },
+            {
+              "label": "Firms using AI, 2025",
+              "value": "{ai_firms_using_accommodation_food}",
+              "note": "Eurostat"
+            }
+          ],
+          "body": [
+            "Shares one estimate with trade (NACE G and I together)."
+          ]
+        },
+        "i-infocomm": {
+          "bar": "ai_exposure_info_comm",
+          "barText": "{ai_exposure_info_comm} of jobs highly exposed",
+          "stats": [
+            {
+              "label": "Workers in highly exposed jobs",
+              "value": "{ai_exposed_persons_info_comm}",
+              "note": "estimate"
+            },
+            {
+              "label": "Exposed and at risk of replacement",
+              "value": "{ai_replace_info_comm}",
+              "note": "share of all jobs, estimate"
+            },
+            {
+              "label": "Firms using AI, 2025",
+              "value": "{ai_firms_using_information_communication}",
+              "note": "Eurostat"
+            }
+          ],
+          "body": []
+        },
+        "i-finance": {
+          "bar": "ai_exposure_finance",
+          "barText": "{ai_exposure_finance} of jobs highly exposed",
+          "stats": [
+            {
+              "label": "Workers in highly exposed jobs",
+              "value": "{ai_exposed_persons_finance}",
+              "note": "estimate"
+            },
+            {
+              "label": "Exposed and at risk of replacement",
+              "value": "{ai_replace_finance}",
+              "note": "share of all jobs, estimate"
+            }
+          ],
+          "body": []
+        },
+        "i-business": {
+          "bar": "ai_exposure_other",
+          "barText": "{ai_exposure_other} of jobs highly exposed",
+          "stats": [
+            {
+              "label": "Workers in highly exposed jobs",
+              "value": "{ai_exposed_persons_other}",
+              "note": "estimate"
+            },
+            {
+              "label": "Exposed and at risk of replacement",
+              "value": "{ai_replace_other}",
+              "note": "share of all jobs, estimate"
+            },
+            {
+              "label": "Firms using AI, 2025",
+              "value": "{ai_firms_using_professional}",
+              "note": "Eurostat"
+            }
+          ],
+          "body": [
+            "Shares one estimate with energy, transport and other services."
+          ]
+        },
+        "i-transport": {
+          "bar": "ai_exposure_other",
+          "barText": "{ai_exposure_other} of jobs highly exposed",
+          "stats": [
+            {
+              "label": "Workers in highly exposed jobs",
+              "value": "{ai_exposed_persons_other}",
+              "note": "estimate"
+            },
+            {
+              "label": "Exposed and at risk of replacement",
+              "value": "{ai_replace_other}",
+              "note": "share of all jobs, estimate"
+            },
+            {
+              "label": "Firms using AI, 2025",
+              "value": "{ai_firms_using_transport}",
+              "note": "Eurostat"
+            }
+          ],
+          "body": [
+            "Shares one estimate with energy, business and other services."
+          ]
+        },
+        "i-energy": {
+          "bar": "ai_exposure_other",
+          "barText": "{ai_exposure_other} of jobs highly exposed",
+          "stats": [
+            {
+              "label": "Workers in highly exposed jobs",
+              "value": "{ai_exposed_persons_other}",
+              "note": "estimate"
+            },
+            {
+              "label": "Exposed and at risk of replacement",
+              "value": "{ai_replace_other}",
+              "note": "share of all jobs, estimate"
+            },
+            {
+              "label": "Firms using AI, 2025",
+              "value": "{ai_firms_using_energy}",
+              "note": "Eurostat"
+            }
+          ],
+          "body": [
+            "Shares one estimate with transport, business and other services."
+          ]
+        },
+        "i-other": {
+          "bar": "ai_exposure_other",
+          "barText": "{ai_exposure_other} of jobs highly exposed",
+          "stats": [
+            {
+              "label": "Workers in highly exposed jobs",
+              "value": "{ai_exposed_persons_other}",
+              "note": "estimate"
+            },
+            {
+              "label": "Exposed and at risk of replacement",
+              "value": "{ai_replace_other}",
+              "note": "share of all jobs, estimate"
+            }
+          ],
+          "body": []
+        },
+        "i-agriculture": {
+          "bar": "ai_exposure_agriculture",
+          "barText": "{ai_exposure_agriculture} of jobs highly exposed",
+          "stats": [
+            {
+              "label": "Workers in highly exposed jobs",
+              "value": "{ai_exposed_persons_agriculture}",
+              "note": "estimate"
+            },
+            {
+              "label": "Exposed and at risk of replacement",
+              "value": "{ai_replace_agriculture}",
+              "note": "share of all jobs, estimate"
+            }
+          ],
+          "body": [
+            "Includes fishing and fish farming. Many survey cells are suppressed, so this is understated."
+          ]
+        },
+        "i-seafood": {
+          "bar": "ai_exposure_agriculture",
+          "barText": "{ai_exposure_agriculture} of jobs highly exposed",
+          "stats": [
+            {
+              "label": "Workers in highly exposed jobs",
+              "value": "{ai_exposed_persons_agriculture}",
+              "note": "estimate"
+            },
+            {
+              "label": "Exposed and at risk of replacement",
+              "value": "{ai_replace_agriculture}",
+              "note": "share of all jobs, estimate"
+            }
+          ],
+          "body": [
+            "Shares one estimate with agriculture and forestry."
+          ]
+        },
+        "i-realestate": {
+          "bar": "ai_exposure_real_estate",
+          "barText": "{ai_exposure_real_estate} of jobs highly exposed",
+          "stats": [
+            {
+              "label": "Workers in highly exposed jobs",
+              "value": "{ai_exposed_persons_real_estate}",
+              "note": "estimate"
+            },
+            {
+              "label": "Exposed and at risk of replacement",
+              "value": "{ai_replace_real_estate}",
+              "note": "share of all jobs, estimate"
+            },
+            {
+              "label": "Firms using AI, 2025",
+              "value": "{ai_firms_using_real_estate}",
+              "note": "Eurostat"
+            }
+          ],
+          "body": [
+            "Left out of the what-if totals: most value added here is imputed rent, which AI does not change."
+          ]
+        },
+        "i-public": {
+          "bar": "ai_exposure_public_services",
+          "barText": "{ai_exposure_public_services} of jobs highly exposed",
+          "stats": [
+            {
+              "label": "Workers in highly exposed jobs",
+              "value": "{ai_exposed_persons_public_services}",
+              "note": "estimate"
+            },
+            {
+              "label": "Exposed and at risk of replacement",
+              "value": "{ai_replace_public_services}",
+              "note": "share of all jobs, estimate"
+            }
+          ],
+          "body": [
+            "Most exposed jobs here are teachers, doctors and nurses, whom AI is more likely to help than replace. Left out of the what-if totals: public services are measured by what they cost, so time AI saves here does not show up as GDP."
+          ]
+        },
+        "i-oil": {
+          "bar": "ai_exposure_oil_gas",
+          "barText": "{ai_exposure_oil_gas} of jobs highly exposed",
+          "stats": [
+            {
+              "label": "Workers in highly exposed jobs",
+              "value": "{ai_exposed_persons_oil_gas}",
+              "note": "estimate"
+            },
+            {
+              "label": "Exposed and at risk of replacement",
+              "value": "{ai_replace_oil_gas}",
+              "note": "share of all jobs, estimate"
+            }
+          ],
+          "body": [
+            "Engineers and other professionals are a large share of oil jobs. Shown but left out of the what-if totals: oil and gas value added is mostly resource rent, so a productivity gain in exposed jobs would not scale with it."
+          ]
+        },
+        "i-hightech": {
+          "bar": "ai_exposure_info_comm",
+          "barText": "{ai_exposure_info_comm} of jobs highly exposed (information and communication)",
+          "stats": [
+            {
+              "label": "Firms using AI in the ICT sector",
+              "value": "{ai_firms_using_ict_sector}",
+              "note": "Eurostat"
+            }
+          ],
+          "body": [
+            "Overlaps information and communication; left out of the what-if totals."
+          ]
+        },
+        "households": {
+          "bar": "ai_exposed_share_total",
+          "barText": "{ai_exposed_persons_total} workers in AI-exposed jobs · {ai_exposed_share_total}",
+          "body": [
+            "By our estimate, following the IMF's method, {ai_exposed_share_total} of workers are in jobs highly exposed to AI. For most, AI is more likely to help: {ai_helped_share_total} of all workers are likely helped and {ai_replace_share_total} are exposed with a real risk of replacement.",
+            "Women are more exposed than men ({ai_exposed_share_women} against {ai_exposed_share_men}), because more of them work as teachers, nurses and administrators."
+          ],
+          "stats": [
+            {
+              "label": "Workers in exposed jobs",
+              "value": "{ai_exposed_persons_total}",
+              "note": "estimate"
+            },
+            {
+              "label": "Likely helped",
+              "value": "{ai_helped_persons_total}",
+              "note": "estimate"
+            },
+            {
+              "label": "At risk of replacement",
+              "value": "{ai_replace_persons_total}",
+              "note": "estimate"
+            },
+            {
+              "label": "Wages in exposed jobs",
+              "value": "{ai_exposed_wagebill_total}",
+              "note": "estimate"
+            }
+          ]
+        },
+        "government": {
+          "barText": "Owns {gpfg_tech_holdings} of tech shares through the oil fund",
+          "body": [
+            "The state is exposed to AI mostly as an investor: technology was {gpfg_tech_share_equity} of the oil fund's shares at the end of 2025. If AI profits keep rising, so do the fund and the 3% that may be spent each year; if AI shares fall, the budget feels it a year later."
+          ],
+          "stats": [
+            {
+              "label": "Fund's technology shares",
+              "value": "{gpfg_tech_holdings}"
+            },
+            {
+              "label": "Share of the fund's shares",
+              "value": "{gpfg_tech_share_equity}"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

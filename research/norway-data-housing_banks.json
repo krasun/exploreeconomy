@@ -1,0 +1,783 @@
+{
+ "area": "housing_banks",
+ "figures": {
+  "policy_rate_year_end": {
+   "label": "Norges Bank policy rate, end-2025",
+   "value": 4.0,
+   "unit": "percent",
+   "basis": "Key policy rate (sight deposit rate) at 31 Dec 2025",
+   "source": "Norges Bank, interest rates API, series IR B.KPRA.SD.R",
+   "url": "https://data.norges-bank.no/api/data/IR/B.KPRA.SD.R?startPeriod=2024-12-01&endPeriod=2025-12-31&format=csv&locale=en",
+   "note": "Cut from 4.5% to 4.25% on 20 June and to 4.0% on 19 September 2025.",
+   "derived": false,
+   "tier": "official"
+  },
+  "policy_rate_start_2025": {
+   "label": "Policy rate, start of 2025",
+   "value": 4.5,
+   "unit": "percent",
+   "basis": "1 Jan 2025",
+   "source": "Norges Bank, IR B.KPRA.SD.R",
+   "url": "https://data.norges-bank.no/api/data/IR/B.KPRA.SD.R?startPeriod=2024-12-01&endPeriod=2025-12-31&format=csv&locale=en",
+   "derived": false,
+   "tier": "official"
+  },
+  "policy_rate_avg_2025": {
+   "label": "Policy rate, 2025 average",
+   "value": 4.29,
+   "unit": "percent",
+   "basis": "Average of 251 business days",
+   "source": "Norges Bank, IR B.KPRA.SD.R",
+   "url": "https://data.norges-bank.no/api/data/IR/B.KPRA.SD.R?startPeriod=2024-12-01&endPeriod=2025-12-31&format=csv&locale=en",
+   "derived": true,
+   "tier": "official"
+  },
+  "policy_rate_cuts_2025_count": {
+   "label": "Rate cuts in 2025",
+   "value": 2,
+   "unit": "count",
+   "basis": "June and September 2025",
+   "source": "Norges Bank, IR B.KPRA.SD.R",
+   "url": "https://data.norges-bank.no/api/data/IR/B.KPRA.SD.R?startPeriod=2024-12-01&endPeriod=2025-12-31&format=csv&locale=en",
+   "derived": false,
+   "tier": "official"
+  },
+  "household_debt": {
+   "label": "Household debt (loans)",
+   "value": 4788.358,
+   "unit": "LCU_bn",
+   "basis": "Loans owed by households, end-2025, financial accounts",
+   "source": "SSB StatBank table 10788, Financial accounts, stocks at end-2025",
+   "url": "https://data.ssb.no/api/v0/en/table/10788",
+   "derived": false,
+   "tier": "official"
+  },
+  "household_debt_to_income": {
+   "label": "Household debt, % of disposable income",
+   "value": 208.0,
+   "unit": "percent",
+   "basis": "Household loans end-2025 / (disposable income + pension adjustment) 2025",
+   "source": "SSB StatBank table 10788, Financial accounts, stocks at end-2025; table 10799",
+   "url": "https://data.ssb.no/api/v0/en/table/10788",
+   "note": "Norges Bank uses income excluding share dividends, which gives a higher ratio (above 220%).",
+   "derived": true,
+   "tier": "official"
+  },
+  "household_financial_assets": {
+   "label": "Household financial assets",
+   "value": 8242.597,
+   "unit": "LCU_bn",
+   "basis": "End-2025",
+   "source": "SSB StatBank table 10788, Financial accounts, stocks at end-2025",
+   "url": "https://data.ssb.no/api/v0/en/table/10788",
+   "derived": false,
+   "tier": "official"
+  },
+  "household_net_financial_wealth": {
+   "label": "Household net financial assets",
+   "value": 3256.28,
+   "unit": "LCU_bn",
+   "basis": "End-2025",
+   "source": "SSB StatBank table 10788, Financial accounts, stocks at end-2025",
+   "url": "https://data.ssb.no/api/v0/en/table/10788",
+   "derived": false,
+   "tier": "official"
+  },
+  "household_deposits": {
+   "label": "Household bank deposits",
+   "value": 1889.264,
+   "unit": "LCU_bn",
+   "basis": "End-2025",
+   "source": "SSB StatBank table 10788, Financial accounts, stocks at end-2025",
+   "url": "https://data.ssb.no/api/v0/en/table/10788",
+   "derived": false,
+   "tier": "official"
+  },
+  "household_shares": {
+   "label": "Shares held by households",
+   "value": 2334.633,
+   "unit": "LCU_bn",
+   "basis": "Listed and unlisted shares and other equity, end-2025",
+   "source": "SSB StatBank table 10788, Financial accounts, stocks at end-2025",
+   "url": "https://data.ssb.no/api/v0/en/table/10788",
+   "derived": false,
+   "tier": "official"
+  },
+  "household_fund_units": {
+   "label": "Mutual fund units held by households",
+   "value": 742.538,
+   "unit": "LCU_bn",
+   "basis": "End-2025",
+   "source": "SSB StatBank table 10788, Financial accounts, stocks at end-2025",
+   "url": "https://data.ssb.no/api/v0/en/table/10788",
+   "derived": false,
+   "tier": "official"
+  },
+  "household_pension_entitlements": {
+   "label": "Pension entitlements of households",
+   "value": 2410.148,
+   "unit": "LCU_bn",
+   "basis": "Funded occupational pension entitlements, end-2025",
+   "source": "SSB StatBank table 10788, Financial accounts, stocks at end-2025",
+   "url": "https://data.ssb.no/api/v0/en/table/10788",
+   "derived": false,
+   "tier": "official"
+  },
+  "pension_insurance_assets": {
+   "label": "Assets of insurers and pension funds",
+   "value": 3667.699,
+   "unit": "LCU_bn",
+   "basis": "Financial assets of insurance corporations and pension funds, end-2025",
+   "source": "SSB StatBank table 10788, Financial accounts, stocks at end-2025",
+   "url": "https://data.ssb.no/api/v0/en/table/10788",
+   "derived": false,
+   "tier": "official"
+  },
+  "business_debt_financial_accounts": {
+   "label": "Company debt (loans and bonds)",
+   "value": 7534.274,
+   "unit": "LCU_bn",
+   "basis": "Loans and debt securities of non-financial corporations, end-2025, incl. loans from abroad and within groups",
+   "source": "SSB StatBank table 10788, Financial accounts, stocks at end-2025",
+   "url": "https://data.ssb.no/api/v0/en/table/10788",
+   "derived": true,
+   "tier": "official"
+  },
+  "household_debt_c2": {
+   "label": "Household debt to Norwegian lenders",
+   "value": 4659.211,
+   "unit": "LCU_bn",
+   "basis": "Domestic loan debt of households, Dec 2025 (C2)",
+   "source": "SSB StatBank table 06718, Domestic loan debt (credit indicator C2), December",
+   "url": "https://data.ssb.no/api/v0/en/table/06718",
+   "derived": false,
+   "tier": "official"
+  },
+  "household_debt_growth_2025": {
+   "label": "Household debt growth, 2025",
+   "value": 4.7,
+   "unit": "percent",
+   "basis": "C2 households, Dec 2025 vs Dec 2024 (stock change incl. reclassifications)",
+   "source": "SSB StatBank table 06718, Domestic loan debt (credit indicator C2), December",
+   "url": "https://data.ssb.no/api/v0/en/table/06718",
+   "derived": true,
+   "tier": "official"
+  },
+  "household_net_new_borrowing": {
+   "label": "Net new household borrowing, 2025",
+   "value": 209.366,
+   "unit": "LCU_bn",
+   "basis": "Change in household C2 debt, Dec 2024 to Dec 2025",
+   "source": "SSB StatBank table 06718, Domestic loan debt (credit indicator C2), December",
+   "url": "https://data.ssb.no/api/v0/en/table/06718",
+   "note": "Net of repayments; gross new mortgages are not published by SSB.",
+   "derived": true,
+   "tier": "official"
+  },
+  "business_debt": {
+   "label": "Company debt to Norwegian lenders",
+   "value": 2346.701,
+   "unit": "LCU_bn",
+   "basis": "Domestic loan debt of non-financial corporations incl. bonds, Dec 2025 (C2)",
+   "source": "SSB StatBank table 06718, Domestic loan debt (credit indicator C2), December",
+   "url": "https://data.ssb.no/api/v0/en/table/06718",
+   "derived": false,
+   "tier": "official"
+  },
+  "business_debt_growth_2025": {
+   "label": "Company debt growth, 2025",
+   "value": 2.6,
+   "unit": "percent",
+   "basis": "C2 non-financial corporations, Dec 2025 vs Dec 2024",
+   "source": "SSB StatBank table 06718, Domestic loan debt (credit indicator C2), December",
+   "url": "https://data.ssb.no/api/v0/en/table/06718",
+   "derived": true,
+   "tier": "official"
+  },
+  "municipal_debt": {
+   "label": "Municipal debt",
+   "value": 812.237,
+   "unit": "LCU_bn",
+   "basis": "Domestic loan debt of municipalities, Dec 2025 (C2)",
+   "source": "SSB StatBank table 06718, Domestic loan debt (credit indicator C2), December",
+   "url": "https://data.ssb.no/api/v0/en/table/06718",
+   "derived": false,
+   "tier": "official"
+  },
+  "credit_c2_total": {
+   "label": "Total domestic credit to the public (C2)",
+   "value": 7818.148,
+   "unit": "LCU_bn",
+   "basis": "Dec 2025",
+   "source": "SSB StatBank table 06718, Domestic loan debt (credit indicator C2), December",
+   "url": "https://data.ssb.no/api/v0/en/table/06718",
+   "derived": false,
+   "tier": "official"
+  },
+  "credit_growth_c2_2025": {
+   "label": "Credit growth (C2), 12 months to Dec 2025",
+   "value": 4.5,
+   "unit": "percent",
+   "basis": "Transactions-based 12-month growth",
+   "source": "SSB StatBank table 11596",
+   "url": "https://data.ssb.no/api/v0/en/table/11596",
+   "derived": false,
+   "tier": "official"
+  },
+  "state_lending_households": {
+   "label": "Loans from state lending institutions (Husbanken, student loans) to households",
+   "value": 330.836,
+   "unit": "LCU_bn",
+   "basis": "Dec 2025",
+   "source": "SSB StatBank table 09560, Loans by borrower sector",
+   "url": "https://data.ssb.no/api/v0/en/table/09560",
+   "derived": false,
+   "tier": "official"
+  },
+  "bank_credit_households": {
+   "label": "Bank and mortgage-company loans to households",
+   "value": 4165.354,
+   "unit": "LCU_bn",
+   "basis": "Banks, mortgage companies and finance companies, Dec 2025",
+   "source": "SSB StatBank table 09560, Financial corporations: loans by borrower sector, Dec 2025",
+   "url": "https://data.ssb.no/api/v0/en/table/09560",
+   "derived": true,
+   "tier": "official"
+  },
+  "business_bank_credit": {
+   "label": "Bank loans to companies",
+   "value": 1955.833,
+   "unit": "LCU_bn",
+   "basis": "Banks, mortgage companies and finance companies to non-financial corporations, Dec 2025",
+   "source": "SSB StatBank table 09560, Financial corporations: loans by borrower sector, Dec 2025",
+   "url": "https://data.ssb.no/api/v0/en/table/09560",
+   "derived": true,
+   "tier": "official"
+  },
+  "bank_credit_nonfinancial_private": {
+   "label": "Bank loans to households and companies",
+   "value": 6121.187,
+   "unit": "LCU_bn",
+   "basis": "Dec 2025",
+   "source": "SSB StatBank table 09560, Financial corporations: loans by borrower sector, Dec 2025",
+   "url": "https://data.ssb.no/api/v0/en/table/09560",
+   "derived": true,
+   "tier": "official"
+  },
+  "mortgage_company_loans_households": {
+   "label": "Mortgage-company (covered bond) loans to households",
+   "value": 2377.64,
+   "unit": "LCU_bn",
+   "basis": "Dec 2025",
+   "source": "SSB StatBank table 09560, Financial corporations: loans by borrower sector, Dec 2025",
+   "url": "https://data.ssb.no/api/v0/en/table/09560",
+   "derived": false,
+   "tier": "official"
+  },
+  "household_housing_debt": {
+   "label": "Mortgage debt (loans secured on homes)",
+   "value": 3738.5,
+   "unit": "LCU_bn",
+   "basis": "Household loans secured on dwellings, banks and mortgage companies, Q4 2025",
+   "source": "SSB StatBank table 10648, Interest rates and loan amounts by fixed-rate period, complete census, Q4 2025",
+   "url": "https://data.ssb.no/api/v0/en/table/10648",
+   "derived": false,
+   "tier": "official"
+  },
+  "mortgage_variable_rate_share_stock": {
+   "label": "Share of mortgage debt at floating rates",
+   "value": 95.4,
+   "unit": "percent",
+   "basis": "Floating rate (fixed for up to 3 months) / all loans secured on dwellings, Q4 2025",
+   "source": "SSB StatBank table 10648, Interest rates and loan amounts by fixed-rate period, complete census, Q4 2025",
+   "url": "https://data.ssb.no/api/v0/en/table/10648",
+   "note": "3,567,296 / 3,738,500 m NOK.",
+   "derived": true,
+   "tier": "official"
+  },
+  "mortgage_fixed_over_5y_share": {
+   "label": "Share of mortgage debt fixed for over 5 years",
+   "value": 0.5,
+   "unit": "percent",
+   "basis": "Q4 2025",
+   "source": "SSB StatBank table 10648, Interest rates and loan amounts by fixed-rate period, complete census, Q4 2025",
+   "url": "https://data.ssb.no/api/v0/en/table/10648",
+   "derived": true,
+   "tier": "official"
+  },
+  "mortgage_rate_outstanding_q4_2025": {
+   "label": "Average mortgage rate, all loans, Q4 2025",
+   "value": 5.13,
+   "unit": "percent",
+   "basis": "Complete census",
+   "source": "SSB StatBank table 10648, Interest rates and loan amounts by fixed-rate period, complete census, Q4 2025",
+   "url": "https://data.ssb.no/api/v0/en/table/10648",
+   "derived": false,
+   "tier": "official"
+  },
+  "household_housing_debt_pct_gdp": {
+   "label": "Mortgage debt, % of GDP",
+   "value": 66.9,
+   "unit": "percent",
+   "basis": "household_housing_debt / GDP",
+   "source": "SSB StatBank table 10648, Interest rates and loan amounts by fixed-rate period, complete census, Q4 2025",
+   "url": "https://data.ssb.no/api/v0/en/table/10648",
+   "derived": true,
+   "tier": "official"
+  },
+  "household_housing_debt_pct_mainland_gdp": {
+   "label": "Mortgage debt, % of mainland GDP",
+   "value": 84.2,
+   "unit": "percent",
+   "basis": "household_housing_debt / mainland GDP",
+   "source": "SSB StatBank table 10648, Interest rates and loan amounts by fixed-rate period, complete census, Q4 2025",
+   "url": "https://data.ssb.no/api/v0/en/table/10648",
+   "derived": true,
+   "tier": "official"
+  },
+  "mortgage_rate_new_dec_2025": {
+   "label": "New mortgage rate, December 2025",
+   "value": 5.09,
+   "unit": "percent",
+   "basis": "Households, all fixed-rate periods",
+   "source": "SSB StatBank table 10748, Interest rates on new loans secured on dwellings (sample of banks)",
+   "url": "https://data.ssb.no/api/v0/en/table/10748",
+   "derived": false,
+   "tier": "official"
+  },
+  "mortgage_rate_new_jan_2025": {
+   "label": "New mortgage rate, January 2025",
+   "value": 5.68,
+   "unit": "percent",
+   "basis": "Households, all fixed-rate periods",
+   "source": "SSB StatBank table 10748, Interest rates on new loans secured on dwellings (sample of banks)",
+   "url": "https://data.ssb.no/api/v0/en/table/10748",
+   "derived": false,
+   "tier": "official"
+  },
+  "mortgage_rate_outstanding_dec_2025": {
+   "label": "Rate on outstanding mortgages, December 2025",
+   "value": 5.1,
+   "unit": "percent",
+   "basis": "Households, loans secured on dwellings",
+   "source": "SSB StatBank table 10745",
+   "url": "https://data.ssb.no/api/v0/en/table/10745",
+   "derived": false,
+   "tier": "official"
+  },
+  "business_loan_rate_new_dec_2025": {
+   "label": "New loan rate for companies, December 2025",
+   "value": 6.08,
+   "unit": "percent",
+   "basis": "Repayment loans, non-financial corporations",
+   "source": "SSB StatBank table 10729",
+   "url": "https://data.ssb.no/api/v0/en/table/10729",
+   "derived": false,
+   "tier": "official"
+  },
+  "owner_mortgage_remaining_avg": {
+   "label": "Average remaining mortgage of homeowners",
+   "value": 2288.0,
+   "unit": "LCU_thousands",
+   "basis": "All owner households, 2025",
+   "source": "SSB StatBank table 14065, Mortgage and housing expenses for house owners (EU-SILC/housing survey), 2025",
+   "url": "https://data.ssb.no/api/v0/en/table/14065",
+   "derived": false,
+   "tier": "official"
+  },
+  "owner_home_value_avg": {
+   "label": "Average value of owner-occupied homes",
+   "value": 5258.0,
+   "unit": "LCU_thousands",
+   "basis": "Owners' own estimate of sale price, 2025",
+   "source": "SSB StatBank table 14065, Mortgage and housing expenses for house owners (EU-SILC/housing survey), 2025",
+   "url": "https://data.ssb.no/api/v0/en/table/14065",
+   "derived": false,
+   "tier": "official"
+  },
+  "owner_interest_paid_avg": {
+   "label": "Average yearly mortgage interest",
+   "value": 121.2,
+   "unit": "LCU_thousands",
+   "basis": "Owner households, 2025",
+   "source": "SSB StatBank table 14065, Mortgage and housing expenses for house owners (EU-SILC/housing survey), 2025",
+   "url": "https://data.ssb.no/api/v0/en/table/14065",
+   "derived": false,
+   "tier": "official"
+  },
+  "owner_instalments_avg": {
+   "label": "Average yearly mortgage repayment",
+   "value": 65.0,
+   "unit": "LCU_thousands",
+   "basis": "Owner households, 2025",
+   "source": "SSB StatBank table 14065, Mortgage and housing expenses for house owners (EU-SILC/housing survey), 2025",
+   "url": "https://data.ssb.no/api/v0/en/table/14065",
+   "derived": false,
+   "tier": "official"
+  },
+  "owner_interest_and_instalments_month": {
+   "label": "Average monthly interest and repayment",
+   "value": 15519.0,
+   "unit": "LCU_per_month",
+   "basis": "Owner households, 2025, yearly / 12",
+   "source": "SSB StatBank table 14065, Mortgage and housing expenses for house owners (EU-SILC/housing survey), 2025",
+   "url": "https://data.ssb.no/api/v0/en/table/14065",
+   "derived": true,
+   "tier": "official"
+  },
+  "owner_interest_only_share": {
+   "label": "Owners with interest-only mortgages",
+   "value": 6.8,
+   "unit": "percent",
+   "basis": "Share of owner households, 2025",
+   "source": "SSB StatBank table 14065, Mortgage and housing expenses for house owners (EU-SILC/housing survey), 2025",
+   "url": "https://data.ssb.no/api/v0/en/table/14065",
+   "derived": false,
+   "tier": "official"
+  },
+  "owner_housing_cost_avg": {
+   "label": "Average yearly housing costs of owners",
+   "value": 199.9,
+   "unit": "LCU_thousands",
+   "basis": "Incl. interest, repayments, common costs, fees, insurance, power, 2025",
+   "source": "SSB StatBank table 14065, Mortgage and housing expenses for house owners (EU-SILC/housing survey), 2025",
+   "url": "https://data.ssb.no/api/v0/en/table/14065",
+   "derived": false,
+   "tier": "official"
+  },
+  "coop_common_costs_avg": {
+   "label": "Average yearly common costs in housing co-operatives",
+   "value": 72.1,
+   "unit": "LCU_thousands",
+   "basis": "Part-/shareholder households (borettslag), 2025; covers the co-op's shared loan",
+   "source": "SSB StatBank table 14065, Mortgage and housing expenses for house owners (EU-SILC/housing survey), 2025",
+   "url": "https://data.ssb.no/api/v0/en/table/14065",
+   "derived": false,
+   "tier": "official"
+  },
+  "coop_home_value_avg": {
+   "label": "Average value of co-op flats",
+   "value": 4226.0,
+   "unit": "LCU_thousands",
+   "basis": "Owners' estimate, 2025",
+   "source": "SSB StatBank table 14065, Mortgage and housing expenses for house owners (EU-SILC/housing survey), 2025",
+   "url": "https://data.ssb.no/api/v0/en/table/14065",
+   "derived": false,
+   "tier": "official"
+  },
+  "owner_electricity_heating_avg": {
+   "label": "Average yearly electricity and heating cost of owners",
+   "value": 25.2,
+   "unit": "LCU_thousands",
+   "basis": "2025",
+   "source": "SSB StatBank table 14065, Mortgage and housing expenses for house owners (EU-SILC/housing survey), 2025",
+   "url": "https://data.ssb.no/api/v0/en/table/14065",
+   "derived": false,
+   "tier": "official"
+  },
+  "households_without_mortgage_share": {
+   "label": "Households without a mortgage",
+   "value": 47.5,
+   "unit": "percent",
+   "basis": "All households incl. renters, 2025",
+   "source": "SSB StatBank table 14059, Housing costs by tenure status, 2025",
+   "url": "https://data.ssb.no/api/v0/en/table/14059",
+   "derived": false,
+   "tier": "official"
+  },
+  "households_mortgage_over_3m_share": {
+   "label": "Households with a mortgage over NOK 3 million",
+   "value": 14.3,
+   "unit": "percent",
+   "basis": "2025",
+   "source": "SSB StatBank table 14059, Housing costs by tenure status, 2025",
+   "url": "https://data.ssb.no/api/v0/en/table/14059",
+   "derived": false,
+   "tier": "official"
+  },
+  "housing_costs_burdensome_share": {
+   "label": "Households finding housing costs very burdensome",
+   "value": 9.3,
+   "unit": "percent",
+   "basis": "2025",
+   "source": "SSB StatBank table 14059, Housing costs by tenure status, 2025",
+   "url": "https://data.ssb.no/api/v0/en/table/14059",
+   "derived": false,
+   "tier": "official"
+  },
+  "renters_housing_costs_burdensome_share": {
+   "label": "Renters finding housing costs very burdensome",
+   "value": 12.5,
+   "unit": "percent",
+   "basis": "2025",
+   "source": "SSB StatBank table 14059, Housing costs by tenure status, 2025",
+   "url": "https://data.ssb.no/api/v0/en/table/14059",
+   "derived": false,
+   "tier": "official"
+  },
+  "renters_housing_cost_avg": {
+   "label": "Average yearly housing costs of renters",
+   "value": 118.3,
+   "unit": "LCU_thousands",
+   "basis": "2025",
+   "source": "SSB StatBank table 14059, Housing costs by tenure status, 2025",
+   "url": "https://data.ssb.no/api/v0/en/table/14059",
+   "derived": false,
+   "tier": "official"
+  },
+  "housing_cost_over_40pct_share": {
+   "label": "Households spending over 40% of income on housing",
+   "value": 18.5,
+   "unit": "percent",
+   "basis": "2025",
+   "source": "SSB StatBank table 14059, Housing costs by tenure status, 2025",
+   "url": "https://data.ssb.no/api/v0/en/table/14059",
+   "derived": true,
+   "tier": "official"
+  },
+  "owner_population_share": {
+   "label": "People living in a home their household owns",
+   "value": 80.0,
+   "unit": "percent",
+   "basis": "Share of population, 2025",
+   "source": "Eurostat ilc_lvho02 (EU-SILC, SSB), distribution of population by tenure status, 2025",
+   "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/ilc_lvho02?geo=NO&time=2025&rskpovth=TOTAL&hhcomp=TOTAL",
+   "derived": false,
+   "tier": "official"
+  },
+  "owner_with_mortgage_share": {
+   "label": "People in owned homes with a mortgage",
+   "value": 61.6,
+   "unit": "percent",
+   "basis": "Share of population, 2025",
+   "source": "Eurostat ilc_lvho02 (EU-SILC, SSB), distribution of population by tenure status, 2025",
+   "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/ilc_lvho02?geo=NO&time=2025&rskpovth=TOTAL&hhcomp=TOTAL",
+   "derived": false,
+   "tier": "official"
+  },
+  "owner_no_mortgage_share": {
+   "label": "People in owned homes without a mortgage",
+   "value": 18.4,
+   "unit": "percent",
+   "basis": "Share of population, 2025",
+   "source": "Eurostat ilc_lvho02 (EU-SILC, SSB), distribution of population by tenure status, 2025",
+   "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/ilc_lvho02?geo=NO&time=2025&rskpovth=TOTAL&hhcomp=TOTAL",
+   "derived": false,
+   "tier": "official"
+  },
+  "renter_population_share": {
+   "label": "People renting",
+   "value": 20.0,
+   "unit": "percent",
+   "basis": "Share of population, 2025 (18.5% at market rent, 1.5% reduced or free)",
+   "source": "Eurostat ilc_lvho02 (EU-SILC, SSB), distribution of population by tenure status, 2025",
+   "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/ilc_lvho02?geo=NO&time=2025&rskpovth=TOTAL&hhcomp=TOTAL",
+   "derived": false,
+   "tier": "official"
+  },
+  "renter_market_share": {
+   "label": "People renting at market price",
+   "value": 18.5,
+   "unit": "percent",
+   "basis": "Share of population, 2025",
+   "source": "Eurostat ilc_lvho02 (EU-SILC, SSB), distribution of population by tenure status, 2025",
+   "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/ilc_lvho02?geo=NO&time=2025&rskpovth=TOTAL&hhcomp=TOTAL",
+   "derived": false,
+   "tier": "official"
+  },
+  "households_total_2025": {
+   "label": "Private households",
+   "value": 2649.4,
+   "unit": "count_thousands",
+   "basis": "1 January 2025",
+   "source": "SSB StatBank table 06070, Private households by type, 1 January 2025",
+   "url": "https://data.ssb.no/api/v0/en/table/06070",
+   "derived": true,
+   "tier": "official"
+  },
+  "households_living_alone": {
+   "label": "People living alone",
+   "value": 1090.4,
+   "unit": "count_thousands",
+   "basis": "One-person households, 1 Jan 2025",
+   "source": "SSB StatBank table 06070, Private households by type, 1 January 2025",
+   "url": "https://data.ssb.no/api/v0/en/table/06070",
+   "derived": false,
+   "tier": "official"
+  },
+  "households_living_alone_share": {
+   "label": "Households of one person",
+   "value": 41.2,
+   "unit": "percent",
+   "basis": "1 Jan 2025",
+   "source": "SSB StatBank table 06070, Private households by type, 1 January 2025",
+   "url": "https://data.ssb.no/api/v0/en/table/06070",
+   "derived": true,
+   "tier": "official"
+  },
+  "households_mortgaged_estimate": {
+   "label": "Households with a mortgage (estimate)",
+   "value": 1391.0,
+   "unit": "count_thousands",
+   "basis": "Private households x share with a mortgage (SSB housing-cost survey)",
+   "source": "SSB StatBank table 06070, Private households by type, 1 January 2025; table 14059",
+   "url": "https://data.ssb.no/api/v0/en/table/14059",
+   "derived": true,
+   "tier": "estimate"
+  },
+  "house_price_change_2025": {
+   "label": "Change in home prices, 2025",
+   "value": 5.5,
+   "unit": "percent",
+   "basis": "Annual average index 2025 vs 2024, whole country, all dwellings",
+   "source": "SSB StatBank table 07230, Price index for existing dwellings (2015=100)",
+   "url": "https://data.ssb.no/api/v0/en/table/07230",
+   "derived": true,
+   "tier": "official"
+  },
+  "house_price_change_oslo_2025": {
+   "label": "Change in home prices in Oslo, 2025",
+   "value": 5.1,
+   "unit": "percent",
+   "basis": "Oslo incl. Bærum, 2025 vs 2024",
+   "source": "SSB StatBank table 07230, Price index for existing dwellings (2015=100)",
+   "url": "https://data.ssb.no/api/v0/en/table/07230",
+   "derived": true,
+   "tier": "official"
+  },
+  "house_price_since_2015": {
+   "label": "Home price rise since 2015",
+   "value": 52.5,
+   "unit": "percent",
+   "basis": "Index 2025 (2015=100) minus 100",
+   "source": "SSB StatBank table 07230, Price index for existing dwellings (2015=100)",
+   "url": "https://data.ssb.no/api/v0/en/table/07230",
+   "derived": true,
+   "tier": "official"
+  },
+  "dwellings_completed_2025": {
+   "label": "Homes completed",
+   "value": 19498,
+   "unit": "count",
+   "basis": "2025",
+   "source": "SSB StatBank table 06512, Building statistics: dwellings",
+   "url": "https://data.ssb.no/api/v0/en/table/06512",
+   "note": "2024: 24,032.",
+   "derived": false,
+   "tier": "official"
+  },
+  "dwellings_permits_2025": {
+   "label": "Building permits for homes",
+   "value": 20184,
+   "unit": "count",
+   "basis": "2025",
+   "source": "SSB StatBank table 06512, Building statistics: dwellings",
+   "url": "https://data.ssb.no/api/v0/en/table/06512",
+   "derived": false,
+   "tier": "official"
+  },
+  "interest_deduction_amount_2025": {
+   "label": "Interest deducted in tax returns",
+   "value": 245.656,
+   "unit": "LCU_bn",
+   "basis": "Deductible interest expenses, all taxpayers, 2025 (preliminary)",
+   "source": "SSB StatBank table 14783, Preliminary statistics on interest income and expenses, 2025 tax assessment",
+   "url": "https://data.ssb.no/api/v0/en/table/14783",
+   "derived": false,
+   "tier": "official"
+  },
+  "interest_deduction_people_2025": {
+   "label": "People deducting interest",
+   "value": 3445.0,
+   "unit": "persons_thousands",
+   "basis": "Taxable persons with deductible interest expenses, 2025",
+   "source": "SSB StatBank table 14783, Preliminary statistics on interest income and expenses, 2025 tax assessment",
+   "url": "https://data.ssb.no/api/v0/en/table/14783",
+   "derived": false,
+   "tier": "official"
+  },
+  "interest_deduction_avg_2025": {
+   "label": "Average interest deducted",
+   "value": 71.3,
+   "unit": "LCU_thousands",
+   "basis": "2025",
+   "source": "SSB StatBank table 14783, Preliminary statistics on interest income and expenses, 2025 tax assessment",
+   "url": "https://data.ssb.no/api/v0/en/table/14783",
+   "derived": false,
+   "tier": "official"
+  },
+  "interest_deduction_rate": {
+   "label": "Tax value of interest deductions",
+   "value": 22.0,
+   "unit": "percent",
+   "basis": "Interest is deducted from ordinary income taxed at 22% in 2025",
+   "source": "Norwegian Tax Administration, rates for 2025 (ordinary income 22%)",
+   "url": "https://www.skatteetaten.no/en/rates/tax-rate-on-general-income/",
+   "derived": false,
+   "tier": "official"
+  },
+  "interest_deduction_value_2025": {
+   "label": "Tax relief on interest",
+   "value": 54.04,
+   "unit": "LCU_bn",
+   "basis": "Interest deducted x 22%",
+   "source": "SSB StatBank table 14783, Preliminary statistics on interest income and expenses, 2025 tax assessment; Skatteetaten",
+   "url": "https://data.ssb.no/api/v0/en/table/14783",
+   "note": "Upper bound: covers all debt, not only mortgages; taxpayers with low income may not use the full deduction.",
+   "derived": true,
+   "tier": "estimate"
+  },
+  "max_ltv_rule": {
+   "label": "Most a buyer can borrow, % of home value",
+   "value": 90.0,
+   "unit": "percent",
+   "basis": "Maximum loan-to-value for mortgages from 31 Dec 2024 (down-payment requirement cut from 15% to 10%)",
+   "source": "Ministry of Finance, lending regulation (utlånsforskriften) amended from 31 Dec 2024",
+   "url": "https://www.regjeringen.no/no/aktuelt/utlansforskriften-senker-kravet-til-egenkapital-for-boliglan/id3077641/",
+   "derived": false,
+   "tier": "official"
+  },
+  "max_dti_rule": {
+   "label": "Most a borrower can owe, times gross income",
+   "value": 5.0,
+   "unit": "ratio",
+   "basis": "Debt-to-income cap in the lending regulation",
+   "source": "Ministry of Finance, lending regulation (utlånsforskriften) amended from 31 Dec 2024",
+   "url": "https://www.regjeringen.no/no/aktuelt/utlansforskriften-senker-kravet-til-egenkapital-for-boliglan/id3077641/",
+   "derived": false,
+   "tier": "official"
+  },
+  "stress_test_pp": {
+   "label": "Stress test: rate rise borrowers must withstand",
+   "value": 3.0,
+   "unit": "percent",
+   "basis": "Percentage points above the current rate (minimum 7% before 2023, 3 pp since)",
+   "source": "Ministry of Finance, lending regulation (utlånsforskriften) amended from 31 Dec 2024",
+   "url": "https://www.regjeringen.no/no/aktuelt/utlansforskriften-senker-kravet-til-egenkapital-for-boliglan/id3077641/",
+   "derived": false,
+   "tier": "official"
+  },
+  "flex_quota_pct": {
+   "label": "Share of new mortgages banks may grant outside the rules",
+   "value": 10.0,
+   "unit": "percent",
+   "basis": "Flexibility quota per quarter outside Oslo (8% in Oslo)",
+   "source": "Ministry of Finance, lending regulation (utlånsforskriften) amended from 31 Dec 2024",
+   "url": "https://www.regjeringen.no/no/aktuelt/utlansforskriften-senker-kravet-til-egenkapital-for-boliglan/id3077641/",
+   "derived": false,
+   "tier": "official"
+  }
+ },
+ "gaps": [
+  "Gross new mortgage volume and average new loan (Finanstilsynet residential mortgage survey page could not be read)",
+  "Share of households in housing co-operatives (register data not pulled)",
+  "Average transaction price (only Eiendom Norge, industry source)",
+  "Folketrygdfondet (GPFN) value"
+ ],
+ "caveats": [
+  "Mortgage debt and the floating-rate share come from SSB's complete census of banks and mortgage companies (Q4 2025); household debt also includes state loans (Husbanken, student loans) and consumer credit.",
+  "Gross new mortgage lending is not published by SSB; the map shows net new borrowing (change in household debt).",
+  "Home values are owners' own estimates from SSB's housing-cost survey, not transaction prices; price change uses SSB's index for existing dwellings.",
+  "Tax relief on interest is an upper-bound estimate: 22% of all deductible interest, not only on mortgages."
+ ]
+}
