@@ -10,7 +10,8 @@ export function display(v: number | null, unit: string) {
   if (unit === 'USD') return money(v / 1e9, '$');
   if (unit === 'people') return v.toLocaleString('en-US');
   if (unit === 'USD/person') return '$' + Math.round(v).toLocaleString('en-US');
-  return v.toLocaleString('en-US', {maximumFractionDigits: 2}) + (unit.includes('%') ? '%' : '');
+  // a typographic minus, as on the maps (−0.77%, not -0.77%)
+  return v.toLocaleString('en-US', {maximumFractionDigits: 2}).replace(/^-/, '−') + (unit.includes('%') ? '%' : '');
 }
 const imf:Record<string,string> = {'NY.GDP.MKTP.CD':'NGDPD','SP.POP.TOTL':'LP','NY.GDP.PCAP.CD':'NGDPDPC','NY.GDP.MKTP.KD.ZG':'NGDP_RPCH','SL.UEM.TOTL.ZS':'LUR'};
 export function seriesURL(iso:string,code:string,_year:string) {
