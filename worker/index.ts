@@ -1,3 +1,4 @@
+import { vital } from './vitals';
 /**
  * The site's Worker. Static pages are served from assets (wrangler.jsonc); /p/* runs here: a
  * first-party proxy for Pirsch Analytics (https://docs.pirsch.io/advanced/cf-workers), so the script and
@@ -19,6 +20,7 @@ const SCRIPT = "/p/s.js", PAGE_VIEW = "/p/v", EVENT = "/p/e", SESSION = "/p/k";
 export default {
 	async fetch(request: Request, env: Env): Promise<Response> {
 		const path = new URL(request.url).pathname;
+		if (path === "/p/vitals") return vital(request);
 		if (path === SCRIPT && request.method === "GET") return script();
 		if (path === PAGE_VIEW && request.method === "GET") return pageView(request, env);
 		if (path === EVENT && request.method === "POST") return event(request, env);

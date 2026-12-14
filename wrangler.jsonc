@@ -6,6 +6,7 @@
   "name": "exploreeconomy",
   "compatibility_date": "2026-11-23",
   "compatibility_flags": ["global_fetch_strictly_public"],
+  "observability": { "enabled": true, "logs": { "enabled": true, "invocation_logs": false } },
   "main": "./worker/index.ts",
   "routes": [{ "pattern": "exploreeconomy.com", "custom_domain": true }],
   "assets": {

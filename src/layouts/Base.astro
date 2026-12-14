@@ -74,6 +74,21 @@ const ld = [
     </script>
     <!-- Pirsch Analytics (cookie-free), proxied first-party by the site's Worker: worker/index.ts -->
     {!import.meta.env.DEV && <script is:inline defer src="/p/s.js" id="pianjs" data-hit-endpoint="/p/v" data-event-endpoint="/p/e" data-session-endpoint="/p/k"></script>}
+    <script>
+      import {onCLS,onINP,onLCP,type Metric} from 'web-vitals';
+      if(import.meta.env.PROD && navigator.doNotTrack!=='1' && !(navigator as Navigator & {globalPrivacyControl?:boolean}).globalPrivacyControl){
+        const [,first,second,,last]=location.pathname.split('/');
+        const page=!first?'home':first.length===2?'locale':
+          ['trade','supply','network','compare','methodology'].includes(first)?first:
+          second==='history'?(last==='map'?'annual-map':'history'):
+          second==='read'||second==='data'?second:document.querySelector('[data-node]')?'map':'other';
+        function send({name,value}:Metric){
+          void fetch('/p/vitals',{method:'POST',keepalive:true,credentials:'omit',referrerPolicy:'no-referrer',
+            body:JSON.stringify({name,value:Number(value.toFixed(4)),page})}).catch(()=>{});
+        }
+        onCLS(send);onINP(send);onLCP(send);
+      }
+    </script>
   </head>
   <body class={bodyClass}>
     <slot />
