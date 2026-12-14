@@ -723,15 +723,16 @@ export function initCanvas(root: HTMLElement) {
   /* ---------- look: chart / game, remembered per browser (like a theme switch) ---------- */
 
   const MODE_KEY = 'canvas-mode';
-  const modeBtn = root.querySelector<HTMLButtonElement>('[data-mode-toggle]');
+  // the floating toggle, and on phones its twin in the Explore menu
+  const modeBtns = [...root.querySelectorAll<HTMLButtonElement>('[data-mode-toggle]')];
   function setMode(mode: 'chart' | 'game') {
     document.documentElement.dataset.mode = mode;
-    modeBtn?.setAttribute('aria-pressed', String(mode === 'game'));
+    for (const b of modeBtns) b.setAttribute('aria-pressed', String(mode === 'game'));
     document.querySelector('meta[name="theme-color"]')?.setAttribute('content', mode === 'game' ? '#0a0f1c' : '#fafafa');
     if (!restoring) sizeCards();
     try { localStorage.setItem(MODE_KEY, mode); } catch { /* storage unavailable */ }
   }
-  modeBtn?.addEventListener('click', () => setMode(document.documentElement.dataset.mode === 'game' ? 'chart' : 'game'));
+  for (const b of modeBtns) b.addEventListener('click', () => setMode(document.documentElement.dataset.mode === 'game' ? 'chart' : 'game'));
   setMode(document.documentElement.dataset.mode === 'game' ? 'game' : 'chart');
   // the toggle floats on the board just under the header, whose height changes with wrapping
   const hud = root.querySelector<HTMLElement>('.hud-top');

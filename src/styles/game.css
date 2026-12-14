@@ -36,8 +36,11 @@
   .mode-float:hover .mode-label { max-width: 120px; opacity: 1; margin: 0 8px 0 4px; }
   .mode-float[aria-pressed='false']:hover { color: var(--ink); background: var(--hover); }
 }
+/* phones: the floating toggle covered flow labels; the Explore menu carries it instead */
+.explore-menu .menu-mode { display: none; }
 @media (max-width: 720px) {
-  .mode-float { top: calc(var(--hud-h, 64px) + 12px); right: calc(16px + env(safe-area-inset-right, 0px)); }
+  .mode-float { display: none; }
+  .explore-menu .menu-mode { display: block; }
 }
 /* phones: the details sheet slides up over the board; hide the toggle like the zoom and currency controls */
 @media (max-width: 900px) and (min-height: 501px) {

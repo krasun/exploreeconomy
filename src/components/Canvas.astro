@@ -94,6 +94,7 @@ const payload = Object.fromEntries(nodes.map((n) => [n.id, impactPayload(n)]));
           <a href={`/${canvas.slug}/read`}>Guide and all figures</a>
           <a href={`/compare?left=${canvas.slug}&year=${annualYear??'2025'}`}>Compare countries</a>
           <button type="button" data-open="about">About &amp; sources</button>
+          <button type="button" class="menu-mode" data-mode-toggle aria-pressed="false">Playful view</button>
         </div>
       </details>
       {lenses.filter(l => l.scenario).map((l) => (
