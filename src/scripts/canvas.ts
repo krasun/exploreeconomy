@@ -37,6 +37,7 @@ export function initCanvas(root: HTMLElement) {
   const impact: Payload = JSON.parse(root.querySelector('[data-impact]')?.textContent || '{}');
 
   let view: View = { x: 0, y: 0, k: 1 };
+  let fitted: Box | undefined;
   let selected: string | null = null;
   // set up near the end of init; select() may run before that only while restoring, when it has nothing to sync yet
   let lens: ReturnType<typeof initLens> | undefined;
@@ -53,11 +54,12 @@ export function initCanvas(root: HTMLElement) {
     window.clearTimeout(saveTimer);
     saveTimer = window.setTimeout(() => {
       const r = viewport.getBoundingClientRect();
-      const state = { x: view.x, y: view.y, k: view.k, w: r.width, h: r.height, hash: location.hash };
+      const frame = fitted === overview ? 'overview' : fitted === bounds ? 'fit' : 'custom';
+      const state = { frame, x: view.x, y: view.y, k: view.k, w: r.width, h: r.height, hash: location.hash };
       try { localStorage.setItem(STATE_KEY, JSON.stringify(state)); } catch { /* storage unavailable */ }
     }, 250);
   }
-  function loadState(): { x: number; y: number; k: number; w: number; h: number; hash: string } | null {
+  function loadState(): { frame?: 'overview' | 'fit' | 'custom'; x: number; y: number; k: number; w: number; h: number; hash: string } | null {
     try {
       const s = JSON.parse(localStorage.getItem(STATE_KEY) || 'null');
       return s && [s.x, s.y, s.k, s.w, s.h].every(Number.isFinite) ? s : null;
@@ -68,7 +70,7 @@ export function initCanvas(root: HTMLElement) {
   function minZoom() {
     const r = viewport.getBoundingClientRect();
     if (!r.width || !r.height) return MIN_ZOOM;
-    return clamp(Math.min(r.width / bounds.w, r.height / bounds.h) * 0.7, 0.05, 1);
+    return clamp(Math.min(r.width / bounds.w, (r.height - headerH() - 68) / bounds.h) * 0.7, 0.01, 1);
   }
 
   /** The map is bounded: you can pan until its edge reaches the middle of the screen, no further. */
@@ -145,7 +147,8 @@ export function initCanvas(root: HTMLElement) {
     });
   }
 
-  function apply() {
+  function apply(box?: Box) {
+    fitted = box;
     clampView();
     saveState();
     updateNav();
@@ -190,17 +193,18 @@ export function initCanvas(root: HTMLElement) {
     return { w, h };
   }
 
-  function fitTo(box: Box, maxZoom = 1.1, minZoom = MIN_ZOOM) {
+  function fitTo(box: Box, maxZoom = 1.1) {
     const { w, h } = visibleRect();
     const pad = Math.min(56, w * 0.06);
     const top = headerH(); // room for the header
-    const k = clamp(Math.min((w - pad * 2) / box.w, (h - top - pad) / box.h), minZoom, maxZoom);
+    const bottom = 68;
+    const k = clamp(Math.min((w - pad * 2) / box.w, (h - top - bottom) / box.h), minZoom(), maxZoom);
     view = {
       k,
       x: (w - box.w * k) / 2 - box.x * k,
-      y: top + (h - top - pad - box.h * k) / 2 - box.y * k,
+      y: top + (h - top - bottom - box.h * k) / 2 - box.y * k,
     };
-    apply();
+    apply(box);
   }
 
   function zoomAt(px: number, py: number, k: number) {
@@ -404,19 +408,27 @@ export function initCanvas(root: HTMLElement) {
     root.querySelectorAll('.node[data-impact]').forEach((el) => el.removeAttribute('data-impact'));
   }
 
-  /** Zoom to a group ("all" = whole canvas). Closes the panel so the group gets the full screen. */
+  // Overview shows the central sectors. Fit and the 0 key include all surrounding groups.
+  const core = [...root.querySelectorAll<HTMLElement>('.node:not([data-group]):not([data-lens])')].map(elBox);
+  const overview = core.length ? enclosingBox(core, 60) : bounds;
+
+  /** Close the panel so the group gets the full screen. */
   function jumpTo(id: string) {
     const el = id === 'all' ? null : root.querySelector<HTMLElement>(`[data-group="${CSS.escape(id)}"][data-box]`);
     if (selected) select(null);
     navTarget = id;
-    const box: Box = el ? JSON.parse(el.dataset.box!) : bounds;
-    const pad = el ? 40 : 0;
+    const box = el ? enclosingBox([JSON.parse(el.dataset.box!)], 40) : overview;
     history.replaceState(null, '', id === 'all' ? location.pathname + location.search : `#group:${id}`);
-    animated(() => fitTo({ x: box.x - pad, y: box.y - pad, w: box.w + pad * 2, h: box.h + pad * 2 }, el ? 1 : 1.1), 'far');
+    animated(() => fitTo(box, el ? 1 : 1.1), 'far');
     window.setTimeout(() => { navTarget = null; updateNav(); }, 500);
   }
 
-  /** Zoom so the selection and everything it connects to fits beside the panel. */
+  function enclosingBox(boxes: Box[], pad: number): Box {
+    const x0 = Math.min(...boxes.map((b) => b.x)), y0 = Math.min(...boxes.map((b) => b.y));
+    const x1 = Math.max(...boxes.map((b) => b.x + b.w)), y1 = Math.max(...boxes.map((b) => b.y + b.h));
+    return { x: x0 - pad, y: y0 - pad, w: x1 - x0 + pad * 2, h: y1 - y0 + pad * 2 };
+  }
+
   /** World-space box of a card or a (centred) flow label. */
   function elBox(el: HTMLElement): Box {
     const centred = el.classList.contains('flow-label');
@@ -596,11 +608,9 @@ export function initCanvas(root: HTMLElement) {
       return n ? [elBox(n)] : [];
     });
     if (!boxes.length) return;
-    const x0 = Math.min(...boxes.map((b) => b.x)), y0 = Math.min(...boxes.map((b) => b.y));
-    const x1 = Math.max(...boxes.map((b) => b.x + b.w)), y1 = Math.max(...boxes.map((b) => b.y + b.h));
-    const pad = 60;
+    const box = enclosingBox(boxes, 60);
     const go = () => {
-      animated(() => fitTo({ x: x0 - pad, y: y0 - pad, w: x1 - x0 + pad * 2, h: y1 - y0 + pad * 2 }, 0.9), 'far');
+      animated(() => fitTo(box, 0.9), 'far');
       // a short pulse on the framed cards, so the eye finds them
       if (!pulse) return;
       const cards = ids.flatMap((id) => [...root.querySelectorAll<HTMLElement>(`.node[data-node="${CSS.escape(id)}"], .node[data-group="${CSS.escape(id)}"]`)]);
@@ -731,6 +741,11 @@ export function initCanvas(root: HTMLElement) {
   let lastSize = viewport.getBoundingClientRect();
   new ResizeObserver(() => {
     const r = viewport.getBoundingClientRect();
+    if (fitted && !selected) {
+      lastSize = r;
+      fitTo(fitted, fitted === overview || fitted === bounds ? 1.1 : 1);
+      return;
+    }
     // keep the centre of the screen fixed while the window resizes
     view.x += (r.width - lastSize.width) / 2;
     view.y += (r.height - lastSize.height) / 2;
@@ -741,7 +756,13 @@ export function initCanvas(root: HTMLElement) {
   // A link with a hash wins; otherwise come back to where this browser left the map.
   const saved = location.hash ? null : loadState();
   const hash = decodeURIComponent((location.hash || saved?.hash || '').slice(1));
-  if (saved) {
+  // Older releases saved the tiny automatic full-map view as an ordinary camera position.
+  const oldFit = saved && !saved.frame && !hash && saved.k <= Math.max(MIN_ZOOM, Math.min(saved.w / bounds.w, saved.h / bounds.h));
+  if (saved && !hash && (oldFit || saved.frame === 'overview' || saved.frame === 'fit')) {
+    fitTo(saved.frame === 'fit' ? bounds : overview);
+  } else if (saved && hash.startsWith('group:') && (saved.w !== lastSize.width || saved.h !== lastSize.height)) {
+    jumpTo(hash.slice(6));
+  } else if (saved) {
     if (hash && !hash.startsWith('group:')) select(hash);
     else if (hash) history.replaceState(null, '', `#${hash}`);
     const r = viewport.getBoundingClientRect();
@@ -749,7 +770,7 @@ export function initCanvas(root: HTMLElement) {
     apply();
   } else if (hash.startsWith('group:')) jumpTo(hash.slice(6));
   else {
-    fitTo(bounds);
+    fitTo(overview);
     if (hash) select(hash, { updateHash: false, focusView: true });
   }
   restoring = false;
