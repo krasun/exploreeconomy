@@ -1,4 +1,5 @@
 ---
+import SiteNav from '../components/SiteNav.astro';
 import Base from '../layouts/Base.astro';
 import {canvases} from '../lib/load';
 import {trade} from '../lib/trade';
@@ -19,7 +20,7 @@ const rows=Object.fromEntries(Object.entries(trade).map(([s,r])=>[s,r.flows]));
 ---
 <Base title="World trade network · Explore merchandise dependencies" canonical="/network" description="Map export destinations, import suppliers and direct exposure to a change in trade across 78 economies in 2025." bodyClass="page" image="/og/home.png">
 <main class="home guide">
-  <nav><a href="/">Economies</a><a href="/compare">Compare</a><a href="/methodology">Sources</a></nav>
+  <SiteNav current="network" />
   <h1>Where goods cross borders</h1>
   <p>Select an economy on the map or in the list. The lines show its ten largest recorded relationships in this selection, by value in 2025.</p>
   <p><a href="/supply/germany#china">Explore production inputs and services across 46 economies →</a></p>

@@ -1,11 +1,12 @@
 ---
+import SiteNav from '../components/SiteNav.astro';
 import Base from '../layouts/Base.astro';
 import '../styles/home.css';
 ---
 <Base title="How to read the maps · Explore Economies" canonical="/methodology" bodyClass="page"
   description="How Explore Economies selects sources, represents money flows, converts currencies and calculates AI scenarios.">
   <main class="home">
-    <nav><a href="/">← Explore Economies</a></nav>
+    <SiteNav current="methodology" />
     <h1>How to read the maps</h1>
     <p>Start with a sector, such as households. Select it to see where money comes from and where it goes. Open a connection to see the figures behind it. Each country’s About panel lists sources and caveats.</p>
     <h2>What the arrows count</h2>

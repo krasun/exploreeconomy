@@ -1,4 +1,5 @@
 ---
+import SiteNav from '../components/SiteNav.astro';
 import Base from '../layouts/Base.astro';
 import { canvases } from '../lib/load';
 import { annual, display, metrics, seriesURL } from '../lib/annual';
@@ -11,7 +12,7 @@ const defaults = ['germany','france'].map(slug=>options.find(c=>c.slug===slug)!)
 <Base title="Compare economies · GDP, trade and living standards" bodyClass="page" canonical="/compare"
   description="Compare two countries in the same year using World Bank indicators for output, trade, population and employment." image="/og/home.png">
   <main class="home guide">
-    <nav><a href="/">← Economies</a><a href="/methodology">Methodology</a></nav>
+    <SiteNav current="compare" />
     <h1>Compare economies</h1>
     <p>Choose two countries and a common year. Follow a value to its source. World Bank links download ZIP archives of the full CSV series.</p>
     <form class="links">

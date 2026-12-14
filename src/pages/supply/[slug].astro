@@ -1,4 +1,5 @@
 ---
+import SiteNav from '../../components/SiteNav.astro';
 import Base from '../../layouts/Base.astro';
 import supply from '../../data/supply.json';
 import {canvases} from '../../lib/load';
@@ -17,7 +18,7 @@ const eur=(v:number)=>money(v/1000,'€');
 ---
 <Base canonical={'/supply/'+slug} bodyClass="page" title={title+' supply chains · Where imported inputs come from'} image={'/og/'+slug+'.png'} description={'Explore foreign inputs into production in '+title+', goods and services, final demand and bilateral supply risks from the 2024 Eurostat FIGARO tables.'}>
 <main class="home guide">
-  <nav><a href="/network">World trade</a><a href={'/'+slug}>{title}</a><a href={'/trade/'+slug}>2025 goods</a></nav>
+  <SiteNav current="supply" country={{slug: slug!, title}} />
   <h1>Who supplies {title}?</h1>
   <p>In 2024, industries in {title} used <strong>{eur(record.total)}</strong> of imported inputs. Each percentage is a supplier’s share of that total, including origins outside this site.</p>
   <div class="paper">

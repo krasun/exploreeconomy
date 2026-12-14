@@ -1,0 +1,51 @@
+---
+/**
+ * One navigation bar for every non-map page: the site's sections, and — on a country's pages — that country's
+ * views, with the current one marked.
+ */
+import supply from '../data/supply.json';
+import { annual } from '../lib/annual';
+import { trade } from '../lib/trade';
+
+type Site = 'home' | 'compare' | 'network' | 'methodology';
+type View = 'map' | 'guide' | 'data' | 'history' | 'trade' | 'supply';
+interface Props { current?: Site | View; country?: { slug: string; title: string } }
+const { current, country } = Astro.props;
+const site: [Site, string, string][] = [
+  ['home', '/', 'Economies'],
+  ['compare', '/compare', 'Compare'],
+  ['network', '/network', 'World trade'],
+  ['methodology', '/methodology', 'Methodology'],
+];
+const latest = country ? Object.keys(annual(country.slug)?.years ?? {}).at(-1) : undefined;
+const views: [View, string, string][] = country
+  ? ([
+      ['map', `/${country.slug}`, 'Map'],
+      ['guide', `/${country.slug}/read`, 'Guide'],
+      ['data', `/${country.slug}/data`, 'Data'],
+      latest ? ['history', `/${country.slug}/history/${latest}`, 'History'] : null,
+      trade[country.slug] ? ['trade', `/trade/${country.slug}`, 'Trade partners'] : null,
+      Object.hasOwn(supply, country.slug) ? ['supply', `/supply/${country.slug}`, 'Suppliers'] : null,
+    ].filter(Boolean) as [View, string, string][])
+  : [];
+const here = (id: string) => (id === current ? 'page' : undefined);
+---
+<header class="site-nav">
+  <nav aria-label="Site">
+    {site.map(([id, href, label]) => <a href={href} aria-current={here(id)}>{label}</a>)}
+  </nav>
+  {country && (
+    <nav aria-label={country.title} class="site-nav-country">
+      <span class="site-nav-title">{country.title}</span>
+      {views.map(([id, href, label]) => <a href={href} aria-current={here(id)}>{label}</a>)}
+    </nav>
+  )}
+</header>
+<style>
+  .site-nav { display: flex; flex-direction: column; gap: 10px; }
+  .site-nav nav { display: flex; flex-wrap: wrap; gap: 6px 18px; align-items: baseline; }
+  .site-nav a { color: #075bb8; text-decoration: none; font-weight: 500; }
+  .site-nav a[aria-current='page'] { color: var(--ink); border-bottom: 2px solid; }
+  .site-nav-country { padding-top: 10px; border-top: 1px solid var(--border); font-size: 15px; }
+  .site-nav-title { font-weight: 600; color: var(--ink); margin-right: 4px; }
+</style>

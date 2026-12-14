@@ -1,4 +1,5 @@
 ---
+import SiteNav from '../../../components/SiteNav.astro';
 import Trends from '../../../components/Trends.astro';
 import AnnualMap from '../../../components/AnnualMap.astro';
 import Income from '../../../components/Income.astro';
@@ -21,7 +22,7 @@ const previous = years[String(Number(year)-1)];
 <Base bodyClass="page" title={`${title} economy in ${year} · Annual indicators`} canonical={path+year}
   image={'/og/'+slug+'.png'} description={`GDP, population, growth, employment and trade in ${title} for ${year}, with source series and previous-year comparisons.`}>
   <main class="home guide">
-    <nav><a href="/">Economies</a><a href={'/'+slug}>Current map</a><a href={'/'+slug+'/read'}>Read</a><a href={'/'+slug+'/data'}>Map data</a></nav>
+    <SiteNav current="history" country={{slug, title}} />
     <h1>{title} · {year}</h1>
     <p>Annual series from the World Bank, ILOSTAT, Eurostat and IMF. World Bank links download the CSV series in a ZIP file. Use the {iso} row and {year} column. The current map uses separate national sources and may differ in period, definitions and revisions.</p>
     <nav aria-label="Choose year">{Object.keys(years).map(y=><a href={path+y} aria-current={y===year?'page':undefined}>{y}</a>)}</nav>
