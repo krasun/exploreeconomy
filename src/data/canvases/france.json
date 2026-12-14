@@ -107,8 +107,8 @@
       "summary": "They earn, spend, pay the CSG and contributions, and save in Livret A accounts and life insurance",
       "body": [
         "{population_mean} people live in France and {employed_persons} work, {self_employed_persons} of them self-employed. Unemployment averaged {unemployment_rate} in 2025. The minimum wage (SMIC) was {smic_monthly_gross_2025} gross for a full-time month; the median full-time private-sector employee took home {median_wage_net_2025} net.",
-        "Households spent {private_consumption}, {private_consumption%gdp_nominal} of GDP, and saved {household_saving_rate} of their disposable income, one of the highest rates in Europe. Their savings sit mostly in tax-free regulated accounts ({household_regulated_savings}: the Livret A, LDDS, LEP and home-savings plans) and life insurance ({assurance_vie_outstanding}).",
-        "Pensions are mostly pay-as-you-go: today's workers' contributions pay today's pensioners through the Sécurité sociale and the supplementary schemes, {pensions_total_spending} in 2025, {pensions_total_spending_pct_gdp} of GDP. Private pension funds are small.",
+        "Households spent {private_consumption}, {private_consumption%gdp_nominal} of GDP, and saved {household_saving_rate} of their disposable income. Their savings sit mostly in tax-free regulated accounts ({household_regulated_savings}: the Livret A, LDDS, LEP and home-savings plans) and life insurance ({assurance_vie_outstanding}).",
+        "Pensions are mostly pay-as-you-go: today's workers' contributions pay today's pensioners through the Sécurité sociale and the supplementary schemes, {pensions_total_spending} in 2025, {pensions_total_spending_pct_gdp} of GDP.",
         "They owe {household_debt}, {household_housing_debt} of it in home loans, against a net worth of {household_net_worth}, most of it in homes and land."
       ],
       "stats": [
@@ -179,9 +179,9 @@
       "y": 420,
       "w": 470,
       "h": 220,
-      "summary": "From farms and bakeries to Airbus, LVMH, TotalEnergies and EDF",
+      "summary": "Firms of every size, from farms and bakeries to groups such as Airbus, LVMH, TotalEnergies and EDF",
       "body": [
-        "Businesses paid {compensation_of_employees_business_sector} to employees, including employers' social contributions, which are high in France. Their operating surplus, which includes the income of the self-employed, was {gross_operating_surplus_and_mixed_income}.",
+        "Businesses paid {compensation_of_employees_business_sector} to employees, including employers' social contributions ({cotisations_employeurs}). Their operating surplus, which includes the income of the self-employed, was {gross_operating_surplus_and_mixed_income}.",
         "Besides corporate tax ({corporate_tax}) they pay taxes on production that do not depend on profit: payroll taxes ({payroll_taxes}), property tax, the CFE and CVAE local business taxes and the C3S turnover levy. In 2025 the largest companies also paid a one-off corporate tax surcharge of {corporate_tax_exceptional_contribution}.",
         "Foreign-controlled firms made {foreign_controlled_va_share} of business value added in 2024. About {emp_temp_agencies} people work through temp agencies and are counted in business services, not where they work."
       ],
@@ -246,12 +246,12 @@
       "y": 860,
       "w": 470,
       "h": 210,
-      "summary": "Mutual banks lend at fixed rates; Livret A savings fund social housing through the Caisse des dépôts",
+      "summary": "Home loans at fixed rates; Livret A savings fund social housing through the Caisse des dépôts",
       "body": [
-        "Interest rates are set in Frankfurt. The European Central Bank's deposit facility rate was {policy_rate_year_end} at the end of 2025. The Banque de France supervises banks through the ACPR, and the High Council for Financial Stability (HCSF) caps how much households may borrow.",
+        "The European Central Bank sets interest rates for the euro area: its deposit facility rate was {policy_rate_year_end} at the end of 2025. The Banque de France supervises banks through the ACPR, and the High Council for Financial Stability (HCSF) caps how much households may borrow.",
         "Banks lent {bank_credit_nonfinancial_private} to French households and firms: {household_housing_debt} in home loans and {business_bank_credit} to companies. Almost all home loans are at fixed rates ({mortgage_fixed_rate_share_stock} of the stock), so rate rises reach borrowers only through new loans; new loans cost {mortgage_rate_new_dec_2025} in December 2025.",
         "Households keep {livret_a_ldds_outstanding} in Livret A and LDDS accounts, tax-free and with a rate set by the state: {livret_a_rate_jan_2025} at the start of 2025, cut to {livret_a_rate_aug_2025} in August. {livret_a_ldds_centralised} of it is passed to the savings fund of the Caisse des dépôts, a public financial institution, which lends it for social housing and local projects ({fonds_epargne_loans_outstanding} outstanding).",
-        "Life insurance (assurance-vie), the other big savings product, holds {assurance_vie_outstanding}; most of it is invested in bonds, including French government debt."
+        "Life insurance (assurance-vie), the other big savings product, holds {assurance_vie_outstanding}."
       ],
       "stats": [
         {
@@ -292,9 +292,9 @@
       "h": 210,
       "summary": "Buys {exports_goods_services} of French goods and services, {exports_goods_services%gdp_nominal} of GDP, and sells {imports_goods_services} to France",
       "body": [
-        "France buys more goods than it sells: customs put the 2025 goods deficit at {trade_balance_goods_customs}, mostly energy ({trade_balance_energy}) and manufactured goods such as cars, electronics and clothing. Aircraft ({trade_balance_aerospace} surplus), perfumes and cosmetics ({trade_balance_perfumes_cosmetics}) and wine and spirits ({trade_balance_beverages}) earn the most.",
-        "Services earn a surplus of {services_balance}, led by tourism: foreign visitors spent {exports_tourism}. France also sold {electricity_net_exports_twh} more electricity than it bought, a record, thanks to its nuclear plants.",
-        "Income flows run France's way: {primary_income_received_abroad} came in from abroad, including {cross_border_workers_compensation_received} of pay earned by cross-border workers in Switzerland, Luxembourg and elsewhere, and {primary_income_paid_abroad} went out. Money sent abroad by migrants and to the EU budget makes the secondary income account negative ({secondary_income_balance}). The current account was {current_account_balance}.",
+        "France buys more goods than it sells: customs put the 2025 goods deficit at {trade_balance_goods_customs}. Energy alone ran a {trade_balance_energy} deficit; cars ({trade_balance_cars}) and electronics ({trade_balance_electronics}) also ran deficits. Aircraft ({trade_balance_aerospace} surplus, the largest), perfumes and cosmetics ({trade_balance_perfumes_cosmetics}) and wine and spirits ({trade_balance_beverages}) earn surpluses.",
+        "Services earn a surplus of {services_balance}; foreign visitors spent {exports_tourism}. France also sold {electricity_net_exports_twh} more electricity than it bought, a record.",
+        "Income flows run France's way: {primary_income_received_abroad} came in from abroad, including {cross_border_workers_compensation_received} of pay earned by cross-border workers in Switzerland, Luxembourg and elsewhere, and {primary_income_paid_abroad} went out. The secondary income account, which includes payments to the EU budget and money migrants send abroad, was {secondary_income_balance}. The current account was {current_account_balance}.",
         "The EU buys {exports_goods_share_eu} of French goods: Germany ({exports_goods_share_germany}), Italy ({exports_goods_share_italy}) and Spain ({exports_goods_share_spain}) most. China sells France {imports_goods_from_china} and buys {exports_goods_to_china}."
       ],
       "stats": [
@@ -350,7 +350,7 @@
           "value": "{exports_goods_services*io_import_content_exports}"
         }
       ],
-      "effectsNote": "Per euro of exports. Ratios from the 2022 input-output table (Eurostat, product by product; the latest for France), including supply chains. Jobs are head counts, part-timers and the self-employed included, at 2022 prices; in full-time equivalents they are lower. 2022 was an energy-crisis year, so import content is a few points higher than usual."
+      "effectsNote": "Per euro of exports. Ratios from the 2022 input-output table (Eurostat, product by product; the latest for France), including supply chains. Jobs are head counts, part-timers and the self-employed included, at 2022 prices; in full-time equivalents they are lower. 2022 was an energy-crisis year, so import content is a few points higher than in the 2021 table."
     },
     {
       "id": "b-welfare",
@@ -401,7 +401,7 @@
       "body": [
         "Public hospitals are government, so their staff are the wage part ({split_health_wages}). Care from private doctors, clinics and pharmacies that health insurance reimburses, {split_health_in_kind_care}, is booked as a benefit in kind to households; on this map it goes to the providers in public services.",
         "Hospitals took {budget_hospitals}, outpatient care {budget_outpatient_care} and medicines and medical goods {budget_medical_products}. Parliament set the health spending target (ONDAM) at {ondam_2025}; health insurance's balance was {securite_sociale_balance_maladie}.",
-        "Households also pay {cons_health} themselves, much of it refunded by top-up insurance (mutuelles)."
+        "Households also pay {cons_health} themselves, before refunds from top-up insurance (mutuelles)."
       ],
       "flowsOf": "budget_health",
       "effects": [
@@ -433,7 +433,7 @@
       "summary": "Schools, universities, teachers paid by the state",
       "share": "budget_education/budget_total",
       "body": [
-        "Teachers, including those at private Catholic schools under contract with the state, are paid by the state, so wages are most of it ({split_education_wages}). Primary schools took {budget_primary_education}, secondary {budget_secondary_education} and universities {budget_tertiary_education}."
+        "Wages, mostly teachers' pay, are most of it ({split_education_wages}). Primary schools took {budget_primary_education}, secondary {budget_secondary_education} and universities {budget_tertiary_education}."
       ],
       "flowsOf": "budget_education",
       "effects": [
@@ -497,7 +497,7 @@
       "summary": "Rail, roads, energy support, farming, business subsidies",
       "share": "budget_infrastructure/budget_total",
       "body": [
-        "Transport took {budget_transport}, of which {budget_transport_infrastructure} was investment in roads and rail. Subsidies and other transfers to businesses came to {split_infrastructure_transfers_business}, including support for hiring apprentices and energy."
+        "Transport took {budget_transport}, of which {budget_transport_infrastructure} was investment in roads and rail. Subsidies and other transfers to businesses came to {split_infrastructure_transfers_business}."
       ],
       "flowsOf": "budget_infrastructure",
       "effects": [
@@ -562,7 +562,7 @@
       "share": "budget_defense/budget_total",
       "body": [
         "National accounts put defence at {budget_defense}. NATO's wider definition, which adds military pensions and the gendarmerie's military tasks, gives {defense_expenditure}, {defense_pct_gdp_nato} of GDP. The 2024–2030 military programming law (LPM) budgeted {defense_budget_lpm_2025} for 2025, without pensions.",
-        "{military_personnel} military personnel (2024). Most equipment is bought from French firms such as Dassault, Thales, Safran and Naval Group, which also sold {arms_export_orders} of arms abroad in 2025 (orders)."
+        "{military_personnel} military personnel (2024). French defence firms such as Dassault, Thales, Safran and Naval Group took {arms_export_orders} of arms export orders in 2025."
       ],
       "flowsOf": "budget_defense",
       "effects": [
@@ -668,8 +668,8 @@
       "summary": "Aircraft, food and drink, chemicals, cosmetics, pharma, cars",
       "share": "va_manufacturing/va_total",
       "body": [
-        "Food and drink, the largest branch, added {va_mfg_food}, wine and spirits {va_mfg_beverages} of it (2024). Transport equipment added {va_mfg_transport_equipment}: aircraft, engines and other transport equipment {va_mfg_aerospace} with {emp_mfg_aerospace} workers (2024), cars only {va_mfg_motor_vehicles}.",
-        "Chemicals and cosmetics added {va_mfg_chemicals}, pharmaceuticals {va_mfg_pharma}, metals {va_mfg_metals}, electronics {va_mfg_electronics} and leather goods {va_mfg_leather} (2024). The aerospace industry association counts {emp_aerospace_gifas_2025} jobs and {aerospace_exports_gifas_2025} of exports for its members in 2025."
+        "Food and drink added {va_mfg_food}; drinks, including wine and spirits, {va_mfg_beverages} in 2024. Transport equipment added {va_mfg_transport_equipment}: aircraft, ships, trains and other transport equipment {va_mfg_aerospace} with {emp_mfg_aerospace} workers in 2024, cars only {va_mfg_motor_vehicles} in 2024.",
+        "Chemicals and cosmetics added {va_mfg_chemicals}, pharmaceuticals {va_mfg_pharma}, metals {va_mfg_metals} and electronics {va_mfg_electronics}; leather goods {va_mfg_leather} in 2024. The aerospace industry association counts {emp_aerospace_gifas_2025} jobs and {aerospace_exports_gifas_2025} of exports for its members in 2025."
       ],
       "effects": [
         {
@@ -881,7 +881,7 @@
       "share": "va_public_services/va_total",
       "body": [
         "Public administration and defence added {va_public_admin_defence}, education {va_education}, health {va_health} and social care {va_social_care}.",
-        "Most hospitals are public; private clinics, GPs and specialists are paid largely by health insurance. The biggest employer in France: {emp_public_services} people, many of them civil servants."
+        "Public administration, state schools and public hospitals are government; health insurance also pays private doctors, clinics and pharmacies {split_health_in_kind_care} for care. {emp_public_services} people work here, more than in any other industry on the map."
       ],
       "effects": [
         {
@@ -931,7 +931,7 @@
       "share": "va_real_estate/va_total",
       "body": [
         "Includes {va_ownership_dwellings} of imputed rent (2024), what owner-occupiers would pay if they rented their own homes.",
-        "Real estate firms, including social landlords (HLM) and the property holding companies (SCI) many families use, owe banks {credit_real_estate}, {credit_real_estate%credit_total_business} of all bank credit to businesses."
+        "Real estate firms, including social landlords (HLM) and property holding companies (SCI), owe banks {credit_real_estate}, {credit_real_estate%credit_total_business} of all bank credit to businesses."
       ],
       "effects": [
         {
@@ -980,7 +980,7 @@
       "summary": "Homes, roads, railways, renovation; many small builders",
       "share": "va_construction/va_total",
       "body": [
-        "{emp_construction} people work in construction, {empjobs_construction} of them employees; the rest are self-employed craftsmen, whose income counts as profit, not wages. Housing starts were {housing_starts_2025} in 2025, low after the 2023–2024 slump."
+        "{emp_construction} people work in construction, {empjobs_construction} of them employees; the rest are self-employed, whose income counts as profit, not wages. Housing starts were {housing_starts_2025} in 2025."
       ],
       "effects": [
         {
@@ -1050,7 +1050,7 @@
       "summary": "Banks, insurers, mutuals, asset managers",
       "share": "va_finance/va_total",
       "body": [
-        "Banks added {va_banking}, insurance {va_insurance} and asset managers and other financial services {va_finance_auxiliary} (2024). Mutual and cooperative groups such as Crédit Agricole, BPCE and Crédit Mutuel dominate retail banking. The savings these firms manage are on the Banks, savings and Caisse des dépôts card."
+        "Banks added {va_banking}, insurance {va_insurance} and asset managers and other financial services {va_finance_auxiliary} (2024). Mutual and cooperative groups (Crédit Agricole, BPCE and Crédit Mutuel) hold {mortgage_mutualist_share} of home loans. The savings these firms manage are on the Banks, savings and Caisse des dépôts card."
       ],
       "effects": [
         {
@@ -1187,7 +1187,7 @@
       "share": "va_transport/va_total",
       "body": [
         "Land transport added {va_land_transport}, warehousing and logistics {va_warehousing_logistics}, air transport {va_air_transport}, shipping {va_water_transport} and post {va_postal} (2024).",
-        "French carriers sold {svc_exp_transport} of transport services abroad; Marseille-based CMA CGM is one of the world's largest shipping lines."
+        "French carriers sold {svc_exp_transport} of transport services abroad, {svc_exp_transport_sea} of it sea transport."
       ],
       "effects": [
         {
@@ -1258,7 +1258,7 @@
       "share": "va_mining_energy/va_total",
       "body": [
         "Electricity and gas supply added {va_energy_supply}; mining only {va_mining}. Nuclear plants made {electricity_nuclear_twh} of the {electricity_production_twh} of electricity generated in 2025 ({electricity_nuclear_share}).",
-        "Ripple effects are for electricity and gas in 2022, when gas imports were at crisis prices and the nuclear fleet was down for repairs, so import content is far above normal."
+        "Ripple effects are for electricity and gas in 2022, when gas imports were at crisis prices and nuclear output was at a record low, so import content ({io_import_content_industry_energy}) is far above the 2021 table's."
       ],
       "effects": [
         {
@@ -1373,7 +1373,7 @@
       "summary": "Restaurants, cafés, hotels and campsites; tourism's front line",
       "share": "va_accommodation_food/va_total",
       "body": [
-        "Average pay is among the lowest, {wage_accommodation_food}, with many seasonal and part-time jobs.",
+        "Average pay is among the lowest of any industry, {wage_accommodation_food}; part-timers count as whole employees, which pulls the average down.",
         "Foreign visitors spent {exports_tourism} in France in 2025, a service export; the tourism ministry counts {tourist_arrivals_international} international visitors, the most of any country."
       ],
       "effects": [
@@ -1441,10 +1441,10 @@
       "x": 2082,
       "y": 911,
       "value": "{va_agriculture}",
-      "summary": "Wheat, wine, dairy and livestock; the EU's largest farm producer",
+      "summary": "Wheat, wine, dairy and livestock",
       "share": "va_agriculture/va_total",
       "body": [
-        "Farms and food together exported {exports_agrifood_total} and imported {imports_agrifood_total}, a surplus of only {trade_balance_agri_agrifood}, the smallest since at least 2000. Wine and spirits ({exports_wine_spirits}) and cheese ({exports_cheese_hs0406}) earn; fruit, vegetables and meat are increasingly imported.",
+        "Farms and food together exported {exports_agrifood_total} and imported {imports_agrifood_total}, a surplus of only {trade_balance_agri_agrifood}, the smallest since at least 2000. Exports include wine and spirits ({exports_wine_spirits}) and cheese ({exports_cheese_hs0406}).",
         "Many farmers are self-employed: {emp_agriculture} work in farming but only {empjobs_agriculture} are employees."
       ],
       "effects": [
@@ -1533,7 +1533,7 @@
       "summary": "Airbus, Safran engines, Dassault; a {trade_balance_aerospace} surplus",
       "share": "exports_aerospace/exports_goods_customs_total",
       "body": [
-        "France's largest export. Airbus assembles in Toulouse with parts from across Europe, so imports of parts ({imports_aerospace}) are high too. Engines are counted separately in some classifications: aircraft alone (HS 88) were {exports_aircraft_hs88} and jet engines {exports_turbojets_hs8411}.",
+        "France's largest goods surplus. Imports of aircraft and parts were high too ({imports_aerospace}). Engines are counted separately in some classifications: aircraft alone (HS 88) were {exports_aircraft_hs88} and jet engines {exports_turbojets_hs8411}.",
         "Product figures come from French customs (DGDDI), which count {exports_goods_customs_total} of goods exports; the big flows use the national accounts."
       ],
       "w": 300,
@@ -1552,7 +1552,7 @@
       "summary": "Perfumes and cosmetics {exports_perfumes_cosmetics}, leather {exports_leather_footwear}, jewellery {exports_jewellery}",
       "share": "exports_luxury_core/exports_goods_customs_total",
       "body": [
-        "Perfumes and cosmetics earned a {trade_balance_perfumes_cosmetics} surplus. Handbags and other leather goods (HS 4202) alone were {exports_handbags_hs4202}. Groups such as LVMH, Hermès, Kering and L'Oréal make much of it in France.",
+        "Perfumes and cosmetics earned a {trade_balance_perfumes_cosmetics} surplus. Handbags and other leather goods (HS 4202) alone were {exports_handbags_hs4202}. Makers include groups such as LVMH, Hermès, Kering and L'Oréal.",
         "Product figures come from French customs (DGDDI), which count {exports_goods_customs_total} of goods exports; the big flows use the national accounts."
       ],
       "w": 300,
@@ -1568,7 +1568,7 @@
       "x": 1175,
       "y": 1350,
       "value": "{exports_agrifood_total}",
-      "summary": "Farm and food exports; the surplus has nearly vanished",
+      "summary": "Farm and food exports; a surplus of only {trade_balance_agri_agrifood}",
       "share": "exports_agrifood_total/exports_goods_customs_total",
       "body": [
         "Farm products {exports_agri_products} and processed food and drink {exports_agrifood_industry}. Wheat earned {exports_wheat_hs1001} and cheese {exports_cheese_hs0406}.",
@@ -1590,7 +1590,7 @@
       "summary": "Champagne, Bordeaux, Cognac; a {trade_balance_beverages} surplus",
       "share": "exports_beverages/exports_goods_customs_total",
       "body": [
-        "Wine {exports_wine_hs2204}, of it champagne and sparkling {exports_champagne_sparkling_hs220410}, and spirits, mostly Cognac, {exports_spirits_hs2208}. Part of the food and farm products total."
+        "Wine {exports_wine_hs2204}, of it champagne and sparkling {exports_champagne_sparkling_hs220410}, and spirits, including Cognac, {exports_spirits_hs2208}. Part of the food and farm products total."
       ],
       "w": 300,
       "h": 196
@@ -1608,7 +1608,7 @@
       "summary": "Renault and Stellantis; France imports more ({imports_cars})",
       "share": "exports_cars/exports_goods_customs_total",
       "body": [
-        "Car makers moved much of their assembly abroad, so cars are now a {trade_balance_cars} deficit.",
+        "Cars and parts ran a {trade_balance_cars} trade deficit in 2025.",
         "Product figures come from French customs (DGDDI), which count {exports_goods_customs_total} of goods exports; the big flows use the national accounts."
       ],
       "w": 300,
@@ -1642,7 +1642,7 @@
       "summary": "{electricity_exports_twh} sold abroad; a record {electricity_net_exports_twh} net",
       "share": "exports_electricity_value/exports_goods_customs_total",
       "body": [
-        "With nuclear plants back to normal output and solar growing, France exported more electricity than ever in 2025: {electricity_exports_twh} out, {electricity_imports_twh} in (RTE). Low prices kept the value modest: {electricity_net_exports_value} net. {electricity_low_carbon_share} of French electricity was low-carbon."
+        "France exported more electricity than ever in 2025, a record for the second year running: {electricity_exports_twh} out, {electricity_imports_twh} in (RTE). The net value was {electricity_net_exports_value}. {electricity_low_carbon_share} of French electricity was low-carbon."
       ],
       "w": 300,
       "h": 196
@@ -1678,7 +1678,7 @@
       "summary": "What foreign visitors spent in France; {tourist_arrivals_international} visitors",
       "share": "exports_tourism/svc_exp_total_bop",
       "body": [
-        "France is the world's most visited country. Most visitors come from Europe: Belgians spent {tourism_receipts_belgium}, Germans {tourism_receipts_germany}, the British {tourism_receipts_uk} and Americans {tourism_receipts_us}."
+        "The tourism ministry calls France the world's most visited country. Visitors from Belgium spent {tourism_receipts_belgium}, from Germany {tourism_receipts_germany}, from the UK {tourism_receipts_uk} and from the US {tourism_receipts_us}."
       ],
       "w": 300,
       "h": 196
@@ -1753,10 +1753,10 @@
       "x": 1911,
       "y": 1350,
       "value": "{imports_energy_customs}",
-      "summary": "Crude {imports_crude_oil}, LNG {imports_lng}, refined fuels; France has almost none of its own",
+      "summary": "Crude {imports_crude_oil}, LNG {imports_lng}, refined fuels",
       "share": "imports_energy_customs/imports_goods_customs_total",
       "body": [
-        "Energy is the biggest single cause of the goods deficit ({trade_balance_energy}). Gas comes by pipeline from Norway ({imports_pipeline_gas} by pipeline in all) and as LNG by ship. Nuclear power keeps the bill smaller than it would be."
+        "Energy trade ran a {trade_balance_energy} deficit. Gas comes by pipeline ({imports_pipeline_gas}) and as LNG by ship ({imports_lng})."
       ],
       "w": 300,
       "h": 196
@@ -1774,7 +1774,7 @@
       "summary": "Parts and materials (intermediate goods)",
       "share": "imports_raw_materials/imports_goods_comext_total",
       "body": [
-        "By broad economic category (Eurostat), which totals {imports_goods_comext_total}. Includes aircraft parts for Airbus's assembly lines and chemicals."
+        "By broad economic category (Eurostat), which totals {imports_goods_comext_total}. Includes parts and materials such as aircraft parts and chemicals."
       ],
       "w": 300,
       "h": 196
@@ -1819,7 +1819,7 @@
       "x": 1911,
       "y": 1570,
       "value": "{imports_cars}",
-      "summary": "Many French-brand cars are made in Spain, Slovakia, Morocco and Turkey",
+      "summary": "Cars and parts bought abroad; a {trade_balance_cars} deficit",
       "share": "imports_cars/imports_goods_customs_total",
       "w": 300,
       "h": 196
@@ -1918,7 +1918,7 @@
       "summary": "Patents, software and brands; IT services {svc_imp_ict}",
       "share": "svc_imp_ip_charges/svc_imp_total_bop",
       "body": [
-        "France pays more for computer services ({svc_imp_ict}) than it earns ({svc_exp_ict}), much of it to US cloud and software firms.",
+        "France pays more for computer services ({svc_imp_ict}) than it earns ({svc_exp_ict}).",
         "Services by type come from the Banque de France's balance of payments, which totals {svc_imp_total_bop}, more than the national accounts; they are used for shares only."
       ],
       "w": 300,
@@ -2051,7 +2051,7 @@
       "summary": "Trips and shopping in other countries",
       "share": "cons_abroad/private_consumption",
       "body": [
-        "Household spending counts what residents buy anywhere, so their spending abroad is added and visitors' spending in France ({cons_less_nonresidents}) is taken out of the product totals. Foreign visitors spend more in France than the French spend abroad."
+        "Household spending counts what residents buy anywhere, so their spending abroad is added and visitors' spending in France ({cons_less_nonresidents}) is taken out of the product totals. Foreign visitors spend more in France ({exports_tourism}) than the French spend abroad ({cons_abroad})."
       ],
       "w": 300,
       "h": 196
@@ -2066,7 +2066,7 @@
       "x": -836,
       "y": 251,
       "value": "{cons_clothing_footwear}",
-      "summary": "Mostly imported",
+      "summary": "Clothes and shoes",
       "share": "cons_clothing_footwear/private_consumption",
       "w": 300,
       "h": 196
@@ -2084,7 +2084,7 @@
       "summary": "Electricity, gas, heating oil, water",
       "share": "cons_fuel_electricity_water/private_consumption",
       "body": [
-        "Household energy was {cons_household_energy}. Regulated electricity tariffs, backed by nuclear power, kept bills below those in neighbouring countries."
+        "Household energy was {cons_household_energy}."
       ],
       "w": 300,
       "h": 196
@@ -2132,7 +2132,7 @@
       "x": -512,
       "y": 471,
       "value": "{cons_vehicles}",
-      "summary": "New and used cars, mostly made abroad",
+      "summary": "New and used cars and bikes",
       "share": "cons_vehicles/private_consumption",
       "w": 300,
       "h": 196
@@ -2225,7 +2225,7 @@
       "summary": "Own payments for childcare and elderly care",
       "share": "cons_social_work/private_consumption",
       "body": [
-        "Parents' and families' own payments; most of the cost of crèches and care for the elderly is paid by government and family benefits."
+        "Parents' and families' own payments; what government and family benefits pay is not included."
       ],
       "w": 300,
       "h": 196
@@ -2274,7 +2274,7 @@
       "value": "{mortgage_households_count}",
       "summary": "{mortgage_households_share} of all households",
       "body": [
-        "Households still repaying a loan for their main home. Loans are long and at fixed rates, so monthly payments do not change when the ECB moves rates."
+        "Households still repaying a loan for their main home. Almost all loans are at fixed rates ({mortgage_fixed_rate_share_stock}), so monthly payments do not change when the ECB moves rates."
       ],
       "w": 300,
       "h": 196
@@ -2308,7 +2308,7 @@
       "value": "{mortgage_fixed_rate_share_new}",
       "summary": "of new home loans are at a fixed rate, over {mortgage_avg_maturity_2025} on average",
       "body": [
-        "Fixed-rate loans for 20–25 years are the norm in France: {mortgage_fixed_rate_share_stock} of all loans outstanding. The rate is fixed for the life of the loan, so the bank, not the borrower, carries the risk of rising rates. New loans cost {mortgage_rate_new_dec_2025} in December 2025."
+        "Fixed rates are the norm: {mortgage_fixed_rate_share_stock} of all loans outstanding. The rate is fixed for the life of the loan, so the bank, not the borrower, carries the risk of rising rates. New loans cost {mortgage_rate_new_dec_2025} in December 2025."
       ],
       "w": 300,
       "h": 196
@@ -2325,7 +2325,7 @@
       "value": "{new_mortgages}",
       "summary": "lent in 2025; {mortgage_avg_new_loan_2025} on average",
       "body": [
-        "New lending rose by about a third from 2024 as rates eased. Another {mortgages_renegotiated} of loans were renegotiated. Roughly {new_mortgages_count} loans (estimate: volume ÷ average loan); {mortgage_first_time_buyer_share} went to first-time buyers and {investor_share_new_mortgages_2025} to buy-to-let investors."
+        "New lending rose by about a third from 2024. Another {mortgages_renegotiated} of loans were renegotiated. Roughly {new_mortgages_count} loans (estimate: volume ÷ average loan); {mortgage_first_time_buyer_share} went to first-time buyers and {investor_share_new_mortgages_2025} to buy-to-let investors."
       ],
       "w": 300,
       "h": 196
@@ -2336,11 +2336,11 @@
       "group": "mortgages",
       "tone": "amber",
       "icon": "landmark",
-      "title": "Mutual banks lend most",
+      "title": "Mutual banks hold most home loans",
       "x": -608,
       "y": 1775,
       "value": "{mortgage_mutualist_share}",
-      "summary": "of new home loans come from mutual and cooperative banks",
+      "summary": "of home loans outstanding are with mutual and cooperative banks (mid-2025)",
       "body": [
         "Crédit Agricole, BPCE (Banques Populaires, Caisses d'Épargne) and Crédit Mutuel. Instead of a mortgage on the home, {mortgage_guaranteed_share} of new loans are backed by a guarantee company (caution) such as Crédit Logement. Only {mortgage_npl_share} of home loans are in default."
       ],
@@ -2359,7 +2359,7 @@
       "value": "{hcsf_dsti_cap}",
       "summary": "of income is the most a borrower may spend on loan payments; loans up to {hcsf_max_maturity}",
       "body": [
-        "Since 2022 the HCSF's rule binds banks: payments, insurance included, may not exceed {hcsf_dsti_cap} of income, and loans may not run beyond {hcsf_max_maturity} (27 with a deferral for new builds). Banks may break the rule for {hcsf_flexibility_margin} of their lending each quarter, mostly for first homes; in 2025 they used {mortgage_flexibility_margin_used}.",
+        "Since 2022 the HCSF's rule binds banks: payments, insurance included, may not exceed {hcsf_dsti_cap} of income, and loans may not run beyond {hcsf_max_maturity} (27 with a deferral for new builds). Banks may break the rule for {hcsf_flexibility_margin} of their lending each quarter, mostly for main homes; in 2025 they used {mortgage_flexibility_margin_used}.",
         "The average borrower spent {mortgage_avg_dsti_2025} of income on payments and borrowed {mortgage_avg_ltv_2025} of the price."
       ],
       "w": 300,
@@ -2377,7 +2377,7 @@
       "value": "{home_sales_2025}",
       "summary": "existing homes sold in 2025; prices up {home_price_change_2025} over the year",
       "body": [
-        "Sales recovered from the 2023–2024 slump but stayed below the 2021 peak of over a million. The average new home loan equals {mortgage_years_pay_total} of average gross pay, from {mortgage_years_pay_info_comm} in information and communication to {mortgage_years_pay_agriculture} in agriculture."
+        "The average new home loan equals {mortgage_years_pay_total} of average gross pay, from {mortgage_years_pay_info_comm} in information and communication to {mortgage_years_pay_agriculture} in agriculture."
       ],
       "w": 300,
       "h": 196
@@ -2394,7 +2394,7 @@
       "value": "{housing_starts_2025}",
       "summary": "housing starts in 2025; {housing_permits_2025} permits",
       "body": [
-        "Building fell sharply after rates rose in 2023 and has only started to recover; permits lead starts by about a year."
+        "Dwellings started in 2025 (an estimate that is revised as late reports come in) and dwellings authorised, which come before starts."
       ],
       "w": 300,
       "h": 196
@@ -2411,8 +2411,8 @@
       "value": "{livret_a_ldds_outstanding}",
       "summary": "in Livret A and LDDS accounts; {livret_a_ldds_centralised} lent on by the Caisse des dépôts",
       "body": [
-        "Almost every French person has a Livret A: tax-free, withdrawable at any time, with a rate set by the state ({livret_a_rate_jan_2025} in January 2025, {livret_a_rate_feb_2025} from February, {livret_a_rate_aug_2025} from August). Net deposits were {livret_a_net_flows} in 2025, the first outflow in a decade, as the rate fell.",
-        "Banks pass {livret_a_centralisation_rate} of the money to the savings fund of the Caisse des dépôts, which turns it into very long loans to social landlords: {fonds_epargne_social_housing_loans_outstanding} outstanding, {fonds_epargne_social_housing_new_loans} new in 2025."
+        "The Livret A is tax-free and withdrawable at any time, with a rate set by the state ({livret_a_rate_jan_2025} in January 2025, {livret_a_rate_feb_2025} from February, {livret_a_rate_aug_2025} from August). Net deposits were {livret_a_net_flows} in 2025, the first outflow in a decade.",
+        "Banks pass {livret_a_centralisation_rate} of the money to the savings fund of the Caisse des dépôts, which turns it into loans to social landlords: {fonds_epargne_social_housing_loans_outstanding} outstanding, {fonds_epargne_social_housing_new_loans} new in 2025."
       ],
       "w": 300,
       "h": 196
@@ -2430,7 +2430,7 @@
       "summary": "of households rent from social landlords, at {social_housing_avg_rent_m2} on average",
       "body": [
         "{social_housing_dwellings} social homes. Social landlords (HLM) borrow from the Caisse des dépôts, funded by Livret A savings; {social_housing_units_financed_2025} new social homes were financed in 2025. {social_housing_waiting_households} households were waiting for one.",
-        "Rents were allowed to rise {social_housing_rent_increase_2025} in 2025; private rents follow a reference index that rose {rent_reference_index_change}."
+        "Average social rents rose {social_housing_rent_increase_2025} in the year to January 2025; private rents follow a reference index that rose {rent_reference_index_change} in 2025."
       ],
       "w": 300,
       "h": 196
@@ -2447,7 +2447,7 @@
       "value": "{investor_share_new_mortgages_2025}",
       "summary": "of new home loans went to investors buying to let",
       "body": [
-        "Small landlords buying through their own name or a family property company (SCI). Rent controls in Paris and other big cities and stricter energy-efficiency rules for rentals have weighed on buy-to-let."
+        "Small landlords buying in their own name or through a family property company (SCI)."
       ],
       "w": 300,
       "h": 196
@@ -2466,7 +2466,7 @@
       "summary": "of private AI investment pledged at the Paris AI Action Summit, February 2025; spread over years",
       "body": [
         "At the AI Action Summit in Paris in February 2025 the president announced {ai_summit_investment_pledges} of private investment pledges for AI in France, most of it for data centres: {ai_summit_uae_mgx} from a UAE-backed fund, {ai_summit_brookfield} from Brookfield and {ai_summit_fluidstack} from Fluidstack. Bpifrance, the state investment bank, promised {bpifrance_ai_plan}. These are multi-year intentions, not 2025 spending.",
-        "Mistral AI, France's leading AI model maker, raised {mistral_funding_2025} in 2025, led by ASML's {mistral_asml_investment}, at a valuation of {mistral_valuation_2025}. That one round was {mistral_share_of_capital} of all venture money raised by French start-ups ({ai_capital_raised_2025}).",
+        "Mistral AI, a French AI model maker, raised {mistral_funding_2025} in 2025, led by ASML's {mistral_asml_investment}, at a valuation of {mistral_valuation_2025}. That one round was {mistral_share_of_capital} of all venture money raised by French start-ups ({ai_capital_raised_2025}).",
         "Pledges and company funding rounds are announcements and industry data, not national statistics."
       ],
       "stats": [
@@ -2503,14 +2503,14 @@
       "x": 2406,
       "y": -330,
       "value": "{data_centers_grid_reserved_gw}",
-      "summary": "of grid capacity requested for data centres; they used {data_centers_electricity_share} of electricity (2024)",
+      "summary": "of grid capacity reserved by data-centre projects; data centres used {data_centers_electricity_share} of electricity (2024)",
       "body": [
-        "France pitches its cheap, low-carbon nuclear electricity to AI data centres: the grid operator has had requests for {data_centers_grid_reserved_gw} of connections. Data centres used about {data_centers_electricity_twh} in 2024, around {data_centers_electricity_share} of consumption, while France exported a record {electricity_net_exports_twh} net in 2025.",
-        "Much of the computing is sold by US cloud firms, and the profits go to owners abroad: foreign-controlled firms made {foreign_controlled_va_share} of business value added in 2024, {foreign_controlled_va_share_info_comm} in information and communication. France imported {hightech_goods_imports} of computers and chips and paid {svc_imp_ict} for IT services from abroad."
+        "Data-centre projects have reserved {data_centers_grid_reserved_gw} of transmission-grid capacity (RTE); {electricity_low_carbon_share} of French electricity is low-carbon, mostly nuclear. Data centres used about {data_centers_electricity_twh} in 2024, around {data_centers_electricity_share} of consumption, while France exported a record {electricity_net_exports_twh} net in 2025.",
+        "Foreign-controlled firms made {foreign_controlled_va_share} of business value added in 2024, {foreign_controlled_va_share_info_comm} in information and communication. France imported {hightech_goods_imports} of computers and chips and paid {svc_imp_ict} for IT services from abroad."
       ],
       "stats": [
         {
-          "label": "Grid connections requested",
+          "label": "Grid capacity reserved",
           "value": "{data_centers_grid_reserved_gw}"
         },
         {
@@ -2561,7 +2561,7 @@
         "taxes_on_household_income_esa",
         "social_security_and_health_contributions"
       ],
-      "note": "Taxes on household income: income tax ({income_tax_ir}, withheld at source since 2019), the CSG ({csg}) and CRDS ({crds}), flat levies on wages, pensions, benefits and capital income. Social contributions include those employers pay on wages ({cotisations_employeurs}), which are part of pay in the accounts, and imputed contributions for civil-servant pensions. Together they fund the Sécurité sociale: the pensions, health insurance and family benefits on the flow back."
+      "note": "Taxes on household income: income tax ({income_tax_ir}, withheld at source), the CSG ({csg}) and CRDS ({crds}), flat levies on wages, pensions, benefits and capital income. Social contributions include those employers pay on wages ({cotisations_employeurs}), which are part of pay in the accounts, and imputed contributions for civil-servant pensions. Together they fund the Sécurité sociale: the pensions, health insurance and family benefits on the flow back."
     },
     {
       "id": "purchases",
@@ -2652,7 +2652,7 @@
       ],
       "value": "government_interest_payments_total",
       "valueBack": "general_government_deficit",
-      "note": "Interest on the public debt in 2025, and the deficit borrowed, mostly by selling government bonds (OATs) through the Agence France Trésor. {debt_held_by_non_residents} of the debt is held abroad, so much of the interest leaves France; French insurers, banks and the Banque de France hold most of the rest."
+      "note": "Interest on the public debt in 2025, and the deficit borrowed, mostly by selling government bonds (OATs) through the Agence France Trésor. {debt_held_by_non_residents} of the debt is held abroad, so much of the interest leaves France; the Banque de France holds {debt_held_by_banque_de_france}."
     },
     {
       "id": "business-credit",
@@ -2668,7 +2668,7 @@
         10,
         -46
       ],
-      "note": "Bank loans to non-financial companies outstanding at the end of 2025, a stock rather than a yearly flow. Companies owe {business_debt} in all (loans and bonds, without loans within groups); large French firms borrow heavily on bond markets."
+      "note": "Bank loans to non-financial companies outstanding at the end of 2025, a stock rather than a yearly flow. Companies owe {business_debt} in all (loans and bonds, without loans within groups), so bonds and other loans add a lot to bank credit."
     },
     {
       "id": "trade",
@@ -3351,9 +3351,9 @@
       "kind": "detail",
       "reveal": true,
       "label": [
-        "pays for most public services"
+        "pays for public services"
       ],
-      "note": "Public administration, defence, state schools and public hospitals are government; private clinics, doctors and care providers are paid largely by health insurance."
+      "note": "Public administration, defence, state schools and public hospitals are government; health insurance also pays private doctors, clinics and pharmacies {split_health_in_kind_care} for care."
     },
     {
       "id": "link-banks-finance",
@@ -3375,7 +3375,7 @@
       "label": [
         "of which transport investment {budget_transport_infrastructure}"
       ],
-      "note": "Investment in roads and rail, built mostly by construction firms."
+      "note": "Government investment in transport, such as roads and rail."
     },
     {
       "id": "link-infocomm-hightech",
@@ -3386,7 +3386,7 @@
       "label": [
         "core of high-tech"
       ],
-      "note": "IT services and telecoms are most of the high-tech estimate; pharmaceuticals, electronics and R&D make up the rest."
+      "note": "IT services ({va_it_services}) and telecoms ({va_telecom}) are over half of the high-tech estimate ({va_hightech}); pharmaceuticals, electronics and R&D make up the rest."
     },
     {
       "id": "trade-link-i-manufacturing-x-aerospace",
@@ -3451,7 +3451,7 @@
       "label": [
         "electricity {exports_electricity_value}"
       ],
-      "note": "Electricity sold abroad, mostly nuclear (customs, HS 2716)."
+      "note": "Electricity sold abroad (customs, HS 2716); nuclear plants made {electricity_nuclear_share} of French electricity in 2025."
     },
     {
       "id": "trade-link-i-transport-x-transport",
@@ -3521,9 +3521,9 @@
       "kind": "detail",
       "reveal": true,
       "label": [
-        "buys arms from French firms"
+        "buys equipment"
       ],
-      "note": "The armed forces buy most equipment from French firms (Dassault, Thales, Safran, Naval Group, KNDS France), which also took {arms_export_orders} of export orders in 2025."
+      "note": "Defence purchases and investment ({split_defense_purchases}) go to suppliers; French defence firms such as Dassault, Thales, Safran, Naval Group and KNDS France also took {arms_export_orders} of export orders in 2025."
     },
     {
       "id": "trade-link-businesses-m-inputs",
@@ -3548,7 +3548,7 @@
       "label": [
         "oil and gas in"
       ],
-      "note": "Crude oil for the refineries, gas for heating and industry; France produces almost none."
+      "note": "Crude oil ({imports_crude_oil}) for the refineries, and gas for heating and industry."
     },
     {
       "id": "trade-link-households-m-travel",
@@ -3763,9 +3763,9 @@
       "kind": "detail",
       "tone": "violet",
       "label": [
-        "mostly imported"
+        "partly imported"
       ],
-      "note": "Most clothing and footwear is imported and sold through French shops."
+      "note": "Part of what households spend on clothing and footwear pays for imported goods."
     },
     {
       "id": "sp-s-vehicles",
@@ -3776,9 +3776,9 @@
       "kind": "detail",
       "tone": "violet",
       "label": [
-        "many made abroad"
+        "partly imported"
       ],
-      "note": "Even French-brand cars are mostly assembled abroad; cars are a {trade_balance_cars} trade deficit."
+      "note": "Part of what households spend on cars pays for imports: cars and parts were a {trade_balance_cars} trade deficit."
     },
     {
       "id": "mg-banks-new",
@@ -3811,7 +3811,7 @@
       "label": [
         "Caisse des dépôts lends {fonds_epargne_social_housing_loans_outstanding}"
       ],
-      "note": "The Caisse des dépôts' savings fund turns centralised Livret A and LDDS deposits into loans of up to 80 years to social landlords: {fonds_epargne_social_housing_loans_outstanding} outstanding at the end of 2025, {fonds_epargne_social_housing_new_loans} lent in 2025."
+      "note": "The Caisse des dépôts' savings fund turns centralised Livret A and LDDS deposits into loans to social landlords: {fonds_epargne_social_housing_loans_outstanding} outstanding at the end of 2025, {fonds_epargne_social_housing_new_loans} lent in 2025."
     },
     {
       "id": "mg-social-realestate",
@@ -3822,7 +3822,7 @@
       "label": [
         "social landlords"
       ],
-      "note": "Social landlords (HLM) are counted in real estate; their loans come mostly from the Caisse des dépôts, not from banks."
+      "note": "Social landlords (HLM) are counted in real estate; they borrow from the Caisse des dépôts ({fonds_epargne_social_housing_loans_outstanding} outstanding at the end of 2025)."
     },
     {
       "id": "mg-new-builders",
@@ -3858,7 +3858,7 @@
         0
       ],
       "label": "pledged, multi-year {ai_summit_investment_pledges}",
-      "note": "Private investment pledges announced at the AI Action Summit in February 2025, mostly for data centres, many from foreign funds. Intentions spread over years, not 2025 spending, so the flow has no width."
+      "note": "Private investment pledges announced at the AI Action Summit in February 2025, mostly for data centres, including {ai_summit_uae_mgx} from a UAE-backed fund. Intentions spread over years, not 2025 spending, so the flow has no width."
     },
     {
       "id": "ai-vc",
@@ -3899,8 +3899,8 @@
         120,
         0
       ],
-      "label": "cloud, chips, profits abroad",
-      "note": "Cloud services, imported hardware and the profits of foreign-owned firms leave the economy: France paid {svc_imp_ict} for IT services from abroad and imported {hightech_goods_imports} of computers and chips."
+      "label": "cloud, chips, foreign owners",
+      "note": "France paid {svc_imp_ict} for IT services from abroad and imported {hightech_goods_imports} of computers and chips; foreign direct investors received {fdi_income_payments} of income."
     },
     {
       "id": "ai-nuclear",
@@ -3910,7 +3910,7 @@
       "tone": "violet",
       "labelAt": 0.5,
       "label": "nuclear electricity",
-      "note": "Low-carbon electricity ({electricity_low_carbon_share} of generation) is France's pitch to data-centre builders; RTE has had requests for {data_centers_grid_reserved_gw} of connections."
+      "note": "Low-carbon electricity was {electricity_low_carbon_share} of generation in 2025; data-centre projects have reserved {data_centers_grid_reserved_gw} of transmission-grid capacity (RTE)."
     }
   ],
   "groups": [
@@ -4163,7 +4163,7 @@
       "Interest rates are set by the European Central Bank for the whole euro area. Almost all French home loans are fixed-rate, so rate changes reach households slowly.",
       "Livret A savings and life insurance are shown as stocks at the end of 2025, except life-insurance inflows. The Caisse des dépôts is a public financial institution, not a bank, and lends regulated savings to social housing.",
       "Pay is gross wages and salaries per employee (persons, not full-time equivalents), without employers' contributions; the self-employed are counted as employed but not in wages. Some industry details are for 2024, the latest published, and marked.",
-      "Ripple effects use the 2022 input-output table, the latest for France, a year distorted by the energy crisis; energy's import content is far above normal.",
+      "Ripple effects use the 2022 input-output table, the latest for France, a year distorted by the energy crisis; import content is a few points above the 2021 table's, and far above it for energy.",
       "Some numbers are calculated here from published ones, such as the high-tech sector (which leaves out aerospace), ripple effects and AI exposure by industry. They are marked as derived or Estimate in the source list.",
       "Flows are gross amounts from different accounts and dates, so they do not add up to a balanced total."
     ]
@@ -4500,7 +4500,7 @@
             }
           ],
           "body": [
-            "Most exposed jobs here are teachers, doctors, nurses and civil servants, whom AI is more likely to help than replace. Left out of the what-if totals: public services are measured by what they cost, so time AI saves here does not show up as GDP."
+            "On the same method most exposed jobs here are ones AI is more likely to help than replace: {ai_replace_public_services} of jobs are at risk of replacement. Left out of the what-if totals: public services are measured by what they cost, so time AI saves here does not show up as GDP."
           ]
         },
         "i-hightech": {
@@ -4558,7 +4558,7 @@
           ],
           "body": [
             "By our estimate, following the IMF's method, {ai_exposed_share_total} of workers are in jobs highly exposed to AI. For most of them AI is more likely to help: {ai_helped_share_total} of all workers are likely helped and {ai_replace_share_total} are exposed with a real risk of replacement.",
-            "Women are more exposed than men ({ai_exposed_share_women} against {ai_exposed_share_men}), because more of them work in offices, schools and hospitals. The government's AI Commission (2024) judged only about {cia_ai_replaceable_share} of jobs directly replaceable."
+            "Women are more exposed than men ({ai_exposed_share_women} against {ai_exposed_share_men}). The government's AI Commission (2024) judged only about {cia_ai_replaceable_share} of jobs directly replaceable."
           ]
         },
         "government": {
@@ -4587,7 +4587,7 @@
           ],
           "body": [
             "The state funds AI through France 2030: {ai_national_strategy_budget} for the second phase of the national AI strategy and {ai_clusters_budget} for research clusters, spread over several years. Bpifrance plans {bpifrance_ai_plan} for AI by 2029.",
-            "Workers in AI-exposed jobs pay about {ai_income_tax_exposed} of income tax and CSG (estimate), so changes in their pay matter for the budget, and even more for the Sécurité sociale, which lives on contributions from wages."
+            "Workers in AI-exposed jobs pay about {ai_income_tax_exposed} of income tax and CSG (estimate), so changes in their pay matter for the budget."
           ]
         }
       },
@@ -4600,7 +4600,7 @@
             "i-hightech"
           ],
           "body": [
-            "At the AI Action Summit in Paris in February 2025, {ai_summit_investment_pledges} of private investment in AI was pledged, most of it for data centres and much of it from foreign funds. Pledges are spread over years and only part will be built.",
+            "At the AI Action Summit in Paris in February 2025, {ai_summit_investment_pledges} of private investment in AI was pledged, most of it for data centres, including {ai_summit_uae_mgx} from a UAE-backed fund. Pledges are spread over years, not 2025 spending.",
             "French start-ups raised {ai_capital_raised_2025} in 2025, about {ai_core_share_of_capital} of it for AI; Mistral AI alone raised {mistral_funding_2025}, led by the Dutch chip-machine maker ASML."
           ],
           "stats": [
@@ -4670,8 +4670,8 @@
             "rest-of-world"
           ],
           "body": [
-            "France sells its nuclear electricity to data-centre builders: requests for {data_centers_grid_reserved_gw} of grid connections. But much of the cloud computing is sold by US firms: France paid {svc_imp_ict} for IT services from abroad and imported {hightech_goods_imports} of computers and chips.",
-            "Foreign-controlled firms made {foreign_controlled_va_share} of business value added in 2024 and {foreign_controlled_va_share_info_comm} in information and communication; their profits mostly go to owners abroad. France as a whole still receives more income from abroad than it pays ({primary_income_balance} net)."
+            "Data-centre projects have reserved {data_centers_grid_reserved_gw} of grid capacity. France paid {svc_imp_ict} for IT services from abroad and imported {hightech_goods_imports} of computers and chips.",
+            "Foreign-controlled firms made {foreign_controlled_va_share} of business value added in 2024 and {foreign_controlled_va_share_info_comm} in information and communication; foreign direct investors received {fdi_income_payments} of income. France as a whole still receives more income from abroad than it pays ({primary_income_balance} net)."
           ],
           "stats": [
             {
@@ -4688,7 +4688,7 @@
               "note": "2024"
             },
             {
-              "label": "Grid connections requested by data centres",
+              "label": "Grid capacity reserved by data centres",
               "value": "{data_centers_grid_reserved_gw}"
             }
           ]
@@ -4701,7 +4701,7 @@
           ],
           "body": [
             "By our estimate {ai_exposed_share_total} of workers, about {ai_exposed_persons_total} people, are in jobs highly exposed to AI. For most AI is more likely to help: {ai_helped_share_total} of all workers are likely helped and {ai_replace_share_total}, about {ai_replace_persons_total}, are exposed with a real risk of replacement.",
-            "Exposure is highest in information and communication ({ai_exposure_info_comm}) and finance ({ai_exposure_finance}), lowest in agriculture ({ai_exposure_agriculture}) and construction ({ai_exposure_construction}). Public services ({ai_exposure_public_services}) are highly exposed but mostly teachers, care staff and civil servants, whom AI is more likely to help."
+            "Exposure is highest in information and communication ({ai_exposure_info_comm}) and finance ({ai_exposure_finance}), lowest in agriculture ({ai_exposure_agriculture}) and construction ({ai_exposure_construction}). Public services ({ai_exposure_public_services}) are highly exposed, but only {ai_replace_public_services} of their jobs are at risk of replacement on the same method."
           ],
           "stats": [
             {
