@@ -20,7 +20,6 @@ html:has(> body.page), body.page { overscroll-behavior: auto; }
 
 .list { max-width: 560px; }
 .list-bar { display: flex; align-items: center; justify-content: flex-end; gap: 10px; margin-bottom: 20px; }
-.list-label { font-size: 13px; color: var(--ink-faint); }
 
 .countries {
   list-style: none; margin: 0; padding: 0;
@@ -73,34 +72,68 @@ html:has(> body.page), body.page { overscroll-behavior: auto; }
 .home-foot { -webkit-user-select: text; user-select: text; }
 .home-foot a { -webkit-user-select: none; user-select: none; }
 
+/* topic cards: white cards like the country list, no extra colours */
 .discover { display:grid; grid-template-columns:repeat(3,1fr); gap:14px; margin-bottom:34px; }
-.discover a { display:flex; flex-direction:column; justify-content:space-between; gap:22px; color:#124480; text-decoration:none; background:#eaf3ff; border-radius:14px; padding:20px; }
-.discover a:nth-child(2) { background:#e6f6ef; color:#145944; }
-.discover a:nth-child(3) { background:#f2eefe; color:#52319b; }
+.discover a {
+  display:flex; flex-direction:column; justify-content:space-between; gap:22px; padding:20px;
+  color:var(--ink); text-decoration:none; background:var(--card); border-radius:14px; box-shadow:var(--card-shadow);
+  transition:background-color .15s ease, box-shadow .15s ease;
+}
 .discover strong { font-size:18px; font-weight:600; letter-spacing:-.025em; }
+.discover span { color:var(--ink-soft); }
 .discover span,.row-links,.sort-note { font-size:13px; }
-.discover a:hover strong,.row-links a:hover { text-decoration:underline; text-underline-offset:3px; }
+.discover a:active { background:var(--hover); }
+.discover a:focus-visible { outline:2px solid var(--tone-blue); outline-offset:2px; }
 .home .list { max-width:none; }
+
+/* search, sort and currency share one 40px line */
 .list-bar { flex-wrap:wrap; margin:0; }
-.list-bar input,.list-bar select { font:inherit; color:inherit; min-width:0; padding:10px 12px; background:white; border:1px solid var(--border-strong); border-radius:10px; }
+.list-bar input,.list-bar select {
+  height:40px; font:inherit; font-size:14px; color:var(--ink); min-width:0; padding:0 12px;
+  background-color:var(--card); border:1px solid var(--border); border-radius:10px; box-shadow:var(--shadow-sm);
+  transition:border-color .15s ease;
+}
 .list-bar input { flex:1; }
-.list-label { margin-left:auto; color:var(--ink-soft); }
+.list-bar input::placeholder { color:var(--ink-faint); }
+.list-bar select {
+  -webkit-appearance:none; appearance:none; cursor:pointer; padding-right:34px;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%238f8f8f' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+  background-repeat:no-repeat; background-position:right 10px center;
+}
+.list-bar input:focus-visible,.list-bar select:focus-visible { outline:none; border-color:var(--ink-faint); box-shadow:0 0 0 3px var(--hover); }
+.list-bar .cur-switch { margin-left:auto; padding:4px; border-radius:10px; }
+.list-bar .cur-switch button { height:32px; border-radius:7px; }
 .sort-note { color:var(--ink-soft); margin:12px 0; }
+
+/* each country is one card row: the hover covers the name line and the links below it */
+.countries li { transition:background-color .15s ease; }
+.list .country:hover,.list .country:active { background:none; }
+.countries li:active { background:var(--hover); }
 .row-links { display:flex; gap:6px 16px; padding:0 18px 17px; flex-wrap:wrap; }
 .row-links a { color:var(--ink-soft); text-decoration:none; }
-.row-links a:first-child { margin-right:auto; color:#075bb8; }
+.row-links a:first-child { margin-right:auto; color:var(--ink-soft); }
 .list .country { padding-bottom:7px; flex-wrap:wrap; }
 .list .country-meta { color:var(--ink-soft); }
 .sort-value { font:13px var(--mono); }
 .countries li[hidden],.sort-value:empty { display:none; }
+@media (hover: hover) and (pointer: fine) {
+  .discover a:hover { background:var(--hover); }
+  .discover a:hover strong { text-decoration:none; }
+  .list-bar input:hover,.list-bar select:hover { border-color:var(--border-strong); }
+  .countries li:hover { background:var(--hover); }
+  .countries li:hover .country-arrow { color:var(--ink); transform:translateX(2px); }
+  .row-links a:hover { color:var(--ink); text-decoration:underline; text-underline-offset:3px; }
+}
 @media(max-width:720px){
   .discover { grid-template-columns:1fr; gap:8px; margin-bottom:22px; }
   .discover a { gap:2px; padding:12px 15px; }
   .discover strong { font-size:16px; }
   .list-bar input,.row-links a:first-child { flex-basis:100%; }
   .list-bar select { flex:1; font-size:13px; max-width:52%; }
-  .list-label { display:none; }
   .list .country { gap:4px 8px; }
   .list .country-meta { font-size:11px; }
   .row-links { gap:8px 13px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .discover a,.countries li { transition:none; }
 }

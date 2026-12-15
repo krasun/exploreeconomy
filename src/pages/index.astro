@@ -41,8 +41,7 @@ const metaDescription = `Interactive maps of how money moves through ${rows.leng
     <div class="list-bar">
       <input type="search" placeholder="Find a country or topic" aria-label="Find a country or topic" />
       <select aria-label="Sort countries"><option value="name">A–Z</option><option value="gdp">GDP · 2024</option><option value="perCapita">GDP per person · 2024</option><option value="gni">GNI per person · 2024</option><option value="population">Population · 2024</option></select>
-      <span class="list-label" id="cur-label">Map amounts</span>
-      <div class="cur-switch" role="group" aria-labelledby="cur-label">
+      <div class="cur-switch" role="group" aria-label="Map amounts">
         <button type="button" data-currency="local" aria-pressed="true">National</button>
         <button type="button" data-currency="usd" aria-pressed="false">$ USD</button>
       </div>
