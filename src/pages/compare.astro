@@ -12,7 +12,7 @@ const defaults = ['germany','france'].map(slug=>options.find(c=>c.slug===slug)!)
 // the default pair is drawn on the server, bars included, so the page arrives complete
 const bar = (key: string, v: number | null | undefined) => {
   const max = Math.max(...defaults.map(c => Math.abs(c.years[years[0]][key] ?? 0)));
-  return `width:${max && v != null ? Math.abs(v) / max * 100 : 0}%` + (v != null && v < 0 ? ';background-color:var(--tone-red)' : '');
+  return `width:${max && v != null ? Math.abs(v) / max * 100 : 0}%` + (v != null && v < 0 ? ';background-color:var(--ink-faint)' : '');
 };
 ---
 <Base title="Compare economies · GDP, trade and living standards" bodyClass="page" canonical="/compare"
@@ -57,8 +57,7 @@ const bar = (key: string, v: number | null | undefined) => {
   iframe{height:65vh;width:100%;border:1px solid var(--border);border-radius:12px}
   @media(max-width:680px){.dual{grid-template-columns:1fr}}
   label { flex:1; min-width:120px; font-size:13px; font-weight:600; }
-  td span { display:block; margin:5px 0 0 auto; height:4px; border-radius:3px; background:var(--tone-blue); }
-  td:last-child span { background:var(--tone-violet); }
+  td span { display:block; margin:5px 0 0 auto; height:4px; border-radius:3px; background:var(--tone-accent); }
   td a { color:inherit; text-decoration:none; }
   table { transition:opacity .15s ease; }
   @media (hover: hover) and (pointer: fine) { td a:hover { text-decoration:underline; } }
@@ -135,7 +134,7 @@ const bar = (key: string, v: number | null | undefined) => {
         a.textContent=display(v,m.unit);
         if (v==null) a.removeAttribute('href'); else a.href=seriesURL(pair[j].iso,code,y);
         bar.style.width=(max && v!=null ? Math.abs(v)/max*100 : 0)+'%';
-        bar.style.backgroundColor=v!=null && v<0?'var(--tone-red)':'';
+        bar.style.backgroundColor=v!=null && v<0?'var(--ink-faint)':'';
       });
     });
   }

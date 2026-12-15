@@ -19,7 +19,7 @@
       "icon": "landmark",
       "x": 700,
       "y": 0,
-      "tone": "blue",
+      "tone": "accent",
       "summary": "Estimated balance · revenue {revenue} and spending {spending} of IMF GDP",
       "stats": [
         {
@@ -47,7 +47,7 @@
       "icon": "users",
       "x": 0,
       "y": 420,
-      "tone": "green",
+      "tone": "medium",
       "summary": "Residents · consumer prices changed by {inflation}",
       "stats": [
         {
@@ -79,7 +79,7 @@
       "icon": "factory",
       "x": 1400,
       "y": 420,
-      "tone": "violet",
+      "tone": "strong",
       "summary": "Economy-wide GDP · real growth {growth}",
       "stats": [
         {
@@ -115,7 +115,7 @@
       "icon": "vault",
       "x": 700,
       "y": 860,
-      "tone": "amber",
+      "tone": "soft",
       "summary": "Bank lending is unavailable in this edition.",
       "stats": []
     },
@@ -125,7 +125,7 @@
       "icon": "globe",
       "x": 1400,
       "y": 860,
-      "tone": "blue",
+      "tone": "accent",
       "summary": "Current account balance · merchandise exports {x_goods}",
       "stats": [
         {
@@ -153,7 +153,7 @@
       "summary": "Revenue",
       "variant": "item",
       "group": "budget",
-      "tone": "blue",
+      "tone": "accent",
       "value": "{revenue}",
       "body": [
         "Government revenue / GDP · 2024 · {revenue}"
@@ -169,7 +169,7 @@
       "summary": "Expenditure",
       "variant": "item",
       "group": "budget",
-      "tone": "blue",
+      "tone": "accent",
       "value": "{spending}",
       "body": [
         "Government spending / GDP · 2024 · {spending}"
@@ -185,7 +185,7 @@
       "summary": "General government gross debt",
       "variant": "item",
       "group": "budget",
-      "tone": "blue",
+      "tone": "accent",
       "value": "{debt}",
       "body": [
         "Gross public debt / GDP · 2024 · {debt}"
@@ -201,7 +201,7 @@
       "summary": "Derived government revenue less expenditure, shown as an absolute amount for surplus or deficit. Inputs use IMF fiscal ratios and IMF GDP.",
       "variant": "item",
       "group": "budget",
-      "tone": "blue",
+      "tone": "accent",
       "value": "{general_government_deficit}",
       "body": [
         "Deficit · 2024 · {general_government_deficit}"
@@ -217,7 +217,7 @@
       "summary": "General government final consumption expenditure (current US$) · World Bank CSV, row IRN, column 2024",
       "variant": "item",
       "group": "budget",
-      "tone": "blue",
+      "tone": "accent",
       "value": "{government_consumption}",
       "body": [
         "Government consumption · 2024 · {government_consumption}"
@@ -233,7 +233,7 @@
       "summary": "GNI (current US$) · World Bank CSV, row IRN, column 2024",
       "variant": "item",
       "group": "people",
-      "tone": "green",
+      "tone": "medium",
       "value": "{gni}",
       "body": [
         "Gross national income · 2024 · {gni}"
@@ -249,7 +249,7 @@
       "summary": "Net primary income (Net income from abroad) (current US$) · World Bank CSV, row IRN, column 2024",
       "variant": "item",
       "group": "people",
-      "tone": "green",
+      "tone": "medium",
       "value": "{primary}",
       "body": [
         "Net primary income from abroad · 2024 · {primary}"
@@ -265,7 +265,7 @@
       "summary": "Households and NPISHs Final consumption expenditure (current US$) · World Bank CSV, row IRN, column 2024",
       "variant": "item",
       "group": "people",
-      "tone": "green",
+      "tone": "medium",
       "value": "{private_consumption}",
       "body": [
         "Households and nonprofits · 2024 · {private_consumption}"
@@ -281,7 +281,7 @@
       "summary": "Inflation, consumer prices (annual %) · World Bank CSV, row IRN, column 2024",
       "variant": "item",
       "group": "people",
-      "tone": "green",
+      "tone": "medium",
       "value": "{inflation}",
       "body": [
         "Consumer price inflation · 2024 · {inflation}"
@@ -297,7 +297,7 @@
       "summary": "Unemployment, total (% of total labor force) (modeled ILO estimate) · World Bank CSV, row IRN, column 2024",
       "variant": "item",
       "group": "people",
-      "tone": "green",
+      "tone": "medium",
       "value": "{unemployment}",
       "body": [
         "Unemployment · 2024 · {unemployment}"
@@ -313,7 +313,7 @@
       "summary": "Labor force, total · World Bank CSV, row IRN, column 2024",
       "variant": "item",
       "group": "people",
-      "tone": "green",
+      "tone": "medium",
       "value": "{workers}",
       "body": [
         "Labour force · 2024 · {workers}"
@@ -329,7 +329,7 @@
       "summary": "Agriculture, forestry, and fishing, value added (current US$) · World Bank CSV, row IRN, column 2024",
       "variant": "item",
       "group": "production",
-      "tone": "violet",
+      "tone": "strong",
       "value": "{agriculture}",
       "body": [
         "Agriculture, forestry and fishing · 2024 · {agriculture}"
@@ -345,7 +345,7 @@
       "summary": "Industry (including construction), value added (current US$) · World Bank CSV, row IRN, column 2024",
       "variant": "item",
       "group": "production",
-      "tone": "violet",
+      "tone": "strong",
       "value": "{industry}",
       "body": [
         "Industry and construction · 2024 · {industry}"
@@ -361,7 +361,7 @@
       "summary": "Manufacturing, value added (current US$) · World Bank CSV, row IRN, column 2024",
       "variant": "item",
       "group": "production",
-      "tone": "violet",
+      "tone": "strong",
       "value": "{manufacturing}",
       "body": [
         "Manufacturing · 2024 · {manufacturing}"
@@ -377,7 +377,7 @@
       "summary": "Services, value added (current US$) · World Bank CSV, row IRN, column 2024",
       "variant": "item",
       "group": "production",
-      "tone": "violet",
+      "tone": "strong",
       "value": "{services}",
       "body": [
         "Services · 2024 · {services}"
@@ -393,7 +393,7 @@
       "summary": "Gross fixed capital formation (current US$) · World Bank CSV, row IRN, column 2024",
       "variant": "item",
       "group": "production",
-      "tone": "violet",
+      "tone": "strong",
       "value": "{investment}",
       "body": [
         "Fixed capital formation · 2024 · {investment}"
@@ -409,7 +409,7 @@
       "summary": "GDP growth (annual %) · World Bank CSV, row IRN, column 2024",
       "variant": "item",
       "group": "production",
-      "tone": "violet",
+      "tone": "strong",
       "value": "{growth}",
       "body": [
         "Real GDP growth · 2024 · {growth}"
@@ -425,7 +425,7 @@
       "summary": "Foreign direct investment, net inflows (BoP, current US$) · World Bank CSV, row IRN, column 2024",
       "variant": "item",
       "group": "production",
-      "tone": "violet",
+      "tone": "strong",
       "value": "{inward}",
       "body": [
         "Direct investment inflows, net · 2024 · {inward}"
@@ -441,7 +441,7 @@
       "summary": "Foreign direct investment, net outflows (BoP, current US$) · World Bank CSV, row IRN, column 2024",
       "variant": "item",
       "group": "production",
-      "tone": "violet",
+      "tone": "strong",
       "value": "{outward}",
       "body": [
         "Direct investment outflows, net · 2024 · {outward}"
@@ -457,7 +457,7 @@
       "summary": "Merchandise exports (current US$) · World Bank CSV, row IRN, column 2024",
       "variant": "item",
       "group": "exports",
-      "tone": "blue",
+      "tone": "accent",
       "value": "{x_goods}",
       "body": [
         "Merchandise exports · 2024 · {x_goods}"
@@ -473,7 +473,7 @@
       "summary": "Merchandise imports (current US$) · World Bank CSV, row IRN, column 2024",
       "variant": "item",
       "group": "imports",
-      "tone": "amber",
+      "tone": "soft",
       "value": "{m_goods}",
       "body": [
         "Merchandise imports · 2024 · {m_goods}"
@@ -489,7 +489,7 @@
       "summary": "Government expenditure on education, total (% of GDP) IRN, 2023.",
       "variant": "item",
       "group": "taxes",
-      "tone": "blue",
+      "tone": "accent",
       "value": "{detail_se_xpd_totl_gd_zs}",
       "body": [
         "Public education spending · 2023 · 2023 · {detail_se_xpd_totl_gd_zs}"
@@ -505,7 +505,7 @@
       "summary": "Domestic general government health expenditure (% of GDP) IRN, 2023.",
       "variant": "item",
       "group": "taxes",
-      "tone": "blue",
+      "tone": "accent",
       "value": "{detail_sh_xpd_ghed_gd_zs}",
       "body": [
         "Domestic public health spending · 2023 · 2023 · {detail_sh_xpd_ghed_gd_zs}"
@@ -521,7 +521,7 @@
       "summary": "External debt stocks, total (DOD, current US$) IRN, 2024.",
       "variant": "item",
       "group": "credit",
-      "tone": "amber",
+      "tone": "soft",
       "value": "{detail_dt_dod_dect_cd}",
       "body": [
         "External debt outstanding · 2024 · 2024 · {detail_dt_dod_dect_cd}"
@@ -537,7 +537,7 @@
       "summary": "WID estimates · net personal wealth of the top 10% of equal-split adults, including extrapolated years. shweal992j, p90p100. IRN, 2024.",
       "variant": "item",
       "group": "mortgages",
-      "tone": "green",
+      "tone": "medium",
       "value": "{detail_wealth}",
       "body": [
         "Top tenth wealth share · 2024 · 2024 · {detail_wealth}"
@@ -553,7 +553,7 @@
       "summary": "Gini index IRN, 2023.",
       "variant": "item",
       "group": "mortgages",
-      "tone": "green",
+      "tone": "medium",
       "value": "{detail_si_pov_gini}",
       "body": [
         "Gini index · 2023 · 2023 · {detail_si_pov_gini}"
@@ -569,7 +569,7 @@
       "summary": "Income share held by highest 10% IRN, 2023.",
       "variant": "item",
       "group": "mortgages",
-      "tone": "green",
+      "tone": "medium",
       "value": "{detail_si_dst_10th_10}",
       "body": [
         "Top tenth income share · 2023 · 2023 · {detail_si_dst_10th_10}"
@@ -585,7 +585,7 @@
       "summary": "Income share held by lowest 10% IRN, 2023.",
       "variant": "item",
       "group": "mortgages",
-      "tone": "green",
+      "tone": "medium",
       "value": "{detail_si_dst_frst_10}",
       "body": [
         "Bottom tenth income share · 2023 · 2023 · {detail_si_dst_frst_10}"
@@ -601,7 +601,7 @@
       "summary": "Households and NPISHs Final consumption expenditure per capita growth (annual %) IRN, 2024.",
       "variant": "item",
       "group": "mortgages",
-      "tone": "green",
+      "tone": "medium",
       "value": "{detail_ne_con_prvt_pc_kd_zg}",
       "body": [
         "Real consumption growth per person · 2024 · 2024 · {detail_ne_con_prvt_pc_kd_zg}"
@@ -617,7 +617,7 @@
       "summary": "GDP per capita growth (annual %) IRN, 2024.",
       "variant": "item",
       "group": "mortgages",
-      "tone": "green",
+      "tone": "medium",
       "value": "{detail_ny_gdp_pcap_kd_zg}",
       "body": [
         "Real GDP growth per person · 2024 · 2024 · {detail_ny_gdp_pcap_kd_zg}"
@@ -633,7 +633,7 @@
       "summary": "Out-of-pocket expenditure (% of current health expenditure) IRN, 2023.",
       "variant": "item",
       "group": "mortgages",
-      "tone": "green",
+      "tone": "medium",
       "value": "{detail_sh_xpd_oopc_ch_zs}",
       "body": [
         "Out-of-pocket payments · 2023 · 2023 · {detail_sh_xpd_oopc_ch_zs}"
@@ -649,7 +649,7 @@
       "summary": "Employment in agriculture (% of total employment) (modeled ILO estimate) IRN, 2024.",
       "variant": "item",
       "group": "jobs",
-      "tone": "violet",
+      "tone": "strong",
       "value": "{detail_sl_agr_empl_zs}",
       "body": [
         "Agricultural employment · 2024 · 2024 · {detail_sl_agr_empl_zs}"
@@ -665,7 +665,7 @@
       "summary": "Employment in industry (% of total employment) (modeled ILO estimate) IRN, 2024.",
       "variant": "item",
       "group": "jobs",
-      "tone": "violet",
+      "tone": "strong",
       "value": "{detail_sl_ind_empl_zs}",
       "body": [
         "Industrial employment · 2024 · 2024 · {detail_sl_ind_empl_zs}"
@@ -681,7 +681,7 @@
       "summary": "Employment in services (% of total employment) (modeled ILO estimate) IRN, 2024.",
       "variant": "item",
       "group": "jobs",
-      "tone": "violet",
+      "tone": "strong",
       "value": "{detail_sl_srv_empl_zs}",
       "body": [
         "Services employment · 2024 · 2024 · {detail_sl_srv_empl_zs}"
@@ -697,7 +697,7 @@
       "summary": "Employment to population ratio, 15+, total (%) (modeled ILO estimate) IRN, 2024.",
       "variant": "item",
       "group": "jobs",
-      "tone": "violet",
+      "tone": "strong",
       "value": "{detail_sl_emp_totl_sp_zs}",
       "body": [
         "Employment rate · 2024 · 2024 · {detail_sl_emp_totl_sp_zs}"
@@ -713,7 +713,7 @@
       "summary": "Wage and salaried workers, total (% of total employment) (modeled ILO estimate) IRN, 2024.",
       "variant": "item",
       "group": "jobs",
-      "tone": "violet",
+      "tone": "strong",
       "value": "{detail_sl_emp_work_zs}",
       "body": [
         "Wage and salaried workers · 2024 · 2024 · {detail_sl_emp_work_zs}"
@@ -729,7 +729,7 @@
       "summary": "Labor force participation rate, female (% of female population ages 15+) (modeled ILO estimate) IRN, 2024.",
       "variant": "item",
       "group": "jobs",
-      "tone": "violet",
+      "tone": "strong",
       "value": "{detail_sl_tlf_cact_fe_zs}",
       "body": [
         "Women in the labour force · 2024 · 2024 · {detail_sl_tlf_cact_fe_zs}"
@@ -745,7 +745,7 @@
       "summary": "Labor force participation rate, male (% of male population ages 15+) (modeled ILO estimate) IRN, 2024.",
       "variant": "item",
       "group": "jobs",
-      "tone": "violet",
+      "tone": "strong",
       "value": "{detail_sl_tlf_cact_ma_zs}",
       "body": [
         "Men in the labour force · 2024 · 2024 · {detail_sl_tlf_cact_ma_zs}"
@@ -761,7 +761,7 @@
       "summary": "Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate) IRN, 2024.",
       "variant": "item",
       "group": "jobs",
-      "tone": "violet",
+      "tone": "strong",
       "value": "{detail_sl_uem_1524_zs}",
       "body": [
         "Youth unemployment · 2024 · 2024 · {detail_sl_uem_1524_zs}"
@@ -777,7 +777,7 @@
       "summary": "ILOSTAT modelled estimate · Labour income share IRN, 2024.",
       "variant": "item",
       "group": "jobs",
-      "tone": "violet",
+      "tone": "strong",
       "value": "{detail_labour}",
       "body": [
         "Labour income share · 2024 · 2024 · {detail_labour}"
@@ -793,7 +793,7 @@
       "summary": "ILOSTAT modelled estimate · Output per hour worked IRN, 2024.",
       "variant": "item",
       "group": "jobs",
-      "tone": "violet",
+      "tone": "strong",
       "value": "{detail_hours}",
       "body": [
         "Output per hour worked · 2024 · 2024 · {detail_hours}"
@@ -809,7 +809,7 @@
       "summary": "Agriculture, forestry, and fishing, value added per worker (constant 2015 US$) IRN, 2024.",
       "variant": "item",
       "group": "jobs",
-      "tone": "violet",
+      "tone": "strong",
       "value": "{detail_nv_agr_empl_kd}",
       "body": [
         "Agriculture per worker · 2024 · 2024 · {detail_nv_agr_empl_kd}"
@@ -825,7 +825,7 @@
       "summary": "Industry (including construction), value added per worker (constant 2015 US$) IRN, 2024.",
       "variant": "item",
       "group": "jobs",
-      "tone": "violet",
+      "tone": "strong",
       "value": "{detail_nv_ind_empl_kd}",
       "body": [
         "Industry per worker · 2024 · 2024 · {detail_nv_ind_empl_kd}"
@@ -841,7 +841,7 @@
       "summary": "Services, value added per worker (constant 2015 US$) IRN, 2024.",
       "variant": "item",
       "group": "jobs",
-      "tone": "violet",
+      "tone": "strong",
       "value": "{detail_nv_srv_empl_kd}",
       "body": [
         "Services per worker · 2024 · 2024 · {detail_nv_srv_empl_kd}"
@@ -857,7 +857,7 @@
       "summary": "Individuals using the Internet (% of population) IRN, 2024.",
       "variant": "item",
       "group": "technology",
-      "tone": "violet",
+      "tone": "strong",
       "value": "{detail_it_net_user_zs}",
       "body": [
         "Internet access and use · 2024 · 2024 · {detail_it_net_user_zs}"
@@ -873,7 +873,7 @@
       "summary": "Fixed broadband subscriptions (per 100 people) IRN, 2024.",
       "variant": "item",
       "group": "technology",
-      "tone": "violet",
+      "tone": "strong",
       "value": "{detail_it_net_bbnd_p2}",
       "body": [
         "Fixed broadband · 2024 · 2024 · {detail_it_net_bbnd_p2}"
@@ -889,7 +889,7 @@
       "summary": "Research and development expenditure (% of GDP) IRN, 2021.",
       "variant": "item",
       "group": "technology",
-      "tone": "violet",
+      "tone": "strong",
       "value": "{detail_gb_xpd_rsdv_gd_zs}",
       "body": [
         "Research and development · 2021 · 2021 · {detail_gb_xpd_rsdv_gd_zs}"
@@ -905,7 +905,7 @@
       "summary": "High-technology exports (% of manufactured exports) IRN, 2022.",
       "variant": "item",
       "group": "technology",
-      "tone": "violet",
+      "tone": "strong",
       "value": "{detail_tx_val_tech_mf_zs}",
       "body": [
         "High-tech exports · 2022 · 2022 · {detail_tx_val_tech_mf_zs}"
@@ -921,7 +921,7 @@
       "summary": "Renewable electricity output (% of total electricity output) IRN, 2021.",
       "variant": "item",
       "group": "technology",
-      "tone": "violet",
+      "tone": "strong",
       "value": "{detail_eg_elc_rnew_zs}",
       "body": [
         "Renewable electricity · 2021 · 2021 · {detail_eg_elc_rnew_zs}"
@@ -937,7 +937,7 @@
       "summary": "Urban population (% of total population) IRN, 2024.",
       "variant": "item",
       "group": "technology",
-      "tone": "violet",
+      "tone": "strong",
       "value": "{detail_sp_urb_totl_in_zs}",
       "body": [
         "Urban population · 2024 · 2024 · {detail_sp_urb_totl_in_zs}"
@@ -953,7 +953,7 @@
       "summary": "Employment, thousands of people. Both sexes, ISIC Rev. 4 A, IRN survey BA:675, 2024. Coverage may differ between surveys.",
       "variant": "item",
       "group": "employment",
-      "tone": "green",
+      "tone": "medium",
       "value": "{jobs_a}",
       "body": [
         "Agriculture · 2024 · {jobs_a}"
@@ -969,7 +969,7 @@
       "summary": "Employment, thousands of people. Both sexes, ISIC Rev. 4 B, IRN survey BA:675, 2024. Coverage may differ between surveys.",
       "variant": "item",
       "group": "employment",
-      "tone": "green",
+      "tone": "medium",
       "value": "{jobs_b}",
       "body": [
         "Mining · 2024 · {jobs_b}"
@@ -985,7 +985,7 @@
       "summary": "Employment, thousands of people. Both sexes, ISIC Rev. 4 C, IRN survey BA:675, 2024. Coverage may differ between surveys.",
       "variant": "item",
       "group": "employment",
-      "tone": "green",
+      "tone": "medium",
       "value": "{jobs_c}",
       "body": [
         "Manufacturing · 2024 · {jobs_c}"
@@ -1001,7 +1001,7 @@
       "summary": "Employment, thousands of people. Both sexes, ISIC Rev. 4 D, IRN survey BA:675, 2024. Coverage may differ between surveys.",
       "variant": "item",
       "group": "employment",
-      "tone": "green",
+      "tone": "medium",
       "value": "{jobs_d}",
       "body": [
         "Electricity and gas · 2024 · {jobs_d}"
@@ -1017,7 +1017,7 @@
       "summary": "Employment, thousands of people. Both sexes, ISIC Rev. 4 E, IRN survey BA:675, 2024. Coverage may differ between surveys.",
       "variant": "item",
       "group": "employment",
-      "tone": "green",
+      "tone": "medium",
       "value": "{jobs_e}",
       "body": [
         "Water and waste · 2024 · {jobs_e}"
@@ -1033,7 +1033,7 @@
       "summary": "Employment, thousands of people. Both sexes, ISIC Rev. 4 F, IRN survey BA:675, 2024. Coverage may differ between surveys.",
       "variant": "item",
       "group": "employment",
-      "tone": "green",
+      "tone": "medium",
       "value": "{jobs_f}",
       "body": [
         "Construction · 2024 · {jobs_f}"
@@ -1049,7 +1049,7 @@
       "summary": "Employment, thousands of people. Both sexes, ISIC Rev. 4 G, IRN survey BA:675, 2024. Coverage may differ between surveys.",
       "variant": "item",
       "group": "employment",
-      "tone": "green",
+      "tone": "medium",
       "value": "{jobs_g}",
       "body": [
         "Wholesale and retail · 2024 · {jobs_g}"
@@ -1065,7 +1065,7 @@
       "summary": "Employment, thousands of people. Both sexes, ISIC Rev. 4 H, IRN survey BA:675, 2024. Coverage may differ between surveys.",
       "variant": "item",
       "group": "employment",
-      "tone": "green",
+      "tone": "medium",
       "value": "{jobs_h}",
       "body": [
         "Transport and storage · 2024 · {jobs_h}"
@@ -1081,7 +1081,7 @@
       "summary": "Employment, thousands of people. Both sexes, ISIC Rev. 4 I, IRN survey BA:675, 2024. Coverage may differ between surveys.",
       "variant": "item",
       "group": "employment",
-      "tone": "green",
+      "tone": "medium",
       "value": "{jobs_i}",
       "body": [
         "Hotels and dining · 2024 · {jobs_i}"
@@ -1097,7 +1097,7 @@
       "summary": "Employment, thousands of people. Both sexes, ISIC Rev. 4 J, IRN survey BA:675, 2024. Coverage may differ between surveys.",
       "variant": "item",
       "group": "employment",
-      "tone": "green",
+      "tone": "medium",
       "value": "{jobs_j}",
       "body": [
         "Information and communication · 2024 · {jobs_j}"
@@ -1113,7 +1113,7 @@
       "summary": "Employment, thousands of people. Both sexes, ISIC Rev. 4 K, IRN survey BA:675, 2024. Coverage may differ between surveys.",
       "variant": "item",
       "group": "employment",
-      "tone": "green",
+      "tone": "medium",
       "value": "{jobs_k}",
       "body": [
         "Finance and insurance · 2024 · {jobs_k}"
@@ -1129,7 +1129,7 @@
       "summary": "Employment, thousands of people. Both sexes, ISIC Rev. 4 L, IRN survey BA:675, 2024. Coverage may differ between surveys.",
       "variant": "item",
       "group": "employment",
-      "tone": "green",
+      "tone": "medium",
       "value": "{jobs_l}",
       "body": [
         "Real estate · 2024 · {jobs_l}"
@@ -1145,7 +1145,7 @@
       "summary": "Employment, thousands of people. Both sexes, ISIC Rev. 4 M, IRN survey BA:675, 2024. Coverage may differ between surveys.",
       "variant": "item",
       "group": "employment",
-      "tone": "green",
+      "tone": "medium",
       "value": "{jobs_m}",
       "body": [
         "Professional services · 2024 · {jobs_m}"
@@ -1161,7 +1161,7 @@
       "summary": "Employment, thousands of people. Both sexes, ISIC Rev. 4 N, IRN survey BA:675, 2024. Coverage may differ between surveys.",
       "variant": "item",
       "group": "employment",
-      "tone": "green",
+      "tone": "medium",
       "value": "{jobs_n}",
       "body": [
         "Administrative support · 2024 · {jobs_n}"
@@ -1177,7 +1177,7 @@
       "summary": "Employment, thousands of people. Both sexes, ISIC Rev. 4 O, IRN survey BA:675, 2024. Coverage may differ between surveys.",
       "variant": "item",
       "group": "employment",
-      "tone": "green",
+      "tone": "medium",
       "value": "{jobs_o}",
       "body": [
         "Public administration · 2024 · {jobs_o}"
@@ -1193,7 +1193,7 @@
       "summary": "Employment, thousands of people. Both sexes, ISIC Rev. 4 P, IRN survey BA:675, 2024. Coverage may differ between surveys.",
       "variant": "item",
       "group": "employment",
-      "tone": "green",
+      "tone": "medium",
       "value": "{jobs_p}",
       "body": [
         "Education · 2024 · {jobs_p}"
@@ -1209,7 +1209,7 @@
       "summary": "Employment, thousands of people. Both sexes, ISIC Rev. 4 Q, IRN survey BA:675, 2024. Coverage may differ between surveys.",
       "variant": "item",
       "group": "employment",
-      "tone": "green",
+      "tone": "medium",
       "value": "{jobs_q}",
       "body": [
         "Health and social work · 2024 · {jobs_q}"
@@ -1225,7 +1225,7 @@
       "summary": "Employment, thousands of people. Both sexes, ISIC Rev. 4 R, IRN survey BA:675, 2024. Coverage may differ between surveys.",
       "variant": "item",
       "group": "employment",
-      "tone": "green",
+      "tone": "medium",
       "value": "{jobs_r}",
       "body": [
         "Arts and recreation · 2024 · {jobs_r}"
@@ -1241,7 +1241,7 @@
       "summary": "Employment, thousands of people. Both sexes, ISIC Rev. 4 S, IRN survey BA:675, 2024. Coverage may differ between surveys.",
       "variant": "item",
       "group": "employment",
-      "tone": "green",
+      "tone": "medium",
       "value": "{jobs_s}",
       "body": [
         "Other services · 2024 · {jobs_s}"
@@ -1257,7 +1257,7 @@
       "summary": "Employment, thousands of people. Both sexes, ISIC Rev. 4 T, IRN survey BA:675, 2024. Coverage may differ between surveys.",
       "variant": "item",
       "group": "employment",
-      "tone": "green",
+      "tone": "medium",
       "value": "{jobs_t}",
       "body": [
         "Households as employers · 2024 · {jobs_t}"
@@ -1272,7 +1272,7 @@
     {
       "id": "budget",
       "title": "Public finances",
-      "tone": "blue",
+      "tone": "accent",
       "layout": {
         "side": "top",
         "cols": 3
@@ -1285,7 +1285,7 @@
     {
       "id": "people",
       "title": "Residents and income",
-      "tone": "green",
+      "tone": "medium",
       "layout": {
         "side": "left",
         "cols": 3
@@ -1298,7 +1298,7 @@
     {
       "id": "production",
       "title": "Production and investment",
-      "tone": "violet",
+      "tone": "strong",
       "layout": {
         "side": "right",
         "cols": 3
@@ -1311,7 +1311,7 @@
     {
       "id": "exports",
       "title": "Exports",
-      "tone": "blue",
+      "tone": "accent",
       "layout": {
         "side": "bottom",
         "cols": 1
@@ -1324,7 +1324,7 @@
     {
       "id": "imports",
       "title": "Imports",
-      "tone": "amber",
+      "tone": "soft",
       "layout": {
         "side": "bottom",
         "cols": 1
@@ -1337,7 +1337,7 @@
     {
       "id": "taxes",
       "title": "Tax and spending structure",
-      "tone": "blue",
+      "tone": "accent",
       "layout": {
         "side": "top",
         "cols": 2
@@ -1350,7 +1350,7 @@
     {
       "id": "credit",
       "title": "Banks and financial stability",
-      "tone": "amber",
+      "tone": "soft",
       "layout": {
         "side": "bottom",
         "cols": 1
@@ -1363,7 +1363,7 @@
     {
       "id": "mortgages",
       "title": "Household finances and housing",
-      "tone": "green",
+      "tone": "medium",
       "layout": {
         "side": "left",
         "cols": 3
@@ -1376,7 +1376,7 @@
     {
       "id": "jobs",
       "title": "Work and productivity",
-      "tone": "violet",
+      "tone": "strong",
       "layout": {
         "side": "right",
         "cols": 3
@@ -1389,7 +1389,7 @@
     {
       "id": "technology",
       "title": "Technology and infrastructure",
-      "tone": "violet",
+      "tone": "strong",
       "layout": {
         "side": "top",
         "cols": 3
@@ -1402,7 +1402,7 @@
     {
       "id": "employment",
       "title": "Employment by industry · 2024",
-      "tone": "green",
+      "tone": "medium",
       "layout": {
         "side": "left",
         "cols": 3

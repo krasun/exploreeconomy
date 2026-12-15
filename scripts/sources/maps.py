@@ -231,7 +231,7 @@ def generate(i, n, t, cur):
             "debt",
         ],
         "Estimated balance · revenue {revenue} and spending {spending} of IMF GDP",
-        "blue",
+        "accent",
     )
     sector(
         "households",
@@ -249,7 +249,7 @@ def generate(i, n, t, cur):
             "received",
         ],
         "Residents · consumer prices changed by {inflation}",
-        "green",
+        "medium",
     )
     sector(
         "businesses",
@@ -259,7 +259,7 @@ def generate(i, n, t, cur):
         420,
         ["gdp_nominal", "growth", "investment", "industry", "services", "agriculture"],
         "Economy-wide GDP · real growth {growth}",
-        "violet",
+        "strong",
     )
     sector(
         "banks",
@@ -271,7 +271,7 @@ def generate(i, n, t, cur):
         "Bank credit to the private sector relative to GDP"
         if "credit" in f
         else "Bank lending is unavailable in this edition.",
-        "amber",
+        "soft",
     )
     sector(
         "rest-of-world",
@@ -281,7 +281,7 @@ def generate(i, n, t, cur):
         860,
         ["current", "exports", "imports", "primary", "inward", "outward"],
         "Current account balance · merchandise exports {x_goods}",
-        "blue",
+        "accent",
     )
 
     def group(id, title, side, tone, keys, anchor):
@@ -317,7 +317,7 @@ def generate(i, n, t, cur):
         "budget",
         "Public finances",
         "top",
-        "blue",
+        "accent",
         [
             "revenue",
             "spending",
@@ -332,7 +332,7 @@ def generate(i, n, t, cur):
         "people",
         "Residents and income",
         "left",
-        "green",
+        "medium",
         [
             "gni",
             "primary",
@@ -349,7 +349,7 @@ def generate(i, n, t, cur):
         "production",
         "Production and investment",
         "right",
-        "violet",
+        "strong",
         [
             "agriculture",
             "industry",
@@ -366,7 +366,7 @@ def generate(i, n, t, cur):
         "exports",
         "Exports",
         "bottom",
-        "blue",
+        "accent",
         ["x_goods", "x_services", "fuel", "food", "manufactures"],
         "rest-of-world",
     )
@@ -374,7 +374,7 @@ def generate(i, n, t, cur):
         "imports",
         "Imports",
         "bottom",
-        "amber",
+        "soft",
         ["m_goods", "m_services"],
         "rest-of-world",
     )

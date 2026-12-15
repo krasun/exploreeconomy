@@ -39,7 +39,7 @@ const money = (bn: number) => dualMoney(bn, dataset);
           <section class="lens-box" data-lens-part={l.id}>
             <h3><Icon name={l.icon} size={13} />{l.button}</h3>
             {o.barRatio !== undefined && (
-              <div class="share share--panel tone-blue">
+              <div class="share share--panel tone-accent">
                 <span class="share-bar"><span style={`width:${Math.min(100, o.barRatio * 100).toFixed(1)}%`} /></span>
                 {o.barText && <span class="share-text"><T t={o.barText} /></span>}
               </div>

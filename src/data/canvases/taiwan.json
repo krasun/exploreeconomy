@@ -19,7 +19,7 @@
       "icon": "landmark",
       "x": 700,
       "y": 0,
-      "tone": "blue",
+      "tone": "accent",
       "summary": "Estimated balance · revenue {revenue} and spending {spending} of IMF GDP",
       "stats": [
         {
@@ -47,7 +47,7 @@
       "icon": "users",
       "x": 0,
       "y": 420,
-      "tone": "green",
+      "tone": "medium",
       "summary": "Residents · consumer prices changed by {inflation}",
       "stats": [
         {
@@ -71,7 +71,7 @@
       "icon": "factory",
       "x": 1400,
       "y": 420,
-      "tone": "violet",
+      "tone": "strong",
       "summary": "Economy-wide GDP · real growth {growth}",
       "stats": [
         {
@@ -91,7 +91,7 @@
       "icon": "vault",
       "x": 700,
       "y": 860,
-      "tone": "amber",
+      "tone": "soft",
       "summary": "Bank lending is unavailable in this edition.",
       "stats": []
     },
@@ -101,7 +101,7 @@
       "icon": "globe",
       "x": 1400,
       "y": 860,
-      "tone": "blue",
+      "tone": "accent",
       "summary": "Current account balance · merchandise exports {x_goods}",
       "stats": [
         {
@@ -117,7 +117,7 @@
       "summary": "Revenue",
       "variant": "item",
       "group": "budget",
-      "tone": "blue",
+      "tone": "accent",
       "value": "{revenue}",
       "body": [
         "Government revenue / GDP · 2024 · {revenue}"
@@ -133,7 +133,7 @@
       "summary": "Expenditure",
       "variant": "item",
       "group": "budget",
-      "tone": "blue",
+      "tone": "accent",
       "value": "{spending}",
       "body": [
         "Government spending / GDP · 2024 · {spending}"
@@ -149,7 +149,7 @@
       "summary": "General government gross debt",
       "variant": "item",
       "group": "budget",
-      "tone": "blue",
+      "tone": "accent",
       "value": "{debt}",
       "body": [
         "Gross public debt / GDP · 2024 · {debt}"
@@ -165,7 +165,7 @@
       "summary": "Derived government revenue less expenditure, shown as an absolute amount for surplus or deficit. Inputs use IMF fiscal ratios and IMF GDP.",
       "variant": "item",
       "group": "budget",
-      "tone": "blue",
+      "tone": "accent",
       "value": "{general_government_surplus}",
       "body": [
         "Surplus · 2024 · {general_government_surplus}"
@@ -181,7 +181,7 @@
       "summary": "Inflation rate, average consumer prices",
       "variant": "item",
       "group": "people",
-      "tone": "green",
+      "tone": "medium",
       "value": "{inflation}",
       "body": [
         "Consumer price inflation · 2024 · {inflation}"
@@ -197,7 +197,7 @@
       "summary": "Unemployment rate",
       "variant": "item",
       "group": "people",
-      "tone": "green",
+      "tone": "medium",
       "value": "{unemployment}",
       "body": [
         "Unemployment · 2024 · {unemployment}"
@@ -213,7 +213,7 @@
       "summary": "Real GDP growth",
       "variant": "item",
       "group": "production",
-      "tone": "violet",
+      "tone": "strong",
       "value": "{growth}",
       "body": [
         "Real GDP growth · 2024 · {growth}"
@@ -229,7 +229,7 @@
       "summary": "Taiwan Ministry of Finance · Annual External Trade Report 2024, p. 1",
       "variant": "item",
       "group": "exports",
-      "tone": "blue",
+      "tone": "accent",
       "value": "{x_goods}",
       "body": [
         "Merchandise exports · 2024 · {x_goods}"
@@ -245,7 +245,7 @@
       "summary": "Taiwan Ministry of Finance · Annual External Trade Report 2024, p. 1",
       "variant": "item",
       "group": "imports",
-      "tone": "amber",
+      "tone": "soft",
       "value": "{m_goods}",
       "body": [
         "Merchandise imports · 2024 · {m_goods}"
@@ -261,7 +261,7 @@
       "summary": "WID estimates · net personal wealth of the top 10% of equal-split adults, including extrapolated years. shweal992j, p90p100. TWN, 2024.",
       "variant": "item",
       "group": "mortgages",
-      "tone": "green",
+      "tone": "medium",
       "value": "{detail_wealth}",
       "body": [
         "Top tenth wealth share · 2024 · 2024 · {detail_wealth}"
@@ -277,7 +277,7 @@
       "summary": "World Bank ICP 2021 · individual consumption including publicly funded services at purchasing power parity TWN, 2021.",
       "variant": "item",
       "group": "mortgages",
-      "tone": "green",
+      "tone": "medium",
       "value": "{detail_icp}",
       "body": [
         "Actual individual consumption (ICP) · 2021 · 2021 · {detail_icp}"
@@ -293,7 +293,7 @@
       "summary": "ILOSTAT modelled estimate · Labour income share TWN, 2024.",
       "variant": "item",
       "group": "jobs",
-      "tone": "violet",
+      "tone": "strong",
       "value": "{detail_labour}",
       "body": [
         "Labour income share · 2024 · 2024 · {detail_labour}"
@@ -309,7 +309,7 @@
       "summary": "ILOSTAT modelled estimate · Output per hour worked TWN, 2024.",
       "variant": "item",
       "group": "jobs",
-      "tone": "violet",
+      "tone": "strong",
       "value": "{detail_hours}",
       "body": [
         "Output per hour worked · 2024 · 2024 · {detail_hours}"
@@ -325,7 +325,7 @@
       "summary": "Industry and services payroll survey. Monthly averages for the indicated population. Full-time national employees exclude foreign and part-time employees. Earnings do not cover self-employment.",
       "variant": "item",
       "group": "payroll",
-      "tone": "green",
+      "tone": "medium",
       "value": "{tw_employees}",
       "body": [
         "Payroll employees · 2024 · {tw_employees}"
@@ -341,7 +341,7 @@
       "summary": "Industry and services payroll survey. Monthly averages for the indicated population. Full-time national employees exclude foreign and part-time employees. Earnings do not cover self-employment.",
       "variant": "item",
       "group": "payroll",
-      "tone": "green",
+      "tone": "medium",
       "value": "{tw_mean}",
       "body": [
         "Regular monthly pay · mean · 2024 · {tw_mean}"
@@ -357,7 +357,7 @@
       "summary": "Industry and services payroll survey. Monthly averages for the indicated population. Full-time national employees exclude foreign and part-time employees. Earnings do not cover self-employment.",
       "variant": "item",
       "group": "payroll",
-      "tone": "green",
+      "tone": "medium",
       "value": "{tw_median}",
       "body": [
         "Regular monthly pay · median · 2024 · {tw_median}"
@@ -373,7 +373,7 @@
       "summary": "Industry and services payroll survey. Monthly averages for the indicated population. Full-time national employees exclude foreign and part-time employees. Earnings do not cover self-employment.",
       "variant": "item",
       "group": "payroll",
-      "tone": "green",
+      "tone": "medium",
       "value": "{tw_total}",
       "body": [
         "Total monthly earnings · mean · 2024 · {tw_total}"
@@ -389,7 +389,7 @@
       "summary": "Industry and services payroll survey. Monthly averages for the indicated population. Full-time national employees exclude foreign and part-time employees. Earnings do not cover self-employment.",
       "variant": "item",
       "group": "payroll",
-      "tone": "green",
+      "tone": "medium",
       "value": "{tw_ft}",
       "body": [
         "Regular pay · full-time nationals · 2024 · {tw_ft}"
@@ -405,7 +405,7 @@
       "summary": "Industry and services payroll survey. Monthly averages for the indicated population. Full-time national employees exclude foreign and part-time employees. Earnings do not cover self-employment.",
       "variant": "item",
       "group": "payroll",
-      "tone": "green",
+      "tone": "medium",
       "value": "{tw_ftmedian}",
       "body": [
         "Median pay · full-time nationals · 2024 · {tw_ftmedian}"
@@ -421,7 +421,7 @@
       "summary": "Industry and services payroll survey. Monthly averages for the indicated population. Full-time national employees exclude foreign and part-time employees. Earnings do not cover self-employment.",
       "variant": "item",
       "group": "payroll",
-      "tone": "green",
+      "tone": "medium",
       "value": "{tw_part}",
       "body": [
         "Regular pay · part time · 2024 · {tw_part}"
@@ -437,7 +437,7 @@
       "summary": "Industry and services payroll survey. Monthly averages for the indicated population. Full-time national employees exclude foreign and part-time employees. Earnings do not cover self-employment.",
       "variant": "item",
       "group": "payroll",
-      "tone": "green",
+      "tone": "medium",
       "value": "{tw_partmedian}",
       "body": [
         "Median pay · part time · 2024 · {tw_partmedian}"
@@ -453,7 +453,7 @@
       "summary": "Exports in USD millions divided by 1,000. Integrated circuits are included in electronic components and petroleum in mineral products.",
       "variant": "item",
       "group": "tw-exports",
-      "tone": "violet",
+      "tone": "strong",
       "value": "{tw_exports_0}",
       "body": [
         "Electronic components · 2024 · {tw_exports_0}"
@@ -469,7 +469,7 @@
       "summary": "Exports in USD millions divided by 1,000. Integrated circuits are included in electronic components and petroleum in mineral products.",
       "variant": "item",
       "group": "tw-exports",
-      "tone": "violet",
+      "tone": "strong",
       "value": "{tw_exports_1}",
       "body": [
         "Integrated circuits · 2024 · {tw_exports_1}"
@@ -485,7 +485,7 @@
       "summary": "Exports in USD millions divided by 1,000. Integrated circuits are included in electronic components and petroleum in mineral products.",
       "variant": "item",
       "group": "tw-exports",
-      "tone": "violet",
+      "tone": "strong",
       "value": "{tw_exports_2}",
       "body": [
         "ICT and audiovisual goods · 2024 · {tw_exports_2}"
@@ -501,7 +501,7 @@
       "summary": "Exports in USD millions divided by 1,000. Integrated circuits are included in electronic components and petroleum in mineral products.",
       "variant": "item",
       "group": "tw-exports",
-      "tone": "violet",
+      "tone": "strong",
       "value": "{tw_exports_3}",
       "body": [
         "Base metals and articles · 2024 · {tw_exports_3}"
@@ -517,7 +517,7 @@
       "summary": "Exports in USD millions divided by 1,000. Integrated circuits are included in electronic components and petroleum in mineral products.",
       "variant": "item",
       "group": "tw-exports",
-      "tone": "violet",
+      "tone": "strong",
       "value": "{tw_exports_4}",
       "body": [
         "Machinery · 2024 · {tw_exports_4}"
@@ -533,7 +533,7 @@
       "summary": "Exports in USD millions divided by 1,000. Integrated circuits are included in electronic components and petroleum in mineral products.",
       "variant": "item",
       "group": "tw-exports",
-      "tone": "violet",
+      "tone": "strong",
       "value": "{tw_exports_5}",
       "body": [
         "Plastics and rubber · 2024 · {tw_exports_5}"
@@ -549,7 +549,7 @@
       "summary": "Exports in USD millions divided by 1,000. Integrated circuits are included in electronic components and petroleum in mineral products.",
       "variant": "item",
       "group": "tw-exports",
-      "tone": "violet",
+      "tone": "strong",
       "value": "{tw_exports_6}",
       "body": [
         "Chemicals · 2024 · {tw_exports_6}"
@@ -565,7 +565,7 @@
       "summary": "Exports in USD millions divided by 1,000. Integrated circuits are included in electronic components and petroleum in mineral products.",
       "variant": "item",
       "group": "tw-exports",
-      "tone": "violet",
+      "tone": "strong",
       "value": "{tw_exports_7}",
       "body": [
         "Mineral products · 2024 · {tw_exports_7}"
@@ -581,7 +581,7 @@
       "summary": "Exports in USD millions divided by 1,000. Integrated circuits are included in electronic components and petroleum in mineral products.",
       "variant": "item",
       "group": "tw-exports",
-      "tone": "violet",
+      "tone": "strong",
       "value": "{tw_exports_8}",
       "body": [
         "Electrical machinery · 2024 · {tw_exports_8}"
@@ -597,7 +597,7 @@
       "summary": "Imports in USD millions divided by 1,000. Integrated circuits are included in electronic components and petroleum in mineral products.",
       "variant": "item",
       "group": "tw-imports",
-      "tone": "violet",
+      "tone": "strong",
       "value": "{tw_imports_0}",
       "body": [
         "Electronic components · 2024 · {tw_imports_0}"
@@ -613,7 +613,7 @@
       "summary": "Imports in USD millions divided by 1,000. Integrated circuits are included in electronic components and petroleum in mineral products.",
       "variant": "item",
       "group": "tw-imports",
-      "tone": "violet",
+      "tone": "strong",
       "value": "{tw_imports_1}",
       "body": [
         "Mineral products · 2024 · {tw_imports_1}"
@@ -629,7 +629,7 @@
       "summary": "Imports in USD millions divided by 1,000. Integrated circuits are included in electronic components and petroleum in mineral products.",
       "variant": "item",
       "group": "tw-imports",
-      "tone": "violet",
+      "tone": "strong",
       "value": "{tw_imports_2}",
       "body": [
         "Petroleum · 2024 · {tw_imports_2}"
@@ -645,7 +645,7 @@
       "summary": "Imports in USD millions divided by 1,000. Integrated circuits are included in electronic components and petroleum in mineral products.",
       "variant": "item",
       "group": "tw-imports",
-      "tone": "violet",
+      "tone": "strong",
       "value": "{tw_imports_3}",
       "body": [
         "Machinery · 2024 · {tw_imports_3}"
@@ -661,7 +661,7 @@
       "summary": "Imports in USD millions divided by 1,000. Integrated circuits are included in electronic components and petroleum in mineral products.",
       "variant": "item",
       "group": "tw-imports",
-      "tone": "violet",
+      "tone": "strong",
       "value": "{tw_imports_4}",
       "body": [
         "ICT and audiovisual goods · 2024 · {tw_imports_4}"
@@ -677,7 +677,7 @@
       "summary": "Imports in USD millions divided by 1,000. Integrated circuits are included in electronic components and petroleum in mineral products.",
       "variant": "item",
       "group": "tw-imports",
-      "tone": "violet",
+      "tone": "strong",
       "value": "{tw_imports_5}",
       "body": [
         "Chemicals · 2024 · {tw_imports_5}"
@@ -692,7 +692,7 @@
     {
       "id": "budget",
       "title": "Public finances",
-      "tone": "blue",
+      "tone": "accent",
       "layout": {
         "side": "top",
         "cols": 3
@@ -705,7 +705,7 @@
     {
       "id": "people",
       "title": "Residents and income",
-      "tone": "green",
+      "tone": "medium",
       "layout": {
         "side": "left",
         "cols": 2
@@ -718,7 +718,7 @@
     {
       "id": "production",
       "title": "Production and investment",
-      "tone": "violet",
+      "tone": "strong",
       "layout": {
         "side": "right",
         "cols": 1
@@ -731,7 +731,7 @@
     {
       "id": "exports",
       "title": "Exports",
-      "tone": "blue",
+      "tone": "accent",
       "layout": {
         "side": "bottom",
         "cols": 1
@@ -744,7 +744,7 @@
     {
       "id": "imports",
       "title": "Imports",
-      "tone": "amber",
+      "tone": "soft",
       "layout": {
         "side": "bottom",
         "cols": 1
@@ -757,7 +757,7 @@
     {
       "id": "mortgages",
       "title": "Household finances and housing",
-      "tone": "green",
+      "tone": "medium",
       "layout": {
         "side": "left",
         "cols": 2
@@ -770,7 +770,7 @@
     {
       "id": "jobs",
       "title": "Work and productivity",
-      "tone": "violet",
+      "tone": "strong",
       "layout": {
         "side": "right",
         "cols": 2
@@ -783,7 +783,7 @@
     {
       "id": "payroll",
       "title": "Employment and earnings",
-      "tone": "green",
+      "tone": "medium",
       "layout": {
         "side": "left",
         "cols": 3
@@ -796,7 +796,7 @@
     {
       "id": "tw-exports",
       "title": "Exports by product",
-      "tone": "violet",
+      "tone": "strong",
       "layout": {
         "side": "right",
         "cols": 3
@@ -809,7 +809,7 @@
     {
       "id": "tw-imports",
       "title": "Imports by product",
-      "tone": "violet",
+      "tone": "strong",
       "layout": {
         "side": "right",
         "cols": 3

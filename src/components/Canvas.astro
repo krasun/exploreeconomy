@@ -21,7 +21,7 @@ const deltaNodes = new Set(lenses.flatMap((l) => l.scenario ? [
 ] : []));
 const lensPayload = Object.fromEntries(lenses.filter((l) => l.scenario).map((l) => [l.id, l.scenario!.payload]));
 
-const tones = ['blue', 'violet', 'green', 'amber', 'red', 'gray'];
+const tones = ['accent', 'strong', 'medium', 'soft', 'faint'];
 const nodeTitle: Record<string, string> = Object.fromEntries([...nodes, ...groups].map((n) => [n.id, n.title]));
 const variantOf = Object.fromEntries(nodes.map((n) => [n.id, n.variant]));
 /** A hidden detail flow into a big sector box stays hidden when that sector is selected (it would add one line per budget item). */

@@ -74,7 +74,7 @@ def deepen(slug, i, f, raw):
             "taxes",
             "Tax and spending structure",
             "top",
-            "blue",
+            "accent",
             [k for k in series if k.startswith("GC.")]
             + ["SE.XPD.TOTL.GD.ZS", "SH.XPD.GHED.GD.ZS"],
         ),
@@ -82,7 +82,7 @@ def deepen(slug, i, f, raw):
             "credit",
             "Banks and financial stability",
             "bottom",
-            "amber",
+            "soft",
             [
                 "debt",
                 "FB.AST.NPER.ZS",
@@ -99,7 +99,7 @@ def deepen(slug, i, f, raw):
             "mortgages",
             "Household finances and housing",
             "left",
-            "green",
+            "medium",
             [
                 "housing",
                 "property",
@@ -120,7 +120,7 @@ def deepen(slug, i, f, raw):
             "jobs",
             "Work and productivity",
             "right",
-            "violet",
+            "strong",
             [
                 "SL.AGR.EMPL.ZS",
                 "SL.IND.EMPL.ZS",
@@ -141,7 +141,7 @@ def deepen(slug, i, f, raw):
             "capital",
             "Foreign income and capital",
             "bottom",
-            "blue",
+            "accent",
             [
                 "BX.GSR.FCTY.CD",
                 "BM.GSR.FCTY.CD",
@@ -155,7 +155,7 @@ def deepen(slug, i, f, raw):
             "technology",
             "Technology and infrastructure",
             "top",
-            "violet",
+            "strong",
             [
                 "IT.NET.USER.ZS",
                 "IT.NET.BBND.P2",
@@ -272,7 +272,7 @@ def deepen(slug, i, f, raw):
                 + " · "
                 + y,
                 "right" if money else "left",
-                "violet" if money else "green",
+                "strong" if money else "medium",
                 keys,
             )
         )
@@ -299,7 +299,7 @@ def deepen(slug, i, f, raw):
                 note="Industry and services payroll survey. Monthly averages for the indicated population. Full-time national employees exclude foreign and part-time employees. Earnings do not cover self-employment.",
                 period="2024",
             )
-        groups.append(("payroll", "Employment and earnings", "left", "green", keys))
+        groups.append(("payroll", "Employment and earnings", "left", "medium", keys))
         for direction, items in [
             (
                 "Exports",
@@ -348,7 +348,7 @@ def deepen(slug, i, f, raw):
                     "tw-" + direction.lower(),
                     direction + " by product",
                     "right",
-                    "violet",
+                    "strong",
                     keys,
                 )
             )

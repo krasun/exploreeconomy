@@ -124,13 +124,13 @@ export const endpointSchema = z.union([
   }),
 ]);
 
-export const toneSchema = z.enum(['blue', 'violet', 'green', 'amber', 'red', 'gray']);
+export const toneSchema = z.enum(['accent', 'strong', 'medium', 'soft', 'faint']);
 
 export const nodeSchema = z.object({
   id: z.string().regex(/^[a-z0-9-]+$/, 'node ids are kebab-case'),
   title: z.string(),
   icon: z.string().optional(),
-  tone: toneSchema.default('blue'),
+  tone: toneSchema.default('accent'),
   /** "sector" = big card in the main flow; "item" = smaller card, usually inside a group. */
   variant: z.enum(['sector', 'item']).default('sector'),
   /** Group this node belongs to (for the panel and highlighting). */
@@ -199,7 +199,7 @@ export const groupSchema = z.object({
   id: z.string().regex(/^[a-z0-9-]+$/),
   title: z.string(),
   subtitle: z.string().optional(),
-  tone: toneSchema.default('gray'),
+  tone: toneSchema.default('faint'),
   x: z.number(),
   y: z.number(),
   w: z.number().positive(),

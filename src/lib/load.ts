@@ -138,7 +138,7 @@ export function resolve(canvas: Canvas, file: string, ds: Dataset = datasets[can
   }
   const groupById = new Map(canvas.groups.map((g) => [g.id, g]));
   const nodeById = new Map(sized.map((n) => [n.id, n]));
-  const toneOf = (id: string) => nodeById.get(id)?.tone ?? groupById.get(id)?.tone ?? 'blue';
+  const toneOf = (id: string) => nodeById.get(id)?.tone ?? groupById.get(id)?.tone ?? 'accent';
 
   const amountOf = (keys: string | string[] | undefined, where: string): number | undefined => {
     if (!keys) return undefined;
@@ -169,7 +169,7 @@ export function resolve(canvas: Canvas, file: string, ds: Dataset = datasets[can
       to: b.node,
       kind: e.kind,
       d: c.d,
-      tone: e.tone ?? (e.kind !== 'flow' ? 'gray' : fromTone !== 'blue' ? fromTone : toTone),
+      tone: e.tone ?? (e.kind !== 'flow' ? 'faint' : fromTone !== 'accent' ? fromTone : toTone),
       both: e.both,
       lines: lines.map((l) => fill(l, ds, where)),
       note: e.note ? fill(e.note, ds, where) : undefined,

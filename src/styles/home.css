@@ -46,7 +46,7 @@ html:has(> body.page), body.page { overscroll-behavior: auto; }
 }
 /* press feedback on contact, for touch and mouse */
 .country:active { background: var(--hover); }
-.country:focus-visible { outline: 2px solid var(--tone-blue); outline-offset: -2px; }
+.country:focus-visible { outline: 2px solid var(--tone-accent); outline-offset: -2px; }
 
 .home-foot {
   margin-top: auto; padding-top: 72px; font-size: 13px; color: var(--ink-soft);
@@ -88,7 +88,7 @@ html:has(> body.page), body.page { overscroll-behavior: auto; }
 .discover strong { font-size:18px; font-weight:600; letter-spacing:-.025em; line-height:1.3; text-wrap:balance; }
 .discover-sub,.row-links,.sort-note { font-size:13px; }
 .discover a:active { background:var(--hover); }
-.discover a:focus-visible { outline:2px solid var(--tone-blue); outline-offset:2px; }
+.discover a:focus-visible { outline:2px solid var(--tone-accent); outline-offset:2px; }
 .home .list { max-width:none; }
 
 /* search, sort and currency share one 40px line */
