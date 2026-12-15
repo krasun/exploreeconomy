@@ -1,0 +1,405 @@
+---
+import GuideShell from '../../../components/GuideShell.astro';
+import {
+  YEAR, countries, topics, topic as topicOf, v, ofGdp, pc, usd, perPerson, src, rank, place, structure, exportSplit,
+  importSplit, traits, typeSentence, fiscal, mapPeriod, cards, groupOf, cardRef, partners, products, income, peers,
+  INCOME_URL, type Country, type TopicId,
+} from '../../../lib/guides';
+import { dualMoney, toHtml, toText } from '../../../lib/format';
+import { trade } from '../../../lib/trade';
+import GuideChart from '../../../components/GuideChart.astro';
+import HBars from '../../../components/HBars.astro';
+import Segments from '../../../components/Segments.astro';
+import { rankData, lineData, scatterData, mapMoney } from '../../../lib/guides';
+import type { RenderNode } from '../../../lib/load';
+
+export function getStaticPaths() {
+  return countries.flatMap(c => topics.map(t => ({ params: { slug: c.slug, topic: t.id }, props: { c } })));
+}
+const { c } = Astro.props as { c: Country };
+const id = Astro.params.topic as TopicId;
+const t = topicOf(id);
+const ds = c.data.dataset;
+const local = (bn?: number | null) => (bn == null ? '—' : toHtml(dualMoney(bn, ds)));
+const plain = (bn?: number | null) => (bn == null ? '—' : toText(dualMoney(bn, ds), 'usd'));
+const fig = (key: string) => `/${c.slug}/read#fig-${key}`;
+const node = (nid: string) => `/${c.slug}#node:${nid}`;
+const s = structure(c);
+const x = exportSplit(c), m = importSplit(c);
+const f = fiscal(c);
+const period = mapPeriod(c);
+const gdp = v(c, 'NY.GDP.MKTP.CD'), gdpPc = v(c, 'NY.GDP.PCAP.CD');
+const rGdp = rank(c, y => v(y, 'NY.GDP.MKTP.CD')), rPc = rank(c, y => v(y, 'NY.GDP.PCAP.CD'));
+const outTop = partners(c, 'X', 8), inTop = partners(c, 'M', 8), goods = products(c, 8);
+const covered = countries.length - 1;
+
+// cards from the map: industries where the map has them, otherwise production and jobs
+const industryGroup = groupOf(c, ['industries', 'production']);
+const industryCards = cards(c, industryGroup ? [industryGroup.id] : [], 10);
+const jobCards = cards(c, ['employment'], 40).map(n => ({ n, value: ds.figures[cardRef(n) ?? '']?.value ?? 0 })).sort((a, b) => b.value - a.value).slice(0, 5);
+const exportCards = cards(c, ['exports', 'tw-exports'], 10);
+const importCards = cards(c, ['imports', 'tw-imports'], 10);
+const budgetCards = cards(c, ['budget'], 12);
+const taxCards = cards(c, ['taxes'], 10);
+const largest = [...industryCards].filter(n => n.shareRatio != null && !/total|other/i.test(n.title)).sort((a, b) => b.shareRatio! - a.shareRatio!)[0];
+const bigBudget = [...budgetCards].filter(n => n.shareRatio != null && !/other/i.test(n.title)).sort((a, b) => b.shareRatio! - a.shareRatio!)[0];
+
+const svcMix = [['travel and tourism', 'BX.GSR.TRVL.ZS'], ['transport', 'BX.GSR.TRAN.ZS'], ['finance and insurance', 'BX.GSR.INSF.ZS']]
+  .map(([label, key]) => ({ label, key, value: v(c, key) })).filter(r => r.value != null).sort((a, b) => b.value! - a.value!);
+const goodsMix = [['manufactures', 'TX.VAL.MANF.ZS.UN'], ['fuels', 'TX.VAL.FUEL.ZS.UN'], ['food', 'TX.VAL.FOOD.ZS.UN'], ['ores and metals', 'TX.VAL.MMTL.ZS.UN'], ['farm raw materials', 'TX.VAL.AGRI.ZS.UN']]
+  .map(([label, key]) => ({ label, key, value: v(c, key) })).filter(r => r.value != null).sort((a, b) => b.value! - a.value!);
+const remit = v(c, 'BX.TRF.PWKR.CD.DT'), primaryIn = v(c, 'BX.GSR.FCTY.CD'), fdi = v(c, 'BX.KLT.DINV.CD.WD'), ip = v(c, 'BX.GSR.ROYL.CD');
+const tr = traits(c);
+const level = income(c);
+const leadSector = s.srv != null && s.ind != null && s.agr != null
+  ? (s.srv >= s.ind && s.srv >= s.agr ? 'services' : s.ind >= s.agr ? 'industry' : 'agriculture') : null;
+
+/* ---------- headline answers, used in the page lead, the meta description and the FAQ ---------- */
+const answers: Record<TopicId, string> = {
+  'how-it-makes-money': [
+    gdp != null && `${c.The} produced ${usd(gdp)} of goods and services in ${YEAR}${gdpPc != null ? `, ${perPerson(gdpPc)} per person` : ''}.`,
+    leadSector && `Most income is earned in ${leadSector}: services ${pc(s.srv)}, industry ${pc(s.ind)} and agriculture ${pc(s.agr)} of value added.`,
+    largest && `On the map, the largest industry is ${largest.title.toLowerCase()} at ${largest.shareText} of value added (${toText(largest.valueText!, 'usd')}).`,
+    x.all != null && `Sales abroad brought in ${usd(x.all)}${x.servicesShare != null ? `, ${pc(x.servicesShare, 0)} of it from services` : ''}.`,
+    remit != null && ofGdp(c, 'BX.TRF.PWKR.CD.DT')! >= 2 && `Workers abroad sent home ${usd(remit)} (${pc(ofGdp(c, 'BX.TRF.PWKR.CD.DT'))} of GDP).`,
+  ].filter(Boolean).join(' '),
+  'economy-type': [typeSentence(c), tr[0] && tr[0].why].filter(Boolean).join(' '),
+  'exports-and-imports': [
+    x.all != null && m.all != null && `${c.The} sold ${usd(x.all)} of goods and services abroad in ${YEAR} and bought ${usd(m.all)}, a ${x.all >= m.all ? 'surplus' : 'deficit'} of ${usd(Math.abs(x.all - m.all))}.`,
+    goodsMix[0] && `The largest category of goods exports was ${goodsMix[0].label} (${pc(goodsMix[0].value)}).`,
+    goods[0] && `Among sales to the other ${covered} economies here, the top product chapter was ${goods[0].name.toLowerCase()}.`,
+    outTop[0] && `The largest buyer on this site was ${outTop[0].country.the} (${pc(outTop[0].share * 100, 0)} of those sales).`,
+  ].filter(Boolean).join(' '),
+  'government-budget': [
+    f.rev != null && `In ${period}, general government in ${c.the} collected ${plain(f.rev)}${f.revPct != null ? ` (${pc(f.revPct)} of GDP)` : ''}${f.exp != null ? ` and spent ${plain(f.exp)}${f.expPct != null ? ` (${pc(f.expPct)})` : ''}` : ''}.`,
+    f.balancePct != null && `That is a ${f.balancePct >= 0 ? 'surplus' : 'deficit'} of ${pc(Math.abs(f.balancePct))} of GDP.`,
+    f.debtPct != null && `Gross public debt was ${pc(f.debtPct)} of GDP.`,
+    bigBudget && `The largest spending area on the map is ${bigBudget.title.toLowerCase()}, ${bigBudget.shareText} of the budget.`,
+  ].filter(Boolean).join(' '),
+};
+
+const titles: Record<TopicId, string> = {
+  'how-it-makes-money': `How does ${c.the} make money? ${c.demonym} economy income sources`,
+  'economy-type': `What type of economy does ${c.the} have? ${c.demonym} economic system in numbers`,
+  'exports-and-imports': `What does ${c.the} export and import? Main products and partners`,
+  'government-budget': `${c.theGen.replace(/^the/, 'The')} government budget: revenue, spending, deficit and debt`,
+};
+
+const faq: [string, string][] = ({
+  'how-it-makes-money': [
+    [t.question(c), answers[id]],
+    ...(largest ? [[`What is the biggest industry in ${c.the}?`, `${largest.title}: ${largest.shareText} of value added (${toText(largest.valueText!, 'usd')}) in ${period}, according to the ${c.title} map’s national sources.`]] : []),
+    ...(goodsMix[0] ? [[`What does ${c.the} export most?`, `By World Bank categories, ${goodsMix[0].label}: ${pc(goodsMix[0].value)} of goods exports in ${YEAR}.${goods[0] ? ` By product chapter, among sales to the other ${covered} economies here: ${goods.slice(0, 3).map(g => g.name.toLowerCase()).join(', ')}.` : ''}`]] : []),
+    ...(rPc ? [[`Is ${c.the} rich?`, `GDP per person was ${perPerson(gdpPc)} in ${YEAR}, ${place(rPc)} among the economies on this site${level ? `; by World Bank bands it is ${level}` : ''}.`]] : []),
+  ],
+  'economy-type': [
+    [t.question(c), answers[id]],
+    [`Is ${c.the} a market economy?`, `Every economy here mixes private markets with government; the difference is degree. ${f.revPct != null ? `In ${c.the} general government collected ${pc(f.revPct)} of GDP in ${period}, ${place(rank(c, y => fiscal(y).revPct))} among the economies on this site. ` : ''}${s.srv != null ? `Services produce ${pc(s.srv)} of value added.` : ''}`],
+    ...(level ? [[`Is ${c.the} a developed economy?`, `By income, ${c.the} is ${level}: GNI per person was ${perPerson(v(c, 'gni'))} in ${YEAR}.`]] : []),
+  ],
+  'exports-and-imports': [
+    [t.question(c), answers[id]],
+    ...(outTop.length ? [[`Who are ${c.theGen} main trading partners?`, `Among the economies on this site, the largest buyers of ${c.demonym} goods in 2025 were ${outTop.slice(0, 3).map(p => p.country.the).join(', ')}; the largest suppliers were ${inTop.slice(0, 3).map(p => p.country.the).join(', ')}.`]] : []),
+  ],
+  'government-budget': [
+    [t.question(c), answers[id]],
+    ...(bigBudget ? [[`What does ${c.theGen} government spend the most on?`, `${bigBudget.title}: ${bigBudget.shareText} of spending (${toText(bigBudget.valueText!, 'usd')}) in ${period}.`]] : []),
+  ],
+} as Record<TopicId, [string, string][]>)[id].filter(([, a]) => a);
+
+/* ---------- charts ---------- */
+/** Map cards as bar rows, when every card carries money (cards with percentages stay as a list). */
+const bars = (ns: RenderNode[]) => {
+  const rows = ns.map(n => ({ n, amount: cardRef(n) ? mapMoney(c, cardRef(n)!) : undefined }));
+  if (rows.length < 2 || rows.some(r => r.amount == null || r.amount < 0)) return [];
+  return rows.sort((a, b) => b.amount! - a.amount!).map(({ n, amount }) => ({
+    label: n.title, value: amount!, html: toHtml(n.valueText!), href: node(n.id), sub: n.shareText ? `${n.shareText} of the total` : undefined,
+    tip: [toText(n.valueText!, 'usd'), n.title, ...(n.shareText ? [`${n.shareText} of ${n.shareOf ?? 'the total'}`] : []), 'Open on the map'],
+  }));
+};
+const charts = {
+  'how-it-makes-money': { rank: ['exports', 'services', 'manufacturing', 'remittances', 'gdppc', 'fdi'], line: ['gdppc', 'services', 'industry', 'manufacturing', 'exports', 'services_exports', 'remittances'] },
+  'economy-type': { rank: ['revenue', 'services', 'openness', 'manufacturing', 'investment', 'householdcons', 'tax', 'rd'], line: ['services', 'industry', 'openness', 'govcons', 'householdcons', 'investment'] },
+  'exports-and-imports': { rank: ['exports', 'openness', 'current', 'services_exports', 'hightech'], line: ['exports', 'openness', 'services_exports', 'current'] },
+  'government-budget': { rank: ['revenue', 'spending', 'debt', 'tax', 'education', 'health'], line: ['tax', 'govcons', 'education', 'health'] },
+}[id];
+const rk = rankData(c, charts.rank, id);
+const ln = lineData(c, charts.line, id === 'exports-and-imports' ? { exports: ['imports', 'Imports'] } : undefined);
+const sc = scatterData(c, ['revenue', 'services', 'openness', 'manufacturing', 'investment', 'householdcons', 'tax', 'rd', 'unemployment', 'debt'], id);
+const goodsParts = goodsMix.map(g => ({ label: g.label.replace(/^./, ch => ch.toUpperCase()), share: g.value!, tip: [pc(g.value), `${g.label} · share of goods exports`, YEAR] }));
+const partnerRows = (list: typeof outTop, verb: string) => list.map((p, i) => ({
+  label: p.country.title, value: p.value, html: usd(p.value), href: `/trade/${c.slug}#${p.country.slug}`, strong: i === 0,
+  sub: `${pc(p.share * 100, 0)} of ${verb} on this site`, tip: [usd(p.value), p.country.title, `${pc(p.share * 100, 0)} of ${verb} on this site`, 'Open the partner record'],
+}));
+const rankChart = rk.first && { kind: 'rank' as const, config: rk.config, state: { metric: rk.first }, controls: [{ param: 'metric', label: 'Measure', options: rk.options }] };
+const lineChartProps = ln.first && { kind: 'line' as const, config: ln.config, state: { metric: ln.first, peer: '' }, controls: [{ param: 'metric', label: 'Measure', options: ln.options }, { param: 'peer', label: 'Compare with', options: ln.peerOptions }] };
+const scatterProps = sc.first && { kind: 'scatter' as const, config: sc.config, state: { metric: sc.first }, controls: [{ param: 'metric', label: 'Up the side', options: sc.options }] };
+const h1 = t.question(c);
+const description = `${answers[id]}`.slice(0, 155).replace(/\s\S*$/, '…');
+---
+<GuideShell {c} topic={id} title={titles[id]} {h1} description={description || t.blurb} {faq}>
+  <p class="lead"><strong>{answers[id] || t.blurb}</strong></p>
+
+  {id === 'how-it-makes-money' && <>
+    <h2>What the economy produces</h2>
+    <div class="paper">
+      {s.srv != null && <Segments title="Value added by sector" note={`Share of what the economy earned after paying for inputs, ${YEAR}. Hover or tap a part.`}
+        parts={[{ label: 'Services', share: s.srv }, { label: 'Industry, incl. construction', share: s.ind! }, { label: 'Agriculture', share: s.agr! }]} />}
+      {v(c, 'SL.SRV.EMPL.ZS') != null && <Segments title="Jobs by sector" note="Share of employment (ILO modelled estimates)."
+        parts={[{ label: 'Services', share: v(c, 'SL.SRV.EMPL.ZS')! }, { label: 'Industry', share: v(c, 'SL.IND.EMPL.ZS') ?? 0 }, { label: 'Agriculture', share: v(c, 'SL.AGR.EMPL.ZS') ?? 0 }]} />}
+      {gdp != null && <p>GDP: <a href={src(c, 'NY.GDP.MKTP.CD')}>{usd(gdp)}</a> in {YEAR}, {place(rGdp)} by size among the economies on this site. Per person: <a href={src(c, 'NY.GDP.PCAP.CD')}>{perPerson(gdpPc)}</a> ({place(rPc)}).</p>}
+      {s.srv != null && <table>
+        <thead><tr><th>Sector</th><th>Share of value added</th><th>Share of jobs</th></tr></thead>
+        <tbody>
+          <tr><th scope="row"><a href={src(c, 'NV.SRV.TOTL.CD')}>Services</a></th><td>{pc(s.srv)}</td><td>{pc(v(c, 'SL.SRV.EMPL.ZS'))}</td></tr>
+          <tr><th scope="row"><a href={src(c, 'NV.IND.TOTL.CD')}>Industry, incl. construction</a></th><td>{pc(s.ind)}</td><td>{pc(v(c, 'SL.IND.EMPL.ZS'))}</td></tr>
+          {s.mfg != null && <tr><th scope="row"><a href={src(c, 'NV.IND.MANF.CD')}>of which manufacturing</a></th><td>{pc(s.mfg)}</td><td>—</td></tr>}
+          <tr><th scope="row"><a href={src(c, 'NV.AGR.TOTL.CD')}>Agriculture, forestry, fishing</a></th><td>{pc(s.agr)}</td><td>{pc(v(c, 'SL.AGR.EMPL.ZS'))}</td></tr>
+        </tbody>
+      </table>}
+      {s.srv != null && <p>Value added is what each sector earns after paying for its inputs; the shares add up to 100%. Jobs are ILO modelled estimates.</p>}
+    </div>
+
+    {industryCards.length > 0 && <>
+      <h2>{industryGroup!.title} on the {c.title} map</h2>
+      <p>From the map’s national sources for {period}. Select a bar to open the card on the map and see who it pays and who pays it. Some cards overlap others, so the bars need not add up.</p>
+      {bars(industryCards).length > 0 && <div class="paper"><HBars rows={bars(industryCards)} /></div>}
+      <details class="paper cards"><summary>What each card covers, with sources</summary>{industryCards.map(n => <details>
+        <summary>{n.title} · <span set:html={toHtml(n.valueText!)} />{n.shareText && ` · ${n.shareText}`}</summary>
+        <p set:html={toHtml(n.summaryText)} />
+        {n.peopleText && <p set:html={toHtml(n.peopleText)} />}
+        <p class="links"><a href={node(n.id)}>Show on map</a>{cardRef(n) && <a href={fig(cardRef(n)!)}>Source</a>}</p>
+      </details>)}</details>
+    </>}
+
+    {jobCards.length > 0 && jobCards[0].value > 0 && <>
+      <h2>Where people work</h2>
+      <div class="paper"><ol>{jobCards.map(({ n }) => <li><a href={node(n.id)}>{n.title}</a>: <span set:html={toHtml(n.valueText!)} /></li>)}</ol></div>
+    </>}
+
+    {lineChartProps && <GuideChart {...lineChartProps} title={`How the ${c.demonym} economy changed since ${ln.config.years[0]}`} note="Move along the line for each year. Compare with the economies closest in GDP per person." />}
+
+    <h2>Money from abroad</h2>
+    <div class="paper">
+      {goodsParts.length > 1 && <Segments title="What goods exports are made of" note={`World Bank categories, ${YEAR}.`} parts={goodsParts} />}
+      {x.all != null && <p><strong>Exports:</strong> <a href={src(c, 'BX.GSR.GNFS.CD')}>{usd(x.all)}</a>, {pc(v(c, 'NE.EXP.GNFS.ZS'))} of GDP ({place(rank(c, y => v(y, 'NE.EXP.GNFS.ZS')))}). Goods {usd(x.goods)}, services <a href={src(c, 'BX.GSR.NFSV.CD')}>{usd(x.services)}</a>.</p>}
+      {goodsMix.length > 0 && <p><strong>Goods sold abroad</strong> by type: {goodsMix.map((g, i) => <>{i > 0 && ', '}<a href={src(c, g.key)}>{g.label} {pc(g.value)}</a></>)}.</p>}
+      {svcMix.length > 0 && <p><strong>Services sold abroad</strong> include {svcMix.map((g, i) => <>{i > 0 && ', '}<a href={src(c, g.key)}>{g.label} {pc(g.value)}</a></>)} of service exports; the rest is mostly business, IT and other services.</p>}
+      {ip != null && ip > 0 && <p><strong>Licences and royalties</strong> earned abroad: <a href={src(c, 'BX.GSR.ROYL.CD')}>{usd(ip)}</a>.</p>}
+      {primaryIn != null && <p><strong>Income from foreign investments and work abroad</strong> (interest, dividends, wages): <a href={src(c, 'BX.GSR.FCTY.CD')}>{usd(primaryIn)}</a>{v(c, 'BM.GSR.FCTY.CD') != null && <>, against {usd(v(c, 'BM.GSR.FCTY.CD'))} paid to foreign owners and lenders</>}.</p>}
+      {remit != null && <p><strong>Remittances</strong> from workers abroad: <a href={src(c, 'BX.TRF.PWKR.CD.DT')}>{usd(remit)}</a> ({pc(ofGdp(c, 'BX.TRF.PWKR.CD.DT'))} of GDP, {place(rank(c, y => ofGdp(y, 'BX.TRF.PWKR.CD.DT')))}).</p>}
+      {fdi != null && <p><strong>Foreign direct investment</strong>, net inflows: <a href={src(c, 'BX.KLT.DINV.CD.WD')}>{usd(fdi)}</a>.</p>}
+      <p class="links"><a href={`/${c.slug}/guides/exports-and-imports`}>What {c.the} exports and imports →</a></p>
+    </div>
+
+    {rankChart && <GuideChart {...rankChart} title={`Where ${c.the} stands`} note={`Every economy on this site, highest on the left; ${c.the} in blue, its closest peers in dark gray. Select a column to open that economy’s guide.`} />}
+
+    <h2>How the government is funded</h2>
+    <div class="paper">
+      {f.rev != null && <p>General government took in <a href={fig(f.keys.rev)} set:html={local(f.rev)} /> in {period}{f.revPct != null && `, ${pc(f.revPct)} of GDP`}.{v(c, 'GC.TAX.TOTL.GD.ZS') != null && <> Tax revenue alone was <a href={src(c, 'GC.TAX.TOTL.GD.ZS')}>{pc(v(c, 'GC.TAX.TOTL.GD.ZS'))} of GDP</a> in {YEAR}.</>}</p>}
+      <p class="links"><a href={`/${c.slug}/guides/government-budget`}>Where {c.theGen} government money comes from and goes →</a></p>
+    </div>
+  </>}
+
+  {id === 'economy-type' && <>
+    <h2>{c.The} in labels, and the rule behind each</h2>
+    <p>There is no official “type” for an economy. Each label below comes from one measured figure and a fixed threshold, the same for all {countries.length} economies on this site.</p>
+    <div class="paper">{tr.map(r => <details open>
+      <summary>{r.label.replace(/^./, ch => ch.toUpperCase())}</summary>
+      <p>{r.why} {r.href && <a href={r.href}>Source</a>}</p>
+      <small>{r.rule}</small>
+    </details>)}</div>
+
+    {scatterProps && <GuideChart {...scatterProps} title={`${c.The} among ${countries.length} economies`} note="Richer economies sit further right. Pick a measure; select a dot to open that economy’s guide." />}
+    {rankChart && <GuideChart {...rankChart} title="Ranking" note={`Highest on the left; ${c.the} in blue.`} />}
+
+    <h2>Market and government</h2>
+    <div class="paper">
+      <p>Every economy mixes private markets and firms with government that taxes, spends and regulates. What differs is how much passes through the state.</p>
+      <table>
+        <thead><tr><th>Measure</th><th>{c.title}</th><th>Median here</th></tr></thead>
+        <tbody>
+          {[
+            ['General-government revenue, % of GDP', f.revPct, rank(c, y => fiscal(y).revPct), fig(f.keys.rev), period],
+            ['General-government spending, % of GDP', f.expPct, rank(c, y => fiscal(y).expPct), fig(f.keys.exp), period],
+            ['Tax revenue, % of GDP', v(c, 'GC.TAX.TOTL.GD.ZS'), rank(c, y => v(y, 'GC.TAX.TOTL.GD.ZS')), src(c, 'GC.TAX.TOTL.GD.ZS'), YEAR],
+            ['Government consumption, % of GDP', v(c, 'NE.CON.GOVT.ZS'), rank(c, y => v(y, 'NE.CON.GOVT.ZS')), src(c, 'NE.CON.GOVT.ZS'), YEAR],
+            ['Household consumption, % of GDP', v(c, 'NE.CON.PRVT.ZS'), rank(c, y => v(y, 'NE.CON.PRVT.ZS')), src(c, 'NE.CON.PRVT.ZS'), YEAR],
+            ['Fixed investment, % of GDP', v(c, 'NE.GDI.FTOT.ZS'), rank(c, y => v(y, 'NE.GDI.FTOT.ZS')), src(c, 'NE.GDI.FTOT.ZS'), YEAR],
+            ['Wage and salaried workers, % of jobs', v(c, 'SL.EMP.WORK.ZS'), rank(c, y => v(y, 'SL.EMP.WORK.ZS')), src(c, 'SL.EMP.WORK.ZS'), YEAR],
+            ['Bank credit to the private sector, % of GDP', v(c, 'FD.AST.PRVT.GD.ZS'), rank(c, y => v(y, 'FD.AST.PRVT.GD.ZS')), src(c, 'FD.AST.PRVT.GD.ZS'), YEAR],
+          ].filter(r => r[1] != null).map(([label, value, r, href, when]: any) => <tr>
+            <th scope="row"><a href={href}>{label}</a><small>{when}{r && ` · ${place(r)}`}</small></th><td>{pc(value)}</td><td>{pc(r?.median ?? null)}</td>
+          </tr>)}
+        </tbody>
+      </table>
+    </div>
+
+    <h2>Structure of output and jobs</h2>
+    <div class="paper">
+      <table>
+        <thead><tr><th>Measure</th><th>{c.title}</th><th>Median here</th></tr></thead>
+        <tbody>
+          {[
+            ['Services, % of value added', s.srv, rank(c, y => structure(y).srv), src(c, 'NV.SRV.TOTL.CD')],
+            ['Industry, % of value added', s.ind, rank(c, y => structure(y).ind), src(c, 'NV.IND.TOTL.CD')],
+            ['Manufacturing, % of GDP', ofGdp(c, 'NV.IND.MANF.CD'), rank(c, y => ofGdp(y, 'NV.IND.MANF.CD')), src(c, 'NV.IND.MANF.CD')],
+            ['Agriculture, % of value added', s.agr, rank(c, y => structure(y).agr), src(c, 'NV.AGR.TOTL.CD')],
+            ['Exports, % of GDP', v(c, 'NE.EXP.GNFS.ZS'), rank(c, y => v(y, 'NE.EXP.GNFS.ZS')), src(c, 'NE.EXP.GNFS.ZS')],
+            ['Urban population, %', v(c, 'SP.URB.TOTL.IN.ZS'), rank(c, y => v(y, 'SP.URB.TOTL.IN.ZS')), src(c, 'SP.URB.TOTL.IN.ZS')],
+            ['Research and development, % of GDP', v(c, 'GB.XPD.RSDV.GD.ZS'), rank(c, y => v(y, 'GB.XPD.RSDV.GD.ZS')), src(c, 'GB.XPD.RSDV.GD.ZS')],
+          ].filter(r => r[1] != null).map(([label, value, r, href]: any) => <tr>
+            <th scope="row"><a href={href}>{label}</a><small>{YEAR}{r && ` · ${place(r)}`}</small></th><td>{pc(value)}</td><td>{pc(r?.median ?? null)}</td>
+          </tr>)}
+        </tbody>
+      </table>
+    </div>
+    {lineChartProps && <GuideChart {...lineChartProps} title="How the structure has shifted" note="Each year since 2010. Add a comparison economy to see whether the shift is shared." />}
+    <p class="links"><a href={`/${c.slug}/guides/how-it-makes-money`}>How {c.the} makes money →</a><a href={`/${c.slug}`}>See the flows on the map →</a></p>
+  </>}
+
+  {id === 'exports-and-imports' && <>
+    <h2>Totals</h2>
+    <div class="paper">
+      <table>
+        <thead><tr><th>{YEAR}</th><th>Exports</th><th>Imports</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Goods and services</th><td><a href={src(c, 'BX.GSR.GNFS.CD')}>{usd(x.all)}</a></td><td><a href={src(c, 'BM.GSR.GNFS.CD')}>{usd(m.all)}</a></td></tr>
+          <tr><th scope="row">Goods</th><td>{usd(x.goods)}</td><td>{usd(m.goods)}</td></tr>
+          <tr><th scope="row">Services</th><td><a href={src(c, 'BX.GSR.NFSV.CD')}>{usd(x.services)}</a></td><td><a href={src(c, 'BM.GSR.NFSV.CD')}>{usd(m.services)}</a></td></tr>
+          <tr><th scope="row">% of GDP<small>{place(rank(c, y => v(y, 'NE.EXP.GNFS.ZS')))} for exports</small></th><td><a href={src(c, 'NE.EXP.GNFS.ZS')}>{pc(v(c, 'NE.EXP.GNFS.ZS'))}</a></td><td><a href={src(c, 'NE.IMP.GNFS.ZS')}>{pc(v(c, 'NE.IMP.GNFS.ZS'))}</a></td></tr>
+        </tbody>
+      </table>
+      {v(c, 'BN.CAB.XOKA.CD') != null && <p>Current account (trade plus income and transfers): <a href={src(c, 'BN.CAB.XOKA.CD')}>{usd(v(c, 'BN.CAB.XOKA.CD'))}</a>. Goods are the balance-of-payments total less services.</p>}
+      {goodsMix.length > 0 && <p>Goods exports by type: {goodsMix.map((g, i) => <>{i > 0 && ', '}<a href={src(c, g.key)}>{g.label} {pc(g.value)}</a></>)}.{v(c, 'TX.VAL.TECH.MF.ZS') != null && <> High-tech products are <a href={src(c, 'TX.VAL.TECH.MF.ZS')}>{pc(v(c, 'TX.VAL.TECH.MF.ZS'))}</a> of manufactured exports.</>}</p>}
+      {svcMix.length > 0 && <p>Service exports include {svcMix.map((g, i) => <>{i > 0 && ', '}<a href={src(c, g.key)}>{g.label} {pc(g.value)}</a></>)}.</p>}
+    </div>
+
+    {lineChartProps && <GuideChart {...lineChartProps} title="Exports and imports over time" note="Exports in blue, imports in black, both as a share of GDP. Move along the lines for each year." />}
+    {goodsParts.length > 1 && <div class="paper"><Segments title="Goods exports by type" note={`World Bank categories, ${YEAR}.`} parts={goodsParts} /></div>}
+
+    {exportCards.length > 0 && <>
+      <h2>Exports on the {c.title} map</h2>
+      <p>National sources, {period}. Some cards are parts of others (goods and services, then the largest products).</p>
+      {bars(exportCards).length > 0 && <div class="paper"><HBars rows={bars(exportCards)} muted /></div>}
+      <details class="paper cards"><summary>What each card covers, with sources</summary>{exportCards.map(n => <details>
+        <summary>{n.title} · <span set:html={toHtml(n.valueText!)} /></summary>
+        <p set:html={toHtml(n.summaryText)} />
+        <p class="links"><a href={node(n.id)}>Show on map</a>{cardRef(n) && <a href={fig(cardRef(n)!)}>Source</a>}</p>
+      </details>)}</details>
+    </>}
+    {importCards.length > 0 && <>
+      <h2>Imports on the {c.title} map</h2>
+      {bars(importCards).length > 0 && <div class="paper"><HBars rows={bars(importCards)} muted /></div>}
+      <details class="paper cards"><summary>What each card covers, with sources</summary>{importCards.map(n => <details>
+        <summary>{n.title} · <span set:html={toHtml(n.valueText!)} /></summary>
+        <p set:html={toHtml(n.summaryText)} />
+        <p class="links"><a href={node(n.id)}>Show on map</a>{cardRef(n) && <a href={fig(cardRef(n)!)}>Source</a>}</p>
+      </details>)}</details>
+    </>}
+
+    {goods.length > 0 && <>
+      <h2>Top goods sold to the other {covered} economies here</h2>
+      <p>HS product chapters, {YEAR}, summed over partners on this site (UN Comtrade). Sales to economies not on this site are not included.</p>
+      <div class="paper"><HBars rows={goods.map((g, i) => ({ label: g.name, value: g.value, html: usd(g.value), strong: i === 0, sub: `HS ${g.code} · ${pc(g.share * 100)}`, tip: [usd(g.value), g.name, `${pc(g.share * 100)} of goods sold to economies on this site`] }))} /></div>
+    </>}
+
+    {(outTop.length > 0 || inTop.length > 0) && <>
+      <h2>Main partners on this site</h2>
+      <p>Goods, 2025, as reported by {c.the} to UN Comtrade; shares are of trade with the {covered} other economies covered.</p>
+      <div class="partners">
+        {outTop.length > 0 && <div class="paper"><HBars title={`Buyers of ${c.demonym} goods`} rows={partnerRows(outTop, 'sales')} /></div>}
+        {inTop.length > 0 && <div class="paper"><HBars title={`Suppliers to ${c.the}`} rows={partnerRows(inTop, 'purchases')} /></div>}
+      </div>
+      <div class="paper">
+        <details><summary>Partners as a table</summary>
+        <table>
+          <thead><tr><th>Rank</th><th>Buys from {c.title}</th><th>Sells to {c.title}</th></tr></thead>
+          <tbody>{Array.from({ length: Math.max(outTop.length, inTop.length) }, (_, i) => <tr>
+            <th scope="row">{i + 1}</th>
+            <td>{outTop[i] && <><a href={`/trade/${c.slug}#${outTop[i].country.slug}`}>{outTop[i].country.title}</a> {usd(outTop[i].value)}</>}</td>
+            <td>{inTop[i] && <><a href={`/trade/${c.slug}#${inTop[i].country.slug}`}>{inTop[i].country.title}</a> {usd(inTop[i].value)}</>}</td>
+          </tr>)}</tbody>
+        </table>
+        </details>
+        <p class="links">{trade[c.slug] && <a href={`/trade/${c.slug}`}>All {c.title} trade partners →</a>}<a href="/network">World trade network →</a></p>
+      </div>
+    </>}
+  </>}
+
+  {id === 'exports-and-imports' && rankChart && <GuideChart {...rankChart} title={`How open ${c.the} is, compared`} note={`Highest on the left; ${c.the} in blue. Select a column to open that economy’s guide.`} />}
+
+  {id === 'government-budget' && <>
+    <h2>Revenue, spending and the balance</h2>
+    <div class="paper">
+      <table>
+        <thead><tr><th>{period}</th><th>Amount</th><th>% of GDP</th></tr></thead>
+        <tbody>
+          {f.rev != null && <tr><th scope="row"><a href={fig(f.keys.rev)}>Revenue</a><small>{place(rank(c, y => fiscal(y).revPct))} as a share of GDP</small></th><td set:html={local(f.rev)} /><td>{pc(f.revPct)}</td></tr>}
+          {f.exp != null && <tr><th scope="row"><a href={fig(f.keys.exp)}>Spending</a></th><td set:html={local(f.exp)} /><td>{pc(f.expPct)}</td></tr>}
+          {f.balance != null && <tr><th scope="row"><a href={fig(f.keys.balance)}>{f.balance >= 0 ? 'Surplus' : 'Deficit'}</a></th><td set:html={local(Math.abs(f.balance))} /><td>{pc(f.balancePct == null ? null : Math.abs(f.balancePct))}</td></tr>}
+          {f.debtPct != null && <tr><th scope="row">Gross public debt<small>{place(rank(c, y => fiscal(y).debtPct))}</small></th><td>—</td><td>{pc(f.debtPct)}</td></tr>}
+        </tbody>
+      </table>
+      <p>General government: central, regional and local government and social security funds. Amounts follow the currency switch on the map pages.</p>
+    </div>
+
+    {f.rev != null && f.exp != null && <div class="paper"><HBars title="Money in and out" note={period} rows={[
+      { label: 'Revenue', value: f.rev, html: local(f.rev), href: fig(f.keys.rev), strong: true, sub: `${pc(f.revPct)} of GDP`, tip: [plain(f.rev), 'Revenue', `${pc(f.revPct)} of GDP`] },
+      { label: 'Spending', value: f.exp, html: local(f.exp), href: fig(f.keys.exp), sub: `${pc(f.expPct)} of GDP`, tip: [plain(f.exp), 'Spending', `${pc(f.expPct)} of GDP`] },
+      ...(f.balance != null ? [{ label: f.balance >= 0 ? 'Surplus' : 'Deficit', value: Math.abs(f.balance), html: local(Math.abs(f.balance)), href: fig(f.keys.balance), sub: `${pc(Math.abs(f.balancePct ?? 0))} of GDP`, tip: [plain(Math.abs(f.balance)), f.balance >= 0 ? 'Surplus' : 'Deficit', `${pc(Math.abs(f.balancePct ?? 0))} of GDP`] }] : []),
+    ]} /></div>}
+
+    {budgetCards.length > 0 && <>
+      <h2>{groupOf(c, ['budget'])!.title} on the {c.title} map</h2>
+      {bars(budgetCards).length > 0 && <div class="paper"><HBars rows={bars(budgetCards)} /></div>}
+      <details class="paper cards"><summary>What each card covers, with sources</summary>{budgetCards.map(n => <details>
+        <summary>{n.title} · <span set:html={toHtml(n.valueText!)} />{n.shareText && ` · ${n.shareText}`}</summary>
+        <p set:html={toHtml(n.summaryText)} />
+        {n.peopleText && <p set:html={toHtml(n.peopleText)} />}
+        <p class="links"><a href={node(n.id)}>Show on map</a>{cardRef(n) && <a href={fig(cardRef(n)!)}>Source</a>}</p>
+      </details>)}</details>
+    </>}
+
+    {taxCards.length > 0 && <>
+      <h2>{groupOf(c, ['taxes'])!.title}</h2>
+      <div class="paper">{taxCards.map(n => <details>
+        <summary>{n.title} · <span set:html={toHtml(n.valueText!)} /></summary>
+        <p set:html={toHtml(n.summaryText)} />
+        <p class="links"><a href={node(n.id)}>Show on map</a>{cardRef(n) && <a href={fig(cardRef(n)!)}>Source</a>}</p>
+      </details>)}</div>
+    </>}
+
+    {rankChart && <GuideChart {...rankChart} title={`${c.theGen.replace(/^the/, 'The')} government, compared`} note={`Every economy on this site, highest on the left. Select a column to open that economy’s budget guide.`} />}
+    {scatterProps && <GuideChart {...scatterProps} config={sc.config} state={{ metric: sc.options.some(o => o[0] === 'revenue') ? 'revenue' : sc.first }} title="Do richer economies tax and spend more?" note="GDP per person across, the chosen measure up." />}
+    {lineChartProps && <GuideChart {...lineChartProps} title="Over time" note="World Bank series since 2010; compare with a peer economy." />}
+
+    <h2>Compared with other economies</h2>
+    <div class="paper">
+      <table>
+        <thead><tr><th>Measure</th><th>{c.title}</th><th>Median here</th></tr></thead>
+        <tbody>
+          {[
+            ['Tax revenue, % of GDP', v(c, 'GC.TAX.TOTL.GD.ZS'), rank(c, y => v(y, 'GC.TAX.TOTL.GD.ZS')), 'GC.TAX.TOTL.GD.ZS'],
+            ['Income, profit and capital gains taxes, % of taxes', v(c, 'GC.TAX.YPKG.ZS'), rank(c, y => v(y, 'GC.TAX.YPKG.ZS')), 'GC.TAX.YPKG.ZS'],
+            ['Taxes on trade, % of revenue', v(c, 'GC.TAX.INTT.RV.ZS'), rank(c, y => v(y, 'GC.TAX.INTT.RV.ZS')), 'GC.TAX.INTT.RV.ZS'],
+            ['Interest, % of expense', v(c, 'GC.XPN.INTP.ZS'), rank(c, y => v(y, 'GC.XPN.INTP.ZS')), 'GC.XPN.INTP.ZS'],
+            ['Public education spending, % of GDP', v(c, 'SE.XPD.TOTL.GD.ZS'), rank(c, y => v(y, 'SE.XPD.TOTL.GD.ZS')), 'SE.XPD.TOTL.GD.ZS'],
+            ['Public health spending, % of GDP', v(c, 'SH.XPD.GHED.GD.ZS'), rank(c, y => v(y, 'SH.XPD.GHED.GD.ZS')), 'SH.XPD.GHED.GD.ZS'],
+            ['Government consumption, % of GDP', v(c, 'NE.CON.GOVT.ZS'), rank(c, y => v(y, 'NE.CON.GOVT.ZS')), 'NE.CON.GOVT.ZS'],
+          ].filter(r => r[1] != null).map(([label, value, r, key]: any) => <tr>
+            <th scope="row"><a href={src(c, key)}>{label}</a><small>{r && place(r)}</small></th><td>{pc(value)}</td><td>{pc(r?.median ?? null)}</td>
+          </tr>)}
+        </tbody>
+      </table>
+      <p>World Bank series, latest available year up to {YEAR}; coverage varies by country.</p>
+    </div>
+    <p class="links"><a href={`/${c.slug}#node:government`}>Follow government money on the map →</a></p>
+  </>}
+</GuideShell>
+<style>
+  .lead { font-size: 18px; color: var(--ink); }
+  ol { margin: 0; padding-left: 22px; } ol li { padding: 4px 0; }
+  .partners { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 12px; }
+  .partners .paper { margin: 0; }
+</style>

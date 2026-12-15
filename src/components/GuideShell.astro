@@ -1,0 +1,76 @@
+---
+/**
+ * Frame for a country guide: navigation, breadcrumbs, the country's other guides and, at the end, links to the
+ * same question for comparable economies and to the country's other views. Every guide links to every other
+ * guide of its country and to its map, figures, history, trade and comparison pages.
+ */
+import SiteNav from './SiteNav.astro';
+import Base from '../layouts/Base.astro';
+import { topics, peers, guideLd, type Country, type TopicId } from '../lib/guides';
+import { trade } from '../lib/trade';
+import supply from '../data/supply.json';
+import '../styles/home.css';
+import '../styles/guide.css';
+
+interface Props { c: Country; topic?: TopicId; title: string; h1: string; description: string; faq?: [string, string][] }
+const { c, topic, title, h1, description, faq = [] } = Astro.props;
+const hub = `/${c.slug}/guides`;
+const path = topic ? `${hub}/${topic}` : hub;
+const current = topics.find(t => t.id === topic);
+const crumbs: [string, string][] = [['Guides', '/guides'], [c.title, hub], ...(current ? [[current.short, path] as [string, string]] : [])];
+const near = peers(c, 6);
+const aliases = c.aliases.length ? ` Also searched as ${[c.demonym + ' economy', ...c.aliases.map(a => a.replace(/^the /, '') + ' economy')].join(', ')}.` : '';
+---
+<Base bodyClass="page" title={title} description={description} canonical={path} image={'/og/' + c.slug + '.png'}
+  jsonLd={guideLd(Astro.site, path, crumbs, faq)}>
+  <main class="home guide">
+    <SiteNav current="guides" country={{ slug: c.slug, title: c.title }} />
+    <nav aria-label="Breadcrumb" class="crumbs">{crumbs.map(([name, href], i) => i < crumbs.length - 1 ? <><a href={href}>{name}</a><span aria-hidden="true">/</span></> : <span aria-current="page">{name}</span>)}</nav>
+    <h1>{h1}</h1>
+    <nav aria-label={`${c.title} guides`} class="topics">
+      <a href={hub} aria-current={!topic ? 'page' : undefined}>Key facts</a>
+      {topics.map(t => <a href={`${hub}/${t.id}`} aria-current={t.id === topic ? 'page' : undefined}>{t.short}</a>)}
+    </nav>
+    <slot />
+    {faq.length > 0 && <section id="faq">
+      <h2>Questions and answers</h2>
+      <div class="paper">{faq.map(([q, a]) => <details><summary>{q}</summary><p>{a}</p></details>)}</div>
+    </section>}
+    <section id="more">
+      <h2>More about the {c.demonym} economy</h2>
+      <div class="paper related">
+        <ul>
+          {topics.filter(t => t.id !== topic).map(t => <li><a href={`${hub}/${t.id}`}>{t.question(c)}</a></li>)}
+          {topic && <li><a href={hub}>{c.title} economy: key facts and rankings</a></li>}
+          <li><a href={`/${c.slug}`}>Interactive map of the {c.demonym} economy</a></li>
+          <li><a href={`/${c.slug}/read`}>All {c.title} figures with sources (CSV and JSON)</a></li>
+          <li><a href={`/${c.slug}/history/2025`}>{c.title} economy year by year, 2010–2025</a></li>
+          {trade[c.slug] && <li><a href={`/trade/${c.slug}`}>{c.title} trade partners</a></li>}
+          {Object.hasOwn(supply, c.slug) && <li><a href={`/supply/${c.slug}`}>Who supplies {c.the}?</a></li>}
+        </ul>
+      </div>
+      <h2>{current ? `${current.short}: other economies` : 'Comparable economies'}</h2>
+      <p>Closest to {c.the} in GDP per person.</p>
+      <div class="paper related">
+        <ul>{near.map(p => <li>
+          <a href={`/${p.slug}/guides${topic ? '/' + topic : ''}`}>{current ? current.question(p) : `${p.title} economy`}</a>
+          <small><a href={`/compare?left=${c.slug}&right=${p.slug}&year=2024`}>Compare {c.title} and {p.title}</a></small>
+        </li>)}</ul>
+        <p><a href={'/guides' + (topic ? '#' + topic : '')}>All 78 economies →</a></p>
+      </div>
+    </section>
+    <footer>
+      <p>Figures come from the World Bank, ILOSTAT and IMF series for {2024} and from the {c.title} map’s national sources; each number links to its source. Rankings cover the 78 economies on this site.{aliases}</p>
+      <a href="/methodology">Methodology and corrections</a>
+    </footer>
+  </main>
+</Base>
+<script>import '../scripts/guide-charts';</script>
+<style>
+  .crumbs { margin-top: 18px; font-size: 14px; display: flex; gap: 8px; flex-wrap: wrap; color: var(--ink-faint); }
+  .crumbs a { font-weight: 400; }
+  .topics { margin: 4px 0 18px; }
+  .related ul { list-style: none; padding: 0; margin: 0; display: grid; gap: 10px; }
+  .related small { display: block; font: 13px var(--sans); }
+  .related small a { color: var(--ink-soft); }
+</style>

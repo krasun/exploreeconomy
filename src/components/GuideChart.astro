@@ -1,0 +1,23 @@
+---
+/**
+ * One interactive chart: controls in a row above the plot, the first frame rendered at build time, and the
+ * configuration for src/scripts/guide-charts.ts, which redraws it at the reader's width and on every change.
+ */
+import { renderers, type ChartKind } from '../lib/charts';
+
+interface Control { param: string; label: string; options: [string, string][] }
+interface Props { kind: ChartKind; config: any; state: Record<string, string>; title: string; note?: string; controls?: Control[]; id?: string }
+const { kind, config, state, title, note, controls = [], id } = Astro.props;
+const svg = (renderers[kind] as (c: any, s: any, w?: number) => string)(config, state);
+const json = JSON.stringify({ kind, config, state }).replace(/</g, '\\u003c');
+---
+<figure class="gchart paper" id={id} data-chart>
+  <figcaption><h3>{title}</h3>{note && <p>{note}</p>}</figcaption>
+  {controls.length > 0 && <div class="gchart-controls">
+    {controls.map(c => c.options.length > 1 && <label>{c.label}
+      <select data-param={c.param}>{c.options.map(([v, l]) => <option value={v} selected={state[c.param] === v}>{l}</option>)}</select>
+    </label>)}
+  </div>}
+  <div class="gchart-plot" set:html={svg} />
+  <script type="application/json" set:html={json} />
+</figure>

@@ -32,3 +32,56 @@
 
 /* a card's first heading sits at the card's padding, not 34px further down */
 .guide .paper > h2:first-child, .guide .paper > h3:first-child { margin-top: 0; }
+
+/* ---------- guide charts ---------- */
+.guide figure { margin: 12px 0; }
+.guide figcaption h3 { margin: 0 0 4px; }
+.guide figcaption p { margin: 0 0 10px; font-size: 14px; }
+.gchart-controls { display: flex; flex-wrap: wrap; gap: 8px 16px; margin: 4px 0 12px; }
+.gchart-controls label { display: flex; align-items: center; gap: 8px; font-size: 14px; color: var(--ink-soft); }
+.gchart-controls select { font: inherit; color: var(--ink); background: #fff; border: 1px solid var(--border-strong); border-radius: 8px; padding: 6px 10px; max-width: 100%; }
+.gchart-plot { width: 100%; min-height: 120px; }
+.gchart-plot svg { display: block; width: 100%; height: auto; overflow: visible; }
+.gchart-plot a path, .gchart-plot a circle:last-child { transition: opacity .15s; }
+.gchart-plot a.is-active path, .gchart-plot a.is-active circle:last-child { opacity: .7; }
+.gchart-plot a:focus-visible { outline: 2px solid var(--tone-accent); }
+.c-axis { font: 12px var(--sans); fill: #666; font-variant-numeric: tabular-nums; }
+.c-strong { font: 600 13px var(--sans); fill: var(--ink); }
+.c-hit { cursor: crosshair; touch-action: pan-y; }
+.chart-tip { position: fixed; left: 0; top: 0; z-index: 50; pointer-events: none; background: #fff; color: var(--ink); border-radius: 8px; box-shadow: var(--shadow); padding: 8px 10px; font: 13px/1.4 var(--sans); max-width: 260px; }
+.chart-tip-value { font-weight: 600; font-size: 15px; }
+.chart-tip-line { color: var(--ink-soft); display: flex; align-items: center; gap: 6px; }
+.chart-tip-line i { width: 12px; height: 2px; flex: none; }
+.chart-tip > .chart-tip-line:first-child { color: var(--ink); font-weight: 600; }
+
+.hbars ol { list-style: none; margin: 0; padding: 0; }
+.hbar { display: grid; grid-template-columns: minmax(110px, 34%) 1fr auto; align-items: center; gap: 10px; padding: 6px 0; color: inherit; text-decoration: none; border-radius: 6px; }
+a.hbar:hover .hbar-label, .hbar.is-active .hbar-label { color: #075bb8; }
+.hbar-label { font-size: 14px; line-height: 1.3; }
+.hbar-label small { display: block; font: 12px var(--sans); color: var(--ink-faint); }
+.hbar-track { height: 14px; display: flex; align-items: center; }
+.hbar-track i { display: block; height: 14px; border-radius: 0 4px 4px 0; min-width: 2px; transition: filter .15s; }
+.hbar.is-active .hbar-track i { filter: brightness(1.15); }
+.hbar-value { font: 13px var(--mono); white-space: nowrap; text-align: right; }
+@media (max-width: 540px) { .hbar { grid-template-columns: 1fr auto; } .hbar-track { grid-column: 1 / -1; grid-row: 2; } }
+
+.seg-bar { display: flex; gap: 2px; height: 28px; }
+.seg { border-radius: 4px; display: flex; align-items: center; padding-left: 8px; min-width: 2px; font: 600 12px var(--sans); cursor: default; overflow: hidden; }
+.seg.is-active { filter: brightness(1.1); }
+.seg-legend { list-style: none; display: flex; flex-wrap: wrap; gap: 4px 16px; padding: 0; margin: 10px 0 0; font-size: 13px; color: var(--ink-soft); }
+.seg-legend i { display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin-right: 6px; vertical-align: -1px; }
+
+.tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 12px; margin: 12px 0; }
+.tile { display: block; padding: 14px 16px; border-radius: 12px; background: var(--card); box-shadow: var(--card-shadow); color: inherit; text-decoration: none; transition: box-shadow .15s, transform .15s; }
+.tile:hover { box-shadow: var(--card-shadow-hover); transform: translateY(-1px); }
+.tile span { display: block; font-size: 13px; color: var(--ink-soft); }
+.tile strong { display: block; font-size: 24px; letter-spacing: -.02em; margin: 2px 0; }
+.tile small { font: 12px var(--sans); }
+.tile svg { display: block; margin-top: 6px; }
+
+.guide a.hbar, .guide a.tile { color: inherit; text-decoration: none; }
+.guide .cards > summary { color: var(--ink-soft); font-weight: 500; }
+.guide .cards details { padding-left: 14px; }
+.gchart-controls label { flex: 1 1 240px; max-width: 360px; white-space: nowrap; }
+.gchart-controls select { flex: 1 1 auto; min-width: 0; }
+

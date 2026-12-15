@@ -1,0 +1,22 @@
+---
+/**
+ * Horizontal bars for a ranked list (map cards, partners, products): label, bar, value at the tip. Each row links
+ * on (to the card on the map, the partner page) and shows its numbers on hover or first tap.
+ */
+import { BLUE, OTHER } from '../lib/charts';
+interface Row { label: string; value: number; html: string; href?: string; tip: string[]; strong?: boolean; sub?: string }
+interface Props { rows: Row[]; title?: string; note?: string; muted?: boolean }
+const { rows, title, note, muted } = Astro.props;
+const max = Math.max(...rows.map(r => Math.abs(r.value)), 1e-9);
+---
+<figure class="hbars">
+  {title && <figcaption><h3>{title}</h3>{note && <p>{note}</p>}</figcaption>}
+  <ol>{rows.map((r, i) => {
+    const Tag = r.href ? 'a' : 'div';
+    return <li><Tag class="hbar" href={r.href} data-tip={JSON.stringify(r.tip)}>
+      <span class="hbar-label">{r.label}{r.sub && <small>{r.sub}</small>}</span>
+      <span class="hbar-track"><i style={`width:${Math.max(0.6, (Math.abs(r.value) / max) * 100)}%;background:${r.strong || (!muted && i === 0) ? BLUE : muted ? OTHER : '#8a8a8a'}`} /></span>
+      <span class="hbar-value" set:html={r.html} />
+    </Tag></li>;
+  })}</ol>
+</figure>

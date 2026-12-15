@@ -127,8 +127,9 @@ reporter’s values and query URLs independently. Run `npm run build` after addi
    `"layout": { "side": "top" | "right" | "bottom" | "left", "cols": 3, "order": [...] }`, then run
    `python3 scripts/layout_groups.py src/data/canvases/<slug>.json` to size the groups, place them around the
    sectors and lay out their cards. Fill `about` with the main sources and plain-language caveats.
-4. **Image**: `node scripts/og.mjs <slug> trade-<slug> supply-<slug>` draws the social previews into `public/og/`
-   from the country's data (templates in the script). Until they exist the build warns and the page goes out without one.
-5. **Check**: `npm run build` fails on unknown figure keys, node ids and icons. Then on the dev server: click every
+4. **Image**: `node scripts/og.mjs <slug> trade-<slug> supply-<slug>` draws the social previews into `public/og/` from the country's data (templates in the script). Until they exist the build warns and the page goes out without one.
+5. **Name**: add the country's demonym (and any other names people search for, such as Holland) to
+   `src/data/names.json`. The guides at `/<slug>/guides` are written from the data and need nothing else.
+6. **Check**: `npm run build` fails on unknown figure keys, node ids and icons. Then on the dev server: click every
    box and flow (value, people, flows in and out, sources), switch NIS/USD, open About, try a phone width.
    The home page list, sitemap and text version pick the new canvas up on their own.

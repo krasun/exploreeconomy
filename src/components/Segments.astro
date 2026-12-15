@@ -1,0 +1,18 @@
+---
+/** One whole split into parts: a tall segmented bar, shares printed inside where they fit, a legend below. */
+import { PARTS } from '../lib/charts';
+interface Part { label: string; share: number; tip?: string[] }
+interface Props { parts: Part[]; title?: string; note?: string }
+const { parts, title, note } = Astro.props;
+const total = parts.reduce((s, p) => s + p.share, 0) || 1;
+const pct = (x: number) => `${(x * 100 / total).toLocaleString('en-US', { maximumFractionDigits: x * 100 / total < 10 ? 1 : 0 })}%`;
+const dark = (i: number) => i < 2;
+---
+<figure class="segments">
+  {title && <figcaption><h3>{title}</h3>{note && <p>{note}</p>}</figcaption>}
+  <div class="seg-bar" role="img" aria-label={parts.map(p => `${p.label} ${pct(p.share)}`).join(', ')}>
+    {parts.filter(p => p.share > 0).map((p, i) => <span class="seg" tabindex="0" style={`flex:${p.share} 1 0;background:${PARTS[i]};color:${dark(i) ? '#fff' : '#171717'}`}
+      data-tip={JSON.stringify(p.tip ?? [pct(p.share), p.label])}><b>{p.share / total >= 0.09 ? pct(p.share) : ''}</b></span>)}
+  </div>
+  <ul class="seg-legend">{parts.filter(p => p.share > 0).map((p, i) => <li><i style={`background:${PARTS[i]}`} />{p.label}{p.share / total < 0.09 && ` ${pct(p.share)}`}</li>)}</ul>
+</figure>

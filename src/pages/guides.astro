@@ -1,0 +1,73 @@
+---
+/** Every country guide on one page: the hub for search engines and readers, grouped by question. */
+import SiteNav from '../components/SiteNav.astro';
+import Base from '../layouts/Base.astro';
+import { YEAR, countries, topics, traits, v, perPerson, guideLd, rank, ofGdp, pc, structure, fiscal, place } from '../lib/guides';
+import GuideChart from '../components/GuideChart.astro';
+import { scatterData } from '../lib/guides';
+import '../styles/home.css';
+import '../styles/guide.css';
+
+const sorted = [...countries].sort((a, b) => a.title.localeCompare(b.title, 'en'));
+const top = (get: (c: typeof countries[number]) => number | null, n = 5) =>
+  countries.filter(c => get(c) != null).sort((a, b) => get(b)! - get(a)!).slice(0, n);
+const lists: [string, string, (c: typeof countries[number]) => number | null, (x: number | null) => string, string][] = [
+  ['Richest by GDP per person', 'NY.GDP.PCAP.CD', c => v(c, 'NY.GDP.PCAP.CD'), perPerson, 'how-it-makes-money'],
+  ['Most service-based', 'NV.SRV.TOTL.CD', c => structure(c).srv, pc, 'economy-type'],
+  ['Most industrial', 'NV.IND.TOTL.CD', c => structure(c).ind, pc, 'economy-type'],
+  ['Most open to trade (exports, % of GDP)', 'NE.EXP.GNFS.ZS', c => v(c, 'NE.EXP.GNFS.ZS'), pc, 'exports-and-imports'],
+  ['Largest government (revenue, % of GDP)', '', c => fiscal(c).revPct, pc, 'government-budget'],
+  ['Most reliant on remittances (% of GDP)', 'BX.TRF.PWKR.CD.DT', c => ofGdp(c, 'BX.TRF.PWKR.CD.DT'), pc, 'how-it-makes-money'],
+];
+const crumbs: [string, string][] = [['Guides', '/guides']];
+const sc = scatterData(countries.find(c => c.slug === 'israel')!, ['services', 'revenue', 'openness', 'manufacturing', 'investment', 'householdcons', 'tax', 'debt', 'unemployment']);
+const scatter = { ...sc.config, highlight: '', peers: [], href: '/{slug}/guides' };
+---
+<Base bodyClass="page" title={`Economy guides for ${countries.length} countries: how they make money, exports, budgets`} canonical="/guides"
+  description={`How does each country make money, what type of economy does it have, what does it export and where does government money go? Data-driven guides for ${countries.length} economies.`}
+  jsonLd={guideLd(Astro.site, '/guides', crumbs, [])}>
+  <main class="home guide">
+    <SiteNav current="guides" />
+    <h1>Economy guides</h1>
+    <p>Four questions, answered for each of {countries.length} economies from public statistics. Every sentence is computed from the data and links to its source; rankings compare the economies on this site in {YEAR}.</p>
+    <nav aria-label="Questions">{topics.map(t => <a href={'#' + t.id}>{t.short}</a>)}<a href="#rankings">Rankings</a></nav>
+
+    <GuideChart kind="scatter" config={scatter} state={{ metric: sc.first }} controls={[{ param: 'metric', label: 'Up the side', options: sc.options }]}
+      title="How economies differ as they get richer" note="Each dot is an economy; hover for its numbers and select it to open its guides." />
+    <div class="paper">
+      <table class="matrix">
+        <thead><tr><th>Economy</th>{topics.map(t => <th>{t.short}</th>)}</tr></thead>
+        <tbody>{sorted.map(c => <tr>
+          <th scope="row"><a href={`/${c.slug}/guides`}>{c.title}</a><small>{traits(c).slice(0, 2).map(t => t.label).join(' · ')}</small></th>
+          {topics.map(t => <td><a href={`/${c.slug}/guides/${t.id}`} aria-label={t.question(c)}>Read</a></td>)}
+        </tr>)}</tbody>
+      </table>
+    </div>
+
+    {topics.map(t => <section id={t.id}>
+      <h2>{t.short}</h2>
+      <p>{t.blurb}</p>
+      <div class="paper"><ul class="cols">{sorted.map(c => <li><a href={`/${c.slug}/guides/${t.id}`}>{t.question(c)}</a></li>)}</ul></div>
+    </section>)}
+
+    <section id="rankings">
+      <h2>Rankings</h2>
+      <div class="ranks">{lists.map(([title, , get, format, topic]) => <div class="paper">
+        <h3>{title}</h3>
+        <ol>{top(get).map(c => <li><a href={`/${c.slug}/guides/${topic}`}>{c.title}</a> · {format(get(c))}</li>)}</ol>
+      </div>)}</div>
+      <p><a href={`/compare?year=${YEAR}`}>Compare any two economies →</a></p>
+    </section>
+    <footer><a href="/methodology">Methodology and corrections</a></footer>
+  </main>
+</Base>
+<script>import '../scripts/guide-charts';</script>
+<style>
+  .matrix th, .matrix td { padding: 10px 0 10px 6px; }
+  .matrix small { display: block; font: 12px var(--sans); }
+  .cols { columns: 2; list-style: none; padding: 0; margin: 0; }
+  .cols li { padding: 4px 0; break-inside: avoid; }
+  .ranks { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px; }
+  .ranks ol { margin: 0; padding-left: 20px; }
+  @media (max-width: 640px) { .cols { columns: 1; } }
+</style>

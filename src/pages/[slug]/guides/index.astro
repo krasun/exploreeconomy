@@ -1,0 +1,74 @@
+---
+import GuideShell from '../../../components/GuideShell.astro';
+import GuideChart from '../../../components/GuideChart.astro';
+import { sparkline } from '../../../lib/charts';
+import { rankData, lineData, trend, measures } from '../../../lib/guides';
+import {
+  YEAR, countries, topics, v, pc, usd, perPerson, people, src, rank, place, typeSentence, structure, fiscal, mapPeriod,
+  exportSplit, partners, type Country,
+} from '../../../lib/guides';
+
+export function getStaticPaths() {
+  return countries.map(c => ({ params: { slug: c.slug }, props: { c } }));
+}
+const { c } = Astro.props as { c: Country };
+const s = structure(c), f = fiscal(c), x = exportSplit(c);
+const buyer = partners(c, 'X', 1)[0];
+const rows: [string, string, string, ReturnType<typeof rank>][] = ([
+  ['GDP', 'NY.GDP.MKTP.CD', usd],
+  ['GDP per person', 'NY.GDP.PCAP.CD', perPerson],
+  ['GDP per person at purchasing power parity', 'NY.GDP.PCAP.PP.CD', perPerson],
+  ['GNI per person', 'gni', perPerson],
+  ['Population', 'SP.POP.TOTL', people],
+  ['Real GDP growth', 'NY.GDP.MKTP.KD.ZG', pc],
+  ['Consumer price inflation', 'FP.CPI.TOTL.ZG', pc],
+  ['Unemployment', 'SL.UEM.TOTL.ZS', pc],
+  ['Exports, % of GDP', 'NE.EXP.GNFS.ZS', pc],
+  ['Labour income share of GDP', 'labour', pc],
+] as [string, string, (n: number | null) => string][])
+  .filter(([, key]) => v(c, key) != null)
+  .map(([label, key, format]) => [label, format(v(c, key)), src(c, key), rank(c, y => v(y, key))]);
+const teaser: Record<string, string> = {
+  'how-it-makes-money': s.srv != null ? `Services ${pc(s.srv)} of value added, industry ${pc(s.ind)}, agriculture ${pc(s.agr)}.` : '',
+  'economy-type': typeSentence(c),
+  'exports-and-imports': [x.all != null && `Exports ${usd(x.all)} in ${YEAR}.`, buyer && `Largest buyer on this site: ${buyer.country.the}.`].filter(Boolean).join(' '),
+  'government-budget': f.revPct != null ? `Revenue ${pc(f.revPct)} of GDP, spending ${pc(f.expPct)}${f.debtPct != null ? `, debt ${pc(f.debtPct)}` : ''} (${mapPeriod(c)}).` : '',
+};
+const gdp = v(c, 'NY.GDP.MKTP.CD');
+const tiles = ([['gdppc', 'NY.GDP.PCAP.CD', perPerson], ['gdp', 'NY.GDP.MKTP.CD', usd], ['growth', 'NY.GDP.MKTP.KD.ZG', pc], ['inflation', 'FP.CPI.TOTL.ZG', pc], ['unemployment', 'SL.UEM.TOTL.ZS', pc], ['exports', 'NE.EXP.GNFS.ZS', pc]] as [string, string, (n: number | null) => string][])
+  .filter(([, key]) => v(c, key) != null)
+  .map(([m, key, f]) => ({ label: measures[m].label, value: f(v(c, key)), rank: place(rank(c, y => v(y, key))), spark: sparkline(trend(c, m)) }));
+const rk = rankData(c, ['gdppc', 'gdp', 'ppp', 'growth', 'inflation', 'unemployment', 'exports', 'population']);
+const ln = lineData(c, ['gdppc', 'growth', 'inflation', 'unemployment', 'exports', 'population']);
+const description = `${c.title} economy key facts: ${gdp != null ? `GDP ${usd(gdp)} in ${YEAR}, ` : ''}${v(c, 'NY.GDP.PCAP.CD') != null ? `${perPerson(v(c, 'NY.GDP.PCAP.CD'))} per person, ` : ''}rankings, how it makes money, what it exports and the government budget.`;
+---
+<GuideShell {c} title={`${c.title} economy: key facts, rankings and guides (${YEAR})`} h1={`The ${c.demonym} economy: key facts`} {description}
+  faq={[[`What kind of economy is ${c.the}?`, typeSentence(c)]]}>
+  <p class="lead"><strong>{typeSentence(c)}</strong> <a href={`/${c.slug}/guides/economy-type`}>Why these labels →</a></p>
+  <div class="tiles">{tiles.map(t => <a class="tile" href={`/${c.slug}/history/2025`}>
+    <span>{t.label} · {YEAR}</span><strong>{t.value}</strong><small>{t.rank}</small><Fragment set:html={t.spark} />
+  </a>)}</div>
+  {rk.first && <GuideChart kind="rank" config={rk.config} state={{ metric: rk.first }} controls={[{ param: 'metric', label: 'Measure', options: rk.options }]}
+    title={`Where ${c.the} ranks`} note={`All ${countries.length} economies, highest on the left; ${c.the} in blue, its closest peers in dark gray. Select a column to open that economy’s guides.`} />}
+  {ln.first && <GuideChart kind="line" config={ln.config} state={{ metric: ln.first, peer: '' }} controls={[{ param: 'metric', label: 'Measure', options: ln.options }, { param: 'peer', label: 'Compare with', options: ln.peerOptions }]}
+    title={`The ${c.demonym} economy since ${ln.config.years[0]}`} note="Move along the line for each year." />}
+  <div class="paper">
+    <table>
+      <thead><tr><th>{YEAR}</th><th>{c.title}</th><th>Rank</th></tr></thead>
+      <tbody>{rows.map(([label, value, href, r]) => <tr>
+        <th scope="row"><a href={href}>{label}</a></th><td>{value}</td><td>{place(r)}</td>
+      </tr>)}</tbody>
+    </table>
+    <p>Rank 1 is the highest value among the {countries.length} economies on this site. International series; the <a href={`/${c.slug}`}>map</a> uses national sources for {mapPeriod(c)}.</p>
+  </div>
+  <h2>Guides</h2>
+  <div class="paper">{topics.map(t => <section class="guide-item">
+    <h3><a href={`/${c.slug}/guides/${t.id}`}>{t.question(c)}</a></h3>
+    <p>{teaser[t.id] || t.blurb}</p>
+  </section>)}</div>
+</GuideShell>
+<style>
+  .lead { font-size: 18px; color: var(--ink); }
+  .guide-item + .guide-item { border-top: 1px solid var(--border); padding-top: 14px; margin-top: 14px; }
+  .guide-item p { margin-bottom: 0; }
+</style>
