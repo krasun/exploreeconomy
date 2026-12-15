@@ -4,7 +4,7 @@ import Select from '../components/Select.astro';
 import Languages from '../components/Languages.astro';
 import Base from '../layouts/Base.astro';
 import { canvases } from '../lib/load';
-import { toHtml } from '../lib/format';
+import { dualMoney, toHtml } from '../lib/format';
 import { annual } from '../lib/annual';
 import { SITE_NAME } from '../lib/seo';
 import '../styles/home.css';
@@ -21,6 +21,9 @@ const rows = canvases.map(({ canvas, caption, dataset }) => ({
   gni: annual(canvas.slug)?.years['2024'].gni,
   perCapita: annual(canvas.slug)?.years['2024']['NY.GDP.PCAP.CD'],
 }));
+// the Norway card leads with the oil fund's size, from the dataset (follows the currency switch)
+const norway = canvases.find((c) => c.canvas.slug === 'norway')!.dataset;
+const oilFund = toHtml(dualMoney(norway.figures.gpfg_value_end_2025.value, norway));
 const homeImage = '/og/home.png';
 const description = 'Interactive maps of how money moves through an economy, using public statistics, industry data and estimates.';
 // the meta description names every country, so searches for a country's economy can match the home page too
@@ -36,7 +39,7 @@ const metaDescription = `Interactive maps of how money moves through ${rows.leng
     <nav class="discover" aria-label="Explore by topic">
       <a href="/compare"><strong>Compare economies&nbsp;→</strong><span>Income, output and trade · 2010–2025</span></a>
       <a href="/network"><strong>Follow goods across borders&nbsp;→</strong><span>World map · suppliers and trade shocks</span></a>
-      <a href="/norway?view=tour#lens:tour"><strong>Where does Norway’s oil money go?&nbsp;→</strong><span>A three-stop map tour</span></a>
+      <a href="/norway?view=tour#lens:tour"><strong>Norway’s oil fund: <Fragment set:html={oilFund} />&nbsp;→</strong><span>Where does the money go?</span></a>
     </nav>
     <div class="list">
     <div class="list-bar">
