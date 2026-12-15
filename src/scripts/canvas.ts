@@ -707,16 +707,17 @@ export function initCanvas(root: HTMLElement) {
     }
   }
   document.fonts.ready.then(sizeCards);
-  const CUR_KEY = 'canvas-currency';
-  function setCurrency(cur: 'local' | 'usd') {
+  // saved only on a click: an unchosen currency stays USD (the old 'canvas-currency' key was written on every load)
+  const CUR_KEY = 'currency';
+  function setCurrency(cur: 'local' | 'usd', save = false) {
     document.documentElement.dataset.currency = cur;
     root.querySelectorAll<HTMLButtonElement>('[data-currency]').forEach((b) =>
       b.setAttribute('aria-pressed', String(b.dataset.currency === cur)));
     if (!restoring) sizeCards();
-    try { localStorage.setItem(CUR_KEY, cur); } catch { /* storage unavailable */ }
+    if (save) try { localStorage.setItem(CUR_KEY, cur); } catch { /* storage unavailable */ }
   }
   root.querySelectorAll<HTMLButtonElement>('[data-currency]').forEach((b) =>
-    b.addEventListener('click', () => setCurrency(b.dataset.currency as 'local' | 'usd')));
+    b.addEventListener('click', () => setCurrency(b.dataset.currency as 'local' | 'usd', true)));
   // the inline script in <head> already chose the initial currency (URL param or saved choice)
   setCurrency(document.documentElement.dataset.currency === 'local' ? 'local' : 'usd');
 

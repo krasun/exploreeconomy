@@ -69,7 +69,7 @@ const ld = [
       // pick the currency before first paint: ?currency=usd|local, else the saved choice (anything but local = usd)
       (function () {
         var c = new URLSearchParams(location.search).get('currency');
-        if (!c) { try { c = localStorage.getItem('canvas-currency'); } catch (e) {} }
+        if (!c) { try { c = localStorage.getItem('currency'); } catch (e) {} }
         document.documentElement.dataset.currency = c === 'local' ? 'local' : 'usd';
         // look: ?mode=game|chart, else the saved choice (default chart)
         var m = new URLSearchParams(location.search).get('mode');
