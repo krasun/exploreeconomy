@@ -718,7 +718,7 @@ export function initCanvas(root: HTMLElement) {
   root.querySelectorAll<HTMLButtonElement>('[data-currency]').forEach((b) =>
     b.addEventListener('click', () => setCurrency(b.dataset.currency as 'local' | 'usd')));
   // the inline script in <head> already chose the initial currency (URL param or saved choice)
-  setCurrency(document.documentElement.dataset.currency === 'usd' ? 'usd' : 'local');
+  setCurrency(document.documentElement.dataset.currency === 'local' ? 'local' : 'usd');
 
   /* ---------- look: chart / game, remembered per browser (like a theme switch) ---------- */
 

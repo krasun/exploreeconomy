@@ -47,8 +47,8 @@ const metaDescription = `Interactive maps of how money moves through ${rows.leng
       <input type="search" enterkeyhint="search" autocapitalize="none" autocorrect="off" spellcheck="false" placeholder="Find a country or topic" aria-label="Find a country or topic" />
       <Select aria-label="Sort countries"><option value="name">A–Z</option><option value="gdp">GDP · 2024</option><option value="perCapita">GDP per person · 2024</option><option value="gni">GNI per person · 2024</option><option value="population">Population · 2024</option></Select>
       <div class="cur-switch" role="group" aria-label="Map amounts">
-        <button type="button" data-currency="local" aria-pressed="true">National</button>
-        <button type="button" data-currency="usd" aria-pressed="false">$ USD</button>
+        <button type="button" data-currency="local" aria-pressed="false">National</button>
+        <button type="button" data-currency="usd" aria-pressed="true">$ USD</button>
       </div>
     </div>
     <p class="sort-note" role="status">{rows.length} of {rows.length} economies</p>
@@ -116,5 +116,5 @@ const metaDescription = `Interactive maps of how money moves through ${rows.leng
   }
   buttons.forEach((b) => b.addEventListener('click', () => set(b.dataset.currency!, true)));
   // the inline script in <head> already picked the initial currency
-  set(document.documentElement.dataset.currency === 'usd' ? 'usd' : 'local', false);
+  set(document.documentElement.dataset.currency === 'local' ? 'local' : 'usd', false);
 </script>

@@ -66,11 +66,11 @@ const ld = [
     <script is:inline type="application/ld+json" set:html={JSON.stringify(ld).replace(/</g, '\\u003c')} />
 
     <script is:inline>
-      // pick the currency before first paint: ?currency=usd|local, else the saved choice (anything but usd = local)
+      // pick the currency before first paint: ?currency=usd|local, else the saved choice (anything but local = usd)
       (function () {
         var c = new URLSearchParams(location.search).get('currency');
         if (!c) { try { c = localStorage.getItem('canvas-currency'); } catch (e) {} }
-        document.documentElement.dataset.currency = c === 'usd' ? 'usd' : 'local';
+        document.documentElement.dataset.currency = c === 'local' ? 'local' : 'usd';
         // look: ?mode=game|chart, else the saved choice (default chart)
         var m = new URLSearchParams(location.search).get('mode');
         if (!m) { try { m = localStorage.getItem('canvas-mode'); } catch (e) {} }

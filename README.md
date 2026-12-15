@@ -134,7 +134,7 @@ Each dataset represents one edition. Record a separate observation period for ea
 }
 ```
 
-- Placeholders: `{key}` formats a figure. Money (`LCU_bn`, `USD_bn`, `LCU_thousands`, ...) is rendered in the dataset's currency and in USD, and the switch (default local, `?currency=usd` in the URL, remembered per browser) shows one; never hard-code currency amounts in text. `{key:raw}` prints the number.
+- Placeholders: `{key}` formats a figure. Money (`LCU_bn`, `USD_bn`, `LCU_thousands`, ...) is rendered in the dataset's currency and in USD, and the switch (default USD, `?currency=local` in the URL, remembered per browser) shows one; never hard-code currency amounts in text. `{key:raw}` prints the number.
 - Endpoints: `"id"` (side picked automatically), `"id:side"`, or `"id:side@0.3"` (position along that side, 0–1).
 - Icons: any [Lucide](https://lucide.dev/icons) name in kebab-case (`landmark`, `graduation-cap`, ...).
 - Item cards: `"variant": "item"`, `"group": "<group id>"`, `"value": "{budget_defense}"` (big number) and

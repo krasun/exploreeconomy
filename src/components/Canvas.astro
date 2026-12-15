@@ -115,8 +115,8 @@ const payload = Object.fromEntries(nodes.map((n) => [n.id, impactPayload(n)]));
 
   {data.dataset.currency.code !== 'USD' && (
     <div class="cur-switch cur-float" role="group" aria-label="Currency">
-      <button type="button" data-currency="local" aria-pressed="true">{localLabel}</button>
-      <button type="button" data-currency="usd" aria-pressed="false">$ USD</button>
+      <button type="button" data-currency="local" aria-pressed="false">{localLabel}</button>
+      <button type="button" data-currency="usd" aria-pressed="true">$ USD</button>
     </div>
   )}
 

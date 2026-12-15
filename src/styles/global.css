@@ -543,8 +543,9 @@ marker.tone-gray .arrowhead { fill: var(--tone-gray); }
 
 /* ---------- currency ---------- */
 
-:root:not([data-currency='usd']) .cur-usd,
-:root[data-currency='usd'] .cur-local { display: none; }
+/* USD unless the reader picked the local currency */
+:root[data-currency='local'] .cur-usd,
+:root:not([data-currency='local']) .cur-local { display: none; }
 
 .cur-switch {
   display: flex;
@@ -565,7 +566,7 @@ marker.tone-gray .arrowhead { fill: var(--tone-gray); }
   white-space: nowrap;
 }
 /* pressed state follows <html data-currency>, set in <head> before first paint, so the switch never flips after load */
-.cur-switch button:is(:root:not([data-currency='usd']) [data-currency='local'], :root[data-currency='usd'] [data-currency='usd']) { background: var(--card); color: var(--ink); box-shadow: var(--shadow-sm); }
+.cur-switch button:is(:root[data-currency='local'] [data-currency='local'], :root:not([data-currency='local']) [data-currency='usd']) { background: var(--card); color: var(--ink); box-shadow: var(--shadow-sm); }
 
 /* people line: how many people stand behind a box */
 .node-people, .panel-people { display: flex; align-items: center; gap: 6px; font: 500 12.5px var(--mono); color: var(--ink-soft); }
@@ -600,7 +601,7 @@ marker.tone-gray .arrowhead { fill: var(--tone-gray); }
   box-shadow: var(--shadow);
 }
 .cur-float button { height: 30px; }
-.cur-float button:is(:root:not([data-currency='usd']) [data-currency='local'], :root[data-currency='usd'] [data-currency='usd']) { background: var(--hover); box-shadow: none; }
+.cur-float button:is(:root[data-currency='local'] [data-currency='local'], :root:not([data-currency='local']) [data-currency='usd']) { background: var(--hover); box-shadow: none; }
 
 @media (max-width: 980px) {
   .hud-top { grid-template-columns: minmax(0, 1fr) auto; gap: 10px; }
