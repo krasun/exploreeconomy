@@ -25,7 +25,7 @@ const first='china', cut0=0.1;
 const ex=exposure(rows as any,first,'X');
 const usd=(v:number)=>money(v/1e9,'$');
 const [fx,fy]=points[first];
-const routes=ex.ranked.slice(0,10).map(({id,value})=>{const [a,b]=points[id];return {d:`M${fx},${fy} Q${(fx+a)/2},${Math.max(8,Math.min(fy,b)-60)} ${a},${b}`,style:`fill:none;stroke:#2452af;opacity:.7;stroke-width:${1+6*Math.sqrt(value/(ex.ranked[0].value||1))}`};});
+const routes=ex.ranked.slice(0,10).map(({id,value})=>{const [a,b]=points[id];return {d:`M${fx},${fy} Q${(fx+a)/2},${Math.max(8,Math.min(fy,b)-60)} ${a},${b}`,style:`fill:none;stroke:#171717;opacity:.6;stroke-width:${1+6*Math.sqrt(value/(ex.ranked[0].value||1))}`};});
 ---
 <Base title="World trade network · Explore merchandise dependencies" canonical="/network" description="Map export destinations, import suppliers and direct exposure to a change in trade across 78 economies in 2025." bodyClass="page" image="/og/home.png">
 <main class="home guide">
@@ -61,13 +61,14 @@ const routes=ex.ranked.slice(0,10).map(({id,value})=>{const [a,b]=points[id];ret
 </main>
 </Base>
 <style>
-svg{width:100%;background:#eff6fc;border-radius:14px;margin:20px 0}
-path{fill:#dce5ea;stroke:white;stroke-width:.6}
-path[data-id]{fill:#9fc7d6;cursor:pointer}
-circle{fill:#155c80;cursor:pointer;stroke:white}
-[data-id].active{fill:#d65c22}
-@media(hover:hover) and (pointer:fine){[data-id]:hover{fill:#d65c22}}
-input{display:block;width:100%;accent-color:#006397}
+svg{width:100%;background:var(--card);box-shadow:0 0 0 1px var(--border);border-radius:14px;margin:20px 0}
+path{fill:#ededed;stroke:white;stroke-width:.6}
+path[data-id]{fill:#cfcfcf;cursor:pointer}
+circle{fill:var(--ink);cursor:pointer;stroke:white}
+path[data-id].active{fill:var(--ink-faint)}
+circle.active{fill:white;stroke:var(--ink);stroke-width:2}
+@media(hover:hover) and (pointer:fine){path[data-id]:hover{fill:var(--ink-faint)}circle:hover{fill:var(--ink-soft)}}
+input{display:block;width:100%;accent-color:var(--ink)}
 .guide th:first-child{width:32%}
 </style>
 <script>
@@ -92,7 +93,7 @@ function draw(){
     const [a,b]=points[id];
     const line=document.createElementNS('http://www.w3.org/2000/svg','path');
     line.setAttribute('d',`M${x},${y} Q${(x+a)/2},${Math.max(8,Math.min(y,b)-60)} ${a},${b}`);
-    line.setAttribute('style',`fill:none;stroke:#2452af;opacity:.7;stroke-width:${1+6*Math.sqrt(value/(ranked[0].value||1))}`);
+    line.setAttribute('style',`fill:none;stroke:#171717;opacity:.6;stroke-width:${1+6*Math.sqrt(value/(ranked[0].value||1))}`);
     return line;
   }));
   document.querySelectorAll<SVGElement>('[data-id]').forEach(el=>el.classList.toggle('active',el.dataset.id===slug));
