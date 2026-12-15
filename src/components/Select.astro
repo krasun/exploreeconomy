@@ -1,0 +1,25 @@
+---
+// The one dropdown on every page: 40px tall, hairline border, our own chevron.
+// `block` stretches it to the full width of its label (stacked form fields).
+import type { HTMLAttributes } from 'astro/types';
+type Props = HTMLAttributes<'select'> & { block?: boolean };
+const { class: className, block, ...rest } = Astro.props;
+---
+<select class:list={['select', { 'select-block': block }, className]} {...rest}><slot /></select>
+
+<style is:global>
+.select {
+  -webkit-appearance: none; appearance: none;
+  height: 40px; max-width: 100%; min-width: 0; padding: 0 34px 0 12px;
+  font: inherit; font-size: 14px; font-weight: 400; line-height: normal; color: var(--ink); vertical-align: baseline; cursor: pointer;
+  text-overflow: ellipsis;
+  background: var(--card) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%238f8f8f' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E") no-repeat right 10px center;
+  border: 1px solid var(--border); border-radius: 10px; box-shadow: var(--shadow-sm);
+  transition: border-color .15s ease, box-shadow .15s ease;
+}
+.select-block { display: block; width: 100%; margin-top: 6px; }
+.select:focus-visible { outline: none; border-color: var(--ink-faint); box-shadow: 0 0 0 3px var(--hover); }
+.select:disabled { opacity: .5; cursor: default; }
+@media (hover: hover) and (pointer: fine) { .select:hover { border-color: var(--border-strong); } }
+@media (prefers-reduced-motion: reduce) { .select { transition: none; } }
+</style>

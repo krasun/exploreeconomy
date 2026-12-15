@@ -1,4 +1,5 @@
 ---
+import Select from '../components/Select.astro';
 import SiteNav from '../components/SiteNav.astro';
 import Base from '../layouts/Base.astro';
 import { canvases } from '../lib/load';
@@ -17,13 +18,13 @@ const defaults = ['germany','france'].map(slug=>options.find(c=>c.slug===slug)!)
     <p>Choose two countries and a year. Each value links to its source.</p>
     <form class="links">
       {defaults.map((country,i)=><label>{i?'Second country':'First country'}
-        <select name={i?'right':'left'}>{options.map(c=><option value={c.slug} selected={c===country}>{c.title}</option>)}</select>
+        <Select block name={i?'right':'left'}>{options.map(c=><option value={c.slug} selected={c===country}>{c.title}</option>)}</Select>
       </label>)}
-      <label>Year<select name="year">{years.map(y=><option>{y}</option>)}</select></label>
-      <label>Perspective<select name="focus">
+      <label>Year<Select block name="year">{years.map(y=><option>{y}</option>)}</Select></label>
+      <label>Perspective<Select block name="focus">
         <option value="all">All indicators</option><option value="output">Economic output</option>
         <option value="income">National income</option><option value="living">Living standards</option><option value="trade">Trade</option>
-      </select></label>
+      </Select></label>
     </form>
     <p>GDP measures production. GNI includes net primary income from abroad. Neither shows the income of a typical household. Use median disposable income where available.</p>
     <p class="links" id="guides"></p>
@@ -51,7 +52,6 @@ const defaults = ['germany','france'].map(slug=>options.find(c=>c.slug===slug)!)
   iframe{height:65vh;width:100%;border:1px solid var(--border);border-radius:12px}
   @media(max-width:680px){.dual{grid-template-columns:1fr}}
   label { flex:1; min-width:120px; font-size:13px; font-weight:600; }
-  select { display:block; width:100%; margin-top:5px; }
   td span { display:block; margin:5px 0 0 auto; height:4px; border-radius:3px; background:var(--tone-blue); }
   td:last-child span { background:var(--tone-violet); }
   td a { color:inherit; text-decoration:none; }

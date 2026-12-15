@@ -1,4 +1,5 @@
 ---
+import Select from './Select.astro';
 import {annual,metrics,display,seriesURL} from '../lib/annual';
 const {slug,year}=Astro.props;
 const {iso,years}=annual(slug);
@@ -21,7 +22,7 @@ const mix=Object.entries(years).map(([y,r])=>{
 <section id="trends" class="paper">
 <h2>Growth and households</h2>
 {growth!=null && consumption!=null ? <p>In {year}, <a href={seriesURL(iso,picks[0],year)}>real output per person</a> changed by {display(growth,'%')}. <a href={seriesURL(iso,picks[1],year)}>Real household and nonprofit consumption per person</a> changed by {display(consumption,'%')}. The difference was {Math.abs(growth-consumption).toFixed(1)} percentage points. These averages cannot show who gained.</p>:<p>There is no matched consumption and output growth observation for this year. Select another series to explore the available years.</p>}
-<label>Trace a series <select id="trend">{data.map(({m,k})=><option value={k}>{m.title} · {m.unit}</option>)}</select></label>
+<label>Trace a series <Select id="trend">{data.map(({m,k})=><option value={k}>{m.title} · {m.unit}</option>)}</Select></label>
 {data.map(({m,vals,at,k},i)=><figure hidden={i>0} data-series={k}>
  <figcaption><a href={seriesURL(iso,k,year)}>{m.definition}</a>. Gaps indicate missing data.</figcaption>
  <div class="chart">
@@ -45,7 +46,7 @@ const mix=Object.entries(years).map(([y,r])=>{
 </div>}
 </section>
 <style>
-select{max-width:100%}figure{margin:12px 0}.chart{height:170px;display:flex;gap:3px;margin:16px 0 34px}.chart a{flex:1;position:relative;display:flex;align-items:center;justify-content:center;background:#f4f6fa}.chart a.selected,.chart a:active{outline:2px solid #334c72}@media(hover:hover) and (pointer:fine){.chart a:hover{outline:2px solid #334c72}}.chart i{position:absolute;width:100%;min-height:1px}.chart b{position:absolute;bottom:-23px;font-size:11px}.stack{display:flex}.stack i{height:20px;background:#168266}.stack i+i{background:#225dad}.stack i:last-child{background:#8053ad}button{padding:8px 14px;background:#124580;color:white;border-radius:8px;cursor:pointer}input{vertical-align:middle;max-width:55%}h3{margin-top:25px!important}
+figure{margin:12px 0}.chart{height:170px;display:flex;gap:3px;margin:16px 0 34px}.chart a{flex:1;position:relative;display:flex;align-items:center;justify-content:center;background:#f4f6fa}.chart a.selected,.chart a:active{outline:2px solid #334c72}@media(hover:hover) and (pointer:fine){.chart a:hover{outline:2px solid #334c72}}.chart i{position:absolute;width:100%;min-height:1px}.chart b{position:absolute;bottom:-23px;font-size:11px}.stack{display:flex}.stack i{height:20px;background:#168266}.stack i+i{background:#225dad}.stack i:last-child{background:#8053ad}button{padding:8px 14px;background:#124580;color:white;border-radius:8px;cursor:pointer}input{vertical-align:middle;max-width:55%}h3{margin-top:25px!important}
 @media(prefers-reduced-motion:no-preference){.stack i{transition:width .5s}}
 </style>
 <script>

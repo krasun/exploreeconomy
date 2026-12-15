@@ -1,4 +1,5 @@
 ---
+import Select from './Select.astro';
 import { labels } from '../lib/explorer';
 import { keys, translations } from '../lib/languages';
 import { canvases } from '../lib/load';
@@ -23,8 +24,8 @@ const gdp=values[slug][1];
 ---
 <section id="explore" data-lang={lang} data-gdp={gdp}>
 <h2>{t[0]}</h2>
-<label>{name(slug)} ↔ <select aria-label={t[0]}>{choices.map(s=><option value={s} selected={peer===s}>{name(s)}</option>)}</select></label>
-<label>{t[29]} <select id="sector-year">{Object.keys(annual(slug).years).reverse().map(y=><option value={y} selected={y==='2024'}>{y}</option>)}</select></label>
+<label>{name(slug)} ↔ <Select aria-label={t[0]}>{choices.map(s=><option value={s} selected={peer===s}>{name(s)}</option>)}</Select></label>
+<label>{t[29]} <Select id="sector-year">{Object.keys(annual(slug).years).reverse().map(y=><option value={y} selected={y==='2024'}>{y}</option>)}</Select></label>
 <p>{t[28]}</p>
 {groups.map(([group,...ids])=><details open={group===10}>
  <summary>{t[group]}</summary>
@@ -43,7 +44,7 @@ const gdp=values[slug][1];
 <script type="application/json" is:inline set:html={JSON.stringify({slug,fields,values,trade:balances[slug]??{}}).replace(/</g,'\\u003c')}/>
 </section>
 <style>
-select,input{max-width:100%;font:inherit}input{display:block;width:100%}label{display:block;margin:1rem 0}
+input{max-width:100%;font:inherit}input{display:block;width:100%}label{display:block;margin:1rem 0}
 .pair{display:grid;grid-template-columns:40% 1fr 1fr;gap:5px;padding:.6rem 0;border-top:1px solid var(--border);overflow-wrap:anywhere}
 .pair>:nth-child(n+2){text-align:end}summary{cursor:pointer;font-weight:600;padding:.6rem 0}
 </style>

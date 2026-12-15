@@ -1,4 +1,5 @@
 ---
+import Select from '../../components/Select.astro';
 import SiteNav from '../../components/SiteNav.astro';
 import Base from '../../layouts/Base.astro';
 import supply from '../../data/supply.json';
@@ -23,7 +24,7 @@ const eur=(v:number)=>money(v/1000,'€');
   <p>In 2024, industries in {title} used <strong>{eur(record.total)}</strong> of imported inputs. Each percentage is a supplier’s share of that total, including origins outside this site.</p>
   <div class="paper">
     <h2>Direct supply exposure</h2>
-    <label>Reduce supply from <select>{rows.map(([id,[v]])=><option value={v} data-id={id}>{names[id]}</option>)}</select></label>
+    <label>Reduce supply from <Select>{rows.map(([id,[v]])=><option value={v} data-id={id}>{names[id]}</option>)}</Select></label>
     <label> by <output>10%</output><input type="range" min="0" max="100" step="5" value="10"/></label>
     <p aria-live="polite" id="impact"></p>
     <small>Fixed 2024 prices and quantities before the shock. The calculation multiplies imported input value by the selected reduction. Substitution, inventory use, indirect losses and downstream changes in GDP are outside this scenario.</small>
@@ -49,7 +50,7 @@ const eur=(v:number)=>money(v/1000,'€');
   <p><a href={record.url}>Eurostat FIGARO · 2024 table ↗</a>. Calculated at basic prices by summing origin industries across 64 using industries and five final demand categories. Services cover NACE G–U. These estimates differ from customs and balance-of-payments statistics.</p>
 </main>
 </Base>
-<style>input{display:block;width:100%;margin:18px 0}select{max-width:100%}.guide th:first-child{width:31%}tr:target{background:#eef6ff}</style>
+<style>input{display:block;width:100%;margin:18px 0}.guide th:first-child{width:31%}tr:target{background:#eef6ff}</style>
 <script>
 import supply from '../../data/supply.json';
 import {ripple} from '../../lib/network';

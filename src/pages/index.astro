@@ -1,4 +1,5 @@
 ---
+import Select from '../components/Select.astro';
 /** Home: a list of countries, each row linking to its map. */
 import Languages from '../components/Languages.astro';
 import Base from '../layouts/Base.astro';
@@ -40,7 +41,7 @@ const metaDescription = `Interactive maps of how money moves through ${rows.leng
     <div class="list">
     <div class="list-bar">
       <input type="search" enterkeyhint="search" autocapitalize="none" autocorrect="off" spellcheck="false" placeholder="Find a country or topic" aria-label="Find a country or topic" />
-      <select aria-label="Sort countries"><option value="name">A–Z</option><option value="gdp">GDP · 2024</option><option value="perCapita">GDP per person · 2024</option><option value="gni">GNI per person · 2024</option><option value="population">Population · 2024</option></select>
+      <Select aria-label="Sort countries"><option value="name">A–Z</option><option value="gdp">GDP · 2024</option><option value="perCapita">GDP per person · 2024</option><option value="gni">GNI per person · 2024</option><option value="population">Population · 2024</option></Select>
       <div class="cur-switch" role="group" aria-label="Map amounts">
         <button type="button" data-currency="local" aria-pressed="true">National</button>
         <button type="button" data-currency="usd" aria-pressed="false">$ USD</button>
