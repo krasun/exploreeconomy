@@ -5,6 +5,7 @@ import Base from '../../layouts/Base.astro';
 import supply from '../../data/supply.json';
 import {canvases} from '../../lib/load';
 import {money} from '../../lib/format';
+import {ripple} from '../../lib/network';
 import '../../styles/home.css';
 import '../../styles/guide.css';
 export function getStaticPaths(){
@@ -16,6 +17,9 @@ const names=Object.fromEntries(canvases.map(c=>[c.canvas.slug,c.canvas.title]));
 const title=names[slug!];
 const rows=Object.entries(record.flows).sort((a,b)=>b[1][0]-a[1][0]);
 const eur=(v:number)=>money(v/1000,'€');
+// the first supplier at 10% over 6 rounds is drawn on the server with the script's own code, so the cards arrive filled
+const amount0=rows[0][1][0]*0.1;
+const cascade0=ripple(supply as any,rows[0][0],amount0,6);
 ---
 <Base canonical={'/supply/'+slug} bodyClass="page" title={title+' supply chains · Where imported inputs come from'} image={'/og/'+slug+'.png'} description={'Explore foreign inputs into production in '+title+', goods and services, final demand and bilateral supply risks from the 2024 Eurostat FIGARO tables.'}>
 <main class="home guide">
@@ -26,15 +30,15 @@ const eur=(v:number)=>money(v/1000,'€');
     <h2>Direct supply exposure</h2>
     <label>Reduce supply from <Select>{rows.map(([id,[v]])=><option value={v} data-id={id}>{names[id]}</option>)}</Select></label>
     <label> by <output>10%</output><input type="range" min="0" max="100" step="5" value="10"/></label>
-    <p aria-live="polite" id="impact"></p>
+    <p aria-live="polite" id="impact">Imported inputs affected · {money(amount0/1000,'€')}</p>
     <small>Fixed 2024 prices and quantities before the shock. The calculation multiplies imported input value by the selected reduction. Substitution, inventory use, indirect losses and downstream changes in GDP are outside this scenario.</small>
   </div>
   <div class="paper">
     <h2>Trace the reduction upstream</h2>
     <p>If the buyer cancels that order, what happens to value added at the supplier and its own suppliers? Change the reduction above or adjust the number of rounds traced below.</p>
     <label>Supplier rounds <input type="number" inputmode="numeric" enterkeyhint="done" id="rounds" value="6" min="0" max="20" step="1"/></label>
-    <p id="loss" aria-live="polite"></p>
-    <table><thead><tr><th>Economy</th><th>Output affected</th><th>Value added affected</th></tr></thead><tbody id="cascade"></tbody></table>
+    <p id="loss" aria-live="polite">Total value added affected · {money(cascade0.reduce((s,x)=>s+x.value,0)/1000,'€')}</p>
+    <table><thead><tr><th>Economy</th><th>Output affected</th><th>Value added affected</th></tr></thead><tbody id="cascade">{cascade0.filter(x=>x.gross>0).slice(0,10).map(x=><tr><td>{names[x.slug]}</td><td>{money(x.gross/1000,'€')}</td><td>{money(x.value/1000,'€')}</td></tr>)}</tbody></table>
     <small>Illustrative demand shock. Each round applies the 2024 input purchases per euro of gross output, including domestic purchases. Activity outside the covered economies leaves the model. Value added uses each economy’s average share of output. Gross output counts inputs repeatedly. Prices, substitution and downstream shortages are excluded. The table shows the largest ten effects.</small>
     <script type="application/json" is:inline id="names" set:html={JSON.stringify(names).replaceAll('<','\\u003c')}/>
   </div>

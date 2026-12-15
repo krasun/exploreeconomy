@@ -169,3 +169,13 @@ export function refs(template: string): string[] {
     ...[...template.matchAll(PRODUCT)].flatMap((m) => [m[1], m[2]]),
   ];
 }
+
+/** One annual indicator value in its unit: $ amounts, people, $ per person, or a plain number/percentage. */
+export function display(v: number | null, unit: string) {
+  if (v == null) return '—';
+  if (unit === 'USD') return money(v / 1e9, '$');
+  if (unit === 'people') return v.toLocaleString('en-US');
+  if (unit === 'USD/person') return '$' + Math.round(v).toLocaleString('en-US');
+  // a typographic minus, as on the maps (−0.77%, not -0.77%)
+  return v.toLocaleString('en-US', {maximumFractionDigits: 2}).replace(/^-/, '−') + (unit.includes('%') ? '%' : '');
+}

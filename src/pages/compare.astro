@@ -9,6 +9,11 @@ import '../styles/guide.css';
 const options = canvases.filter(c => annual(c.canvas.slug)).map(({canvas:{slug,title}})=>({slug,title,...annual(slug)}));
 const years = Object.keys(options[0].years).reverse();
 const defaults = ['germany','france'].map(slug=>options.find(c=>c.slug===slug)!);
+// the default pair is drawn on the server, bars included, so the page arrives complete
+const bar = (key: string, v: number | null | undefined) => {
+  const max = Math.max(...defaults.map(c => Math.abs(c.years[years[0]][key] ?? 0)));
+  return `width:${max && v != null ? Math.abs(v) / max * 100 : 0}%` + (v != null && v < 0 ? ';background-color:var(--tone-red)' : '');
+};
 ---
 <Base title="Compare economies · GDP, trade and living standards" bodyClass="page" canonical="/compare"
   description="Compare two countries in the same year using World Bank indicators for output, trade, population and employment." image="/og/home.png">
@@ -27,17 +32,17 @@ const defaults = ['germany','france'].map(slug=>options.find(c=>c.slug===slug)!)
       </Select></label>
     </form>
     <p>GDP measures production. GNI includes net primary income from abroad. Neither shows the income of a typical household. Use median disposable income where available.</p>
-    <p class="links" id="guides"></p>
+    <p class="links" id="guides">{defaults.map(c=><a href={`/${c.slug}/history/${years[0]}#income`}>What GDP misses in {c.title}</a>)}</p>
     <details id="maps"><summary>Explore the current maps side by side</summary>
       <p>These detailed editions have their own reference periods. The table below uses the selected year.</p>
       <div class="dual">{defaults.map(c=><iframe loading="lazy" title={c.title}></iframe>)}</div>
     </details>
     <div class="paper" aria-live="polite">
-      <span id="load"></span><table>
+      <p id="load" hidden></p><table>
         <thead><tr><th>Indicator</th>{defaults.map(c=><th><a data-name href={`/${c.slug}/history/${years[0]}`}>{c.title}</a></th>)}</tr></thead>
         <tbody>{metrics.map(([key,m])=><tr>
           <th scope="row" title={m.definition}>{m.title}<small>{m.unit}</small></th>
-          {defaults.map(c=><td><a href={seriesURL(c.iso,key,years[0])}>{display(c.years[years[0]][key],m.unit)}</a><span></span></td>)}
+          {defaults.map(c=><td><a href={seriesURL(c.iso,key,years[0])}>{display(c.years[years[0]][key],m.unit)}</a><span style={bar(key,c.years[years[0]][key])}></span></td>)}
         </tr>)}</tbody>
       </table>
     </div>
@@ -55,6 +60,7 @@ const defaults = ['germany','france'].map(slug=>options.find(c=>c.slug===slug)!)
   td span { display:block; margin:5px 0 0 auto; height:4px; border-radius:3px; background:var(--tone-blue); }
   td:last-child span { background:var(--tone-violet); }
   td a { color:inherit; text-decoration:none; }
+  table { transition:opacity .15s ease; }
   @media (hover: hover) and (pointer: fine) { td a:hover { text-decoration:underline; } }
 </style>
 <script>
@@ -106,17 +112,19 @@ const defaults = ['germany','france'].map(slug=>options.find(c=>c.slug===slug)!)
     for (const input of [left,right,year,focus]) url.searchParams.set(input.name,input.value);
     history.replaceState(null,'',url);
     const table=document.querySelector('table')!, message=document.getElementById('load')!;
-    message.textContent='Loading indicators…';
-    table.hidden=true;
+    // keep the table in place while the next pair loads: dim it instead of collapsing it
+    // only when the fetch is slow enough to notice, so a fast or cached load never flickers
+    const dim=setTimeout(()=>{table.style.opacity='.45';table.setAttribute('aria-busy','true');},150);
     try{
       const data=await Promise.all(pair.map(c=>load(c.slug)));
-      if(current!==generation)return;
+      if(current!==generation){clearTimeout(dim);return;}
       pair.forEach((c,i)=>c.years=data[i].years);
     }catch{
-      if(current===generation)message.textContent='Unable to load both series. Try another selection or reload.';
+      clearTimeout(dim);
+      if(current===generation){message.textContent='Unable to load both series. Try another selection or reload.';message.hidden=false;table.style.opacity='';table.removeAttribute('aria-busy');}
       return;
     }
-    table.hidden=false;message.textContent='';
+    clearTimeout(dim);table.style.opacity='';table.removeAttribute('aria-busy');message.hidden=true;
     document.querySelectorAll('tbody tr').forEach((tr,i)=>{
       const [code,m]=metrics[i];
       tr.toggleAttribute("hidden",focus.value!=="all" && focus.value!==m.group);

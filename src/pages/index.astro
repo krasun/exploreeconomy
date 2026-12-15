@@ -47,7 +47,7 @@ const metaDescription = `Interactive maps of how money moves through ${rows.leng
         <button type="button" data-currency="usd" aria-pressed="false">$ USD</button>
       </div>
     </div>
-    <p class="sort-note" role="status"></p>
+    <p class="sort-note" role="status">{rows.length} of {rows.length} economies</p>
     <ul class="countries" role="list">
       {rows.map((c) => (
         <li data-name={c.title} data-topic={c.topic + (c.slug==='united-arab-emirates'?' UAE':'')} data-gni={c.gni} data-gdp={c.gdp} data-population={c.population} data-per-capita={c.perCapita}>
@@ -78,7 +78,7 @@ const metaDescription = `Interactive maps of how money moves through ${rows.leng
 </Base>
 
 <script>
-  import { display } from '../lib/annual';
+  import { display } from '../lib/format';
   const list = document.querySelector('.countries')!;
   const items = [...list.querySelectorAll('li')];
   const search = document.querySelector('input')!;

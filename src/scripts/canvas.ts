@@ -101,7 +101,7 @@ export function initCanvas(root: HTMLElement) {
     // Measure the full strip, including space currently occupied by the arrows.
     const observer = new ResizeObserver(() => {
       const overflow = jump.scrollWidth > bar.clientWidth + 1;
-      for (const arrow of arrows) arrow.hidden = !overflow;
+      for (const arrow of arrows) { arrow.hidden = !overflow; arrow.removeAttribute('data-unmeasured'); }
       syncArrows();
     });
     observer.observe(bar);

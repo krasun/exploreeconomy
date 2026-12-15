@@ -73,12 +73,12 @@ const payload = Object.fromEntries(nodes.map((n) => [n.id, impactPayload(n)]));
     </div>
     {groups.length > 0 && (
       <nav class="jump-bar" aria-label="Jump to">
-        <button type="button" data-scroll="-1" aria-label="Scroll to earlier sections" hidden><Icon name="chevron-left" size={16}/></button>
+        <button type="button" data-scroll="-1" aria-label="Scroll to earlier sections" data-unmeasured disabled><Icon name="chevron-left" size={16}/></button>
         <div class="jump">
           <button type="button" data-jump="all">Overview</button>
           {groups.map((g) => <button type="button" data-jump={g.id}>{g.title}</button>)}
         </div>
-        <button type="button" data-scroll="1" aria-label="Scroll to later sections" hidden><Icon name="chevron-right" size={16}/></button>
+        <button type="button" data-scroll="1" aria-label="Scroll to later sections" data-unmeasured><Icon name="chevron-right" size={16}/></button>
       </nav>
     )}
     <div class="hud-actions">

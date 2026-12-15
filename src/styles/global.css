@@ -1,3 +1,13 @@
+/* Local fonts stretched to Geist's metrics (measured from the woff2 files), so a late swap moves nothing */
+@font-face {
+  font-family: 'Geist Fallback'; src: local('Arial'), local('ArialMT');
+  size-adjust: 102.37%; ascent-override: 98.17%; descent-override: 28.82%; line-gap-override: 0%;
+}
+@font-face {
+  font-family: 'Geist Mono Fallback'; src: local('Menlo'), local('Menlo-Regular');
+  size-adjust: 99.66%; ascent-override: 100.84%; descent-override: 29.6%; line-gap-override: 0%;
+}
+
 /* Visual language after Vercel's Geist design system: neutral grays, hairline borders,
    a fine line grid, Geist + Geist Mono, with a cool blue accent. */
 
@@ -28,8 +38,8 @@
   --tone-red: #dc2a36;
   --tone-gray: #7d7d7d;
 
-  --sans: 'Geist Variable', ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
-  --mono: 'Geist Mono Variable', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  --sans: 'Geist Variable', 'Geist Fallback', ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
+  --mono: 'Geist Mono Variable', 'Geist Mono Fallback', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
 }
 
 * { box-sizing: border-box; }
@@ -315,6 +325,9 @@ marker.tone-gray .arrowhead { fill: var(--tone-gray); }
   color: var(--ink-soft); background: var(--hover); cursor: pointer;
 }
 .jump-bar > button:disabled { opacity: .4; cursor: default; }
+/* before the script measures the strip, guess from the width: phones almost always overflow, so the arrows are there from the first paint */
+.jump-bar > button[data-unmeasured] { display: none; }
+@media (max-width: 600px) { .jump-bar > button[data-unmeasured] { display: block; } }
 .jump-bar > button .icon { display: block; margin: auto; }
 .jump {
   position: relative;
@@ -551,7 +564,8 @@ marker.tone-gray .arrowhead { fill: var(--tone-gray); }
   cursor: pointer;
   white-space: nowrap;
 }
-.cur-switch button[aria-pressed='true'] { background: var(--card); color: var(--ink); box-shadow: var(--shadow-sm); }
+/* pressed state follows <html data-currency>, set in <head> before first paint, so the switch never flips after load */
+.cur-switch button:is(:root:not([data-currency='usd']) [data-currency='local'], :root[data-currency='usd'] [data-currency='usd']) { background: var(--card); color: var(--ink); box-shadow: var(--shadow-sm); }
 
 /* people line: how many people stand behind a box */
 .node-people, .panel-people { display: flex; align-items: center; gap: 6px; font: 500 12.5px var(--mono); color: var(--ink-soft); }
@@ -586,7 +600,7 @@ marker.tone-gray .arrowhead { fill: var(--tone-gray); }
   box-shadow: var(--shadow);
 }
 .cur-float button { height: 30px; }
-.cur-float button[aria-pressed='true'] { background: var(--hover); box-shadow: none; }
+.cur-float button:is(:root:not([data-currency='usd']) [data-currency='local'], :root[data-currency='usd'] [data-currency='usd']) { background: var(--hover); box-shadow: none; }
 
 @media (max-width: 980px) {
   .hud-top { grid-template-columns: minmax(0, 1fr) auto; gap: 10px; }
