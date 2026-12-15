@@ -5,10 +5,12 @@
  */
 import type { RenderCanvas } from '../lib/load';
 import { sym } from '../lib/format';
+import { topics, getCountry } from '../lib/guides';
 
 interface Props { data: RenderCanvas; view?: string }
 const { data, view = 'map' } = Astro.props;
 const { canvas, dataset: ds, nodes, groups, edges, sources } = data;
+const country = getCountry(canvas.slug);
 const MARK = /([^]*)([^]*)/g;
 /** Both currencies, as plain text: "₪1.2T ($330bn)". */
 const txt = (s?: string) => (s ?? '').replace(MARK, '$1 ($2)');
@@ -45,6 +47,12 @@ const flowLine = (e: (typeof edges)[number]) =>
       </ul>
     </section>
   ))}
+
+  <h3>Guides</h3>
+  <ul>
+    <li><a href={`/${canvas.slug}/guides`}>{country.title} economy: key facts and rankings</a></li>
+    {topics.map((t) => <li><a href={`/${canvas.slug}/guides/${t.id}`}>{t.question(country)}</a></li>)}
+  </ul>
 
   <h3>Sources</h3>
   <p><a href="/methodology">Methodology and corrections</a></p>

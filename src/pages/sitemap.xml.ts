@@ -4,6 +4,7 @@ import supply from '../data/supply.json';
 import { langs } from '../lib/languages';
 import { annual } from '../lib/annual';
 import { canvases } from '../lib/load';
+import { topics } from '../lib/guides';
 
 /** Date of the last commit touching these files (YYYY-MM-DD), or undefined outside a git checkout. */
 function lastmod(files: string[]): string | undefined {
@@ -26,6 +27,10 @@ export const GET: APIRoute = ({ site }) => {
     { path: '/network', files: ['src/pages/network.astro','src/data/trade.json'] },
     { path: '/compare', files: ['src/pages/compare.astro', 'src/data/history'] },
     { path: '/methodology', files: ['src/pages/methodology.astro'] },
+    { path: '/guides', files: ['src/pages/guides.astro', 'src/lib/guides.ts', 'src/data/history'] },
+    ...canvases.flatMap(({canvas:{slug,dataset}}) => ['', ...topics.map(t => '/'+t.id)].map(t => ({
+      path: `/${slug}/guides${t}`, files: ['src/lib/guides.ts', 'src/pages/[slug]/guides', `src/data/history/${slug}.json`, `src/data/canvases/${slug}.json`, `src/data/datasets/${dataset}.json`],
+    }))),
     ...canvases.map(({canvas:{slug}}) => ({ path: '/trade/'+slug, files: ['src/data/trade.json'] })),
     ...canvases.flatMap(({canvas:{slug}}) => Object.keys(annual(slug)?.years ?? {}).flatMap(year => ['', '/map'].map(suffix=>({
       path: `/${slug}/history/${year}${suffix}`, files: [`src/data/history/${slug}.json`, 'src/data/indicators.json','src/lib/edition.ts'],

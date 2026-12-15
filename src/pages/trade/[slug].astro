@@ -29,7 +29,7 @@ if (!reported) partners.sort((a,b)=>a.name.localeCompare(b.name));
     <h1>{title} · Goods trade</h1>
     <p>Goods traded with each partner in 2025, in current US dollars. {reported?'Ranked by the sum of available domestic reports.':'No domestic totals in this release; open a partner to check its report.'} Select a partner to see both countries’ records.</p>
     <p><strong class="out">Exports →</strong> &nbsp; <strong class="in">← Imports</strong> &nbsp; · &nbsp; Bar lengths use the same scale.</p>
-    <p><a href={`/${slug}/history/2024#trade`}>Service trade and export categories · 2024</a></p>
+    <p class="links"><a href={`/${slug}/history/2024#trade`}>Service trade and export categories · 2024</a><a href={`/${slug}/guides/exports-and-imports`}>What {title} exports and imports</a><a href={`/${slug}/guides/how-it-makes-money`}>How {title} makes money</a></p>
     <input type="search" enterkeyhint="search" autocapitalize="none" autocorrect="off" spellcheck="false" aria-label="Find a trade partner" placeholder="Find a partner" />
     <p role="status" hidden>No matching partner.</p>
     <div class="paper">

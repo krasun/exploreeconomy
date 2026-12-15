@@ -38,6 +38,7 @@ const metaDescription = `Interactive maps of how money moves through ${rows.leng
     </header>
 
     <nav class="discover" aria-label="Explore by topic">
+      <a href="/guides" class="tone-accent"><span class="discover-icon"><Icon name="book-open" size={18} /></span><strong>Economy guides</strong><span class="discover-sub">How each country makes money · 78 economies</span></a>
       <a href="/compare" class="tone-accent"><span class="discover-icon"><Icon name="chart-column" size={18} /></span><strong>Compare economies</strong><span class="discover-sub">Income, output and trade · 2010–2025</span></a>
       <a href="/network" class="tone-accent"><span class="discover-icon"><Icon name="ship" size={18} /></span><strong>Follow goods across borders</strong><span class="discover-sub">World map · suppliers and trade shocks</span></a>
       <a href="/norway?view=tour#lens:tour" class="tone-accent"><span class="discover-icon"><Icon name="hand-coins" size={18} /></span><strong>Norway’s oil fund: <Fragment set:html={oilFund} /></strong><span class="discover-sub">Where does the money go?</span></a>
@@ -63,7 +64,9 @@ const metaDescription = `Interactive maps of how money moves through ${rows.leng
           </a>
           <nav class="row-links" aria-label={c.title}>
             <a href={c.href+'?view=tour#lens:tour'}>{c.topic}</a>
-            <a href={c.href+'/read'}>Guide</a>
+            <a href={c.href+'/guides'}>Guides</a>
+            <a href={c.href+'/guides/how-it-makes-money'}>How it makes money</a>
+            <a href={c.href+'/read'}>Figures</a>
             <a href={c.href+'/history/2025'}>History</a>
             <a href={'/trade/'+c.slug}>Trade</a>
             <a href={'/compare?left='+c.slug}>Compare</a>
@@ -75,7 +78,7 @@ const metaDescription = `Interactive maps of how money moves through ${rows.leng
 
     <Languages />
     <footer class="home-foot">
-      <span><a href="/methodology">Methodology</a> · Made by <a href="https://dmytrokrasun.com">Dmytro Krasun</a> · <a href="https://github.com/krasun/exploreeconomy">Source on GitHub</a></span>
+      <span><a href="/guides">Guides</a> · <a href="/methodology">Methodology</a> · Made by <a href="https://dmytrokrasun.com">Dmytro Krasun</a> · <a href="https://github.com/krasun/exploreeconomy">Source on GitHub</a></span>
       <span>You might also be interested in <a href="https://isometriccity.com">isometric maps of real cities</a></span>
     </footer>
   </main>

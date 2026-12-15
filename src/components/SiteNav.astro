@@ -7,12 +7,13 @@ import supply from '../data/supply.json';
 import { annual } from '../lib/annual';
 import { trade } from '../lib/trade';
 
-type Site = 'home' | 'compare' | 'network' | 'methodology';
-type View = 'map' | 'guide' | 'history' | 'trade' | 'supply';
+type Site = 'home' | 'guides' | 'compare' | 'network' | 'methodology';
+type View = 'map' | 'guides' | 'guide' | 'history' | 'trade' | 'supply';
 interface Props { current?: Site | View; country?: { slug: string; title: string } }
 const { current, country } = Astro.props;
 const site: [Site, string, string][] = [
   ['home', '/', 'Economies'],
+  ['guides', '/guides', 'Guides'],
   ['compare', '/compare', 'Compare'],
   ['network', '/network', 'World trade'],
   ['methodology', '/methodology', 'Methodology'],
@@ -21,17 +22,19 @@ const latest = country ? Object.keys(annual(country.slug)?.years ?? {}).at(-1) :
 const views: [View, string, string][] = country
   ? ([
       ['map', `/${country.slug}`, 'Map'],
-      ['guide', `/${country.slug}/read`, 'Guide and data'],
+      ['guides', `/${country.slug}/guides`, 'Guides'],
+      ['guide', `/${country.slug}/read`, 'Figures'],
       latest ? ['history', `/${country.slug}/history/${latest}`, 'History'] : null,
       trade[country.slug] ? ['trade', `/trade/${country.slug}`, 'Trade partners'] : null,
       Object.hasOwn(supply, country.slug) ? ['supply', `/supply/${country.slug}`, 'Suppliers'] : null,
     ].filter(Boolean) as [View, string, string][])
   : [];
-const here = (id: string) => (id === current ? 'page' : undefined);
+// on a country page the country's own Guides link is the current one, not the site-wide index
+const here = (id: string, scope?: string) => (id === current && !(id === 'guides' && country && scope === 'site') ? 'page' : undefined);
 ---
 <header class="site-nav">
   <nav aria-label="Site">
-    {site.map(([id, href, label]) => <a href={href} aria-current={here(id)}>{label}</a>)}
+    {site.map(([id, href, label]) => <a href={href} aria-current={here(id, 'site')}>{label}</a>)}
   </nav>
   {country && (
     <nav aria-label={country.title} class="site-nav-country">

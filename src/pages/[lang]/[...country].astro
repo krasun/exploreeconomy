@@ -32,6 +32,7 @@ const years=profile?Object.keys(profile.years).reverse():[];
 <p>{intro}</p>
 {profile && country ? <>
 <a href={'/'+country}>{link} →</a>
+<p lang="en"><a href={'/'+country+'/guides'}>Guides (English) →</a></p>
 <p>{note}</p>
 <Explorer slug={country} lang={lang}/>
 {years.map(y=><details class="paper" open={y==='2024'} id={y}>

@@ -5,6 +5,7 @@ import Languages from '../../components/Languages.astro';
 import Base from '../../layouts/Base.astro';
 import { canvases, type RenderCanvas } from '../../lib/load';
 import { formatFigure, toText } from '../../lib/format';
+import { topics, getCountry } from '../../lib/guides';
 import '../../styles/home.css';
 import '../../styles/guide.css';
 
@@ -19,6 +20,7 @@ const dataPage = Astro.params.section === 'data';
 const title = canvas.title + ' · ' + (dataset.referencePeriod?.label ?? dataset.year);
 const figures = Object.entries(dataset.figures);
 const text = (s:string) => toText(s);
+const country = getCountry(canvas.slug);
 ---
 <Base title={title + ' economy explained, with all figures and sources'} bodyClass="page"
   canonical={path + '/read'} image={'/og/'+canvas.slug+'.png'} noindex={dataPage}
@@ -31,6 +33,11 @@ const text = (s:string) => toText(s);
     </> : <>
       <p>{canvas.description} Select a topic to open it on the map. Figures use {dataset.currency.code}, with dates and calculations under All figures.</p>
       <nav>{groups.map(g=><a href={'#'+g.id}>{g.title}</a>)}<a href="#figures">All figures</a></nav>
+      <h2>Questions about the {country.demonym} economy</h2>
+      <div class="paper"><ul>
+        {topics.map(t=><li><a href={path+'/guides/'+t.id}>{t.question(country)}</a></li>)}
+        <li><a href={path+'/guides'}>{canvas.title} economy: key facts and rankings</a></li>
+      </ul></div>
       <Explorer slug={canvas.slug} lang="en"/>
       <h2>Output and resident income</h2>
       <a href={path+'/history/2024#income'}>What GDP misses in {canvas.title} →</a>
