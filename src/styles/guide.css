@@ -56,7 +56,8 @@
 
 .hbars ol { list-style: none; margin: 0; padding: 0; }
 .hbar { display: grid; grid-template-columns: minmax(110px, 34%) 1fr auto; align-items: center; gap: 10px; padding: 6px 0; color: inherit; text-decoration: none; border-radius: 6px; }
-a.hbar:hover .hbar-label, .hbar.is-active .hbar-label { color: #075bb8; }
+.hbar.is-active .hbar-label { color: #075bb8; }
+@media (hover: hover) and (pointer: fine) { a.hbar:hover .hbar-label { color: #075bb8; } }
 .hbar-label { font-size: 14px; line-height: 1.3; }
 .hbar-label small { display: block; font: 12px var(--sans); color: var(--ink-faint); }
 .hbar-track { height: 14px; display: flex; align-items: center; }
@@ -73,7 +74,7 @@ a.hbar:hover .hbar-label, .hbar.is-active .hbar-label { color: #075bb8; }
 
 .tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 12px; margin: 12px 0; }
 .tile { display: block; padding: 14px 16px; border-radius: 12px; background: var(--card); box-shadow: var(--card-shadow); color: inherit; text-decoration: none; transition: box-shadow .15s, transform .15s; }
-.tile:hover { box-shadow: var(--card-shadow-hover); transform: translateY(-1px); }
+@media (hover: hover) and (pointer: fine) { .tile:hover { box-shadow: var(--card-shadow-hover); transform: translateY(-1px); } }
 .tile span { display: block; font-size: 13px; color: var(--ink-soft); }
 .tile strong { display: block; font-size: 24px; letter-spacing: -.02em; margin: 2px 0; }
 .tile small { font: 12px var(--sans); }
@@ -85,3 +86,11 @@ a.hbar:hover .hbar-label, .hbar.is-active .hbar-label { color: #075bb8; }
 .gchart-controls label { flex: 1 1 240px; max-width: 360px; white-space: nowrap; }
 .gchart-controls select { flex: 1 1 auto; min-width: 0; }
 
+/* touch: press feedback on contact (the tap highlight is off site-wide), roomier targets */
+.tile:active, a.hbar:active { transform: scale(0.98); }
+.seg { -webkit-user-select: none; user-select: none; }
+@media (pointer: coarse) {
+  .guide nav a, .crumbs a { display: inline-block; padding: 6px 0; }
+  .hbar { padding: 9px 0; }
+  .related ul { gap: 14px; }
+}
