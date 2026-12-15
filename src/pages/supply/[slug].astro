@@ -31,7 +31,7 @@ const eur=(v:number)=>money(v/1000,'€');
   <div class="paper">
     <h2>Trace the reduction upstream</h2>
     <p>If the buyer cancels that order, what happens to value added at the supplier and its own suppliers? Change the reduction above or adjust the number of rounds traced below.</p>
-    <label>Supplier rounds <input type="number" id="rounds" value="6" min="0" max="20" step="1"/></label>
+    <label>Supplier rounds <input type="number" inputmode="numeric" enterkeyhint="done" id="rounds" value="6" min="0" max="20" step="1"/></label>
     <p id="loss" aria-live="polite"></p>
     <table><thead><tr><th>Economy</th><th>Output affected</th><th>Value added affected</th></tr></thead><tbody id="cascade"></tbody></table>
     <small>Illustrative demand shock. Each round applies the 2024 input purchases per euro of gross output, including domestic purchases. Activity outside the covered economies leaves the model. Value added uses each economy’s average share of output. Gross output counts inputs repeatedly. Prices, substitution and downstream shortages are excluded. The table shows the largest ten effects.</small>

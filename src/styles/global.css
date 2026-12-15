@@ -639,6 +639,15 @@ button, a, [role='button'], summary {
   user-select: none;
   -webkit-touch-callout: none;
 }
+/* iOS zooms into any field under 16px and never zooms back out: fields are 16px on touch screens */
+@media (pointer: coarse) {
+  input:not([type='range'], [type='checkbox'], [type='radio']), select, textarea { font-size: 16px !important; }
+}
+/* document pages: the tap highlight is gone, so every link and button answers the finger itself */
+:where(body.page) :where(a, button, summary) { transition: opacity 120ms cubic-bezier(0.2, 0.7, 0.2, 1), transform 120ms cubic-bezier(0.2, 0.7, 0.2, 1); }
+body.page :is(a, summary):not(.country, .discover a, .chart a, .explore-menu a):active { opacity: 0.6; }
+body.page button:not(.cur-switch button, .explore-menu button):active { transform: scale(0.97); }
+@media (prefers-reduced-motion: reduce) { :where(body.page) :where(a, button, summary) { transition: none; } }
 /* the canvas owns every gesture (pan + pinch), so it keeps touch-action: none */
 .viewport button { touch-action: none; }
 
@@ -1042,7 +1051,8 @@ button, a, [role='button'], summary {
 .explore-menu summary::-webkit-details-marker { display:none; }
 .explore-menu > div { position:absolute; right:0; top:calc(100% + 10px); width:min(262px,72vw); max-height:70svh; overflow:auto; background:var(--card); box-shadow:var(--card-shadow-hover); padding:6px; border-radius:12px; }
 .explore-menu button,.explore-menu a { display:block; width:100%; text-align:left; border:none; background:none; color:var(--ink); text-decoration:none; font:500 14px/1.4 var(--sans); padding:11px; border-radius:7px; cursor:pointer; }
-.explore-menu button:hover,.explore-menu a:hover { background:var(--hover); }
+.explore-menu button:active,.explore-menu a:active { background:var(--hover); }
+@media (hover: hover) and (pointer: fine) { .explore-menu button:hover,.explore-menu a:hover { background:var(--hover); } }
 .explore-menu button[aria-pressed=true] { color:var(--tone-blue); background:var(--hover); }
 .hud-top:has(.explore-menu[open]) { z-index: 12; }
 .explore-menu button[aria-pressed=true]::after { content: ' · Exit'; }

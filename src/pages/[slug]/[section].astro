@@ -57,7 +57,7 @@ const text = (s:string) => toText(s);
       <h2>All figures</h2>
       <p>Search by figure, unit, period or source. Values use {dataset.currency.code} unless the unit specifies another currency. Downloads include all figures.</p>
       <p class="links"><a download href={path+'/figures.csv'}>Download CSV</a><a download href={path+'/figures.json'}>Download JSON</a></p>
-      <input type="search" id="search" aria-label="Search figures" placeholder="Search figures and sources" />
+      <input type="search" enterkeyhint="search" autocapitalize="none" autocorrect="off" spellcheck="false" id="search" aria-label="Search figures" placeholder="Search figures and sources" />
       <small role="status" id="count">{figures.length} figures</small>
       <section class="paper figures">
         {figures.map(([key,v]) => <details id={'fig-'+key}>

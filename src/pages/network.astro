@@ -56,7 +56,8 @@ svg{width:100%;background:#eff6fc;border-radius:14px;margin:20px 0}
 path{fill:#dce5ea;stroke:white;stroke-width:.6}
 path[data-id]{fill:#9fc7d6;cursor:pointer}
 circle{fill:#155c80;cursor:pointer;stroke:white}
-[data-id]:hover,[data-id].active{fill:#d65c22}
+[data-id].active{fill:#d65c22}
+@media(hover:hover) and (pointer:fine){[data-id]:hover{fill:#d65c22}}
 input{display:block;width:100%;accent-color:#006397}
 select{max-width:100%}
 .guide th:first-child{width:32%}

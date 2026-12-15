@@ -107,7 +107,8 @@ html:has(> body.page), body.page { overscroll-behavior: auto; }
 
 /* each country is one card row: the hover covers the name line and the links below it */
 .countries li { transition:background-color .15s ease; }
-.list .country:hover,.list .country:active { background:none; }
+.list .country:active { background:none; }
+@media (hover: hover) and (pointer: fine) { .list .country:hover { background:none; } }
 .countries li:active { background:var(--hover); }
 .row-links { display:flex; gap:6px 16px; padding:0 18px 17px; flex-wrap:wrap; }
 .row-links a { color:var(--ink-soft); text-decoration:none; }

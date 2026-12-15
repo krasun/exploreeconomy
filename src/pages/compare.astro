@@ -55,7 +55,7 @@ const defaults = ['germany','france'].map(slug=>options.find(c=>c.slug===slug)!)
   td span { display:block; margin:5px 0 0 auto; height:4px; border-radius:3px; background:var(--tone-blue); }
   td:last-child span { background:var(--tone-violet); }
   td a { color:inherit; text-decoration:none; }
-  td a:hover { text-decoration:underline; }
+  @media (hover: hover) and (pointer: fine) { td a:hover { text-decoration:underline; } }
 </style>
 <script>
   import { display, metrics, seriesURL, type Annual } from '../lib/annual';
