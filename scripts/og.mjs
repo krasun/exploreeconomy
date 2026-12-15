@@ -1,12 +1,14 @@
 // Social preview images (1200×630) for every page, written to public/og/. Two templates in the site's look:
 //   headline: eyebrow, title, line of text, optional figure cards (home, section pages, countries, locales)
 //   ranking:  eyebrow, title, top five bars (trade partners, suppliers, world trade)
+// Guides (guides/<slug>-<topic>) need a build first: they read dist/og/guides.json.
 // Run: node scripts/og.mjs            (all)   ·   node scripts/og.mjs israel trade-israel   (by file name)
 import { createRequire } from 'node:module';
-import { readFileSync, readdirSync, existsSync } from 'node:fs';
+import { readFileSync, readdirSync, existsSync, mkdirSync } from 'node:fs';
 import { money } from '../src/lib/format.ts';
 import { translations } from '../src/lib/languages.ts';
 
+import sharp from 'sharp';
 const { chromium } = createRequire(new URL('./video/package.json', import.meta.url))('playwright');
 const json = path => JSON.parse(readFileSync(new URL('../src/data/' + path, import.meta.url), 'utf8'));
 const font = file => 'data:font/woff2;base64,' + readFileSync(new URL('../node_modules/@fontsource-variable/' + file, import.meta.url)).toString('base64');
@@ -58,11 +60,17 @@ p{margin-top:18px;color:#4d4d4d;max-width:940px}
 .bars i:not(:first-of-type){opacity:.75}
 .bars em{font-style:normal;font-size:22px;text-align:right}
 footer{display:flex;justify-content:space-between;font-size:18px;color:#8f8f8f}
-[dir=rtl] .eyebrow{letter-spacing:0}`;
+[dir=rtl] .eyebrow{letter-spacing:0}
+h1.question{font-size:56px;line-height:1.08}
+.bars.tight{gap:8px 24px;margin-top:18px;font-size:23px}.bars.tight i{height:18px}
+.sub{margin-top:20px;font-size:21px;color:#8f8f8f}
+.pills{display:flex;flex-wrap:wrap;gap:14px;margin-top:40px}
+.pills span{font-size:30px;background:#fff;border:1px solid #e6e6e6;border-radius:999px;padding:10px 26px;box-shadow:0 1px 2px rgba(0,0,0,.04)}
+.pills span:first-child{background:#0072f5;border-color:#0072f5;color:#fff}`;
 
 const frame = (o, body) => `<!doctype html><html lang="${o.lang ?? 'en'}" dir="${o.rtl ? 'rtl' : 'ltr'}"><meta charset="utf-8"><style>${css}</style>
 <body><header><b>Explore Economies</b>${o.chip ? `<span class="chip mono">${esc(o.chip)}</span>` : ''}</header>
-<main>${o.eyebrow ? `<div class="eyebrow mono">${esc(o.eyebrow)}</div>` : ''}<h1${o.title.length > 18 ? ' class="long"' : ''}>${esc(o.title)}</h1>${body}</main>
+<main>${o.eyebrow ? `<div class="eyebrow mono">${esc(o.eyebrow)}</div>` : ''}<h1${o.question ? ' class="question"' : o.title.length > 18 ? ' class="long"' : ''}>${esc(o.title)}</h1>${body}</main>
 <footer class="mono"><span>exploreeconomy.com</span><span>${esc(o.note ?? 'Every figure linked to its source')}</span></footer></body></html>`;
 
 const headline = o => frame(o, `${o.text ? `<p>${esc(o.text)}</p>` : ''}${o.cards ? `<div class="cards">${o.cards.map(([k, v]) =>
@@ -84,6 +92,10 @@ images.home = headline({
 images.compare = headline({
   chip: 'Compare', eyebrow: 'Side by side', title: 'Compare two economies',
   text: 'Output, trade, population and employment for any two countries in the same year, from World Bank indicators.',
+});
+images.guides = headline({
+  chip: 'Guides', eyebrow: `Economy guides · ${countries.length} countries`, title: 'How does each country make money?',
+  text: 'Income sources, type of economy, exports and imports, and the government budget, written from the data.',
 });
 images.methodology = headline({
   chip: 'Methodology', eyebrow: 'Methodology', title: 'How to read the maps',
@@ -115,16 +127,36 @@ for (const [lang, [language, directory, heading]] of Object.entries(translations
   lang, rtl: ['ar', 'he'].includes(lang), title: heading, text: directory, note: language,
 });
 
+// ---------- guides: drawn from dist/og/guides.json, which the build writes from the same data as the guides ----------
+const guideData = new URL('../dist/og/guides.json', import.meta.url);
+if (existsSync(guideData)) {
+  for (const g of JSON.parse(readFileSync(guideData, 'utf8'))) {
+    const o = { chip: g.chip, eyebrow: g.eyebrow, title: g.title, question: !g.file.endsWith('-guides'), note: 'Guide · every figure linked to its source' };
+    const sub = g.text ? `<div class="sub mono">${esc(g.text)}</div>` : '';
+    if (g.rows?.length) {
+      const peak = Math.max(...g.rows.map(r => r[1]));
+      images['guides/' + g.file] = frame(o, `${sub}<div class="bars tight">${g.rows.slice(0, 4).map(([k, v, label]) =>
+        `<span>${esc(k)}</span><i style="width:${(100 * v / peak).toFixed(1)}%"></i><em class="mono">${esc(label)}</em>`).join('')}</div>`);
+    } else if (g.pills?.length) {
+      images['guides/' + g.file] = frame(o, `<div class="pills">${g.pills.map(p => `<span>${esc(p)}</span>`).join('')}</div>`);
+    } else {
+      images['guides/' + g.file] = headline({ ...o, cards: g.cards });
+    }
+  }
+} else console.warn('No dist/og/guides.json: run npm run build first to draw the guide images.');
+
 // ---------- render ----------
 const only = process.argv.slice(2);
 const browser = await chromium.launch();
 try {
   const page = await browser.newPage({ viewport: { width: 1200, height: 630 } });
+  mkdirSync('public/og/guides', { recursive: true });
   for (const [file, html] of Object.entries(images)) {
-    if (only.length && !only.includes(file)) continue;
+    if (only.length && !only.includes(file) && !(only.includes('guides') && file.startsWith('guides/'))) continue;
     await page.setContent(html, { waitUntil: 'load' });
     await page.evaluate(() => document.fonts.ready);
-    await page.screenshot({ path: `public/og/${file}.png` });
+    // 256-colour PNG: the flat palette loses nothing visible and the file is about a third of the size
+    await sharp(await page.screenshot()).png({ palette: true, quality: 95, effort: 8 }).toFile(`public/og/${file}.png`);
   }
 } finally { await browser.close(); }
 console.log(`${only.length || Object.keys(images).length} images in public/og/`);

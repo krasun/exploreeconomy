@@ -9,6 +9,7 @@ import Base from '../layouts/Base.astro';
 import { topics, peers, guideLd, type Country, type TopicId } from '../lib/guides';
 import { trade } from '../lib/trade';
 import supply from '../data/supply.json';
+import { existsSync } from 'node:fs';
 import '../styles/home.css';
 import '../styles/guide.css';
 
@@ -19,9 +20,12 @@ const path = topic ? `${hub}/${topic}` : hub;
 const current = topics.find(t => t.id === topic);
 const crumbs: [string, string][] = [['Guides', '/guides'], [c.title, hub], ...(current ? [[current.short, path] as [string, string]] : [])];
 const near = peers(c, 6);
+// the guide's own social image (drawn from its data by scripts/og.mjs), else the country's
+const ogFile = `og/guides/${c.slug}-${topic ?? 'guides'}.png`;
+const image = existsSync(`public/${ogFile}`) ? `/${ogFile}` : `/og/${c.slug}.png`;
 const aliases = c.aliases.length ? ` Also searched as ${[c.demonym + ' economy', ...c.aliases.map(a => a.replace(/^the /, '') + ' economy')].join(', ')}.` : '';
 ---
-<Base bodyClass="page" title={title} description={description} canonical={path} image={'/og/' + c.slug + '.png'}
+<Base bodyClass="page" title={title} description={description} canonical={path} image={image}
   jsonLd={guideLd(Astro.site, path, crumbs, faq)}>
   <main class="home guide">
     <SiteNav current="guides" country={{ slug: c.slug, title: c.title }} />

@@ -23,7 +23,7 @@ const crumbs: [string, string][] = [['Guides', '/guides']];
 const sc = scatterData(countries.find(c => c.slug === 'israel')!, ['services', 'revenue', 'openness', 'manufacturing', 'investment', 'householdcons', 'tax', 'debt', 'unemployment']);
 const scatter = { ...sc.config, highlight: '', peers: [], href: '/{slug}/guides' };
 ---
-<Base bodyClass="page" title={`Economy guides for ${countries.length} countries: how they make money, exports, budgets`} canonical="/guides"
+<Base bodyClass="page" image="/og/guides.png" title={`Economy guides for ${countries.length} countries: how they make money, exports, budgets`} canonical="/guides"
   description={`How does each country make money, what type of economy does it have, what does it export and where does government money go? Data-driven guides for ${countries.length} economies.`}
   jsonLd={guideLd(Astro.site, '/guides', crumbs, [])}>
   <main class="home guide">
