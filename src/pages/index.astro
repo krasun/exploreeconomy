@@ -5,7 +5,7 @@ import Icon from '../components/Icon.astro';
 import Languages from '../components/Languages.astro';
 import Base from '../layouts/Base.astro';
 import { canvases } from '../lib/load';
-import { dualMoney, formatFigure, toHtml } from '../lib/format';
+import { dualMoney, toHtml } from '../lib/format';
 import { annual } from '../lib/annual';
 import { SITE_NAME } from '../lib/seo';
 import '../styles/home.css';
@@ -35,9 +35,6 @@ const singaporeAi = aiCard('singapore');
 const nl = canvases.find((c) => c.canvas.slug === 'netherlands')!.dataset;
 const asmlSales = toHtml(dualMoney(nl.figures.asml_net_sales_2025.value, nl));
 const asmlTax = toHtml(dualMoney(nl.figures.asml_income_tax_paid_nl.value, nl));
-// Ireland: data centres' share of metered electricity, from the dataset
-const irelandDc = canvases.find((c) => c.canvas.slug === 'ireland')!.dataset;
-const dataCentres = formatFigure(irelandDc.figures.data_centers_electricity_share, irelandDc);
 const homeImage = '/og/home.png';
 const description = 'Interactive maps of how money moves through an economy, using public statistics, industry data and estimates.';
 // the meta description names every country, so searches for a country's economy can match the home page too
@@ -55,7 +52,6 @@ const metaDescription = `Interactive maps of how money moves through ${rows.leng
       <a href="/compare" class="tone-accent"><span class="discover-icon"><Icon name="chart-column" size={18} /></span><strong>Compare economies</strong><span class="discover-sub">Income, output and trade · 2010–2025</span></a>
       <a href="/network" class="tone-accent"><span class="discover-icon"><Icon name="ship" size={18} /></span><strong>Follow goods across borders</strong><span class="discover-sub">World map · suppliers and trade shocks</span></a>
       <a href="/singapore?view=ai#lens:ai" class="tone-accent"><span class="discover-icon"><Icon name="cpu" size={18} /></span><strong>Singapore’s National AI Strategy: <Fragment set:html={singaporeAi} /> over five years</strong><span class="discover-sub">Where AI money comes in and leaks abroad</span></a>
-      <a href="/ireland?view=ai#node:ai-abroad" class="tone-accent"><span class="discover-icon"><Icon name="server" size={18} /></span><strong>Ireland’s data centres use {dataCentres} of its electricity</strong><span class="discover-sub">Big Tech, AI and the profits that leave</span></a>
       <a href="/netherlands#node:x-asml" class="tone-accent"><span class="discover-icon"><Icon name="microchip" size={18} /></span><strong>ASML: <Fragment set:html={asmlSales} /> in sales, <Fragment set:html={asmlTax} /> in Dutch tax</strong><span class="discover-sub">The chip-machine maker inside the Dutch economy · 2025</span></a>
       <a href="/norway?view=tour#lens:tour" class="tone-accent"><span class="discover-icon"><Icon name="hand-coins" size={18} /></span><strong>Norway’s oil fund: <Fragment set:html={oilFund} /></strong><span class="discover-sub">Where does the money go?</span></a>
     </nav>
