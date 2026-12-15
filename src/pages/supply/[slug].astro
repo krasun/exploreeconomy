@@ -21,7 +21,7 @@ const eur=(v:number)=>money(v/1000,'€');
 const amount0=rows[0][1][0]*0.1;
 const cascade0=ripple(supply as any,rows[0][0],amount0,6);
 ---
-<Base canonical={'/supply/'+slug} bodyClass="page" title={title+' supply chains · Where imported inputs come from'} image={'/og/'+slug+'.png'} description={'Explore foreign inputs into production in '+title+', goods and services, final demand and bilateral supply risks from the 2024 Eurostat FIGARO tables.'}>
+<Base canonical={'/supply/'+slug} bodyClass="page" title={title+' supply chains · Where imported inputs come from'} image={'/og/supply-'+slug+'.png'} description={'Explore foreign inputs into production in '+title+', goods and services, final demand and bilateral supply risks from the 2024 Eurostat FIGARO tables.'}>
 <main class="home guide">
   <SiteNav current="supply" country={{slug: slug!, title}} />
   <h1>Who supplies {title}?</h1>

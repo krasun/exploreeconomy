@@ -27,7 +27,7 @@ const usd=(v:number)=>money(v/1e9,'$');
 const [fx,fy]=points[first];
 const routes=ex.ranked.slice(0,10).map(({id,value})=>{const [a,b]=points[id];return {d:`M${fx},${fy} Q${(fx+a)/2},${Math.max(8,Math.min(fy,b)-60)} ${a},${b}`,style:`fill:none;stroke:#171717;opacity:.6;stroke-width:${1+6*Math.sqrt(value/(ex.ranked[0].value||1))}`};});
 ---
-<Base title="World trade network · Explore merchandise dependencies" canonical="/network" description="Map export destinations, import suppliers and direct exposure to a change in trade across 78 economies in 2025." bodyClass="page" image="/og/home.png">
+<Base title="World trade network · Explore merchandise dependencies" canonical="/network" description="Map export destinations, import suppliers and direct exposure to a change in trade across 78 economies in 2025." bodyClass="page" image="/og/network.png">
 <main class="home guide">
   <SiteNav current="network" />
   <h1>Where goods cross borders</h1>

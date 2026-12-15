@@ -15,9 +15,9 @@ python3 scripts/sources/products.py
 python3 scripts/sources/transfers.py
 python3 scripts/sources/supply.py
 uv run --with numpy python scripts/sources/euro.py
-node scripts/posters.mjs $(cut -d' ' -f3- scripts/sources/countries.txt | tr '[:upper:] ' '[:lower:]-')
+node scripts/posters.mjs
 npm ci --prefix scripts/video
-node scripts/local-posters.mjs
+node scripts/og.mjs
 npm run build
 ```
 

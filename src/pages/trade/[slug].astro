@@ -23,7 +23,7 @@ const reported=partners.some(p=>p.total>0);
 if (!reported) partners.sort((a,b)=>a.name.localeCompare(b.name));
 ---
 <Base title={`${title} trade partners · Goods exports and imports in 2025`} canonical={'/trade/'+slug}
-  bodyClass="page" image={'/og/'+slug+'.png'} description={`Explore merchandise trade between ${title} and ${partners.length} partners. Compare exports with the destination’s reported imports with available partner reports.`}>
+  bodyClass="page" image={'/og/trade-'+slug+'.png'} description={`Explore merchandise trade between ${title} and ${partners.length} partners. Compare exports with the destination’s reported imports with available partner reports.`}>
   <main class="home guide">
     <SiteNav current="trade" country={{slug, title}} />
     <h1>{title} · Goods trade</h1>

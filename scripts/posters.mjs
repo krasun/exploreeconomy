@@ -1,6 +1,5 @@
 // Generate downloadable country infographics from the same annual data as the comparison table.
 import { readFileSync, readdirSync, writeFileSync, mkdirSync } from 'node:fs';
-import sharp from 'sharp';
 const read = path => JSON.parse(readFileSync('src/data/'+path+'.json','utf8'));
 mkdirSync('public/charts',{recursive:true});
 for (const file of readdirSync('src/data/canvases')) {
@@ -23,5 +22,4 @@ for (const file of readdirSync('src/data/canvases')) {
   <text x="70" y="558" font-size="26">Current US dollars · ${iso==='TWN'?'IMF WEO':'World Bank WDI · GNI divided by population'} · exploreeconomy.com</text>
   </g></svg>`;
   writeFileSync('public/charts/'+slug+'.svg',svg);
-  if (process.argv.includes('--all') || process.argv.includes(slug)) await sharp(Buffer.from(svg)).png().toFile('public/og/'+slug+'.png');
 }
