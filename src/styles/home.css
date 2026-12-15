@@ -75,13 +75,18 @@ html:has(> body.page), body.page { overscroll-behavior: auto; }
 /* topic cards: white cards like the country list, no extra colours */
 .discover { display:grid; grid-template-columns:repeat(3,1fr); gap:14px; margin-bottom:34px; }
 .discover a {
-  display:flex; flex-direction:column; justify-content:space-between; gap:22px; padding:20px;
+  display:flex; flex-direction:column; gap:12px; padding:20px;
   color:var(--ink); text-decoration:none; background:var(--card); border-radius:14px; box-shadow:var(--card-shadow);
-  transition:background-color .15s ease, box-shadow .15s ease;
+  transition:background-color .15s ease, box-shadow .2s ease, transform .2s cubic-bezier(.2,.8,.2,1);
 }
+/* a tinted topic icon in each card's tone */
+.discover-icon {
+  display:grid; place-items:center; width:34px; height:34px; border-radius:9px;
+  color:var(--tone); background:color-mix(in srgb, var(--tone) 10%, transparent);
+}
+.discover-sub { margin-top:auto; padding-top:10px; color:var(--ink-soft); }
 .discover strong { font-size:18px; font-weight:600; letter-spacing:-.025em; line-height:1.3; text-wrap:balance; }
-.discover span { color:var(--ink-soft); }
-.discover span,.row-links,.sort-note { font-size:13px; }
+.discover-sub,.row-links,.sort-note { font-size:13px; }
 .discover a:active { background:var(--hover); }
 .discover a:focus-visible { outline:2px solid var(--tone-blue); outline-offset:2px; }
 .home .list { max-width:none; }
@@ -114,7 +119,7 @@ html:has(> body.page), body.page { overscroll-behavior: auto; }
 .sort-value { font:13px var(--mono); }
 .countries li[hidden],.sort-value:empty { display:none; }
 @media (hover: hover) and (pointer: fine) {
-  .discover a:hover { background:var(--hover); }
+  .discover a:hover { transform:translateY(-3px) scale(1.02); box-shadow:var(--card-shadow-hover); }
   .discover a:hover strong { text-decoration:none; }
   .list-bar input:hover { border-color:var(--border-strong); }
   .countries li:hover { background:var(--hover); }
@@ -123,7 +128,9 @@ html:has(> body.page), body.page { overscroll-behavior: auto; }
 }
 @media(max-width:720px){
   .discover { grid-template-columns:1fr; gap:8px; margin-bottom:22px; }
-  .discover a { gap:2px; padding:12px 15px; }
+  .discover a { display:grid; grid-template-columns:auto 1fr; gap:2px 12px; align-items:center; padding:12px 15px; }
+  .discover-icon { grid-row:span 2; }
+  .discover-sub { padding-top:0; }
   .discover strong { font-size:16px; }
   .list-bar input,.row-links a:first-child { flex-basis:100%; }
   .list-bar .select { flex:1; font-size:13px; max-width:52%; }
@@ -133,4 +140,5 @@ html:has(> body.page), body.page { overscroll-behavior: auto; }
 }
 @media (prefers-reduced-motion: reduce) {
   .discover a,.countries li { transition:none; }
+  .discover a:hover { transform:none; }
 }

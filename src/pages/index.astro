@@ -1,5 +1,6 @@
 ---
 import Select from '../components/Select.astro';
+import Icon from '../components/Icon.astro';
 /** Home: a list of countries, each row linking to its map. */
 import Languages from '../components/Languages.astro';
 import Base from '../layouts/Base.astro';
@@ -37,9 +38,9 @@ const metaDescription = `Interactive maps of how money moves through ${rows.leng
     </header>
 
     <nav class="discover" aria-label="Explore by topic">
-      <a href="/compare"><strong>Compare economies&nbsp;→</strong><span>Income, output and trade · 2010–2025</span></a>
-      <a href="/network"><strong>Follow goods across borders&nbsp;→</strong><span>World map · suppliers and trade shocks</span></a>
-      <a href="/norway?view=tour#lens:tour"><strong>Norway’s oil fund: <Fragment set:html={oilFund} />&nbsp;→</strong><span>Where does the money go?</span></a>
+      <a href="/compare" class="tone-blue"><span class="discover-icon"><Icon name="chart-column" size={18} /></span><strong>Compare economies</strong><span class="discover-sub">Income, output and trade · 2010–2025</span></a>
+      <a href="/network" class="tone-green"><span class="discover-icon"><Icon name="ship" size={18} /></span><strong>Follow goods across borders</strong><span class="discover-sub">World map · suppliers and trade shocks</span></a>
+      <a href="/norway?view=tour#lens:tour" class="tone-amber"><span class="discover-icon"><Icon name="hand-coins" size={18} /></span><strong>Norway’s oil fund: <Fragment set:html={oilFund} /></strong><span class="discover-sub">Where does the money go?</span></a>
     </nav>
     <div class="list">
     <div class="list-bar">
