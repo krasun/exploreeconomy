@@ -1,0 +1,86 @@
+---
+import { products, YEAR, type Country } from '../lib/guides';
+import { download } from '../lib/products';
+import { guideWords, type Language } from '../lib/guideWords';
+import { productName } from '../lib/guideChapters';
+import { amount } from '../lib/guideReport';
+interface Props {
+  c: Country;
+  lang: Language;
+}
+const { c, lang } = Astro.props;
+const w = guideWords(lang);
+const lists = (
+  [
+    ['X', w.exports, `What does ${c.the} export?`],
+    ['M', w.imports, `What does ${c.the} import?`],
+  ] as const
+)
+  .map(([flow, label, question]) => ({ flow, label, question, rows: products(c, 10, flow) }))
+  .filter((l) => l.rows.length);
+---
+
+{lists.length > 0 && (
+  <section>
+    {lists.map(({ flow, label, question, rows }, index) => (
+      <Fragment>
+        <h2 id={flow === 'M' ? 'imports' : 'exports'}>{lang === 'en' ? question : label}</h2>
+        {index === 0 && (
+          <p>
+            {w.coverage} <a href={download}>CEPII BACI · HS 2022 · {YEAR} (ZIP)</a>
+          </p>
+        )}
+        <div class="paper">
+          <table>
+            <thead>
+              <tr>
+                <th>
+                  {label} · {YEAR}
+                </th>
+                <th>USD</th>
+                <th>%</th>
+              </tr>
+            </thead>
+            <tbody>
+              {rows.map((g, i) => (
+                <tr>
+                  <th scope="row">
+                    {i + 1}. {productName(lang, g.code)}
+                    <small dir="ltr">HS {g.code}</small>
+                  </th>
+                  <td>
+                    <bdi>{amount(g.value, lang)}</bdi>
+                  </td>
+                  <td>
+                    <bdi>{g.share.toLocaleString(lang, { style: 'percent', maximumFractionDigits: 1 })}</bdi>
+                  </td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      </Fragment>
+    ))}
+  </section>
+)}
+<style>
+  table th,
+  table td {
+    text-align: end;
+    padding-inline: 4px;
+  }
+  table th:first-child {
+    text-align: start;
+    width: 48%;
+  }
+  table th:last-child,
+  table td:last-child {
+    width: 18%;
+  }
+  small {
+    text-align: left;
+  }
+  :dir(rtl) small {
+    text-align: right;
+  }
+</style>

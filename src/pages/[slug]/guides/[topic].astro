@@ -1,4 +1,5 @@
 ---
+import GuideProducts from '../../../components/GuideProducts.astro';
 import GuideShell from '../../../components/GuideShell.astro';
 import {
   YEAR, countries, topics, topic as topicOf, v, ofGdp, pc, usd, perPerson, src, rank, place, structure, exportSplit,
@@ -30,7 +31,7 @@ const f = fiscal(c);
 const period = mapPeriod(c);
 const gdp = v(c, 'NY.GDP.MKTP.CD'), gdpPc = v(c, 'NY.GDP.PCAP.CD');
 const rGdp = rank(c, y => v(y, 'NY.GDP.MKTP.CD')), rPc = rank(c, y => v(y, 'NY.GDP.PCAP.CD'));
-const outTop = partners(c, 'X', 8), inTop = partners(c, 'M', 8), goods = products(c, 8);
+const outTop = partners(c, 'X', 8), inTop = partners(c, 'M', 8), goods = products(c, 10), purchases = products(c, 10, 'M');
 const covered = countries.length - 1;
 
 // cards from the map: industries where the map has them, otherwise production and jobs
@@ -67,8 +68,8 @@ const answers: Record<TopicId, string> = {
   'exports-and-imports': [
     x.all != null && m.all != null && `${c.The} sold ${usd(x.all)} of goods and services abroad in ${YEAR} and bought ${usd(m.all)}, a ${x.all >= m.all ? 'surplus' : 'deficit'} of ${usd(Math.abs(x.all - m.all))}.`,
     goodsMix[0] && `The largest category of goods exports was ${goodsMix[0].label} (${pc(goodsMix[0].value)}).`,
-    goods[0] && `Among sales to the other ${covered} economies here, the top product chapter was ${goods[0].name.toLowerCase()}.`,
-    outTop[0] && `The largest buyer on this site was ${outTop[0].country.the} (${pc(outTop[0].share * 100, 0)} of those sales).`,
+    goods[0] && purchases[0] && `In trade with the economies covered here, ${c.the} had its largest exports in ${goods[0].name.toLowerCase()} and its largest imports in ${purchases[0].name.toLowerCase()} in ${YEAR}.`,
+    outTop[0] && `In 2025, ${outTop[0].country.the} bought ${pc(outTop[0].share * 100, 0)} of the goods ${c.the} exported to the economies covered here.`,
   ].filter(Boolean).join(' '),
   'government-budget': [
     f.rev != null && `In ${period}, general government in ${c.the} collected ${plain(f.rev)}${f.revPct != null ? ` (${pc(f.revPct)} of GDP)` : ''}${f.exp != null ? ` and spent ${plain(f.exp)}${f.expPct != null ? ` (${pc(f.expPct)})` : ''}` : ''}.`,
@@ -99,6 +100,7 @@ const faq: [string, string][] = ({
   ],
   'exports-and-imports': [
     [t.question(c), answers[id]],
+    ...(x.all!=null && m.all!=null ? [[`Did ${c.the} have a trade deficit in ${YEAR}?`, x.all<m.all ? `Yes. Imports exceeded exports by ${usd(m.all-x.all)} for goods and services combined.` : x.all>m.all ? `No. Exports exceeded imports by ${usd(x.all-m.all)} for goods and services combined.` : 'Imports and exports were equal.']] : []),
     ...(outTop.length ? [[`Who are ${c.theGen} main trading partners?`, `Among the economies on this site, the largest buyers of ${c.demonym} goods in 2025 were ${outTop.slice(0, 3).map(p => p.country.the).join(', ')}; the largest suppliers were ${inTop.slice(0, 3).map(p => p.country.the).join(', ')}.`]] : []),
   ],
   'government-budget': [
@@ -261,7 +263,9 @@ const description = id==='how-it-makes-money' && s.srv!=null && x.all!=null
   </>}
 
   {id === 'exports-and-imports' && <>
-    <h2>Totals</h2>
+    <GuideProducts {c} lang="en" />
+    {(x.all!=null || m.all!=null) && <>
+    <h2>Worldwide trade totals</h2>
     <div class="paper">
       <table>
         <thead><tr><th>{YEAR}</th><th>Exports</th><th>Imports</th></tr></thead>
@@ -277,6 +281,7 @@ const description = id==='how-it-makes-money' && s.srv!=null && x.all!=null
       {svcMix.length > 0 && <p>Service exports include {svcMix.map((g, i) => <>{i > 0 && ', '}<a href={src(c, g.key)}>{g.label} {pc(g.value)}</a></>)}.</p>}
     </div>
 
+    </>}
     {lineChartProps && <GuideChart {...lineChartProps} title="Exports and imports over time" note="Exports in blue, imports in black, both as a share of GDP. Move along the lines for each year." />}
     {goodsParts.length > 1 && <div class="paper"><Segments title="Goods exports by type" note={`World Bank categories, ${YEAR}.`} parts={goodsParts} /></div>}
 
@@ -300,14 +305,8 @@ const description = id==='how-it-makes-money' && s.srv!=null && x.all!=null
       </details>)}</details>
     </>}
 
-    {goods.length > 0 && <>
-      <h2>Top goods sold to the other {covered} economies here</h2>
-      <p>HS product chapters, {YEAR}, summed over partners on this site (UN Comtrade). Sales to economies not on this site are not included.</p>
-      <div class="paper"><HBars rows={goods.map((g, i) => ({ label: g.name, value: g.value, html: usd(g.value), strong: i === 0, sub: `HS ${g.code} · ${pc(g.share * 100)}`, tip: [usd(g.value), g.name, `${pc(g.share * 100)} of goods sold to economies on this site`] }))} /></div>
-    </>}
-
     {(outTop.length > 0 || inTop.length > 0) && <>
-      <h2>Main partners on this site</h2>
+      <h2>Who are {c.theGen} main trading partners?</h2>
       <p>Goods, 2025, as reported by {c.the} to UN Comtrade; shares are of trade with the {covered} other economies covered.</p>
       <div class="partners">
         {outTop.length > 0 && <div class="paper"><HBars title={`Buyers of ${c.demonym} goods`} rows={partnerRows(outTop, 'sales')} /></div>}
@@ -402,6 +401,6 @@ const description = id==='how-it-makes-money' && s.srv!=null && x.all!=null
 <style>
   .lead { font-size: 18px; color: var(--ink); }
   ol { margin: 0; padding-left: 22px; } ol li { padding: 4px 0; }
-  .partners { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 12px; }
+  .partners { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 12px; }
   .partners .paper { margin: 0; }
 </style>

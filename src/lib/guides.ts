@@ -159,11 +159,13 @@ export function partners(c: Country, flow: 'X' | 'M', n = 6) {
     .map(([slug, f]) => ({ country: getCountry(slug), value: f[flow]!, share: total ? f[flow]! / total : 0 }));
 }
 
-/** Goods chapters exported to the other economies on this site, summed over partners (HS 2-digit, 2024). */
-export function products(c: Country, n = 6) {
-  const byPartner = productFlows[c.slug] ?? {};
+/** Goods chapters traded with the other economies on this site, summed over partners (HS 2-digit, 2024). */
+export function products(c: Country, n = 6, flow: 'X' | 'M' = 'X') {
+  // BACI stores exporter → importer → chapter. Reverse the lookup for purchases.
+  const byPartner = flow === 'X' ? Object.values(productFlows[c.slug] ?? {})
+    : Object.values(productFlows).flatMap(row => row[c.slug] ? [row[c.slug]] : []);
   const sum = new Map<string, number>();
-  for (const chapters of Object.values(byPartner)) for (const [code, value] of Object.entries(chapters)) sum.set(code, (sum.get(code) ?? 0) + value);
+  for (const chapters of byPartner) for (const [code, value] of Object.entries(chapters)) sum.set(code, (sum.get(code) ?? 0) + value);
   const total = [...sum.values()].reduce((a, b) => a + b, 0);
   return [...sum].sort((a, b) => b[1] - a[1]).slice(0, n).map(([code, value]) => ({ code, name: chapter(code), value, share: total ? value / total : 0 }));
 }
