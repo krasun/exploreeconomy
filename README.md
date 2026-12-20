@@ -5,12 +5,12 @@ between households, businesses, government, banks and the rest of the world, and
 industries, trade, household spending and mortgages. Each map has a reference period. Sources include official statistics, industry data and estimates.
 Figures link to sources and may use different observation periods.
 
-[Browse 78 economies](https://exploreeconomy.com/). The country directory and 2010–2025 profiles, sector comparisons, bilateral goods summaries and productivity calculators are available in eight additional languages. Detailed map narratives are in English.
+[Browse 78 economies](https://exploreeconomy.com/). The country directory, economy guides, 2010–2025 profiles, sector comparisons, bilateral goods summaries and productivity calculators are available in eight additional languages. Detailed map narratives are in English.
 
 ### Ways to explore
 
 - Open a country, then choose **Explore** for its three-stop introduction, housing guide, trade guide, data and sources. The Read page has an illustrative productivity calculator. Country-specific adoption scenarios require survey evidence.
-- `/<country>/guides` answers common questions from the data: how the country makes money, what type of economy it has, what it exports and imports, and where government money goes. `/guides` lists all of them with rankings.
+- `/<country>/guides` answers common questions from the data: how the country makes money, what type of economy it has, what it exports and imports, and where government money goes. Where data is available, the industry and spending guides show annual trends. Use `/guides` for the English index or `/<lang>/guides` for a localized index, such as `/he/guides`.
 - Use `/<country>/read` for a readable guide that ends with every figure: search its notes and sources, or download the complete country dataset in CSV and JSON (`/<country>/data` forwards there).
 - Compare two countries with `/compare?left=canada&right=united-states&year=2024`. The annual editions at `/<country>/history/<year>` use World Bank, IMF, Eurostat and ILOSTAT indicators from 2010 through 2025. These snapshots can differ from the national releases on each detailed map.
 - Follow merchandise between two countries at `/trade/germany#france`. The page compares each side’s 2025 UN Comtrade record and links to the other country’s trade page. Services are excluded.

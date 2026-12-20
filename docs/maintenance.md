@@ -19,7 +19,10 @@ node scripts/posters.mjs
 npm ci --prefix scripts/video
 node scripts/og.mjs
 npm run build
+node scripts/check-guides.mjs
 ```
+
+The guide check compares built pages with the sitemap, checks internal links and language alternates, and recomputes both product rankings from the bilateral flows. If new chapters enter the top ten, check their names in `src/lib/guideChapters.ts`. The rankings cover trade among the economies in the BACI extract. Worldwide totals and partner rankings use separate sources and may have different dates.
 
 The maps command also refreshes annual data. Run `python3 scripts/sources/refresh.py` alone for indicator revisions. Supply and Eurostat scripts reuse the large input-output downloads. The trade script pauses between UN requests. It retries truncated responses by direction. Taiwan is handled separately using the Ministry of Finance report. Do not assign UN regional code 490 to Taiwan.
 
