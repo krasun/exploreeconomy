@@ -1,5 +1,6 @@
 ---
 import Base from '../../layouts/Base.astro';
+import {guideWords} from '../../lib/guideWords';
 import Explorer from '../../components/Explorer.astro';
 import Languages from '../../components/Languages.astro';
 import {langs,keys,translations} from '../../lib/languages';
@@ -33,10 +34,11 @@ const years=profile?Object.keys(profile.years).reverse():[];
 <main class="home guide">
 <nav><a href={'/'+lang}>{directory}</a><a href={country?'/'+country:'/'} lang="en">English</a></nav>
 <h1>{heading}</h1>
+{!country && <a href={`/${lang}/guides`}>{guideWords(lang).guides} →</a>}
 <p>{intro}</p>
 {profile && country ? <>
 <a href={'/'+country}>{link} →</a>
-<p lang="en"><a href={'/'+country+'/guides'}>Guides (English) →</a></p>
+<p><a href={`/${lang}/${country}/guides`}>{title(country)} · {guideWords(lang).guides} →</a></p>
 <p>{note}</p>
 <Explorer slug={country} lang={lang}/>
 {years.map(y=><details class="paper" open={y==='2024'} id={y}>

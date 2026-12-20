@@ -1,0 +1,181 @@
+---
+import Base from '../../../../layouts/Base.astro';
+import Languages from '../../../../components/Languages.astro';
+import GuideReport from '../../../../components/GuideReport.astro';
+import GuideProducts from '../../../../components/GuideProducts.astro';
+import { langs, translations } from '../../../../lib/languages';
+import { guideWords } from '../../../../lib/guideWords';
+import { amount, countryName, report } from '../../../../lib/guideReport';
+import {
+  income,
+  INCOME_URL,
+  countries,
+  getCountry,
+  guideLd,
+  partners,
+  topicsFor,
+  peers,
+  exportSplit,
+  importSplit,
+  YEAR,
+  type TopicId,
+} from '../../../../lib/guides';
+import '../../../../styles/home.css';
+import '../../../../styles/guide.css';
+export function getStaticPaths() {
+  return langs.flatMap((lang) =>
+    countries.flatMap((c) =>
+      [undefined, ...topicsFor(c).map((t) => t.id)].map((topic) => ({ params: { lang, country: c.slug, topic } })),
+    ),
+  );
+}
+const { lang, country, topic } = Astro.params as { lang: keyof typeof translations; country: string; topic?: TopicId };
+const c = getCountry(country),
+  w = guideWords(lang),
+  name = countryName(c, lang);
+const data = report(c, lang, topic);
+const band = topic === 'economy-type' ? income(c) : null;
+const explanation = topic
+  ? {
+      'main-industries': w.industryNote,
+      'government-spending': w.spendingNote + ' ' + w.caution,
+      'government-budget': w.budgetNote,
+      'how-it-makes-money': w.incomeNote,
+      'economy-type': band ? w.typeNote : translations[lang][3],
+      'exports-and-imports': w.tradeNote,
+    }[topic]
+  : translations[lang][3];
+const title = name + ' · ' + (topic ? w[topic] : w.guides);
+const hub = `/${lang}/${country}/guides`;
+const path = hub + (topic ? '/' + topic : '');
+const alternate = path.slice(lang.length + 2);
+const crumbs: [string, string][] = [
+  [w.guides, '/' + lang + '/guides'],
+  [name, hub],
+];
+if (topic) crumbs.push([w[topic], path]);
+const trade = topic === 'exports-and-imports';
+const x = exportSplit(c).all,
+  m = importSplit(c).all;
+const flows = trade
+  ? (['X', 'M'] as const)
+      .map((flow) => ({ label: flow === 'X' ? w.buyers : w.suppliers, list: partners(c, flow, 5) }))
+      .filter((f) => f.list.length)
+  : [];
+const near = peers(c, 5)
+  .filter((p) => !topic || topicsFor(p).some((t) => t.id === topic))
+  .slice(0, 4);
+---
+
+<Base
+  {lang}
+  bodyClass="page"
+  {title}
+  canonical={path}
+  {alternate}
+  description={title + ' · ' + (data.summary || w.goods + ' · ' + YEAR)}
+  image={'/og/locale-' + lang + '.png'}
+  jsonLd={guideLd(Astro.site, path, crumbs, [])}
+>
+  <main class="home guide">
+    <nav>
+      <a href={'/' + lang + '/guides'}>{w.guides}</a>
+      <a href={'/' + lang + '/' + country}>{name}</a>
+      <a href={'/' + alternate} lang="en">
+        English
+      </a>
+    </nav>
+    <h1>{title}</h1>
+    <nav class="links">
+      <a href={hub} aria-current={!topic ? 'page' : undefined}>
+        {w.facts}
+      </a>
+      {topicsFor(c).map((t) => (
+        <a href={hub + '/' + t.id} aria-current={topic === t.id ? 'page' : undefined}>
+          {w[t.id]}
+        </a>
+      ))}
+    </nav>
+    {data.summary && (
+      <p>
+        <strong>
+          {band && (
+            <>
+              <a href={INCOME_URL}>{w[band]}</a> ·{' '}
+            </>
+          )}
+          {data.summary}
+        </strong>
+      </p>
+    )}
+    <p>{explanation}</p>
+    {trade && x != null && m != null && (
+      <p>
+        {x === m ? w.balance : x > m ? w.surplus : w.deficit} · {w.purchases} ({YEAR}){' '}
+        <bdi>{amount(Math.abs(x - m), lang)}</bdi>
+      </p>
+    )}
+    {trade && <GuideProducts {c} {lang} />}
+    {trade && x == null && (
+      <div class="paper">
+        {['x_goods', 'm_goods'].map((key, i) => {
+          const f = c.data.dataset.figures[key];
+          return (
+            f?.unit === 'USD_bn' && (
+              <p>
+                <a href={`/${country}/read#fig-${key}`}>
+                  {w.goods} · {i ? w.imports : w.exports}
+                </a>{' '}
+                <bdi>
+                  {amount(f.value * 1e9, lang)} ({f.period})
+                </bdi>
+              </p>
+            )
+          );
+        })}
+      </div>
+    )}
+    {data.groups.some((g) => g.rows.some((r) => r.points.length > 1)) && <p>{w.openYears}</p>}
+    <GuideReport {c} {lang} {data} />
+    {flows.length > 0 && (
+      <section>
+        <h2>{w.goods} · 2025</h2>
+        <p>{w.coverage}</p>
+        {flows.map((f) => (
+          <div class="paper">
+            <h3>{f.label}</h3>
+            <ol>
+              {f.list.map((p) => (
+                <li>
+                  <a href={`/${lang}/${p.country.slug}/guides/exports-and-imports`}>{countryName(p.country, lang)}</a> ·{' '}
+                  <bdi>{amount(p.value, lang)}</bdi>
+                </li>
+              ))}
+            </ol>
+            <a href={'/trade/' + country}>{w.source} (English)</a>
+          </div>
+        ))}
+      </section>
+    )}
+    <h2>
+      {w.related} · {topic ? w[topic] : w.facts}
+    </h2>
+    <nav>
+      {near.map((p) => (
+        <a href={`/${lang}/${p.slug}/guides` + (topic ? '/' + topic : '')}>{countryName(p, lang)}</a>
+      ))}
+    </nav>
+    <Languages slug={alternate} />
+  </main>
+</Base>
+<style>
+  .links {
+    margin: 18px 0;
+  }
+  .guide:dir(rtl) :is(h1, h2) {
+    letter-spacing: normal;
+  }
+  li {
+    margin-block: 8px;
+  }
+</style>

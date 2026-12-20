@@ -6,6 +6,7 @@
  */
 import SiteNav from './SiteNav.astro';
 import Base from '../layouts/Base.astro';
+import Languages from './Languages.astro';
 import { topicsFor, peers, guideLd, type Country, type TopicId } from '../lib/guides';
 import { trade } from '../lib/trade';
 import supply from '../data/supply.json';
@@ -26,7 +27,7 @@ const ogFile = `og/guides/${c.slug}-${topic ?? 'guides'}.png`;
 const image = existsSync(`public/${ogFile}`) ? `/${ogFile}` : `/og/${c.slug}.png`;
 const aliases = c.aliases.length ? ` Also searched as ${[c.demonym + ' economy', ...c.aliases.map(a => a.replace(/^the /, '') + ' economy')].join(', ')}.` : '';
 ---
-<Base bodyClass="page" title={title} description={description} canonical={path} image={image}
+<Base bodyClass="page" title={title} description={description} canonical={path} alternate={path.slice(1)} image={image}
   jsonLd={guideLd(Astro.site, path, crumbs, faq)}>
   <main class="home guide">
     <SiteNav current="guides" country={{ slug: c.slug, title: c.title }} />
@@ -64,6 +65,7 @@ const aliases = c.aliases.length ? ` Also searched as ${[c.demonym + ' economy',
         <p><a href={'/guides' + (topic ? '#' + topic : '')}>All economies →</a></p>
       </div>
     </section>
+    <Languages slug={path.slice(1)} />
     <footer>
       <p>Figures come from the World Bank, ILOSTAT, IMF, trade databases and national sources. Rankings cover the 78 economies on this site.{aliases}</p>
       <a href="/methodology">Methodology and corrections</a>

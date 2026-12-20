@@ -1,0 +1,62 @@
+---
+import Base from '../../layouts/Base.astro';
+import Languages from '../../components/Languages.astro';
+import { langs, translations } from '../../lib/languages';
+import { guideWords } from '../../lib/guideWords';
+import { countryName } from '../../lib/guideReport';
+import { countries, topics } from '../../lib/guides';
+import '../../styles/home.css';
+import '../../styles/guide.css';
+export function getStaticPaths() {
+  return langs.map((lang) => ({ params: { lang } }));
+}
+const lang = Astro.params.lang as keyof typeof translations;
+const w = guideWords(lang);
+const entries = countries
+  .map((c) => ({ slug: c.slug, name: countryName(c, lang) }))
+  .sort((a, b) => a.name.localeCompare(b.name, lang));
+---
+
+<Base
+  {lang}
+  bodyClass="page"
+  title={w.guides + ' · Explore Economy'}
+  canonical={'/' + lang + '/guides'}
+  alternate="guides"
+  description={w.guides + ' · ' + topics.map((t) => w[t.id]).join(' · ')}
+>
+  <main class="home guide">
+    <nav>
+      <a href={'/' + lang}>{translations[lang][1]}</a>
+      <a href="/guides" lang="en">
+        English
+      </a>
+    </nav>
+    <h1>{w.guides}</h1>
+    <p>{topics.map((t) => w[t.id]).join(' · ')}</p>
+    <ul>
+      {entries.map((e) => (
+        <li>
+          <a href={`/${lang}/${e.slug}/guides`}>{e.name}</a>
+        </li>
+      ))}
+    </ul>
+    <Languages slug="guides" />
+  </main>
+</Base>
+<style>
+  ul {
+    columns: 3;
+    list-style: none;
+    padding: 0;
+  }
+  li {
+    padding: 8px 0;
+    break-inside: avoid;
+  }
+  @media (max-width: 600px) {
+    ul {
+      columns: 2;
+    }
+  }
+</style>

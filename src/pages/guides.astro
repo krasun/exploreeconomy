@@ -1,5 +1,6 @@
 ---
 /** Every country guide on one page: the hub for search engines and readers, grouped by question. */
+import Languages from '../components/Languages.astro';
 import SiteNav from '../components/SiteNav.astro';
 import Base from '../layouts/Base.astro';
 import { YEAR, countries, topicsFor, topics, traits, v, perPerson, guideLd, rank, ofGdp, pc, structure, fiscal, place } from '../lib/guides';
@@ -23,7 +24,7 @@ const crumbs: [string, string][] = [['Guides', '/guides']];
 const sc = scatterData(countries.find(c => c.slug === 'israel')!, ['services', 'revenue', 'openness', 'manufacturing', 'investment', 'householdcons', 'tax', 'debt', 'unemployment']);
 const scatter = { ...sc.config, highlight: '', peers: [], href: '/{slug}/guides' };
 ---
-<Base bodyClass="page" image="/og/guides.png" title={`Economy guides for ${countries.length} countries`} canonical="/guides"
+<Base bodyClass="page" image="/og/guides.png" title={`Economy guides for ${countries.length} countries`} canonical="/guides" alternate="guides"
   description={`How does each country make money, what type of economy does it have, what does it export and where does government money go? Data-driven guides for ${countries.length} economies.`}
   jsonLd={guideLd(Astro.site, '/guides', crumbs, [])}>
   <main class="home guide">
@@ -58,6 +59,7 @@ const scatter = { ...sc.config, highlight: '', peers: [], href: '/{slug}/guides'
       </div>)}</div>
       <p><a href={`/compare?year=${YEAR}`}>Compare any two economies →</a></p>
     </section>
+    <Languages slug="guides"/>
     <footer><a href="/methodology">Methodology and corrections</a></footer>
   </main>
 </Base>

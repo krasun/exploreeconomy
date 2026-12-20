@@ -42,6 +42,7 @@ const ld = [
     <meta name="color-scheme" content="light" />
     <!-- status bar / browser chrome match the light header -->
     <meta name="theme-color" content="#fafafa" />
+    {alternate!==undefined && <link rel="alternate" hreflang="en" href={new URL('/'+alternate,Astro.site).href}/>}
     {alternate!==undefined && langs.map(code=><link rel="alternate" hreflang={code} href={new URL('/'+code+(alternate?'/'+alternate:''),Astro.site).href}/>)}
     <title>{title}</title>
     <meta name="description" content={description} />

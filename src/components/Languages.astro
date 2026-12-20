@@ -1,9 +1,10 @@
 ---
 import {langs,translations} from '../lib/languages';
 const {slug=''}=Astro.props;
+const current=Astro.url.pathname.split('/')[1];
 ---
 <nav class="languages" aria-label="Languages">
-<span>Also in</span>
-{langs.map(lang=><a lang={lang} hreflang={lang} href={'/'+lang+(slug?'/'+slug:'')}>{translations[lang][0]}</a>)}
+{!langs.some(l=>l===current) && <span>Also in</span>}
+{langs.filter(lang=>lang!==current).map(lang=><a lang={lang} hreflang={lang} href={'/'+lang+(slug?'/'+slug:'')}>{translations[lang][0]}</a>)}
 </nav>
 <style>.languages{display:flex;gap:6px 14px;flex-wrap:wrap;align-items:baseline;font-size:13px;margin:28px 0 12px;color:var(--ink-faint)}.languages a{color:var(--ink-soft);text-decoration:underline;text-underline-offset:3px}</style>

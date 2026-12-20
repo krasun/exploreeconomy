@@ -4,8 +4,32 @@ export type Language = 'en' | keyof typeof translations;
 // Each row follows the locale order below. Keep the keys independent of display order.
 const locales: Language[] = ['en', 'de', 'es', 'fr', 'pt', 'he', 'ar', 'zh', 'ja'];
 const words = {
+  openYears:
+    'Select a year range to see annual figures.|Wählen Sie einen Zeitraum für die Jahreswerte.|Selecciona un período para ver los datos anuales.|Sélectionnez une période pour voir les chiffres annuels.|Selecione um período para ver os dados anuais.|בחרו טווח שנים כדי לראות את הנתונים לכל שנה.|اختر فترة لعرض الأرقام السنوية.|选择年份区间查看每年的数据。|期間を選択すると年別の数値が表示されます。',
+  industryNote:
+    'Value added is output minus the goods and services used in production.|Die Wertschöpfung entspricht dem Produktionswert abzüglich der eingekauften Vorleistungen.|El valor añadido es el valor de la producción menos los bienes y servicios utilizados para producirla.|La valeur ajoutée correspond à la production moins les biens et services utilisés pour produire.|O valor adicionado é o valor da produção menos os bens e serviços usados para produzir.|הערך המוסף הוא שווי התפוקה פחות שווי הסחורות והשירותים ששימשו לייצורה.|القيمة المضافة هي قيمة الإنتاج بعد خصم قيمة السلع والخدمات المستخدمة فيه.|增加值是产出价值减去生产中消耗的商品和服务的价值。|付加価値は、生産額から生産に使った財やサービスの額を引いたものです。',
+  spendingNote:
+    'Government consumption includes public services such as education and health care.|Zum Staatskonsum gehören öffentliche Leistungen wie Bildung und Gesundheitsversorgung.|El consumo público incluye servicios como la educación y la atención sanitaria.|La consommation publique comprend des services comme l’éducation et les soins de santé.|O consumo do governo inclui serviços públicos como educação e saúde.|הצריכה הממשלתית כוללת שירותים ציבוריים כמו חינוך ובריאות.|يشمل الاستهلاك الحكومي خدمات عامة مثل التعليم والرعاية الصحية.|政府消费包括教育和医疗等公共服务。|政府消費には教育や医療などの公共サービスが含まれます。',
+  budgetNote:
+    'The balance is revenue minus spending. A negative value means a deficit.|Der Saldo ist die Differenz zwischen Einnahmen und Ausgaben. Ein negativer Wert bedeutet ein Defizit.|El saldo es la diferencia entre ingresos y gastos. Si es negativo, hay déficit.|Le solde correspond aux recettes moins les dépenses. Un solde négatif indique un déficit.|O saldo é a receita menos a despesa. Um saldo negativo indica déficit.|המאזן הוא ההפרש בין ההכנסות להוצאות. מאזן שלילי מעיד על גירעון.|الرصيد هو الإيرادات مطروحًا منها الإنفاق. وتشير القيمة السالبة إلى عجز.|财政收支差额等于收入减去支出，负值表示赤字。|歳入から歳出を引いた収支がマイナスなら赤字です。',
+  incomeNote:
+    'Domestic production and income from abroad are different sources of income. Exports are already part of production.|Einkommen entsteht im Inland oder fließt aus dem Ausland zu. Exporte sind bereits Teil der Produktion.|Los ingresos proceden de la producción nacional y del exterior. Las exportaciones ya forman parte de la producción.|Les revenus proviennent de la production intérieure et de l’étranger. Les exportations sont déjà comprises dans la production.|A renda vem da produção interna e do exterior. As exportações já fazem parte da produção.|ההכנסות מגיעות מייצור מקומי ומחו״ל. היצוא כבר כלול בייצור המקומי.|يأتي الدخل من الإنتاج المحلي ومن الخارج. والصادرات جزء من الإنتاج المحلي.|收入来自国内生产和境外。出口已计入国内生产。|所得には国内の生産から得るものと海外から受け取るものがあります。輸出は国内生産に含まれます。',
+  tradeNote:
+    'The trade balance is exports minus imports. A negative value means a deficit.|Der Handelssaldo ergibt sich aus Exporten minus Importen. Ein negativer Wert zeigt ein Defizit.|El saldo comercial es la diferencia entre exportaciones e importaciones. Si es negativo, hay déficit.|Le solde commercial correspond aux exportations moins les importations. Une valeur négative indique un déficit.|O saldo comercial é a diferença entre exportações e importações. Um valor negativo indica déficit.|מאזן הסחר הוא היצוא פחות היבוא. ערך שלילי מעיד על גירעון מסחרי.|الميزان التجاري هو قيمة الصادرات ناقص قيمة الواردات. وتشير القيمة السالبة إلى عجز تجاري.|贸易差额等于出口额减去进口额，负值表示贸易逆差。|輸出額から輸入額を引いた値がマイナスなら貿易赤字です。',
+  typeNote:
+    'The income bands are estimates using current dollars. The World Bank uses the Atlas method.|Die Einkommensgruppen sind Schätzungen in laufenden Dollar. Die Weltbank verwendet die Atlas-Methode.|Los grupos de ingreso se estiman en dólares corrientes. El Banco Mundial usa el método Atlas.|Les catégories de revenu sont estimées en dollars courants. La Banque mondiale utilise la méthode Atlas.|As faixas de renda são estimadas em dólares correntes. O Banco Mundial usa o método Atlas.|קבוצת ההכנסה מוערכת בדולרים שוטפים. הבנק העולמי משתמש בשיטת אטלס.|نقدّر فئات الدخل بالدولار الجاري. ويستخدم البنك الدولي طريقة أطلس.|收入组别按现价美元估算。世界银行使用图表集法。|所得区分は名目米ドルによる推計です。世界銀行はアトラス方式を使用しています。',
+  'high-income': 'High income|Hohes Einkommen|Ingreso alto|Revenu élevé|Renda alta|הכנסה גבוהה|دخل مرتفع|高收入|高所得',
+  'upper-middle-income':
+    'Upper middle income|Oberes mittleres Einkommen|Ingreso mediano alto|Revenu intermédiaire supérieur|Renda média alta|הכנסה בינונית־גבוהה|دخل متوسط مرتفع|中高收入|高中所得',
+  'lower-middle-income':
+    'Lower middle income|Unteres mittleres Einkommen|Ingreso mediano bajo|Revenu intermédiaire inférieur|Renda média baixa|הכנסה בינונית־נמוכה|دخل متوسط منخفض|中低收入|低中所得',
+  'low-income':
+    'Low income|Niedriges Einkommen|Ingreso bajo|Faible revenu|Renda baixa|הכנסה נמוכה|دخل منخفض|低收入|低所得',
+  surplus: 'Surplus|Überschuss|Superávit|Excédent|Superávit|עודף|فائض|顺差|黒字',
+  deficit: 'Deficit|Defizit|Déficit|Déficit|Déficit|גירעון|عجز|逆差|赤字',
+
   guides:
-    'Economy guides|Wirtschaftsführer|Guías de economía|Guides économiques|Guias de economia|מדריכי כלכלה|أدلة الاقتصاد|经济指南|経済ガイド',
+    'Economy guides|Wirtschaft im Detail|Guías de economía|Guides économiques|Guias de economia|מדריכי כלכלה|أدلة الاقتصاد|经济指南|経済ガイド',
   facts:
     'Key figures|Kennzahlen|Cifras clave|Chiffres clés|Principais dados|נתונים מרכזיים|أرقام رئيسية|关键数据|主要指標',
   'main-industries':

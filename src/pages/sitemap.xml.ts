@@ -18,10 +18,13 @@ function lastmod(files: string[]): string | undefined {
 
 /** Every page: the home page and each country, with the date its data last changed. */
 export const GET: APIRoute = ({ site }) => {
+  const localized = ['', '/guides', ...canvases.flatMap(({canvas:{slug}}) => [
+    '/'+slug, '/'+slug+'/guides', ...topicsFor(getCountry(slug)).map(t=>`/${slug}/guides/${t.id}`),
+  ])];
   const pages = [
     ...Object.keys(supply).map(slug=>({path:'/supply/'+slug,files:['src/pages/supply','src/data/supply.json']})),
-    ...langs.flatMap(lang=>['',...canvases.map(c=>'/'+c.canvas.slug)].map(s=>({
-      path:'/'+lang+s,files:['src/lib/languages.ts','src/pages/[lang]','src/data/history'],
+    ...langs.flatMap(lang=>localized.map(s=>({
+      path:'/'+lang+s,files:['src/lib/languages.ts',':(literal)src/pages/[lang]','src/lib/guide*','src/components/Guide*','src/data'],
     }))),
     { path: '/', files: ['src/data', 'src/pages/index.astro'] },
     { path: '/network', files: ['src/pages/network.astro','src/data/trade.json'] },
