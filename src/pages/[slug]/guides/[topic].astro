@@ -2,7 +2,7 @@
 import GuideProducts from '../../../components/GuideProducts.astro';
 import GuideShell from '../../../components/GuideShell.astro';
 import {
-  YEAR, countries, topics, topic as topicOf, v, ofGdp, pc, usd, perPerson, src, rank, place, structure, exportSplit,
+  YEAR, countries, topics, topicsFor, topic as topicOf, v, ofGdp, pc, usd, perPerson, src, rank, place, structure, exportSplit,
   importSplit, traits, typeSentence, fiscal, mapPeriod, cards, groupOf, cardRef, partners, products, income, peers,
   INCOME_URL, type Country, type TopicId,
 } from '../../../lib/guides';
@@ -15,10 +15,12 @@ import { rankData, lineData, scatterData, mapMoney } from '../../../lib/guides';
 import type { RenderNode } from '../../../lib/load';
 
 export function getStaticPaths() {
-  return countries.flatMap(c => topics.map(t => ({ params: { slug: c.slug, topic: t.id }, props: { c } })));
+  return countries.flatMap(c => topics.filter(t=>t.id!=="main-industries" && t.id!=="government-spending").map(t => ({ params: { slug: c.slug, topic: t.id }, props: { c } })));
 }
 const { c } = Astro.props as { c: Country };
-const id = Astro.params.topic as TopicId;
+type Overview = Exclude<TopicId,'main-industries'|'government-spending'>;
+const id = Astro.params.topic as Overview;
+const has = (id:TopicId)=>topicsFor(c).some(t=>t.id===id);
 const t = topicOf(id);
 const ds = c.data.dataset;
 const local = (bn?: number | null) => (bn == null ? '—' : toHtml(dualMoney(bn, ds)));
@@ -56,7 +58,7 @@ const leadSector = s.srv != null && s.ind != null && s.agr != null
   ? (s.srv >= s.ind && s.srv >= s.agr ? 'services' : s.ind >= s.agr ? 'industry' : 'agriculture') : null;
 
 /* ---------- headline answers, used in the page lead, the meta description and the FAQ ---------- */
-const answers: Record<TopicId, string> = {
+const answers: Record<Overview, string> = {
   'how-it-makes-money': [
     gdp != null && `${c.The} produced ${usd(gdp)} of goods and services in ${YEAR}${gdpPc != null ? `, ${perPerson(gdpPc)} per person` : ''}.`,
     leadSector && `Services accounted for ${pc(s.srv)} of value added, industry ${pc(s.ind)} and agriculture ${pc(s.agr)}.`,
@@ -79,7 +81,7 @@ const answers: Record<TopicId, string> = {
   ].filter(Boolean).join(' '),
 };
 
-const titles: Record<TopicId, string> = {
+const titles: Record<Overview, string> = {
   'how-it-makes-money': `How does ${c.the} make money? Industries and exports`,
   'economy-type': `What type of economy does ${c.the} have?`,
   'exports-and-imports': `What does ${c.the} export and import?`,
@@ -107,7 +109,7 @@ const faq: [string, string][] = ({
     [t.question(c), answers[id]],
     ...(bigBudget ? [[`What does ${c.theGen} government spend the most on?`, `${bigBudget.title}: ${bigBudget.shareText} of spending (${toText(bigBudget.valueText!, 'usd')}) in ${period}.`]] : []),
   ],
-} as Record<TopicId, [string, string][]>)[id].filter(([, a]) => a);
+} as Record<Overview, [string, string][]>)[id].filter(([, a]) => a);
 
 /* ---------- charts ---------- */
 /** Map cards as bar rows, when every card carries money (cards with percentages stay as a list). */
@@ -145,6 +147,7 @@ const description = id==='how-it-makes-money' && s.srv!=null && x.all!=null
   <p class="lead"><strong>{answers[id] || t.blurb}</strong></p>
 
   {id === 'how-it-makes-money' && <>
+    {has('main-industries') && <p>Compare jobs and output across <a href={`/${c.slug}/guides/main-industries`}>{c.theGen} main industries</a>.</p>}
     <h2>What the economy produces</h2>
     <div class="paper">
       {s.srv != null && <Segments title="Value added by sector" note={`Share of what the economy earned after paying for inputs, ${YEAR}. Hover or tap a part.`}
@@ -331,6 +334,7 @@ const description = id==='how-it-makes-money' && s.srv!=null && x.all!=null
   {id === 'exports-and-imports' && rankChart && <GuideChart {...rankChart} title={`How open ${c.the} is, compared`} note={`Highest on the left; ${c.the} in blue. Select a column to open that economy’s guide.`} />}
 
   {id === 'government-budget' && <>
+    {has('government-spending') && <p>See how <a href={`/${c.slug}/guides/government-spending`}>government spending</a> has changed over time.</p>}
     <h2>Revenue, spending and the balance</h2>
     <div class="paper">
       <table>

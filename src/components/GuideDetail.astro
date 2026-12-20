@@ -1,0 +1,39 @@
+---
+import GuideShell from './GuideShell.astro';
+import GuideReport from './GuideReport.astro';
+import { topic, type Country } from '../lib/guides';
+import { report } from '../lib/guideReport';
+import { guideWords } from '../lib/guideWords';
+interface Props {
+  c: Country;
+  id: 'government-spending' | 'main-industries';
+}
+const { c, id } = Astro.props;
+const t = topic(id);
+const data = report(c, 'en', id);
+---
+
+<GuideShell
+  {c}
+  topic={id}
+  title={`${c.title} · ${t.short}`}
+  h1={t.question(c)}
+  description={`${c.title} · ${data.summary}`}
+>
+  <p>
+    <strong>{data.summary}</strong>
+  </p>
+  {id === 'government-spending' ? (
+    <p>
+      {guideWords('en').caution} Government consumption covers everyday services such as schools and hospitals. For the
+      wider picture, see the <a href={`/${c.slug}/guides/government-budget`}>government budget</a>.
+    </p>
+  ) : (
+    <p>
+      Value added measures what each sector produces after subtracting the goods and services it buys. Compare its share
+      of jobs with the value each worker adds.
+    </p>
+  )}
+  <p>Select a year range to see the annual figures. Each measure links to its source.</p>
+  <GuideReport {c} lang="en" {data} />
+</GuideShell>

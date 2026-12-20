@@ -5,7 +5,7 @@ import Languages from '../../components/Languages.astro';
 import Base from '../../layouts/Base.astro';
 import { canvases, type RenderCanvas } from '../../lib/load';
 import { formatFigure, toText } from '../../lib/format';
-import { topics, getCountry } from '../../lib/guides';
+import { topicsFor, getCountry } from '../../lib/guides';
 import '../../styles/home.css';
 import '../../styles/guide.css';
 
@@ -35,7 +35,7 @@ const country = getCountry(canvas.slug);
       <nav>{groups.map(g=><a href={'#'+g.id}>{g.title}</a>)}<a href="#figures">All figures</a></nav>
       <h2>Questions about the {country.demonym} economy</h2>
       <div class="paper"><ul>
-        {topics.map(t=><li><a href={path+'/guides/'+t.id}>{t.question(country)}</a></li>)}
+        {topicsFor(country).map(t=><li><a href={path+'/guides/'+t.id}>{t.question(country)}</a></li>)}
         <li><a href={path+'/guides'}>{canvas.title} economy: key facts and rankings</a></li>
       </ul></div>
       <Explorer slug={canvas.slug} lang="en"/>

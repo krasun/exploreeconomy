@@ -16,7 +16,7 @@ import { flows as productFlows, chapter } from './products';
 /** The year of the international series the guides compare (the latest with near-complete coverage). */
 export const YEAR = '2024';
 
-export type TopicId = 'how-it-makes-money' | 'economy-type' | 'exports-and-imports' | 'government-budget';
+export type TopicId = 'main-industries' | 'government-spending' | 'how-it-makes-money' | 'economy-type' | 'exports-and-imports' | 'government-budget';
 export interface Topic { id: TopicId; short: string; question: (c: Country) => string; blurb: string }
 
 export const topics: Topic[] = [
@@ -28,7 +28,17 @@ export const topics: Topic[] = [
     blurb: 'Goods and services sold abroad, what is bought, the main partners and products.' },
   { id: 'government-budget', short: 'Government budget', question: c => `Where does ${c.theGen} government money come from and go?`,
     blurb: 'Revenue, spending, the deficit, debt and taxes.' },
+  { id: 'main-industries', short: 'Main industries', question: c => `What are ${c.theGen} main industries?`,
+    blurb: 'Compare output, jobs and productivity across sectors over time.' },
+  { id: 'government-spending', short: 'Government spending', question: c => `How does ${c.theGen} government spend its money?`,
+    blurb: 'Track public spending on health, education and government services.' },
 ];
+export const topicsFor = (c: Country) => topics.filter(t =>
+  t.id === 'main-industries' ? hasSeries(c, 'NV.IND.TOTL.CD') :
+  t.id === 'government-spending' ? ['NE.CON.GOVT.ZS','SH.XPD.GHED.GD.ZS','SE.XPD.TOTL.GD.ZS'].some(k => hasSeries(c,k)) : true);
+function hasSeries(c: Country, key: string) {
+  return Object.entries(annual(c.slug).years).some(([year,row]) => year <= YEAR && row[key] != null);
+}
 export const topic = (id: string) => topics.find(t => t.id === id)!;
 
 const ARTICLE = new Set(['netherlands', 'philippines', 'united-states', 'united-kingdom', 'united-arab-emirates']);

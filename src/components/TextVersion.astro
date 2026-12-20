@@ -5,7 +5,7 @@
  */
 import type { RenderCanvas } from '../lib/load';
 import { sym } from '../lib/format';
-import { topics, getCountry } from '../lib/guides';
+import { topicsFor, getCountry } from '../lib/guides';
 
 interface Props { data: RenderCanvas; view?: string }
 const { data, view = 'map' } = Astro.props;
@@ -51,7 +51,7 @@ const flowLine = (e: (typeof edges)[number]) =>
   <h3>Guides</h3>
   <ul>
     <li><a href={`/${canvas.slug}/guides`}>{country.title} economy: key facts and rankings</a></li>
-    {topics.map((t) => <li><a href={`/${canvas.slug}/guides/${t.id}`}>{t.question(country)}</a></li>)}
+    {topicsFor(country).map((t) => <li><a href={`/${canvas.slug}/guides/${t.id}`}>{t.question(country)}</a></li>)}
   </ul>
 
   <h3>Sources</h3>

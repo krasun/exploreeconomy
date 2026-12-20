@@ -1,0 +1,97 @@
+---
+import { topicsFor, type Country } from '../lib/guides';
+import { guideWords, type Language } from '../lib/guideWords';
+import type { report } from '../lib/guideReport';
+import { sparkline } from '../lib/charts';
+interface Props {
+  c: Country;
+  lang: Language;
+  data: ReturnType<typeof report>;
+}
+const { c, lang, data } = Astro.props;
+const w = guideWords(lang);
+const hub = (lang === 'en' ? '' : '/' + lang) + '/' + c.slug + '/guides';
+---
+
+{data.groups.map(({ title, rows, link }) => (
+  <section>
+    <h2>{title}</h2>
+    <div class="paper">
+      {rows.map(({ label, href, points }) => {
+        const last = points.at(-1)!;
+        const byYear = new Map(points.map((p) => [+p.year, p.value]));
+        return (
+          <div class="metric">
+            <div class="line">
+              <a href={href}>{label}</a>
+              <bdi>
+                {last.text} ({last.year})
+              </bdi>
+            </div>
+            {points.length > 1 && (
+              <details>
+                <summary>
+                  <span dir="ltr">
+                    {points[0].year}–{last.year}
+                  </span>
+                  <span
+                    dir="ltr"
+                    aria-hidden="true"
+                    set:html={sparkline(
+                      Array.from(
+                        { length: +last.year - Number(points[0].year) + 1 },
+                        (_, i) => byYear.get(Number(points[0].year) + i) ?? null,
+                      ),
+                    )}
+                  />
+                </summary>
+                <dl>
+                  {points
+                    .slice()
+                    .reverse()
+                    .map((p) => (
+                      <div class="line">
+                        <dt>{p.year}</dt>
+                        <dd>
+                          <bdi>{p.text}</bdi>
+                        </dd>
+                      </div>
+                    ))}
+                </dl>
+              </details>
+            )}
+          </div>
+        );
+      })}
+      {link && topicsFor(c).some((t) => t.id === link) && <a href={hub + '/' + link}>{w[link]} →</a>}
+    </div>
+  </section>
+))}
+<style>
+  .metric {
+    padding-block: 12px;
+    font-variant-numeric: tabular-nums;
+  }
+  .metric + .metric {
+    border-top: 1px solid var(--border);
+  }
+  .line {
+    display: flex;
+    justify-content: space-between;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+  summary {
+    color: var(--ink-soft);
+    font-size: 14px;
+  }
+  summary span + span {
+    display: inline-block;
+    vertical-align: middle;
+    margin-inline-start: 16px;
+    width: 120px;
+  }
+  dd {
+    margin: 0;
+  }
+</style>

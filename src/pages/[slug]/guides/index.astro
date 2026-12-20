@@ -4,7 +4,7 @@ import GuideChart from '../../../components/GuideChart.astro';
 import { sparkline } from '../../../lib/charts';
 import { rankData, lineData, trend, measures } from '../../../lib/guides';
 import {
-  YEAR, countries, topics, v, pc, usd, perPerson, people, src, rank, place, typeSentence, structure, fiscal, mapPeriod,
+  YEAR, countries, topicsFor, v, pc, usd, perPerson, people, src, rank, place, typeSentence, structure, fiscal, mapPeriod,
   exportSplit, partners, type Country,
 } from '../../../lib/guides';
 
@@ -62,7 +62,7 @@ const description = `${c.title} economy key facts: ${gdp != null ? `GDP ${usd(gd
     <p>Rank 1 is the highest value among the {countries.length} economies on this site. International series; the <a href={`/${c.slug}`}>map</a> uses national sources for {mapPeriod(c)}.</p>
   </div>
   <h2>Guides</h2>
-  <div class="paper">{topics.map(t => <section class="guide-item">
+  <div class="paper">{topicsFor(c).map(t => <section class="guide-item">
     <h3><a href={`/${c.slug}/guides/${t.id}`}>{t.question(c)}</a></h3>
     <p>{teaser[t.id] || t.blurb}</p>
   </section>)}</div>

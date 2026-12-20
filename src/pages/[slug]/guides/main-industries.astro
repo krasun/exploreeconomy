@@ -1,0 +1,11 @@
+---
+import GuideDetail from '../../../components/GuideDetail.astro';
+import { countries, topicsFor } from '../../../lib/guides';
+export function getStaticPaths() {
+  return countries
+    .filter((c) => topicsFor(c).some((t) => t.id === 'main-industries'))
+    .map((c) => ({ params: { slug: c.slug }, props: { c } }));
+}
+---
+
+<GuideDetail c={Astro.props.c} id="main-industries" />
