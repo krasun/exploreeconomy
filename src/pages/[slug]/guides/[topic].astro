@@ -58,7 +58,7 @@ const leadSector = s.srv != null && s.ind != null && s.agr != null
 const answers: Record<TopicId, string> = {
   'how-it-makes-money': [
     gdp != null && `${c.The} produced ${usd(gdp)} of goods and services in ${YEAR}${gdpPc != null ? `, ${perPerson(gdpPc)} per person` : ''}.`,
-    leadSector && `Most income is earned in ${leadSector}: services ${pc(s.srv)}, industry ${pc(s.ind)} and agriculture ${pc(s.agr)} of value added.`,
+    leadSector && `Services accounted for ${pc(s.srv)} of value added, industry ${pc(s.ind)} and agriculture ${pc(s.agr)}.`,
     largest && `On the map, the largest industry is ${largest.title.toLowerCase()} at ${largest.shareText} of value added (${toText(largest.valueText!, 'usd')}).`,
     x.all != null && `Sales abroad brought in ${usd(x.all)}${x.servicesShare != null ? `, ${pc(x.servicesShare, 0)} of it from services` : ''}.`,
     remit != null && ofGdp(c, 'BX.TRF.PWKR.CD.DT')! >= 2 && `Workers abroad sent home ${usd(remit)} (${pc(ofGdp(c, 'BX.TRF.PWKR.CD.DT'))} of GDP).`,
@@ -79,10 +79,10 @@ const answers: Record<TopicId, string> = {
 };
 
 const titles: Record<TopicId, string> = {
-  'how-it-makes-money': `How does ${c.the} make money? ${c.demonym} economy income sources`,
-  'economy-type': `What type of economy does ${c.the} have? ${c.demonym} economic system in numbers`,
-  'exports-and-imports': `What does ${c.the} export and import? Main products and partners`,
-  'government-budget': `${c.theGen.replace(/^the/, 'The')} government budget: revenue, spending, deficit and debt`,
+  'how-it-makes-money': `How does ${c.the} make money? Industries and exports`,
+  'economy-type': `What type of economy does ${c.the} have?`,
+  'exports-and-imports': `What does ${c.the} export and import?`,
+  'government-budget': `${c.theGen.replace(/^the/, 'The')} government budget: revenue and spending`,
 };
 
 const faq: [string, string][] = ({
@@ -135,7 +135,9 @@ const rankChart = rk.first && { kind: 'rank' as const, config: rk.config, state:
 const lineChartProps = ln.first && { kind: 'line' as const, config: ln.config, state: { metric: ln.first, peer: '' }, controls: [{ param: 'metric', label: 'Measure', options: ln.options }, { param: 'peer', label: 'Compare with', options: ln.peerOptions }] };
 const scatterProps = sc.first && { kind: 'scatter' as const, config: sc.config, state: { metric: sc.first }, controls: [{ param: 'metric', label: 'Up the side', options: sc.options }] };
 const h1 = t.question(c);
-const description = `${answers[id]}`.slice(0, 155).replace(/\s\S*$/, '…');
+const description = id==='how-it-makes-money' && s.srv!=null && x.all!=null
+  ? `Services accounted for ${pc(s.srv)} of ${c.theGen} value added in ${YEAR}. Exports of goods and services totaled ${usd(x.all)}.`
+  : answers[id].split(/(?<=\.)\s+/)[0];
 ---
 <GuideShell {c} topic={id} title={titles[id]} {h1} description={description || t.blurb} {faq}>
   <p class="lead"><strong>{answers[id] || t.blurb}</strong></p>

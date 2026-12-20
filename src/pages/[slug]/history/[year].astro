@@ -6,7 +6,7 @@ import Income from '../../../components/Income.astro';
 import Base from '../../../layouts/Base.astro';
 import { canvases } from '../../../lib/load';
 import { annual, metrics, display, seriesURL } from '../../../lib/annual';
-import { getCountry } from '../../../lib/guides';
+import { getCountry, usd, pc } from '../../../lib/guides';
 import '../../../styles/home.css';
 import '../../../styles/guide.css';
 
@@ -20,13 +20,18 @@ const { iso, years } = annual(slug);
 const path = '/'+slug+'/history/';
 const previous = years[String(Number(year)-1)];
 const country = getCountry(slug);
+const gdp = years[year]['NY.GDP.MKTP.CD'];
+const growth = years[year]['NY.GDP.MKTP.KD.ZG'];
+const summary = gdp != null && growth != null
+  ? `In ${year}, ${country.theGen} GDP was ${usd(gdp)}. Real GDP growth was ${pc(growth)}.`
+  : `Annual figures for ${country.the} in ${year}.`;
 ---
 <Base bodyClass="page" title={`${title} economy in ${year} · Annual indicators`} canonical={path+year}
-  image={'/og/'+slug+'.png'} description={`GDP, population, growth, employment and trade in ${title} for ${year}, with source series and previous-year comparisons.`}>
+  image={'/og/'+slug+'.png'} description={`${summary} Explore income, jobs and trade.`}>
   <main class="home guide">
     <SiteNav current="history" country={{slug, title}} />
     <h1>{title} · {year}</h1>
-    <p>Annual indicators for {title}: growth, income, work and trade. Pick a year, or open that year’s map.</p>
+    <p>{summary} Pick a year, or open that year’s map.</p>
     <nav aria-label="Choose year">{Object.keys(years).map(y=><a href={path+y} aria-current={y===year?'page':undefined}>{y}</a>)}</nav>
     <p><a href={path+year+'/map'}>Open the interactive {year} map →</a></p>
     <p class="links"><a href={`/${slug}/guides/how-it-makes-money`}>How {country.the} makes money</a><a href={`/${slug}/guides/economy-type`}>What type of economy {country.the} has</a><a href={`/${slug}/guides`}>Key facts and rankings</a></p>

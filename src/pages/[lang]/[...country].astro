@@ -23,9 +23,13 @@ const fmt=(value:number|null,key:string)=>{
   if(key==='gni'||key.endsWith('.CD'))return value.toLocaleString(lang,{style:'currency',currency:'USD',maximumFractionDigits:0,notation:value>1e6?'compact':'standard'});
   return (value/100).toLocaleString(lang,{style:'percent',maximumFractionDigits:2});
 };
+const row=profile?.years['2024'];
+const description=row && row[keys[1]]!=null && row[keys[2]]!=null
+  ? `${heading} (2024) · ${labels[1]} ${fmt(row[keys[1]],keys[1])} · ${labels[2]} ${fmt(row[keys[2]],keys[2])}`
+  : heading+' · '+intro;
 const years=profile?Object.keys(profile.years).reverse():[];
 ---
-<Base canonical={"/"+lang+(country?"/"+country:"")} lang={lang} title={heading+' · Explore Economy'} bodyClass="page" description={heading+' · '+intro} image={'/og/locale-'+lang+'.png'} alternate={country??''}>
+<Base canonical={"/"+lang+(country?"/"+country:"")} lang={lang} title={heading+' · Explore Economy'} bodyClass="page" {description} image={'/og/locale-'+lang+'.png'} alternate={country??''}>
 <main class="home guide">
 <nav><a href={'/'+lang}>{directory}</a><a href={country?'/'+country:'/'} lang="en">English</a></nav>
 <h1>{heading}</h1>
