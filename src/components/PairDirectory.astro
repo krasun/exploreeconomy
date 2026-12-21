@@ -1,0 +1,43 @@
+---
+import { directories } from '../lib/pairs';
+import { pairPath } from '../lib/pairPath';
+import { pairWords } from '../lib/pairWords';
+import type { Language } from '../lib/guideWords';
+interface Props {
+  slug: string;
+  lang?: Language;
+}
+const { slug, lang = 'en' } = Astro.props;
+const items = directories[lang];
+---
+
+<details class="paper" id="comparisons">
+  <summary>
+    {pairWords(lang).compare} · {items.find((c) => c.slug === slug)!.name}
+  </summary>
+  <ul>
+    {items
+      .filter((c) => c.slug !== slug)
+      .map((c) => (
+        <li>
+          <a href={pairPath(slug, c.slug, lang)}>{c.name}</a>
+        </li>
+      ))}
+  </ul>
+</details>
+<style>
+  ul {
+    list-style: none;
+    columns: 3;
+    padding: 0;
+  }
+  li {
+    padding: 5px 0;
+    break-inside: avoid;
+  }
+  @media (max-width: 640px) {
+    ul {
+      columns: 2;
+    }
+  }
+</style>

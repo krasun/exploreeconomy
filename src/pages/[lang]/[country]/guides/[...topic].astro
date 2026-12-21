@@ -1,4 +1,6 @@
 ---
+import { pairPath } from '../../../../lib/pairPath';
+import { pairWords } from '../../../../lib/pairWords';
 import Base from '../../../../layouts/Base.astro';
 import Languages from '../../../../components/Languages.astro';
 import GuideReport from '../../../../components/GuideReport.astro';
@@ -165,6 +167,8 @@ const near = peers(c, 5)
         <a href={`/${lang}/${p.slug}/guides` + (topic ? '/' + topic : '')}>{countryName(p, lang)}</a>
       ))}
     </nav>
+    <h2>{pairWords(lang).compare}</h2>
+    <nav>{near.map(p=><a href={pairPath(country,p.slug,lang)}>{name} {pairWords(lang).versus} {countryName(p,lang)}</a>)}</nav>
     <Languages slug={alternate} />
   </main>
 </Base>

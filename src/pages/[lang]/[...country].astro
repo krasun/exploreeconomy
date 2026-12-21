@@ -1,4 +1,5 @@
 ---
+import PairDirectory from '../../components/PairDirectory.astro';
 import Base from '../../layouts/Base.astro';
 import {guideWords} from '../../lib/guideWords';
 import Explorer from '../../components/Explorer.astro';
@@ -40,6 +41,7 @@ const years=profile?Object.keys(profile.years).reverse():[];
 <a href={'/'+country}>{link} →</a>
 <p><a href={`/${lang}/${country}/guides`}>{title(country)} · {guideWords(lang).guides} →</a></p>
 <p>{note}</p>
+<PairDirectory slug={country} lang={lang}/>
 <Explorer slug={country} lang={lang}/>
 {years.map(y=><details class="paper" open={y==='2024'} id={y}>
   <summary>{Number(y).toLocaleString(lang,{useGrouping:false})}</summary>

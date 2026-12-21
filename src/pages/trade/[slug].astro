@@ -1,4 +1,5 @@
 ---
+import { pairPath } from '../../lib/pairPath';
 import SiteNav from '../../components/SiteNav.astro';
 import {balances,chapter,top,flows,download} from '../../lib/products';
 import Transfers from '../../components/Transfers.astro';
@@ -59,7 +60,7 @@ if (!reported) partners.sort((a,b)=>a.name.localeCompare(b.name));
           <Transfers reporter={id} partner={slug} name={name}/>
           <p class="links"><a href={`/trade/${id}#${slug}`}>See {name}’s partners</a>
           <a href={`/${id}?view=trade#lens:trade`}>Open {name}’s map</a>
-          <a href={`/compare?left=${slug}&right=${id}&year=2025`}>Compare economies</a></p>
+          <a href={pairPath(slug,id)}>Compare economies</a></p>
         </details>)}
     </div>
     <p><a href={'/'+slug+'/history/2024#BM.TRF.PWKR.CD.DT'}>Personal remittances across all partners</a>. National remittance totals cannot be assigned to individual partners.</p>

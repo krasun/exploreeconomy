@@ -1,4 +1,5 @@
 ---
+import { pairPath } from '../lib/pairPath';
 import Select from '../components/Select.astro';
 import SiteNav from '../components/SiteNav.astro';
 import Base from '../layouts/Base.astro';
@@ -31,6 +32,7 @@ const bar = (key: string, v: number | null | undefined) => {
         <option value="income">National income</option><option value="living">Living standards</option><option value="trade">Trade</option>
       </Select></label>
     </form>
+    <p><a id="versus" href={pairPath(defaults[0].slug,defaults[1].slug)}>{defaults.map(c=>c.title).join(' versus ')} · Living standards, relocation and trends →</a></p>
     <p>GDP measures production. GNI includes net primary income from abroad. Neither shows the income of a typical household. Use median disposable income where available.</p>
     <p class="links" id="guides">{defaults.map(c=><a href={`/${c.slug}/history/${years[0]}#income`}>What GDP misses in {c.title}</a>)}</p>
     <details id="maps"><summary>Explore the current maps side by side</summary>
@@ -63,6 +65,7 @@ const bar = (key: string, v: number | null | undefined) => {
   @media (hover: hover) and (pointer: fine) { td a:hover { text-decoration:underline; } }
 </style>
 <script>
+  import { pairPath } from '../lib/pairPath';
   import { display, metrics, seriesURL, type Annual } from '../lib/annual';
   const countries: (Annual & {slug:string;title:string})[] = JSON.parse(document.querySelector('#annual')!.textContent!);
   const fields = [...document.querySelectorAll('form select')];
@@ -88,6 +91,9 @@ const bar = (key: string, v: number | null | undefined) => {
       other.value = countries.find(c=>c.slug!==left.value)!.slug;
     }
     const pair = [left,right].map(input=>countries.find(c=>c.slug===input.value)!);
+    const link=document.querySelector<HTMLAnchorElement>('#versus')!;
+    link.href=pairPath(left.value,right.value);
+    link.textContent=pair.map(c=>c.title).join(' versus ')+' · Living standards, relocation and trends →';
     const maps=document.querySelector<HTMLDetailsElement>('#maps')!;
     const showMaps=()=>{if(maps.open) maps.querySelectorAll('iframe').forEach((el,i)=>{
       const path='/'+pair[i].slug;

@@ -1,0 +1,17 @@
+---
+import Comparison from '../../../components/Comparison.astro';
+import { pairs } from '../../../lib/pairs';
+import { pairSlug } from '../../../lib/pairPath';
+import { langs } from '../../../lib/languages';
+
+export function getStaticPaths() {
+  return langs.flatMap((lang) =>
+    pairs.map(({ a, b }) => ({
+      params: { lang, pair: pairSlug(a, b) },
+      props: { a, b, lang },
+    })),
+  );
+}
+---
+
+<Comparison {...Astro.props} />

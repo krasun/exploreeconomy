@@ -4,6 +4,8 @@
  * same question for comparable economies and to the country's other views. Every guide links to every other
  * guide of its country and to its map, figures, history, trade and comparison pages.
  */
+import PairDirectory from './PairDirectory.astro';
+import { pairPath } from '../lib/pairPath';
 import SiteNav from './SiteNav.astro';
 import Base from '../layouts/Base.astro';
 import Languages from './Languages.astro';
@@ -60,11 +62,12 @@ const aliases = c.aliases.length ? ` Also searched as ${[c.demonym + ' economy',
       <div class="paper related">
         <ul>{near.map(p => <li>
           <a href={`/${p.slug}/guides${topic ? '/' + topic : ''}`}>{current ? current.question(p) : `${p.title} economy`}</a>
-          <small><a href={`/compare?left=${c.slug}&right=${p.slug}&year=2024`}>Compare {c.title} and {p.title}</a></small>
+          <small><a href={pairPath(c.slug,p.slug)}>Compare {c.title} and {p.title}</a></small>
         </li>)}</ul>
         <p><a href={'/guides' + (topic ? '#' + topic : '')}>All economies →</a></p>
       </div>
     </section>
+    {!topic && <PairDirectory slug={c.slug}/>}
     <Languages slug={path.slice(1)} />
     <footer>
       <p>Figures come from the World Bank, ILOSTAT, IMF, trade databases and national sources. Rankings cover the 78 economies on this site.{aliases}</p>

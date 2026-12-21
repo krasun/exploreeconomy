@@ -1,0 +1,321 @@
+---
+import Base from '../layouts/Base.astro';
+import GuideChart from './GuideChart.astro';
+import SiteNav from './SiteNav.astro';
+import Languages from './Languages.astro';
+import { pairPath } from '../lib/pairPath';
+import { directories } from '../lib/pairs';
+import { pairWords } from '../lib/pairWords';
+import { guideWords, type Language } from '../lib/guideWords';
+import { keys, translations } from '../lib/languages';
+import { annual, seriesURL } from '../lib/annual';
+import { getCountry, peers } from '../lib/guides';
+import { trade } from '../lib/trade';
+import { BLUE, PEER, type LineConfig } from '../lib/charts';
+import indicators from '../data/indicators.json';
+import '../styles/home.css';
+import '../styles/guide.css';
+
+interface Props {
+  a: string;
+  b: string;
+  lang: Language;
+}
+const { a, b, lang } = Astro.props;
+const en = lang === 'en';
+const prefix = en ? '' : '/' + lang;
+const canonical = pairPath(a, b, lang);
+const alternate = pairPath(a, b).slice(1);
+const w = pairWords(lang),
+  g = guideWords(lang);
+const names = Object.fromEntries(directories[lang].map((c) => [c.slug, c.name]));
+const heading = [names[a], w.versus, names[b]].join(' ');
+const slugs = [a, b];
+const data = slugs.map(annual);
+const years = Object.keys(data[0].years)
+  .filter((y) => data[1].years[y])
+  .sort();
+const labels: Record<string, string> = Object.fromEntries(
+  keys.map((k, i) => [k, en ? indicators[k as keyof typeof indicators].title : translations[lang][6 + i]]),
+);
+const [population, gdp, person, gni, growth, inflation, jobs, exportsKey, importsKey, labour] = keys;
+const ppp = 'NY.GDP.PCAP.PP.CD',
+  tax = 'GC.TAX.TOTL.GD.ZS';
+if (en) {
+  for (const key of [exportsKey, importsKey, labour]) labels[key] += ' (% of GDP)';
+}
+Object.assign(labels, {
+  [ppp]: w.ppp,
+  median: w.median,
+  housing: w.housing,
+  [tax]: w.tax,
+  'SL.AGR.EMPL.ZS': g.jobs + ' · ' + g.agr,
+  'SL.IND.EMPL.ZS': g.jobs + ' · ' + g.ind,
+  'SL.SRV.EMPL.ZS': g.jobs + ' · ' + g.srv,
+});
+const metrics = [
+  person,
+  ppp,
+  'median',
+  'housing',
+  jobs,
+  inflation,
+  gni,
+  labour,
+  population,
+  gdp,
+  growth,
+  'SL.AGR.EMPL.ZS',
+  'SL.IND.EMPL.ZS',
+  'SL.SRV.EMPL.ZS',
+  tax,
+  exportsKey,
+  importsKey,
+];
+const integer = new Intl.NumberFormat(lang, { maximumFractionDigits: 0 });
+const percent = new Intl.NumberFormat(lang, { style: 'percent', maximumFractionDigits: 2 });
+const total = new Intl.NumberFormat(lang, { notation: 'compact', maximumFractionDigits: 2 });
+function format(key: string, v: number) {
+  if (key === population) return integer.format(v);
+  if (key === gdp) return total.format(v) + ' USD';
+  if (key === person || key === gni) return integer.format(v) + ' USD';
+  if (key === ppp) return integer.format(v) + ' Int$';
+  if (key === 'median') return integer.format(v) + ' PPS';
+  return percent.format(v / 100);
+}
+const rows = metrics.flatMap((key) => {
+  const year = years.findLast((y) => data.every((c) => c.years[y][key] != null));
+  if (!year) return [];
+  const values = data.map((c) => c.years[year][key]!);
+  return [{ key, year, values, max: Math.max(...values.map(Math.abs)) }];
+});
+const employment = rows.find((r) => r.key === jobs);
+const first = rows[0];
+const adjusted = rows.find((r) => r.key === ppp);
+function sentence(template: string, year: string, values: string[]) {
+  const fields: Record<string, string> = {
+    year,
+    left: en ? getCountry(a).the : names[a],
+    right: en ? getCountry(b).the : names[b],
+    a: values[0],
+    b: values[1],
+  };
+  return template.replace(/\{(\w+)\}/g, (_, key) => fields[key]);
+}
+// Compare ratios only when all four observations refer to the same year.
+const purchasing =
+  adjusted && adjusted.year === first.year && first.key === person && first.values[1] > 0 && adjusted.values[1] > 0
+    ? sentence(
+        w.purchasing,
+        first.year,
+        [first, adjusted].map((r) => percent.format(r.values[0] / r.values[1])),
+      )
+    : '';
+const description =
+  heading +
+  ' · ' +
+  labels[first.key] +
+  ' (' +
+  first.year +
+  ') · ' +
+  first.values.map((v) => format(first.key, v)).join(' / ') +
+  ' · ' +
+  w.living +
+  ' · ' +
+  w.moving;
+const config: LineConfig = { years, highlight: a, names: { [a]: names[a], [b]: names[b] }, metrics: {} };
+for (const key of [person, jobs, inflation, growth, 'housing', exportsKey, importsKey]) {
+  const series = Object.fromEntries(slugs.map((slug, i) => [slug, years.map((y) => data[i].years[y][key] ?? null)]));
+  if (Object.values(series).every((s) => s.filter((v) => v != null).length >= 2)) {
+    config.metrics[key] = { label: labels[key], fmt: key === person ? 'usdpp' : 'pct', series };
+  }
+}
+const options: [string, string][] = Object.keys(config.metrics).map((k) => [k, labels[k]]);
+const profile = (slug: string) => prefix + '/' + slug;
+const directory = (slug: string) => profile(slug) + (en ? '/guides' : '') + '#comparisons';
+---
+
+<Base
+  {lang}
+  {canonical}
+  {alternate}
+  title={heading + ' · ' + w.living + ' · ' + labels[gdp]}
+  {description}
+  bodyClass="page"
+  image="/og/compare.png"
+>
+  <main class="home guide">
+    {en ? (
+      <SiteNav current="compare" />
+    ) : (
+      <nav>
+        <a href={prefix}>{translations[lang][1]}</a>
+        <a href={prefix + '/guides'}>{g.guides}</a>
+        <a lang="en" href={'/' + alternate}>
+          English
+        </a>
+      </nav>
+    )}
+    <h1>{heading}</h1>
+    <nav>
+      {slugs.map((s) => (
+        <a href={profile(s)}>{names[s]}</a>
+      ))}
+    </nav>
+    {purchasing && <p class="lead">{purchasing}</p>}
+    <h2>{w.moving}</h2>
+    <p>
+      {employment &&
+        sentence(
+          w.jobs,
+          employment.year,
+          employment.values.map((v) => integer.format(v * 10)),
+        )}{' '}
+      {w.advice}
+    </p>
+    <h2>{w.living}</h2>
+    <p>{w.note}</p>
+    <div class="paper">
+      <table>
+        <thead>
+          <tr>
+            <th scope="col">{w.compare}</th>
+            {slugs.map((s, i) => (
+              <th scope="col">
+                <i style={{ background: i ? PEER : BLUE }}></i>
+                {names[s]}
+              </th>
+            ))}
+          </tr>
+        </thead>
+        <tbody>
+          {rows.map(({ key, year, values, max }) => (
+            <tr>
+              <th scope="row">
+                {labels[key]}
+                <small>{year}</small>
+              </th>
+              {values.map((v, i) => (
+                <td>
+                  <a href={seriesURL(data[i].iso, key, year)}>
+                    <bdi>{format(key, v)}</bdi>
+                  </a>
+                  {values.every((x) => x >= 0) && max > 0 && (
+                    <span style={{ width: (100 * v) / max + '%', background: i ? PEER : BLUE }}></span>
+                  )}
+                </td>
+              ))}
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+    <div dir="ltr">
+      <GuideChart
+        kind="line"
+        config={config}
+        state={{ metric: person, peer: b }}
+        title={g.trend}
+        controls={[{ param: 'metric', label: w.compare, options }]}
+      />
+      <div class="legend">
+        {slugs.map((s, i) => (
+          <bdi>
+            <i style={{ background: i ? PEER : BLUE }}></i>
+            {names[s]}
+          </bdi>
+        ))}
+      </div>
+    </div>
+    {en && (
+      <p class="links">
+        <a href={`/compare?left=${a}&right=${b}&year=${first.year}`}>All indicators and side-by-side maps</a>
+        {trade[a]?.flows[b] && (
+          <a href={`/trade/${a}#${b}`}>
+            Goods trade between {names[a]} and {names[b]}
+          </a>
+        )}
+      </p>
+    )}
+    <h2>{w.compare}</h2>
+    {slugs.map((s) => (
+      <section class="paper">
+        <h3>
+          <a href={directory(s)}>
+            {names[s]} · {w.compare} →
+          </a>
+        </h3>
+        <nav>
+          {peers(getCountry(s), 5)
+            .filter((p) => !slugs.includes(p.slug))
+            .slice(0, 4)
+            .map((p) => (
+              <a href={pairPath(s, p.slug, lang)}>
+                {names[s]} {w.versus} {names[p.slug]}
+              </a>
+            ))}
+        </nav>
+        <a href={profile(s) + '/guides'}>
+          {names[s]} · {g.guides}
+        </a>
+      </section>
+    ))}
+    <Languages slug={alternate} />
+  </main>
+</Base>
+<script>
+  import '../scripts/guide-charts';
+</script>
+<style>
+  .guide .lead {
+    font-size: 1.15em;
+    margin-top: 20px;
+    color: var(--ink);
+  }
+  .guide th,
+  .guide td {
+    text-align: end;
+    padding-inline: 4px;
+  }
+  .guide th:first-child {
+    text-align: start;
+  }
+  thead th {
+    position: sticky;
+    top: 0;
+    background: var(--card);
+  }
+  td span {
+    display: block;
+    height: 4px;
+    border-radius: 3px;
+    margin: 6px 0 0;
+    margin-inline-start: auto;
+  }
+  td a {
+    text-decoration: none;
+  }
+  td a:hover {
+    text-decoration: underline;
+  }
+  .guide :global(.gchart-controls label) {
+    max-width: 100%;
+    flex-wrap: wrap;
+  }
+  .legend {
+    display: flex;
+    gap: 8px 20px;
+    flex-wrap: wrap;
+    margin-bottom: 22px;
+  }
+  i {
+    display: inline-block;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    margin-inline-end: 6px;
+  }
+  section nav {
+    margin-block: 12px;
+  }
+</style>

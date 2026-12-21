@@ -1,3 +1,4 @@
+import { pairUrls } from '../lib/pairs';
 import type { APIRoute } from 'astro';
 import { execFileSync } from 'node:child_process';
 import supply from '../data/supply.json';
@@ -22,6 +23,7 @@ export const GET: APIRoute = ({ site }) => {
     '/'+slug, '/'+slug+'/guides', ...topicsFor(getCountry(slug)).map(t=>`/${slug}/guides/${t.id}`),
   ])];
   const pages = [
+    ...pairUrls.map(path=>({path,files:['src/components/Comparison.astro','src/lib/pair*','src/lib/guideWords.ts','src/lib/languages.ts','src/data/history']})),
     ...Object.keys(supply).map(slug=>({path:'/supply/'+slug,files:['src/pages/supply','src/data/supply.json']})),
     ...langs.flatMap(lang=>localized.map(s=>({
       path:'/'+lang+s,files:['src/lib/languages.ts',':(literal)src/pages/[lang]','src/lib/guide*','src/components/Guide*','src/data'],
