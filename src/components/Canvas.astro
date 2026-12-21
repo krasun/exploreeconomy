@@ -61,7 +61,7 @@ function impactPayload(n: RenderNode) {
 }
 const payload = Object.fromEntries(nodes.map((n) => [n.id, impactPayload(n)]));
 ---
-<div class="app" data-canvas data-bounds={JSON.stringify(bounds)}>
+<div class="app" data-canvas data-country={canvas.slug} data-bounds={JSON.stringify(bounds)}>
   <header class="hud-top">
     <div class="title-block">
       <nav class="crumbs" aria-label="Breadcrumb">

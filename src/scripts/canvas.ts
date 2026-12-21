@@ -44,9 +44,10 @@ export function initCanvas(root: HTMLElement) {
 
   /* ---------- transform ---------- */
 
-  /* ---------- remembered map state (view + selection), per page, per browser ---------- */
+  /* ---------- remembered map state (view + selection), per country, per browser ----------
+   * First visit to a country: the whole graph, centred. After that: exactly where this browser left it. */
 
-  const STATE_KEY = `canvas-state:${location.pathname}`;
+  const STATE_KEY = `canvas-view:${root.dataset.country || location.pathname}`;
   let saveTimer = 0;
   let restoring = true; // don't overwrite the saved state while the page is still setting itself up
   function saveState() {
@@ -777,7 +778,7 @@ export function initCanvas(root: HTMLElement) {
     apply();
   } else if (hash.startsWith('group:')) jumpTo(hash.slice(6));
   else {
-    fitTo(overview);
+    fitTo(bounds);
     if (hash) select(hash, { updateHash: false, focusView: true });
   }
   restoring = false;
